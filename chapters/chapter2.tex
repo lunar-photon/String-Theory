@@ -370,8 +370,8 @@ The second term after the equal sign comes from the four ways to contract a sing
 		while the third term comes from
 		\begin{align*}
 		\wick{ : \partial \c1 {X}^{\mu}(z) \partial \c2 {X}_{\mu}(z) : : \partial^{\prime} \c1 {X}^{\nu}(z^{\prime}) \partial^{\prime} \c2 {X}_{\nu}(z^{\prime}) : } 
-			&=\partial \partial^{\prime}\left(-\frac{\alpha^{\prime}}{2} \eta ^{\mu \nu} \ln \lvert z-z^{\prime}\rvert^{2}\right) 
-			\partial \partial^{\prime}\left(-\frac{\alpha^{\prime}}{2} \eta_{\mu \nu}\ln \lvert z-z^{\prime}\rvert^{2}\right) \\
+			&=\partial \partial^{\prime}\left(-\frac{\alpha^{\prime}}{2} \eta ^{\mu \nu} \ln \lvert z-z^{\prime}\rvert^{2}\right) \\
+			&\quad\times\partial \partial^{\prime}\left(-\frac{\alpha^{\prime}}{2} \eta_{\mu \nu}\ln \lvert z-z^{\prime}\rvert^{2}\right) \\
 			&=\eta^{\mu \nu} \eta_{\mu \nu}\left(-\frac{\alpha^{\prime}}{2} \partial \partial^{\prime}\ln \lvert z- z^{\prime}\rvert ^{2}\right)^{2}
 		\end{align*}
 		Because $\eta^{\mu \nu} \eta_{\nu\rho}=\delta^{\mu}{}_{\rho}$, so $\eta^{\mu \nu} \eta_{\mu \nu}=\delta^{\mu}{ }_{\mu}=D$, and then using    
@@ -637,7 +637,8 @@ Its components are holomorphic and anti-holomorphic, as expected. The OPE of the
 		\partial\!\left(
 		\delta^\mu_{\ \alpha}\delta^2(z_1,z)
 		\right)
-		ik^\alpha \delta^2(z_2,w)
+		\nonumber\\
+		&\qquad\times ik^\alpha \delta^2(z_2,w)
 		e^{ik\cdot X(w,\bar w)}
 		:
 		\nonumber\\[1ex]

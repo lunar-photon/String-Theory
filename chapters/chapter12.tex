@@ -2112,8 +2112,14 @@ and $k_{ij} \equiv k_{i} - k_{j}$.
 
 To satisfy the worldsheet ghost charge conservation on the disk (requiring a total background ghost $\phi$-charge of $-2$), we choose:
 \begin{itemize}
-	\item Two gaugino vertex operators in the canonical Ramond $-\frac{1}{2}$ picture: $\mathscr{V}_{-\frac{1}{2}}(x) = g_{\mathrm{o}}\alpha'^{1/4}t^{a}\me^{-\phi/2}u^{\alpha}\Theta_{\alpha}\me^{\mi k\cdot X}(x)$,
-	\item One gauge boson vertex operator in the NS $-1$ picture: $\mathscr{V}_{-1}(x) = g_{\mathrm{o}}t^{a}e_{\mu}\me^{-\phi}\psi^{\mu}\me^{\mi k\cdot X}(x)$.
+	\item Two gaugino vertex operators in the canonical Ramond $-\frac{1}{2}$ picture:
+	\begin{equation*}
+		\mathscr{V}_{-\frac{1}{2}}(x) = g_{\mathrm{o}}\alpha'^{1/4}t^{a}\me^{-\phi/2}u^{\alpha}\Theta_{\alpha}\me^{\mi k\cdot X}(x) \:,
+	\end{equation*}
+	\item One gauge boson vertex operator in the NS $-1$ picture:
+	\begin{equation*}
+		\mathscr{V}_{-1}(x) = g_{\mathrm{o}}t^{a}e_{\mu}\me^{-\phi}\psi^{\mu}\me^{\mi k\cdot X}(x) \:.
+	\end{equation*}
 \end{itemize}
 The sum of ghost charges is $\bigl(-\frac{1}{2}\bigr) + \bigl(-\frac{1}{2}\bigr) + (-1) = -2$, exactly saturating the background charge without needing any picture-changing insertions.
 
@@ -2493,7 +2499,11 @@ Each sum runs over all inequivalent terms that arise from permutations of the fo
 	\end{remark}
 \end{tcolorbox}
 
-\paragraph*{Four open-string gauginos}: For four external fermions, each vertex operator is $g_{\mathrm{o}}(\alpha')^{1/4} t^a \mathcal{V}_\alpha \me^{\mi k\cdot X} u^\alpha$. We need the expectation value of four $\mathcal{V}$'s (of the same chirality). The operator product expansion
+\paragraph*{Four open-string gauginos}: For four external fermions, each vertex operator is
+\begin{equation*}
+	g_{\mathrm{o}}(\alpha')^{1/4} t^a \mathcal{V}_\alpha \me^{\mi k\cdot X} u^\alpha \:.
+\end{equation*}
+We need the expectation value of four $\mathcal{V}$'s (of the same chirality). The operator product expansion
 \setcounter{equation}{17}
 \begin{equation}
 	\mathcal{V}_\alpha(z)\,\mathcal{V}_\beta(0) \sim \frac{(C\Gamma^\mu)_{\alpha\beta}}{2^{1/2} z}\,\me^{-\phi}\psi_\mu \label{12.4.18}
@@ -3327,7 +3337,10 @@ In general we cannot divide by a form. Here we can, because we know from the ano
 
 The second example is the heterotic amplitude for four gauge bosons, now without the antisymmetric tensor. Before, only the $(\mathrm{P},\mathrm{P})$ spin structure contributed. Now it is the only one that does not. There is one vertex operator fewer, and the remaining insertions of $\tilde{\psi}$ are too few to saturate the $(\mathrm{P},\mathrm{P})$ zero modes. The amplitude is a sum over the other three spin structures,
 \begin{equation}
-	\frac{4g_{\mathrm{c}}^4}{\alpha'^2}\int_{\mathcal{F}}\frac{\dif\tau\dif\bar{\tau}}{8\tau_2}\prod_{i=1}^{4}\int\dif^2 w_i \sum_{\gamma\neq(\mathrm{P},\mathrm{P})}\biggl\langle b(0)\tilde{b}(0)\tilde{c}(0)c(0)\prod_{i=1}^{4}\hat{k}^{-1/2}j^{a_i}\Bigl(\mi e_i\cdot\bar{\del}X + \frac{1}{2}\alpha' k_i\cdot\tilde{\psi}\,e_i\cdot\tilde{\psi}\Bigr)\me^{\mi k_i\cdot X(w_i,\bar{w}_i)}\biggr\rangle_{\gamma} \:. \label{12.6.23}
+	\begin{split}
+	&\frac{4g_{\mathrm{c}}^4}{\alpha'^2}\int_{\mathcal{F}}\frac{\dif\tau\dif\bar{\tau}}{8\tau_2}\prod_{i=1}^{4}\int\dif^2 w_i \sum_{\gamma\neq(\mathrm{P},\mathrm{P})}\biggl\langle b(0)\tilde{b}(0)\tilde{c}(0)c(0)\\
+	&\qquad\times\prod_{i=1}^{4}\hat{k}^{-1/2}j^{a_i}\Bigl(\mi e_i\cdot\bar{\del}X + \frac{1}{2}\alpha' k_i\cdot\tilde{\psi}\,e_i\cdot\tilde{\psi}\Bigr)\me^{\mi k_i\cdot X(w_i,\bar{w}_i)}\biggr\rangle_{\gamma} \:.
+	\end{split} \label{12.6.23}
 \end{equation}
 Here all vertex operators are in the $0$ picture, and no PCO is needed.
 
