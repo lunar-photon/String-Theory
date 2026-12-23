@@ -8,15 +8,15 @@ We first specify the difference between global symmetries and constraints. Globa
 
 First, it should be noted that the collection of sets capable of acting as world-sheet symmetry algebras is very large. For example, in the bosonic string, any product of factors $\partial^{n}X^{\mu}$ is a holomorphic current. In most cases, the OPE of such currents will generate an infinite number of new currents. Even if restricted to a finite number of currents, infinite possibilities still remain.
 
-We first concentrate on holomorphic currents. In a unitary CFT, a primary operator can be holomorphic only if its weight is $(h,0)$ with $h>0$ (holomorphicity requires $\tilde{h}=0$, and unitarity gives $h>0$). Although the complete world-sheet theory lacks a positive-definite norm due to ghost fields and timelike oscillators, the spatial part is indeed unitary, so it resides in a unitary representation of the symmetry. Since $\tilde{h}=0$, the spin of the current is also equal to $h$. (Note that $h+\tilde{h}$ determines the scaling behavior of the current, while $h-\tilde{h}$ determines the rotation behavior, because $z\bar{z}=r^{2}$ and $z/\bar{z}=\me^{2\mi\varphi}$, where $z=r\me^{\mi\varphi}$). We assume the currents are Hermitian and now examine the following possibilities:
+We first concentrate on holomorphic currents. As we saw in section~\hyperref[sec:2.9]{2.9}, in a unitary CFT an operator is holomorphic if and only if its weight is $(h,0)$ with $h\geq0$ (holomorphicity requires $\tilde{h}=0$, and unitarity gives $h\geq0$). Although the complete world-sheet theory lacks a positive-definite norm due to ghost fields and timelike oscillators, the spatial part is indeed unitary, so it resides in a unitary representation of the symmetry. Since $\tilde{h}=0$, the spin of the current is also equal to $h$. (Note that $h+\tilde{h}$ determines the scaling behavior of the current, while $h-\tilde{h}$ determines the rotation behavior, because $z\bar{z}=r^{2}$ and $z/\bar{z}=\me^{2\mi\varphi}$, where $z=r\me^{\mi\varphi}$). We assume the currents are Hermitian and now examine the following possibilities:
 
-\emph{Spin} $h\geq 2$: For algebras of currents with spin $>2$, we usually call them $W$-\emph{algebras}. Most are known, including several classes of infinite algebras, but there is no complete classification yet. There have been attempts to use some of these algebras as constraint algebras. One difficulty is that the commutators of the generators are generally non-linear functions of the generators, which makes the construction of the BRST operator very non-trivial. A few constructed examples were found after gauge fixing to be just special cases of the bosonic string. Another difficulty is that the geometric interpretation is unclear. So we will focus our attention on algebras with $h\leq 2$. Additionally, a CFT can possess multiple $(2,0)$ currents as global symmetries. The bosonic string has at least 27, namely the energy-momentum tensor of the ghost fields and the energy-momentum tensors of the 26 $X^{\mu}$ fields. However, only their sum has a geometric interpretation as conformal invariance; therefore, we will assume there is only one $(2,0)$ constraint current, namely the total energy-momentum tensor.
+\emph{Spin} $h\geq 2$: For algebras of currents with spin $>2$, we usually call them $W$-\emph{algebras}. Many are known, including several infinite families, but there is no complete classification yet. One of them appears in chapter 15 of Polchinski's book as a global symmetry of a CFT. There have been attempts to use some of these algebras as constraint algebras. One difficulty is that the commutators of the generators are generally non-linear functions of the generators, which makes the construction of the BRST operator very non-trivial. A few constructed examples were found after gauge fixing to be just special cases of the bosonic string. Another difficulty is that the geometric interpretation is unclear. So we will focus our attention on algebras with $h\leq 2$. Additionally, a CFT can possess multiple $(2,0)$ currents as global symmetries. The bosonic string has at least 27, namely the energy-momentum tensor of the ghost fields and the energy-momentum tensors of the 26 $X^{\mu}$ fields. However, only their sum has a geometric interpretation as conformal invariance; therefore, we will assume there is only one $(2,0)$ constraint current, namely the total energy-momentum tensor.
 
 \emph{Spin $h$ is not an integer multiple of $\frac{1}{2}$}: For a current $j$ with spin $h$,
 \begin{equation}
 	j(z)j(0)\sim z^{-2h} \label{11.1.1}
 \end{equation}
-If $2h$ is not an integer, this will be multi-valued. Although many CFTs are already known to possess such currents, difficulties arise from non-locality when we try to use such currents as constraints. Attempts to construct such \emph{fractional strings} have yielded partial results, but whether such theories exist remains unclear. So we restrict $h$ to be an integer multiple of $\frac{1}{2}$.
+A positivity argument shows that the coefficient does not vanish. If $2h$ is not an integer, this will be multi-valued. Although many CFTs are already known to possess such currents, difficulties arise from non-locality when we try to use such currents as constraints. Attempts to construct such \emph{fractional strings} have yielded partial results, but whether such theories exist remains unclear. So we restrict $h$ to be an integer multiple of $\frac{1}{2}$.
 
 With these constraints, the possible algebras are greatly restricted; the spin can only be $0, \frac{1}{2}, 1, \frac{3}{2}, 2$. The algebras allowed by the Jacobi identity are listed in Table \ref{tab:11.1}. The first two are obviously the conformal algebra and the $N=1$ superconformal algebra we have studied. The three $N=4$ algebras are related to each other. Among them, the second algebra is a special case of the first algebra, where the $U(1)$ current of the first algebra is the gradient of some scalar. The third is a subalgebra of the second.
 
@@ -46,7 +46,7 @@ The ghost central charge is determined by the number of currents of each spin; t
 		c_{2}&=-26\:,\qquad c_{3/2}=+11\:,\qquad c_{1}=-2\:,\qquad c_{1/2}=-1\:, \qquad c_{0}=-2\:. \label{11.1.2b}
 	\end{align} \label{11.1.2}
 \end{subequations}
-The sign $(-1)^{2h+1}$ is the result of taking the statistics of the ghost fields into account, anticommuting for integer spin and commuting for half-integer spin. Since the matter field central charge $c^{\text{m}}$ is $-c^{\text{g}}$, only one new algebra has a critical dimension, namely $N=2$.
+The sign $(-1)^{2h+1}$ is the result of taking the statistics of the ghost fields into account, anticommuting for integer spin and commuting for half-integer spin. Since the matter field central charge $c^{\text{m}}$ is $-c^{\text{g}}$, only one new algebra can have a positive critical dimension, namely $N=2$.
 \begin{tcolorbox}[breakable]
 	\begin{remark}
 		Gauge fixing a constraint current of weight $h$ introduces a ghost pair: an antighost $b$ of weight $\lambda=h$ (it has the same indices as the current) and a ghost $c$ of weight $1-h$. The pair has the opposite statistics to the current, so it is Grassmann odd for integer $h$ and Grassmann even for half-integer $h$. The central charges of the two kinds of pair are \eqref{2.5.12} and its commuting analogue,
@@ -75,6 +75,8 @@ The sign $(-1)^{2h+1}$ is the result of taking the statistics of the ghost field
 	\end{remark}
 \end{tcolorbox}
 
+The $N=0$ and $N=1$ algebras also allow extra constraints of spin $1$ and spin $\frac{1}{2}$, as long as the supercurrent carries no charge under the symmetry they generate. This gives nothing essentially new. The ghosts of these constraints have negative central charge and so leave room for extra matter, but the constraints remove exactly the states that this matter adds, and we are back at the old $N=0$ and $N=1$ theories. The construction is still useful in some places, as section 15.5 of Polchinski's book shows.
+
 For $N=2$, it is convenient to combine two real supercurrents into one complex supercurrent
 \begin{equation}
 	T_{F}^{\pm} = 2^{-1/2}(T_{F1}\pm \mi T_{F2}) \:. \label{11.1.3}
@@ -90,9 +92,9 @@ In this way, the $N=2$ algebra in operator product form is
 		j(z)j(0) &\sim \frac{c}{3z^{2}}\:. \label{11.1.4f}
 	\end{align}
 \end{subequations}
-This implies that $T_{F}^{\pm}$ and $j$ are primary fields, and $T_{F}^{\pm}$ possesses charges $\pm1$ under the $U(1)$ generated by $j$. According to the Jacobi identity, the constant $c$ in $T_{F}^{+}T_{F}^{-}$ and $jj$ must be the central charge.
+This implies that $T_{F}^{\pm}$ and $j$ are primary fields, and $T_{F}^{\pm}$ possesses charges $\pm1$ under the $U(1)$ generated by $j$. According to the Jacobi identity for the modes, the constant $c$ in $T_{F}^{+}T_{F}^{-}$ and $jj$ must be the central charge (the mode expansions are written out in chapter 19 of Polchinski's book).
 
-The minimal linear representation of the $N=2$ algebra possesses two real scalar fields and two fermions; we combine them into a complex scalar $Z$ and a complex fermion $\psi$. The action is
+The minimal linear representation of the $N=2$ algebra possesses two real scalar fields and two real fermions; we combine them into a complex scalar $Z$ and a complex fermion $\psi$. The action is
 \begin{equation}
 	S=\frac{1}{2\pi} \int \dif^{2}z\Bigl( \partial \overline{Z}\bar{\partial}Z 
 	+\overline{\psi}\bar{\partial}\psi + \tilde{\overline{\psi}}\partial\tilde{\psi}\Bigr)\:. \label{11.1.5}
@@ -126,7 +128,7 @@ Simultaneously, antiholomorphic currents also exist, so this $Z\psi\tilde{\psi}$
 			j(z)\psi(0)&=-\overline{\psi}\psi(z)\,\psi(0)\eqs{3}+\overline{\psi}(z)\psi(0)\,\psi(z)\sim\frac{1}{z}\psi(0)\:,\qquad
 			j(z)\overline{\psi}(0)\sim-\frac{1}{z}\overline{\psi}(0)\:.
 		\end{align*}
-		At (1) the double contraction pairs $\overline{\psi}(z)$ with $\psi(0)$ and $\psi(z)$ with $\overline{\psi}(0)$; the pairs are nested, so there is no sign. At (2) the two single-contraction terms add to $:\!\overline{\psi}\psi+\psi\overline{\psi}\!:=0$ at $z\to0$, so there is no $1/z$ term, as expected for an abelian current. Thus $c/3=1$ and $c=3$. At (3) $\psi(0)$ was moved past $\psi(z)$, which costs a sign, to sit next to $\overline{\psi}(z)$. So $\psi$ has charge $+1$ and $\overline{\psi}$ charge $-1$. The $Z$ fields are neutral, so $T_{F}^{+}\propto\psi\partial\overline{Z}$ has charge $+1$ and $T_{F}^{-}$ has charge $-1$, which is (\ref{11.1.4e}).
+		At (1) the double contraction pairs $\overline{\psi}(z)$ with $\psi(0)$ and $\psi(z)$ with $\overline{\psi}(0)$; the pairs are nested, so there is no sign. At (2) the two single-contraction terms add to $:\!\overline{\psi}\psi+\psi\overline{\psi}\!:=0$ at $z\to0$, so there is no $1/z$ term, as expected for an abelian current. So $c/3=1$ and $c=3$. At (3) $\psi(0)$ was moved past $\psi(z)$, which costs a sign, to sit next to $\overline{\psi}(z)$. So $\psi$ has charge $+1$ and $\overline{\psi}$ charge $-1$. The $Z$ fields are neutral, so $T_{F}^{+}\propto\psi\partial\overline{Z}$ has charge $+1$ and $T_{F}^{-}$ has charge $-1$, which is (\ref{11.1.4e}).
 
 		\textbf{The $T_F^+T_F^-$ OPE.} Bosons commute with fermions, so
 		\begin{align*}
@@ -152,17 +154,19 @@ Simultaneously, antiholomorphic currents also exist, so this $Z\psi\tilde{\psi}$
 	\end{remark}
 \end{tcolorbox}
 
-The central charge of the $Z\psi\tilde{\psi}$ CFT is 3, so two such CFTs will cancel the ghost central charge. Since there are two real scalar fields in each CFT, the critical dimension is 4. However, these dimensions combine into complex pairs, so spacetime can only be pure Euclidean space or $(2,2)$ spacetime, and cannot be Minkowski $(3,1)$ spacetime. Furthermore, this theory only has 4-dimensional translation invariance but lacks 4-dimensional Lorentz invariance. The symmetry here is $U(2)$ or $U(1,1)$. Finally, the spectrum here is very small. Constraints completely determine the two sets of $Z\psi\tilde{\psi}$ oscillators. Therefore, only the center-of-mass motion of the singlet remains. This has some mathematical interest, but whether it has physical applications remains unclear.
+The central charge of the $Z\psi\tilde{\psi}$ CFT is 3, so two such CFTs will cancel the ghost central charge. Since there are two real scalar fields in each CFT, the critical dimension is 4. However, these dimensions combine into complex pairs, so spacetime can only be pure Euclidean space or $(2,2)$ spacetime, and cannot be Minkowski $(3,1)$ spacetime. Furthermore, this theory has 4-dimensional translation invariance but lacks 4-dimensional Lorentz invariance, because the supercharges pair the dimensions in a definite way. The symmetry here is $U(2)$ or $U(1,1)$, the complex rotations of the two fields $Z$. Finally, the spectrum here is very small. As in light-cone gauge, the constraints fix two full sets of $Z\psi\tilde{\psi}$ oscillators, and here no others are left. Only the center-of-mass motion of a single state remains. This has some mathematical interest, but whether it has physical applications remains unclear.
 
 Thus we return to the original $N=0$ and $N=1$ algebras. However, there is another generalization, where the left-moving and right-moving sectors of the closed string have different algebras. Holomorphic and antiholomorphic algebras commute with each other, so there is no reason they must be equal. In open strings, boundary conditions relate the holomorphic and antiholomorphic parts together, so open strings do not have a similar construction.
 
-This gives a new possibility, $(N,\tilde{N})=(0,1)$ \emph{heterotic strings}; $(N,\tilde{N})=(1,0)$ is isomorphic to it and will not be examined separately. Additionally, $(0,2)$ heterotic string theory and $(1,2)$ heterotic string theory have some mathematical interest.
+This gives a new possibility, $(N,\tilde{N})=(0,1)$ \emph{heterotic strings}; $(N,\tilde{N})=(1,0)$ is isomorphic to it and will not be examined separately. Additionally, $(0,2)$ heterotic string theory and $(1,2)$ heterotic string theory have some mathematical interest, but may be less directly relevant to physics.
 
-It should be emphasized that the analysis in this section has many explicit and implicit assumptions, and these assumptions should be treated with caution until we find all string theories. In fact, there are indeed some theories that do not fall into this classification. One is the Green-Schwarz form of superstrings. They do not have simple covariant gauge fixing, but in light-cone gauge, it can be proved via bosonization that they are actually equivalent to RNS superstrings. Another exception is \emph{topological string theory}, which does not satisfy the spin-statistics we assumed under covariant constraints. This string theory has no physical degrees of freedom, but because its observables are topological, it has some interesting mathematical applications.
+It should be emphasized that the analysis in this section has many explicit and implicit assumptions, so one should be cautious about concluding that all string theories have been found. In fact, there are indeed some theories that do not fall into this classification. One is the Green-Schwarz form of superstrings. They do not have simple covariant gauge fixing, but in light-cone gauge, it can be proved via bosonization that they are actually equivalent to RNS superstrings. Another exception is \emph{topological string theory}, whose constraints in a covariant gauge do not satisfy the spin-statistics relation we have assumed. This string theory has no physical degrees of freedom, but because its observables are topological, it has some interesting mathematical applications.
+
+Chapter 14 of Polchinski's book reaches the same list of physical string theories from a different, nonperturbative starting point, which suggests that the list is complete. Other theories with stringlike excitations do exist. However, the theories of this chapter and the previous one seem to be the only ones with a weakly coupled limit, in which a string perturbation theory exists.
 
 \section{$SO(32)$ and $E_{8}\times E_{8}$ Heterotic Strings} \label{sec:11.2}
 
-The $(0,1)$ heterotic string combines the ghost fields and constraints of the left-moving bosonic string and the right-moving Type II string. In fact, we can go further and combine the left-moving bosonic string and the right-moving Type II string such that the left side has 26 flat dimensions and the right side has 10 flat dimensions. This is achievable, but its physical meaning is unclear, so we keep the same dimensions on both sides. Thus it is 10. We start from the following fields
+The $(0,1)$ heterotic string combines the ghost fields and constraints of the left-moving bosonic string and the right-moving Type II string. In fact, we can go further and combine the left-moving bosonic string and the right-moving Type II string such that the left side has 26 flat dimensions and the right side has 10 flat dimensions. This is achievable, but its physical meaning is unclear, so for now we keep the same number of dimensions on both sides. The superconformal side then limits this number to 10. We start from the following fields
 \begin{equation}
 	X^{\mu}(z,\bar{z})\:,\qquad \tilde{\psi}^{\mu}(\bar{z}) \:, \qquad \mu = 0,\cdots,9\:, \label{11.2.1}
 \end{equation}
@@ -179,7 +183,7 @@ The operator products are
 \begin{subequations}
 	\begin{align}
 		X^{\mu}(z,\bar{z})X^{\nu}(0,0) &\sim -\eta^{\mu\nu} \frac{\alpha^{\prime}}{2} \ln\lvert z\rvert^{2} \:,\label{11.2.4a} \\
-		\lambda^{A}(z)\lambda^{B}(z) &\sim \delta^{AB}\frac{1}{z} \:, \label{11.2.4b} \\
+		\lambda^{A}(z)\lambda^{B}(0) &\sim \delta^{AB}\frac{1}{z} \:, \label{11.2.4b} \\
 		\tilde{\psi}^{\mu}(\bar{z})\tilde{\psi}^{\nu}(0) &\sim \eta^{\mu\nu}\frac{1}{\bar{z}} \:.\label{11.2.4c}
 	\end{align}
 \end{subequations}
@@ -211,17 +215,17 @@ The energy-momentum tensor and supercurrent are
 	\end{remark}
 \end{tcolorbox}
 
-The world-sheet theory possesses $SO(9,1)\times SO(32)$ symmetry. $SO(32)$ acts on $\lambda^{A}$ and is an internal symmetry. $\lambda^{A}$ cannot have timelike characteristics because there are no fermi constraints to eliminate negative-norm states. Therefore, although the action for $\lambda^{A}$ is the same as for $\psi$ in the RNS superstring, the two theories are very different due to the differing constraints.
+The world-sheet theory possesses $SO(9,1)\times SO(32)$ symmetry. $SO(32)$ acts on $\lambda^{A}$ and is an internal symmetry. None of the $\lambda^{A}$ can have a timelike signature, because the left-moving side has no fermionic constraint to remove negative-norm states. Therefore, although the action for $\lambda^{A}$ is the same as for $\tilde{\psi}^{\mu}$ in the RNS superstring, the two theories are very different due to the differing constraints.
 
-The right-moving ghosts are the same as in the RNS superstring, and the left-moving ghosts are the same as in the bosonic string. The proofs of the nilpotent BRST charge and the no-ghost theorem are straightforward.
+The right-moving ghosts are the same as in the RNS superstring, and the left-moving ghosts are the same as in the bosonic string. The construction of the nilpotent BRST charge and the proof of the no-ghost theorem are straightforward, for any periodicity conditions that respect BRST invariance. As usual, both still hold when any of the spatial $(X^{\mu},\tilde{\psi}^{\mu})$ and the $\lambda^{A}$ are replaced by a unitary $(0,1)$ SCFT with the same central charge.
 
 To complete the description of this theory, we need to specify the boundary conditions on the fields and the sectors in the spectrum. The current situation is more complex than in Type II strings; now Poincaré invariance and BRST invariance do not require all $\lambda^{A}$ to have the same boundary conditions. The periodicity of $T_{B}$ only requires that $\lambda^{A}$ be periodic in the sense of a difference by an $O(32)$ rotation,
 \begin{equation}
 	\lambda^{A}(w+2\pi) = O^{AB}\lambda^{B}(w) \:. \label{11.2.6} 
 \end{equation}
-We do not perform a systematic analysis of compatible theories but will give all known theories. Nine theories are known based on action (\ref{11.2.3}), six of which have tachyons. Of the remaining three tachyon-free theories, two have spacetime supersymmetry; these two theories will be our subject.
+We do not perform a systematic analysis of compatible theories but will give all known theories. Nine ten-dimensional theories are known based on action (\ref{11.2.3}). Six of them have tachyons and are therefore consistent only in the same sense as the bosonic string. Of the remaining three tachyon-free theories, two have spacetime supersymmetry, and these two are our main subject. We construct them in this section, and the seven theories without supersymmetry in the next.
 
-In Type IIA and Type IIB superstrings, GSO projection acts separately on the left and right moves. In any supersymmetric heterotic theory, this is also true. The world-sheet current with spacetime symmetry is $\mathscr{V}_{\mathbf{s}}$ in equation (\ref{10.4.25}), where $\mathbf{s}$ belongs to $\mathbf{16}$. For the corresponding charge to be well-defined, the OPE of this current with any vertex operator must be single-valued. For the right-moving spinor part of this vertex operator, the spin eigenvalue $\mathbf{s}^{\prime}$ must satisfy
+In Type IIA and Type IIB superstrings, GSO projection acts separately on the left and right moves. In any supersymmetric heterotic theory, this is also true. The world-sheet current associated with spacetime supersymmetry is $\mathscr{V}_{\mathbf{s}}$ in equation (\ref{10.4.25}), where $\mathbf{s}$ belongs to $\mathbf{16}$. For the corresponding charge to be well-defined, the OPE of this current with any vertex operator must be single-valued. For the right-moving spinor part of this vertex operator, the spin eigenvalue $\mathbf{s}^{\prime}$ must satisfy
 \begin{equation}
 	\mathbf{s}\cdot \mathbf{s}^{\prime} + \frac{l}{2} \in \mathds{Z} \:, \label{11.2.7}
 \end{equation}
@@ -239,7 +243,7 @@ any other $\mathbf{s}\in\mathbf{16}$ gives the same condition.
 			\eqs{1} z^{-(-\frac{1}{2})l}\,z^{\mathbf{s}\cdot\mathbf{s}'}\bigl[\cdots\bigr]
 			= z^{\mathbf{s}\cdot\mathbf{s}'+l/2}\bigl[\cdots\bigr]\:.
 		\end{align*}
-		At (1) $\me^{q_{1}\phi}(z)\me^{q_{2}\phi}(0)\sim z^{-q_{1}q_{2}}$ and $\me^{\mi\mathbf{a}\cdot\mathbf{H}}(z)\me^{\mi\mathbf{b}\cdot\mathbf{H}}(0)\sim z^{\mathbf{a}\cdot\mathbf{b}}$ were used. The OPE is single-valued iff the exponent is an integer, which is (\ref{11.2.7}). For $\mathbf{s}=(\frac{1}{2})^{5}$,
+		At (1) $\me^{q_{1}\phi}(z)\me^{q_{2}\phi}(0)\sim z^{-q_{1}q_{2}}$ and $\me^{\mi\mathbf{a}\cdot\mathbf{H}}(z)\me^{\mi\mathbf{b}\cdot\mathbf{H}}(0)\sim z^{\mathbf{a}\cdot\mathbf{b}}$ were used. The OPE is single-valued exactly when the exponent is an integer, which is (\ref{11.2.7}). For $\mathbf{s}=(\frac{1}{2})^{5}$,
 		\begin{equation*}
 			\mathbf{s}\cdot\mathbf{s}'+\frac{l}{2}=\frac{1}{2}\Bigl(\sum_{a}s'_{a}+l\Bigr)\in\mathds{Z}
 			\quad\Longleftrightarrow\quad \exp\Bigl[\pi\mi\Bigl(\sum_{a}s'_{a}+l\Bigr)\Bigr]=1\:,
@@ -268,7 +272,7 @@ These can be bosonized and represented with 16 left-moving scalars $H^{K}(z)$. B
 \begin{equation}
 	F=\sum_{K=1}^{16}q_{K} \:, \label{11.2.12}
 \end{equation}
-where $\lambda^{K\pm}$ have $q_{K}=\pm1$. $F$ is additive, so the OPE is closed, and the projection (\ref{11.2.10}) ensures there is no branch cut with R-sector vertex operators. In the description of bosonization, we have 26 left-moving bosons and 10 right-moving bosons, so (\ref{11.2.3}) is actually a fusion of the bosonic string and Type II string.
+where $\lambda^{K\pm}$ have $q_{K}=\pm1$. $F$ is additive, so the OPE is closed, and the projection (\ref{11.2.10}) ensures there is no branch cut with R-sector vertex operators. In the description of bosonization, we have 26 left-moving bosons and 10 right-moving bosons, so (\ref{11.2.3}) really is a fusion (a heterosis) of the bosonic string and the Type II string. In this section we mostly use the fermionic description, and we return to the bosonic one in section~\hyperref[sec:11.6]{11.6}.
 
 Modular invariance is straightforward. The partition function of $\lambda$ is
 \begin{equation}
@@ -284,7 +288,7 @@ Modular invariance is straightforward. The partition function of $\lambda$ is
 			Z^{1}{}_{0}(\tau+1)&=\me^{\pi\mi/6}Z^{1}{}_{0}(\tau)\:,& Z^{1}{}_{1}(\tau+1)&=\me^{\pi\mi/6}Z^{1}{}_{1}(\tau)\:,\\
 			Z^{0}{}_{0}(-1/\tau)&=Z^{0}{}_{0}(\tau)\:,& Z^{0}{}_{1}(-1/\tau)&=Z^{1}{}_{0}(\tau)\:,\qquad Z^{1}{}_{0}(-1/\tau)=Z^{0}{}_{1}(\tau)\:.
 		\end{align*}
-		The phases are $\me^{2\pi\mi E_{0}}$ with $E_{0}=-\frac{1}{24}$ (NS) and $+\frac{1}{12}$ (R), the zero-point energies of a complex fermion. $Z^{1}{}_{1}$ vanishes identically because of the R zero modes, so its phase under $S$ does not matter. Raising to the 16th power,
+		The phases are $\me^{2\pi\mi E_{0}}$ with $E_{0}=-\frac{1}{24}$ (NS) and $+\frac{1}{12}$ (R), the zero-point energies of a complex fermion. $Z^{1}{}_{1}$ vanishes because of the R zero modes, so its phase under $S$ does not matter. Raising to the 16th power,
 		\begin{align*}
 			Z_{16}(\tau+1)&=\frac{1}{2}\Bigl[\me^{-16\pi\mi/12}\bigl(Z^{0}{}_{1}{}^{16}+Z^{0}{}_{0}{}^{16}\bigr)+\me^{16\pi\mi/6}\bigl(Z^{1}{}_{0}{}^{16}+Z^{1}{}_{1}{}^{16}\bigr)\Bigr]
 			\eqs{1}\me^{2\pi\mi/3}Z_{16}(\tau)\:,\\
@@ -297,7 +301,7 @@ Modular invariance is straightforward. The partition function of $\lambda$ is
 		and the one-loop amplitude is modular invariant.
 	\end{remark}
 \end{tcolorbox}
-The effect of modular transformation is only the permutation of these four terms; there is no phase under $\tau\to -1/\tau$, and a phase of $\exp(2\pi\mi/3)$ is generated under $\tau\to\tau+1$. This phase will cancel with the phase of the partition function $Z_{\psi}^{+}(\tau)^{\ast}$ of $\tilde{\psi}$. The form of (\ref{11.2.13}) is similar to $Z_{\psi}^{+}(\tau)$ of Type II strings, but now the signs of all terms are positive. From several perspectives, this sign is inevitable. Now there are 32 fermions instead of 8, so the sign in the modular transformation must be raised to the fourth power, and thus the first three signs must be the same. The $Z^{1}{}_{1}$ term transforms to itself, so as usual, its sign depends on the chirality of the R sector. The other three theories are defined by flipping the left-side or right-side R sector; they are physically equivalent. Additionally, the first and second terms in $Z_{\psi}^{+}(\tau)$ have opposite signs due to $F$ of the superconformal ghosts, but for heterotic strings, there are no such ghosts on the left side. The relative sign between the first and third terms comes from spacetime statistics, but $\lambda$ is a spacetime scalar, so their R-sector states are too. Therefore, modular invariance, OPE conservation of $F$, and spacetime spin-statistics are all consistent with the partition function (\ref{11.2.13}).
+The effect of modular transformation is only the permutation of these four terms; there is no phase under $\tau\to -1/\tau$, and a phase of $\exp(2\pi\mi/3)$ is generated under $\tau\to\tau+1$. This phase will cancel with the phase of the partition function $Z_{\psi}^{+}(\tau)^{\ast}$ of $\tilde{\psi}$. The form of (\ref{11.2.13}) is similar to $Z_{\psi}^{+}(\tau)$ of Type II strings, but now the signs of all terms are positive. From several perspectives, this sign is inevitable. Now there are 32 fermions instead of 8, so the sign in the modular transformation must be raised to the fourth power, and thus the first three signs must be the same. The $Z^{1}{}_{1}$ term transforms to itself, so as usual, its sign depends on the chirality of the R sector. Three other theories, obtained by flipping the chirality in one or both R sectors, are physically equivalent. Additionally, the first and second terms in $Z_{\psi}^{+}(\tau)$ have opposite signs due to $F$ of the superconformal ghosts, but for heterotic strings, there are no such ghosts on the left side. The relative sign between the first and third terms comes from spacetime statistics, but $\lambda$ is a spacetime scalar, so their R-sector states are too. Therefore, modular invariance, OPE conservation of $F$, and spacetime spin-statistics are all consistent with the partition function (\ref{11.2.13}).
 
 We now look for the lightest states. The right-moving part is the same as in Type II strings, with no tachyon, and the lowest level is at $\mathbf{8}_{v}+\mathbf{8}$. On the left-moving side, the normal ordering constant in the left-moving transverse Hamiltonian $H^{\bot}=\alpha^{\prime}m^{2}/4$ is
 \begin{equation}
@@ -374,7 +378,7 @@ is the $N=1$ gauge multiplet in the $SO(32)$ adjoint representation. Therefore, 
 	\end{remark}
 \end{tcolorbox}
 
-This is exactly the same as the massless spectrum of the Type I open plus closed $SO(32)$ theory. However, the massive spectra of these two theories are different. In open strings, gauge quantum numbers are carried by the endpoints of the $SO(32)$ vector, so even at massive energy levels, no higher representations exist other than the second-rank tensor representation of that gauge group. But in heterotic strings, gauge quantum numbers are carried by fields, which propagate across the entire world-sheet. At massive energy levels, there can be any number of such excitations, which would give arbitrarily large gauge group representations. However, we will see in Chapter 14 that Type I theory and heterotic $SO(32)$ theory are actually identical.
+This is exactly the same as the massless spectrum of the Type I open plus closed $SO(32)$ theory. However, the massive spectra of these two theories are different. In open strings, gauge quantum numbers are carried by an $SO(32)$ vector at each endpoint, so even at massive energy levels, no higher representations exist other than the second-rank tensor representation of that gauge group. But in heterotic strings, gauge quantum numbers are carried by fields, which propagate across the entire world-sheet. At massive energy levels, there can be any number of such excitations, which would give arbitrarily large gauge group representations. However, Type I theory and heterotic $SO(32)$ theory are actually identical, as chapter 14 of Polchinski's book explains.
 
 The second type of heterotic string theory divides $\lambda^{A}$ into two groups of 16 each and attaches independent boundary conditions to each group,
 \begin{equation}
@@ -449,7 +453,7 @@ To summarize, the massless $SO(8)_\text{spin }\times SO(16)\times SO(16)$ repres
 	+(\mathbf{1},\mathbf{1},\mathbf{120})+(\mathbf{1},\mathbf{128},\mathbf{1})
 	+(\mathbf{1},\mathbf{1},\mathbf{128}) \:. \label{11.2.25}
 \end{equation}
-Combining with the right-moving $\mathbf{8}_{v}$ gives massless vector bosons for each $SO(16)$, their transformations being $\mathbf{120}+\mathbf{128}$. Consistency of the spacetime theory requires massless vectors to transform according to the \emph{adjoint} representation of the gauge group. The exceptional group $E_{8}$ satisfies this requirement; $SO(16)$ is one of its subgroups, and under this subgroup $E_{8}$ transforms according to $\mathbf{120}+\mathbf{128}$. Clearly, the second heterotic string theory possesses the gauge group $E_{8}\times E_{8}$. Even though only $SO(16)\times SO(16)$ symmetry is explicit in the world-sheet theory under the current description, the world-sheet theory possesses full $E_{8}\times E_{8}$ symmetry. Additional currents are given by bosonization
+Combining with the right-moving $\mathbf{8}_{v}$ gives massless vector bosons for each $SO(16)$, their transformations being $\mathbf{120}+\mathbf{128}$. Consistency of the spacetime theory requires massless vectors to transform according to the \emph{adjoint} representation of the gauge group. The exceptional group $E_{8}$ satisfies this requirement; $SO(16)$ is one of its subgroups, and under this subgroup the adjoint $\mathbf{248}$ of $E_{8}$ transforms as $\mathbf{120}+\mathbf{128}$. Clearly, the second heterotic string theory possesses the gauge group $E_{8}\times E_{8}$. Even though only $SO(16)\times SO(16)$ symmetry is explicit in the world-sheet theory under the current description, the world-sheet theory possesses full $E_{8}\times E_{8}$ symmetry. Additional currents are given by bosonization
 \begin{equation}
 	\exp \left[ \mi\sum_{K=1}^{16}q_{K}H^{K}(z) \right] \:. \label{11.2.26}
 \end{equation}
@@ -503,11 +507,11 @@ and similarly for the second. They are indeed $(1,0)$ operators. The massless sp
 	\end{remark}
 \end{tcolorbox}
 
-Consistency requires fermions to be in groups of 16. We can give a modular invariant theory using groups of 8 fermions, thus the left-moving partition function is $(Z_{\psi}^{\pm})^{4}$. However, we have seen that modular invariance requires the relative signs in $Z_{\psi}^{\pm}$. These signs would endow the left-moving R sector with a negative weight and correspond to the projection $\exp(\pi\mi F)$ on the NS sector. The former is inconsistent with spin-statistics because these states are spacetime scalars, and the latter is inconsistent with OPE closure, which makes interactions inconsistent. Therefore $SO(32)$ and $E_{8}\times E_{8}$ theories are the only supersymmetric heterotic strings in 10 dimensions.
+Consistency requires fermions to be in groups of 16. We can give a modular invariant theory using groups of 8 fermions, thus the left-moving partition function is $(Z_{\psi}^{\pm})^{4}$. However, we have seen that modular invariance requires the minus signs in $Z_{\psi}^{\pm}$. These signs would endow the left-moving R sector with a negative weight and correspond to the projection $\exp(\pi\mi F)=-1$ in the NS sector. The former is inconsistent with spin-statistics because these states are spacetime scalars, and the latter is inconsistent with OPE closure, which makes interactions inconsistent. Therefore $SO(32)$ and $E_{8}\times E_{8}$ theories are the only supersymmetric heterotic strings in 10 dimensions.
 
 \section{Other Ten-Dimensional Heterotic Strings} \label{sec:11.3}
 
-Via the twist construction introduced in section 8.5, other heterotic string theories can be constructed from a single theory. The "minimal twist theory," namely the theory with the fewest path integral sectors, corresponds to the diagonal modular invariant
+Via the twist construction introduced in section~\hyperref[sec:8.5]{8.5}, other heterotic string theories can be constructed from a single theory. The "minimal twist theory," namely the theory with the fewest path integral sectors, corresponds to the diagonal modular invariant
 \begin{align}
 	&\frac{1}{2}\Bigl[
 	Z^{0}{}_{0}(\tau)^{16}Z^{0}{}_{0}(\tau)^{\ast 4}- Z^{0}{}_{1}(\tau)^{16}Z^{0}{}_{1}(\tau)^{\ast 4} \nonumber \\
@@ -527,7 +531,7 @@ Via the twist construction introduced in section 8.5, other heterotic string the
 			\;&\xrightarrow{\tau\to\tau+1}\;(-A^{0}_{1})-(-A^{0}_{0})-A^{1}_{0}-A^{1}_{1}=A^{0}_{0}-A^{0}_{1}-A^{1}_{0}-A^{1}_{1}\:,\\
 			\;&\xrightarrow{\tau\to-1/\tau}\;A^{0}_{0}-A^{1}_{0}-A^{0}_{1}-A^{1}_{1}=A^{0}_{0}-A^{0}_{1}-A^{1}_{0}-A^{1}_{1}\:.
 		\end{align*}
-		So the diagonal combination is invariant without any cancellation between left and right. That is the general property of left-right symmetric boundary conditions. Conversely, the relative minus sign between $A^{0}_{0}$ and $A^{0}_{1}$ is forced by $T$, and the equality of the coefficients of $A^{0}_{1}$ and $A^{1}_{0}$ by $S$.
+		So the diagonal combination is invariant without any cancellation between left and right. That is the general property of left-right symmetric boundary conditions. In the other direction, the relative minus sign between $A^{0}_{0}$ and $A^{0}_{1}$ is forced by $T$, and the equality of the coefficients of $A^{0}_{1}$ and $A^{1}_{0}$ by $S$.
 	\end{remark}
 \end{tcolorbox}
 Corresponding to this modular invariant, for all fermions, $\lambda^{A}$ and $\tilde{\psi}^{\mu}$, all are taken simultaneously to be periodic or antiperiodic for each cycle on the torus. Written in terms of the spectrum, world-sheet fermions are either all R or all NS, and the diagonal projection is
@@ -577,18 +581,18 @@ Now we examine various twists. First, examine the $\mathds{Z}_{2}$ generated by 
 		At (1) $\me^{\pi\mi\tilde{F}}$ is a $\mathds{Z}_{2}$ operator, $(\me^{\pi\mi\tilde{F}})^{2}=1$, and $\me^{\pi\mi F}$, $\me^{\pi\mi\tilde{F}}$ commute because they act on different fields. The group generated by the diagonal element and $\me^{\pi\mi\tilde{F}}$ is the same $\mathds{Z}_{2}\times\mathds{Z}_{2}$ as the one generated by $\me^{\pi\mi F}$ and $\me^{\pi\mi\tilde{F}}$, and the projector onto invariant states depends only on the group.
 	\end{remark}
 \end{tcolorbox}
-This is equivalent to the projection (\ref{11.2.8}) plus (\ref{11.2.10}), which define the supersymmetric $SO(32)$ heterotic string. Furthermore, in the sector added by the spatial twist of $\exp(\pi\mi\tilde{F})$, $\lambda^{A}$ and $\tilde{\psi}^{\mu}$ have opposite periodicity. Therefore, this twisted theory is the $SO(32)$ heterotic string. Twisting with $\exp(\pi\mi\tilde{F})$ has the same effect.
+This is equivalent to the projection (\ref{11.2.8}) plus (\ref{11.2.10}), which define the supersymmetric $SO(32)$ heterotic string. Furthermore, in the sector added by the spatial twist of $\exp(\pi\mi\tilde{F})$, $\lambda^{A}$ and $\tilde{\psi}^{\mu}$ have opposite periodicity. Therefore, this twisted theory is the $SO(32)$ heterotic string. Twisting with $\exp(\pi\mi F)$ has the same effect.
 
 Now examine the diagonal theory twisted by $\exp(\pi\mi F_{1})$, where $\exp(\pi\mi F_{1})$ inverts the signs of the first 16 $\lambda^{A}$ and was used to construct the $E_{8}\times E_{8}$ heterotic string. The corresponding theory is not supersymmetric—just as in equation (\ref{11.2.8}), a theory will be supersymmetric if and only if the projection includes $\exp(\pi\mi \tilde{F})$. It has gauge group $E_{8}\times SO(16)$ and has a tachyon in $(\mathbf{1},\mathbf{16})$ (see the box below). Twisting once more with $\exp(\pi\mi\tilde{F})$ will yield the supersymmetric $E_{8}\times E_{8}$ heterotic string.
 \begin{tcolorbox}[breakable]
-	\begin{proof}
+	\begin{remark}
 		Label the sectors by the boundary conditions of $(\tilde{\psi}^{\mu};\lambda^{1,\dots,16};\lambda^{17,\dots,32})$. The diagonal theory has $(\text{NS};\text{NS};\text{NS})$ and $(\text{R};\text{R};\text{R})$. The spatial twist by $\exp(\pi\mi F_{1})$ flips the periodicity of the first group, adding $(\text{NS};\text{R};\text{NS})$ and $(\text{R};\text{NS};\text{R})$. The projection is onto states invariant under both generators. Write $F=F_{1}+F_{1}'$:
 		\begin{equation*}
 			\exp(\pi\mi F_{1})=1\:,\qquad \exp[\pi\mi(F+\tilde{F})]=1\quad\Longleftrightarrow\quad \exp[\pi\mi(F_{1}'+\tilde{F})]=1\:.
 		\end{equation*}
 		Use the zero-point energies of the box after (\ref{11.2.14}), the rule that $\exp(\pi\mi\tilde{F})=-1$ on the right NS ground state and $\exp(\pi\mi F_{1})=\exp(\pi\mi F_{1}')=+1$ on the left NS ground state, and that each $\lambda_{-1/2}$ flips the corresponding sign.
 
-		\textbf{Gauge bosons} are $(\text{left }L_{0}=0)\otimes\tilde{\psi}^{\mu}_{-1/2}\lvert0\rangle$, and the right factor has $\exp(\pi\mi\tilde{F})=+1$. Hence they need $\exp(\pi\mi F_{1})=\exp(\pi\mi F_{1}')=+1$ on the left.
+		\textbf{Gauge bosons} are $(\text{left }L_{0}=0)\otimes\tilde{\psi}^{\mu}_{-1/2}\lvert0\rangle$, and the right factor has $\exp(\pi\mi\tilde{F})=+1$. So they need $\exp(\pi\mi F_{1})=\exp(\pi\mi F_{1}')=+1$ on the left.
 		\begin{align*}
 			(\text{NS};\text{NS};\text{NS}),\ L_{0}=-1+N:&\quad \lambda^{a}_{-1/2}\lambda^{b}_{-1/2}\ (a,b\leq16)\ \checkmark,\quad
 			\lambda^{a'}_{-1/2}\lambda^{b'}_{-1/2}\ (a',b'\geq17)\ \checkmark,\\
@@ -607,14 +611,14 @@ Now examine the diagonal theory twisted by $\exp(\pi\mi F_{1})$, where $\exp(\pi
 			\lambda^{a'}_{-1/2}\lvert0\rangle\ (a'\geq17)&:\quad \exp(\pi\mi F_{1})=+1,\ \exp(\pi\mi F_{1}')=-1\ \checkmark\:.
 		\end{align*}
 		The surviving tachyon is the vector of the second $SO(16)$ and a singlet of $E_{8}$, i.e.\ it lies in $(\mathbf{1},\mathbf{16})$. It has $m^{2}=-2/\alpha'$.
-	\end{proof}
+	\end{remark}
 \end{tcolorbox}
 
-This step can be continued by dividing $\lambda^{A}$ into groups of 8, 4, 2, and 1 each. Write the $SO(32)$ index $A$ in binary, $A=1+d_{1}d_{2}d_{3}d_{4}d_{5}$, where each digit $d_{i}$ is 0 or 1. For $i=1,\ldots,5$, define the operator $\exp(\pi\mi F_{i})$ such that it anticommutes with those $\lambda_{A}$ for which $d_{i}=0$ and commutes with those $\lambda_{A}$ for which $d_{i}=1$. Clearly, there are five possible twist groups, with 2, 4, 8, 16, and 32 elements respectively, generated by choosing 1, 2, 3, 4, or 5 elements from $\exp(\pi\mi F_{i})$ and constructing various products. The first gives the $E_{8}\times SO(16)$ theory described earlier; further twisting produces gauge groups $SO(24)\times SO(8)$, $E_{7}\times E_{7}\times SO(4)$, $SU(16)\times SO(2)$, and $E_{8}$. None of these theories are supersymmetric, and all have tachyons. Further twisting with $\exp(\pi\mi\tilde{F})$ gives supersymmetric theories, which are either $SO(32)$ or $E_{8}\times E_{8}$ theories. In this construction, the gauge group is non-trivial, with more currents coming from the R sector.
+This step can be continued by dividing $\lambda^{A}$ into groups of 8, 4, 2, and 1 each. Write the $SO(32)$ index $A$ in binary, $A=1+d_{1}d_{2}d_{3}d_{4}d_{5}$, where each digit $d_{i}$ is 0 or 1. For $i=1,\ldots,5$, define the operator $\exp(\pi\mi F_{i})$ such that it anticommutes with those $\lambda_{A}$ for which $d_{i}=0$ and commutes with those $\lambda_{A}$ for which $d_{i}=1$. There are essentially five possible twist groups, with 2, 4, 8, 16, and 32 elements respectively, generated by choosing 1, 2, 3, 4, or 5 elements from $\exp(\pi\mi F_{i})$ and constructing various products. The first gives the $E_{8}\times SO(16)$ theory described earlier; further twisting produces gauge groups $SO(24)\times SO(8)$, $E_{7}\times E_{7}\times SO(4)$, $SU(16)\times SO(2)$, and $E_{8}$. None of these theories are supersymmetric, and all have tachyons. Further twisting with $\exp(\pi\mi\tilde{F})$ gives supersymmetric theories, which are either $SO(32)$ or $E_{8}\times E_{8}$ theories. In this construction the gauge symmetries are less manifest, because more of the currents come from R sectors.
 
-Let's review the logic of the twist construction. For a sector twisted by group element $h$, the corresponding vertex operator will produce a branch cut in the fields, but the projection onto $h$-invariant states means these branch cuts will not appear in the products of the vertex operators. Since $h$ is a symmetry, the projection is protected by interaction. On the torus, the sum of timelike and spacelike twists is modularly invariant, and this can be generalized to any genus. However, we learned in section 10.7 that due to the anomalous phase in modular transformation, this assumed modular invariance of summing over path integral boundaries is not enough. Only for right-left symmetric path integrals will the phase automatically cancel.
+Let's review the logic of the twist construction. For a sector twisted by group element $h$, the corresponding vertex operator will produce a branch cut in the fields, but the projection onto $h$-invariant states means these branch cuts will not appear in the products of the vertex operators. Since $h$ is a symmetry, the projection is preserved by interactions. On the torus, the sum of timelike and spacelike twists is modularly invariant, and this can be generalized to any genus. However, we learned in section~\hyperref[sec:10.7]{10.7} that the naive modular invariance of the sum over path integral boundary conditions is not enough, because the modular transformations in general have anomalous phases. Only for right-left symmetric path integrals will the phase automatically cancel.
 
-At one loop, anomalous phases only appear in the transformation $\tau\to\tau+1$, and they are interpreted as the level matching condition $L_{0}-\tilde{L}_{0}\in\mathds{Z}$ not being satisfied. There is further a theorem that for an Abelian twist group (like the product of $\mathds{Z}_{2}$ examined here), if each twisted sector has infinitely many level-matched states before attaching the projection, then the one-loop amplitude, and indeed all amplitudes, are precisely modularly invariant. In a heterotic string, take such a sector: $k$ $\lambda^{A}$ satisfy R boundary conditions, and $32-k$ $\lambda^{A}$ satisfy NS boundary conditions; the zero-point energy (note: the right-moving part is zero; only left-moving is considered here) is
+At one loop, anomalous phases only appear in the transformation $\tau\to\tau+1$, and they are interpreted as the level matching condition $L_{0}-\tilde{L}_{0}\in\mathds{Z}$ not being satisfied. There is further a theorem that for an Abelian twist group (like the product of $\mathds{Z}_{2}$ examined here), the one-loop amplitude, and in fact every amplitude, is modular invariant exactly when each twisted sector has infinitely many level-matched states before the projection. The projection can then be defined to satisfy level matching. In a heterotic string, take such a sector: $k$ $\lambda^{A}$ satisfy R boundary conditions, and $32-k$ $\lambda^{A}$ satisfy NS boundary conditions; the zero-point energy on the left-moving side is
 \begin{equation}
 	{-}\frac{8}{24}+\frac{k}{24}-\frac{(32-k)}{48}=-1+\frac{k}{16} \:. \label{11.3.6}
 \end{equation}
@@ -624,19 +628,19 @@ At one loop, anomalous phases only appear in the transformation $\tau\to\tau+1$,
 		\begin{equation*}
 			-\frac{8}{24}+\frac{k}{24}-\frac{32-k}{48}\eqs{1}-\frac{16}{48}-\frac{32}{48}+\frac{2k+k}{48}=-1+\frac{k}{16}\:.
 		\end{equation*}
-		At (1) everything was put over $48$. Each unit of R-sector fermion changes the vacuum energy by $\frac{1}{24}+\frac{1}{48}=\frac{1}{16}$, which is the familiar $\frac{1}{16}$ weight of a single-fermion twist field. NS oscillators raise $L_{0}$ in steps of $\frac{1}{2}$ and R oscillators in integer steps, so $L_{0}\in\frac{k}{16}+\frac{1}{2}\mathds{Z}$. With $\tilde{L}_{0}\in\frac{1}{2}\mathds{Z}$ on the right, level matching $L_{0}-\tilde{L}_{0}\in\mathds{Z}$ can be satisfied by infinitely many states (before projection) iff $\frac{k}{16}\in\frac{1}{2}\mathds{Z}$, i.e.\ $k\in8\mathds{Z}$.
+		At (1) everything was put over $48$. Each unit of R-sector fermion changes the vacuum energy by $\frac{1}{24}+\frac{1}{48}=\frac{1}{16}$, which is the familiar $\frac{1}{16}$ weight of a single-fermion twist field. NS oscillators raise $L_{0}$ in steps of $\frac{1}{2}$ and R oscillators in integer steps, so $L_{0}\in\frac{k}{16}+\frac{1}{2}\mathds{Z}$. With $\tilde{L}_{0}\in\frac{1}{2}\mathds{Z}$ on the right, level matching $L_{0}-\tilde{L}_{0}\in\mathds{Z}$ can be satisfied by infinitely many states (before projection) exactly when $\frac{k}{16}\in\frac{1}{2}\mathds{Z}$, i.e.\ $k\in8\mathds{Z}$.
 	\end{remark}
 \end{tcolorbox}
-The oscillator will raise the energy by an integer multiple of $\frac{1}{2}$, so the energy of the left-moving part is $\frac{1}{16}k\operatorname{mod}\frac{1}{2}$. On the right-moving side, for Lorentz invariance, we still take common boundary conditions for all fermions, so the energy is an integer multiple of $\frac{1}{2}$. Therefore, if $k$ is an integer multiple of 8, the level matching condition is precisely satisfied. And as we have seen, OPE closure and spacetime spin-statistics actually require $k$ to be an integer multiple of 16. Defining twists $\exp(\pi\mi F_{i})$ such that any product of them happens to anticommute with 16 $\lambda^{A}$ satisfies this condition.
+The oscillator will raise the energy by an integer multiple of $\frac{1}{2}$, so the energy of the left-moving part is $\frac{1}{16}k\operatorname{mod}\frac{1}{2}$. On the right-moving side, for Lorentz invariance, we still take common boundary conditions for all fermions, so the energy is an integer multiple of $\frac{1}{2}$. Therefore, if $k$ is an integer multiple of 8, the level matching condition is precisely satisfied. And as we have seen, OPE closure and spacetime spin-statistics actually require $k$ to be an integer multiple of 16. Defining twists $\exp(\pi\mi F_{i})$ such that any product of them anticommutes with exactly 16 $\lambda^{A}$ satisfies this condition.
 
 
 When the level matching condition is satisfied, multiple modularly invariant and compatible theories can actually exist. Consider a twisted theory with a partition function
 \begin{equation}
-	Z=\frac{1}{\operatorname{order}(H)}\sum_{h_{1},h_{2}\in H}Z_{h_{1},h_{2}} \:, \label{11.3.7}
+	Z=\frac{1}{\operatorname{order}(H)}\sum_{\substack{h_{1},h_{2}\in H\\ [h_{1},h_{2}]=0}}Z_{h_{1},h_{2}} \:, \label{11.3.7}
 \end{equation}
-where $h_{1}$ and $h_{2}$ are the timelike and spacelike periods on the torus. Then, the partition function
+where $h_{1}$ and $h_{2}$ are the spatial and timelike periodicities on the torus, respectively. Then, the partition function
 \begin{equation}
-	Z=\frac{1}{\operatorname{order}(H)}\sum_{h_{1},h_{2}\in H}\epsilon(h_{1},h_{2}) Z_{h_{1},h_{2}} \label{11.3.8}
+	Z=\frac{1}{\operatorname{order}(H)}\sum_{\substack{h_{1},h_{2}\in H\\ [h_{1},h_{2}]=0}}\epsilon(h_{1},h_{2}) Z_{h_{1},h_{2}} \label{11.3.8}
 \end{equation}
 is also compatible (modularly invariant with closed and local OPE), where the phase $\epsilon(h_{1},h_{2})$ satisfies
 \begin{subequations}
@@ -646,17 +650,17 @@ is also compatible (modularly invariant with closed and local OPE), where the ph
 		\epsilon(h,h) &= 1 \:. \label{11.3.9c}
 	\end{align} \label{11.3.9}
 \end{subequations}
-Written as $\hat{h}_{2}$ in the original twisted theory, the new theory no longer projects onto $H$-invariant states, but rather onto states satisfying
+In terms of the operator $\hat{h}_{2}$ of the original twisted theory, the new theory no longer projects onto $H$-invariant states, but rather onto states satisfying
 \begin{equation}
 	\hat{h}_{2}\lvert\psi\rangle_{h_{1}} = \epsilon(h_{1},h_{2})^{-1}\lvert \psi\rangle_{h_{1}} \label{11.3.10}    
 \end{equation}
-In other words, the state is now an eigenvector of $\hat{h}$, and the phase is sector-related; equivalently, we have a sector-related redefinition
+in the sector twisted by $h_{1}$. In other words, the states are now eigenvectors of $\hat{h}$ with a phase that depends on the sector; equivalently, we have made a sector-dependent redefinition
 \begin{equation}
 	\hat{h}\to \epsilon(h_{1},h)\hat{h} \:. \label{11.3.11}
 \end{equation}
 The phase factor $\epsilon(h_{1},h_{2})$ is called \emph{discrete torsion}.
 
-In the previous theory, namely the group generated by $\exp(\pi\mi F_{1})$ and $\exp{\pi\mi \tilde{F}}$, which generated the $E_{8}\times E_{8}$ string from the diagonal theory, there is an interesting possibility for discrete torsion. For
+In the previous theory, namely the group generated by $\exp(\pi\mi F_{1})$ and $\exp(\pi\mi\tilde{F})$, which generated the $E_{8}\times E_{8}$ string from the diagonal theory, there is an interesting possibility for discrete torsion. For
 \begin{equation}
 	(h_{1},h_{2})= \Bigl(\exp[\pi\mi(k_{1}F_{1}+l_{1}\tilde{F})],
 	\exp[\pi\mi(k_{2}F_{1}+l_{2}\tilde{F})]\Bigr) \label{11.3.12} 
@@ -675,7 +679,7 @@ to
 	=\exp[\pi\mi(F_{1}^{\prime}+\alpha_{1}+\tilde{\alpha})] 
 	= \exp[\pi\mi(\tilde{F}+\alpha_{1}+\alpha_{1}^{\prime})]=1\:, \label{11.3.15}
 \end{equation}
-the sign conventions here being similar to those in equation (\ref{10.7.11}): under the transformation $w\to w+2\pi$, $\tilde{\psi}^{\mu}$, the first 16 $\lambda^{A}$, and the second 16 $\lambda^{A}$ pick up phases $-\exp(-\pi\mi\tilde{\alpha})$, $-\exp(-\pi\mi\alpha_{1})$, and $-\exp(-\pi\mi\alpha_{1}^{\prime})$, respectively. These $\alpha$ are conserved under OPE, so this projection is self-consistent. In other words, the spectrum is composed of the following sectors:
+the sign conventions here being similar to those in equation (\ref{10.7.11}): under the transformation $w\to w+2\pi$, $\tilde{\psi}^{\mu}$, the first 16 $\lambda^{A}$, and the second 16 $\lambda^{A}$ pick up phases $-\exp(-\pi\mi\tilde{\alpha})$, $-\exp(\pi\mi\alpha_{1})$, and $-\exp(\pi\mi\alpha_{1}^{\prime})$, respectively. These $\alpha$ are conserved under OPE, so this projection is self-consistent. In other words, the spectrum is composed of the following sectors:
 \begin{align*}
 	&(\mathrm{NS}+,\mathrm{NS}+,\mathrm{NS}+) \:, \\
 	&(\mathrm{NS}-,\mathrm{NS}-,\mathrm{R}+)\:,\quad (\mathrm{NS}-,\mathrm{R}+,\mathrm{NS}-)\:,\quad
@@ -736,9 +740,11 @@ This shows that theories without supersymmetry can possibly contain no tachyons.
 
 \section{A Little Lie Algebra} \label{sec:11.4}
 
+In the open string, the gauge charges are carried by the Chan-Paton degrees of freedom at the endpoints. In the closed string they are carried by fields that propagate along the string. We met this earlier in the Kaluza-Klein gauge symmetry and the enhanced gauge symmetries of the compactified bosonic string, and the heterotic string is a new example. The following sections treat these closed string gauge symmetries more systematically. For this we first need some facts about Lie algebras, and we restrict ourselves to the basic ideas and the results used later.
+
 \subsection*{Basic definitions}
 
-A Lie algebra is a vector space equipped with an anticommuting product $[T,T^{\prime}]$. In the form of basis $T^{a}$, this product is
+A Lie algebra is a vector space equipped with an antisymmetric product $[T,T^{\prime}]$. In the form of basis $T^{a}$, this product is
 \begin{equation}
 	[T^{a},T^{b}] = \mi f\indices{^a^b_c}T^{c} \:, \label{11.4.1}
 \end{equation}
@@ -760,18 +766,18 @@ which is invariant,
 \end{equation}
 The equivalent statement of invariance is that $f^{abc}$ is fully antisymmetric, and indices are raised or lowered with $d^{ab}$.
 \begin{tcolorbox}[breakable]
-	\begin{proof}
+	\begin{remark}
 		Take $T=T^{b}$, $T'=T^{a}$, $T''=T^{c}$ in (\ref{11.4.5}) and define $f^{abc}=f\indices{^a^b_d}d^{dc}$. Then
 		\begin{align*}
 			0=([T^{b},T^{a}],T^{c})+(T^{a},[T^{b},T^{c}])
 			\eqs{1}\mi f\indices{^b^a_d}d^{dc}+\mi f\indices{^b^c_d}d^{ad}
 			\eqs{2}\mi\bigl(f^{bac}+f^{bca}\bigr)\:.
 		\end{align*}
-		At (1) (\ref{11.4.1}) and (\ref{11.4.4}) were used. At (2) $d^{ad}=d^{da}$. So $f^{abc}$ is antisymmetric in its last two indices. It is antisymmetric in the first two by (\ref{11.4.1}), and the two transpositions generate all permutations, so it is totally antisymmetric. Reading the steps backwards, total antisymmetry implies (\ref{11.4.5}) for basis elements, and by linearity for all elements.
-	\end{proof}
+		At (1) (\ref{11.4.1}) and (\ref{11.4.4}) were used. At (2) $d^{ad}=d^{da}$. So $f^{abc}$ is antisymmetric in its last two indices. It is antisymmetric in the first two by (\ref{11.4.1}), and the two transpositions generate all permutations, so it is totally antisymmetric. Reading the steps backwards, total antisymmetry implies (\ref{11.4.5}) for basis elements. Since (\ref{11.4.5}) is linear in each element, it then holds for any elements.
+	\end{remark}
 \end{tcolorbox}
 
-We are interested in simple Lie algebras, which have no non-trivial invariant subalgebras (ideals). General compact algebras are the direct sum of simple algebras and $U(1)$. For a simple algebra, the inner product is unique up to a normalization, and there exists a set of bases for the generators such that it is $\delta^{ab}$. For any representation $r$ of a Lie algebra (any set of matrices $t^{a}_{r,ij}$ satisfying (\ref{11.4.1}) as given by $f\indices{^a^b_c}$), its basis is invariant, so for a simple Lie algebra, it is proportional to $d^{ab}$,
+We are interested in simple Lie algebras, which have no non-trivial invariant subalgebras (ideals). General compact algebras are the direct sum of simple algebras and $U(1)$. For a simple algebra, the inner product is unique up to a normalization, and there exists a set of bases for the generators such that it is $\delta^{ab}$. For any representation $r$ of a Lie algebra (any set of matrices $t^{a}_{r,ij}$ satisfying (\ref{11.4.1}) as given by $f\indices{^a^b_c}$), the trace is invariant, so for a simple Lie algebra it is proportional to $d^{ab}$,
 \begin{equation}
 	\operatorname{Tr}(t_{r}^{a}t_{r}^{b}) = T_{r}d^{ab} \label{11.4.6}
 \end{equation}
@@ -781,7 +787,7 @@ where $T_{r}$ is some constant. Additionally, $t_{r}^{a}t_{r}^{b}d_{ab}$ commute
 \end{equation}
 $Q_{r}$ is the \emph{Casimir invariant} of representation $r$.
 \begin{tcolorbox}[breakable]
-	First prove that $t_{r}^{a}t_{r}^{b}d_{ab}$ commutes with all $t_{r}^{c}$:
+	First we show that $t_{r}^{a}t_{r}^{b}d_{ab}$ commutes with all $t_{r}^{c}$:
 	\begin{align*}
 		[d_{ab}t_{r}^{a}t_{r}^{b},t_{r}^{c}] &= d_{ab}[t_{r}^{a},t_{r}^{c}]t_{r}^{b} 
 		+ d_{ab}t_{r}^{a}[t_{r}^{b},t_{r}^{c}] 
@@ -795,7 +801,7 @@ $Q_{r}$ is the \emph{Casimir invariant} of representation $r$.
 
 Typical Lie algebras include:
 \begin{itemize}
-	\item $SU(n)$: Generators are traceless Hermitian $n\times n$ matrices. The corresponding group consists of unitary matrices with determinant 1. This algebra is also denoted as $A_{n-1}$.
+	\item $SU(n)$: Generators are traceless Hermitian $n\times n$ matrices. The corresponding group consists of unitary matrices with determinant 1.\footnote{The Lie algebra fixes only the local structure of the group. Groups that differ by discrete identifications can have the same Lie algebra.} This algebra is also denoted as $A_{n-1}$.
 	\item $SO(n)$: Generators are antisymmetric Hermitian $n\times n$ matrices. The corresponding group $SO(n,\mathds{R})$ consists of real orthogonal matrices with determinant 1. When $n=2k$, this algebra is also denoted as $D_{k}$. When $n=2k+1$, it is denoted as $B_{k}$.
 	\item $Sp(k)$: Generators are $2k\times 2k$ Hermitian matrices, but possess extra structure
 	\begin{equation}
@@ -831,7 +837,7 @@ Typical Lie algebras include:
 
 For each compact group, by multiplying some of its generators by $\mi$, we can obtain various non-compact groups. For example, traceless \emph{imaginary} matrices generate the $SL(n,\mathds{R})$ group, which is the group of real matrices with determinant 1. The group $SO(m,n,\mathds{R})$ that preserves Lorentz-type inner products can be similarly obtained from $SO(m+n)$. Generators of another non-compact group also satisfy the symplectic condition (\ref{11.4.8}), but the generators are imaginary matrices rather than Hermitian matrices; this group consists of real matrices satisfying (\ref{11.4.10}). This non-compact group is also denoted as $Sp(k)$ or $Sp(2k)$; sometimes $USp(2k)$ is used to distinguish the compact unitary case.
 
-These non-compact groups do not appear in Yang-Mills theories (the corresponding results would not be unitary), but they have other applications. In compactified string theories, some $SL(n,\mathds{R})$ and $SO(m,n,\mathds{R})$ appear as low-energy symmetries. And in classical mechanics, the real form of $Sp(k)$ appears as an invariant of the Poisson bracket.
+These non-compact groups do not appear in Yang-Mills theories (the corresponding results would not be unitary), but they have other applications. In compactified string theories, some $SL(n,\mathds{R})$ and $SO(m,n,\mathds{R})$ appear as low-energy symmetries (section B.5 and chapter 14 of Polchinski's book). And in classical mechanics, the real form of $Sp(k)$ appears as an invariant of the Poisson bracket.
 
 \subsection*{Roots and weights}
 
@@ -848,27 +854,27 @@ The $\operatorname{rank}(g)$-dimensional vector $\alpha^{i}$ is called a \emph{r
 		0 &\qquad \text{otherwise} \:.
 	\end{cases} \label{11.4.12}
 \end{equation}
-The products $\alpha\cdot H$ and $\alpha^{2}$ are defined using contraction with $d_{ij}$, which is the inverse of the inner product (\ref{11.4.4}) restricted to the commutator algebra. Taking the trace with $H^{i}$, the second equation determines the normalization $(E^{\alpha},E^{-\alpha})=2/\alpha^{2}$. The constant $\epsilon(\alpha,\beta)$ can only take the value $\pm1$.
+The products $\alpha\cdot H$ and $\alpha^{2}$ are defined using contraction with $d_{ij}$, which is the inverse of the inner product (\ref{11.4.4}) restricted to the commuting subalgebra. Taking the trace with $H^{i}$, the second equation determines the normalization $(E^{\alpha},E^{-\alpha})=2/\alpha^{2}$. The constant $\epsilon(\alpha,\beta)$ can only take the value $\pm1$.
 \begin{tcolorbox}[breakable]
-	Now prove (\ref{11.4.12}) using the Jacobi identity:
+	Now we derive (\ref{11.4.12}) using the Jacobi identity:
 	\begin{align*}
 		[H^{i},[E^{\alpha},E^{\beta}]] &= [E^{\alpha},[H^{i},E^{\beta}]] + [E^{\beta},[E^{\alpha},H^{i}]]
 		= \beta^{i}[E^{\alpha},E^{\beta}] - \alpha^{i} [E^{\beta},E^{\alpha}] \\
 		&= (\alpha^{i}+\beta^{i})[E^{\alpha},E^{\beta}] \:,
 	\end{align*}
-	This shows that $[E^{\alpha},E^{\beta}]$ is either an eigenvector of $H^{i}$ or zero, which is case 3. If $\alpha+\beta$ is not zero, then it is a root, and $[E^{\alpha},E^{\beta}]$ is the corresponding $E^{\alpha+\beta}$, where a normalization coefficient remains to be determined. If $\alpha+\beta$ is zero, it indicates that $[E^{\alpha},E^{\beta}]$ commutes with $H^{i}$, then $[E^{\alpha},E^{\beta}]$ can only be a linear combination of $H^{i}$. Thus, let $[E^{\alpha},E^{-\alpha}]= a_{j}H^{j}$; then according to (\ref{11.4.5}),
+	This shows that $[E^{\alpha},E^{\beta}]$ is either zero, which is case 3, or an eigenvector of $H^{i}$ with eigenvalue $\alpha^{i}+\beta^{i}$. If neither the commutator nor $\alpha+\beta$ is zero, then $\alpha+\beta$ is a root, and $[E^{\alpha},E^{\beta}]$ is the corresponding $E^{\alpha+\beta}$, where a normalization coefficient remains to be determined. If $\alpha+\beta$ is zero, it indicates that $[E^{\alpha},E^{\beta}]$ commutes with $H^{i}$, then $[E^{\alpha},E^{\beta}]$ can only be a linear combination of $H^{i}$. So write $[E^{\alpha},E^{-\alpha}]= a_{j}H^{j}$; then according to (\ref{11.4.5}),
 	\begin{align*}
 		(H^{i},[E^{\alpha},E^{-\alpha}])&= -([E^{\alpha},H^{i}],E^{-\alpha}) \\
 		a^{i} & = \alpha^{i}(E^{\alpha},E^{-\alpha}) 
 	\end{align*}
-	Normalizing $(E^{\alpha},E^{-\alpha})$ to $2/\alpha^{2}$ yields the desired result. The result of the first term is arbitrary; here the coefficient is taken as $\pm1$.
+	With the normalization $(E^{\alpha},E^{-\alpha})=2/\alpha^{2}$ this is the second case. In the first case the generators can be chosen so that $\epsilon(\alpha,\beta)=\pm1$ if all roots have the same length. With roots of two lengths other values occur too: in $SO(5)$ the short roots $\alpha=(1,0)$ and $\beta=(0,1)$ have $\epsilon(\alpha,\beta)=\pm2$, because $\alpha-\beta$ is also a root.
 \end{tcolorbox}
 
 The matrices $t_{r}^{i}$ representing $H^{i}$ can be taken to be diagonal. Their common eigenvalues $w^{i}$ combine into a vector
 \begin{equation}
-	(w^{1},\cdots, w^{rank(g)}) \:, \label{11.4.13}
+	(w^{1},\cdots, w^{\operatorname{rank}(g)}) \:, \label{11.4.13}
 \end{equation}
-This vector is called a weight, and its number is equal to the dimension of the representation. In the adjoint representation, roots and weights are the same.
+and these vectors are the weights. Their number equals the dimension of the representation. In the adjoint representation, roots and weights are the same.
 \begin{tcolorbox}[breakable]
 	Since $H^{i}$ mutually commute, they can be simultaneously diagonalized, possessing a common eigenvector $\lvert\lambda\rangle$; $\lvert\lambda\rangle$ spans the representation space, and the number of eigenvectors is the dimension of the representation. For the adjoint representation, $\lvert\lambda\rangle$ is $E^{\alpha}$.
 \end{tcolorbox}
@@ -881,7 +887,7 @@ This vector is called a weight, and its number is equal to the dimension of the 
 			0 & \mi \\ -\mi & 0
 		\end{bmatrix}  \label{11.4.14}
 	\end{equation}
-	with zeros elsewhere. This is the maximal mutually commuting set. Under these $k$ $H^{i}$, the $2k$-vector $(1,\pm\mi,0,\cdots,0)$ possesses eigenvalues
+	with zeros elsewhere. This is the maximal mutually commuting set. Under these $k$ $H^{i}$, the $2k$-vectors $(1,\mp\mi,0,\cdots,0)$ possess eigenvalues
 	\begin{equation}
 		(\pm 1, 0^{k-1}) \:; \label{11.4.15}
 	\end{equation}
@@ -893,14 +899,14 @@ This vector is called a weight, and its number is equal to the dimension of the 
 	\end{equation}
 	and all their permutations. By adding any weight and its opposite weight together, we obtain $k$ zero roots, which are $H^{i}$.
 	\begin{tcolorbox}[breakable]
-		Examine the antisymmetric product $\lvert\lambda_{1}\rangle\wedge \lvert\lambda_{2}\rangle$ of 2 $2k$-vectors $\lvert \lambda_{1,2}\rangle$, and assume $\lvert\lambda_{1,2}\rangle$ only have eigenvalues $+1$ under $H^{1,2}$ respectively, then
+		Examine the antisymmetric product $\lvert\lambda_{1}\rangle\wedge \lvert\lambda_{2}\rangle$ of 2 $2k$-vectors $\lvert \lambda_{1,2}\rangle$, and take $\lvert\lambda_{1,2}\rangle$ to have only eigenvalues $+1$ under $H^{1,2}$ respectively, then
 		\begin{align*}
-			&H^{1}\lvert \lambda_{1} \rangle \wedge \lvert \lambda_{2} \rangle = 1\\
-			&H^{2} \lvert \lambda_{1} \rangle \wedge \lvert \lambda_{2} \rangle =1
+			&H^{1}\,(\lvert \lambda_{1} \rangle \wedge \lvert \lambda_{2} \rangle) = \lvert \lambda_{1} \rangle \wedge \lvert \lambda_{2} \rangle\\
+			&H^{2}\,(\lvert \lambda_{1} \rangle \wedge \lvert \lambda_{2} \rangle) = \lvert \lambda_{1} \rangle \wedge \lvert \lambda_{2} \rangle
 		\end{align*}
-		From this, (\ref{11.4.16}) is obtained
+		This gives (\ref{11.4.16})
 	\end{tcolorbox}
-	In the spinor representation, weight $w^{i}$ is given by all $k$-vectors with all components being $\frac{1}{2}$, where $\mathbf{2^{k-1}}$ has an even number of $-\frac{1}{2}$, while $\mathbf{2^{k-1}}^{\prime}$ has an odd number.
+	The diagonal generators (\ref{11.4.14}) are also used to construct the spinor representations (section B.1 of Polchinski's book). In the spinor representation, the weights $w^{i}$ are all $k$-vectors with components $\pm\frac{1}{2}$, where $\mathbf{2^{k-1}}$ has an even number of $-\frac{1}{2}$, while $\mathbf{2^{k-1}}^{\prime}$ has an odd number.
 	\item For $SO(2k+1)=B_{k}$, the same diagonal generators can be taken, only the last column and last row are zero. The weights in the vector representation are basically the same as above, but with one more $(0^{k})$ from the last row. The additional generators have roots
 	\begin{equation}
 		(\pm1,0^{k-1}) \label{11.4.17}
@@ -911,12 +917,12 @@ This vector is called a weight, and its number is equal to the dimension of the 
 		(\pm2,0^{k-1}) \label{11.4.18}
 	\end{equation}
 	along with permutations. Usually this root is normalized so that the length of the longest root is $\sqrt{2}$, so all roots are divided by $2^{1/2}$.
-	\item For $SU(n)=A_{n-1}$, it will be more convenient to discuss $U(n)$ first, although its algebra is not a simple algebra. $n$ mutually commuting generators $H^{i}$ can be taken to be 1 at position $ii$ and zero elsewhere. Then the charged generator with 1 at position $ij$ has an eigenvalue of $+1$ for $H^{i}$ and an eigenvalue of $-1$ for $H^{j}$: the roots are
+	\item For $SU(n)=A_{n-1}$, it will be more convenient to discuss $U(n)$ first, although its algebra is not a simple algebra. $n$ mutually commuting generators $H^{i}$ can be taken to be 1 at position $ii$ and zero elsewhere. Then the charged generator with 1 at position $ij$ has an eigenvalue of $+1$ for $H^{i}$ and an eigenvalue of $-1$ for $H^{j}$: the roots are all permutations of
 	\begin{equation}
 		(+1,-1,0^{n-2})  \label{11.4.19}
 	\end{equation}
-	of all permutations. Note that all roots reside on the hyperplane $\sum_{i} a^{i}=0$; this is because all eigenvalues of the $U(1)$ generator are zero. The roots of $SU(n)$ are those in $U(n)$ considered to reside on this hyperplane.
-	\item We said the $E_{8}$ generator decomposes into the adjoint representation and spinor representation of $SO(16)$. The commuting generators of $SO(16)$ can also be taken as the commuting generators of $E_{8}$, so the roots of $E_{8}$ are the roots of $SO(16)$ plus the roots of the spinor, i.e., all permutations of roots (\ref{11.4.16}) plus
+	Note that all roots reside on the hyperplane $\sum_{i}\alpha^{i}=0$; this is because all eigenvalues of the $U(1)$ generator are zero. The roots of $SU(n)$ are those in $U(n)$ considered to reside on this hyperplane.
+	\item We said the $E_{8}$ generator decomposes into the adjoint representation and spinor representation of $SO(16)$. The commuting generators of $SO(16)$ can also be taken as the commuting generators of $E_{8}$, so the roots of $E_{8}$ are the roots of $SO(16)$ plus the weights of the spinor, i.e., all permutations of roots (\ref{11.4.16}) plus
 	\begin{equation}
 		(+\tfrac{1}{2},+\tfrac{1}{2},+\tfrac{1}{2},+\tfrac{1}{2},+\tfrac{1}{2},
 		+\tfrac{1}{2},+\tfrac{1}{2},+\tfrac{1}{2}) \label{11.4.20}
@@ -924,18 +930,18 @@ This vector is called a weight, and its number is equal to the dimension of the 
 	and roots obtained by doing an even number of sign flips on this root. Equivalently, this set can be described as
 	\begin{subequations}
 		\begin{align}
-			&\text{for all } i,\qquad \alpha^{i}\in \mathds{Z} \text{ or } \alpha^{i}\in\mathds{Z}+\tfrac{1}{2}\:,
+			&\alpha^{i}\in \mathds{Z}\ \text{ for all } i\:,\quad\text{or}\quad \alpha^{i}\in\mathds{Z}+\tfrac{1}{2}\ \text{ for all } i\:,
 			\label{11.4.21a} \\
 			\noalign{\hbox{and}}
 			&\sum_{i=1}^{8}\alpha^{i}\in 2\mathds{Z}\:,\qquad \sum_{i=1}^{8}(\alpha^{i})^{2}=2 \:. \label{11.4.21b}
-		\end{align}
-	\end{subequations} \label{11.4.21}
+		\end{align} \label{11.4.21}
+	\end{subequations}
 	\begin{tcolorbox}[breakable]
 		\begin{remark}
 			The two descriptions agree. The conditions (\ref{11.4.21}) split into two cases.
 			\begin{itemize}
 				\item All $\alpha^{i}\in\mathds{Z}$: $\sum(\alpha^{i})^{2}=2$ forces exactly two entries $\pm1$ and the rest zero. Their sum is $0$ or $\pm2$, always even. These are the $SO(16)$ roots (\ref{11.4.16}), and there are $\binom{8}{2}\cdot2^{2}=112$ of them.
-				\item All $\alpha^{i}\in\mathds{Z}+\frac{1}{2}$: each $(\alpha^{i})^{2}\geq\frac{1}{4}$ and $8\cdot\frac{1}{4}=2$, so every entry is $\pm\frac{1}{2}$. With $n_{-}$ minus signs, $\sum\alpha^{i}=4-n_{-}$, which is even iff $n_{-}$ is even. That leaves $2^{7}=128$ vectors, the weights of one chiral $SO(16)$ spinor, which is (\ref{11.4.20}) with an even number of sign flips.
+				\item All $\alpha^{i}\in\mathds{Z}+\frac{1}{2}$: each $(\alpha^{i})^{2}\geq\frac{1}{4}$ and $8\cdot\frac{1}{4}=2$, so every entry is $\pm\frac{1}{2}$. With $n_{-}$ minus signs, $\sum\alpha^{i}=4-n_{-}$, which is even exactly when $n_{-}$ is even. That leaves $2^{7}=128$ vectors, the weights of one chiral $SO(16)$ spinor, which is (\ref{11.4.20}) with an even number of sign flips.
 			\end{itemize}
 			In total there are $112+128=240$ roots, and with the $8$ Cartan generators $\operatorname{dim}(E_{8})=248$. Every root has $\alpha^{2}=2$, so $E_{8}$ is simply laced.
 		\end{remark}
@@ -969,7 +975,7 @@ where $\psi$ is any long root. As a reference, the corresponding values for all 
 	\begin{remark}
 		\textbf{Dimensions.} Traceless Hermitian $n\times n$ matrices have $n^{2}-1$ real parameters. Antisymmetric imaginary ones have $\frac{1}{2}n(n-1)$. $Sp(k)$ has $2k^{2}+k$ (box after (\ref{11.4.10})).
 
-		\textbf{Dual Coxeter number as a sum over roots.} In the adjoint representation $(t^{a})_{cb}=\mi f\indices{^a^b_c}$, since $[T^{a},T^{b}]=\mi f\indices{^a^b_c}T^{c}$. Hence
+		\textbf{Dual Coxeter number as a sum over roots.} In the adjoint representation $(t^{a})_{cb}=\mi f\indices{^a^b_c}$, since $[T^{a},T^{b}]=\mi f\indices{^a^b_c}T^{c}$. So
 		\begin{equation*}
 			\operatorname{Tr}_{\text{adj}}(t^{a}t^{b})=\sum_{c,d}\mi f\indices{^a^d_c}\;\mi f\indices{^b^c_d}=-\sum_{c,d}f\indices{^a^c_d}f\indices{^b^d_c}=h(g)\psi^{2}d^{ab}\:,
 		\end{equation*}
@@ -1039,7 +1045,7 @@ That is, the adjoint representation of $E_{8}$ contains the adjoint representati
 	\end{tabular}
 \end{table}
 
-In grand unification, exactly one $SU(3)\times SU(2)\times U(1)$ with quarks and leptons falls into $\mathbf{10}$ plus $\bar{\mathbf{5}}$ of $SU(5)$. Successively tracing back, we see that this generation falls into the representation $\mathbf{16}$ of $SO(10)$, leaving one extra state $\mathbf{1}_{-5}$. This extra state is neutral under $SU(5)$, so it is also neutral under $SU(3)\times SU(2)\times U(1)$, and it can be recognized as a right-handed neutrino. Backtracking to $E_{6}$, $\mathbf{27}$ contains the 15 states of a single generation, besides which there are 12 more states. Compared to $SU(5)$ grand unification, $SO(10)$ and $E_{6}$ are somewhat more unified, meaning that this generation is contained in a single representation, but uneconomically, this representation also contains other unseen states. In fact, the latter might not be that difficult. To see why, examine the decomposition of $\mathbf{27}$ of $E_{6}$ under $SU(3)\times SU(2)\times U(1)\subset SU(5)\subset SO(10)\subset E_{6}$:
+In grand unification, exactly one $SU(3)\times SU(2)\times U(1)$ generation of quarks and leptons falls into $\mathbf{10}$ plus $\bar{\mathbf{5}}$ of $SU(5)$. Successively tracing back, we see that this generation falls into the representation $\mathbf{16}$ of $SO(10)$, leaving one extra state $\mathbf{1}_{-5}$. This extra state is neutral under $SU(5)$, so it is also neutral under $SU(3)\times SU(2)\times U(1)$, and it can be recognized as a right-handed neutrino. Backtracking to $E_{6}$, $\mathbf{27}$ contains the 15 states of a single generation, besides which there are 12 more states. Compared to $SU(5)$ grand unification, $SO(10)$ and $E_{6}$ are somewhat more unified, meaning that this generation is contained in a single representation, but uneconomically, this representation also contains other unseen states. In fact, these extra states need not be a problem. To see why, examine the decomposition of $\mathbf{27}$ of $E_{6}$ under $SU(3)\times SU(2)\times U(1)\subset SU(5)\subset SO(10)\subset E_{6}$:
 \begin{align}
 	\mathbf{27} &\to (\mathbf{3},\mathbf{2})_{1} + (\bar{\mathbf{3}},\mathbf{1})_{-4}
 	+(\mathbf{1},\mathbf{1})_{6} + (\bar{\mathbf{3}},\mathbf{1})_{2}+(\mathbf{1},\mathbf{2})_{-3} \nonumber \\
@@ -1047,7 +1053,7 @@ In grand unification, exactly one $SU(3)\times SU(2)\times U(1)$ with quarks and
 	&\quad +[(\bar{\mathbf{3}},\mathbf{1})_{2}+(\mathbf{3},\mathbf{1})_{-2}]
 	+[(\mathbf{1},\mathbf{2})_{-3}+(\mathbf{1},\mathbf{2})_{3}] + [\mathbf{1}_{0}] \:. \label{11.4.25}
 \end{align}
-The first line lists one generation, the second line is the extra state appearing in $\mathbf{16}$ of $SO(10)$, and the third line is the extra states in $\mathbf{27}$ of $E_{6}$. Each subset in square brackets $[\:]$ is a real representation of $SU(3)\times SU(2)\times U(1)$. The point is that for a real representation $r$, the \textsf{CPT} conjugate is also in representation $r$, so for particles and their antiparticles, this combined gauge plus $SO(2)$ helicity representation is $(r,+\frac{1}{2})+(r,-\frac{1}{2})$. This is the same as the \emph{massive} spin-$\frac{1}{2}$ particle in representation $r$, so gauge and spacetime symmetry are self-consistent with these particles having mass. In the most general invariant action, all particles in $[\:]$ brackets will have very large (grand unification scale) masses. Notably, for $\mathbf{10}+\bar{\mathbf{5}}$ of $SU(5)$, $\mathbf{16}$ of $SO(10)$, or $\mathbf{27}$ of $E_{6}$, the natural $SU(3)\times SU(2)\times U(1)$ spectrum in any of these three is standard quarks and lepton generations.
+The first line lists one generation, the second line is the extra state appearing in $\mathbf{16}$ of $SO(10)$, and the third line is the extra states in $\mathbf{27}$ of $E_{6}$. Each subset in square brackets $[\:]$ is a real representation of $SU(3)\times SU(2)\times U(1)$. The point is that for a real representation $r$, the \textsf{CPT} conjugate is also in representation $r$, so for particles and their antiparticles, this combined gauge plus $SO(2)$ helicity representation is $(r,+\frac{1}{2})+(r,-\frac{1}{2})$. This is the same as the \emph{massive} spin-$\frac{1}{2}$ particle in representation $r$, so gauge and spacetime symmetry are self-consistent with these particles having mass. In the most general invariant action, all particles in $[\:]$ brackets will have very large (grand unification scale) masses. Notably, for $\mathbf{10}+\bar{\mathbf{5}}$ of $SU(5)$, $\mathbf{16}$ of $SO(10)$, or $\mathbf{27}$ of $E_{6}$, the natural $SU(3)\times SU(2)\times U(1)$ spectrum in any of these three is exactly one standard generation of quarks and leptons.
 \begin{tcolorbox}[breakable]
 	\begin{remark}
 		\textbf{Deriving (\ref{11.4.24}) and the $E_{6}$ lines of Table \ref{tab:11.4}.} Use the chain $E_{8}\supset SO(16)\supset SO(6)\times SO(10)$ with $SO(6)\cong SU(4)\supset SU(3)\times U(1)$. First,
@@ -1090,7 +1096,7 @@ The first line lists one generation, the second line is the extra state appearin
 
 \section{Current Algebra} \label{sec:11.5}
 
-In heterotic strings, the form of gauge boson vertex operators is $j(z)\tilde{\psi}^{\mu}(\bar{z})\me^{\mi k\cdot X}$, where $j(z)$ is the fermion bilinear form $\lambda^{A}\lambda^{B}$ or the spin field (\ref{11.2.26}). Similarly, for the toroidal compactification of bosonic strings, the form of gauge boson vertex operators is $j(z)\bar{\partial}X^{\mu}(\bar{z})\me^{\mi k\cdot X}$, where $j(z)$ is $\partial X^{m}$ for Kaluza-Klein gauge bosons and the exponential $\exp[\pm 2\mi\alpha^{\prime}X^{m}_{L,R}]$ for expanded gauge symmetries. All these currents are holomorphic $(1,0)$ operators.
+In heterotic strings, the form of gauge boson vertex operators is $j(z)\tilde{\psi}^{\mu}(\bar{z})\me^{\mi k\cdot X}$, where $j(z)$ is the fermion bilinear form $\lambda^{A}\lambda^{B}$ or the spin field (\ref{11.2.26}). Similarly, for the toroidal compactification of bosonic strings, the form of gauge boson vertex operators is $j(z)\bar{\partial}X^{\mu}(\bar{z})\me^{\mi k\cdot X}$, where $j(z)$ is $\partial X^{m}$ for Kaluza-Klein gauge bosons and the exponential $\exp[\pm 2\mi\alpha^{\prime -1/2}X^{m}_{L}]$ of (\ref{8.3.11}) for enhanced gauge symmetries (or the same with left and right exchanged). All these currents are holomorphic $(1,0)$ operators.
 
 We examine the set of $(1,0)$ currents $j^{a}(z)$ in a general CFT. Conformal invariance requires their OPEs to take the following form
 \begin{equation}
@@ -1105,9 +1111,9 @@ thus satisfy a closed algebra
 	[j_{m}^{a},j_{n}^{b}]=mk^{ab}\delta_{m,-n}+\mi c\indices{^a^b_c}j^{c}_{m+n} \:. \label{11.5.3}
 \end{equation}
 \begin{tcolorbox}[breakable]
-	Now prove (\ref{11.5.3}), using
+	Now we derive (\ref{11.5.3}), using
 	\[
-	j_{m}^{a} = \oint_{0}\dif z\: j^{a}(z)z^{m} \:,
+	j_{m}^{a} = \oint_{0}\frac{\dif z}{2\pi\mi}\: j^{a}(z)z^{m} \:,
 	\]
 	The left side of equation (\ref{11.5.3}) can be written as
 	\begin{align*}
@@ -1138,7 +1144,7 @@ We first restrict to the case where $g$ is a simple algebra. The Jacobi identity
 		&=\mi c\indices{^b^c_d}(k^{ad}+\mi c\indices{^a^d_e}j^{e}_{0})+\mi c\indices{^c^a_d}\mi c\indices{^b^d_e}j^{e}_{0}
 		+\mi c\indices{^a^b_d}(-k^{cd}+\mi c\indices{^c^d_e}j^{e}_{0})
 	\end{align*}
-	By definition, $k^{ab}$ is symmetric with respect to $a,b$, and $c\indices{^a^b_c}$ is antisymmetric with respect to $a,b$; using the normal Jacobi identity on the $c\,c$ terms proves (\ref{11.5.6}).
+	From their definition in (\ref{11.5.1}), $k^{ab}$ is symmetric with respect to $a,b$, and $c\indices{^a^b_c}$ is antisymmetric with respect to $a,b$; using the normal Jacobi identity on the $c\,c$ terms gives (\ref{11.5.6}).
 \end{tcolorbox}
 \noindent This relationship is the same as equation (\ref{11.4.5}) defining the inner product $d^{ab}$ of a Lie algebra, and since we assumed $g$ is simple, it must be
 \begin{equation}
@@ -1164,7 +1170,7 @@ Physically speaking, $j_{n}^{a}$ generates position-dependent $g$-transformation
 \begin{equation}
 	\hat{k}d^{aa}= \langle 1\rvert\,[j_{1}^{a},j_{-1}^{a}]\,\lvert 1 \rangle = \lVert\,j_{-1}^{a}\lvert1\rangle\,\rVert^{2}  \label{11.5.9}
 \end{equation}
-(without summation over $a$). For a compact Lie algebra, $d^{aa}$ is positive, so $\hat{k}$ must be non-negative. It is zero if and only if $j_{-1}^{a}\lvert1\rangle=0$, but the vertex operator of $j_{-1}^{a}\lvert1\rangle$ is current $j^{a}$: any matrix element of $j^{a}$ can be obtained by pasting $j_{-1}^{a}$ into the world-sheet. Therefore, $\hat{k}=0$ if and only if the current is identically zero.
+(without summation over $a$). For a compact Lie algebra, $d^{aa}$ is positive, so $\hat{k}$ must be non-negative. It is zero if and only if $j_{-1}^{a}\lvert1\rangle=0$, but the vertex operator of $j_{-1}^{a}\lvert1\rangle$ is current $j^{a}$: any matrix element of $j^{a}$ can be obtained by gluing $j_{-1}^{a}\lvert1\rangle$ into the world-sheet. Therefore, $\hat{k}=0$ if and only if the current is identically zero.
 
 The coefficient $\hat{k}$ is quantized. To prove this, examine any root $\alpha$. Define
 \begin{equation}
@@ -1172,14 +1178,14 @@ The coefficient $\hat{k}$ is quantized. To prove this, examine any root $\alpha$
 \end{equation}
 using the general form (\ref{11.4.12}), it can be verified that they satisfy the $SU(2)$ algebra
 \begin{equation}
-	[J^{3},J^{\pm}]=J^{\pm}\:, \qquad [J^{+},J^{-}]=2J^{3} \:. \label{11.5.11}
+	[J^{3},J^{\pm}]=\pm J^{\pm}\:, \qquad [J^{+},J^{-}]=2J^{3} \:. \label{11.5.11}
 \end{equation}
-It can be verified that
+It can be verified that the two sets
 \begin{subequations}
 	\begin{align}
 		&\frac{\alpha\cdot H_{0}}{\alpha^{2}}\:, \qquad E_{0}^{\alpha}\:,\qquad E_{0}^{-\alpha} \:, \label{11.5.12a}\\
 		&\frac{\alpha\cdot H_{0}+\hat{k}}{\alpha^{2}}\:, \qquad E_{1}^{\alpha}\:, \qquad E_{-1}^{-\alpha} \:\label{11.5.12b}
-	\end{align} \label{15.5.12}
+	\end{align} \label{11.5.12}
 \end{subequations}
 \begin{tcolorbox}[breakable]
 	\begin{remark}
@@ -1205,7 +1211,7 @@ also satisfy the $SU(2)$ algebra. The first is the usual center-of-mass Lie alge
 \end{equation}
 is a non-negative integer, and for non-trivial currents, it is positive.
 
-It is customary to normalize the inner product of the Lie algebra so that the length of the long root is $\sqrt{2}$, which makes $\hat{k}=k$ the coefficient of the leading term in the OPE. Incidentally, from this, it follows that under this normalization, the generators (\ref{11.4.14}) are normalized, so the $SO(n)$ inner product is half the trace of the vector representation. Similarly, the inner product of $SU(n)$ is equal to the trace in the fundamental representation. From then on, we take a set of bases for the generators such that $d^{ab}=\delta^{ab}$.
+It is customary to normalize the inner product of the Lie algebra so that the length of the long root is $\sqrt{2}$, which makes $\hat{k}=k$ the coefficient of the leading term in the OPE. Incidentally, from this, it follows that under this normalization, the generators (\ref{11.4.14}) are normalized, so the $SO(n)$ inner product is half the trace of the vector representation. Similarly, the inner product of $SU(n)$ is equal to the trace in the fundamental representation. In general formulas we keep the inner product arbitrary and write the factors of $\psi^{2}$ explicitly, so that the results do not depend on the normalization. From now on, however, we take a basis of generators such that $d^{ab}=\delta^{ab}$.
 \begin{tcolorbox}[breakable]
 	\begin{remark}
 		The roots in (\ref{11.4.16}) were computed from $[H^{i},E^{\alpha}]=\alpha^{i}E^{\alpha}$ with the $H^{i}$ of (\ref{11.4.14}). Their length is $\alpha^{2}=\alpha^{i}\alpha^{j}d_{ij}$, and $(\pm1,\pm1,0^{k-2})$ has length $\sqrt{2}$ exactly when $d_{ij}=\delta_{ij}$, i.e.\ $(H^{i},H^{j})=\delta^{ij}$. In the vector representation
@@ -1229,12 +1235,12 @@ From this OPE and holomorphicity, it can be concluded that each $U(1)$ current a
 
 In heterotic strings, current algebra is composed of $n$ real fermions $\lambda^{A}(z)$. Currents
 \begin{equation}
-	\mi\lambda^{A}\lambda^{B} \:. \label{11.5.16}
+	\mi\lambda^{A}\lambda^{B} \label{11.5.16}
 \end{equation}
 form the $SO(n)$ algebra. The maximal commuting set of currents is $\mi\lambda^{2K-1}\lambda^{2K}$, where $K=1,\cdots,[n/2]$. These correspond to generators (\ref{11.4.14}), and their normalization makes the length of root (\ref{11.4.16}) $\sqrt{2}$. The level is the coefficient of the leading term in the OPE; the leading term is $1/z^{2}$, so the level is $k=1$. The case $n=3$ is an exception: there is no long root, only short roots $\pm1$, so we must readjust the diagonal currents to $2^{1/2}\mi\lambda^{1}\lambda^{2}$, and the level is $k=2$.
 \begin{tcolorbox}[breakable]
 	\begin{remark}
-		Let $J^{AB}=\mi\lambda^{A}\lambda^{B}$ and use $\lambda^{A}(z)\lambda^{B}(0)\sim\delta^{AB}/z$. Wick's theorem for $J^{AB}(z)J^{CD}(0)=-\lambda^{A}_{1}\lambda^{B}_{1}\lambda^{C}_{2}\lambda^{D}_{2}$ gives
+		Write $J^{AB}=\mi\lambda^{A}\lambda^{B}$ and use $\lambda^{A}(z)\lambda^{B}(0)\sim\delta^{AB}/z$. Wick's theorem for $J^{AB}(z)J^{CD}(0)=-\lambda^{A}_{1}\lambda^{B}_{1}\lambda^{C}_{2}\lambda^{D}_{2}$ gives
 		\begin{align*}
 			J^{AB}(z)J^{CD}(0)&\eqs{1}-\frac{\delta^{AD}\delta^{BC}-\delta^{AC}\delta^{BD}}{z^{2}}\\
 			&\qquad-\frac{1}{z}\Bigl[\delta^{BC}\lambda^{A}\lambda^{D}-\delta^{AC}\lambda^{B}\lambda^{D}-\delta^{BD}\lambda^{A}\lambda^{C}+\delta^{AD}\lambda^{B}\lambda^{C}\Bigr](0)\\
@@ -1245,7 +1251,7 @@ form the $SO(n)$ algebra. The maximal commuting set of currents is $\mi\lambda^{
 		\begin{equation*}
 			J^{2K-1,2K}(z)\,J^{2L-1,2L}(0)\sim\frac{\delta^{KL}}{z^{2}}\:,
 		\end{equation*}
-		so $k^{ab}=\delta^{ab}$ in the normalization where these currents are orthonormal, which by the previous box is the one with $\psi^{2}=2$. Hence $\hat{k}=1$ and $k=2\hat{k}/\psi^{2}=1$. For $n=3$ the only roots are $\pm1$ (short), so the Cartan current must be rescaled to $2^{1/2}J^{12}$ to make the root length $\sqrt{2}$. Its OPE is $2/z^{2}$, so $k=2$.
+		so $k^{ab}=\delta^{ab}$ in the normalization where these currents are orthonormal, which by the previous box is the one with $\psi^{2}=2$. Therefore $\hat{k}=1$ and $k=2\hat{k}/\psi^{2}=1$. For $n=3$ the only roots are $\pm1$ (short), so the Cartan current must be rescaled to $2^{1/2}J^{12}$ to make the root length $\sqrt{2}$. Its OPE is $2/z^{2}$, so $k=2$.
 	\end{remark}
 \end{tcolorbox}
 
@@ -1292,7 +1298,7 @@ We have used the current-current OPE to determine the singularity as $z_{3}$ app
 where $h(g)$ is the dual Coxeter number.
 \begin{tcolorbox}[breakable]
 	\begin{remark}
-		Set $\epsilon=z_{12}$, so $z_{2}=z_{1}-\epsilon$ and $\frac{1}{z_{32}}=\frac{1}{z_{31}+\epsilon}=\frac{1}{z_{31}}-\frac{\epsilon}{z_{31}^{2}}+O(\epsilon^{2})$. By definition (\ref{11.5.18}), $:\!jj(z_{1})\!:j^{c}(z_{3})$ is the $\epsilon^{0}$ term of (\ref{11.5.19}); the subtracted c-number does not depend on $z_{3}$. The four terms of (\ref{11.5.19}) contribute as follows.
+		Set $\epsilon=z_{12}$, so $z_{2}=z_{1}-\epsilon$ and $\frac{1}{z_{32}}=\frac{1}{z_{31}+\epsilon}=\frac{1}{z_{31}}-\frac{\epsilon}{z_{31}^{2}}+O(\epsilon^{2})$. From the definition (\ref{11.5.18}), $:\!jj(z_{1})\!:j^{c}(z_{3})$ is the $\epsilon^{0}$ term of (\ref{11.5.19}); the subtracted c-number does not depend on $z_{3}$. The four terms of (\ref{11.5.19}) contribute as follows.
 
 		\textbf{Double-pole terms.} $\frac{\hat{k}}{z_{31}^{2}}j^{c}(z_{2})+\frac{\hat{k}}{z_{32}^{2}}j^{c}(z_{1})\to\frac{2\hat{k}}{z_{31}^{2}}j^{c}(z_{1})$ at order $\epsilon^{0}$.
 
@@ -1399,13 +1405,13 @@ they also satisfy the Virasoro algebra with this central charge. Note that since
 	\end{remark}
 \end{tcolorbox}
 
-We have determined the $:jj::jj:$ OPE using the $jj$ OPE. we cannot do this directly because the $jj$ OPE holds if and only if the distance between the two operators is closer than the distance between any other operators; in this case, there are always two extra currents in the vicinity. Naively using the OPE will give wrong normalizations for $T^{\mathrm{s}}$ and $c^{g,k}$. The above discussion uses the OPE only when it holds, then takes advantage of holomorphicity. The operator $T_{B}^{\mathrm{s}}$ constructed from the product of two currents is called the \emph{Sugawara} energy-momentum tensor.
+We have determined the $:jj::jj:$ OPE using the $jj$ OPE. We could not do this directly, because the $jj$ OPE holds only when the two operators are closer to each other than to any other operator; in this case, there are always two extra currents in the vicinity. Naively using the OPE will give wrong normalizations for $T^{\mathrm{s}}$ and $c^{g,k}$. The above discussion uses the OPE only when it holds, then takes advantage of holomorphicity. The operator $T_{B}^{\mathrm{s}}$ constructed from the product of two currents is called the \emph{Sugawara} energy-momentum tensor.
 
 Finding the Sugawara tensor for the $U(1)$ current algebra is easy. Under normalization (\ref{11.5.14}), it is
 \begin{equation}
 	T_{B}^{\mathrm{s}} =\frac{1}{2}\,:jj: \:, \label{11.5.27}
 \end{equation}
-which can also be seen by writing it as the free bosonic current $j=\partial H$. 
+which can also be seen by writing it as the free bosonic current $j=\mi\partial H$. 
 
 Tensor $T_{B}^{\mathrm{s}}$ may or may not be equal to the total $T_{B}$ of the CFT. Define
 \begin{equation}
@@ -1431,7 +1437,7 @@ Thus the internal theory is divided into two decoupled CFTs. One possesses the e
 \begin{equation}
 	c^{g,k}\leq c \:, \label{11.5.32}
 \end{equation}
-if
+and if
 \begin{equation}
 	c^{g,k}=c \:, \label{11.5.33}
 \end{equation}
@@ -1446,7 +1452,7 @@ For any simply-laced algebra at level $k=1$, the central charge is
 \begin{equation}
 	c^{g,1}=\operatorname{rank}(g) \:. \label{11.5.35}
 \end{equation}
-For $E_{8}\times E_{8}$ and $SO(32)$ heterotic strings, this is the same as the central charge of the free fermion representation, and for the free boson representation in the next section: they are Sugawara theories. The operator $:jj: $ looks like it is quadratic with respect to the fermions, but by using OPEs and the antisymmetry of fermions, it can be seen that $T_{B}^{\mathrm{s}}$ reduces to the usual $-\tfrac{1}{2}\lambda^{A}\partial\lambda^{A}$.
+For $E_{8}\times E_{8}$ and $SO(32)$ heterotic strings, this is the same as the central charge of the free fermion representation, and for the free boson representation in the next section: they are Sugawara theories. The operator $:jj: $ looks as if it should be quartic in the fermions, but by using OPEs and the antisymmetry of fermions, it can be seen that $T_{B}^{\mathrm{s}}$ reduces to the usual $-\tfrac{1}{2}\lambda^{A}\partial\lambda^{A}$.
 \begin{tcolorbox}[breakable]
 	\begin{remark}
 		\textbf{(\ref{11.5.34})--(\ref{11.5.35}).} For simply-laced $g$, $h(g)=\operatorname{dim}(g)/\operatorname{rank}(g)-1$ (box after Table \ref{tab:11.3}). Then
@@ -1483,8 +1489,8 @@ We have already seen the first CFT in this sequence (self-dual point of toroidal
 \end{equation}
 The first equal sign holds only for level 1 simply-laced algebras, while the second holds only for Abelian algebras or in the $k\to\infty$ limit.
 \begin{tcolorbox}[breakable]
-	\begin{proof}
-		The upper bound is immediate: $c^{g,k}=\operatorname{dim}(g)\,\frac{k}{k+h(g)}<\operatorname{dim}(g)$ for $h(g)>0$, and it tends to $\operatorname{dim}(g)$ as $k\to\infty$. A $U(1)$ current contributes exactly $1=\operatorname{dim}$. For the lower bound, use the root sum from the box after Table \ref{tab:11.3} and $\alpha^{2}\leq\psi^{2}$ for every root:
+	\begin{remark}
+		For the upper bound, $c^{g,k}=\operatorname{dim}(g)\,\frac{k}{k+h(g)}<\operatorname{dim}(g)$ for $h(g)>0$, and it tends to $\operatorname{dim}(g)$ as $k\to\infty$. A $U(1)$ current contributes exactly $1=\operatorname{dim}$. For the lower bound, use the root sum from the box after Table \ref{tab:11.3} and $\alpha^{2}\leq\psi^{2}$ for every root:
 		\begin{equation*}
 			h(g)\,\psi^{2}\operatorname{rank}(g)=\sum_{\alpha}\alpha^{2}\;\leq\;\psi^{2}\bigl(\operatorname{dim}(g)-\operatorname{rank}(g)\bigr)\:.
 		\end{equation*}
@@ -1495,7 +1501,7 @@ The first equal sign holds only for level 1 simply-laced algebras, while the sec
 			\;&\Longleftrightarrow\; k\bigl(\operatorname{dim}(g)-\operatorname{rank}(g)\bigr)\geq h(g)\operatorname{rank}(g)\:,
 		\end{align*}
 		which holds because $h(g)\operatorname{rank}(g)\leq\operatorname{dim}(g)-\operatorname{rank}(g)$ and $k\geq1$. Equality needs $k=1$ and $\alpha^{2}=\psi^{2}$ for all roots, i.e.\ a simply-laced algebra at level 1. For example, $SU(2)$ at $k=1,2,3,4,5$ gives $\frac{3k}{k+2}=1,\frac{3}{2},\frac{9}{5},2,\frac{15}{7}$, all between $1$ and $3$, which is (\ref{11.5.36}).
-	\end{proof}
+	\end{remark}
 \end{tcolorbox}
 
 \subsection*{Primary fields}
@@ -1562,23 +1568,23 @@ where $J^{3}$ denotes the $SU(2)$ algebra (\ref{11.5.12a}) constructed from char
 	\end{remark}
 \end{tcolorbox}
 
-The expectation value of a primary field is determined entirely by symmetry. We will give the details in Chapter 15.
+The expectation value of a primary field is determined entirely by symmetry. The details are in chapter 15 of Polchinski's book.
 
-Finally, we briefly discuss the gauge symmetry of Type I theory in equally abstract language. The matter part of the gauge vertex operator is the boundary
+Finally, we briefly discuss the gauge symmetry of Type I theory in equally abstract language. The matter part of the gauge boson vertex operator is
 \begin{equation}
 	\dot{X}^{\mu}\lambda^{a}\me^{\mi k\cdot X} \label{11.5.45}
 \end{equation}
-where $\lambda^{a}$ is a field with weight 0. In a unitary CFT, such $\lambda^{a}$ must be constructed using the equation of motion. Then the OPE is
+on the boundary, where $\lambda^{a}$ is a field with weight 0. In a unitary CFT, such $\lambda^{a}$ must be constant by the equation of motion. Then the OPE is
 \begin{equation}
 	\lambda^{a}(y_{1})\lambda^{b}(y_{2}) = \Bigl[\theta(y_{1}-y_{2})d\indices{^a^b_c}+
 	\theta(y_{2}-y_{1})d\indices{^b^a_c}\Bigr] \lambda^{c}(y_{2}) \:, \label{11.5.46}
 \end{equation}
-so $\lambda^{a}$ form a multiplicative algebra with structure constant $d\indices{^a^b_c}$. The antisymmetric part of $d\indices{^a^b_c}$ is the structure constant of the gauge Lie algebra. This is an abstract description of Chan-Paton factors. The requirement that the $\lambda^{a}$ algebra must be associative will rule out the gauge group $E_{8}\times E_{8}$.
+so $\lambda^{a}$ form a multiplicative algebra with structure constant $d\indices{^a^b_c}$. The antisymmetric part of $d\indices{^a^b_c}$ is the structure constant of the gauge Lie algebra. This is an abstract description of Chan-Paton factors. The requirement that the $\lambda^{a}$ algebra must be associative has been shown to rule out the gauge group $E_{8}\times E_{8}$.
 
 
 \section{The Bosonic Construction and Toroidal Compactification} \label{sec:11.6}
 
-When constructing the winding state vertex operators in section 8.2, we saw that we could consider left-moving and right-moving scalars separately. Now we try to construct a heterotic string with 26 left-movers and 10 right-moves, which together with $\psi^{\mu}$ gives the correct central charge. The main issue is the spectrum of $k_{L,R}$; as in section 8.4, in most of the discussion, we will use dimensionless momentum
+When constructing the winding state vertex operators in section~\hyperref[sec:8.2]{8.2}, we saw that we could consider left-moving and right-moving scalars separately. Now we try to construct a heterotic string with 26 left-movers and 10 right-movers, which together with $\tilde{\psi}^{\mu}$ give the correct central charge. The main issue is the spectrum of $k_{L,R}$; as in section~\hyperref[sec:8.4]{8.4}, in most of the discussion, we will use dimensionless momentum
 \begin{equation}
 	l_{L,R} = (\alpha^{\prime}/2)^{1/2} k_{L,R} \:. \label{11.6.1}
 \end{equation}
@@ -1586,7 +1592,7 @@ Ordinary non-compact dimensions correspond to the left-move plus right-move with
 \begin{equation}
 	(l_{L}^{m},l_{R}^{n}) \:, \qquad d\leq m \leq 25 \:, \: d\leq n \leq 9 \:, \label{11.6.2}
 \end{equation}
-take values on lattice $\Gamma$. From the discussion of Narain compactification in section 8.4, we know that the requirements for a self-consistent CFT are OPE locality plus modular invariance. After taking the GSO projection on the right-movers, the conditions on $\Gamma$ are precisely the same as in the bosonic case. Define the product
+take values on lattice $\Gamma$. From the discussion of Narain compactification in section~\hyperref[sec:8.4]{8.4}, we know that the requirements for a self-consistent CFT are OPE locality plus modular invariance. After taking the GSO projection on the right-movers, the conditions on $\Gamma$ are precisely the same as in the bosonic case. Define the product
 \begin{equation}
 	l \circ l^{\prime} = l_{L}\cdot l_{L}^{\prime} - l_{R} \cdot l_{R}^{\prime} \:, \label{11.6.3}
 \end{equation}
@@ -1621,7 +1627,7 @@ where $n_{i}$ is any integer. Similarly, lattice $\Gamma_{8}$ is
 			n^{2}&=\sum n_{i}^{2}\equiv\sum n_{i}\equiv0\pmod2\:,\\
 			(m+s)^{2}&=\sum_{i}\bigl(m_{i}^{2}+m_{i}\bigr)+\frac{N}{4}\eqs{1}\frac{N}{4}\pmod 2\:.
 		\end{align*}
-		At (1) $m_{i}(m_{i}+1)$ is even. So the half-integer points are even iff $N/4\in2\mathds{Z}$, i.e.\ $N\in8\mathds{Z}$. This is why these lattices exist in dimensions 8 and 16.
+		At (1) $m_{i}(m_{i}+1)$ is even. So the half-integer points are even exactly when $N/4\in2\mathds{Z}$, i.e.\ $N\in8\mathds{Z}$. This is why these lattices exist in dimensions 8 and 16.
 
 		\textbf{Integral.} $n\cdot n'\in\mathds{Z}$. Next, $n\cdot(m+s)=n\cdot m+\frac{1}{2}\sum n_{i}\in\mathds{Z}$ since $\sum n_{i}$ is even. Finally $(m+s)\cdot(m'+s)=m\cdot m'+\frac{1}{2}\bigl(\sum m_{i}+\sum m'_{i}\bigr)+\frac{N}{4}\in\mathds{Z}$. So $\Gamma_{N}\subset\Gamma_{N}^{\ast}$. The set is closed under addition because $2s=(1^{N})\in D_{N}$ for even $N$.
 
@@ -1642,15 +1648,15 @@ where $n_{i}$ is any integer. Similarly, lattice $\Gamma_{8}$ is
 \end{tcolorbox}
 
 
-The left-moving zero-point energy is $-1$ as in the bosonic string, so massless states will have left-moving vertex operators $\partial X^{\mu}, \partial X^{m}$ or $\me^{\mi k_{L}\cdot X(z)}$ satisfying $l_{L}^{2}=2$. Doing the tensor product with the usual right-moving $\mathbf{8}_{v}+\mathbf{8}$, the first gives the usual graviton, dilaton, and antisymmetric tensor. 16 $\partial X^{m}$ currents form the largest commuting set of $m$-momenta. Momenta $l_{L}^{m}$ are the charges under this current, so they are the roots of the gauge group. For $\Gamma_{16}$, points with length $\sqrt{2}$ are the roots of $SO(32)$ (\ref{11.4.16}). For $\Gamma_{8}$, points with length $\sqrt{2}$ are the roots of $E_{8}$ (\ref{11.4.21}). Thus the two possible lattices exactly give the two gauge groups found previously, $SO(32)$ and $E_{8}\times E_{8}$. The commuting current has singularity $1/z_{2}$, so again $k=1$.
+The left-moving zero-point energy is $-1$ as in the bosonic string, so massless states will have left-moving vertex operators $\partial X^{\mu}, \partial X^{m}$ or $\me^{\mi k_{L}\cdot X(z)}$ satisfying $l_{L}^{2}=2$. Doing the tensor product with the usual right-moving $\mathbf{8}_{v}+\mathbf{8}$, the first gives the usual graviton, dilaton, and antisymmetric tensor. The 16 currents $\partial X^{m}$ form a maximal commuting set, which corresponds to the $m$-momenta. The momenta $l_{L}^{m}$ are the charges under these currents, so they are the roots of the gauge group. For $\Gamma_{16}$, points with length $\sqrt{2}$ are the roots of $SO(32)$ (\ref{11.4.16}). For $\Gamma_{8}$, points with length $\sqrt{2}$ are the roots of $E_{8}$ (\ref{11.4.21}). Thus the two possible lattices exactly give the two gauge groups found previously, $SO(32)$ and $E_{8}\times E_{8}$. The commuting currents have singularity $1/z^{2}$, so again $k=1$.
 
-It is easy to see that the previous fermi construction and the current bosonic construction are equivalent under bosonization. The integer points on the lattices (\ref{11.6.5}) and (\ref{11.6.6}) map to the NS sector of the current algebra, and half-integer points map to the R sector. The constraint that the total $k_{L}^{m}$ must be even is the GSO projection on the left-moving side in each theory. As we saw in the previous section, the dynamics of the current algebra are determined entirely by its symmetry, so we can give a representation-independent description of the left-moving side, describing it as a level 1 current algebra of $SO(32)$ or $E_{8}\times E_{8}$.
+It is easy to see that the previous fermi construction and the current bosonic construction are equivalent under bosonization. The integer points on the lattices (\ref{11.6.5}) and (\ref{11.6.6}) map to the NS sector of the current algebra, and half-integer points map to the R sector. The constraint that the total $k_{L}^{m}$ must be even is the GSO projection on the left-moving side in each theory. As we saw in the previous section, the dynamics of the current algebra are determined entirely by its symmetry, so we can give a representation-independent description of the left-moving side, describing it as a level 1 current algebra of $SO(32)$ or $E_{8}\times E_{8}$.\footnote{The spectrum must be specified as well, that is, which primary fields appear. Modular invariance usually leaves few possibilities.}
 
 Let's review some general results for Lie algebras and lattices. The set of all integer-coefficient linear combinations of the roots of Lie algebra $g$ is called the \emph{root lattice} $\Gamma_{g}$ of $g$. Now take any representation $r$ and let $\lambda$ be any weight of $r$. For all $v\in\Gamma_{g}$, the set of points $\lambda+v$ is denoted $\Gamma_{r}$. By examining various $SU(2)$ subgroups it can be proved that, for simply-laced Lie algebras with $\sqrt{2}$ root length,
 \begin{equation}
 	\Gamma_{r} \subset \Gamma_{g}^{\ast} \:. \label{11.6.7}
 \end{equation}
-The union of all $\Gamma_{r}$ is the weight lattice $\Gamma_{w}$, and
+The union of all $\Gamma_{r}$ is the weight lattice $\Gamma_{w}$, and\footnote{For $Sp(k)$ and $SO(2k+1)$, which are not simply-laced, the weight lattice of one is the dual of the root lattice of the other, with the roots (\ref{11.4.16})--(\ref{11.4.18}) before the division by $2^{1/2}$.}
 \begin{equation}
 	\Gamma_{w}=\Gamma_{g}^{\ast} \:.
 \end{equation}
@@ -1661,7 +1667,7 @@ The union of all $\Gamma_{r}$ is the weight lattice $\Gamma_{w}$, and
 			\alpha\cdot\lambda\in\mathds{Z}\quad\text{for every root }\alpha
 			\quad\Longrightarrow\quad v\cdot\lambda\in\mathds{Z}\quad\text{for every }v=\textstyle\sum_{\alpha}n_{\alpha}\alpha\in\Gamma_{g}\:,
 		\end{equation*}
-		which is $\lambda\in\Gamma_{g}^{\ast}$. Adding a root to a weight keeps it in $\Gamma_{g}^{\ast}$ because the roots themselves are integral ($\alpha\cdot\beta\in\mathds{Z}$ by the same argument in the adjoint), so $\Gamma_{r}\subset\Gamma_{g}^{\ast}$. Conversely, every point of $\Gamma_{g}^{\ast}$ is the highest weight of some representation, up to a Weyl reflection, which is the content of $\Gamma_{w}=\Gamma_{g}^{\ast}$. For $SO(2n)$ one checks directly that the four classes (\ref{11.6.9}) exhaust $\Gamma^{\ast}_{D_{n}}$. A vector $x$ has $x\cdot(e_{i}\pm e_{j})\in\mathds{Z}$ for all $i\neq j$ iff all $x_{i}\in\mathds{Z}$ or all $x_{i}\in\mathds{Z}+\frac{1}{2}$. Modulo the root lattice (integer vectors with even sum), the integer vectors fall into the classes $(0)$ and $(v)$ according to the parity of $\sum x_{i}$, and the half-integer ones into $(s)$ and $(c)$ in the same way.
+		which is $\lambda\in\Gamma_{g}^{\ast}$. Adding a root to a weight keeps it in $\Gamma_{g}^{\ast}$ because the roots themselves are integral ($\alpha\cdot\beta\in\mathds{Z}$ by the same argument in the adjoint), so $\Gamma_{r}\subset\Gamma_{g}^{\ast}$. In the other direction, every point of $\Gamma_{g}^{\ast}$ is the highest weight of some representation, up to a Weyl reflection, which is the content of $\Gamma_{w}=\Gamma_{g}^{\ast}$. For $SO(2n)$, a direct check shows that every point of $\Gamma^{\ast}_{D_{n}}$ lies in one of the four classes (\ref{11.6.9}). A vector $x$ has $x\cdot(e_{i}\pm e_{j})\in\mathds{Z}$ for all $i\neq j$ exactly when all $x_{i}\in\mathds{Z}$ or all $x_{i}\in\mathds{Z}+\frac{1}{2}$. Up to a vector of the root lattice (an integer vector with even sum), the integer vectors fall into the classes $(0)$ and $(v)$ according to the parity of $\sum x_{i}$, and the half-integer ones into $(s)$ and $(c)$ in the same way.
 	\end{remark}
 \end{tcolorbox}
 For example, the weight lattice of $SO(2n)$ has 4 sublattices:
@@ -1673,15 +1679,15 @@ For example, the weight lattice of $SO(2n)$ has 4 sublattices:
 		&(c)\::\quad (-\tfrac{1}{2},\tfrac{1}{2},\tfrac{1}{2},\cdots,\tfrac{1}{2})+\text{any root}\:; \label{11.6.9d} 
 	\end{align} \label{11.6.9}
 \end{subequations}
-they are the root lattice, the lattice containing weights of the vector representation, and two lattices containing weights of the $2^{n-1}$-dimensional spinor representations, respectively. Lattice $\Gamma_{8}$ is the root lattice of $E_{8}$, and simultaneously, since it is self-dual, it is the weight lattice. $SO(32)$ root lattices give integer lattices in $\Gamma_{16}$. The entire $\Gamma_{16}$ is the root lattice plus a spinor lattice of $SO(32)$.
+they are the root lattice, the lattice containing weights of the vector representation, and two lattices containing weights of the $2^{n-1}$-dimensional spinor representations, respectively. Lattice $\Gamma_{8}$ is the root lattice of $E_{8}$, and simultaneously, since it is self-dual, it is the weight lattice. The root lattice of $SO(32)$ gives the integer points of $\Gamma_{16}$. The entire $\Gamma_{16}$ is the root lattice plus a spinor lattice of $SO(32)$.
 
-For any simply-laced Lie algebra $g$, its level 1 current algebra can be represented by $\operatorname{rank}(g)$ left-moving bosons; as the roots are rescaled to length $\sqrt{2}$, the momentum lattice becomes the root lattice of $g$. The constant $\epsilon(\alpha,\beta)$ appearing in Lie algebra (\ref{11.4.12}) can be determined by vertex operator OPEs; such is the case when an explicit form of the cocycle is needed. By simultaneously taking $\operatorname{rank}(g)$ right-moving bosons, we can obtain a modularly invariant CFT, and the momentum lattice becomes
+For any simply-laced Lie algebra $g$, its level 1 current algebra can be represented by $\operatorname{rank}(g)$ left-moving bosons; as the roots are rescaled to length $\sqrt{2}$, the momentum lattice becomes the root lattice of $g$. The constant $\epsilon(\alpha,\beta)$ appearing in Lie algebra (\ref{11.4.12}) can then be determined from the vertex operator OPE; this is one situation where the explicit form of the cocycle is needed. By simultaneously taking $\operatorname{rank}(g)$ right-moving bosons, we can obtain a modularly invariant CFT, and the momentum lattice becomes
 \begin{equation}
 	\Gamma=\sum_{r}\Gamma_{r}\times \tilde{\Gamma}_{r} \:. \label{11.6.10}
 \end{equation}
 That is, the spectrum takes all sublattices of the weight lattice, and at the same time, left-moving and right-moving momenta are taken within the same sublattice.
 \begin{tcolorbox}[breakable]
-	\begin{proof}
+	\begin{remark}
 		Pick a representative $\lambda_{r}$ in each class, so a general point is $l=(\lambda_{r}+v,\lambda_{r}+\tilde{v})$ with $v,\tilde{v}\in\Gamma_{g}$. The root lattice of a simply-laced algebra with $\alpha^{2}=2$ is even, since $\alpha\cdot\beta\in\mathds{Z}$ and $\alpha^{2}=2$. Also $\lambda_{r}\cdot v\in\mathds{Z}$ by (\ref{11.6.7}).
 
 		\textbf{Even.}
@@ -1692,17 +1698,17 @@ That is, the spectrum takes all sublattices of the weight lattice, and at the sa
 		\begin{equation*}
 			l\circ l'=\lambda_{r}\cdot\lambda_{r'}-\lambda_{r}\cdot\lambda_{r'}+(\text{products involving at least one root vector})\in\mathds{Z}\:.
 		\end{equation*}
-		\textbf{Unimodular.} Let $N=\lvert\Gamma_{g}^{\ast}/\Gamma_{g}\rvert$ be the number of classes. Then $\operatorname{vol}(\Gamma_{g})=N\operatorname{vol}(\Gamma_{g}^{\ast})=N/\operatorname{vol}(\Gamma_{g})$, so $\operatorname{vol}(\Gamma_{g})^{2}=N$. The lattice $\Gamma$ is $N$ translates of $\Gamma_{g}\times\Gamma_{g}$, so
+		\textbf{Unimodular.} Take $N=\lvert\Gamma_{g}^{\ast}/\Gamma_{g}\rvert$ to be the number of classes. Then $\operatorname{vol}(\Gamma_{g})=N\operatorname{vol}(\Gamma_{g}^{\ast})=N/\operatorname{vol}(\Gamma_{g})$, so $\operatorname{vol}(\Gamma_{g})^{2}=N$. The lattice $\Gamma$ is $N$ translates of $\Gamma_{g}\times\Gamma_{g}$, so
 		\begin{equation*}
 			\operatorname{vol}(\Gamma)=\frac{\operatorname{vol}(\Gamma_{g})^{2}}{N}=1\:.
 		\end{equation*}
 		An integral lattice of unit volume equals its dual, so $\Gamma=\Gamma^{\ast}$. For example, $SU(2)$ has $N=2$ classes (integer and half-integer spin) and $\Gamma$ is the momentum lattice of a circle at the self-dual radius, where the $SU(2)\times SU(2)$ symmetry appears. For $SO(2n)$, $N=4$ by (\ref{11.6.9}).
-	\end{proof}
+	\end{remark}
 \end{tcolorbox}
 
 \subsection*{Toroidal compactification}
 
-As in the bosonic case, any even self-dual lattice with signature $(26-d,10-d)$ can be obtained from any single lattice via $O(26-d,10-d,\mathds{R})$. Again, start from any given solution $\Gamma_{0}$; for example, it can be a ten-dimensional theory where all compactified dimensions are orthogonal and reside at $SU(2)\times SU(2)$ radii. Then any lattice
+As in the bosonic case, any even self-dual lattice with signature $(26-d,10-d)$ can be obtained from any single lattice via $O(26-d,10-d,\mathds{R})$. Again, start from any given solution $\Gamma_{0}$; for example, it can be either of the two ten-dimensional theories, with all compactified dimensions orthogonal and at the $SU(2)\times SU(2)$ radius. Then any lattice
 \begin{equation}
 	\Gamma=\Lambda\Gamma_{0} \:,\qquad \Lambda\in O(26-d,10-d,\mathds{R}) \label{11.6.11}
 \end{equation}
@@ -1720,14 +1726,19 @@ Then the moduli space is
 	\frac{ O(26-d,10-d,\mathds{R})}{ O(26-d,\mathds{R})\times O(10-d,\mathds{R})\times  O(26-d,10-d,\mathds{Z})}\:.
 	\label{11.6.14}
 \end{equation}
-The discrete $T$-duality group $O(26-d,10-d,\mathds{Z})$, which remains invariant on $\Gamma_{0}$, is understood to act on the right.
+The discrete $T$-duality group $O(26-d,10-d,\mathds{Z})$, which leaves $\Gamma_{0}$ invariant, is understood to act on the right.
 
-Now examine the unbroken gauge symmetry. There are $26{-}d$ gauge bosons with vertex operators $\partial X^{m}\tilde{\psi}^{\mu}$ and $10{-}d$ gauge bosons with vertex operators $\partial X^{\mu}\tilde{\psi}^{m}$. They are the original 16 commuting symmetries from the ten-dimensional theory and $10-d$ Kaluza-Klein gauge bosons, plus the compactification of another $10-d$ antisymmetric tensors. For each point on lattice $\Gamma$ satisfying
+Now examine the unbroken gauge symmetry. There are $26{-}d$ gauge bosons with vertex operators $\partial X^{m}\tilde{\psi}^{\mu}$ and $10{-}d$ gauge bosons with vertex operators $\partial X^{\mu}\tilde{\psi}^{m}$. They are the original 16 commuting symmetries of the ten-dimensional theory, $10-d$ Kaluza-Klein gauge bosons, and $10-d$ more gauge bosons from the compactification of the antisymmetric tensor. For each point on lattice $\Gamma$ satisfying
 \begin{equation}
 	l_{L}^{2}=2 \:, \qquad l_{R}=0 \:, \label{11.6.15}    
 \end{equation}
-there are additional gauge bosons $\me^{\mi k_{L}\cdot X_{L}}\tilde{\psi}_{\mu}$. There are no gauge bosons at points where $l_{R}\neq 0$, because the mass of such a state is at least $\frac{1}{2}l_{R}^{2}$. For a general boost $\Lambda$, which gives a general point in moduli space, there are no points with $l_{R}=0$ in $\Gamma$, and thus no extra gauge bosons; the gauge group is $U(1)^{36-2d}$. By compactifying the original ten-dimensional theory on a torus without Wilson lines, one can clearly obtain $SO(32)\times U(1)^{20-2d}$ or $E_{8}\times E_{8}\times U(1)^{20-2d}$, as in field theory. However, as with bosonic string theory, there are points in the moduli space where stringy expanded gauge symmetry exists. For example, the lattice $\Gamma_{26-d,10-d}$ defined following lattices $\Gamma_{8}$ and $\Gamma_{16}$ will give $SO(52-2d)\times U(1)^{10-d}$. Similar to the bosonic case, the low-energy physics near the points where expanded symmetry exists is the Higgs mechanism. The rank of all groups obtained in this way is $36-2d$. This is the maximum value in perturbation theory, but non-perturbative effects lead to larger gauge symmetries (see chapter 19).
+there are additional gauge bosons $\me^{\mi k_{L}\cdot X_{L}}\tilde{\psi}^{\mu}$. There are no gauge bosons at points where $l_{R}\neq 0$, because the mass of such a state is at least $\frac{1}{2}l_{R}^{2}$. For a general boost $\Lambda$, which gives a general point in moduli space, there are no points with $l_{R}=0$ in $\Gamma$, and thus no extra gauge bosons; the gauge group is $U(1)^{36-2d}$. By compactifying the original ten-dimensional theory on a torus without Wilson lines, one can clearly obtain $SO(32)\times U(1)^{20-2d}$ or $E_{8}\times E_{8}\times U(1)^{20-2d}$, as in field theory. However, as with bosonic string theory, there are points in the moduli space where stringy enhanced gauge symmetry exists. For example, the lattice $\Gamma_{26-d,10-d}$ defined following lattices $\Gamma_{8}$ and $\Gamma_{16}$ will give $SO(52-2d)\times U(1)^{10-d}$. Similar to the bosonic case, the low-energy physics near the points where enhanced symmetry exists is the Higgs mechanism. The rank of all groups obtained in this way is $36-2d$. This is the maximum value in perturbation theory, but non-perturbative effects lead to larger gauge symmetries (see chapter 19).
 
+\begin{tcolorbox}[breakable]
+	\begin{remark}
+		The bound $\frac{1}{2}l_{R}^{2}$ is meant in units of $4/\alpha^{\prime}$. The right-moving mass-shell condition in the NS sector is $\frac{\alpha^{\prime}}{4}m^{2}=\frac{1}{2}l_{R}^{2}+\tilde{N}-\frac{1}{2}$, and the GSO projection keeps only $\tilde{N}\geq\frac{1}{2}$. So $m^{2}\geq\frac{2}{\alpha^{\prime}}l_{R}^{2}$, and a state with $l_{R}\neq0$ is massive.
+	\end{remark}
+\end{tcolorbox}
 The number of moduli comes from the dimension of the $SO$ group, which is
 \begin{equation}
 	\frac{1}{2}\Bigl[(36-2d)(35-2d)-(26-d)(25-d)-(10-d)(9-d)\Bigr]=(26-d)(10-d) \:. \label{11.6.16}
@@ -1741,9 +1752,9 @@ The number of moduli comes from the dimension of the $SO$ group, which is
 		At (1) the linear terms cancel, $-(p+q)+p+q=0$. The count matches the backgrounds: $G_{mn}$ and $B_{mn}$ give $\frac{1}{2}q(q+1)+\frac{1}{2}q(q-1)=q^{2}$, and the Wilson lines $A^{I}_{m}$ give $16q$. In total $q^{2}+16q=q(q+16)=(10-d)(26-d)$.
 	\end{remark}
 \end{tcolorbox}
-As in the bosonic string, they can be interpreted as background fields of a ten-dimensional gauge theory. The compactified components of the metric and antisymmetric tensor altogether give $(10-d)^{2}$, as before. Additionally, there can be Wilson lines, namely constant backgrounds of gauge field $A_{m}$. As discussed in Chapter 8, due to the potential $\operatorname{Tr}([A_{m},A_{n}]^{2})$, fields in different directions commute along flat directions, so they can be chosen to reside in a $U(1)^{16}$ subgroup. Thus, there are $16(10-d)$ parameters for $A_{m}$ in total $(26-d)(10-d)$.
+As in the bosonic string, they can be interpreted as background fields of a ten-dimensional gauge theory. The compactified components of the metric and antisymmetric tensor altogether give $(10-d)^{2}$, as before. Additionally, there can be Wilson lines, namely constant backgrounds of gauge field $A_{m}$. As discussed in Chapter~\hyperref[cha:8]{8}, due to the potential $\operatorname{Tr}([A_{m},A_{n}]^{2})$, fields in different directions commute along flat directions, so they can be chosen to reside in a $U(1)^{16}$ subgroup. Thus, there are $16(10-d)$ parameters in $A_{m}$, which makes $(26-d)(10-d)$ in all.
 
-In Chapter 8, we studied the quantization with antisymmetric tensor and open string Wilson line backgrounds. Details are omitted here and the results are given directly. If we do the compactification $x^{m}\cong x^{m}+2\pi R$ under constant backgrounds $G_{mn}$, $B_{mn}$ and $A_{m}^{I}$, canonical quantization gives
+In Chapter~\hyperref[cha:8]{8}, we studied the quantization with antisymmetric tensor and open string Wilson line backgrounds. Details are omitted here and the results are given directly. If we do the compactification $x^{m}\cong x^{m}+2\pi R$ under constant backgrounds $G_{mn}$, $B_{mn}$ and $A_{m}^{I}$, canonical quantization gives
 \begin{subequations}
 	\begin{align}
 		k_{Lm}&= \frac{n_{m}}{R}+\frac{w^{n}R}{\alpha^{\prime}}(G_{mn}+B_{mn})-q^{I}A_{m}^{I}-\frac{w^{n}R}{2}A_{n}^{I}A_{m}^{I}\:,\label{11.6.17a}\\
@@ -1751,7 +1762,7 @@ In Chapter 8, we studied the quantization with antisymmetric tensor and open str
 		k_{Rm}&= \frac{n_{m}}{R}+\frac{w^{n}R}{\alpha^{\prime}}(-G_{mn}+B_{mn})-q^{I}A_{m}^{I}-\frac{w^{n}R}{2}A_{n}^{I}A_{m}^{I}\:,\label{11.6.17c}
 	\end{align}
 \end{subequations}
-where $n_{m}$ and $w^{m}$ are integers depending on which type of string is compactified, and $q^{I}$ resides on $\Gamma_{16}$ or $\Gamma_{8}\times\Gamma_{8}$. Note that when the gauge field is set to zero, this result reduces to the bosonic result (\textcolor{blue}{8.4.7}). The linear term of $A^{I}$ in $k_{Lm}$ and $k_{Rm}$ comes from the effect of Wilson lines on periodicity, the same as (\textcolor{blue}{8.6.7}). The source of the linear term in $A^{I}$ in $k_{L}^{I}$ is as follows. For a string winding along a compactified dimension, Wilson lines mean current algebra fermions are no longer periodic. The corresponding vertex algebra (\ref{10.3.25}) indicates that momentum is shifted. Finally, the quadratic term of $A^{I}$ can be easily verified by checking that $\alpha^{\prime}k\circ k/2$ is even.
+where $n_{m}$ and $w^{m}$ are integers, and $q^{I}$ resides on $\Gamma_{16}$ or $\Gamma_{8}\times\Gamma_{8}$, depending on which string is compactified. Note that when the gauge field is set to zero, this result reduces to the bosonic result (\textcolor{blue}{8.4.7}). The linear term of $A^{I}$ in $k_{Lm}$ and $k_{Rm}$ comes from the effect of Wilson lines on periodicity, the same as (\textcolor{blue}{8.6.7}). The source of the linear term in $A^{I}$ in $k_{L}^{I}$ is as follows. For a string winding along a compactified dimension, Wilson lines mean current algebra fermions are no longer periodic. The corresponding vertex operator (\ref{10.3.25}) shows that the momentum is shifted. Finally, the quadratic term of $A^{I}$ can be easily verified by checking that $\alpha^{\prime}k\circ k/2$ is even.
 \begin{tcolorbox}[breakable]
 	\begin{remark}
 		Write (\ref{11.6.17a}) and (\ref{11.6.17c}) as $k_{Lm}=P_{m}+W_{m}$ and $k_{Rm}=P_{m}-W_{m}$ with
@@ -1773,9 +1784,9 @@ where $n_{m}$ and $w^{m}$ are integers depending on which type of string is comp
 	\end{remark}
 \end{tcolorbox}
 
-To compare this spectrum with the Narain description, we must go to coordinates where $G_{m^{\prime}n^{\prime}}=\delta_{m^{\prime}n^{\prime}}$, which makes $k_{m^{\prime}}=e_{m^{\prime}}{}^{n}k_{n}$, the frame being defined as $\delta_{p^{\prime}q^{\prime}}=e_{p^{\prime}}{}^{m}e_{q^{\prime}}{}^{n}G_{mn}$. The discrete $T$-duality group is generated by $T$-dualities on each axis, finite large spacetime coordinate transformations, and quantum shifts of antisymmetric tensor background and Wilson lines.
+To compare this spectrum with the Narain description, we must go to coordinates where $G_{m^{\prime}n^{\prime}}=\delta_{m^{\prime}n^{\prime}}$, which makes $k_{m^{\prime}}=e_{m^{\prime}}{}^{n}k_{n}$, the frame being defined as $\delta_{p^{\prime}q^{\prime}}=e_{p^{\prime}}{}^{m}e_{q^{\prime}}{}^{n}G_{mn}$. The discrete $T$-duality group is generated by $T$-dualities on each axis, large spacetime coordinate transformations, and quantized shifts of the antisymmetric tensor background and Wilson lines.
 
-There is one interesting point here. Since coset space (\ref{11.6.14}) is the general solution for compatibility conditions, whether we compactify the $SO(32)$ theory or the $E_{8}\times E_{8}$ theory, we must obtain the same family of theories. From another perspective, note that the coset space is non-compact due to its Lorentzian signature—we can go to the limit of infinite Narain boost. One such limit yields the ten-dimensional $SO(32)$ theory, while another yields the ten-dimensional $E_{8}\times E_{8}$ theory. Clearly, we can consider all different toroidally compactified heterotic strings as different states in the same theory. Then these two ten-dimensional theories are two different limits of this theory.
+There is one interesting point here. Since coset space (\ref{11.6.14}) is the general solution for compatibility conditions, whether we compactify the $SO(32)$ theory or the $E_{8}\times E_{8}$ theory, we must obtain the same family of theories. From another perspective, note that the coset space is non-compact due to its Lorentzian signature—we can go to the limit of infinite Narain boost. Physically, one or more of the compact dimensions then go to infinite radius. One such limit yields the ten-dimensional $SO(32)$ theory, while another yields the ten-dimensional $E_{8}\times E_{8}$ theory. Clearly, we can consider all different toroidally compactified heterotic strings as different states in the same theory. Then these two ten-dimensional theories are two different limits of this theory.
 
 We now make the connection between these theories more explicit. Compactifying the $SO(32)$ theory on a circle of radius $R$, let this circle have $G_{99}=1$ and a Wilson line
 \begin{equation}
@@ -1803,14 +1814,14 @@ we have not written out the index 9. The prime refers to the $E_{8}\times E_{8}$
 		\end{align*}
 		At (1) $q\cdot A=q\cdot a/R=-8\cdot\frac{m}{2}/R=-4m/R$ and $A\cdot A=a^{2}/R^{2}=2/R^{2}$.
 
-		\textbf{Neutral states, $E_{8}\times E_{8}$.} Now $q=-w'a'=(-w',0^{7},-w',0^{7})$, which lies in $\Gamma_{8}\times\Gamma_{8}$ iff $w'$ is even (each block needs an even coordinate sum), so $w'=2m'$. With $q\cdot a'=-4m'$ and $a'^{2}=2$ the same computation gives $k'_{L,R}=\frac{n'+2m'}{R'}\pm\frac{2m'R'}{\alpha'}$.
+		\textbf{Neutral states, $E_{8}\times E_{8}$.} Now $q=-w'a'=(-w',0^{7},-w',0^{7})$, which lies in $\Gamma_{8}\times\Gamma_{8}$ exactly when $w'$ is even (each block needs an even coordinate sum), so $w'=2m'$. With $q\cdot a'=-4m'$ and $a'^{2}=2$ the same computation gives $k'_{L,R}=\frac{n'+2m'}{R'}\pm\frac{2m'R'}{\alpha'}$.
 
 		\textbf{Duality.} Set $R'=\alpha'/2R$ and map $(\tilde{n}',m')=(m,\tilde{n})$:
 		\begin{equation*}
 			k'_{L}=\frac{2R\tilde{n}'}{\alpha'}+\frac{2m'}{\alpha'}\frac{\alpha'}{2R}=\frac{2mR}{\alpha'}+\frac{\tilde{n}}{R}=k_{L}\:,\qquad
 			k'_{R}=\frac{2mR}{\alpha'}-\frac{\tilde{n}}{R}=-k_{R}\:.
 		\end{equation*}
-		Both $(\tilde{n},m)$ and $(\tilde{n}',m')$ range over all of $\mathds{Z}^{2}$, so the map is a bijection of the neutral spectra, and $k_{R}\to-k_{R}$ is the usual T-duality reflection of the right movers.
+		Both $(\tilde{n},m)$ and $(\tilde{n}',m')$ range over all of $\mathds{Z}^{2}$, so the map pairs each state of one neutral spectrum with exactly one state of the other, and $k_{R}\to-k_{R}$ is the usual T-duality reflection of the right movers.
 	\end{remark}
 \end{tcolorbox}
 
@@ -1838,19 +1849,19 @@ thus
 		with totals $1+12+38+12+1=64$ and $2(4+28)=64$. The helicity-zero states from $\mathbf{8}_{v}\times\mathbf{8}_{v}$ are the $6\times6=36$ internal components $G_{mn}$ ($21$) and $B_{mn}$ ($15$), plus the dilaton and the axion dual to $B_{\mu\nu}$, giving $36+2=38$. The helicity-$\pm1$ states are the $6+6$ vectors $G_{\mu m}$ and $B_{\mu m}$. The $\pm\frac{3}{2}$ states are four gravitini, one for each of the $4$ spinors of $SO(6)\cong SU(4)$, which is the $N=4$ R-symmetry.
 	\end{remark}
 \end{tcolorbox}
-In this supergravity multiplet, there is one graviton with helicity $\pm2$ and 4 gravitinos with helicity $\pm\frac{3}{2}$. Toroidal compactification does not break any supersymmetry. Since supercharges have 4 components in 4 dimensions, 16 supersymmetries reduce to $d=4, N=4$ supersymmetry. For this compactification, this supergravity multiplet also introduces 12 Kaluza-Klein and antisymmetric tensor gauge bosons, some fermions, and 36 moduli. The last two states with spin zero are the dilaton and the axion. In 4 dimensions, the second-rank tensor $B_{\mu\nu}$ is equivalent to a scalar. This is the axion, the physics of which will be discussed further in Chapter 18.
+In this supergravity multiplet, there is one graviton with helicity $\pm2$ and 4 gravitinos with helicity $\pm\frac{3}{2}$. Toroidal compactification does not break any supersymmetry. Since supercharges have 4 components in 4 dimensions, 16 supersymmetries reduce to $d=4, N=4$ supersymmetry. For this compactification, this supergravity multiplet also introduces 12 Kaluza-Klein and antisymmetric tensor gauge bosons, some fermions, and 36 moduli. The last two states with spin zero are the dilaton and the axion. In 4 dimensions, the second-rank tensor $B_{\mu\nu}$ is equivalent to a scalar. This is the axion, the physics of which is discussed further in chapter 18 of Polchinski's book.
 
-In ten dimensions, the only fields carrying gauge charges are the gauge fields and gauginos. They reduce to an $N=4$ vector multiplet—a gauge field, 4 Weyl spinors, and 6 scalars, all in the adjoint representation. For expanded gauge symmetries not manifested in ten dimensions, what is still obtained due to supersymmetry is the same $N=4$ vector multiplet. In compactification with $N=4$ supersymmetry, because fermions must be in the adjoint representation of the gauge group, it cannot yield the Standard Model. We will explain in detail in section 16.2 that one gravitino is good, but 4 gravitinos are excessive. We will see in Chapter 16 that a relatively simple orbifold compactification reduces this symmetry to $N=1$ and gives a relatively realistic spectrum.
+In ten dimensions, the only fields carrying gauge charges are the gauge fields and gauginos. They reduce to an $N=4$ vector multiplet—a gauge field, 4 Weyl spinors, and 6 scalars, all in the adjoint representation. For enhanced gauge symmetries, which are not present in ten dimensions, supersymmetry still gives the same $N=4$ vector multiplet. In compactification with $N=4$ supersymmetry, because fermions must be in the adjoint representation of the gauge group, it cannot yield the Standard Model. One gravitino is good, but 4 gravitinos are excessive, as section 16.2 of Polchinski's book explains in detail. The same chapter shows that a relatively simple orbifold compactification reduces this symmetry to $N=1$ and gives a relatively realistic spectrum.
 
 \subsection*{Supersymmetry and BPS states}
 
-Thinking for a moment shows that the supersymmetry algebra of toroidally compactified theories must take the following form
+Thinking for a moment shows that the supersymmetry algebra of toroidally compactified theories must take the following form\footnote{A projection operator is left out for clarity. All spinor indices in this equation are in the $\mathbf{16}$.}
 \begin{equation}
 	\{Q_{\alpha},Q^{\dag}_{\beta}\} = 2P_{\mu}(\Gamma^{\mu}\Gamma^{0})_{\alpha\beta} +2P_{Rm}(\Gamma^{m}\Gamma^{0})_{\alpha\beta} \:. \label{11.6.23}
 \end{equation}
-It differs from the simple dimensional reduction of the ten-dimensional algebra in that we replaced $P_{m}$ with $P_{Rm}$, namely the total right-moving momentum $k_{Rm}$ of all strings in a given state. They are equal only when the total winding number is zero. This algebra must take this form because spacetime supersymmetry only involves the right-moving part of the heterotic string.
+It differs from the simple dimensional reduction of the ten-dimensional algebra in that we replaced $P_{m}$ with $P_{Rm}$, namely the total right-moving momentum $k_{Rm}$ of all strings in a given state. They are equal only when the total winding number is zero. A direct derivation of (\ref{11.6.23}) from the string needs tools that we develop only in the next chapter. The algebra must nevertheless take this form, because spacetime supersymmetry only involves the right-moving part of the heterotic string.
 
-We now look for \emph{Bogomolnyi-Prasad-Sommerfield} (BPS) states, namely states annihilated by certain $Q_{\alpha}$. For a single string of mass $M$, take the vacuum expectation value of algebra (\ref{11.6.23}) on any state $\lvert \psi\rangle$ in the rest frame. The left side is a non-negative matrix. The right side is
+We now look for \emph{Bogomolnyi-Prasad-Sommerfield} (BPS) states, namely states annihilated by certain $Q_{\alpha}$. For a single string of mass $M$, take the expectation value of algebra (\ref{11.6.23}) in any state $\lvert \psi\rangle$ in the rest frame. The left side is a non-negative matrix. The right side is
 \begin{equation}
 	2(M+k_{Rm}\Gamma^{m}\Gamma^{0})_{\alpha\beta} \:. \label{11.6.24}
 \end{equation}
@@ -1865,7 +1876,7 @@ with each of the two signs accounting for half. Thus BPS states have $M^{2}=k_{R
 		\begin{equation*}
 			2P_{\mu}\Gamma^{\mu}\Gamma^{0}=2(-M)(\Gamma^{0})^{2}=2M\:,
 		\end{equation*}
-		which gives (\ref{11.6.24}). Let $K=k_{Rm}\Gamma^{m}\Gamma^{0}$. Then
+		which gives (\ref{11.6.24}). Write $K=k_{Rm}\Gamma^{m}\Gamma^{0}$. Then
 		\begin{align*}
 			K^{2}&=k_{Rm}k_{Rn}\,\Gamma^{m}\Gamma^{0}\Gamma^{n}\Gamma^{0}\eqs{1}-k_{Rm}k_{Rn}\,\Gamma^{m}\Gamma^{n}(\Gamma^{0})^{2}
 			=k_{Rm}k_{Rn}\,\Gamma^{m}\Gamma^{n}\eqs{2}k_{R}^{2}\:,\\
@@ -1897,20 +1908,20 @@ or
 		At (1) $k_{L}^{2}$ includes the 16 internal components $k_{L}^{I}$, so $k_{L}^{2}-k_{R}^{2}=k\circ k$. At (2) the lattice identity $\frac{\alpha'}{2}k\circ k=2n_{m}w^{m}+q^{2}$ from the box following (\ref{11.6.17a})--(\ref{11.6.17c}) was used. The condition is independent of the moduli $G$, $B$, $A$. Since $N\geq0$, BPS states need $n_{m}w^{m}+\frac{1}{2}q^{2}\leq1$. For $N=0$ these are the states with $n\cdot w+\frac{1}{2}q^{2}=1$.
 	\end{remark}
 \end{tcolorbox}
-Any left-moving oscillator states are possible as long as compactified momentum and winding number satisfy condition (\ref{11.6.28}). For any given left-moving state, the 16 left-moving states $\mathbf{8}_{v}+\mathbf{8}$ form an extremely short multiplet of the supersymmetry algebra, as opposed to the 256 states in a normal massive multiplet.
+Any left-moving oscillator states are possible as long as compactified momentum and winding number satisfy condition (\ref{11.6.28}). For any given left-moving state, the 16 right-moving states $\mathbf{8}_{v}+\mathbf{8}$ form an ultrashort multiplet of the supersymmetry algebra, as opposed to the 256 states in a normal massive multiplet.
 
 Now let's look at the ten-dimensional origin of the modified supersymmetry algebra (\ref{11.6.23}). Rewrite this algebra as
 \begin{equation}
 	\{Q_{\alpha},Q^{\dag}_{\beta}\}=2P_{M}(\Gamma^{M}\Gamma^{0})_{\alpha\beta}-2\frac{\Delta X_{m}}{2\pi\alpha^{\prime}}(\Gamma^{m}\Gamma^{0})_{\alpha\beta}\:,\label{11.6.29}
 \end{equation}
-where $\Delta X^{m}$ is the total winding number of the string. Examine the limit where the compactification radius becomes macroscopically visible, which makes a wound string also macroscopically visible. The central charge term in the supersymmetry algebra must be proportional to a conserved charge, so we seek a charge proportional to the string length $\Delta X$. In fact, the coupling of the string with the antisymmetric tensor is
+where $\Delta X^{m}$ is the total winding of the string, measured as a length. Examine the limit where the compactification radius becomes macroscopically visible, which makes a wound string also macroscopically visible. The central charge term in the supersymmetry algebra must be proportional to a conserved charge, so we seek a charge proportional to the string length $\Delta X$. In fact, the coupling of the string with the antisymmetric tensor is
 \begin{subequations}
 	\begin{align}
 		\frac{1}{2\pi\alpha^{\prime}}\int_{M} B &=\frac{1}{2}\int \dif^{10}x\:j^{MN}(x)B_{MN}(x) \label{11.6.30a} \\
 		j^{MN}(x) &= \frac{1}{2\pi\alpha^{\prime}} \int_{M}\dif^{2}\sigma\: (\partial_{1}X^{M}\partial_{2}X^{N}-\partial_{1}X^{N}\partial_{2}X^{M})\delta^{10}(x-X(\sigma))\:.\label{11.6.30b}
 	\end{align}
 \end{subequations}
-Integrating the current at a fixed time gives the charge
+This is the natural generalization of the gauge coupling of a point particle (section B.4 of Polchinski's book). Integrating the current at a fixed time gives the charge
 \begin{equation}
 	Q^{M} = \int\dif^{9}x\:j^{M0}=\frac{1}{2\pi\alpha^{\prime}}\int\dif X^{M} \:, \label{11.6.31}
 \end{equation}
@@ -1946,4 +1957,4 @@ the integral along the worldline of the string. The entire supersymmetry algebra
 
 In ten-dimensional non-compact spacetime, charge (\ref{11.6.31}) is zero for a finite closed string but non-zero for an infinitely long string; for example, an infinitely long string can serve as a limit of a wound string as $R\to\infty$. It is usually useful to consider such a macroscopic string, which clearly has infinite total mass and total charge, but the mean value per unit length is finite. In compactification, the combination $P_{m}-Q_{m}$ is the right-moving gauge charge. Left-moving charges do not appear in the supersymmetry algebra.
 
-A natural question is whether algebra (\ref{11.6.32}) is now complete; in fact, it is not. Examine compactification to four-dimensional spacetime at a general point in moduli space, where the gauge group breaks to $U(1)^{28}$. In grand unified theories where the $U(1)$ of the Standard Model is embedded in a simple group, there are always magnetic monopoles generated from the quantization of topologically non-trivial classical solutions. String theory is not an ordinary grand unified theory, but it also has magnetic monopoles. Compactification of heterotic strings gives three kinds of gauge symmetries: ten-dimensional symmetry, Kaluza-Klein symmetry, and antisymmetric tensor symmetry. For each symmetry, there is a corresponding monopole solution: the 't Hooft-Polyakov monopole solution, the Kaluza-Klein monopole, and the $H$-monopole. Of course, since various charges can be exchanged by $O(22,6,\mathds{Z}) T$-duality, monopoles must be similarly so. Monopole charges appear in the supersymmetry algebra; in the current case, they still appear in the right-moving charges. In low-energy supergravity theory, there is a symmetry that exchanges electric and magnetic charges, so they must appear in the supersymmetry algebra in a symmetric way.
+A natural question is whether algebra (\ref{11.6.32}) is now complete; in fact, it is not. Examine compactification to four-dimensional spacetime at a general point in moduli space, where the gauge group breaks to $U(1)^{28}$. In grand unified theories where the $U(1)$ of the Standard Model is embedded in a simple group, there are always magnetic monopoles generated from the quantization of topologically non-trivial classical solutions. String theory is not an ordinary grand unified theory, but it also has magnetic monopoles. Compactification of heterotic strings gives three kinds of gauge symmetries: ten-dimensional symmetry, Kaluza-Klein symmetry, and antisymmetric tensor symmetry. For each symmetry, there is a corresponding monopole solution: the 't Hooft-Polyakov monopole solution, the Kaluza-Klein monopole, and the $H$-monopole. Of course, since various charges can be exchanged by $O(22,6,\mathds{Z})$ $T$-duality, monopoles must be similarly so. Monopole charges appear in the supersymmetry algebra; in the current case, it is again the right-moving charges that appear. In low-energy supergravity theory, there is a symmetry that exchanges electric and magnetic charges, so they must appear in the supersymmetry algebra in a symmetric way. We will discuss similar central charge terms at length in chapter~\hyperref[cha:13]{13}.

@@ -19,7 +19,7 @@ which means we need to prove that the amplitudes follow BRST invariance: only BR
 For the latter, we gave a general discussion in Section \ref{sec:5.4}, but it can be explained more clearly here.
 
 Before entering the general analysis, let us recall some useful results for calculations.
-Suppose we have $d$ infinite flat dimensions, and the tachyon vertex operator is normalized to
+Suppose we have $d$ infinite flat dimensions and the rest compact (or replaced by a compact unitary CFT), and the tachyon vertex operator is normalized to
 \begin{equation}
 	g_{\mathrm{c}, d} :\mathrel{\me^{\mi k \cdot X}}: \:. \label{9.1.1}
 \end{equation}
@@ -49,7 +49,7 @@ Repeating the tachyon pole calculation \eqref{6.6.7} gives the normalization
 		\end{align*}
 		At (1) the ghost and matter CFTs decouple. At (2) the zero-mode results above were inserted. At (3) $C_{S_2}=8\pi/\alpha' g^2_{\mathrm{c},d}$.
 
-		For one direction on a circle of radius $R$, the zero-mode integral over $x^{25}$ gives $\int_0^{2\pi R}\dif x^{25}\,\me^{\mi k_{25}x^{25}}=2\pi R\,\delta_{k_{25},0}$ in place of $2\pi\delta(k_{25})$. Hence
+		For one direction on a circle of radius $R$, the zero-mode integral over $x^{25}$ gives $\int_0^{2\pi R}\dif x^{25}\,\me^{\mi k_{25}x^{25}}=2\pi R\,\delta_{k_{25},0}$ in place of $2\pi\delta(k_{25})$. So
 		\begin{gather*}
 			\frac{(2\pi)^{26}\delta^{26}(k)}{g_{\mathrm{c}}^2}\;\longrightarrow\;\frac{2\pi R}{g_{\mathrm{c}}^2}(2\pi)^{25}\delta^{25}(k)\,\delta_{k_{25},0}
 			\equiv\frac{(2\pi)^{25}\delta^{25}(k)\,\delta_{k_{25},0}}{g_{\mathrm{c},25}^2}\\
@@ -58,7 +58,7 @@ Repeating the tachyon pole calculation \eqref{6.6.7} gives the normalization
 		which is the example quoted after \eqref{9.1.1}.
 	\end{remark}
 \end{tcolorbox}
-All normalization constants in all S-matrices are written as $g_{\mathrm{c}, d}=\kappa_{d} / 2 \pi$.
+So all normalization constants in the S-matrix are given in terms of $g_{\mathrm{c}, d}=\kappa_{d} / 2 \pi$.
 
 \subsection*{Three-point amplitudes}
 
@@ -133,7 +133,7 @@ Then for the scattering matrix $T$, unitarity implies
 			\quad\Longrightarrow\quad
 			T_{mp}-T^{*}_{pm} \eqs{2} \mi\sum_n T_{mn}T^{*}_{pn} .
 		\end{align*}
-		At (1) the identity was cancelled and the equation multiplied by $-\mi$. At (2) the $mp$ matrix element was taken, using $(T^\dagger)_{mp}=T^{*}_{pm}$ and $(TT^\dagger)_{mp}=\sum_n T_{mn}(T^\dagger)_{np}=\sum_n T_{mn}T^{*}_{pn}$. The right side is quadratic in $T$, so at lowest order in the coupling (three-point, sphere) it vanishes and the condition is simply $T_{mp}=T^{*}_{pm}$.
+		At (1) the identity was cancelled and the equation multiplied by $-\mi$. At (2) the $mp$ matrix element was taken, using $(T^\dagger)_{mp}=T^{*}_{pm}$ and $(TT^\dagger)_{mp}=\sum_n T_{mn}(T^\dagger)_{np}=\sum_n T_{mn}T^{*}_{pn}$. The right side is quadratic in $T$, so at lowest order in the coupling (three-point, sphere) it vanishes and the condition is $T_{mp}=T^{*}_{pm}$.
 	\end{remark}
 \end{tcolorbox}
 
@@ -156,7 +156,7 @@ Then the conjugation of the path integral gives
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{remark}
-		Conventions. For a vertex operator $A$, let $A^{\natural}$ denote $A$ with every explicit factor of $\mi$ complex conjugated and the order of all Grassmann factors kept. By the remark after \eqref{9.1.14}, $\hat{\mathscr V}_{-i}=\hat{\mathscr V}_i^{\natural}$: the explicit minus sign in \eqref{9.1.14} undoes the reversal $\tilde c c\to c\tilde c$ contained in the Euclidean conjugate. Write $\langle\cdots\rangle_{\mathrm E}$ for the sphere correlator before the $X^0$ contour is rotated. Its integrand is real, so $\langle A_1^\natural\cdots A_n^\natural\rangle_{\mathrm E}=\langle A_1\cdots A_n\rangle_{\mathrm E}^{*}$. The rotation of the $X^0$ zero mode multiplies every sphere correlator by one overall factor, $\langle\cdots\rangle=\mi\langle\cdots\rangle_{\mathrm E}$ (the $\mi$ of \eqref{6.2.6}). Then
+		Conventions. For a vertex operator $A$, we write $A^{\natural}$ for $A$ with every explicit factor of $\mi$ complex conjugated and the order of all Grassmann factors kept. By the remark after \eqref{9.1.14}, $\hat{\mathscr V}_{-i}=\hat{\mathscr V}_i^{\natural}$: the explicit minus sign in \eqref{9.1.14} undoes the reversal $\tilde c c\to c\tilde c$ contained in the Euclidean conjugate. Write $\langle\cdots\rangle_{\mathrm E}$ for the sphere correlator before the $X^0$ contour is rotated. Its integrand is real, so $\langle A_1^\natural\cdots A_n^\natural\rangle_{\mathrm E}=\langle A_1\cdots A_n\rangle_{\mathrm E}^{*}$. The rotation of the $X^0$ zero mode multiplies every sphere correlator by one overall factor, $\langle\cdots\rangle=\mi\langle\cdots\rangle_{\mathrm E}$ (the $\mi$ of \eqref{6.2.6}). Then
 		\begin{align*}
 			\bigl\langle \hat{\mathscr V}'_1\hat{\mathscr V}_2\hat{\mathscr V}_3\bigr\rangle
 			\eqs{1} \mi\bigl\langle \hat{\mathscr V}'_1\hat{\mathscr V}_2\hat{\mathscr V}_3\bigr\rangle_{\mathrm E}
@@ -271,7 +271,7 @@ Elsewhere, it is defined as in \eqref{6.6.7}:
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{remark}
-		Let $a=\frac{\alpha'}{4}(k^2+m^2)$ and $\tilde a=\frac{\alpha'}{4}(k^2+\tilde m^2)$, so that $a-\tilde a=N-\tilde N\in\mathbb Z$. With $z=r\me^{\mi\theta}$ and the measure $\dif^2z=2\,\dif x\,\dif y=2r\,\dif r\,\dif\theta$,
+		Define $a=\frac{\alpha'}{4}(k^2+m^2)$ and $\tilde a=\frac{\alpha'}{4}(k^2+\tilde m^2)$, so that $a-\tilde a=N-\tilde N\in\mathbb Z$. With $z=r\me^{\mi\theta}$ and the measure $\dif^2z=2\,\dif x\,\dif y=2r\,\dif r\,\dif\theta$,
 		\begin{align*}
 			\int_{|z|<1}\dif^2z\,z^{a-1}\bar z^{\tilde a-1}
 			&\eqs{1} 2\int_0^1\dif r\,r^{a+\tilde a-1}\int_0^{2\pi}\dif\theta\,\me^{\mi(a-\tilde a)\theta}
@@ -281,13 +281,13 @@ Elsewhere, it is defined as in \eqref{6.6.7}:
 		At (1) $z^{a-1}\bar z^{\tilde a-1}=r^{a+\tilde a-2}\me^{\mi(a-\tilde a)\theta}$. At (2) the angular integral of an integer power of $\me^{\mi\theta}$ projects onto $a=\tilde a$, and the radial integral converges only for $\operatorname{Re}(a+\tilde a)>0$. At (3) $a=\tilde a$. The integral converges for every intermediate state if $a>0$ for the lightest one, the tachyon with $m^2=-4/\alpha'$, i.e.\ $k^2>4/\alpha'$, which is \eqref{9.1.21}. Elsewhere the right side is its analytic continuation. Continuing from large positive $k^2+m^2$ into the physical region past the pole defines the pole with the Feynman prescription $k^2+m^2-\mi\epsilon$.
 	\end{remark}
 \end{tcolorbox}
-This can be thought of as an analytic continuation from large positive $m^{2}$ values. Similarly, the integral for $z \rightarrow \infty$ converges for $(k_{1}+k_{4})^{2}>4 / \alpha^{\prime}$, 
+This can be thought of as an analytic continuation from large positive $m^{2}$ values, with $m^{2}$ kept slightly below the real axis. Similarly, the integral for $z \rightarrow \infty$ converges for $(k_{1}+k_{4})^{2}>4 / \alpha^{\prime}$, 
 and is defined elsewhere by analytic continuation. If studying the limit $z \rightarrow 1$, \eqref{9.1.20} is useless. Instead, use the symmetry of the amplitude to swap vertex operators 2 and 3.
 Then the integral for $z \rightarrow 1$ is defined by analytic continuation from the convergence region $(k_{1}+k_{3})^{2}>4 / \alpha^{\prime} $.
 
 After integrating \eqref{9.1.20} as in \eqref{9.1.22}, the amplitude is expressed as a series of $s$ and $u$ poles. We know from Chapter \ref{cha:6} that this amplitude also has $t$ poles, but this is not obvious: 
 they come from the divergence of the infinite sum.
-A similar open string amplitude $I(s, t)$ has $s$ and $t$ poles, but it can be written as an infinite sum of $s$ or $t$. 
+A similar open string amplitude $I(s, t)$ has $s$ and $t$ poles, but it can be written as an infinite sum of terms with poles only in $s$, or only in $t$. 
 This property is called \emph{duality}, or \emph{world-sheet duality}. We can think of it as arising from cutting the world-sheet along different curves, which represents summing over intermediate states in different ways. 
 Another example is summing over open string states to give closed string poles on the cylinder.
 
@@ -323,7 +323,7 @@ Non-zero commutators include
 	\end{remark}
 \end{tcolorbox}
 They are total derivatives, illustrating the general principle \eqref{5.4.6}: the coupling of a null state is proportional to the derivative on the moduli space. We saw such an example for the massless vertex operators in Section \ref{sec:6.6}. 
-In that example, the integral vanished due to the cancellation of the propagator. The integral at $z \rightarrow 0$ is obtained by analytic continuation from large positive $(k_{1} + k_{2})^{2}$. 
+As in that example, the integral vanishes by the canceled propagator argument. The integral at $z \rightarrow 0$ is obtained by analytic continuation from large positive $(k_{1} + k_{2})^{2}$. 
 The surface term is identically zero there, so it is zero everywhere by analyticity. The same discussion applies to other limits of the moduli space.
 For the four-point amplitude on the sphere, the unitarity condition is
 \begin{align}
@@ -349,7 +349,7 @@ For the four-point amplitude on the sphere, the unitarity condition is
 		which is the last line, since $\mi(-\mi)^2=-\mi$. At (1) the reality condition \eqref{9.1.13} was used, $T_{pn}^{*}=T_{S_2}(-5;3;4)$. At (2) each three-point amplitude was converted by \eqref{9.1.6} with $S=\mi T$, i.e.\ $T_{S_2}(1;2;3)=-\mi\,\me^{-2\lambda}\lAngle\hat{\mathscr V}_1|\hat{\mathscr V}_2(1,1)|\hat{\mathscr V}_3\rangle$. The two permutations are the other pairings, $13$--$24$ and $14$--$23$.
 	\end{remark}
 \end{tcolorbox}
-Intermediate particles are on-shell, and the sum over $j_{5}$ covers all ways to split 1234 into two pairs: 12-34, 13-24, and 14-23.
+Intermediate particles are on-shell, the sum over $j_{5}$ runs over a complete set of physical states, and the right side is summed over all ways to split 1234 into two pairs: 12-34, 13-24, and 14-23.
 
 \eqref{9.1.24} is what we want to prove. Using the real condition \eqref{9.1.13} in the matrix element \eqref{9.1.20}, the left side of \eqref{9.1.24} is zero within the $z$ integration convergence region.
 The non-zero part comes from the $\mi \epsilon$ introduced during analytic continuation:
@@ -363,7 +363,7 @@ Therefore
 	&\quad =\frac{16 \pi^{2} \mi}{\alpha^{\prime} \me^{2 \lambda}} 
 	\sum_{i, i^{\prime}} \delta_{m_{i}^{2}, \tilde{m}_{i}^{2}} \delta(k_{i}^{2}+m_{i}^{2})
 	\lAngle\hat{\mathscr{V}}_{1}|\hat{\mathscr{V}}_{2}(1,1) b_{0} \tilde{b}_{0}|
-	i\rAngle \mathscr{G}^{i i^{\prime}} 
+	i\rangle \mathscr{G}^{i i^{\prime}} 
 	\lAngle i^{\prime} |\hat{\mathscr{V}}_{3}(1,1)| \hat{\mathscr{V}}_{4}\rangle \nonumber \\
 	&\qquad +\text{2 permutations.} \label{9.1.26}
 \end{align}
@@ -373,16 +373,16 @@ Therefore
 		\begin{equation*}
 			\frac{1}{x-\mi\epsilon}-\frac{1}{x+\mi\epsilon}=\frac{2\mi\epsilon}{x^2+\epsilon^2}\;\xrightarrow{\;\epsilon\to0\;}\;2\pi\mi\,\delta(x),
 		\end{equation*}
-		since $\epsilon/(x^2+\epsilon^2)$ has unit area $\pi$ and shrinks to $x=0$.
+		since $\epsilon/(x^2+\epsilon^2)$ has area $\pi$ and shrinks to $x=0$.
 
-		Now let $F(x)$, with $x=k_i^2+m_i^2$, be the analytic function that the $z$ integral defines in its convergence region. The remark after \eqref{9.1.15} gives $S=-S_{-}^{*}$ there, hence $T=-\mi S$ equals $T_{-}^{*}$. Both sides are analytic, so the identity continues everywhere. The physical amplitudes are boundary values: $T=F(x-\mi\epsilon)$, and complex conjugation reverses the prescription, $T_{-}^{*}=F(x+\mi\epsilon)$. The difference is therefore the discontinuity across the poles, which comes from the $|z|<1$ region of \eqref{9.1.20} integrated by \eqref{9.1.22} (with $\hat{\mathscr V}_{3}(1,1)|\hat{\mathscr V}_4\rangle$ and $\hat{\mathscr V}_4(1,1)|\hat{\mathscr V}_3\rangle$ equal by the M\"obius map $z\to1-z$). Writing $M_{ii'}=\lAngle\hat{\mathscr V}_1|\hat{\mathscr V}_2 b_0\tilde b_0|i\rangle\mathscr G^{ii'}\lAngle i'|\hat{\mathscr V}_3(1,1)|\hat{\mathscr V}_4\rangle$,
+		Now take $F(x)$, with $x=k_i^2+m_i^2$, to be the analytic function that the $z$ integral defines in its convergence region. The remark after \eqref{9.1.15} gives $S=-S_{-}^{*}$ there, so $T=-\mi S$ equals $T_{-}^{*}$. Both sides are analytic, so the identity continues everywhere. The physical amplitudes are boundary values: $T=F(x-\mi\epsilon)$, and complex conjugation reverses the prescription, $T_{-}^{*}=F(x+\mi\epsilon)$. The difference is therefore the discontinuity across the poles, which comes from the $|z|<1$ region of \eqref{9.1.20} integrated by \eqref{9.1.22} (with $\hat{\mathscr V}_{3}(1,1)|\hat{\mathscr V}_4\rangle$ and $\hat{\mathscr V}_4(1,1)|\hat{\mathscr V}_3\rangle$ equal by the M\"obius map $z\to1-z$). Writing $M_{ii'}=\lAngle\hat{\mathscr V}_1|\hat{\mathscr V}_2 b_0\tilde b_0|i\rangle\mathscr G^{ii'}\lAngle i'|\hat{\mathscr V}_3(1,1)|\hat{\mathscr V}_4\rangle$,
 		\begin{align*}
 			&T_{S_2}(1;2;3;4)-T_{S_2}(-1;-2;-3;-4)^{*}\\
 			&\qquad\eqs{1} -\mi\,\me^{-2\lambda}\frac{8\pi}{\alpha'}\sum_{i,i'}\delta_{m_i^2,\tilde m_i^2}M_{ii'}\Bigl[\frac{1}{x_i-\mi\epsilon}-\frac{1}{x_i+\mi\epsilon}\Bigr]+\cdots\\
 			&\qquad\eqs{2} -\mi\cdot2\pi\mi\,\frac{8\pi}{\alpha'}\me^{-2\lambda}\sum_{i,i'}\delta_{m_i^2,\tilde m_i^2}\delta(x_i)M_{ii'}+\cdots\\
 			&\qquad=\boxed{\frac{16\pi^2}{\alpha'\me^{2\lambda}}}\sum_{i,i'}\delta_{m_i^2,\tilde m_i^2}\delta(k_i^2+m_i^2)M_{ii'}+\cdots .
 		\end{align*}
-		At (1) $T=-\mi S$ with $S=\me^{-2\lambda}\int\dif^2z\langle\cdots\rangle$, the pole part of the $|z|<1$ region was taken from \eqref{9.1.22}, and the dots are the two other channels. At (2) \eqref{9.1.25} was used. Note that $-\mi\cdot2\pi\mi=2\pi$ is real, so this chain gives the prefactor $16\pi^2/\alpha'\me^{2\lambda}$ without the explicit $\mi$ printed in \eqref{9.1.26}. The next box shows that this real prefactor, combined with \eqref{9.1.28}, reproduces exactly the $-\mi\me^{-4\lambda}$ of \eqref{9.1.24}. With the extra $\mi$ the two sides would differ by a factor $\mi$, so the $\mi$ in \eqref{9.1.26} should be dropped.
+		At (1) $T=-\mi S$ with $S=\me^{-2\lambda}\int\dif^2z\langle\cdots\rangle$, the pole part of the $|z|<1$ region was taken from \eqref{9.1.22}, and the dots are the two other channels. At (2) \eqref{9.1.25} was used. Note that $-\mi\cdot2\pi\mi=2\pi$ is real, so this chain gives the prefactor $16\pi^2/\alpha'\me^{2\lambda}$ without the explicit $\mi$ printed in \eqref{9.1.26}. The next box shows that this real prefactor, combined with \eqref{9.1.28}, reproduces the $-\mi\me^{-4\lambda}$ of \eqref{9.1.24}. With the extra $\mi$ the two sides would differ by a factor $\mi$, so the $\mi$ in \eqref{9.1.26} should be dropped.
 	\end{remark}
 \end{tcolorbox}
 This is very close to the desired unitarity relation \ref{9.1.24}, requiring a bit of manipulation to complete the result. The index $i$ in the sum \eqref{9.1.26} runs over the complete basis of string states, marking internal states and momenta:
@@ -392,7 +392,7 @@ This is very close to the desired unitarity relation \ref{9.1.24}, requiring a b
 \end{equation}
 The $\delta$-function introduced in \eqref{9.1.26} along with the $b_{0} \tilde{b}_{0}$ factor projects onto the space $\hat{\mathscr{H}}$ annihilated by $L_{0}, \tilde{L}_{0}, b_{0}$ and $\tilde{b}_{0}$, which was introduced in the discussion of BRST cohomology. Therefore
 \begin{align}
-	&\sum_{i, i^{\prime}} \delta_{m_{i}^{2}, \tilde{m}_{i}}^{2} \delta(k_{i}^{2}+m_{i}^{2}) b_{0} \tilde{b}_{0}
+	&\sum_{i, i^{\prime}} \delta_{m_{i}^{2}, \tilde{m}_{i}^{2}} \delta(k_{i}^{2}+m_{i}^{2}) b_{0} \tilde{b}_{0}
 	|i\rangle \mathscr{G}^{i i^{\prime}}\lAngle i^{\prime}|
 	\nonumber  \\
 	&\qquad =\delta_{L_{0}, \tilde{L}_{0}} \delta(4 L_{0} / \alpha^{\prime}) b_{0} \tilde{b}_{0}  \nonumber \\
@@ -408,7 +408,7 @@ The normalization of the basis $|\mathscr{V}_{j}(k)\rangle$ can be derived from 
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{remark}
-		Conventions. In \eqref{9.1.28} and \eqref{9.1.29} the bra $\lAngle\overline{\hat{\mathscr V}_j(k)}|$ is taken with its ghost factor in the order $\tilde c c$ used in \eqref{9.1.3}. By \eqref{9.1.14} and the remark after \eqref{9.1.15}, this is the bra of $\hat{\mathscr V}_{-j}(k)=\tilde c c\,\overline{\mathscr V_j(k)}$. This is the convention in which the printed sign of \eqref{9.1.29} follows from \eqref{9.1.3}. Reversing the ghost order flips the signs of \eqref{9.1.28} and \eqref{9.1.29} together and leaves every physical statement unchanged.
+		Conventions. In \eqref{9.1.28} and \eqref{9.1.29} the bra $\lAngle\overline{\hat{\mathscr V}_j(k)}|$ is taken with its ghost factor in the order $\tilde c c$ used in \eqref{9.1.3}. By \eqref{9.1.14} and the remark after \eqref{9.1.15}, this is the bra of $\hat{\mathscr V}_{-j}(k)=\tilde c c\,\overline{\mathscr V_j(k)}$. This is the convention in which the printed sign of \eqref{9.1.29} follows from \eqref{9.1.3}. Reversing the ghost order flips the signs of \eqref{9.1.28} and \eqref{9.1.29} together and changes no physical result.
 
 		\emph{Normalization \eqref{9.1.29}.} Between the ghost ground states only the zero modes of $c(1)=\sum_n c_n$ and $\tilde c(1)$ contribute, so $\lAngle\hat{\mathscr V}_{-j}|\tilde c_0c_0|\hat{\mathscr V}_{j'}\rangle=\lim_{z_1\to\infty}\langle\hat{\mathscr V}_{-j}(z_1)\,\tilde c c(1)\,\hat{\mathscr V}_{j'}(0)\rangle$; no conformal factor appears because $\hat{\mathscr V}$ has weight $(0,0)$. The matter two-point function is fixed by the OPE \eqref{9.1.2}, $\overline{\mathscr V_j}(z_1)\mathscr V_{j'}(z_3)\to\delta_{jj'}g_{\mathrm c,d}^2|z_{13}|^{-4}\times(\text{identity with momentum }k'-k)$. Then
 		\begin{align*}
@@ -419,7 +419,7 @@ The normalization of the basis $|\mathscr{V}_{j}(k)\rangle$ can be derived from 
 		\end{align*}
 		At (1) \eqref{9.1.3} was used for the ghosts and the leftover exponential. Multiplying by $\me^{2\lambda}$ gives \eqref{9.1.29}. Call this normalization $\mathcal N=8\pi\mi\me^{2\lambda}/\alpha'$.
 
-		\emph{Projector \eqref{9.1.28}.} For each $|v\rangle\equiv|\hat{\mathscr V}_j(k)\rangle\in\hat{\mathscr H}$ the states $|v\rangle$ and $|w\rangle=\tilde c_0c_0|v\rangle$ both appear in the complete basis. The only nonvanishing pairing of $|w\rangle$ is with the bra $\lAngle v_-|\equiv\lAngle\hat{\mathscr V}_{-j}(k)|$, namely $\mathcal N$ times the momentum $\delta$-function. Completeness therefore contains $|w\rangle\lAngle v_-|/\mathcal N$. Moreover
+		\emph{Projector \eqref{9.1.28}.} For each $|v\rangle\equiv|\hat{\mathscr V}_j(k)\rangle\in\hat{\mathscr H}$ the states $|v\rangle$ and $|w\rangle=\tilde c_0c_0|v\rangle$ both appear in the complete basis. The only bra with a nonzero product with $|w\rangle$ is $\lAngle v_-|\equiv\lAngle\hat{\mathscr V}_{-j}(k)|$, and the product is $\mathcal N$ times the momentum $\delta$-function. Completeness therefore contains $|w\rangle\lAngle v_-|/\mathcal N$. Moreover
 		\begin{gather*}
 			b_0\tilde b_0\tilde c_0c_0|v\rangle\eqs{2} b_0c_0|v\rangle\eqs{2}|v\rangle ,\\
 			b_0\tilde b_0|v\rangle=b_0\tilde b_0c_0|v\rangle=b_0\tilde b_0\tilde c_0|v\rangle=0 ,
@@ -463,7 +463,7 @@ Then
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{remark}
-		Both sides are linear, so it suffices to check \eqref{9.1.31} on each of the three kinds of basis vectors. Use $Q_{\mathrm B}|b\rangle_{\mathrm P}=0$, $Q_{\mathrm B}|a\rangle_{\mathrm U}=|a\rangle_{\mathrm N}$ and $Q_{\mathrm B}|a\rangle_{\mathrm N}=Q_{\mathrm B}^2|a\rangle_{\mathrm U}=0$:
+		Both sides are linear, so we check \eqref{9.1.31} on each of the three kinds of basis vectors. Use $Q_{\mathrm B}|b\rangle_{\mathrm P}=0$, $Q_{\mathrm B}|a\rangle_{\mathrm U}=|a\rangle_{\mathrm N}$ and $Q_{\mathrm B}|a\rangle_{\mathrm N}=Q_{\mathrm B}^2|a\rangle_{\mathrm U}=0$:
 		\begin{align*}
 			\bigl(\mathscr P+Q_{\mathrm B}\mathscr U+\mathscr UQ_{\mathrm B}\bigr)|b\rangle_{\mathrm P}&=|b\rangle_{\mathrm P}+Q_{\mathrm B}\cdot0+\mathscr U\cdot0=|b\rangle_{\mathrm P},\\
 			\bigl(\mathscr P+Q_{\mathrm B}\mathscr U+\mathscr UQ_{\mathrm B}\bigr)|a\rangle_{\mathrm U}&=0+Q_{\mathrm B}\cdot0+\mathscr U|a\rangle_{\mathrm N}=|a\rangle_{\mathrm U},\\
@@ -472,21 +472,21 @@ Then
 		Inserting $1$ between the two three-point matrix elements in the last form of the previous box turns the sum over $\hat{\mathscr H}$ into three pieces. The $\mathscr P$ piece is the sum over the BRST cohomology, which is the physical sum in \eqref{9.1.24}. The other two pieces are $\lAngle\hat{\mathscr V}_1|\hat{\mathscr V}_2|Q_{\mathrm B}(\cdots)\rangle$ and $\lAngle(\cdots)Q_{\mathrm B}|\hat{\mathscr V}_3|\hat{\mathscr V}_4\rangle$, three-point amplitudes with one BRST-null state. They vanish by \eqref{9.1.8}.
 	\end{remark}
 \end{tcolorbox}
-Inserting this decomposition into the factorization relation. The first term projects each state into each cohomology state, and the physical spectrum appears in the unitary sum.
+We insert this decomposition into the factorization relation. The first term projects onto one state from each cohomology class, which is the physical spectrum in the unitarity sum.
 The second and third terms both contain $Q_{\mathrm{B}}$, which are zero due to the previous discussion on the decoupling of null states. Thus unitarity is established.
 
 It is noteworthy that this discussion is very similar to the discussion of amplitudes in gauge theory being both Lorentz invariant and unitary. The covariant photon propagator:
 \begin{equation}
 	-\mi \frac{\eta^{\mu \nu}}{k^{2}} \:, \label{9.1.32}
 \end{equation}
-has negative eigenvalues for its numerator, corresponding to negative-norm intermediate states.
+has one negative eigenvalue in its numerator, corresponding to a negative-norm intermediate state.
 Choose any null vector $n^{\mu}$ such that $n \cdot k=1$, and perform the decomposition:
 \begin{equation}
 	\eta^{\mu \nu}=(\eta^{\mu \nu}-k^{\mu} n^{\nu}-n^{\mu} k^{\nu}) + k^{\mu} n^{\nu}+n^{\mu} k^{\nu} \:. \label{9.1.33}
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{remark}
-		Let $\Pi^\mu{}_\nu=\delta^\mu{}_\nu-k^\mu n_\nu-n^\mu k_\nu$, with $k^2=n^2=0$ and $n\cdot k=1$. Acting on $k$, on $n$, and on any $v$ with $v\cdot k=v\cdot n=0$:
+		Define $\Pi^\mu{}_\nu=\delta^\mu{}_\nu-k^\mu n_\nu-n^\mu k_\nu$, with $k^2=n^2=0$ and $n\cdot k=1$. Acting on $k$, on $n$, and on any $v$ with $v\cdot k=v\cdot n=0$:
 		\begin{align*}
 			\Pi k&=k-k(n\cdot k)-n(k\cdot k)\eqs{1}k-k=0,\\
 			\Pi n&=n-k(n\cdot n)-n(k\cdot n)\eqs{1}n-n=0,\qquad
@@ -499,8 +499,8 @@ When $k^{2}=0$, the first term has $d-2$ positive eigenvalues and no negative ei
 If the photon is coupled to a conserved current at both ends, the latter two terms are zero, so the unitarity relation is satisfied. 
 The decomposition \eqref{9.1.31} is a generalization of \eqref{9.1.33}: $k^{\mu} \rightarrow|a\rangle_{\mathrm{N}}$ and $n^{\mu} \rightarrow|a\rangle_{\mathrm{U}}$.
 
-We now summarize by reviewing how various general principles are illustrated in the examples. BRST-null states decouple, but after integration over the moduli space. 
-Potential surface terms from the latter vanish due to the cancellation of propagator discussion. The ghost treatment giving \eqref{9.1.19} has a natural explanation in the Riemann surface picture of Chapter \ref{cha:5}. 
+We now summarize by reviewing how various general principles are illustrated in the examples. BRST-null states decouple, but only after integration over the moduli space. 
+Potential surface terms from the latter vanish by the canceled propagator argument. The ghost treatment giving \eqref{9.1.19} has a natural explanation in the Riemann surface picture of Chapter \ref{cha:5}. 
 Consider the sphere with vertex operators at $0,1, z, \infty$.
 More specifically, take $|z|>1$, as in the second term of \eqref{9.1.19}. We can think of this sphere as consisting of two disks, 
 with coordinates $z_{1}$ and $z_{2}$. Place the vertex operators at $z_{1}=0,1$ and $z_{2}=0,1$, and connect the two disks with the equivalence relation $z_{1}=z / z_{2}$.
@@ -534,7 +534,7 @@ We can make this a bit more refined. View the sphere as the complex $z$-plane pl
 \end{equation}
 which depends on three complex parameters $U, V, K$. This is a Möbius transformation, specifically, it is holomorphic and 1-to-1.
 The points $U, V$ are fixed under $\gamma$. 
-Taking $|K|>1$, the plane extends from $U$ and contracts toward $V$. The fundamental domain of $\gamma$ is an annulus:
+Taking $|K|>1$, the plane expands away from $U$ and contracts toward $V$. The fundamental domain of $\gamma$ is an annulus:
 \begin{equation}
 	|K|^{-1/2} < \left|\frac{z-U}{z-V}\right| < |K|^{1/2} \:.
 	\label{9.2.2}
@@ -545,7 +545,7 @@ Taking $|K|>1$, the plane extends from $U$ and contracts toward $V$. The fundame
 		\begin{gather*}
 			w\cong\me^{2\pi\mi}w\;\Rightarrow\;\zeta\cong\zeta+1,\qquad
 			w\cong Kw\;\Rightarrow\;\zeta\cong\zeta+\frac{\ln K}{2\pi\mi},\\
-			\boxed{\tau=\frac{\ln K}{2\pi\mi}},\qquad \operatorname{Im}\tau=\frac{\ln|K|}{2\pi}>0 .
+			\boxed{\tau=-\frac{\ln K}{2\pi\mi}},\qquad \operatorname{Im}\tau=\frac{\ln|K|}{2\pi}>0 .
 		\end{gather*}
 		So $\zeta$ is the flat coordinate of a torus with modular parameter $\tau$. Here $|K|$ sets $\operatorname{Im}\tau$ and $\arg K$ sets the twist $\operatorname{Re}\tau$. Counting for $g=1$: $(U,V,K)$ are 3 complex parameters and the M\"obius group has 3. The M\"obius maps that commute with $\gamma$ fix $U$ and $V$, and in the $w$ frame they are $w\to\lambda w$, 1 complex parameter. So $3-3+1=1$ complex modulus, namely $\tau$, as stated.
 	\end{remark}
@@ -553,7 +553,7 @@ Taking $|K|>1$, the plane extends from $U$ and contracts toward $V$. The fundame
 Equating points under $\gamma$, gluing the inner and outer boundaries of the annulus \eqref{9.2.2} together, produces a torus. A group generated by $g$ elements \eqref{9.2.1} produces a surface of genus $g$, 
 with constraints on the parameters to ensure the sewing circles do not overlap.
 
-Every oriented closed Riemann surface can be obtained in this way. However, the region for the parameters is not simple, partly because the way certain moduli transformations work is very complex. 
+Every oriented closed Riemann surface can be obtained in this way. However, the region for the parameters is not simple, partly because some of the modular transformations act on them in a complicated way. 
 Riemann surfaces with boundaries and non-oriented Riemann surfaces can be obtained by dividing a closed Riemann surface by one or two reflections, as we illustrated in low genus examples.
 
 Let's see that the Schottky construction does indeed produce the expected number of moduli.
@@ -583,7 +583,7 @@ At higher genus, it gives surfaces of constant negative curvature. For all these
 			\operatorname{Im}z'=\frac{z'-\bar z'}{2\mi}\eqs{1}\frac{(ad-bc)(z-\bar z)}{2\mi|cz+d|^2}=\frac{\operatorname{Im}z}{|cz+d|^2},\\
 			\frac{\dif z'\dif\bar z'}{(\operatorname{Im}z')^2}&=\frac{\dif z\,\dif\bar z}{|cz+d|^4}\cdot\frac{|cz+d|^4}{(\operatorname{Im}z)^2}=\frac{\dif z\,\dif\bar z}{(\operatorname{Im}z)^2}.
 		\end{align*}
-		At (1) the fractions were brought over the common denominator $|cz+d|^2$, and reality of $a,b,c,d$ was used. The map preserves the upper half-plane because $\operatorname{Im}z'$ has the sign of $\operatorname{Im}z$. The matrices $\pm\begin{bmatrix}a&b\\c&d\end{bmatrix}$ give the same map, so the group is $SL(2,\mathds R)/\{\pm1\}=PSL(2,\mathds R)$. It has 3 real parameters. In the counting below \eqref{9.2.4}, the ``6 real parameters'' belong to the pair $A_i,B_i$ of each handle, so the $2g$ generators give $2g\times3=6g$. Subtracting 3 for the relation \eqref{9.2.4} and 3 for overall conjugation leaves $6g-6$.
+		At (1) the fractions were brought over the common denominator $|cz+d|^2$, and reality of $a,b,c,d$ was used. The map preserves the upper half-plane because $\operatorname{Im}z'$ has the sign of $\operatorname{Im}z$. The matrices $\pm\begin{bmatrix}a&b\\c&d\end{bmatrix}$ give the same map, so the group is $SL(2,\mathds R)/\{\pm1\}=PSL(2,\mathds R)$. It has 3 real parameters. In the counting below \eqref{9.2.4}, the $2g$ generators $A_i,B_i$ therefore give $2g\times3=6g$. Subtracting 3 for the relation \eqref{9.2.4} and 3 for overall conjugation leaves $6g-6$.
 	\end{remark}
 \end{tcolorbox}
 The last one is the covering space for all surfaces with genus $g \geq 2$.
@@ -597,7 +597,7 @@ Therefore, for each cycle, we assign an element of $PSL(2, \mathds{R})$, also de
 	\begin{center}
 		%width=0.8\textwidth,bb=0 0 1218 388
 		%1px=0.75pt
-		\includegraphics[width=0.8\textwidth]{figure/Fig9.1.jpg}\\
+		\includegraphics[width=0.8\textwidth]{figure/fig_9_1.pdf}\\
 		\caption{A genus 3 surface, with $A$-cycles and $B$-cycles marked.}\label{Fig9.1}
 	\end{center}
 \end{figure}
@@ -609,8 +609,8 @@ In fact, they are overcomplete: the path
 	(A_{1} B_{1}^{-1} A_{1}^{-1} B_{1})(A_{2} B_{2}^{-1} A_{2}^{-1} B_{2}) \ldots(A_{g} B_{g}^{-1} A_{g}^{-1} B_{g}) \label{9.2.4}
 \end{equation}
 can be contracted to a point, and the corresponding product must be the identity.
-Counting moduli, there are 6 real parameters in each $PSL(2, \mathds{R})$ element, giving $6g$, subtracting 3 from the constraint \eqref{9.2.4}, 
-and since the total $PSL(2, \mathds{R})$ gives an equivalent surface, subtract another 3, totaling $6g-6$.
+Counting moduli, there are 3 real parameters in each $PSL(2, \mathds{R})$ element, giving $6g$ for the $2g$ elements, subtracting 3 from the constraint \eqref{9.2.4}, 
+and since conjugating all elements by one element of $PSL(2, \mathds{R})$ gives an equivalent surface, subtract another 3, totaling $6g-6$.
 
 Although the Schottky parametrization is similar to the Fuchsian parametrization, they have quite different properties. In particular, the complex structure of the latter is less obvious, and correspondingly, the extension to superstrings is not as simple.
 \subsection*{Period Matrix}
@@ -620,7 +620,7 @@ They are world-sheet fields $\omega_{a}$ with the following properties in comple
 	\partial_{\bar{z}} \omega_{z} = 0 \:, \quad \omega_{\bar{z}} = 0 \:.
 	\label{9.2.5}
 \end{equation}
-There are exactly $g$ such fields, and $g$ further satisfies conjugation relations. This originates from the Riemann-Roch theorem \eqref{5.3.22}. The Abelian differentials \eqref{9.2.5} and their conjugates are exactly the kernel of the operator $P_{0}^{T}$, 
+There are exactly $g$ such fields, and $g$ more that satisfy the conjugate relations. This originates from the Riemann-Roch theorem \eqref{5.3.22}. The Abelian differentials \eqref{9.2.5} and their conjugates are exactly the kernel of the operator $P_{0}^{T}$, 
 for which the Riemann-Roch theorem is:
 \begin{equation}
 	\operatorname{dim} \operatorname{ker} P_{0}^{T}-\operatorname{dim} \operatorname{ker} P_{0}=-\chi=2 g-2 \:.
@@ -630,17 +630,17 @@ The operator $P_{0}$ acts on the scalar fields $c$ and $\tilde{c}$ with $h=0$, t
 hence $\operatorname{dim}\operatorname{ker}P_{0}^{T}=2g$.
 \begin{tcolorbox}[breakable]
 	\begin{remark}
-		Conventions. As in Chapter \ref{cha:5}, $P_n$ maps tensors with $n$ lower $z$ indices (and their conjugates) to $n+1$ indices, $P_n\colon t_{z\cdots z}\mapsto\nabla_{\bar z}t_{z\cdots z}$ up to normalization. Dimensions count independent solutions in the holomorphic and antiholomorphic sectors together. With this counting the Riemann--Roch theorem reads
+		Conventions. As in Chapter \ref{cha:5}, $P_n$ takes tensors with $n$ lower $z$ indices (and their conjugates) to $n+1$ indices, $t_{z\cdots z}$ to $\nabla_{\bar z}t_{z\cdots z}$ up to normalization. Dimensions count independent solutions in the holomorphic and antiholomorphic sectors together. With this counting the Riemann--Roch theorem reads
 		\begin{equation*}
 			\dim\ker P_n-\dim\ker P_n^T=(2n+1)\chi ,
 		\end{equation*}
-		and for $n=1$ it is the familiar statement $\#\text{CKVs}-\#\text{moduli}=3\chi$. For $n=0$ the fields are the weight-zero ghosts $c,\tilde c$ of the text:
+		and for $n=1$ it is the familiar $\#\text{CKVs}-\#\text{moduli}=3\chi$. For $n=0$ the fields are the weight-zero ghosts $c,\tilde c$ of the text:
 		\begin{align*}
 			\ker P_0&=\{\partial_{\bar z}c=0,\ \partial_z\tilde c=0\}\eqs{1}\{c=\text{const},\ \tilde c=\text{const}\},\qquad\dim\ker P_0=2,\\
 			\ker P_0^T&=\{\partial_{\bar z}\omega_z=0,\ \partial_z\omega_{\bar z}=0\},\qquad
 			\dim\ker P_0^T\eqs{2}2-\chi=2g .
 		\end{align*}
-		At (1) a holomorphic function on a compact surface is constant. At (2) Riemann--Roch with $n=0$ was used. The kernel of $P_0^T$ consists of the holomorphic 1-forms $\omega_z\,\dif z$ and their complex conjugates, so there are exactly $g$ Abelian differentials. The same number follows from Hodge theory: the space of real harmonic 1-forms has dimension $b_1=2g$, and every harmonic form splits uniquely as $\omega+\bar\omega$ with $\omega$ holomorphic.
+		At (1) a holomorphic function on a compact surface is constant. At (2) Riemann--Roch with $n=0$ was used. The kernel of $P_0^T$ consists of the holomorphic 1-forms $\omega_z\,\dif z$ and their complex conjugates, so there are exactly $g$ Abelian differentials. The same number follows from Hodge theory: the space of real harmonic 1-forms has dimension $b_1=2g$, and every harmonic form can be written in only one way as $\omega+\bar\omega$ with $\omega$ holomorphic.
 	\end{remark}
 \end{tcolorbox}
 
@@ -662,8 +662,8 @@ When $g \geq 4$, it will be larger, so not all period matrices correspond to Rie
 The $\theta$-function \eqref{7.2.36} has a natural genus-$g$ generalization, 
 where $\tau$ becomes the period matrix, and $\nu, n, a, b$ become $g$-component vectors.
 \begin{tcolorbox}[breakable]
-	\begin{proof}[Symmetry and positivity of $\tau_{ij}$]
-		Cut $M$ along the cycles $A_k,B_k$ to obtain a simply connected $4g$-gon $F$ with boundary $\prod_kA_kB_kA_k^{-1}B_k^{-1}$, with the orientation for which the intersection number is $A_k\cdot B_l=\delta_{kl}$. For closed 1-forms $\alpha,\beta$, write $\alpha=\dif f$ on $F$. The values of $f$ on the two copies of an edge differ by a period of $\alpha$, which gives the Riemann bilinear relation
+	\begin{remark}
+		\textbf{Symmetry and positivity of $\tau_{ij}$.} Cut $M$ along the cycles $A_k,B_k$ to obtain a simply connected $4g$-gon $F$ with boundary $\prod_kA_kB_kA_k^{-1}B_k^{-1}$, with the orientation for which the intersection number is $A_k\cdot B_l=\delta_{kl}$. For closed 1-forms $\alpha,\beta$, write $\alpha=\dif f$ on $F$. The values of $f$ on the two copies of an edge differ by a period of $\alpha$, which gives the Riemann bilinear relation
 		\begin{equation*}
 			\int_M\alpha\wedge\beta=\oint_{\partial F}f\beta=\sum_{k=1}^g\Bigl(\oint_{A_k}\alpha\oint_{B_k}\beta-\oint_{B_k}\alpha\oint_{A_k}\beta\Bigr).
 		\end{equation*}
@@ -676,14 +676,14 @@ where $\tau$ becomes the period matrix, and $\nu, n, a, b$ become $g$-component 
 			\int_M\omega\wedge\bar\omega&\eqs{2}\sum_k\bigl(c_k(\bar\tau\bar c)_k-(\tau c)_k\bar c_k\bigr)\eqs{3}-2\mi\,c^T(\operatorname{Im}\tau)\bar c ,\\
 			\int_M\omega\wedge\bar\omega&=\int_M|f|^2\,\dif z\wedge\dif\bar z=-2\mi\int_M|f|^2\,\dif x\wedge\dif y .
 		\end{align*}
-		At (2) $\oint_{A_k}\omega=c_k$ and $\oint_{B_k}\omega=(\tau c)_k$. At (3) the symmetry of $\tau$ was used. Comparing the two lines, $c^T(\operatorname{Im}\tau)\bar c=\int|f|^2\,\dif x\,\dif y>0$, so $\operatorname{Im}\tau$ is positive definite. This is exactly what makes the genus-$g$ theta function $\sum_{n\in\mathbb Z^g}\exp(\pi\mi\,n\cdot\tau\cdot n+2\pi\mi\,n\cdot\nu)$ converge.
+		At (2) $\oint_{A_k}\omega=c_k$ and $\oint_{B_k}\omega=(\tau c)_k$. At (3) the symmetry of $\tau$ was used. Comparing the two lines, $c^T(\operatorname{Im}\tau)\bar c=\int|f|^2\,\dif x\,\dif y>0$, so $\operatorname{Im}\tau$ is positive definite. This is what makes the genus-$g$ theta function $\sum_{n\in\mathbb Z^g}\exp(\pi\mi\,n\cdot\tau\cdot n+2\pi\mi\,n\cdot\nu)$ converge.
 
 		Counting: a symmetric complex $g\times g$ matrix has $\frac12g(g+1)$ entries, compared with $3g-3$ complex moduli for $g\ge2$ (and 1 for $g=1$):
 		\begin{equation*}
 			g=1:\ 1=1,\qquad g=2:\ 3=3,\qquad g=3:\ 6=6,\qquad g=4:\ 10>9,
 		\end{equation*}
 		and for $g\ge4$ the difference $\frac12(g-2)(g-3)$ is positive. That is why only a subvariety of period matrices comes from Riemann surfaces.
-	\end{proof}
+	\end{remark}
 \end{tcolorbox}
 
 \subsection*{Hyperelliptic Surfaces}
@@ -693,7 +693,7 @@ Consider the space $S_{2} \times S_{2}$ with coordinates $z$ and $y$. Consider t
 \begin{equation}
 	y^{2}=\prod_{i=1}^{2 k}(z-Z_{i}) \:, \label{9.2.9}
 \end{equation}
-where $Z_{i}$ are complex parameters. Projected onto the $z$-coordinate, there are two surfaces connected by $k$ branch cuts.
+where $Z_{i}$ are complex parameters. Projected onto the $z$-coordinate, there are two sheets joined across $k$ branch cuts.
 This gives a surface with $g=k-1$ handles. When projected to $z$, the branch points are singular, 
 but the entire surface \eqref{9.2.9} is not singular: $y$ is a good local coordinate.
 
@@ -701,13 +701,13 @@ This surface depends on $2k$ complex $Z_{i}$, but some are redundant under Möbi
 but when $g \geq 3$, the number of moduli is larger, and only special surfaces take the form of \eqref{9.2.9}, which are called hyperelliptic surfaces.
 \begin{tcolorbox}[breakable]
 	\begin{remark}
-		\emph{Genus.} The projection $(z,y)\mapsto z$ is a double cover of the sphere. It is branched at the $2k$ roots $Z_i$ and not at $z=\infty$, because the degree $2k$ is even: $y\approx\pm z^k$ gives two distinct points there. The Riemann--Hurwitz formula, $\chi(M)=2\chi(S_2)-\sum_{\text{branch points}}(e-1)$ with ramification index $e=2$, gives
+		\emph{Genus.} The projection that takes $(z,y)$ to $z$ is a double cover of the sphere. It is branched at the $2k$ roots $Z_i$ and not at $z=\infty$, because the degree $2k$ is even: $y\approx\pm z^k$ gives two distinct points there. The Riemann--Hurwitz formula, $\chi(M)=2\chi(S_2)-\sum_{\text{branch points}}(e-1)$ with ramification index $e=2$, gives
 		\begin{equation*}
 			2-2g\eqs{1}2\cdot2-2k\cdot1=4-2k\quad\Longrightarrow\quad g=k-1 .
 		\end{equation*}
-		At (1) each branch point was counted with $e-1=1$. Near $Z_1$, $y^2\approx C(z-Z_1)$ with $C=\prod_{i\ne1}(Z_1-Z_i)\ne0$, so $z-Z_1\approx y^2/C$. Thus $y$ is a good coordinate at the branch point, while $z$ is two-to-one there.
+		At (1) each branch point was counted with $e-1=1$. Near $Z_1$, $y^2\approx C(z-Z_1)$ with $C=\prod_{i\ne1}(Z_1-Z_i)\ne0$, so $z-Z_1\approx y^2/C$. This makes $y$ a good coordinate at the branch point, while $z$ is two-to-one there.
 
-		\emph{Parameters.} The $2k$ branch points modulo the 3 complex M\"obius parameters leave $2k-3=2(g+1)-3=2g-1$. Compared with $3g-3$ (or 1 at $g=1$): $g=1$ gives $1=1$, $g=2$ gives $3=3$, and $g=3$ gives $5<6$. The deficit $(3g-3)-(2g-1)=g-2$ grows with $g$.
+		\emph{Parameters.} The $2k$ branch points, after removing the 3 complex M\"obius parameters, leave $2k-3=2(g+1)-3=2g-1$. Compared with $3g-3$ (or 1 at $g=1$): $g=1$ gives $1=1$, $g=2$ gives $3=3$, and $g=3$ gives $5<6$. The deficit $(3g-3)-(2g-1)=g-2$ grows with $g$.
 	\end{remark}
 \end{tcolorbox}
 
@@ -722,11 +722,11 @@ To form a surface, identify points such that:
 \begin{equation}
 	z_{1} z_{2}=q \:. \label{9.3.1}
 \end{equation}
-As shown in Figure \ref{Fig9.2}. The disk regions:
+This is shown in Figure \ref{Fig9.2}. The annular region:
 \begin{equation}
 	(1-\epsilon)^{-1}|q|^{1/2} > |z_{1}| > (1-\epsilon)|q|^{1/2} \label{9.3.2}
 \end{equation}
-are sewn together as shown in the figure. A representation of this construction is:
+is sewn as shown in the figure. A representation of this construction is:
 \begin{equation}
 	M=M_{1} \infty M_{2}(z_{1}, z_{2}, q) \:. \label{9.3.3}
 \end{equation}
@@ -744,12 +744,12 @@ Introducing $q$ is to facilitate the discussion of the behavior as $q$ varies wh
 	\begin{center}
 		%width=0.8\textwidth,bb=0 0 877 729
 		%1px=0.75pt
-		\includegraphics[width=0.8\textwidth]{figure/Fig9.2.jpg}\\
-		\caption{Removing a disk from each of two world-sheets and then gluing the edges of the disks together.}\label{Fig9.2}
+		\includegraphics[width=0.8\textwidth]{figure/fig_9_2.pdf}\\
+		\caption{Removing a disk from each of two world-sheets and then gluing the edges of the disks together. The shaded annulus is the region \eqref{9.3.2}.}\label{Fig9.2}
 	\end{center}
 \end{figure}
 
-We can also reverse this construction. Given any Riemann surface $M$ and a non-intersecting curve $C$ on it, one can always find holomorphic coordinates $z_{1}=z_{2}^{-1}$ in a neighborhood of $C$ 
+We can also reverse this construction. Given any Riemann surface $M$ and any non-self-intersecting curve $C$ on it, one can always find holomorphic coordinates $z_{1}=z_{2}^{-1}$ in a neighborhood of $C$ 
 such that $C$ is given by $|z_{1}| = |z_{2}| = |q|^{1/2}$.
 Cutting $C$ (undoing the equivalence relation $z_{1} z_{2}=q$) and gluing back disks $|z_{1}|<|q|^{1/2}$ and $|z_{2}|<|q|^{1/2}$ produces $M_{1}$ and $M_{2}$ (or $M_{0}$), 
 such that $M$ can be regenerated through the sewing operation—depending on whether cutting $C$ makes the surface disconnected, we use sewing \eqref{9.3.3} or \eqref{9.3.4}, respectively.
@@ -759,8 +759,8 @@ such that $M$ can be regenerated through the sewing operation—depending on whe
 	\begin{center}
 		%width=0.8\textwidth,bb=0 0 994 578
 		%1px=0.75pt
-		\includegraphics[width=0.8\textwidth]{figure/Fig9.3.jpg}\\
-		\caption{Three representations of a genus 2 surface with degenerate circles.}\label{Fig9.3}
+		\includegraphics[width=0.8\textwidth]{figure/fig_9_3.pdf}\\
+		\caption{Three representations of a genus 2 surface with a degenerating cycle.}\label{Fig9.3}
 	\end{center}
 \end{figure}
 
@@ -768,7 +768,7 @@ For the genus 2 example in Figure \ref{Fig9.2}, consider the case where $q \ll 1
 Figure \ref{Fig9.3}a shows $M$ in this situation. 
 In the overlapping region, we smoothly insert a metric between $\dif z_{1} \dif \bar{z}_{1}$ and $\dif z_{2} \dif \bar{z}_{2}$. 
 The surface is pinched into a circle with a radius of order $|q|^{1/2} $. Through a Weyl transformation, one can always find a metric such that the radius remains of order 1, as shown in Figure \ref{Fig9.3}b.
-Since the action of a Weyl transformation is isometric, its effect is that the handle's length becomes very large, of order $-\ln |q|$. The handle regions $|z_{1}|<1, |z_{2}|<1$ are equivalent to a cylinder:
+Since a Weyl transformation acts isotropically, its effect is that the handle's length becomes very large, of order $-\ln |q|$. The handle regions $|z_{1}|<1, |z_{2}|<1$ are equivalent to a cylinder:
 \begin{equation}
 	\ln |q|<\operatorname{Im} w<0 \:, \quad w \cong w+2 \pi \:.
 	\label{9.3.5}
@@ -784,24 +784,24 @@ where $z_{1}=\exp (-\mi w)$ and $z_{2}=q \exp (\mi w) $.
 	\end{remark}
 \end{tcolorbox}
 \noindent Figure \ref{Fig9.3}c gives another representation of the same surface.
-The disk regions $O(|q|)<|z|<O(1)$ around the small handles are conformally equivalent to the long cylinder in Figure \ref{Fig9.3}b. 
+The annular region $O(|q|)<|z|<O(1)$ around the small handle is conformally equivalent to the long cylinder in Figure \ref{Fig9.3}b. 
 In the form of Figure \ref{Fig9.3}a, this picture can be considered as a Weyl transformation where all $M_{2}$ have been reduced.
-In all these pictures, it is clear that the surface becomes special in the limit $q \rightarrow 0$. This handle is called a pinch or degenerate. This is an example of a boundary of moduli space. 
+In all these pictures, it is clear that the surface becomes special in the limit $q \rightarrow 0$. The handle is said to pinch, or to degenerate. This is an example of a boundary of moduli space. 
 Moduli space boundaries are very important because every divergence must originate here. In fact, we will see that every boundary is in this form, where one or more handles are pinched. 
 For a genus-2 surface, there is another way a single handle can degenerate if the $A$-cycle or $B$-cycle pinches.
-This corresponds respectively to starting from a single torus and constructing a genus-2 torus via the `8' operation (rather than from two tori via the `$\infty$' operation) and taking $q \rightarrow 0$.
+This corresponds to starting from a single torus and constructing the genus-2 surface via the `8' operation (rather than from two tori via the `$\infty$' operation) and taking $q \rightarrow 0$.
 
-By repeatedly using the cutting operation, we will find an interesting fact: every Riemann surface will degenerate into spheres with 3 punctures. A puncture is a marked point with a specific complex coordinate near it; 
+By repeatedly using the cutting operation, we will find an interesting fact: every Riemann surface can be reduced to spheres with 3 punctures. A puncture is a marked point with a specific complex coordinate near it; 
 this is the data required for plumbing fixture sewing. In other words, every Riemann surface can be constructed from spheres with 3 punctures via sewing. For example, Figure \ref{Fig9.4} gives three ways to construct a genus 2 surface with 4 vertex operators. 
-For each sewing operation, there is a complex modulus $q$. For each construction in Figure \ref{Fig9.4}, this gives 7 single complex moduli.
+For each sewing operation, there is a complex modulus $q$. This gives 7 complex moduli in all for each construction in Figure \ref{Fig9.4}.
 These correspond to the $3g-3=3$ complex moduli of a genus 2 surface plus the 4 positions of the vertex operators.
 
 \begin{figure}[!htbp]
 	\begin{center}
 		%width=0.8\textwidth,bb=0 0 954 553
 		%1px=0.75pt
-		\includegraphics[width=0.8\textwidth]{figure/Fig9.4.jpg}
-		\caption{Some sewing constructions for genus 2 surfaces with 4 operators. Each vertex is a sphere with three holes, each internal line represents a plumbing fixture construction, and each external line represents a vertex operator.}\label{Fig9.4}
+		\includegraphics[width=0.8\textwidth]{figure/fig_9_4.pdf}
+		\caption{Some sewing constructions for genus 2 surfaces with 4 operators. Each vertex is a sphere with three punctures, each internal line represents a plumbing fixture construction, and each external line represents a vertex operator.}\label{Fig9.4}
 	\end{center}
 \end{figure}
 
@@ -819,8 +819,8 @@ External lines represent vertex operators.
 	\begin{center}
 		%width=0.8\textwidth,bb=0 0 343 313
 		%1px=0.75pt
-		\includegraphics[width=0.8\textwidth]{figure/Fig9.5.jpg}\\
-		\caption{A trilinear vertex, a sphere with three marked points and three sewing circles.}\label{Fig9.5}
+		\includegraphics[width=0.8\textwidth]{figure/fig_9_5.pdf}\\
+		\caption{A trilinear vertex, a sphere with three marked points and three sewing circles, drawn for $a=4.5$. The open circle marks a point on the far side.}\label{Fig9.5}
 	\end{center}
 \end{figure}
 
@@ -834,20 +834,20 @@ and summing over the other two channels only gives a part of the integration reg
 	\begin{center}
 		%width=0.8\textwidth,bb=0 0 987 482
 		%1px=0.75pt
-		\includegraphics[width=0.8\textwidth]{figure/Fig9.6.jpg}\\
-		\caption{(a) Constructing a sphere with four vertex operators. (b) The region covered by this diagram in the $z$-plane. (c) Additional vertex required to give the correct amplitude. Integration for a four-hole sphere in the non-shaded region.}\label{Fig9.6}
+		\includegraphics[width=0.8\textwidth]{figure/fig_9_6.pdf}\\
+		\caption{(a) Constructing a sphere with four vertex operators. (b) The region covered by this diagram in the $z_4$-plane, drawn for $a=3$. (c) Additional vertex required to give the correct amplitude. The four-punctured sphere is integrated over the non-shaded region.}\label{Fig9.6}
 	\end{center}
 \end{figure}
 
 Let us provide further explanation.
 For trilinear vertices, place the points at $0,1, \infty$ on the sphere, and choose coordinate systems $z^{(0)}, z^{(1)}$, $z^{(\infty)}$, 
-so the three sewing circles are $|z^{(0,1, \infty)}|=1$. This choice should be invariant under the 6 Möbius transformations that permute the vertices, making the vertex symmetric.
+so the three sewing circles are $|z^{(0,1, \infty)}|=1$. This choice should be invariant (up to a phase) under the 6 Möbius transformations that permute the vertex operators, making the vertex symmetric.
 There are multiple possible choices, for example:
 \begin{equation}
 	z^{(0)}=\frac{a z}{z-2}, \quad z^{(1)}=\frac{a(z-1)}{z+1}, \quad z^{(\infty)}=\frac{a}{2 z-1} \:, \label{9.3.6}
 \end{equation}
 where $a$ is an arbitrary constant. When $a \geq 3$, the sewing circles do not overlap, ensuring that the plumbing fixture construction gives a good surface for all $q \leq 1$.
-Readers can prove that sewing the $z^{(\infty)}$ and $z^{(0)}$ coordinate charts from two spheres under parameter $q$ produces a sphere with vertex operators at $0,1, \frac{1}{2}(1+a^{2}/q)$ and $\frac{1}{2}(1-a^{2}/q)$. 
+Readers can prove that sewing the $z^{(\infty)}$ and $z^{\prime(0)}$ coordinate charts from two spheres under parameter $q$ produces a sphere with vertex operators at $0,1, \frac{1}{2}(1+a^{2}/q)$ and $\frac{1}{2}(1-a^{2}/q)$. 
 Under Möbius transformation, this is equivalent to vertex operators at $0,1, \infty$, and:
 \begin{equation}
 	z_{4}=(q-a^{2})^{2}/4 a^{2} q \:.
@@ -855,41 +855,40 @@ Under Möbius transformation, this is equivalent to vertex operators at $0,1, \i
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{remark}
-		\emph{The sewing circles.} The disk $|z^{(0)}|<1$ is $|z|<|z-2|/a$, an Apollonius disk for the points $0,2$ with ratio $1/a$. Its center is $-2/(a^2-1)$ and its radius $2a/(a^2-1)$, so on the real axis it spans $[-2/(a-1),\,2/(a+1)]$. The map $z\to1-z$ sends $z^{(0)}\to z^{(1)}$, so the disk around $1$ spans $[(a-1)/(a+1),\,(a+1)/(a-1)]$. The disk around $\infty$ is $|z^{(\infty)}|<1$, i.e.\ $|z-\frac12|>\frac a2$. Hence
+		\emph{The sewing circles.} The disk $|z^{(0)}|<1$ is $|z|<|z-2|/a$, an Apollonius disk for the points $0,2$ with ratio $1/a$. Its center is $-2/(a^2-1)$ and its radius $2a/(a^2-1)$, so on the real axis it spans $[-2/(a-1),\,2/(a+1)]$. The map $z\to1-z$ sends $z^{(0)}\to z^{(1)}$, so the disk around $1$ spans $[(a-1)/(a+1),\,(a+1)/(a-1)]$. The disk around $\infty$ is $|z^{(\infty)}|<1$, i.e.\ $|z-\frac12|>\frac a2$. So
 		\begin{align*}
 			\text{disks at }0,1\text{ disjoint}&\iff\frac{2}{a+1}\le\frac{a-1}{a+1}\iff a\ge3,\\
 			\text{disk at }0\text{ inside }|z-\tfrac12|\le\tfrac a2&\iff\frac12+\frac{2}{a-1}\le\frac a2\iff(a-1)^2\ge4\iff a\ge3 .
 		\end{align*}
-		At $a=3$ the three circles touch pairwise, at $z=\frac12$ and $z=-1,2$. For $a>3$ they are disjoint, so the plumbing fixture is well defined for all $|q|\le1$.
+		At $a=3$ the three circles touch pairwise, at $z=\frac12$ and $z=-1,2$. For $a>3$ they are disjoint, so the plumbing fixture gives a good surface for all $|q|\le1$.
 
-		\emph{The sewn sphere.} Sew sphere $A$ with its $z^{(\infty)}$ chart to sphere $B$ (coordinate $z'$) with its $z'^{(0)}$ chart, $z^{(\infty)}z'^{(0)}=q$. The map is M\"obius, so it extends to a global identification of $B$ with $A$:
+		\emph{The sewn sphere.} Sew sphere $A$ with its $z^{(\infty)}$ chart to sphere $B$ (coordinate $z'$) with its $z'^{(0)}$ chart, $z^{(\infty)}z'^{(0)}=q$. The map is M\"obius, so it identifies all of $B$ with $A$:
 		\begin{equation*}
 			\frac{a}{2z-1}=\frac{q(z'-2)}{az'}\quad\Longrightarrow\quad z=\frac12\Bigl(1+\frac{a^2}{q}\frac{z'}{z'-2}\Bigr).
 		\end{equation*}
-		The surviving operators of $B$ are at $z'=1$ and $z'=\infty$, where $z'/(z'-2)=-1$ and $1$. They land at $z_\mp=\frac12(1\mp a^2/q)$, while the operators of $A$ stay at $0$ and $1$. This proves the statement in the text. Now send $z_+\to\infty$ with the M\"obius map $f(z)=z(1-z_+)/(z-z_+)$, which fixes $0$ and $1$:
+		The surviving operators of $B$ are at $z'=1$ and $z'=\infty$, where $z'/(z'-2)=-1$ and $1$. They land at $z_\mp=\frac12(1\mp a^2/q)$, while the operators of $A$ stay at $0$ and $1$. This is the result quoted in the text. Now send $z_+\to\infty$ with the M\"obius map $f(z)=z(1-z_+)/(z-z_+)$, which fixes $0$ and $1$:
 		\begin{equation*}
 			z_4=f(z_-)=\frac{z_-(1-z_+)}{z_--z_+}\eqs{1}\frac{\frac{q-a^2}{2q}\cdot\frac{q-a^2}{2q}}{-a^2/q}=-\frac{(q-a^2)^2}{4a^2q} .
 		\end{equation*}
-		At (1) $z_-=1-z_+=(q-a^2)/2q$ and $z_--z_+=-a^2/q$. The other assignment, $z_-\to\infty$, gives $(q+a^2)^2/4a^2q=1-f(z_-)$ instead. All six cross-ratio values follow from $\lambda=f(z_-)$ by $\lambda\to1-\lambda$ and $\lambda\to1/\lambda$. For generic $q$ none of them equals the expression printed in \eqref{9.3.7}, which is $-f(z_-)$. With the charts \eqref{9.3.6} and $z_1z_2=q$, the correct value is therefore $z_4=-(q-a^2)^2/4a^2q$ or one of its cross-ratio images; the printed sign appears to be a typo. The statement that matters is unaffected: $|z_4|\approx a^2/4|q|\to\infty$ as $q\to0$, and $|q|\le1$ maps to a neighborhood of $z_4=\infty$ (for $|q|=1$, $|z_4|\ge(a^2-1)^2/4a^2$). This neighborhood is the outer shaded region of Figure \ref{Fig9.6}b.
+		At (1) $z_-=1-z_+=(q-a^2)/2q$ and $z_--z_+=-a^2/q$. The other assignment, $z_-\to\infty$, gives $(q+a^2)^2/4a^2q=1-f(z_-)$ instead. All six cross-ratio values follow from $\lambda=f(z_-)$ by $\lambda\to1-\lambda$ and $\lambda\to1/\lambda$. For generic $q$ none of them equals the expression printed in \eqref{9.3.7}, which is $-f(z_-)$. With the charts \eqref{9.3.6} and $z_1z_2=q$, the correct value is therefore $z_4=-(q-a^2)^2/4a^2q$ or one of its cross-ratio images; the printed sign appears to be a typo. What matters is unaffected: $|z_4|\approx a^2/4|q|\to\infty$ as $q\to0$, and $|q|\le1$ maps to a neighborhood of $z_4=\infty$ (for $|q|=1$, $|z_4|\ge(a^2-1)^2/4a^2$). This neighborhood is the outer shaded region of Figure \ref{Fig9.6}b.
 	\end{remark}
 \end{tcolorbox}
-As $q$ runs over the unit disk, $z_{4}$ covers the outer shaded region of Figure \ref{Fig9.6}b. Permuting the vertices gives the other two regions. 
+As $q$ runs over the unit disk, $z_{4}$ covers the outer shaded region of Figure \ref{Fig9.6}b. Permuting the external vertex operators gives the other two regions. 
 We could try to take smaller $a$, so that the shaded regions grow, but they will eventually overlap and double-count some surfaces, while other surfaces still will not be produced. 
 They will never exactly cover the entire plane, so we also need to add an explicit four-point vertex $\mathscr{V}_{0,4}$, given by a sphere with 4 marked points, 
 and integrate over the non-shaded region of the $z$-plane.
-Since there is still a choice for each hole's coordinate for each value of $z_{4}$, this does not completely define $\mathscr{V}_{0,4}$. 
-Connect the boundaries of the shaded and non-shaded regions in a smooth way. Note that the Feynman diagram in Figure \ref{Fig9.6}a contains all asymptotic regions $z_{4} \rightarrow 0,1, \infty$, 
+Since there is still a choice for each puncture's coordinate for each value of $z_{4}$, this does not completely define $\mathscr{V}_{0,4}$.
+This choice can always be made so that it connects smoothly at the boundary between the shaded and non-shaded regions. Note that the Feynman diagram in Figure \ref{Fig9.6}a contains all asymptotic regions $z_{4} \rightarrow 0,1, \infty$, 
 while the four-point vertex only contains non-degenerate surfaces. Then the behavior in this limit is clearly given by the limit $q \rightarrow 0$: this is why plumbing fixture construction is useful.
 
 As an example, sewing two circles of a single vertex at both ends of a cylinder gives a torus with one vertex operator.
 This covers the $\operatorname{Im} \tau \rightarrow \infty$ limit of the torus moduli space, but the internal region is lost and must be added back through a manual vertex region $\mathscr{V}_{1,1}$.
 
-This construction can be extended inductively. Each sewing operation always adds:
+This construction can be extended inductively. The sewing operation always increases the parameter:
 \begin{equation}
-	r = 3g + n - 2  \label{9.3.8}
+	r = 3g + n - 2 \:. \label{9.3.8}
 \end{equation}
-parameters.
-The original sphere with three holes, vertex $\mathscr{V}_{0,3}$, has $r=1$. The `8' operation gives $r=r_{0}+1$, while the `$\infty$' operation gives $r=r_{1}+r_{2}$. 
+The original sphere with three punctures, vertex $\mathscr{V}_{0,3}$, has $r=1$. The `8' operation gives $r=r_{0}+1$, while the `$\infty$' operation gives $r=r_{1}+r_{2}$. 
 Thus, $\mathscr{V}_{0,4}$ and $\mathscr{V}_{1,1}$ both have $r=2$. It has been proven that $\mathscr{V}_{g, n}$ can be constructed by induction on $r$, 
 thus covering the entire moduli space as claimed earlier.
 \begin{tcolorbox}[breakable]
@@ -900,22 +899,27 @@ thus covering the entire moduli space as claimed earlier.
 			\text{`8'}:\ (g,n)\to(g+1,n-2):&\quad r'=3(g+1)+(n-2)-2=r+1,\\
 			\text{`}\infty\text{'}:\ (g_1,n_1),(g_2,n_2)\to(g_1+g_2,n_1+n_2-2):&\quad r'=3(g_1+g_2)+n_1+n_2-4=r_1+r_2 .
 		\end{align*}
-		Each sewing introduces one complex parameter $q$, which matches the moduli count. Under `8', $3g-3+n$ increases by $3-2=1$. Under `$\infty$', $\dim\mathscr M_{g_1+g_2,n_1+n_2-2}=\dim\mathscr M_{g_1,n_1}+\dim\mathscr M_{g_2,n_2}+1$. For example, $\mathscr V_{0,4}$ and $\mathscr V_{1,1}$ both have $r=2$, one modulus. For Figure \ref{Fig9.4}, a graph with only cubic vertices, $V$ vertices, $E$ internal lines and $n$ external lines satisfies $3V=2E+n$ and $E-V+1=g$. Hence $E=3g-3+n$: for $g=2$, $n=4$ this gives $7$ plumbing parameters, the $3+4$ complex moduli quoted in the text.
+		Each sewing introduces one complex parameter $q$, which matches the moduli count. Under `8', $3g-3+n$ increases by $3-2=1$. Under `$\infty$', $\dim\mathscr M_{g_1+g_2,n_1+n_2-2}=\dim\mathscr M_{g_1,n_1}+\dim\mathscr M_{g_2,n_2}+1$. For example, $\mathscr V_{0,4}$ and $\mathscr V_{1,1}$ both have $r=2$, one modulus. For Figure \ref{Fig9.4}, a graph with only cubic vertices, $V$ vertices, $E$ internal lines and $n$ external lines satisfies $3V=2E+n$ and $E-V+1=g$. So $E=3g-3+n$: for $g=2$, $n=4$ this gives $7$ plumbing parameters, the $3+4$ complex moduli quoted in the text.
 	\end{remark}
 \end{tcolorbox}
 A clearer construction is given below. On any Riemann surface, there exists a unique minimum-area metric, defined as the metric with minimum area subject to the constraint that every non-trivial closed curve has a length of at least $2\pi$. 
 Each point on this surface lies on at least one saturating geodesic, a non-trivial closed curve with length exactly $2\pi$. 
-Saturating geodesics that can be continuously transformed into other saturating geodesics do not intersect themselves, and each set of homotopic saturating geodesics forms an annulus (topologically a torus) on the surface. 
-Different annuli cover the entire surface but may overlap. The height $h$ of such an annulus is defined as the shortest distance between its two boundary geodesics. The idea of a minimum-area metric can be extended to surfaces with holes 
-by treating circles around the holes as non-trivial.
-The minimum-area metric near a hole is of the form $\dif z \dif \bar{z} / z \bar{z}$, a semi-infinite cylinder of radius $2\pi$. 
-Thus there are two types of annuli: one internal and finite, the other gathering at holes and semi-infinite, terminating inside the surface.
+Saturating geodesics that can be continuously deformed into one another cannot intersect, and each set of homotopic saturating geodesics forms a band (topologically an annulus) on the surface.
+Different bands cover the entire surface but may overlap. The height $h$ of such a band is defined as the shortest distance between its two boundary geodesics. The idea of a minimum-area metric can be extended to surfaces with punctures
+by treating circles around the punctures as non-trivial.
+The minimum-area metric near a puncture is of the form $\dif z \dif \bar{z} / z \bar{z}$, a semi-infinite cylinder of radius $2\pi$. 
+Thus there are two types of bands: one internal and finite, the other centered on the punctures and semi-infinite, terminating inside the surface.
+\begin{tcolorbox}[breakable]
+	\begin{remark}
+		With $z=\me^{-\mi w}$ the metric near the puncture is $\dif z\,\dif\bar z/z\bar z=\dif w\,\dif\bar w$, with $w\cong w+2\pi$. So the semi-infinite cylinder has circumference $2\pi$, which is the length of the saturating geodesics around the puncture, and radius $1$. The value $2\pi$ quoted as the radius in the text is the circumference.
+	\end{remark}
+\end{tcolorbox}
 
 We can now use this construction to describe $\mathscr{V}_{g, n}$.
-Take all Riemann surfaces with $n$ holes, imposing the constraint that any internal annulus has a height less than $2\pi$ under the minimum-area metric. 
-Cut the semi-infinite cylinders, leaving a stub of length $\pi$, and glue them into usual disks, inserting vertex operators at the bottom of the stubs. With these vertices, the sum of Feynman diagrams will exactly cover the moduli space once. 
+Take all Riemann surfaces with $n$ punctures, imposing the constraint that any internal band has a height less than $2\pi$ under the minimum-area metric. 
+Cut the semi-infinite cylinders, leaving a stub of length $\pi$, and glue in the usual unit disk with a vertex operator at the end of each stub. With these vertices, the sum of Feynman diagrams will exactly cover the moduli space once. 
 It can be proven that sewing minimum-area surfaces still produces minimum-area surfaces.
-Annuli with height less than $2\pi$ are clearly contained in the vertices, while annuli with height greater than $2\pi$ will be produced by the sewing operators on the stubs, 
+Bands with height less than $2\pi$ are explicitly contained in the vertices, while bands with height greater than $2\pi$ will be produced by the sewing operation on the stubs, 
 with the corresponding height being $2\pi$ from the stubs plus $-\ln |q|$ from the plumbing fixture; as $q$ is integrated, this runs from $2\pi$ to $\infty$. The minimum length constraint and maximum height ensure that degenerate surfaces do not appear in the vertices, 
 so they only appear when one or more $q$ tend to zero, which is exactly what was to be proven.
 \section{Sewing and cutting CFTs} \label{sec:9.4}
@@ -926,7 +930,7 @@ so they only appear when one or more $q$ tend to zero, which is exactly what was
 	\begin{center}
 		%width=0.8\textwidth,bb=0 0 957 668
 		%1px=0.75pt
-		\includegraphics[width=0.8\textwidth]{figure/Fig9.7.jpg}\\
+		\includegraphics[width=0.8\textwidth]{figure/fig_9_7.pdf}\\
 		\caption{(a) Cutting the path integral on $M$ by inserting a complete set of boundary states. (b) Each state is replaced by a disk with a local operator.}\label{Fig9.7}
 	\end{center}
 \end{figure}
@@ -941,8 +945,8 @@ The precise form of this result is:
 	\label{9.4.1}
 \end{equation}
 We allow arbitrary additional insertions ${}_{\cdots 1}$ and ${}_{\cdots 2}$ on $M_{1}$ and $M_{2}$; they must be located outside the circles $|z_{1}|=1$ and $|z_{2}|=1$. 
-We have not yet specified any particular orthogonality for this basis; an appropriate invertible matrix $\mathsf{G}^{i j}$ still needs to be decided.
-Instead of the handles, the insertions $\mathscr{A}_{i}$ and $\mathscr{A}_{j}$ 
+We have not yet specified any particular orthogonality for this basis; the appropriate inverse metric $\mathsf{G}^{i j}$ is still to be determined.
+The insertions $\mathscr{A}_{i}$ and $\mathscr{A}_{j}$ that replace the handle
 are implicitly located at the origins of the $z_{1}$ and $z_{2}$ coordinate systems, respectively.
 
 Now consider the case where $M_{2}$ is a sphere, let the sewing coordinate $z_{2}$ be denoted as $u$, and let ${}_{\cdots 2}$ be a local operator $\mathscr{A}_{k}$ at $z=0$.
@@ -955,7 +959,7 @@ Then \eqref{9.4.1} becomes:
 	\Bigl\langle\mathscr{A}_{j}^{(u)} \mathscr{A}_{k}^{(z)}\Bigr\rangle_{S_{2}} \:.
 	\label{9.4.2}
 \end{equation}
-The two-point function $\langle\mathscr{A}_{j}^{(u)} \mathscr{A}_{k}^{(z)}\rangle_{S_{2}}$ is exactly the inner product $\lAngle j \vert k\rangle=\mathsf{G}_{jk}$. 
+The two-point function $\langle\mathscr{A}_{j}^{(u)} \mathscr{A}_{k}^{(z)}\rangle_{S_{2}}$ is exactly the inner product $\lAngle j \vert k\rangle=\mathscr{G}_{jk}$. 
 Then \eqref{9.4.2} implies:
 \begin{equation}
 	\mathsf{G}^{ij} \mathscr{G}_{jk} = \delta_{k}^{i} \label{9.4.3}
@@ -966,7 +970,7 @@ or:
 \end{equation}
 That is, the inner product defined by the two-point function on the sphere is exactly what is needed for sewing.
 Thus, for $M_{2}$ being a sphere containing an arbitrary local operator, we have derived \eqref{9.4.1}. 
-Through state-operator isomorphism, any boundary state can be obtained in this way. Since the path integral is trivial, this result only depends on the sewing region but is independent of the rest of the surface, 
+Through state-operator isomorphism, any boundary state can be obtained in this way. Since the path integral is local, this result only depends on the sewing region but is independent of the rest of the surface, 
 so it holds for any $M_{2}$ and ${}_{\cdots 2}$.
 Sewing with parameter $q$ is equivalent to sewing with $q=1$ and local coordinates $z_{1}$ and $z_{2}^{\prime}=z_{2} / q$. 
 Thus, we obtain \eqref{9.4.1} for $\mathscr{A}_{j}$ in the primed coordinate system, thereby obtaining an extra factor from the conformal transformation back to $z_{2}$:
@@ -976,7 +980,7 @@ Thus, we obtain \eqref{9.4.1} for $\mathscr{A}_{j}$ in the primed coordinate sys
 \end{equation}
 The result is:
 \begin{equation}
-	\langle {}_{\cdots 1 \cdots 2} \rangle_{M} = \sum_{ij} q^{h_{j}} \tilde{q}^{\tilde{h}_{j}} 
+	\langle {}_{\cdots 1 \cdots 2} \rangle_{M} = \sum_{ij} q^{h_{j}} \bar{q}^{\tilde{h}_{j}} 
 	\Bigl\langle {}_{\cdots 1} \mathscr{A}_{i}^{(z_{1})}\Bigr\rangle_{M_{1}} \mathscr{G}^{i j} 
 	\Bigl\langle\mathscr{A}_{j}^{(z_{2})} {}_{\cdots 2} \Bigr\rangle_{M_{2}} \:, \label{9.4.6}
 \end{equation}
@@ -987,13 +991,13 @@ where we have taken a basis diagonal with respect to the weights.
 		\begin{equation*}
 			\mathscr A_j^{(z_2')}(0)\eqs{1}\Bigl(\frac{\partial z_2}{\partial z_2'}\Bigr)^{h_j}\Bigl(\frac{\partial\bar z_2}{\partial\bar z_2'}\Bigr)^{\tilde h_j}\mathscr A_j^{(z_2)}(0)=q^{h_j}\bar q^{\tilde h_j}\mathscr A_j^{(z_2)}(0).
 		\end{equation*}
-		At (1) the transformation law for a dilation was used; the higher terms of \eqref{2.9.6} involve $L_{n>0}$ and are absent because $\partial^2z_2/\partial z_2'^2=0$. Substituting into \eqref{9.4.1} gives \eqref{9.4.6}, with $\bar q^{\tilde h_j}$. The same substitution in the `8' version gives \eqref{9.4.7}. For $q\to0$ the sum is dominated by the lowest weights, $q^{h_j}\bar q^{\tilde h_j}$ with the smallest $h_j+\tilde h_j$ first, exactly as in an OPE.
+		At (1) the transformation law for a dilation was used; the higher terms of \eqref{2.9.6} involve $L_{n>0}$ and are absent because $\partial^2z_2/\partial z_2'^2=0$. Substituting into \eqref{9.4.1} gives \eqref{9.4.6}, with $\bar q^{\tilde h_j}$. The same substitution in the `8' version gives \eqref{9.4.7}. For $q\to0$ the sum is dominated by the lowest weights, $q^{h_j}\bar q^{\tilde h_j}$ with the smallest $h_j+\tilde h_j$ first, as in an OPE.
 	\end{remark}
 \end{tcolorbox}
 For the `8' operation, the path integrals on $M$ and $M_{0}$ are related in the same way:
 \begin{equation}
 	\langle {}_{\cdots}\rangle_{M}=\sum_{i j} q^{h_{j}} \bar{q}^{\tilde{h}_{j}} \mathscr{G}^{ij} 
-	\Bigl\langle {}_{\cdots 1} \mathscr{A}_{i}^{(z_{1})} \mathscr{A}_{j}^{(z_{2})}\Bigr\rangle_{M_{0}} \:. \label{9.4.7}
+	\Bigl\langle {}_{\cdots} \mathscr{A}_{i}^{(z_{1})} \mathscr{A}_{j}^{(z_{2})}\Bigr\rangle_{M_{0}} \:. \label{9.4.7}
 \end{equation}
 
 Consider again the boundary of moduli space, given by $q \rightarrow 0$ for one or more handles. We see that low-weight operators will control this behavior.
@@ -1005,12 +1009,12 @@ This can be expanded with local operators $\mathscr{A}_{i}$, and the coefficient
 From the perspective of $M_{2}$, a tiny $M_{1}$ is glued near $z_{2}=0$, and it can be expanded with $\mathscr{A}^{i}$, 
 and the coefficient function is $\langle {}_{\cdots 1} \mathscr{A}_{i}\rangle_{M_{1}}$.
 
-We have argued that every Riemann surface can degenerate to a sphere with 3 holes. Therefore, the sewing construction relates all amplitudes to the three-point amplitudes on the sphere, which are clearly operator product coefficients: they are the data defining the CFT. 
+We have argued that every Riemann surface can be reduced to spheres with 3 punctures. Therefore, the sewing construction relates all amplitudes to the three-point amplitudes on the sphere, which are clearly operator product coefficients: they are the data defining the CFT. 
 We will encounter many equivalences between CFTs—we have already seen T-duality, and bosonization will be another noteworthy example.
 The sewing construction provides a criterion for whether two theories are equal: 
-a one-to-one mapping between their states and identity OPEs.\footnote{We should note that if multiple (2,0) plus (0,2) fields can act as $T_{ab}$, as in the free field example in Section \ref{sec:2.5}, it must be specified which is the energy-momentum tensor. This choice determines the conformal transformation of the operators, which implicitly enters the sewing operation.} In fact, we will prove in Chapter 15 that the operator products of the primary fields alone determine the operator products of all other fields. 
+a one-to-one mapping between their states (or local operators) and identical OPEs.\footnote{We should note that if multiple (2,0) plus (0,2) fields can act as $T_{ab}$, as in the free field example in Section \ref{sec:2.5}, it must be specified which is the energy-momentum tensor. This choice determines the conformal transformation of the operators, which implicitly enters the sewing operation.} In fact, chapter 15 of Polchinski's book proves that the operator products of the primary fields alone determine the operator products of all other fields. 
 
-Let's explore this idea further. We can cut a surface along various different curves, so to guarantee the sewing relation, the expectation value on $M$ always gives the same result. 
+Let's explore this idea further. We can cut a surface along various different curves, so there must be consistency conditions which guarantee that the sewing relation always gives the same expectation value on $M$.
 First consider infinitesimal transformations on the cutting curve $C$.
 Generally, infinitesimal transformations that leave $M$ invariant can be obtained by making infinitesimal transformations to the coordinates used for sewing:
 \begin{subequations} \label{9.4.8}
@@ -1044,7 +1048,7 @@ the change from $L_{n}$ to $L_{-n}$ comes from the reversal of coordinates. All 
 		\end{equation*}
 		Multiplying out to first order and setting $q=1$ gives \eqref{9.4.9}. For general $q$ the factor $q^n$ combines with $q^{h_j}$ into $q^{h_j+n}$, the weight of $L_{-n}\cdot\mathscr A_j$.
 
-		\emph{The bracket vanishes.} Write $L_n\cdot\mathscr A_i=\sum_k(\ell_n)_{ki}\mathscr A_k$, and let $\mathsf G$ be the matrix $\mathscr G_{ij}=\lAngle i|j\rangle$. Then
+		\emph{The bracket vanishes.} Write $L_n\cdot\mathscr A_i=\sum_k(\ell_n)_{ki}\mathscr A_k$, and take $\mathsf G$ to be the matrix $\mathscr G_{ij}=\lAngle i|j\rangle$. Then
 		\begin{align*}
 			\sum_{ij}(L_n\cdot\mathscr A_i)\mathscr G^{ij}\mathscr A_j=\sum_{kj}(\ell_n\mathsf G^{-1})_{kj}\mathscr A_k\mathscr A_j,\qquad
 			\sum_{ij}\mathscr A_i\mathscr G^{ij}(L_{-n}\cdot\mathscr A_j)=\sum_{il}(\mathsf G^{-1}\ell_{-n}^T)_{il}\mathscr A_i\mathscr A_l ,
@@ -1060,7 +1064,7 @@ the change from $L_{n}$ to $L_{-n}$ comes from the reversal of coordinates. All 
 There are also sets of curves that cannot be related by continuous transformations. By cutting circles around different pairs of operators, the four-point amplitude on the sphere can be written in the form of three-point amplitudes. The equivalence between different sewings is the result of the OPE associativity, 
 see Figure \ref{Fig2.8}.
 
-Another example is given by the torus: by cutting along the $A$-cycle or $B$-cycle, or any other non-self-intersecting closed curve, we can make the torus degenerate to a sphere.
+Another example is given by the torus: by cutting along the $A$-cycle or $B$-cycle, or any other non-self-intersecting closed curve, we can reduce the torus to a sphere.
 In terms of a plane with an equivalence relation, a closed curve $C$ starting at $(\sigma^{1}, \sigma^{2})=(0,0)$ must end at an equivalent point:
 \begin{equation}
 	2 \pi(m, n) \:. \label{9.4.10}
@@ -1091,12 +1095,12 @@ such that the curve $C$ returns to:
 which is the $A$-cycle.
 So cutting along a non-trivial non-self-intersecting curve is equivalent to cutting along the $A$-cycle on a modular equivalent value of $\tau$. Thus, the compatibility of the sewing construction is equivalent to modular invariance.
 
-Through two successive operations, each set of sewing curves can be transformed into each other: the four-point associativity transformation on the sphere, and the modular transformation on the torus containing one vertex operator. Figure \ref{Fig9.4} makes this quite believable. 
+Any set of sewing curves can be turned into any other by a sequence of two kinds of moves: the four-point associativity transformation on the sphere, and the modular transformation on the torus containing one vertex operator. Figure \ref{Fig9.4} makes this quite believable. 
 For example, Figure \ref{Fig9.4}a is related to Figure \ref{Fig9.4}b through an associativity condition. Repeated use of associativity can bring the sewing to the form of Figure \ref{Fig9.4}c, where all loops are represented as one-loop one-point functions. 
-So, they are the conditions for defining a reasonable set of operator product coefficients for any conformal field theory. This program for solving dual constraints is called the conformal bootstrap.
-This is only possible with the introduction of additional constraints. We will discuss this in Chapter 15.
+So these are the conditions that an arbitrary set of operator product coefficients must satisfy to give a consistent conformal field theory. The program of solving these duality constraints is called the conformal bootstrap.
+It has been carried out only in cases with additional restrictions, which are discussed in chapter 15 of Polchinski's book.
 
-The considerations of this section can be extended to world-sheets with boundaries, where there will be degenerate bands in addition to degenerate handles. Compatibility conditions have been generalized to this situation.
+The considerations of this section can be extended to world-sheets with boundaries, where there will be degenerating strips in addition to degenerating handles. Compatibility conditions have been generalized to this situation.
 
 \section{General amplitudes}  \label{sec:9.5}
 We have now gathered all the elements needed to understand the compatibility of general string amplitudes. 
@@ -1120,28 +1124,28 @@ Introducing these insertions and using the sewing expression \eqref{9.4.6}, the 
 		\begin{equation*}
 			\oint\frac{\dif z_1}{2\pi\mi}b_{z_1z_1}\frac{\partial z_1}{\partial q}\Bigr|_{z_2}=\frac1q\oint\frac{\dif z_1}{2\pi\mi}z_1b(z_1)=\frac{b_0}{q},
 		\end{equation*}
-		exactly as in the remark after \eqref{9.1.34}.
+		as in the remark after \eqref{9.1.34}.
 
-		\emph{Propagator \eqref{9.5.2}.} The sewing formula \eqref{9.4.6} supplies $q^{h_i}\bar q^{\tilde h_i}$ for each intermediate state, with $h_i=L_0=\frac{\alpha'}{4}(k_i^2+m_i^2)$ and $\tilde h_i=\frac{\alpha'}{4}(k_i^2+\tilde m_i^2)$. The measure $\dif^2q$ comes with $b_0\tilde b_0/q\bar q$. Hence
+		\emph{Propagator \eqref{9.5.2}.} The sewing formula \eqref{9.4.6} supplies $q^{h_i}\bar q^{\tilde h_i}$ for each intermediate state, with $h_i=L_0=\frac{\alpha'}{4}(k_i^2+m_i^2)$ and $\tilde h_i=\frac{\alpha'}{4}(k_i^2+\tilde m_i^2)$. The measure $\dif^2q$ comes with $b_0\tilde b_0/q\bar q$. So
 		\begin{equation*}
 			\int_{|q|<1}\frac{\dif^2q}{q\bar q}q^{h_i}\bar q^{\tilde h_i}=\int_{|q|<1}\dif^2q\,q^{h_i-1}\bar q^{\tilde h_i-1}\eqs{1}\frac{8\pi}{\alpha'}\frac{\delta_{m_i^2,\tilde m_i^2}}{k_i^2+m_i^2-\mi\epsilon} .
 		\end{equation*}
-		At (1) this is literally the integral \eqref{9.1.22}, with the same analytic continuation. The number of real moduli is $m=6g-6+2n$: $6g-6$ for the surface and 2 for each puncture.
+		At (1) this is the integral \eqref{9.1.22}, with the same analytic continuation. The number of real moduli is $m=6g-6+2n$: $6g-6$ for the surface and 2 for each puncture.
 	\end{remark}
 \end{tcolorbox}
 By inserting vertex operators on the surfaces appearing in the vertices of the sewing construction, the $n$-string coupling is given as:
 \begin{equation}
 	g(i_{1}, \ldots, i_{n}) = \sum_{g} \int_{\mathscr{V}_{g, n}} \dif^{m} t  \:
-	\biggl\langle\prod_{k=1}^{m} B_{k} \prod_{l=1}^{n} \hat{\nu}_{i_{l}}\biggr\rangle_{g} \:.
+	\biggl\langle\prod_{k=1}^{m} B_{k} \prod_{l=1}^{n} \hat{\mathscr{V}}_{i_{l}}\biggr\rangle_{g} \:.
 	\label{9.5.3}
 \end{equation}
 where $m=6 g+2 n-6$ is the number of moduli. Then Feynman diagrams constructed from the coupling \eqref{9.5.3} and propagator \eqref{9.5.2} regenerate the entire string amplitude. 
 The index $i$ still represents the state and momentum of each string. The tree-level amplitude in Section \ref{sec:9.1} illustrates this result.
 
-The first issue is the finiteness of amplitudes. We assert that divergences can only come from the boundary of the space. Just like what happened in various low-order amplitudes. At finite values of the moduli, the sewing formula gives a sum over infinite string states, 
+The first issue is the finiteness of amplitudes. We assert that divergences can only come from the boundary of moduli space, as in the various low-order amplitudes. At finite values of the moduli, the sewing formula gives a sum over infinite string states, 
 but since this sum is essentially an expansion of a quantum state in a complete basis, the sum is convergent. In fact, convergence can only be guaranteed in a unitary CFT, 
 but the non-unitary part of the string CFT is quite tame.
-The $X^{0}$ CFT is defined by analytic continuation from a unitary CFT, while the ghost CFT simply generates the Faddeev-Popov determinant, so it is finite. 
+The $X^{0}$ CFT is defined by analytic continuation from a unitary CFT, while the ghost CFT simply generates the Faddeev-Popov determinant, so it is finite for a good choice of gauge. 
 Now the boundary as the $q \rightarrow 0$ limit of various propagators becomes obvious, and the integral \eqref{9.5.2} has been encountered several times before. It is defined through analytic continuation and gives the ordinary field theory propagator. 
 Thus the only singularity is the pole in the propagator, which represents the generation of on-shell particles in the intermediate state. In particular, they are long-range rather than short-range divergences. 
 
@@ -1150,7 +1154,7 @@ Bringing the general amplitude into Feynman diagram form, rather than solving th
 we can cite the results from standard field theory regarding the unitarity of graphical representations. Furthermore, it was illustrated at the end of Section \ref{sec:9.1} that the sum over intermediate states will reduce to a sum over physical states, 
 a result that will generalize as in field theory. 
 
-In conclusion, the issues involved in perturbative finiteness and unitarity in string theory are easily understood. Note again that we have not assumed 26 flat dimensions, but only $d$ flat dimensions plus a compact positive-norm CFT with central charge $26-d$. 
+In conclusion, the issues involved in perturbative finiteness and unitarity in string theory appear to be well understood. Note again that we have not assumed 26 flat dimensions, but only $d$ flat dimensions plus a compact positive-norm CFT with central charge $26-d$. 
 Of course, for bosonic strings, since flat spacetime is not its solution, any discussion of the unitarity of the flat spacetime S-matrix is somewhat formalistic—first, there is the problem of tachyon stability. Second, there is the cosmological constant problem introduced by loops.
 
 Another method for proving the finiteness and unitarity of string theory is based on the light-cone gauge. This method has also been greatly developed.
@@ -1164,7 +1168,7 @@ and amplitudes can be expressed in field theory form, with the Hamiltonian local
 	\begin{center}
 		%width=0.8\textwidth,bb=0 0 937 514
 		%1px=0.75pt
-		\includegraphics[width=0.8\textwidth]{figure/Fig9.8.jpg}\\
+		\includegraphics[width=0.8\textwidth]{figure/fig_9_8.pdf}\\
 		\caption{(a) A torus with $n$ vertex operators, where $m$ are clustered together. (b) Conformally equivalent image: these $m$ vertex operators are at the end of a long cylinder. 
 			(c) Sewing construction, represented as the product of a sphere with $m{+}1$ vertex operators and a torus with $n{-}m{+}1$ vertex operators.}\label{Fig9.8}
 	\end{center}
@@ -1172,7 +1176,7 @@ and amplitudes can be expressed in field theory form, with the Hamiltonian local
 
 Before moving forward, we provide further explanation that string divergences are long-range.
 Consider a one-loop amplitude with $n$ vertex operators, keeping $\tau$ fixed, and taking the limit where $m$ operators cluster together, as shown in Figure \ref{Fig9.8}. 
-String loops certainly contain gravity, and when interactions cluster in spacetime, this has UV divergence. There is indeed a divergence in this string amplitude, but it comes from long-range spacetime distances, not short-range. 
+String loops certainly contain gravity, and in field theory a graviton loop has a UV divergence when the interaction vertices come together in spacetime. There is indeed a divergence in this string amplitude, but it comes from long-range spacetime distances, not short-range. 
 Figure \ref{Fig9.8}b gives a conformally equivalent description, where $m$ vertex operators are connected to the remaining torus through a long cylinder.
 Cutting the cylinder and inserting a complete set of states, 
 we obtain the usual representation \eqref{9.5.2}, where $q \rightarrow 0$ becomes the limit of vertex operator clustering. So the only singularity is the pole of the propagator at long-range spacetime. 
@@ -1186,18 +1190,18 @@ The divergence here is proportional to the torus amplitude with one vertex opera
 Another problematic case is $m=n-1$, where all vertex operators cluster together except for one vertex operator $\mathscr{V}_{n}$. 
 Momentum conservation requires the momentum flowing through the cylinder to be $k^{\mu}=-k_{n}^{\mu}$.
 However, conformal invariance requires $k_{n}^{2}=-m_{n}^{2}$, so for those intermediate states with $m_{j}^{2}=m_{n}^{2}$, 
-the momentum of the intermediate state is fixed at the top of a pole, as shown in Figure \ref{Fig9.9}: the intermediate propagator is $1/0$. As long as the internal line $j$ is the same as the external line $n$, divergence occurs. 
-The explanation is quite simple. This loop represents a radiative correction to the mass of particle $n$. Define the S-matrix's external momentum as being on the true mass shell, which includes radiative corrections, and this still does not have this IR divergence.
+the momentum of the intermediate state is fixed at the top of a pole, as shown in Figure \ref{Fig9.9}: the intermediate propagator is $1/0$. Divergence occurs whenever the mass of the internal line $j$ is the same as that of the on-shell external particle $n$.
+The explanation is quite simple. This loop represents a radiative correction to the mass of particle $n$. The S-matrix is defined with the external momentum on the true mass shell, which includes radiative corrections, and it is then free of this IR divergence.
 Note that the problem here is not the UV divergence within the loop, but the IR divergence of the starred propagator, which happens even if the mass correction is finite. 
-The solution in the string case is the same. The momentum appearing in the vertex operators must be at the true physical mass; in general, they are not the same as the tree-level mass, 
-which are integer multiples of $1 / \alpha^{\prime}$. Note that for certain massless fields—especially gauge bosons—gauge invariance requires them to be massless to all orders.
+The solution in the string case is the same. The momentum appearing in the vertex operators must be at the true physical mass; in general, this is not the same as the tree-level mass,
+whose square is an integer multiple of $1 / \alpha^{\prime}$. Note that for certain massless fields—especially gauge bosons—gauge invariance requires them to be massless to all orders.
 Incidentally, for massive states, the mass shift is usually complex; these states are unstable and will decay to light string states.
 
 \begin{figure}[!htbp]
 	\begin{center}
 		%width=0.8\textwidth,bb=0 0 435 233
 		%1px=0.75pt
-		\includegraphics[width=0.8\textwidth]{figure/Fig9.9.jpg}\\
+		\includegraphics[width=0.8\textwidth]{figure/fig_9_9.pdf}\\
 		\caption{Field theory diagram corresponding to the case $m=n{-}1$. Kinematics forces the starred propagator to diverge. The solution is the (finite) mass shift due to the loop.}\label{Fig9.9}
 	\end{center}
 \end{figure}
@@ -1227,12 +1231,12 @@ the divergence is cut off in a coordinate-invariant way. The lower bound of the 
 		At (1) $q\bar q=r^2$. At (2) the angular integral gives $2\pi$ and the radial one $-\ln(a\me^{-\omega})$. Multiplying by $\partial X^\mu\bar\partial X_\mu$ gives \eqref{9.5.5}. The dependence on the cutoff is logarithmic, and the piece $4\pi\omega\,\partial X\cdot\bar\partial X$ is an explicit dependence on the Weyl factor. It has the form of a shift of the metric coupling $\eta_{\mu\nu}\partial X^\mu\bar\partial X^\nu$, so it contributes a term proportional to $\eta_{\mu\nu}$ to $\beta^G_{\mu\nu}$.
 	\end{remark}
 \end{tcolorbox}
-Thus, the Weyl factor of our metric has a new dependence: this corrects the Weyl anomaly $\beta_{\mu v}^{G}$ of the $\sigma$-model, \eqref{3.7.14}. 
+Thus, there is a new dependence on the Weyl factor of the metric: this corrects the Weyl anomaly $\beta_{\mu \nu}^{G}$ of the $\sigma$-model, \eqref{3.7.14}. 
 To obtain a Weyl-invariant theory, the background must satisfy the full string loop-corrected Weyl invariance condition (or equivalently, BRST invariance). 
 The Weyl anomaly from the offset background cancels the anomaly from the small handle, which is the Fischler-Susskind mechanism. From Figure \ref{Fig9.3}c, we can consider divergence and Weyl anomaly as world-sheet UV effects, 
 which do not come from the usual short-wave fluctuations of fields, but from very small topological fluctuations. We should emphasize that for any fixed Riemann surface of any genus, the local structure is not affected by topology; 
 what generates divergence and Weyl anomaly is the integration over Riemann surfaces.
-This can also be considered as the failure of the cancellation of propagator discussion. Kinematics forces the amplitude to stay on the pole, and we cannot use analytic continuation to eliminate possible surface terms under BRST variation. 
+This can also be considered as the failure of the canceled propagator argument. Kinematics forces the amplitude to stay on the pole, and we cannot use analytic continuation to eliminate possible surface terms under BRST variation. 
 In fact, their appearance corresponds to the Weyl anomaly \eqref{9.5.5}. In the loop-corrected background, the BRST anomaly from the background offset cancels the BRST anomaly generated by the moduli space boundary—assembling the string characteristics together gives a consistent spacetime picture.
 
 Implementing this in string perturbation theory is quite cumbersome, but fortunately, it is rarely necessary. First, in most supersymmetric theories, the background is not corrected. 
@@ -1242,20 +1246,20 @@ In the current case, the tadpole diagram gives the following potential energy te
 \begin{equation}
 	\delta \bm{S}=-\sum_{\chi} \Lambda_{\chi} \int \dif^{d} x \: (-G)^{1/2} \me^{-\chi \Phi} \:. \label{9.5.6}
 \end{equation}
-Here $\Lambda_{\gamma}$ comes from the Euler number, and the dependence of the action on $\Phi$ comes from the fact that $\me^{\Phi}$ is the string coupling. 
+Here $\Lambda_{\chi}$ is the tadpole from Euler number $\chi$, and the dependence of the action on $\Phi$ comes from the fact that $\me^{\Phi}$ is the string coupling. 
 After some effort, we can extract individual tadpole diagrams of gravitons and dilatons from string amplitudes.
 The same concept extends to vertex operator corrections from mass shifts, and other IR divergences, for example, exclusive amplitudes in theories with massless particles. Since string theory degenerates into field theory at long-range, 
 these field theory divergences must also appear in the corresponding string amplitudes. We emphasize again that UV divergences in field theory generally indicate basic limits to the theory's applicability, while IR divergences usually mean the wrong question was asked. 
 Any such divergence is treated in string theory in the same way as in field theory.
 
-Let's review what we have learned. For the specific moduli problem of bosonic strings, the S-matrix is finite and unitary. The basic mechanism is modular invariance, which cuts off UV divergence without breaking spacetime gauge invariance. 
+Let's review what we have learned. Apart from the problems particular to the bosonic string, the S-matrix is finite and unitary. The basic mechanism is modular invariance, which cuts off UV divergence without breaking spacetime gauge invariance. 
 Of course, knowing that string theory is reasonable in weak coupling perturbation theory around flat spacetime is far from enough.
 We hope to know whether this theory is still reasonable beyond perturbation theory, and to have some means of calculating non-perturbative corrections. 
 Additionally, we hope to know what string theory implies for the short-range properties of spacetime. In the rest of this chapter, we will briefly describe attempts in these directions.
 
 \section{String field theory} \label{sec:9.6}
 
-It is very interesting to compare the methods we use in string theory with those for constructing quantum field theories. World-sheet path integrals are similar to summing over particle paths, which is usually called the first quantization scheme. On the other hand, in quantum field theory, we can develop quantum field theory in the first quantization form, where interaction vertices must be introduced, i.e., where several particles cluster.
+It is very interesting to compare the methods we use in string theory with those for constructing quantum field theories. World-sheet path integrals are similar to summing over particle paths, which is usually called the first quantization scheme. On the other hand, in quantum field theory we start with a path integral over spacetime fields, or its Hamiltonian equivalent. One could instead develop quantum field perturbation theory in the first quantization form, where interaction vertices must be introduced, i.e., spacetime points where several particle paths end.
 In string theory, the second step is unnecessary—there are no special points, and the sum over topologies generates the interactions. 
 However, this result is just a perturbation expansion, and some phenomena will not appear in this expansion. In the Standard Model, this includes quark confinement and finite-temperature baryon number violation in weak interactions. 
 There seems to be no way to make them appear in the resummed perturbation expansion; instead, they require a more general construction of the theory.
@@ -1289,12 +1293,12 @@ The equations of motion are:
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{remark}
-		Conventions. $\lAngle A|B\rangle$ is the BPZ inner product on the disk, which is nonzero only for total ghost number $3$. $Q_{\mathrm B}$ is BPZ-odd up to a sign, $\lAngle Q_{\mathrm B}A|B\rangle=\pm\lAngle A|Q_{\mathrm B}B\rangle$ (contour deformation on the sphere), and the pairing is symmetric on the ghost-number-1 fields used here. The field $\Psi$ has ghost number 1, like $c\mathscr V$, and $\Lambda$ has ghost number 0. The action \eqref{9.6.3} has total ghost number $1+1+1=3$. Varying,
+		Conventions. $\lAngle A|B\rangle$ is the BPZ inner product on the disk, which is nonzero only for total ghost number $3$. $Q_{\mathrm B}$ is BPZ-odd up to a sign, $\lAngle Q_{\mathrm B}A|B\rangle=\pm\lAngle A|Q_{\mathrm B}B\rangle$ (contour deformation on the sphere), and the product is symmetric on the ghost-number-1 fields used here. The field $\Psi$ has ghost number 1, like $c\mathscr V$, and $\Lambda$ has ghost number 0. The action \eqref{9.6.3} has total ghost number $1+1+1=3$. Varying,
 		\begin{align*}
 			\delta S_0&=\frac12\Bigl(\lAngle\delta\Psi|Q_{\mathrm B}|\Psi\rangle+\lAngle\Psi|Q_{\mathrm B}|\delta\Psi\rangle\Bigr)\eqs{1}\lAngle\delta\Psi|Q_{\mathrm B}|\Psi\rangle ,\\
 			\delta_\Lambda S_0&=\lAngle Q_{\mathrm B}\Lambda|Q_{\mathrm B}|\Psi\rangle\eqs{2}\pm\lAngle\Lambda|Q_{\mathrm B}^2|\Psi\rangle=0 .
 		\end{align*}
-		At (1) the symmetry of the quadratic form was used. At (2) $Q_{\mathrm B}$ was moved across and $Q_{\mathrm B}^2=0$. The first line holds for arbitrary $\delta\Psi$, and the BPZ pairing is nondegenerate, so the equation of motion is $Q_{\mathrm B}\Psi=0$. That is the physical-state condition, and the gauge freedom $\Psi\to\Psi+Q_{\mathrm B}\Lambda$ is the BRST-null equivalence. Solutions modulo gauge are therefore the BRST cohomology at ghost number 1.
+		At (1) the symmetry of the quadratic form was used. At (2) $Q_{\mathrm B}$ was moved across and $Q_{\mathrm B}^2=0$. The first line holds for any $\delta\Psi$, and no state other than zero has a vanishing BPZ product with every state, so the equation of motion is $Q_{\mathrm B}\Psi=0$. That is the physical-state condition, and the gauge freedom $\Psi\to\Psi+Q_{\mathrm B}\Lambda$ is the BRST-null equivalence. So the solutions, counted up to gauge transformations, are the BRST cohomology at ghost number 1.
 	\end{remark}
 \end{tcolorbox}
 
@@ -1322,7 +1326,7 @@ The symmetry \eqref{9.6.2} can be verified to include the ordinary gauge transfo
 Thus BRST string field theory gives a very compact extension of spacetime gauge invariance.
 \begin{tcolorbox}[breakable]
 	\begin{remark}
-		Conventions (Polchinski Ch.~4). Open string, $\Psi_0=|{\downarrow};k\rangle=c_1|0;k\rangle$ with $|0\rangle$ the $SL(2)$ vacuum, $\alpha_0^\mu=(2\alpha')^{1/2}k^\mu$, and $L_0^{\mathrm m}=\alpha'k^2+N$. The BRST charge is $Q_{\mathrm B}=\sum_nc_nL^{\mathrm m}_{-n}+(\text{ghost terms})$, and it annihilates $|0;0\rangle$. The BPZ map (open string, $u=-1/z$) sends a weight-$h$ mode $\phi_n\to(-1)^{n+h}\phi_{-n}$; the normalization $\mathcal K\equiv\langle0|c_{-1}c_0c_1|0\rangle$ is left as a convention. Keep the ghost-number-1 part of \eqref{9.6.7} at levels $0$ and $1$. Since $b_{-1}c_0\Psi_0=-c_0b_{-1}c_1|0\rangle=-c_0|0\rangle$, write $\beta\equiv-B'$:
+		Conventions (Polchinski Ch.~4). Open string, $\Psi_0=|{\downarrow};k\rangle=c_1|0;k\rangle$ with $|0\rangle$ the $SL(2)$ vacuum, $\alpha_0^\mu=(2\alpha')^{1/2}k^\mu$, and $L_0^{\mathrm m}=\alpha'k^2+N$. The BRST charge is $Q_{\mathrm B}=\sum_nc_nL^{\mathrm m}_{-n}+(\text{ghost terms})$, and it annihilates $|0;0\rangle$. The BPZ map (open string, $u=-1/z$) takes a weight-$h$ mode $\phi_n$ to $(-1)^{n+h}\phi_{-n}$; the normalization $\mathcal K\equiv\langle0|c_{-1}c_0c_1|0\rangle$ is left as a convention. Keep the ghost-number-1 part of \eqref{9.6.7} at levels $0$ and $1$. Since $b_{-1}c_0\Psi_0=-c_0b_{-1}c_1|0\rangle=-c_0|0\rangle$, write $\beta\equiv-B'$:
 		\begin{equation*}
 			\Psi=\bigl[\varphi\,c_1+A_\mu\,\alpha^\mu_{-1}c_1+\beta\,c_0\bigr]|0;k\rangle ,\qquad \Lambda=\lambda\,b_{-1}\Psi_0=\lambda|0;k\rangle .
 		\end{equation*}
@@ -1344,7 +1348,7 @@ Thus BRST string field theory gives a very compact extension of spacetime gauge 
 		\end{equation*}
 		which is invariant under the gauge transformation above: $\alpha'k^2(2\alpha')^{1/2}k\lambda-(2\alpha')^{1/2}k\,\alpha'k^2\lambda=0$ and $2\alpha'k^2\lambda-2\alpha'k^2\lambda=0$.
 
-		\emph{Action.} The BPZ bras are $\langle0;-k|c_{-1}$, $\langle0;-k|\alpha^\nu_1c_{-1}$, and $-\langle0;-k|c_0$. Their only nonzero pairings are
+		\emph{Action.} The BPZ bras are $\langle0;-k|c_{-1}$, $\langle0;-k|\alpha^\nu_1c_{-1}$, and $-\langle0;-k|c_0$. Their only nonzero products with these states are
 		\begin{equation*}
 			\langle0|c_{-1}\,c_0c_1|0\rangle=\mathcal K,\qquad\langle0|\alpha_1^\nu c_{-1}\,\alpha^\mu_{-1}c_0c_1|0\rangle=\eta^{\mu\nu}\mathcal K,\qquad-\langle0|c_0\,c_{-1}c_1|0\rangle=\mathcal K ,
 		\end{equation*}
@@ -1361,13 +1365,12 @@ Thus BRST string field theory gives a very compact extension of spacetime gauge 
 	\begin{center}
 		%width=0.8\textwidth,bb=0 0 840 261
 		%1px=0.75pt
-		\includegraphics[width=0.8\textwidth]{figure/Fig9.10.jpg}
+		\includegraphics[width=0.8\textwidth]{figure/fig_9_10.pdf}
 		\caption{(a) $\Psi_{1} * \Psi_{2}$, the convolution of the right half of $\Psi_{1}$ and the left half of $\Psi_{2}$. This can be considered as defining a path integral for the shaded region, later taking the limit where the width of this region tends to zero. (b) $\int \Psi$, the convolution of the right half and left half of $\Psi$.}\label{Fig9.10}
 	\end{center}
 \end{figure}
-\vspace*{-0.7cm}
 
-There is no problem in solving for interactions. Define the product operation $\Psi_{1} * \Psi_{2}$ on string fields through the functional integral shown in Figure \ref{Fig9.10}a, 
+Interactions can be included as well. Define the product operation $\Psi_{1} * \Psi_{2}$ on string fields through the functional integral shown in Figure \ref{Fig9.10}a, 
 formed by overlapping the right side of $\Psi_{1}$ and the left side of $\Psi_{2}$.
 Also define $\int$, which gives the overlap of the right side and left side of a single string wavefunction as shown in Figure \ref{Fig9.10}b. 
 To provide an interactive theory, add non-linear terms to the gauge transformation:
@@ -1423,7 +1426,7 @@ It is usually useful to write it in CFT form, replacing $\Psi$ with the semi-dis
 	S=\frac{1}{2}\langle\mathscr{V}_{\Psi} \,Q_{\mathrm{B}} \cdot \mathscr{V}_{\Psi}\rangle_{D_{2}} + 
 	\frac{2 g}{3}\langle\mathscr{V}_{\Psi} \mathscr{V}_{\Psi} \mathscr{V}_{\Psi}\rangle_{D_{2}} \:. \label{9.6.12}
 \end{equation}
-The vertex operator positions and conformal coordinates are not as marked in \eqref{9.6.12}, but as shown in Figure \ref{Fig9.11}.
+The vertex operator positions and conformal coordinates are not marked in \eqref{9.6.12}; they are shown in Figure \ref{Fig9.11}.
 A $z^{2 / 3}$ mapping reshapes the trilinear vertex semi-disk into a disk. 
 This action passes a very important test. Only for insertions with a total $Q^{g}=3$, the path integral on the disk is non-zero. The vertex operators for physical states all have ghost number 1, so both terms in \eqref{9.6.12} are non-zero. 
 Since \eqref{9.6.11} is invariant, we expect it to reduce to the non-Abelian Yang-Mills action for gauge fields, which indeed it does.
@@ -1447,10 +1450,10 @@ The propagator:
 \end{tcolorbox}
 is simply the integral over strips of arbitrary length. The vertex is as shown in Figure \ref{Fig9.11}b where the wedges are removed, and the ends of three strips are inserted into a `$\mathsf{Y}$'.
 It has been proven that this is equivalent to the open string theory described by a sum over Riemann surfaces, specifically, this sum includes a complete single-cover of the moduli space. 
-On the other hand, this is not unexpected: string field theory has spacetime gauge invariance \eqref{9.6.8}, which makes null states decouple from the S-matrix.
-We have argued that the decoupling of null states determines the form of string amplitudes, which includes the requirement for a single-cover of the moduli space (otherwise total derivative terms would give null state coupling). 
-On the other hand, moduli space is very complex, and only a few have explicit descriptions. The moduli spaces generated by this string field theory, written as a sum over Feynman diagrams with each diagram being an integral over strip lengths, 
-were discovered by physicists only slightly earlier than by mathematicians.\footnote{Another description of moduli space from physics comes from the light-cone gauge, where the moduli are interaction times, 
+On the one hand, this is not unexpected: string field theory has spacetime gauge invariance \eqref{9.6.8}, which makes null states decouple from the S-matrix.
+We have argued that the decoupling of null states determines the form of string amplitudes, which includes the requirement of a complete cover of the moduli space (otherwise total derivative terms would give null state coupling). 
+On the other hand, moduli space is very complex, and only a few explicit descriptions of it are known. The one generated by this string field theory, written as a sum over Feynman diagrams with each diagram being an integral over strip lengths,
+was found by mathematicians only shortly before it was constructed through string field theory.\footnote{Another description of moduli space from physics comes from the light-cone gauge, where the moduli are interaction times, 
 	the momenta $p^{+}$ of the intermediate states, and the twist angle of each closed string.}
 
 
@@ -1458,11 +1461,10 @@ were discovered by physicists only slightly earlier than by mathematicians.\foot
 	\begin{center}
 		%width=0.8\textwidth,bb=0 0 904 352
 		%1px=0.75pt
-		\includegraphics[width=0.8\textwidth]{figure/Fig9.11.jpg}\\
+		\includegraphics[width=0.8\textwidth]{figure/fig_9_11.pdf}\\
 		\caption{CFT representation of the string field action: (a) kinetic term; (b) interaction. A $z^{2/3}$ conformal transformation transforms the usual semi-circle around each vertex operator into the shape of a wedge.}\label{Fig9.11}
 	\end{center}
 \end{figure}
-\vspace*{-0.7cm}
 
 Let's point out a strange feature of this field theory.
 We have claimed that string field theory covers the entire moduli space, but we know from the annulus that even without an explicit closed string field, this moduli space will contain the limit that generates closed string poles. 
@@ -1479,9 +1481,9 @@ There is a remedy that requires the string field $\Psi$ and gauge transformation
 is invariant under $\delta \Psi=Q_{\mathrm{B}} \Lambda$.
 \begin{tcolorbox}[breakable]
 	\begin{remark}
-		Conventions. Write $b_0^-=b_0-\tilde b_0$, $c_0^-=\frac12(c_0-\tilde c_0)$ and $L_0^-=L_0-\tilde L_0$, so that $\{b_0^-,c_0^-\}=1$ and $\{Q_{\mathrm B},b_0^-\}=L_0^-$. The overall factor of 2 between $c_0-\tilde c_0$ and $c_0^-$ is absorbed in the normalization of $S_0'$. Let $\mathscr H^-$ be the space of states annihilated by $b_0^-$ and $L_0^-$; these states contain no $c_0^-$ excitation.
+		Conventions. Write $b_0^-=b_0-\tilde b_0$, $c_0^-=\frac12(c_0-\tilde c_0)$ and $L_0^-=L_0-\tilde L_0$, so that $\{b_0^-,c_0^-\}=1$ and $\{Q_{\mathrm B},b_0^-\}=L_0^-$. The overall factor of 2 between $c_0-\tilde c_0$ and $c_0^-$ is absorbed in the normalization of $S_0'$. We write $\mathscr H^-$ for the space of states annihilated by $b_0^-$ and $L_0^-$; these states contain no $c_0^-$ excitation.
 
-		\emph{Ghost number.} On the sphere the ghost number must total 6. Closed-string physical fields $\tilde cc\mathscr V$ carry 2, so $\lAngle\Psi|Q_{\mathrm B}|\Psi\rangle$ has $2+1+2=5$ and vanishes identically. The insertion of $c_0^-$ supplies the missing unit: $2+1+1+2=6$.
+		\emph{Ghost number.} On the sphere the ghost number must total 6. Closed-string physical fields $\tilde cc\mathscr V$ carry 2, so $\lAngle\Psi|Q_{\mathrm B}|\Psi\rangle$ has $2+1+2=5$ and vanishes. The insertion of $c_0^-$ supplies the missing unit: $2+1+1+2=6$.
 
 		\emph{The gauge transformation preserves $\mathscr H^-$.} For $\Lambda\in\mathscr H^-$,
 		\begin{equation*}
@@ -1499,12 +1501,12 @@ is invariant under $\delta \Psi=Q_{\mathrm{B}} \Lambda$.
 		At (2) $Q_{\mathrm B}$ was moved to the other side of the BPZ product. At (3) the anticommutator was introduced. At (4) $Q_{\mathrm B}^2=0$. At (5) both $\Lambda$ and $Q_{\mathrm B}\Psi$ lie in $\mathscr H^-$ and the operator has no $c_0^-$. The same argument shows that the quadratic form is symmetric, so varying $\Psi$ again gives the equation of motion $Q_{\mathrm B}\Psi=0$ on $\mathscr H^-$. This is precisely the closed-string BRST condition, together with the conditions $(b_0-\tilde b_0)\Psi=(L_0-\tilde L_0)\Psi=0$ of the closed-string BRST analysis in Chapter \ref{cha:4}.
 	\end{remark}
 \end{tcolorbox}
-For an interaction theory, there is no longer an associative product similar to $*$, and correspondingly no single-cover of the moduli space. 
+For an interaction theory, there is no longer an associative product similar to $*$, and correspondingly no simple cover of the moduli space. 
 As in the previous section, to cover the moduli space, we need to add higher order vertices $\mathscr{V}_{g, n}$ with higher powers of the field and internal handles. 
 Similar to the open string action, the corresponding action can be derived from symmetry principles using the so-called Batalin-Vilkovisky formalism. Then, gauge fixing gives the perturbation theory described in the previous section.
 
-The derivation of string theory from spacetime gauge symmetry is extremely elegant, especially for open strings. Introducing closed strings into open string field theory is very appealing. However, it is not yet known whether string field theory is a useful tool beyond perturbation theory. 
-In contemporary non-perturbative developments based on spacetime supersymmetry, string field theory has played no role, and such developments will be discussed in Chapter 14.
+The derivation of string theory from spacetime gauge symmetry is extremely elegant, especially for open strings. It is intriguing that open string field theory already includes closed strings. However, it is not yet known whether string field theory is a useful tool beyond perturbation theory. 
+In contemporary non-perturbative developments based on spacetime supersymmetry, string field theory has played no role, and such developments are the subject of chapter 14 of Polchinski's book.
 It is quite possible that for the non-perturbative construction of ``string theory,'' strings, or string fields, are simply not its correct degrees of freedom.
 
 \section{Large order behavior} \label{sec:9.7}
@@ -1539,7 +1541,7 @@ where:
 		\end{align*}
 		which is \eqref{9.7.3} after $2^{3k}/2^{2k}=2^k$. At (1) odd $n$ vanish by parity, and $n=2k$ gives $m=3k$. At (2) $2^{1/2}=(2\pi)^{1/2}/\pi^{1/2}$ and $6^{2k}=2^{2k}3^{2k}$.
 
-		\emph{Check at $k=1$.} $C_2=\frac{2\,\Gamma(7/2)}{\pi^{1/2}\cdot9\cdot2}=\frac{15/8}{9}=\frac{5}{24}$, using $\Gamma(7/2)=\frac{15}{8}\pi^{1/2}$. The two vacuum graphs with two cubic vertices are the ``theta'' graph (two vertices joined by three lines) and the ``dumbbell'' (two tadpoles joined by a line). Their automorphism groups have orders $2\cdot3!=12$ and $2\cdot2\cdot2=8$, and $\frac1{12}+\frac18=\frac{5}{24}$.
+		\emph{Check at $k=1$.} $C_2=\frac{2\,\Gamma(7/2)}{\pi^{1/2}\cdot9\cdot2}=\frac{15/8}{9}=\frac{5}{24}$, using $\Gamma(7/2)=\frac{15}{8}\pi^{1/2}$. The two vacuum graphs with two cubic vertices are the ``theta'' graph (two vertices joined by three lines) and the ``dumbbell'' (two tadpoles joined by a line). Their symmetry factors are $2\cdot3!=12$ and $2\cdot2\cdot2=8$, and $\frac1{12}+\frac18=\frac{5}{24}$.
 	\end{remark}
 \end{tcolorbox}
 This integral is the zero-dimensional limit of scalar field theory with a mass term and cubic coupling. The expansion in $\lambda$ can be represented as Feynman diagrams, where the propagator of the diagram is 1 and the vertex is $-\lambda$. 
@@ -1557,7 +1559,7 @@ where the approximation holds up to a factor of the form $k^{a}$ and $b^{k}$.
 		\begin{equation*}
 			C_{2k}\approx\frac{2^k(3k)^{3k}\me^{-3k}}{9^k(2k)^{2k}\me^{-2k}}\eqs{1}\Bigl(\frac{2\cdot27}{9\cdot4}\Bigr)^kk^k\me^{-k}=\Bigl(\frac32\Bigr)^kk^k\me^{-k}\eqs{2}\Bigl(\frac32\Bigr)^k\Gamma(k) .
 		\end{equation*}
-		At (1) the powers of $k$ and the numerical factors were collected. At (2) $k^k\me^{-k}\approx\Gamma(k)$, again up to powers. So $C_{2k}\approx k!\,b^k$ with $b=\frac32$. The base $b$ has a meaning: the stationary points of $S(z)=\frac{z^2}{2}+\frac{z^3}{6}$ are $z=0$ and $z=-2$, where $S(-2)=2-\frac86=\frac23$. The instanton action is $S(-2)/\lambda^2=2/3\lambda^2$, and the large-order growth is $C_{2k}\sim\Gamma(k)\,[S(-2)]^{-k}$, with $1/S(-2)=\frac32$ exactly the base found above.
+		At (1) the powers of $k$ and the numerical factors were collected. At (2) $k^k\me^{-k}\approx\Gamma(k)$, again up to powers. So $C_{2k}\approx k!\,b^k$ with $b=\frac32$. The base $b$ has a meaning: the stationary points of $S(z)=\frac{z^2}{2}+\frac{z^3}{6}$ are $z=0$ and $z=-2$, where $S(-2)=2-\frac86=\frac23$. The instanton action is $S(-2)/\lambda^2=2/3\lambda^2$, and the large-order growth is $C_{2k}\sim\Gamma(k)\,[S(-2)]^{-k}$, with $1/S(-2)=\frac32$ the base found above.
 	\end{remark}
 \end{tcolorbox}
 
@@ -1572,7 +1574,7 @@ The series takes the following form:
 	f_{2 k} \:, \label{9.7.5}
 \end{equation}
 where $f_{2 k} \approx k^{a} b^{k}$, which changes much slower than $k!$. Unless there is unexpected cancellation in $f_{2 k}$, this diverges.
-For very small $\lambda$, this will be small temporarily, then grow like $k!$. The order of the smallest term in the sum is:
+For small $\lambda$ the terms first decrease, and then grow as the $k!$ takes over. The order of the smallest term in the sum is:
 \begin{equation}
 	\exp [-O(1 / \lambda^{2})] \:. \label{9.7.6}
 \end{equation}
@@ -1590,14 +1592,14 @@ For very small $\lambda$, this will be small temporarily, then grow like $k!$. T
 	\end{remark}
 \end{tcolorbox}
 This is the feature of an asymptotic expansion where the accuracy of perturbation theory is limited. Indeed, effects like instantons or dynamical symmetry breaking, which are zero to all orders in perturbation theory, are generally of this order.
-For example, the large order behavior of the series \eqref{9.7.2} is related to the instanton (stable point) at $z=-2$, and the instanton action is $2 / 3 \lambda^{2}$.
+For example, the large order behavior of the series \eqref{9.7.2} is related to the instanton (stationary point) at $z=-2$, and the instanton action is $2 / 3 \lambda^{2}$.
 
-In string theory, the Feynman diagrammatic decomposition of the moduli space makes it entirely possible to construct the same constraints. For a series of the form \eqref{9.7.5}, where $f_{2 k}$ is positive-definite and has a lower bound $b^{k}$, this has been explicitly proven.
+In string theory, the Feynman diagrammatic decomposition of the moduli space makes it possible to derive the same bounds. It has been shown explicitly that the series is of the form \eqref{9.7.5}, with $f_{2 k}$ positive and bounded below by $b^{k}$.
 Thus, this series is divergent and not even Borel summable. Borel summation rewrites the series \eqref{9.7.5} as a Laplace transform of another more convergent series:
 \begin{equation}
 	\int_{0}^{\infty} \dif t\: \exp (-t) \sum_{k=0}^{\infty}(t \lambda^{2})^{k} f_{2 k} \:. \label{9.7.7}
 \end{equation}
-However, the positive-definiteness of $f_{2 k}$ implies that this new sum, even if convergent, has poles on the positive real axis, so this integral is ill-defined.
+However, the positivity of $f_{2 k}$ implies that this new sum, even if convergent, has poles on the positive real axis, so this integral is ill-defined.
 \begin{tcolorbox}[breakable]
 	\begin{remark}
 		The equality of \eqref{9.7.5} and \eqref{9.7.7} term by term is $\int_0^\infty\dif t\,\me^{-t}t^k=k!$. For the model growth $f_{2k}=b^k$,
@@ -1608,7 +1610,7 @@ However, the positive-definiteness of $f_{2 k}$ implies that this new sum, even 
 		\begin{equation*}
 			\Delta=\pm2\pi\mi\,\frac{\me^{-t_*}}{b\lambda^2}=\pm\frac{2\pi\mi}{b\lambda^2}\exp\Bigl(-\frac{1}{b\lambda^2}\Bigr),
 		\end{equation*}
-		an ambiguity of exactly the size \eqref{9.7.6} of the smallest term. The perturbation series alone does not fix these $\exp[-O(1/\lambda^2)]$ terms.
+		an ambiguity of the size \eqref{9.7.6} of the smallest term. The perturbation series alone does not fix these $\exp[-O(1/\lambda^2)]$ terms.
 	\end{remark}
 \end{tcolorbox}
 Thus, we expect an interesting non-perturbative phenomenon in string theory. This is not surprising since they degenerate to non-trivial field theories in the low-energy limit.
@@ -1638,7 +1640,7 @@ Non-perturbative effects can be expected to be of the order:
 	\end{remark}
 \end{tcolorbox}
 which is much larger than the field theory feature $\exp[-O(1 / g_{\mathrm{c}}^{2})]$ at weak coupling. The large order behavior was first observed in some simplified models discussed in Section \ref{sec:9.9}.
-We will see in Chapter 13 that these effects are related to D-branes, at least in some superstring theories.
+We will see in Chapter~\hyperref[cha:13]{13} that these effects are related to D-branes, at least in some superstring theories.
 
 
 \section{High energy and high temperature} \label{sec:9.8}
@@ -1694,7 +1696,7 @@ where $\sigma_{i}$ is the vertex operator position. Recall that the Green's func
 At high energy, the size of the scattering region grows linearly with energy, $\delta X \approx \alpha^{\prime} k$. 
 In field theory, high-energy hard scattering probes small distances through the uncertainty principle, $\delta X \approx 1 / k$. In string theory, this is not the case once the string scale is exceeded. 
 In string perturbation theory, it manifests as the impossibility of probing distances smaller than this scale, giving the concept that it is the limiting distance in spacetime.
-The effective lower bound $R \approx \alpha^{\prime 1/2}$ on compactification also supports this point. However, we will see in Chapter 13 that some recent developments in non-perturbative string theory reveal the existence of even lower distance scales.
+The effective lower bound $R \approx \alpha^{\prime 1/2}$ on compactification also supports this point. However, we will see in Chapter~\hyperref[cha:13]{13} that some recent developments in non-perturbative string theory reveal the existence of even lower distance scales.
 
 In the general order of string loop expansion, the dominant term in the amplitude is:
 \begin{equation}
@@ -1721,14 +1723,14 @@ In the general order of string loop expansion, the dominant term in the amplitud
 We need to find the saddle point of this exponent: both for the position of the vertex operator and the modulus of the Riemann surface. This is very much like an electrostatics problem: 
 the exponent is the energy of $n$ particles with charge $k_{i}^{\mu}$ on a Riemann surface, where $\mu$ marks $d$ different electrostatic fields, and $\mu=0$ has the opposite sign in energy. 
 The background charge density is zero due to momentum conservation, and since $k_{i}^{2}$ is on-shell and very small, the renormalized self-energy can be neglected.
-Quite remarkably, at every genus, a possible saddle point is found. Consider a Riemann surface:
+Quite remarkably, at every genus one can find what is probably the dominant saddle point. Consider a Riemann surface:
 \begin{equation}
 	z_{2}^{N} = \frac{(z_{1}-a_{1})(z_{1}-a_{2})}{(z_{1}-a_{3})(z_{1}-a_{4})} \:. \label{9.8.6}
 \end{equation}
 Like the hyperelliptic curve \eqref{9.2.9}, it is a subspace of $S_{2} \times S_{2}$. It can be viewed as $N$ sheets glued at the branch cuts and has genus $N{-}1$.
-For four-point amplitudes, if the charges are located at the branch cuts $a_{i}$, the amplitude is stable relative to their positions—the surface is ``vertical'' at these points, $\partial z_{2} / \partial z_{1}=\infty$, 
+For four-point amplitudes, if the charges are located at the branch cuts $a_{i}$, the amplitude is stationary with respect to their positions—the surface is ``vertical'' at these points, $\partial z_{2} / \partial z_{1}=\infty$, 
 and the symmetry $z_{2} \to \exp (2 \pi \mi / N) z_{2}$ requires the vertical component of the gradient to be zero.
-It remains an extremum relative to the position $a_{i}$, but this is easy: 
+It remains to extremize with respect to the positions $a_{i}$, but this is easy: 
 the electric field is the same as that of a charge at $z=a_{i}$ on the sphere, except that it is split into $N$ branch sheets. Thus the energy is $N \cdot N^{-2}=N^{-1}$ times the energy on the sphere, 
 where three positions can be fixed to $0,1,\infty$ by Möbius transformation, and the fourth is given by the condition on the sphere \eqref{9.8.2}.
 Thus at genus $g$,
@@ -1738,11 +1740,11 @@ Thus at genus $g$,
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{remark}
-		\emph{Genus of \eqref{9.8.6}.} The projection $(z_1,z_2)\mapsto z_1$ is $N$-sheeted. Near $a_1$, $z_2^N\propto(z_1-a_1)$, so all $N$ sheets meet (ramification index $N$) and $z_2$ is a good local coordinate. The same holds at $a_2$, and at $a_3,a_4$ where $z_2\to\infty$. At $z_1=\infty$ the right side tends to $1$, giving $N$ distinct points, so there is no branching. Riemann--Hurwitz gives
+		\emph{Genus of \eqref{9.8.6}.} The projection that takes $(z_1,z_2)$ to $z_1$ is $N$-sheeted. Near $a_1$, $z_2^N\propto(z_1-a_1)$, so all $N$ sheets meet (ramification index $N$) and $z_2$ is a good local coordinate. The same holds at $a_2$, and at $a_3,a_4$ where $z_2\to\infty$. At $z_1=\infty$ the right side tends to $1$, giving $N$ distinct points, so there is no branching. Riemann--Hurwitz gives
 		\begin{equation*}
 			2-2g=N\cdot2-4(N-1)=4-2N\quad\Longrightarrow\quad g=N-1 .
 		\end{equation*}
-		\emph{Energy.} Let $\hat a_i$ be the single preimage of $a_i$. The potential $\phi_i$ of a unit charge at $\hat a_i$ is invariant under $z_2\to\me^{2\pi\mi/N}z_2$, because that map fixes $\hat a_i$. So $\phi_i$ is the pullback of a function $f_i$ on the $z_1$-sphere. The equation $\nabla^2\phi=$ (source) is conformally invariant in two dimensions, so away from the branch points $\nabla^2\phi_i$ is the pullback of $\nabla^2f_i$. Its total flux, summed over the $N$ sheets, is $N$ times that of $f_i$, while the source on $M$ has unit strength. Hence $f_i$ has source $1/N$:
+		\emph{Energy.} Take $\hat a_i$ to be the one point of $M$ above $a_i$. The potential $\phi_i$ of a unit charge at $\hat a_i$ is invariant under $z_2\to\me^{2\pi\mi/N}z_2$, because that map fixes $\hat a_i$. So $\phi_i$ is a function $f_i$ of $z_1$ alone, on the $z_1$-sphere. The equation $\nabla^2\phi=$ (source) is conformally invariant in two dimensions, so away from the branch points $\nabla^2\phi_i$ equals $\nabla^2f_i$. Its total flux, summed over the $N$ sheets, is $N$ times that of $f_i$, while the source on $M$ has unit strength. So $f_i$ has source $1/N$:
 		\begin{equation*}
 			G'_M(\hat a_i,\hat a_j)=\frac1N\,G'_{S_2}(a_i,a_j)\quad\Longrightarrow\quad\sum_{i<j}k_i\cdot k_jG'_M(\hat a_i,\hat a_j)=\frac{1}{N}\sum_{i<j}k_i\cdot k_jG'_{S_2}(a_i,a_j).
 		\end{equation*}
@@ -1771,7 +1773,7 @@ This is different from particle scattering, where the most effective scattering 
 		\end{align*}
 		At (1) $\ln(s+t)=\ln s+t/s+\cdots$. At (2) only the term enhanced by $\ln s$ was kept. Inserting into \eqref{9.8.7} gives $\exp[\alpha't\ln s/2(g+1)]$, which is \eqref{9.8.8}.
 
-		\emph{Successive scatterings.} Let $q_i=\sqrt{-t_i}\ge0$ be the momentum transfers of $g+1$ collinear small-angle scatterings, with $\sum_iq_i=q=\sqrt{-t}$. The product of single-scattering amplitudes is $\exp\bigl(-\frac{\alpha'}{2}\ln s\sum_iq_i^2\bigr)$. It is largest when $\sum_iq_i^2$ is smallest at fixed $\sum_iq_i$, which by Cauchy--Schwarz is at $q_i=q/(g+1)$:
+		\emph{Successive scatterings.} Take $q_i=\sqrt{-t_i}\ge0$ to be the momentum transfers of $g+1$ collinear small-angle scatterings, with $\sum_iq_i=q=\sqrt{-t}$. The product of single-scattering amplitudes is $\exp\bigl(-\frac{\alpha'}{2}\ln s\sum_iq_i^2\bigr)$. It is largest when $\sum_iq_i^2$ is smallest at fixed $\sum_iq_i$, which by Cauchy--Schwarz is at $q_i=q/(g+1)$:
 		\begin{equation*}
 			\sum_iq_i^2\ge\frac{(\sum_iq_i)^2}{g+1}=\frac{q^2}{g+1}\quad\Longrightarrow\quad\prod_i\me^{\alpha't_i\ln s/2}\le\exp\Bigl[\frac{\alpha't\ln s}{2(g+1)}\Bigr],
 		\end{equation*}
@@ -1781,7 +1783,7 @@ This is different from particle scattering, where the most effective scattering 
 
 For string excited states, the exponential behavior of the vertex operator is the same as the tachyon. Then the dominant behavior is the same saddle point, and $X_{\mathrm{cl}}^{\mu}$ is substituted into the vertex operator.
 Since except for a $g+1$ factor, the dominant saddle point is the same for all states and all orders, there exists a linear relationship between the scatterings of different states, which holds for all genus and thus is very likely to hold for exact amplitudes. 
-In quantum field theory, high-energy scattering usually reveals symmetries that are not obvious at low energy. It is widely agreed that the relationship found here belongs to the same category.
+In quantum field theory, high-energy scattering usually reveals symmetries that are not obvious at low energy. It has been suggested that the relations found here belong to the same category.
 
 It is still unclear under what circumstances the sum of the series \eqref{9.8.7} is meaningful. It makes sense to compare this section with the results of the previous section. 
 In both cases, it is the interior of the moduli space that produces interesting physical results (in contrast, field theory behavior occurs at the boundary). 
@@ -1791,16 +1793,16 @@ However, high-order behavior comes from the entire moduli space, in particular, 
 
 The analysis of the Regge limit can also be extended to higher orders. We will not do this, but we will develop an interesting explanation of tree-level Regge physics.
 For most physicists, Regge scattering is not as familiar as hard scattering. It is a gentle probe of high-velocity systems. 
-When a system is boosted, time dilation slows down its internal processes. Thus, when a high-energy system tends to high energy, we can expect to see more virtual degrees of freedom.
+When a system is boosted, time dilation slows down its internal processes. Thus, as we go to higher energies, we can expect to see more of the virtual degrees of freedom.
 
-Let's examine the quantum fluctuations of a single string, its square root meaning the scale of the ground state. The mode expansion gives:
+Let's examine the quantum fluctuations of a single string, in particular the root-mean-square size of the ground state. The mode expansion gives:
 \begin{align}
 	\langle 0 |[X^{1}(\sigma)-x^{1}]^{2}|
 	0\rangle &= \sum_{n=1}^{\infty} \frac{\alpha^{\prime}}{2 n^{2}}
 	\langle 0|(\alpha_{n} \alpha_{-n} + \tilde{\alpha}_{n} \tilde{\alpha}_{-n})| 0\rangle  \nonumber \\
 	&= \alpha^{\prime} \sum_{n=1}^{\infty} \frac{1}{n} \:. \label{9.8.9}
 \end{align}
-This is divergent, but has no significant physical meaning.
+This is divergent, but has no direct physical meaning.
 \begin{tcolorbox}[breakable]
 	\begin{remark}
 		Take the closed-string expansion at fixed $\tau$ with the zero-mode momentum dropped (the ground state at rest):
@@ -1815,7 +1817,7 @@ This is divergent, but has no significant physical meaning.
 	\end{remark}
 \end{tcolorbox}
 Measurement at time scale $\delta \tau$ is only sensitive to modes with frequency less than $\delta \tau^{-1}$, 
-and again $n \alpha^{\prime-1 / 2}<\delta \tau^{-1}$. The logarithmic divergence becomes $\alpha^{\prime} \ln(\alpha^{\prime 1/2} / \delta\tau)$, and the size is its square root.
+that is, $n \alpha^{\prime-1 / 2}<\delta \tau^{-1}$. The logarithmic divergence becomes $\alpha^{\prime} \ln(\alpha^{\prime 1/2} / \delta\tau)$, and the size is its square root.
 The growth of the effective size is directly observable in the Regge amplitude \eqref{6.6.12} with very small $t$:
 \begin{equation}
 	s^{2+\alpha^{\prime}t/2} \frac{\Gamma(-\alpha^{\prime} t/4 - 1)}{\Gamma(\alpha^{\prime} t/4 + 2)} \sim 
@@ -1839,8 +1841,8 @@ This is a gravity amplitude $s^{2} / t$ corrected by a form factor,
 the Fourier transform of the form factor corresponds to an object of size $(\alpha^{\prime} \ln \alpha^{\prime} s)^{1/2}$. 
 From the perspective of one string, another has a boost of order $\alpha^{\prime} s$, so its time resolution for internal processes is inversely proportional to it, consistent with the earlier estimate of this size.
 
-The square root of the logarithm is a very slowly growing function and is generally not important, but it is a reminder that this behavior is very important for strings near a black hole. 
-In Chapter 14, we will revisit this point from a different perspective; the concept of strings reveals their true characteristics at high boosts.
+The square root of the logarithm is a very slowly growing function and is generally not important, but it has been argued that this behavior is very important for strings near a black hole.
+Chapter 14 of Polchinski's book returns from a different perspective to the idea that strings reveal their true nature at high boosts.
 
 \subsection*{High temperature}
 
@@ -1909,11 +1911,11 @@ In the second form, the string spectrum can already be summed. Following the der
 \end{equation}
 This integral runs over the entire region:
 \begin{equation}
-	R: \quad \tau_{1} \leq \frac{1}{2}, \qquad |\tau_{2}|>0 \:. \label{9.8.16}
+	R: \quad |\tau_{1}| \leq \frac{1}{2}, \qquad \tau_{2}>0 \:. \label{9.8.16}
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{remark}
-		Conventions as in Section 7.3: light-cone states, $\dif\tau\,\dif\bar\tau=2\,\dif\tau_1\dif\tau_2$, $q=\me^{2\pi\mi\tau}$, and $|\tau_1|\le\frac12$ in \eqref{9.8.16}. Sum \eqref{9.8.14} over the closed-string spectrum. Each physical state is a set of transverse oscillators with $N=\tilde N$ and $m^2=\frac{4}{\alpha'}(N-1)=\frac{2}{\alpha'}(N+\tilde N-2)$. Enforce level matching with $\delta_{N,\tilde N}=\int_{-1/2}^{1/2}\dif\tau_1\,\me^{2\pi\mi\tau_1(N-\tilde N)}$ and set $t=2\pi\alpha'\tau_2$:
+		Conventions as in Section~\hyperref[sec:7.3]{7.3}: light-cone states, $\dif\tau\,\dif\bar\tau=2\,\dif\tau_1\dif\tau_2$, $q=\me^{2\pi\mi\tau}$, and $|\tau_1|\le\frac12$ in \eqref{9.8.16}. Sum \eqref{9.8.14} over the closed-string spectrum. Each physical state is a set of transverse oscillators with $N=\tilde N$ and $m^2=\frac{4}{\alpha'}(N-1)=\frac{2}{\alpha'}(N+\tilde N-2)$. Enforce level matching with $\delta_{N,\tilde N}=\int_{-1/2}^{1/2}\dif\tau_1\,\me^{2\pi\mi\tau_1(N-\tilde N)}$ and set $t=2\pi\alpha'\tau_2$:
 		\begin{align*}
 			\sum_{\text{states}}\me^{-m^2t/2}&\eqs{1}\int_{-1/2}^{1/2}\dif\tau_1\sum_{N,\tilde N}\me^{-2\pi\tau_2(N+\tilde N-2)+2\pi\mi\tau_1(N-\tilde N)}\\
 			&=\int_{-1/2}^{1/2}\dif\tau_1\sum q^{N-1}\bar q^{\tilde N-1}\eqs{2}\int_{-1/2}^{1/2}\dif\tau_1\,|\eta(\tau)|^{-48} .
@@ -1943,7 +1945,7 @@ Thus the integral over $\tau$ converges at $T<T_{\mathrm{H}}$ and diverges at $T
 		\begin{equation*}
 			|\eta|^{-48}\me^{-1/4\pi\alpha'T^2\tau_2}\approx\tau_2^{24}\exp\Bigl[\frac{1}{\tau_2}\Bigl(4\pi-\frac{1}{4\pi\alpha'T^2}\Bigr)\Bigr],
 		\end{equation*}
-		since $48\pi/12=4\pi$. The integral over $\tau_2\to0$ converges iff $4\pi<1/4\pi\alpha'T^2$, i.e.\ $T<1/4\pi\alpha'^{1/2}=T_{\mathrm H}$. This agrees with the density-of-states argument; higher $r$ converge better.
+		since $48\pi/12=4\pi$. The integral over $\tau_2\to0$ converges exactly when $4\pi<1/4\pi\alpha'T^2$, i.e.\ $T<1/4\pi\alpha'^{1/2}=T_{\mathrm H}$. This agrees with the density-of-states argument; higher $r$ converge better.
 	\end{remark}
 \end{tcolorbox}
 
@@ -1977,7 +1979,7 @@ but there is a similar formal result in superstrings where there is no tachyon d
 		\begin{equation*}
 			\frac{\tilde F(T)}{T}=\frac{\tilde F(T')}{T'}=\frac{T}{4T_{\mathrm H}^2}\tilde F\Bigl(\frac{4T_{\mathrm H}^2}{T}\Bigr).
 		\end{equation*}
-		\emph{Limit \eqref{9.8.20}.} As $T\to\infty$, $T'\to0$. Every $r\ge1$ term of \eqref{9.8.15} then carries $\me^{-r^2/4\pi\alpha'T'^2\tau_2}\to0$, so $F(T')\to0$ and $\tilde F(T')\to\rho_0$. Hence $\tilde F(T)=\frac{T^2}{4T_{\mathrm H}^2}\tilde F(T')\to\frac{T^2}{4T_{\mathrm H}^2}\rho_0$. A free field in $d$ dimensions has $F\propto T^d$, so this $T^2$ growth is that of a two-dimensional field theory.
+		\emph{Limit \eqref{9.8.20}.} As $T\to\infty$, $T'\to0$. Every $r\ge1$ term of \eqref{9.8.15} then carries $\me^{-r^2/4\pi\alpha'T'^2\tau_2}\to0$, so $F(T')\to0$ and $\tilde F(T')\to\rho_0$. So $\tilde F(T)=\frac{T^2}{4T_{\mathrm H}^2}\tilde F(T')\to\frac{T^2}{4T_{\mathrm H}^2}\rho_0$. A free field in $d$ dimensions has $F\propto T^d$, so this $T^2$ growth is that of a two-dimensional field theory.
 	\end{remark}
 \end{tcolorbox}
 If this measures the number of high-temperature degrees of freedom, then they are quite few. A single quantum field in $d$-dimensional spacetime has a free energy of order $T^{d}$, so the high-temperature limit of string theory looks like field theory in two spacetime dimensions.
@@ -2016,7 +2018,7 @@ This is the condition that the exponential vertex operator is Weyl invariant whe
 	T(x)=\exp (q \cdot x), \quad (q-V)^{2}=\frac{2-D}{6 \alpha^{\prime}} \:.
 	\label{9.9.3}
 \end{equation}
-If we seek a solution for the dilaton that only depends on $x^{1}$, then:
+If we seek solutions that, like the dilaton, depend only on $x^{1}$, then:
 \begin{equation}
 	q_{1}=\alpha_{\pm}=\biggl(\frac{26-D}{6 \alpha^{\prime}}\biggr)^{1/2} \pm \biggl(\frac{2-D}{6 \alpha^{\prime}}\biggr)^{1/2} \:. 
 	\label{9.9.4}
@@ -2045,30 +2047,29 @@ When $D>2$, this is complex, so the tachyon oscillates. But when $D \leq 2$, rea
 		where (1) uses \eqref{9.9.1b}. For $q=q_1\delta_\mu^1$ parallel to $V$, $(q_1-V_1)^2=(2-D)/6\alpha'$, so $q_1=V_1\pm\bigl(\frac{2-D}{6\alpha'}\bigr)^{1/2}=\alpha_\pm$. The square root is real for $D\le2$. At $D=2$ the two roots coincide, and the second solution of the degenerate equation is $x^1\me^{V_1x^1}$.
 	\end{remark}
 \end{tcolorbox}
-Of course, the tachyon field equation has non-linear corrections. It can be proven that, except for some rather subtle reasons where only $\alpha_{-}$ gives a non-singular background, this does not affect the qualitative form of the background field.
+Of course, the tachyon field equation has non-linear corrections. It can be shown that this does not affect the qualitative form of the background, except that, for rather subtle reasons, only the solution $\alpha_{-}$ gives a non-singular background.
 
 For $D \leq 2$, the term ``tachyon'' is actually not appropriate for the string ground state, because the field is stable.
 Additionally, when $D \leq 2$, the real exponent $T(x)=T_{0} \exp (\alpha_{-} x^{1})$ prevents propagation towards the large $x^{1}$ region where the coupling is divergent.
 To see this, examine the world-sheet action:
 \begin{equation}
 	S_{\sigma} = \frac{1}{4 \pi \alpha^{\prime}} \int_{M} \dif^{2} \sigma \: g^{1/2} \Bigl[g^{ab} \eta_{\mu\nu} 
-	partial_{a} X^{\mu} \partial_{b} X^{\nu} + \alpha^{\prime} R V_{1} X^{1} + T_{0} \exp (\alpha_{-} X^{1})\Bigr] \:.
+	\partial_{a} X^{\mu} \partial_{b} X^{\nu} + \alpha^{\prime} R V_{1} X^{1} + T_{0} \exp (\alpha_{-} X^{1})\Bigr] \:.
 	\label{9.9.5}
 \end{equation}
 When $x^{1}$ is large, the exponential tachyon will dominate the linear dilaton, and the path integral is suppressed, which corresponds to the effective potential of the string caused by the tachyon background. 
 Physically, there is an asymptotic region $x^{1} \rightarrow-\infty$, in which the coupling tends to zero. Strings propagating toward positive $x^{1}$ interact with other strings and are bounced back to the asymptotic region by the effective potential. 
-The maximum effective coupling is specified by the energy of the potential and the intensity $T_{0}$. As shown in Figure \ref{Fig9.12}, this picture is somewhat novel, but it is worth pursuing in terms of finding solvable models.
+The maximum effective coupling is set by the energy and by the strength $T_{0}$ of the potential. As shown in Figure \ref{Fig9.12}, this picture is somewhat novel, but it is worth pursuing in terms of finding solvable models.
 A very similar physical model, the static model, has played an important role in uncovering the properties of quantum field theories.
 
 \begin{figure}[!htbp]
 	\begin{center}
 		%width=0.8\textwidth,bb=0 0 648 567
 		%1px=0.75pt
-		\includegraphics[width=0.8\textwidth]{figure/Fig9.12.jpg}\\
-		\caption{Spacetime with dilaton and tachyon in the background. The further to the right, the stronger the interaction, but it is cut off by an effective potential from the tachyon background.}\label{Fig9.12}
+		\includegraphics[width=0.8\textwidth]{figure/fig_9_12.pdf}\\
+		\caption{Spacetime with dilaton and tachyon in the background. The further to the right, the stronger the interaction, but it is cut off by an effective potential from the tachyon background. Blue arrows are incoming strings and red arrows outgoing ones.}\label{Fig9.12}
 	\end{center}
 \end{figure}
-\vspace*{-0.7cm}
 
 When $D>2$, although it has been argued that the tachyon background acts like a potential barrier, its physical effect is not very clear. 
 However, there is another reason to focus on $D \leq 2$: these theories are actually solvable.
@@ -2076,14 +2077,14 @@ Let's first observe that when we quantize the string, gauge symmetry will take a
 This leaves nothing when $D \leq 2$—only the center of mass motion, a scalar.\footnote{For some special momenta, extra physical states are found. They can be interpreted as unbroken symmetries of string field theory and may play a role in the solvability of the theory.} However, directly solving this string theory is quite difficult. First, the world-sheet path integral with the action \eqref{9.9.5} must be calculated. 
 Due to the exponential tachyon field, this is no longer a free theory. It is called Liouville field theory.
 It is classically integrable, and after some effort, some quantum amplitudes can be determined. 
-However, to solve string theory, we need to integrate this result over every genus in the Riemann surface moduli space; we have seen that this is a compact space. 
+However, to solve string theory, we need to integrate this result over every genus in the Riemann surface moduli space; we have seen that this is a complicated space. 
 Quite remarkably, amplitudes up to all orders have been determined through a quite different method. To describe this method, we must first introduce another concept.
 
 \subsection*{Non-critical strings}
 
 Consider a statistical mechanics system defined by summing over two-dimensional surfaces in $d$-dimensional Euclidean space. We also assume that the surfaces have some internal degrees of freedom that can be interpreted as a measure of length.
 The natural fields to describe this system are the embedding $X^{\mu}(\sigma)$ and the metric $g_{a b}(\sigma)$. However, there is no reason to throw the length out of this problem—that is, the theory is not necessarily Weyl invariant. 
-Thus it is called a non-critical string. The lowest dimensional action for this system is the Polyakov action with an extra world-sheet constant term, such as would be prohibited by Weyl invariance in critical strings:
+Thus it is called a non-critical string. The lowest dimensional action for this system is the Polyakov action with an extra world-sheet cosmological constant term, which Weyl invariance forbids in the critical string:
 \begin{equation}
 	S=\frac{1}{4 \pi \alpha^{\prime}} \int_{M} \dif^{2} \sigma \: g^{1/2} 
 	\Bigl(g^{ab} \partial_{a} X^{\mu} \partial_{b} X_{\mu}+\mu\Bigr) \:.
@@ -2140,7 +2141,7 @@ If we set $d=D-1$ and interpret the new field $\phi$ as $x^{1}$, and rename $g_{
 Some coefficients will be somewhat different—there is no rescaling of $\phi$ that makes them all consistent—but in fact, we claim they are the same field theory.
 The key is that the critical string path integral \eqref{9.9.5} is defined using $\hat{g}_{ab}$ as the metric, while non-critical strings \eqref{9.9.9} use $\exp (2 \phi) \hat{g}_{a b}$. 
 A careful treatment of the Weyl transformation of the measure can convert one to the other.
-To understand this, note that only the total metric \eqref{9.9.7} appears in the definition of critical strings, so in the transformation:
+To understand this, note that only the total metric \eqref{9.9.7} appears in the definition of non-critical strings, so in the transformation:
 \begin{subequations} \label{9.9.10}
 	\begin{align}
 		\hat{g}_{a b}(\sigma)  &\rightarrow \exp (2 \omega(\sigma)) \hat{g}_{a b}(\sigma) \:,  \label{9.9.10a}\\
@@ -2150,10 +2151,10 @@ To understand this, note that only the total metric \eqref{9.9.7} appears in the
 all quantities are invariant.
 Thus non-critical strings gain Weyl invariance, which is sufficient to fix various coefficients other than the free parameter $\mu$.
 
-A Weyl-invariant theory and a non-Weyl-invariant theory can be equivalent, which seems strange. The key is that in field theory, if we simultaneously increase the fields used only to fix the gauge, we can always add extra ``fake'' gauge symmetry. 
-After all, a gauge symmetry is just a redundant description, and we can always adopt a more redundant description. For the symmetry \eqref{9.9.10}, we can obviously just cancel the Weyl symmetry of field $\phi$. 
+A Weyl-invariant theory and a non-Weyl-invariant theory can be equivalent, which seems strange. The key is that in field theory, if we also add extra fields that only serve to fix the gauge, we can always add extra ``fake'' gauge symmetry. 
+After all, a gauge symmetry is just a redundant description, and we can always adopt a more redundant description. For the symmetry \eqref{9.9.10}, we can obviously just cancel the Weyl symmetry against the field $\phi$. 
 But for general string backgrounds (for example, flat space, where the embedding coordinates are Weyl invariant), this is impossible, and Weyl invariance is ``real.''
-In any case, we have now reached a very subtle situation where we can approximate non-critical strings by summing over triangulated surfaces, where the number of edges between two points becomes a measure of length. 
+In any case, the main point is now close: we can approximate non-critical strings by summing over triangulated surfaces, where the number of edges between two points becomes a measure of length. 
 These triangulated surfaces are similar to large Feynman diagrams, and in fact we can find a quantum system—matrix model, which is a diagrammatic expansion. 
 The fields of the matrix model are $N \times N$ matrices. Taking $N \rightarrow \infty$ and adjusting other couplings, (at least for $D \leq 2$) there exists a critical point dominated by smooth large surfaces, 
 so we recover non-critical strings.

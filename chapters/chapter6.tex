@@ -14,8 +14,8 @@ There are three types of Riemann surfaces with positive Euler number: the sphere
 
 \begin{figure}[!htbp]
 	\begin{center}
-		\includegraphics[width=0.5\textwidth]{figure/Fig6.1.jpg}\\
-		\caption{A sphere constructed from the $z$ and $u$ coordinate charts .}\label{fig:6.1}
+		\includegraphics[width=0.5\textwidth]{figure/fig_6_1.pdf}\\
+		\caption{A sphere constructed from the $z$ and $u$ coordinate charts. The dark band is their overlap.}\label{fig:6.1}
 	\end{center}
 \end{figure}
 
@@ -100,7 +100,7 @@ The projective plane $RP_2$ can also be obtained as a $\mathds{Z}_{2}$ identific
 \begin{equation}
 	z^{\prime}=-1 / \bar{z} \label{6.1.9}
 \end{equation}
-These points are antipodal points in the round metric \eqref{6.1.3} . There are no fixed points, so there is no boundary in the resulting space, but the space is non-orientable . A fundamental domain for this gluing is the unit disk $|z| \leq 1$, but points $\me^{\mi \phi}$ and $-\me^{\mi \phi}$ are identified . Another choice is the upper $z$-plane, where there are no moduli . The CKG is the subgroup of $PSL(2, \mathds{C})$ reflecting the \eqref{6.1.9} identification; this is the ordinary rotation group $SO(3)$ . Both the disk and the projective plane can be represented as spheres with points identified under a $\mathds{Z}_{2}$ transformation or \emph{involution} . In fact, every worldsheet can be obtained from a closed oriented surface by identification under one or two $\mathds{Z}_{2}$ involutions . Thus, Green's functions can be obtained using the method of images .
+These points are antipodal points in the round metric \eqref{6.1.3} . There are no fixed points, so there is no boundary in the resulting space, but the space is non-orientable . A fundamental domain for this gluing is the unit disk $|z| \leq 1$, but points $\me^{\mi \phi}$ and $-\me^{\mi \phi}$ are identified . Another choice is the upper half $z$-plane . There are no moduli . The CKG is the subgroup of $PSL(2, \mathds{C})$ that respects the identification \eqref{6.1.9}; this is the ordinary rotation group $SO(3)$ . Both the disk and the projective plane can be represented as spheres with points identified under a $\mathds{Z}_{2}$ transformation or \emph{involution} . In fact, every worldsheet can be obtained from a closed oriented surface by identification under one or two $\mathds{Z}_{2}$ involutions . Thus, Green's functions can be obtained using the method of images .
 
 \section{Expectation values of scalars} \label{sec:6.2}
 
@@ -179,7 +179,7 @@ Specifically on the sphere, the solution to the differential equation \eqref{6.2
 	f(z, \bar{z})=\frac{\alpha^{\prime} \mathsf{X}_{0}^{2}}{4} 
 	\int \dif^{2} z^{\prime}\: \exp [2 \omega(z^{\prime}, \bar{z}^{\prime})] \ln|z-z^{\prime}|^{2}+k \:. \label{6.2.10}
 \end{equation}
-The condition that $G^{\prime}$ is orthogonal to $\mathsf{X}_{0}$ determines the constant $k$, but in any case, we will see that all expectation values is independent of the function $f$. It originates from the background charge, but the $\delta$-function from the zero-mode integration forces overall neutrality, $J_{0}^{\mu}=0$, so the background field has no net contribution .
+The condition that $G^{\prime}$ is orthogonal to $\mathsf{X}_{0}$ determines the constant $k$, but in any case, we will see that all expectation values are independent of the function $f$. It originates from the background charge, but the $\delta$-function from the zero-mode integration forces overall neutrality, $J_{0}^{\mu}=0$, so the background field has no net contribution .
 
 Now consider the path integral containing a product of tachyon vertex operators :
 \begin{equation}
@@ -244,8 +244,7 @@ Higher-order vertex operators are exponentials multiplied by partial derivatives
 \end{equation}
 This is given by summing over all contractions, where each $\partial X$ or $\bar{\partial} X$ must contract with an exponential or other $\partial X$ and $\bar{\partial} X$ . The $XX$ contraction is $-\frac{1}{2} \alpha^{\prime} \ln |z|^{2}$, and $f$ is again dropped in the final expression . This result is summarized as :
 \begin{align}
-	&\mi C_{S_{2}}^{X}(2 \pi)  \delta^{d}({\textstyle\sum_{i} }k_{i}) 
-	\exp\Biggl(-\frac{\alpha'}{2}\sum_{i}k_{i}^{2}\omega(\sigma_{i})\Biggr)
+	&\mi C_{S_{2}}^{X}(2 \pi)^{d} \delta^{d}({\textstyle\sum_{i} }k_{i}) 
 	\prod_{i<j}^{n}|z_{i j}|^{\alpha^{\prime} k_{i} \cdot k_{j}}  \nonumber \\
 	& \qquad \quad \times\Biggl\langle 
 	\prod_{j=1}^{p}\Bigl[v^{\mu_{j}}(z_{j}^{\prime})+q^{\mu_{j}}(z_{j}^{\prime})\Bigr] 
@@ -332,11 +331,10 @@ Each holomorphic $\del X^\mu(z')$ (or anti holomorphic term $\bar\del X^\mu(z')$
 		\begin{equation}
 			\del X^\mu(z') \to v^\mu(z') + q^\mu(z')
 		\end{equation}
-		where $v^\mu(z')$ originates from contraction with $e^{ik\cdot  X}$ and $q^\mu(z')$ only contracts with other $q^\mu(z')$. Combining all factors, including the normalization $C_{S_2}^X$ and the regularization term $\omega(z)$, the amplitude is:
+		where $v^\mu(z')$ originates from contraction with $e^{ik\cdot  X}$ and $q^\mu(z')$ only contracts with other $q^\mu(z')$. Combining all factors, including the normalization $C_{S_2}^X$, and with the curvature pushed to infinity as below \eqref{6.2.17}, so that $\omega(z_i)=0$, the amplitude is:
 		
 		\begin{align}
-			A_{S_{2}} &= \mathcal{C}_{S_{2}}^{X}(2 \pi)  \delta^{d}\left(\sum k_{i}\right) 
-			\exp\left(-\frac{\alpha'}{2}\sum_{i}k_{i}^{2}\omega(z_{i})\right)
+			A_{S_{2}} &= \mi C_{S_{2}}^{X}(2 \pi)^{d} \delta^{d}\left(\sum k_{i}\right) 
 			\prod_{i<j}^{n}|z_{i j}|^{\alpha^{\prime} k_{i} \cdot k_{j}} \nonumber \\
 			&\quad \times \expval{ 
 				\prod_{j=1}^{p} \left[ v^{\mu_{j}}(z_{j}^{\prime}) + q^{\mu_{j}}(z_{j}^{\prime}) \right] 
@@ -358,7 +356,7 @@ where $g(z_{1}, z_{2})$ is holomorphic in both variables . In the $u$ coordinate
 \begin{equation}
 	\partial_{u} X^{\mu}=-z^{2} \partial_{z} X^{\mu} \:, \label{6.2.23}
 \end{equation}
-so the condition for holomorphy at $u=0$ is that the expectation value of $\partial_{z} X^{\mu}$ decays as $z^{-2}$ as $z$ goes to infinity . More generally, the behavior of a tensor with weight $(h, 0)$ at infinity is $z^{-2 h}$ . Focusing on the correlation of \eqref{6.2.22} with respect to $z_{1}$ at fixed $z_{2}$, this implies $g(z_{1}, z_{2})$ decays as $z_{1}^{-2}$ at infinity, hence the holomorphic factor is zero . Compared with the path integral result \eqref{6.2.19}, this is consistent . Although $\langle 1\rangle_{S_{2}}$ seems to diverge like $\delta(0)$, this is just the zero-mode divergence from the infinite spacetime volume . Regarding the expectation value of a product of vertex operators :
+so the condition for holomorphy at $u=0$ is that the expectation value of $\partial_{z} X^{\mu}$ decays as $z^{-2}$ as $z$ goes to infinity . More generally, the behavior of a tensor with weight $(h, 0)$ at infinity is $z^{-2 h}$ . Focusing on the dependence of \eqref{6.2.22} on $z_{1}$ at fixed $z_{2}$, this implies $g(z_{1}, z_{2})$ decays as $z_{1}^{-2}$ at infinity, hence the holomorphic factor is zero . Compared with the path integral result \eqref{6.2.19}, this is consistent . Although $\langle 1\rangle_{S_{2}}$ seems to diverge like $\delta(0)$, this is just the zero-mode divergence from the infinite spacetime volume . Regarding the expectation value of a product of vertex operators :
 \begin{equation}
 	A_{S_{2}}^{n}(k, \sigma)=\left\langle\prod_{i=1}^{n}:\mathrel{\me^{\mi k_{i} \cdot X(z_{i}, \bar{z}_{i})}}:\right\rangle \Big._{\!S_{2}}
 	\label{6.2.24}
@@ -407,7 +405,7 @@ This implies :
 \begin{equation}
 	\partial_{z_{1}} A_{S_{2}}^{n}(k, \sigma)=\frac{\alpha^{\prime}}{2} A_{S_{2}}^{n}(k, \sigma) \sum_{i=2}^{n} \frac{k_{1} \cdot k_{i}}{z_{1 i}} \:. \label{6.2.30}
 \end{equation}
-Integrating and using conjugate equations as well as momentum conservation . In the sense of normalization difference, this determines the path integral :
+Integrating this, and using the conjugate equation and momentum conservation, determines the path integral up to normalization :
 \begin{equation}
 	A_{S_{2}}^{n}(k, \sigma) \propto \delta^{d}({\textstyle \sum_{i} k_{i}}) 
 	\prod_{i<j}^{n} |z_{i j}|^{\alpha^{\prime} k_{i} \cdot k_{j}} \:, \label{6.2.31}
@@ -417,11 +415,11 @@ which is consistent with the first method . Note that for comparison, we must pu
 	\begin{remark}
 		Note that \eqref{6.2.31} does satisfy \eqref{6.2.30} with
 		\begin{equation}
-			\partial_z [z_{1i}^{\frac{\alpha' k_1\cdot k_i}{2}}] = \frac{\alpha'k_1\cdot k_i}{2} \frac{z_{1i}}{z_1-z_i}
+			\partial_{z_1} \Bigl[z_{1i}^{\alpha' k_1\cdot k_i/2}\Bigr] = \frac{\alpha'k_1\cdot k_i}{2} \frac{z_{1i}^{\alpha' k_1\cdot k_i/2}}{z_1-z_i}
 		\end{equation}
 	\end{remark}
 \end{tcolorbox}
-It is worth noting that the intermediate steps of the path method depend on the specific choice of the Riemann metric . This metric is needed to preserve coordinate invariance in these steps . Two different metrics, if Weyl equivalent, still give different Laplacians and eigenfunctions . But in the end, in string theory, these correlations must be dropped . The second method uses only the fundamental properties of the Riemann surface, its holomorphy .
+It is worth noting that the intermediate steps of the path integral method depend on the specific choice of the Riemann metric . This metric is needed to preserve coordinate invariance in these steps . Two different metrics, if Weyl equivalent, still give different Laplacians and eigenfunctions . But in the end, in string theory, this dependence must drop out . The second method uses only the fundamental properties of the Riemann surface, its holomorphy .
 
 \subsection*{The Disk}
 The extension to the disk is direct . By taking the representation of the sphere above and constraining $z$ to the upper complex plane, we obtain the representation of the disk . The Neumann boundary term is interpreted as an image charge :
@@ -508,19 +506,20 @@ The Green's function given by the method of images is :
 \end{equation}
 Now :
 \begin{align}
-	\left\langle\prod_{i=1}^{n}:\mathrel{\me^{\mi k_{i} X(z_{i}, \bar{z}_{i})}}:\right\rangle\bigg._{\!\! RP_{2}} 
+	\left\langle\prod_{i=1}^{n}:\mathrel{\me^{\mi k_{i} \cdot X(z_{i}, \bar{z}_{i})}}:\right\rangle\bigg._{\!\! RP_{2}} 
 	&=\mi C_{RP_{2}}^{X}(2 \pi)^{d} \delta^{d}({\textstyle\sum_{i} k_{i}}) 
 	\prod_{i=1}^{n}|1+z_{i} \bar{z}_{i}|^{\alpha^{\prime} k_{i}^{2} / 2} \nonumber \\
-	&\quad  \times \prod_{i<j}^{n}|z_{i}-z_{j}|^{\alpha^{\prime} k_{i} \cdot k_{j}}|1+z_{i} \bar{z}_{j}|^{\alpha^{\prime} k_{i} k_{j}} \:, \label{6.2.39}
+	&\quad  \times \prod_{i<j}^{n}|z_{i}-z_{j}|^{\alpha^{\prime} k_{i} \cdot k_{j}}|1+z_{i} \bar{z}_{j}|^{\alpha^{\prime} k_{i} \cdot k_{j}} \:, \label{6.2.39}
 \end{align}
 and similarly for more general expectation values . Since there are no fixed points, it is impossible for point $z$ to touch its image $-\bar{z}^{-1}$, so there is no boundary .
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		Starting from the Sphere Green's function in \eqref{6.2.9}, we  add an image term identifying $z_2\to-\frac{1}{\bar z_2}$
+		Starting from the sphere Green's function \eqref{6.2.9}, we add the image term with $z_2\to-\frac{1}{\bar z_2}$. Up to a function of $z_2$ alone, which drops out by momentum conservation, this gives
 		\begin{equation}
-			G^{\prime}(\sigma_{1}, \sigma_{2})=-\frac{\alpha^{\prime}}{2} \ln |z_{1}-z_{2}|^{2} \:
+			G^{\prime}(\sigma_{1}, \sigma_{2})=-\frac{\alpha^{\prime}}{2} \ln |z_{1}-z_{2}|^{2}
+			-\frac{\alpha^{\prime}}{2} \ln |1+z_{1} \bar{z}_{2}|^{2} \:,
 		\end{equation}
-		This gives us \eqref{6.2.39}. Then using \eqref{6.2.13}, we write
+		which is \eqref{6.2.38}. Then using \eqref{6.2.13}, we write
 		\begin{equation}
 			\left\langle \prod_{i=1}^n :e^{i k_i\cdot X(z_i,\bar z_i)}: \right\rangle_{RP_2}
 			=
@@ -529,10 +528,10 @@ and similarly for more general expectation values . Since there are no fixed poi
 			-\frac12 \sum_i k_i^2\, G'_{\rm reg}(\sigma_i,\sigma_i)
 			\right)\left\langle e^{i\sum_i k_i\cdot x_0}\right\rangle
 		\end{equation}
-		where $x_0$ denotes the zero mode of $X^\mu$ and $G'_{\rm reg}(\sigma_i,\sigma_i)$ is the regularized coincident Green function. The zero-mode is given as
+		where $x_0$ denotes the zero mode of $X^\mu$ and $G'_{\rm reg}(\sigma_i,\sigma_i)$ is the regularized coincident Green function. The zero mode, together with the determinant as in \eqref{6.2.14}, gives
 		\begin{equation}
 			\left\langle e^{i\left(\sum_i k_i\right)\cdot x_0}\right\rangle
-			=(2\pi)^d \delta^d\!\left(\sum_i k_i\right).
+			=i\,C_{RP_{2}}^{X}(2\pi)^d \delta^d\!\left(\sum_i k_i\right).
 		\end{equation}
 		The $RP_2$ Green function for $i\neq j$ is given as:
 		\begin{align}
@@ -611,7 +610,7 @@ In this basis, the determinant splits into two $3 \times 3$ blocks, and the expe
 		\bar{z}_{4}^{2} & \bar{z}_{5}^{2} & \bar{z}_{6}^{2}
 	\end{array}\right|=C_{S_{2}}^{\mathrm{g}} z_{12} z_{13} z_{23} \bar{z}_{45} \bar{z}_{46} \bar{z}_{56} \:. \label{6.3.4}
 \end{equation}
-The constant $C_{S_{2}}^{\mathrm{g}}$ contains the functional determinant and the finite-dimensional Jacobian (independent of position); the Jacobian arises because the basis \eqref{6.3.3} is not orthogonal .
+The constant $C_{S_{2}}^{\mathrm{g}}$ contains the functional determinant and the finite-dimensional Jacobian (independent of position); the Jacobian arises because the basis \eqref{6.3.3} is not orthonormal .
 
 For tree-level amplitudes, this is the only $bc$ path integral we need, but for completeness, we give :
 \begin{align}
@@ -627,7 +626,7 @@ To provide another derivation using holomorphy, once again, let us first examine
 \end{equation}
 The offset $+3$ is because $j$ is not a tensor, and its OPE with $T$ contains a $z^{-3}$ term . In the last step, we used holomorphy in the $u$ coordinate chart . The non-zero amplitude thus has $n_{c}-n_{b}=3$ and similarly $n_{\tilde{c}}-n_{\tilde{b}}=3$, which is consistent with the Riemann-Roch theorem .
 
-From the OPE, the ghost expectation value \eqref{6.3.1} is holomorphic with respect to each value, and it must be zero when two identical anticommuting fields come together . Therefore, it must be of the form :
+From the OPE, the ghost expectation value \eqref{6.3.1} is holomorphic in each variable, and it must be zero when two identical anticommuting fields come together . Therefore, it must be of the form :
 \begin{equation}
 	z_{12} z_{13} z_{23} \bar{z}_{45} \bar{z}_{46} \bar{z}_{56} F(z_{1}, z_{2}, z_{3}) 
 	\tilde{F}(\bar{z}_{4}, \bar{z}_{5}, \bar{z}_{6}) \:, \label{6.3.7}
@@ -697,7 +696,7 @@ We represent the disk as the upper half-plane, so the boundary coordinate $y$ is
 	\bno c^{1} \me^{\mi k_{3} \cdot X}(y_{3})\bno\Bigr\rangle_{D_{2}} 
 	+(k_{2} \leftrightarrow k_{3}),  \label{6.4.1}
 \end{align}
-where each fixed coordinate integral is replaced by the corresponding $c$ ghost . Each open string introduces a factor $g_{\mathrm{o}}$, which is the coupling constant of the open string . The factor $\me^{-\lambda}$ comes from the Euler number term in the action . Of course, $g_{\mathrm{o}}$ is related to $\me^{\lambda}$, $g_{\mathrm{o}}^{2} \propto e^{\lambda}$, but we will determine the proportionality constant as we go further . The expectation value in \eqref{6.4.1} was found in the previous section (again, taking the absolute value of the ghost fields), giving :
+where each fixed coordinate integral is replaced by the corresponding $c$ ghost . Each vertex operator includes a factor $g_{\mathrm{o}}$, which is the coupling constant of the open string . The factor $\me^{-\lambda}$ comes from the Euler number term in the action . Of course, $g_{\mathrm{o}}$ is related to $\me^{\lambda}$, $g_{\mathrm{o}}^{2} \propto e^{\lambda}$, but we will determine the proportionality constant as we go further . The expectation value in \eqref{6.4.1} was found in the previous section (again, taking the absolute value of the ghost fields), giving :
 \begin{align}
 	S_{D_{2}}(k_{1} ; k_{2} ; k_{3})&= \mi g_{\mathrm{o}}^{3} C_{D_{2}}(2 \pi)^{26} \delta^{26}({\textstyle \sum_{i} k_{i}}) \nonumber  \\
 	&\quad \times |y_{12}|^{1+2 \alpha^{\prime} k_{1} \cdot k_{2}}|y_{13}|^{1+2 \alpha^{\prime} k_{1} \cdot k_{3}}
@@ -742,7 +741,7 @@ These are not independent: momentum conservation and the mass-shell condition im
 
 \begin{figure}[!htbp]
 	\begin{center}
-		\includegraphics[width=0.5\textwidth]{figure/Fig6.2.jpg}\\
+		\includegraphics[width=0.5\textwidth]{figure/fig_6_2.pdf}\\
 		\caption{Six cyclically inequivalent orderings of four open string vertex operators on a circle . Except for a jump from $\infty$ to $-\infty$ at point 3, the coordinate $y$ increases in the direction of the arrow .}\label{fig:6.2}
 	\end{center}
 \end{figure}
@@ -750,7 +749,7 @@ These are not independent: momentum conservation and the mass-shell condition im
 
 The integral splits into three parts, $-\infty<y_{4}<0$, $0<y_{4}<1$, and $1<y_{4}<\infty$ . For these three ranges, the ordering of vertex operators is as shown in figure \ref{fig:6.2}(a)(b)(c) . Möbius invariance can be used to transform these ranges to any other, so the contributions they give are equivalent to permutations of vertex operators . The $(t \leftrightarrow s)$ term gives figure \ref{fig:6.2}(d)(e)(f) . Taken together :
 \begin{equation}
-	S_{D_{2}}(k_{1} ; k_{2} ; k_{3} ; k_{4}=2 \mi g_{\mathrm{o}}^{4} C_{D_{2}}(2 \pi)^{26} \delta^{26}({\textstyle\sum_{i} k_{i}})
+	S_{D_{2}}(k_{1} ; k_{2} ; k_{3} ; k_{4})=2 \mi g_{\mathrm{o}}^{4} C_{D_{2}}(2 \pi)^{26} \delta^{26}({\textstyle\sum_{i} k_{i}})
 	[I(s, t)+I(t, u)+I(u, s)] \:, \label{6.4.9}
 \end{equation}
 where :
@@ -769,12 +768,12 @@ In \eqref{6.4.11}, we calculated the integral in the convergence region . We see
 
 \begin{figure}[!htbp]
 	\begin{center}
-		\includegraphics[width=0.5\textwidth]{figure/Fig6.3.jpg}\\
-		\caption{Processes giving poles in the (a) $s$-, (b) $t$-, and (c) $u$-channels .}\label{fig:6.3}
+		\includegraphics[width=0.5\textwidth]{figure/fig_6_3.pdf}\\
+		\caption{Processes giving poles in the (a) $s$-, (b) $t$-, and (c) $u$-channels. Time runs to the right.}\label{fig:6.3}
 	\end{center}
 \end{figure}
 
-Since the singularity at $\alpha^{\prime} s=-1$ is only a pole, $I(s,t)$ can be analytically continued around this point and into the region $\alpha^{\prime} s>-1$ . The amplitude is defined via analytic continuation . The divergence of the amplitude at this pole is a significant physical feature: the resonance corresponding to an intermediate string state propagating over long spacetime distances . Divergence bypassing this pole is not; it is merely an artifact of this specific integral representation of the amplitude . Continuation poses no problem . In fact, we will see that every string divergence is of this basic form, so this analytic continuation removes all divergences—except, of course, the divergence of the pole itself . The pole is on the real axis, and we need to define it more precisely . For Minkowski processes, the correct $\epsilon$ treatment is :
+Since the singularity at $\alpha^{\prime} s=-1$ is only a pole, $I(s,t)$ can be analytically continued around this point and into the region $\alpha^{\prime} s>-1$ . The amplitude is defined via analytic continuation . The divergence of the amplitude at this pole is a significant physical feature: the resonance corresponding to an intermediate string state propagating over long spacetime distances . The divergence of the integral past the pole is not; it is merely an artifact of this specific integral representation of the amplitude . Continuation poses no problem . In fact, we will see that every string divergence is of this basic form, so this analytic continuation removes all divergences—except, of course, the divergence of the pole itself . The pole is on the real axis, and we need to define it more precisely . For Minkowski processes, the correct $\epsilon$ treatment is :
 \begin{equation}
 	\frac{1}{\alpha^{\prime} s+1}  \equiv \frac{1}{\alpha^{\prime} s+1+i \epsilon} 
 	\equiv \mathrm{P} \frac{1}{\alpha^{\prime} s+1}- \mi \pi \delta (\alpha^{\prime} s+1) \:, \label{6.4.12}
@@ -795,7 +794,7 @@ Gathering factors in the 4-tachyon amplitude, including the equivalent contribut
 		Singular term given by \eqref{6.4.13} :
 		\[
 		\mi \cdot(2 \mi g_{\mathrm{o}}^{3} C_{D_{2}})^{2}(2 \pi)^{26} \alpha^{\prime} 
-		\delta^{2 b}({\textstyle\sum_{i} k_{i}}) \frac{1}{\alpha^{\prime} s+1} \:,
+		\delta^{26}({\textstyle\sum_{i} k_{i}}) \frac{1}{\alpha^{\prime} s+1} \:,
 		\]
 		Singular term given by \eqref{6.4.9} :
 		\[
@@ -809,7 +808,7 @@ Gathering factors in the 4-tachyon amplitude, including the equivalent contribut
 	S_{D_{2}}(k_{1} ; k_{2} ; k_{3})=\frac{2 \mi g_{\mathrm{o}}}{\alpha^{\prime}}(2 \pi)^{26} \delta^{26}({\textstyle\sum_{i} k_{i}}) \:. 
 	\label{6.4.15}
 \end{equation}
-Various functional determinants are dropped . Using unitarity, all normalizations can be expressed in terms of the coupling $g_o$ appearing in vertex operators . In fact, the determinants can also be calculated through careful regularization and renormalization, and the relative normalization of different topologies is consistent with results derived from unitarity .
+The various functional determinants have dropped out . Using unitarity, all normalizations can be expressed in terms of the coupling $g_o$ appearing in vertex operators . In fact, the determinants can also be calculated through careful regularization and renormalization, and the relative normalization of different topologies is consistent with results derived from unitarity .
 
 Continuing analytically around the pole, we encounter further singularities . Expanding the integrand at $y=0$ :
 \begin{equation}
@@ -869,7 +868,7 @@ If we consider the scattering process $1+2 \rightarrow 3+4$ (so that $k_{1}^{0}$
 \end{equation}
 where $E$ is the center-of-mass frame energy, and $\theta$ is the angle between particles 1 and 3 . The Regge limit is high energy at a small angle, while the hard scattering limit is high energy at a fixed angle . Using Stirling's approximation, $\Gamma(x+1) \approx x^{x} \me^{-x}(2 \pi x)^{1 / 2}$, behavior in the Regge region is :
 \begin{equation}
-	S_{D_{2}}(k_{1} ; k_{2} ; k_{3} ; k_{4}) \propto s^{\alpha_{\mathrm{o}}(t)} \Gamma(-\alpha_{0}(t)) \:, \label{6.4.28}
+	S_{D_{2}}(k_{1} ; k_{2} ; k_{3} ; k_{4}) \propto s^{\alpha_{\mathrm{o}}(t)} \Gamma(-\alpha_{\mathrm{o}}(t)) \:, \label{6.4.28}
 \end{equation}
 where $\alpha_{\mathrm{o}}(t)=\alpha^{\prime} t+1$, i.e., the amplitude varies as a power of $s$, where the power depends on $t$ . This is Regge behavior . At the poles of the gamma function, the amplitude is an integer power of $s$, corresponding to exchanging a string with integer spin $\alpha_o(t)$ .
 
@@ -882,7 +881,7 @@ where :
 	f(\theta) \approx-\sin ^{2} \frac{\theta}{2} \ln \sin ^{2} \frac{\theta}{2}-\cos ^{2} \frac{\theta}{2} \ln \cos ^{2} \frac{\theta}{2}
 	\label{6.4.30}
 \end{equation}
-is positive . \eqref{6.4.29} is noteworthy . High-energy, fixed-angle scattering probes the internal structure of the scattered objects . Rutherford discovered the atomic nucleus using hard $\alpha$ atom scattering . Hard electron-nucleon scattering at SLAC revealed the quark components of nucleons . In quantum field theory, hard scattering amplitudes decay according to a power law in $s$ . Even for a composite object like a nucleon, if its components are point-like, its amplitude follows a power law . The exponential decay \eqref{6.4.29} is much softer, reflecting an object with a size of $\alpha^{1 / 2}$, which is what we expect .
+is positive . \eqref{6.4.29} is noteworthy . High-energy, fixed-angle scattering probes the internal structure of the scattered objects . Rutherford discovered the atomic nucleus using hard $\alpha$ atom scattering . Hard electron-nucleon scattering at SLAC revealed the quark components of nucleons . In quantum field theory, hard scattering amplitudes decay according to a power law in $s$ . Even for a composite object like a nucleon, if its components are point-like, its amplitude follows a power law . The exponential decay \eqref{6.4.29} is much softer, reflecting a smooth object with a size of $\alpha^{\prime 1 / 2}$, which is what we expect .
 
 We started from 3-point amplitudes, skipping zero-, one-, and two-point amplitudes . We will discuss these amplitudes and their interpretations in section \ref{sec:6.6} .
 
@@ -890,9 +889,9 @@ We started from 3-point amplitudes, skipping zero-, one-, and two-point amplitud
 
 In this section, we will examine the interactions of massless vector states of the open string . To make this discussion more interesting, we first generalize the open string theory .
 
-At the end of chapter \ref{cha:3}, we introduced a broad class of bosonic string theories, but in our preliminary examination of interactions, we focused on the simple case of 26-dimensional flat spacetime . We can think about it in terms of symmetry: this theory has a massive 26-dimensional Poincaré invariance . In the closed bosonic string, this is the only theory with this symmetry . The proof is summarized as follows: worldsheet Noether currents of spacetime translations have components with weights (1,0) and (0,1) . By the discussion given in section \ref{sec:2.9}, these currents are holomorphic with respect to $z$ or $\bar{z}$ . In calculations in this chapter, this is sufficient to determine all expectation values .
+At the end of chapter \ref{cha:3}, we introduced a broad class of bosonic string theories, but in our preliminary examination of interactions, we focused on the simple case of 26-dimensional flat spacetime . We can think about it in terms of symmetry: this theory has the maximal 26-dimensional Poincaré invariance . In the closed bosonic string, this is the only theory with this symmetry . The proof is summarized as follows: worldsheet Noether currents of spacetime translations have components with weights (1,0) and (0,1) . By the discussion given in section \ref{sec:2.9}, these currents are holomorphic with respect to $z$ or $\bar{z}$ . In calculations in this chapter, this is sufficient to determine all expectation values .
 
-However, there exists a generalization in open string theory . Open strings have boundaries, endpoints . In quantum systems with distinguishable endpoints, it is natural to contain degrees of freedom at these points in addition to fields propagating in the bulk . At each endpoint of the open string, we add new degrees of freedom called Chan-Paton degrees of freedom, which can be one of $n$ states . Then the basis of string states is :
+However, there exists a generalization in open string theory . Open strings have boundaries, endpoints . In quantum systems with distinguished points, it is natural to contain degrees of freedom at these points in addition to fields propagating in the bulk . At each endpoint of the open string, we add new degrees of freedom called Chan-Paton degrees of freedom, which can be one of $n$ states . Then the basis of string states is :
 \begin{equation}
 	|N ; k ; i j\rangle \:, \label{6.5.1}
 \end{equation}
@@ -900,12 +899,12 @@ where $i$ and $j$ label the states of the left and right endpoints, ranging from
 
 \begin{figure}[!htbp]
 	\begin{center}
-		\includegraphics[width=0.5\textwidth]{figure/Fig6.4.jpg}\\
+		\includegraphics[width=0.5\textwidth]{figure/fig_6_4.pdf}\\
 		\caption{An open string with Chan-Paton degrees of freedom .}\label{fig:6.4}
 	\end{center}
 \end{figure}
 
-In the string theory of strong interactions, the motivation for introducing Chan-Paton factors was to introduce $SU(3)$ flavor quantum numbers: endpoints are like quarks and anti-quarks connected by a color-current tube . We now introduce it in a broader framework: consider all possible symmetries . In chapter \ref{cha:8}, we will give a new interpretation of Chan-Paton degrees of freedom, and in chapter 14, we will add a possible further improvement . Now there are $n^2$ scalar tachyons, $n^2$ massless vector bosons, and so on . Introduce $n^2$ Hermitian matrices $\lambda_{i j}^{a}$ and normalize as :
+In the string theory of strong interactions, the motivation for introducing Chan-Paton factors was to introduce $SU(3)$ flavor quantum numbers: endpoints are like quarks and anti-quarks connected by a color-electric flux tube . We now introduce it in a broader framework: consider all possibilities with given symmetries . In chapter \ref{cha:8}, we will give a new interpretation of Chan-Paton degrees of freedom, and chapter 14 of Polchinski's book adds a possible further improvement. Now there are $n^2$ scalar tachyons, $n^2$ massless vector bosons, and so on . Introduce $n^2$ Hermitian matrices $\lambda_{i j}^{a}$ and normalize as :
 \begin{equation}
 	\operatorname{Tr}(\lambda^{a} \lambda^{b})=\delta^{a b} \:, \label{6.5.2}
 \end{equation}
@@ -956,7 +955,7 @@ thus the amplitude remains unitary .
 		Let $\operatorname{Tr}(A \lambda^{a})=\langle A \vert \lambda^{a}\rangle=\langle\lambda^{a}|A\rangle$, then :
 		\[
 		\operatorname{Tr}(A \lambda^{a}) \operatorname{Tr}(B \lambda^{a}) = 
-		\langle A \vert \lambda^{a}\rangle\langle\lambda^{\alpha} \vert B\rangle=\langle A \vert B\rangle \:,
+		\langle A \vert \lambda^{a}\rangle\langle\lambda^{a} \vert B\rangle=\langle A \vert B\rangle \:,
 		\]
 		where $\sum_{a}|\lambda^{a}\rangle\langle\lambda^{a}|=1$ comes from $\langle\lambda^{a} \vert \lambda^{b}\rangle= \delta^{a b}$ .
 	\end{proof}	
@@ -974,7 +973,7 @@ The amplitude of a gauge boson with two tachyons is :
 	\operatorname{Tr}(\lambda^{a_{1}} \lambda^{a_{2}} \lambda^{a_{3}})  \nonumber\\
 	&\qquad \qquad +(k_{2}, a_{2}) \leftrightarrow(k_{3}, a_{3}) \:. \label{6.5.10}
 \end{align}
-We use the bosonic vertex operator \eqref{3.6.26}, but temporarily allow an independent normalization constant $g_{\mathrm{o}}^{\prime}$ . Using the results from section \ref{sec:6.2}, the path integral of $X$ is :
+We use the gauge boson vertex operator \eqref{3.6.26}, but temporarily allow an independent normalization constant $g_{\mathrm{o}}^{\prime}$ . Using the results from section \ref{sec:6.2}, the path integral of $X$ is :
 \begin{align}
 	&\Bigl\langle \bno \dot{X}^{\mu} \me^{\mi k_{1} \cdot X}(y_{1})\bno \bno \me^{\mi k_{2} \cdot X}(y_{2})\bno 
 	\bno \me^{\mi k_{3} \cdot X}(y_{3})\bno \Bigr\rangle_{D_{2}} 
@@ -1016,13 +1015,13 @@ To first order in momentum, the amplitudes we found can be re-produced from the 
 \end{equation}
 where the tachyon field $\varphi$ and the Yang-Mills vector potential $A_{\mu}$ are written as $n \times n$ matrices, i.e., $A_{\mu}=A_{\mu}^{a} \lambda^{a}$ . Furthermore, $D_{\mu} \varphi=\partial_{\mu} \varphi-\mi[A_{\mu}, \varphi]$, and $F_{\mu \nu}=\partial_{\mu} A_{\nu}-\partial_{\nu} A_{\mu}-\mi[A_{\mu}, A_{\nu}]$ .
 
-This is the action for a $U(n)$ gauge field coupled to a scalar field in the adjoint representation . The addition of the Chan-Paton factor is exactly what is needed for the gauge-invariant representation . Since decoupling of non-physical states is guaranteed in string perturbation theory, gauge invariance is automatic, and we will study it further .
+This is the action for a $U(n)$ gauge field coupled to a scalar field in the adjoint representation . The addition of the Chan-Paton factor produces exactly the gauge-invariant expressions that are needed . Since decoupling of non-physical states is guaranteed in string perturbation theory, gauge invariance is automatic, and we will study it further .
 
-At momentum $k$ much smaller than the string scale, the only open string state is the massless gauge boson . As discussed in section \ref{sec:3.7}, in this limit, the physics should reduce to an effective field theory of massless states . Therefore, introducing the tachyon into the action \eqref{6.5.16} must be illogical in some places; we did so for heuristics . But now let us focus on the gauge boson . The form of the 4-gauge boson amplitude is similar to the Veneziano amplitude, but with extra structure from the polarization tensor . Expanding it as a power series in $\alpha^{\prime} k^{2}$, the first term survives in the zero-slope limit; it is the sum of pole terms in $s, t, u$ plus a constant . Consistency will guarantee that it is exactly the same as the 4-gauge boson amplitude obtained from the Yang-Mills Lagrangian $F_{\mu \nu} F^{\mu\nu}$ in field theory . Note, however, the term at order $\alpha^{\prime} k^{3}$ in the 3-gauge boson amplitude \eqref{6.5.15} . This implies higher-order derivative terms in the Lagrangian :
+At momentum $k$ much smaller than the string scale, the only open string state is the massless gauge boson . As discussed in section \ref{sec:3.7}, in this limit, the physics should reduce to an effective field theory of massless states . Therefore, it was somewhat illogical to include the tachyon in the action \eqref{6.5.16}; we did so for illustration . But now let us focus on the gauge boson . The form of the 4-gauge boson amplitude is similar to the Veneziano amplitude, but with extra structure from the polarization tensor . Expanding it as a power series in $\alpha^{\prime} k^{2}$, the first term survives in the zero-slope limit; it is the sum of pole terms in $s, t, u$ plus a constant . Consistency will guarantee that it is exactly the same as the 4-gauge boson amplitude obtained from the Yang-Mills Lagrangian $F_{\mu \nu} F^{\mu\nu}$ in field theory . Note, however, the term at order $\alpha^{\prime} k^{3}$ in the 3-gauge boson amplitude \eqref{6.5.15} . This implies higher-order derivative terms in the Lagrangian :
 \begin{equation}
 	-\frac{2 \mi \alpha^{\prime}}{3 g_{\text{o}}^{\prime 2}} \operatorname{Tr}(F_{\mu}{}^{\nu} F_{\nu}{}^{\omega} F_{\omega}{}^{\mu}) \:. \label{6.5.17}
 \end{equation}
-Similarly, expanding the 4-point amplitude will reveal an infinite sum of high-order interaction terms (besides \eqref{6.5.17}, they indeed have no kinematic contribution to the 3-gauge boson amplitude) . In low-energy regions, string loop amplitudes also reduce to loops obtained from the effective Lagrangian . By the general logic of effective Lagrangians, higher-order derivative terms are not very important at low energies  ; they become important at the scale $\alpha^{\prime} k^{2} \approx 1$, which is where new physics (massive string states) appears and the effective action is no longer applicable .
+Similarly, expanding the 4-point amplitude will reveal an infinite sum of high-order interaction terms (those beyond \eqref{6.5.17} do not contribute to the 3-gauge boson amplitude for kinematic reasons) . In low-energy regions, string loop amplitudes also reduce to loops obtained from the effective Lagrangian . By the general logic of effective Lagrangians, higher-order derivative terms are not very important at low energies  ; they become important at the scale $\alpha^{\prime} k^{2} \approx 1$, which is where new physics (massive string states) appears and the effective action is no longer applicable .
 
 If we have a cutoff, why do we still need renormalization? Renormalization still has meaning . And in fact, this is its true interpretation: it means that low-energy physics is independent of the details of high-energy physics, except for the parameters in the effective Lagrangian . This is bittersweet: it means we can use ordinary quantum field theory to make predictions at accelerator energy levels without knowing the theory at the Planck scale, but it also means we cannot use physics at particle accelerators to probe the theory at the Planck scale .
 
@@ -1050,11 +1049,11 @@ Regardless of whether it is an open or closed string, tachyon vertex operators a
 \begin{equation}
 	\Omega|N ; k\rangle=\omega_{N}|N ; k\rangle, \quad \omega_{N}=(-1)^{1+\alpha^{\prime} m^{2}} \:. \label{6.5.21}
 \end{equation}
-Worldsheet parity is multiplicative conservation . For example, the 3-tachyon amplitude is non-zero, consistent with $(+1)^{3}=1$ . On the other hand, massless vectors have $\omega=-1$, so we can expect the vector-tachyon-tachyon amplitude \eqref{6.5.10} and the 3-vector amplitude \eqref{6.5.15} to be zero in the absence of Chan-Paton factors, and this is indeed the case ($\lambda^{a}$ is replaced by 1, and the commutator is zero) . Different cyclic orders are also related to each other via worldsheet parity and thus cancel out .
+Worldsheet parity is multiplicatively conserved . For example, the 3-tachyon amplitude is non-zero, consistent with $(+1)^{3}=1$ . On the other hand, massless vectors have $\omega=-1$, so we can expect the vector-tachyon-tachyon amplitude \eqref{6.5.10} and the 3-vector amplitude \eqref{6.5.15} to be zero in the absence of Chan-Paton factors, and this is indeed the case ($\lambda^{a}$ is replaced by 1, and the commutator is zero) . Different cyclic orders are also related to each other via worldsheet parity and thus cancel out .
 
 Given a consistent oriented string theory, by restricting the spectrum to states with $\omega=+1$, we give a new non-orientable string theory . States where $\alpha^{\prime} m^{2}$ is odd are retained, while states where $\alpha^{\prime} m^{2}$ is even, including the photon, are forbidden . $\omega$ conservation guarantees that if all external states have $\omega=+1$, then intermediate states of tree-level diagrams also have $\omega=+1$ . Therefore, at least at the tree level, the unitarity of non-orientable strings follows from the unitarity of oriented strings .
 
-The primary interest in non-orientable theory lies in the treatment of Chan-Paton factors . Since we can identify opposite endpoints of an open string, worldsheet parity must reverse them :
+The primary interest in non-orientable theory lies in the treatment of Chan-Paton factors . Since we have identified these factors with the respective endpoints of the open string, worldsheet parity must reverse them :
 \begin{equation}
 	\Omega|N ; k ; i j\rangle=\omega_{N}|N ; k ; j i\rangle \:. \label{6.5.22}
 \end{equation}
@@ -1065,15 +1064,15 @@ Once again, this is a symmetry of all amplitudes in the oriented theory . To for
 The worldsheet parity eigenvalue is $\omega=\omega_{N} s^{a}$, so the non-orientable spectrum is :
 \begin{subequations} \label{6.5.24}
 	\begin{align}
-		&\text{even multiples of } \alpha^{\prime} m^{2} \:: \qquad   \text{antisymmetric } \lambda^{a}  \:, \label{6.5.24a} \\ 	
-		&\text{odd multiples of } \alpha^{\prime} m^{2} \:: \qquad   \text{symmetric } \lambda^{a}  \:. \label{6.5.24b} 
+		&\alpha^{\prime} m^{2} \text{ even} \:: \qquad   \text{antisymmetric } \lambda^{a}  \:, \label{6.5.24a} \\ 	
+		&\alpha^{\prime} m^{2} \text{ odd} \:: \qquad   \text{symmetric } \lambda^{a}  \:. \label{6.5.24b} 
 	\end{align}			
 \end{subequations}
 For massless gauge bosons, Chan-Paton factors are $n \times n$ antisymmetric matrices, so the gauge group is $SO(n)$ . States at even mass levels transform according to the adjoint representation of the orthogonal group $SO(n)$, while states at odd mass levels transform according to a traceless symmetric tensor plus a singlet representation . The oriented theory has a large class of direction-reversing symmetries obtained as a combination of $\Omega$ and $U(n)$ rotations :
 \begin{equation}
 	\Omega_{\gamma}|N ; k ; i j\rangle=\omega_{N} \gamma_{j j^{\prime}}\left|N ; k ; j^{\prime} i^{\prime}\right\rangle \gamma_{i^{\prime} i}^{-1} \:. \label{6.5.25}
 \end{equation}
-By restricting the spectrum to $\omega_{y}=+1$, we can construct more general non-orientable theories . This is again compatible with interactions; applying $\Omega_{\gamma}$ twice gives :
+By restricting the spectrum to $\omega_{\gamma}=+1$, we can construct more general non-orientable theories . This is again compatible with interactions; applying $\Omega_{\gamma}$ twice gives :
 \begin{equation}
 	\Omega_{\gamma}^{2}|N ; k ; i j\rangle= [(\gamma^{T})^{-1} \gamma]_{i i^{\prime}} |N ; k ; i^{\prime} j^{\prime}\rangle (\gamma^{-1} \gamma^{T})_{j^{\prime} j} \:. \label{6.5.26}
 \end{equation}
@@ -1098,11 +1097,11 @@ In the symmetric case, one can always find a basis such that $\gamma=1$, which g
 		-I & 0
 	\end{bmatrix} \:. \label{6.5.30}
 \end{equation}
-Here $I$ is a $k \times k$ identity matrix; since $\gamma$ is an invertible antisymmetric matrix, $n=2 k$ must be even . We take a basis for the Chan-Paton wavefunctions such that $M(\lambda^{a})^{T} M=s^{a^{\prime}} \lambda^{a}$, where $s^{a^{\prime}}=\pm 1$ . Then the worldsheet eigenvalue is $\omega_{\gamma}=\omega_{N} s^{a^{\prime}}$, and the non-orientable spectrum is :
+Here $I$ is a $k \times k$ identity matrix; since $\gamma$ is an invertible antisymmetric matrix, $n=2 k$ must be even . We take a basis for the Chan-Paton wavefunctions such that $M(\lambda^{a})^{T} M=s^{a^{\prime}} \lambda^{a}$, where $s^{a^{\prime}}=\pm 1$ . Then the worldsheet parity eigenvalue is $\omega_{\gamma}=\omega_{N} s^{a^{\prime}}$, and the non-orientable spectrum is :
 \begin{subequations} \label{6.5.31}
 	\begin{align}
-		\text{even multiples of } \alpha^{\prime} m^{2} \:: \qquad   M(\lambda^{a})^{T} M=-\lambda^{a} \:, \label{6.5.31a} \\
-		\text{odd multiples of } \alpha^{\prime} m^{2} \:: \qquad   M(\lambda^{a})^{T} M=+\lambda^{a} \:. \label{6.5.31b}
+		\alpha^{\prime} m^{2} \text{ even} \:: \qquad   M(\lambda^{a})^{T} M=-\lambda^{a} \:, \label{6.5.31a} \\
+		\alpha^{\prime} m^{2} \text{ odd} \:: \qquad   M(\lambda^{a})^{T} M=+\lambda^{a} \:. \label{6.5.31b}
 	\end{align}
 \end{subequations}
 At even mass levels, including gauge bosons, this defines the adjoint representation of the symplectic group $Sp(k)$ .
@@ -1111,7 +1110,7 @@ To construct a non-orientable theory, we must have $\Omega_{\gamma}^{2}=1$ for t
 \begin{equation}
 	\lambda \rightarrow (\gamma^{T})^{-1} \gamma \lambda \gamma^{-1} \gamma^{T}=\lambda \:, \label{6.5.32}
 \end{equation}
-where, since all states are invariant under $\Omega_{\gamma}$, the last equal sign must hold in non-orientable theory . Now we assert that the allowed Chan-Paton wavefunctions must constitute a complete basis . The key is that two open strings can exchange endpoints through the split-aggregate interaction in figure \ref{fig:3.4}(c) . In this way, a complete basis, namely any Chan-Paton state $|i j\rangle$, can be reached . By Schur's Lemma, if \eqref{6.5.32} holds for the complete basis, then $\gamma^{-1} \gamma^{T}=1$, hence $\Omega_{\gamma}^{2}=1$ . By taking different sets of $\lambda^{a}$, we can try to obtain different gauge theories . In fact, the oriented $U(n)$ theory and non-orientable $SO(n)$ and $Sp(k)$ theories constructed above are the only possibilities . The extension of the completeness discussion in \eqref{6.5.7} -- \eqref{6.5.9} shows they are the most general solutions for non-orientable theories . In particular, exceptional Lie algebras cannot be obtained from Chan-Paton factors . In closed string theory, there are other mechanisms giving gauge bosons and allowing other groups .
+where, since all states are invariant under $\Omega_{\gamma}$, the last equal sign must hold in non-orientable theory . Now we assert that the allowed Chan-Paton wavefunctions must constitute a complete basis . The key is that two open strings can exchange endpoints through the splitting-joining interaction in figure \ref{fig:3.4}(c) . In this way, a complete basis, namely any Chan-Paton state $|i j\rangle$, can be reached . By Schur's Lemma, if \eqref{6.5.32} holds for the complete basis, then $\gamma^{-1} \gamma^{T} \propto 1$, hence $\Omega_{\gamma}^{2}=1$ . By taking different sets of $\lambda^{a}$, we can try to obtain different gauge theories . In fact, the oriented $U(n)$ theory and non-orientable $SO(n)$ and $Sp(k)$ theories constructed above are the only possibilities . The extension of the completeness discussion in \eqref{6.5.7} -- \eqref{6.5.9} shows they are the most general solutions of the unitarity conditions . In particular, exceptional Lie algebras cannot be obtained from Chan-Paton factors (in perturbation theory) . In closed string theory, there are other mechanisms giving gauge bosons and allowing other groups .
 
 \section{Closed string tree amplitudes} \label{sec:6.6}
 
@@ -1119,7 +1118,7 @@ The discussion of closed string amplitudes is similar to the above . The amplitu
 \begin{equation}
 	S_{S_{2}}(k_{1} ; k_{2} ; k_{3})=g_{\mathrm{c}}^{3} \me^{-2 \lambda}\left\langle\prod_{i=1}^{3} : \mathrel{\tilde{c} c \me^{\mi k_{i} \cdot X}(z_{i}, \bar{z}_{i})}:\right\rangle \bigg._{\!\!S_{2}} \:. \label{6.6.1}
 \end{equation}
-In this case, the CKG $PSL(2, \mathds{C})$ (Möbius group) can fix three vertex operators at arbitrary positions $z_{1,2,3}$ . Taking the expectation value from section \ref{sec:6.2}, the result is again independent of the vertex operators :
+In this case, the CKG $PSL(2, \mathds{C})$ (Möbius group) can fix three vertex operators at arbitrary positions $z_{1,2,3}$ . Taking the expectation value from section \ref{sec:6.2}, the result is again independent of the vertex operator positions :
 \begin{equation}
 	S_{S_{2}}(k_{1} ; k_{2} ; k_{3})= \mi g_{\mathrm{c}}^{3} C_{S_{2}}(2 \pi)^{26} \delta^{26}({\textstyle \sum_{i} k_{i}}) \:, \label{6.6.2}
 \end{equation}
@@ -1141,7 +1140,7 @@ where :
 \begin{equation}
 	J(s, t, u)=\int_{\mathds{C}} \dif^{2} z_{4}\: |z_{4}|^{-\alpha^{\prime} u / 2-4}|1-z_{4}|^{-\alpha^{\prime} t/2-4}\:. \label{6.6.5}
 \end{equation}
-Here $s+t+u=-16 / \alpha^{\prime}$; we have labeled here the correlation of $J$ with all 3 variables to emphasize their symmetry . When $s, t, u<-4 / \alpha^{\prime}$, the amplitude converges . As $z_{4} \rightarrow 0$, it has a pole with respect to $u$; as $z_{4} \rightarrow 1$, it has a pole with respect to $t$; as $z_{4} \rightarrow \infty$, it has a pole with respect to $s$ . These poles are at :
+Here $s+t+u=-16 / \alpha^{\prime}$; we have labeled here the dependence of $J$ on all 3 variables to emphasize their symmetry . When $s, t, u<-4 / \alpha^{\prime}$, the amplitude converges . As $z_{4} \rightarrow 0$, it has a pole with respect to $u$; as $z_{4} \rightarrow 1$, it has a pole with respect to $t$; as $z_{4} \rightarrow \infty$, it has a pole with respect to $s$ . These poles are at :
 \begin{equation}
 	\alpha^{\prime} s\,,\: \alpha^{\prime} t \,,\: \alpha^{\prime} u=-4,0,4,8, \ldots,\label{6.6.6}
 \end{equation}
@@ -1204,7 +1203,7 @@ which is the action for a closed string tachyon $T$ . For example, the graviton 
 \begin{equation}
 	\tilde{G}_{\mu \nu}=\eta_{\mu \nu}-2 \kappa e_{\mu \nu} \me^{\mi k \cdot x} \:, \label{6.6.17}
 \end{equation}
-from this action . Note that this is the Einstein metric, and its action \eqref{3.7.25} does not contain the dilaton . The normalization of the fluctuation is determined by the fluctuation of the graviton kinetic energy term in the spacetime action . Specifically, if taking $\tilde{G}_{\mu \nu}-\eta_{\mu \nu}=-2 \kappa e_{\mu \nu} f(x)$ where $e_{\mu \nu} e^{\mu \nu}=1$, the effective action of $f$ has the canonical normalization $\frac{1}{2}$ for real scalars . The field theory amplitude matches the string theory result \eqref{6.6.14} and relates to the normalization of the gravitational coupling vertex operator :
+from this action . Note that this is the Einstein metric, and its action \eqref{3.7.25} does not contain the dilaton . The normalization of the fluctuation is determined by the fluctuation of the graviton kinetic energy term in the spacetime action . Specifically, if taking $\tilde{G}_{\mu \nu}-\eta_{\mu \nu}=-2 \kappa e_{\mu \nu} f(x)$ where $e_{\mu \nu} e^{\mu \nu}=1$, the effective action of $f$ has the canonical normalization $\frac{1}{2}$ for real scalars . The field theory amplitude matches the string theory result \eqref{6.6.14} and relates the normalization of the vertex operators to the gravitational coupling :
 \begin{equation}
 	\kappa=\pi \alpha^{\prime} g_{\mathrm{c}}^{\prime}=2 \pi g_{\mathrm{c}} \:. \label{6.6.18}
 \end{equation}
@@ -1224,10 +1223,11 @@ If we set $\alpha^{\prime}=\frac{1}{2}$ for open strings and $\alpha^{\prime}=2$
 \begin{equation}
 	J(s, t, u, \alpha^{\prime})=-2 \sin \pi \alpha_{\mathrm{c}}(t) I(s, t, 4 \alpha^{\prime}) I(t, u, 4 \alpha^{\prime}) \:; \label{6.6.21}
 \end{equation}
-we have now indicated the explicit correlation of the integral for $\alpha^{\prime}$ . For the general integral appearing in 4-point closed string amplitudes, there is the following relationship :
+we have now indicated the explicit dependence of the integrals on $\alpha^{\prime}$ . For the general integral appearing in 4-point closed string amplitudes, there is the following relationship :
 \begin{align}
 	&\int_{\mathds{C}} \dif^{2} z\: z^{a-1+m_{1}} \bar{z}^{a-1+n_{1}}(1-z)^{b-1+m_{2}}(1-\bar{z})^{b-1+n_{2}} \nonumber \\
-	&\qquad =2 \sin [\pi(b+n_{2})] B(a+m_{1}, b+m_{2}) B(b+n_{2}, 1-a-b-n_{1}-n_{2}) \:. \label{6.6.22}
+	&\qquad =2 \sin [\pi(b+n_{2})] B(a+m_{1}, b+m_{2}) B(b+n_{2}, 1-a-b-n_{1}-n_{2}) \:, \nonumber \\
+	&\qquad \quad m_{1}-n_{1} \in \mathds{Z} \:, \quad m_{2}-n_{2} \in \mathds{Z} \:. \label{6.6.22}
 \end{align}
 This implies the relationship between 4-point open string amplitudes and 4-point closed string amplitudes :
 \begin{equation}
@@ -1252,7 +1252,7 @@ It appears in amplitudes where $z_{14}$ is integrated out . When :
 \begin{equation}
 	\alpha^{\prime} k_{1} \cdot k_{4}=\frac{\alpha^{\prime}}{2}(k_{1}+k_{4})^{2}-4>-2 \:, \label{6.6.25}
 \end{equation}
-the integral converges at $z_{14} \rightarrow 0$, and it has a pole at $-2$ . The coefficient of this pole is the tachyon vertex operator . Therefore, in any amplitude, if a pair of tachyons has total momentum $(k_{1}+k_{4})^{2}=4 / \alpha^{\prime}$, there will be a pole, and unitarity requires this pole to be proportional to the amplitude with one fewer tachyon . Poles in momentum space correspond to long distances in spacetime, so this is a process where two tachyons scatter into one tachyon, which then interacts with other particles . Further doing OPE, the $O(z_{14})$ and $O(\bar{z}_{14})$ terms do not produce tachyons because the angular integration gives zero residue, and $O(z_{14} \bar{z}_{14})$ gives massless poles, and so on . Now we study more closely how local spacetime symmetry is maintained in string amplitudes . If any polarization vector is of the form $e_{\mu}=k_{\mu}$, or $e_{\mu \nu}=\zeta_{\mu} k_{\nu}+k_{\mu} \tilde{\zeta}_{\mu}$, where $k \cdot \zeta=k \cdot \tilde{\zeta}=0$, the scattering amplitudes we calculated are all zero . This corresponds to the action being invariant under Yang-Mills, coordinate, and antisymmetric tensor symmetries . As discussed in section \ref{sec:3.6}, the vertex operator of longitudinal polarization is the sum of a full derivative and another term, which is zero due to the equations of motion . After integration, the full derivative term is zero, but the equations of motion term may have sources at other vertex locations in the path integral . When $k_{1} \cdot k_{4}$ is large, the operator product \eqref{6.6.24} decreases rapidly to zero . Using this property, for any pair of operators, there will always be a kinematic region where all possible connected terms (contact) are suppressed . Then the amplitude of null polarization is identically zero in this region because all amplitudes except at poles are analytic; the amplitude of null polarization must be zero everywhere . We see that the poles required by unitarity and the destruction of all possible divergences and spacetime gauge invariance arise in the limits $z \rightarrow 0,1, \infty$ and when two vertex operators approach each other . For a sphere with 4 marked points, they are the boundaries of the moduli space . For historical reasons, the analytic continuation discussion here is called the canceled propagator argument .
+the integral converges at $z_{14} \rightarrow 0$, and it has a pole at $-2$ . The coefficient of this pole is the tachyon vertex operator . Therefore, in any amplitude, if a pair of tachyons has total momentum $(k_{1}+k_{4})^{2}=4 / \alpha^{\prime}$, there will be a pole, and unitarity requires this pole to be proportional to the amplitude with one fewer tachyon . Poles in momentum space correspond to long distances in spacetime, so this is a process where two tachyons scatter into one tachyon, which then interacts with other particles . Further doing OPE, the $O(z_{14})$ and $O(\bar{z}_{14})$ terms do not produce poles because the angular integration gives zero residue, and $O(z_{14} \bar{z}_{14})$ gives massless poles, and so on . Now we study more closely how local spacetime symmetry is maintained in string amplitudes . If any polarization vector is of the form $e_{\mu}=k_{\mu}$, or $e_{\mu \nu}=\zeta_{\mu} k_{\nu}+k_{\mu} \tilde{\zeta}_{\nu}$, where $k \cdot \zeta=k \cdot \tilde{\zeta}=0$, the scattering amplitudes we calculated are all zero . This corresponds to the action being invariant under Yang-Mills, coordinate, and antisymmetric tensor symmetries . As discussed in section \ref{sec:3.6}, the vertex operator of longitudinal polarization is the sum of a full derivative and another term, which is zero due to the equations of motion . After integration, the full derivative term is zero, but the equations of motion term may have sources at other vertex locations in the path integral . When $k_{1} \cdot k_{4}$ is large, the operator product \eqref{6.6.24} decreases rapidly to zero . Using this property, for any pair of operators, there will always be a kinematic region where all possible contact terms are suppressed . Then the amplitude of null polarization is identically zero in this region . Since all amplitudes are analytic except for poles (and branch points at higher order), the amplitude of null polarization must then be zero everywhere . We see that the singularities required by unitarity, and also any possible divergences or violations of spacetime gauge invariance, arise in the limits $z \rightarrow 0,1, \infty$, where two vertex operators approach each other . For a sphere with 4 marked points, they are the boundaries of the moduli space . For historical reasons, the analytic continuation discussion here is called the canceled propagator argument .
 
 \subsection*{Closed Strings on $D_{2}$ and $RP_{2}$}
 Lowest-order closed-string-open-string interactions come from disks having both closed string vertex operators and open string vertex operators . Their low-energy effective actions can be derived from a general discussion . In a trivial closed string background, we find the usual gauge kinetic term ,
@@ -1265,9 +1265,9 @@ Clearly the metric must be coupled to it in a covariant way . In addition, coupl
 \end{equation}
 contains all interactions except for derivatives of the closed string field . Indices are now raised and lowered with $G_{\mu \nu}$ . This action reflects the property that the effective action from Euler number $\chi$ contains weight $g_{\mathrm{c}}^{-\chi} \propto \me^{-\chi \Phi}$ .
 
-The disk and projective plane also contribute to pure closed string interactions . The amplitude of $n$ closed strings is of order $g_{\mathrm{o}}^{-2} g_{\mathrm{c}}^{n} \sim g_{\mathrm{c}}^{n-1}$, one $g_{\mathrm{c}}$ more than the sphere . For closed string loop amplitudes considered in the next section, since emitting or absorbing a closed string adds 2 $g_{\mathrm{c}}$ factors, it is $g_{\mathrm{c}}^{2}$ times the sphere . Therefore the sphere and the projective plane are at the "half-loop order" .
+The disk and projective plane also contribute to pure closed string interactions . The amplitude of $n$ closed strings is of order $g_{\mathrm{o}}^{-2} g_{\mathrm{c}}^{n} \sim g_{\mathrm{c}}^{n-1}$, one $g_{\mathrm{c}}$ more than the sphere . For closed string loop amplitudes considered in the next chapter, since emitting and reabsorbing a closed string adds 2 $g_{\mathrm{c}}$ factors, it is $g_{\mathrm{c}}^{2}$ times the sphere . Therefore the disk and the projective plane are at the "half-loop order" .
 
-One of the most interesting amplitudes on the sphere and the projective plane is the one containing a single closed string vertex operator . Fixing the position of the vertex operator removes only two of the three CKVs; the residual gauge transformation consists of a rotation about the vertex operator position . Therefore, the scattering amplitude must be divided by the volume of the residual CKG . We have not yet explicitly proven it, but the torus in the next chapter will solve this problem . For a disk with one closed string, this is a finite and non-zero factor . The amplitude is a numerical factor times $g_{\mathrm{c}} g_{\mathrm{o}}^{-2}$, which is a pure number, multiplied by powers of $\alpha^{\prime}$ (from dimensional analysis) . We will not solve for these numerical factors here, but will obtain them indirectly in chapter \ref{cha:8} .
+One of the most interesting amplitudes on the disk and the projective plane is the one containing a single closed string vertex operator . Fixing the position of the vertex operator removes only two of the three CKVs; the residual gauge transformation consists of a rotation about the vertex operator position . Therefore, the scattering amplitude must be divided by the volume of the residual CKG . We have not shown explicitly how to do this, but will work it out for the torus in the next chapter . For a disk with one closed string, this is a finite and non-zero factor . The amplitude is a numerical factor times $g_{\mathrm{c}} g_{\mathrm{o}}^{-2}$, which is a pure number, multiplied by powers of $\alpha^{\prime}$ (from dimensional analysis) . We will not solve for these numerical factors here, but will obtain them indirectly in chapter \ref{cha:8} .
 
 Therefore, for closed strings emerging from a vacuum (momentum zero), there is an amplitude from both the disk and the projective plane; this type of amplitude is called a tadpole amplitude . In other words, the background closed string fields would be corrected to order $g_{\mathrm{c}}$ from their initial values . We can also write the effective action :
 \begin{equation}
@@ -1306,7 +1306,7 @@ When $n=2$, we can use translation plus $z^{\prime}=\gamma z$ to move any pair o
 	=z_{12}^{-h_{i}-h_{j}} \bar{z}_{12}^{-\tilde{h}_{i}-\tilde{h}_{j}}
 	\bigl\langle\mathscr{A}_{i}(1,1) \mathscr{A}_{j}(0,0)\bigr\rangle_{S_{2}} \:, \label{6.7.4}
 \end{equation}
-so the position dependence is completely determined . Singularity implies $J_{i}+J_{j} \in \mathds{Z}$, where $J_{i}=h_{i}-\tilde{h}_{i}$ .
+so the position dependence is completely determined . Single-valuedness implies $J_{i}+J_{j} \in \mathds{Z}$, where $J_{i}=h_{i}-\tilde{h}_{i}$ .
 \begin{tcolorbox}
 	\begin{remark}
 		$J_{i}+J_{j}=(h_{i}+h_{j})-(\tilde{h}_{i}+\tilde{h}_{j})$, so $z_{12} \rightarrow \me^{\mi \theta} z_{12}$, $\bar{z}_{12}\rightarrow \me^{-\mi \theta} \bar{z}_{12}$ .
@@ -1332,7 +1332,7 @@ where $C_{p_{1} p_{2} p_{3}}$ is independent of position, and $h=h_{1}+h_{2}+h_{
 \end{equation}
 where $h=\sum_{i} h_{i}$, $\tilde{h}=\sum_{i} \tilde{h}_{i}$, and $z_{c}=z_{12} z_{34} / z_{13} z_{24}$ is the Möbius-invariant cross ratio . The function $C_{p_{1} p_{2} p_{3} p_{4}}(z_{c}, \bar{z}_{c})$ is not determined by conformal invariance, so we reduced the function of four variables to a function of a single variable .
 
-On a disk represented as a half-plane, only Möbius transformations with real $\alpha, \beta, \gamma, \delta$ are retained, constituting the group $PSL(2, \mathds{R})$ . By examining the complete conformal algebra, we will gain more information . We will see in chapter 15 that it will determine all expectation values in terms of these tensor fields .
+On a disk represented as a half-plane, only Möbius transformations with real $\alpha, \beta, \gamma, \delta$ are retained, constituting the group $PSL(2, \mathds{R})$ . By examining the complete conformal algebra, we will gain more information . Chapter 15 of Polchinski's book shows that it determines all expectation values in terms of these tensor fields .
 
 \subsection*{Path Integrals and Matrix Elements}
 Path integrals we have considered can be linked with operator representations . Consider the path integral for two operators on a sphere, one at the origin and one at infinity :
@@ -1346,11 +1346,11 @@ Primed labels denote the $u$ coordinate system, which must be taken for operator
 \end{equation}
 where $\phi_{\mathrm{b}}^{\Omega}(\sigma)=\phi_{\mathrm{b}}(2 \pi-\sigma)$, from mapping $z u=1$ .
 
-This inner product of wavefunctions is similar to an inner product, so we define :
+This convolution of wavefunctions resembles an inner product, so we define :
 \begin{equation}
 	\lAngle i \vert j\rangle = \bigl\langle\mathscr{A}_{i}^{\prime}(\infty, \infty) \mathscr{A}_{j}(0,0)\bigr\rangle_{S_{2}} \:. \label{6.7.10}
 \end{equation}
-This inner product was introduced by Zamolodchikov . For a unitary operator in a unitary theory, Möbius transformations show it is the same as the coefficient of 1 in the OPE :
+This inner product was introduced by Zamolodchikov . For tensor operators in unitary theories, Möbius transformations show it is the same as the coefficient of 1 in the OPE :
 \begin{equation}
 	\mathcal{O}_{i}(z, \bar{z}) \mathcal{O}_{j}(0,0)=\frac{\lAngle i \vert j\rangle}{z^{h_{i}+h_{j}} \bar{z}^{\tilde{h}_{i}+\tilde{h}_{j}}\langle 1\rangle_{S_{2}}}+\cdots \:. \label{6.7.11}
 \end{equation}
@@ -1380,7 +1380,7 @@ Four-point functions translated into operator representation :
 \begin{equation}
 	\bigl\langle\mathscr{A}_{i}^{\prime}(\infty, \infty) \mathscr{A}_{k}(z_{1}, \bar{z}_{1}) 
 	\mathscr{A}_{l}(z_{2}, \bar{z}_{2}) \mathscr{A}_{j}(0,0)\bigr\rangle_{S_{2}} 
-	=\lAngle i |\mathrm{T}[\hat{\mathscr{A}}_{k}(z_{1}, \bar{z}_{1}) \hat{\mathscr{A}}_{l}(z_{2}, \bar{z}_{2})]|j\rAngle \:. \label{6.7.16}
+	=\lAngle i |\mathrm{T}[\hat{\mathscr{A}}_{k}(z_{1}, \bar{z}_{1}) \hat{\mathscr{A}}_{l}(z_{2}, \bar{z}_{2})]|j\rangle \:, \label{6.7.16}
 \end{equation}
 where $\mathrm{T}$ represents radial ordering . Let $|z_{1}| > |z_{2}|$ and insert the complete basis :
 \begin{equation}
@@ -1391,7 +1391,7 @@ The 4-point amplitude \eqref{6.7.16} becomes :
 	\sum_{m} z_{1}^{h_{i}-h_{k}-h_{m}} \bar{z}_{1}^{\tilde{h}_{i}-\tilde{h}_{k}-\tilde{h}_{m}} z_{2}^{h_{m}-h_{l}-h_{j}} 
 	\bar{z}_{2}^{\tilde{h}_{m}-\tilde{h}_{l}-\tilde{h}_{j}} c_{i k m} c^{m}{}_{l j} \:. \label{6.7.18}
 \end{equation}
-Thus the operator product coefficients not only determine three-point expectation values, but also determine four-point expectation values . When $|z_{1}-z_{2}|>|z_{1}|$, the expansion \eqref{6.7.18} holds in its overlap with the region $|z_{1}|>|z_{2}|$, and we can translate $\mathscr{A}_{k}$ to the origin and give a similar expression in the form of $c_{i l m} c^{m}{}_{k j}$ . The equivalence of these two expansions shows the associativity of OPE .
+Thus the operator product coefficients not only determine three-point expectation values, but also determine four-point expectation values . The expansion \eqref{6.7.18} holds for $|z_{1}|>|z_{2}|$ . In the region $|z_{1}-z_{2}|>|z_{1}|$, which overlaps with it, we can translate $\mathscr{A}_{k}$ to the origin and give a similar expansion in terms of $c_{i l m} c^{m}{}_{k j}$ . The equivalence of these two expansions shows the associativity of OPE .
 
 \subsection*{Operator Calculation}
 
@@ -1403,7 +1403,7 @@ The Hilbert space representation gives us another way to calculate expectation v
 	:\mathrel{ \me^{\mi k_{3} \cdot X(0,0)} }: \right\rangle_{S_{2}} \nonumber \\
 	&\qquad =\lAngle 0 ; k_{4}|\mathrm{T}[\mathrel{  \typecolon \me^{\mi k_{1} \cdot X_{1}}\typecolon } \mathrel{\typecolon\me^{\mi k_{2} \cdot X_{2} }  \typecolon} ]| 0 ; k_{3}\rangle \:. \label{6.7.19}
 \end{align}
-\eqref{2.7.11} proves that for this CFT, $:\: :$ ordered operators are identical to $\typecolon\:\typecolon$ ordered ones . By definition :
+\eqref{2.7.11} proves that for this CFT, $:\: :$ ordered operators are identical to $\typecolon\:\typecolon$ ordered ones . We have abbreviated $X^{\mu}(z_{i}, \bar{z}_{i})$ as $X_{i}^{\mu}$ and, to keep the notation light, omit the hats on operators . By definition :
 \begin{equation}
 	\mathrel{\typecolon \me^{\mi k \cdot X } \typecolon }= \me^{\mi k \cdot X_{C}} \me^{\mi k \cdot X_{A}} \:, \label{6.7.20}
 \end{equation}
@@ -1431,7 +1431,7 @@ Using the Campbell-Baker-Hausdorff (CBH) formula :
 	\begin{remark}
 		CBH: $\me^X \me^Y=\me^{X+Y+\frac{1}{2}[X, Y]}$, where $[X, Y]$ commutes with $X$ and $Y$, then :
 		\[
-		\me^Y \me^X \me_{[X,Y]}= \me^{Y+X-\frac{1}{2}[X, Y]} \me^{[X,Y]} = \me^{Y+X+\frac{1}{2}[X, Y]} = \me^X \me^Y \:.
+		\me^Y \me^X \me^{[X,Y]}= \me^{Y+X-\frac{1}{2}[X, Y]} \me^{[X,Y]} = \me^{Y+X+\frac{1}{2}[X, Y]} = \me^X \me^Y \:.
 		\]
 	\end{remark}
 \end{tcolorbox}
@@ -1469,14 +1469,14 @@ Compare it with the inner product of $X^{\mu} \mathrm{CFT}$ ,
 \end{equation}
 They differ only by $k \rightarrow-k$ and normalization :
 \begin{equation}
-	\lAngle 0 ; k \vert = \mi C_{S_{2}}^{X}\lAngle 0 ;-k| \:. \label{6.7.27}
+	\lAngle 0 ; k \vert = \mi C_{S_{2}}^{X}\langle 0 ;-k| \:. \label{6.7.27}
 \end{equation}
 
-For more general operators, there is a natural notation for conjugation in CFT . In Euclidean quantum mechanics, Hermitian conjugation reverses Euclidean time, so the natural operator for Euclidean conjugation is conjugation $\times$ time reversal: Hermitian operators in Minkowski space undergoing this composite operation are also Hermitian . We do the same definition in CFT, but must simultaneously introduce time reversal on a conformal frame :
+For more general operators, there is a natural notion of conjugation in CFT . In Euclidean quantum mechanics, Hermitian conjugation reverses Euclidean time, so the natural operator for Euclidean conjugation is conjugation $\times$ time reversal: Hermitian operators in Minkowski space undergoing this composite operation are also Hermitian . We do the same definition in CFT, but must simultaneously introduce time reversal on a conformal frame :
 \begin{equation}
 	\overline{\mathscr{A}(p)}=\mathscr{A}^{\prime}(p^{\prime})^{\dagger}  \:. \label{6.7.28}
 \end{equation}
-Here $p$ and $p^{\prime}$ are related through radial spacetime inversion $z^{\prime}=\bar{z}^{-1}$; primed operators are in the $u$ coordinate system, and unprimed ones are in the $z$ coordinate system . To see how it works, examine a holomorphic operator with weight $h$, whose Laurent expansion is :
+Here $p$ and $p^{\prime}$ are related through radial time-reversal $z^{\prime}=\bar{z}^{-1}$; primed operators are in the $u$ coordinate system, and unprimed ones are in the $z$ coordinate system . To see how it works, examine a holomorphic operator with weight $h$, whose Laurent expansion is :
 \begin{equation}
 	\mathcal{O}(z)=\mi^{h} \sum_{n=-\infty}^{\infty} \frac{\mathcal{O}_{n}}{z^{n+h}} \:. \label{6.7.29}
 \end{equation}
@@ -1488,13 +1488,13 @@ Then Euclidean adjoint is :
 \begin{equation}
 	\overline{\mathcal{O}(z)}=\mi^{-h} (-z^{-2})^{h} \sum_{n=-\infty}^{\infty} \frac{\mathcal{O}_{n}^{\dagger}}{z^{-n-h}} =\mi^{h} \sum_{n=-\infty}^{\infty} \frac{\mathcal{O}_{-n}^{\dagger}}{z^{n+h}} \:. \label{6.7.31}
 \end{equation}
-If an operator is Hermitian in Minkowski space, $\mathcal{O}_{-n}^{\dagger}=\mathcal{O}_{n}$, this operator is also Hermitian under $\overline{\mathcal{O}}$ . The Euclidean conjugation \eqref{6.7.28} conjugates all $\mi$ that appear, but keeps $z$ and $\bar{z}$ unchanged . If the operator contains $N_{\mathrm{a}}$ anticommuting fields, then a factor of $(-1)^{N_{\mathrm{a}}\left(N_{\mathrm{a}}-1\right) / 2}$ will be produced due to reversing the order of these fields .
+If an operator is Hermitian in Minkowski space, $\mathcal{O}_{-n}^{\dagger}=\mathcal{O}_{n}$, this operator is also Hermitian under $\overline{\mathcal{O}}$ . The Euclidean conjugation \eqref{6.7.28} conjugates all explicit factors of $\mi$, but leaves the $z$ and $\bar{z}$ indices unchanged . If the operator contains $N_{\mathrm{a}}$ anticommuting fields, then a factor of $(-1)^{N_{\mathrm{a}}\left(N_{\mathrm{a}}-1\right) / 2}$ will be produced due to reversing the order of these fields .
 
 This is the natural conformal invariant conjugation operation, so it must be :
 \begin{equation}
-	\lAngle\overline{\mathscr{A}}_{i} |=K\lAngle\mathscr{A}_{i}| \label{6.7.32}
+	\lAngle\overline{\mathscr{A}}_{i} |=K\langle\mathscr{A}_{i}| \label{6.7.32}
 \end{equation}
-where $K$ is some constant . For a real illustration :
+where $K$ is some constant . This can be shown directly :
 \begin{align}
 	\lAngle\bar{i} \vert j\rangle & 
 	\equiv \lAngle 1 |\overline{\mathscr{A}_{i}^{\prime}(\infty, \infty)}| j\rangle
@@ -1502,10 +1502,10 @@ where $K$ is some constant . For a real illustration :
 	&=K \langle 1 |\mathscr{A}_{i}(0,0)^{\dagger}| j\rangle=K\langle j|\mathscr{A}_{i}(0,0)| 1\rangle^{*} \nonumber \\
 	&=K\langle j \vert i\rangle^{*} = K\langle i \vert j\rangle \:. \label{6.7.33}
 \end{align}
-Here $\lAngle 1|=K\langle 1|$ is neither a definition nor an assumption about the proportionality coefficient; it must hold because $|1\rangle$ is the unique $SL(2, \mathds{C})$ invariant state .
+The only step here that is neither a definition nor obvious is the assumption that the two are proportional, $\lAngle 1|=K\langle 1|$ . It must hold because $|1\rangle$ is the unique $SL(2, \mathds{C})$ invariant state .
 
 For the $X$ CFT, we see $K^{X}=\mi C_{S_{2}}^{X}$ . For ghost field CFT, the Laurent expansion of amplitude \eqref{6.3.4} gives $\lAngle 0|\tilde{c}_{0} c_{0}|0\rangle=-C_{S_{2}}^{\mathrm{g}}$, where $|0\rangle=\tilde{c}_{1} c_{1}|1\rangle$ . The Hermitian inner product is defined in \eqref{4.3.18} as $\langle 0|\tilde{c}_{0} c_{0}| 0\rangle=\mi$, so $K^{\mathrm{g}} = \mi C_{S_{2}}^{\mathrm{g}}$ .
 
-Besides the imaginary factor $\mi$ prohibited by unitary CFT, $k=1$ can be made by adding an Euler number term to the action . Thus, in the Hermitian basis of operators, the two inner products are equivalent, and differences between them can generally be ignored . However, note that vertex operators with non-zero momentum cannot be Hermitian .
+Apart from the factors of $\mi$, which are absent in a unitary CFT, one can set $K=1$ by adding an Euler number term to the action . Thus, in the Hermitian basis of operators, the two inner products are equivalent, and differences between them can generally be ignored . However, note that vertex operators with non-zero momentum cannot be Hermitian .
 
 The above discussion can be fully generalized to open strings, where the sphere is replaced by the disk .
