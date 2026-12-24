@@ -1,0 +1,1550 @@
+\setcounter{section}{0}
+\numberwithin{equation}{section}
+\numberwithin{figure}{section}
+\setcounter{chapter}{18}
+
+\chapter{\texorpdfstring{The Swampland}{19 The Swampland}} \label{cha:19}
+
+In the landscape the quantities that a low energy observer calls constants depend on integers. The cosmological constant and the gauge couplings change with the fluxes, and so does the number of light charged particles. When there are many cycles, the possible values lie so close together that almost any measured number is found in some vacuum (section~\hyperref[sec:18.5]{18.5}). A single number can then hardly contradict string theory.
+
+If every four-dimensional theory with gravity existed as a vacuum, string theory would make no statement at all about physics at low energies. The vacua that we know do have common properties, however, for which a field theorist sees no reason. Is every theory that looks consistent found somewhere? If not, which property excludes it, and how can we know this when only a small part of the vacua has been studied?
+
+\section{Which Theories Occur} \label{sec:19.1}
+
+In four dimensions we cannot list the vacua. In ten dimensions with supersymmetry the list is short, and it can be compared with everything that field theory allows. The massless fields of $N=1$ supergravity are determined by supersymmetry up to the gauge group, and the group is restricted by the anomaly \eqref{12.2.27}. It must have $n=496$ generators, and the traces over the adjoint representation must satisfy the condition of section~\hyperref[sec:12.2]{12.2}. Four groups remain,\footnote{With two or more non-Abelian factors the mixed terms cancel only if $\operatorname{Tr}_{\rm a}(F_{\textit 2}^4)=\frac1{100}[\operatorname{Tr}_{\rm a}(F_{\textit 2}^2)]^2$ for each of them. Among the simple groups with at most 496 generators only $E_8$ has this property. A single non-Abelian factor has to satisfy the condition by itself, which leaves $\mathrm{SO}(32)$ and $E_8$.}
+\begin{equation*}
+	\mathrm{SO}(32) \:, \qquad E_8\times E_8 \:, \qquad E_8\times\mathrm U(1)^{248} \:, \qquad \mathrm U(1)^{496} \:.
+\end{equation*}
+The first two are the gauge groups of the superstrings. For the other two no string theory was ever found, although their anomaly has the factorized form that the Green--Schwarz mechanism requires. For 25 years it was not known whether a string theory was missing or whether these theories are inconsistent.
+
+The difference between the two pairs lies in the photons. The supersymmetric partner of a photon is neutral, so the fermions contribute no anomaly that contains the field strength of a $\mathrm U(1)$. Supersymmetry nevertheless requires the coupling \eqref{12.1.40} for every gauge field, also for an Abelian one.\footnote{E. A. Bergshoeff, M. de Roo, B. de Wit and P. van Nieuwenhuizen, Nucl. Phys. B195 (1982) 97, for the Abelian theory; G. F. Chapline and N. S. Manton, Phys. Lett. B120 (1983) 105.} If the photons $A_i$ are normalized such that their coefficient is the same $c$ as for a non-Abelian factor, then
+\begin{equation}
+	\delta B_{\textit 2}=c\operatorname{Tr}_{\rm v}(\lambda\,\dif A_{\textit 1})+c\sum_i\lambda_i\,\dif A_i+c'\operatorname{tr}(\Theta\,\dif\omega_{\textit 1}) \:. \label{19.1.1}
+\end{equation}
+The interaction $\int B_{\textit 2}X_{\textit 8}$ has to cancel the gravitational anomaly $\operatorname{tr}(R_{\textit 2}^2)X_{\textit 8}/768$ of the fermions, and this fixes its coefficient. The second term of \eqref{19.1.1} then has nothing to cancel, and there remains
+\begin{equation}
+	\delta\ln Z=\frac{\mi}{768\,(2\pi)^5}\,\frac c{c'}\sum_i\int\lambda_i\,\dif A_i\,X_{\textit 8}\neq0 \:. \label{19.1.2}
+\end{equation}
+Without the interaction the photons are free of anomalies, but the invariance under local Lorentz transformations is lost. With $\mathrm U(1)$ factors no choice of the coefficient preserves both. This argument is due to Adams, DeWolfe and Taylor,\footnote{A. Adams, O. DeWolfe and W. Taylor, Phys. Rev. Lett. 105 (2010) 071601.} and it uses only the ten-dimensional fields.
+
+\subsection*{A String as a Probe}
+
+A second argument, found by Kim, Shiu and Vafa,\footnote{H.-C. Kim, G. Shiu and C. Vafa, Phys. Rev. D100 (2019) 066006.} is of a kind that can be used in many other theories. It asks what happens on a string. The field $B_{\textit 2}$ couples to strings, as $A_{\textit 1}$ couples to charged particles, and we assume that such a string exists. We do not assume that it is a fundamental string or that its world-sheet theory is known. In the action of a string with charge $\mu$ there is the term
+\begin{equation}
+	\mathbf S=\mu\int B_{\textit 2} \:, \label{19.1.3}
+\end{equation}
+where the integral extends over the world-sheet. For the fundamental string $\mu=1/2\pi\alpha'$. Under the transformation \eqref{19.1.1} this term changes. The whole theory is invariant only if the fields that live on the string have an anomaly of the opposite sign (Figure~\ref{fig:19.1a}). By \eqref{12.2.9} and \eqref{12.2.10} the anomaly polynomial of these fields is
+\begin{equation}
+	\hat I_{\textit 4}=2\pi\mu\,\bigl[c\operatorname{Tr}_{\rm v}(F_{\textit 2}^2)+c\sum_iF_i^2+c'\operatorname{tr}(R_{\textit 2}^2)\bigr] \:. \label{19.1.4}
+\end{equation}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.8\textwidth]{figure/fig_19_1.pdf}
+	\caption{A string that couples to $B_{\textit 2}$. The numbers of left-moving and right-moving fields on it differ, and their anomaly cancels the change of $\mu\int B_{\textit 2}$ in the surrounding gauge field and metric.}
+	\label{fig:19.1a}
+\end{figure}
+
+Only a difference between left-moving and right-moving fields gives an anomaly in two dimensions, so \eqref{19.1.4} determines such differences. The gravitational part contains the central charges, and the gauge part contains the levels of the currents that couple to the gauge fields. For $c'=c$ they are
+\begin{equation}
+	c_L-c_R=12k \:, \qquad k_L-k_R=k \:, \qquad k\equiv8\pi\mu c' \:. \label{19.1.5}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		A left-moving complex fermion of charge $q$ has $\hat I_{\textit 4}=\frac12q^2F_{\textit 2}^2+\frac1{48}\operatorname{tr}(R_{\textit 2}^2)$, and its central charge is 1. Right-moving fields contribute with the opposite sign. For any set of fields on the string, therefore,
+		\begin{equation*}
+			\hat I_{\textit 4}=\frac{c_L-c_R}{48}\operatorname{tr}(R_{\textit 2}^2)+\frac{\hat k_L-\hat k_R}2\,F_{\textit 2}^2 \:,
+		\end{equation*}
+		where $F_{\textit 2}$ is the field strength of one generator. The first term and \eqref{19.1.4} give
+		\begin{equation*}
+			\frac{c_L-c_R}{48}=2\pi\mu c'=\frac k4 \quad\Longrightarrow\quad c_L-c_R=12k \:.
+		\end{equation*}
+		For the gauge field we take a generator of $\mathrm{SO}(32)$ that rotates only the first two components of the vector. Its eigenvalues are $\pm1$, so $\operatorname{Tr}_{\rm v}(F_{\textit 2}^2)=2F_{\textit 2}^2$ and
+		\begin{equation*}
+			\frac{\hat k_L-\hat k_R}2=2\pi\mu c\cdot2\eqs{1}k\cdot\frac12 \quad\Longrightarrow\quad \hat k_L-\hat k_R=k \:.
+		\end{equation*}
+		At (1) we used $c=c'$. At level 1 the 32 real fermions $\lambda^A$ contain one complex fermion that this generator rotates with $q=1$, which gives $\hat k_L=1$. The number $k$ is therefore the level, $k_L-k_R=k$. The normalization of $\operatorname{Tr}_{\rm v}$ for $E_8$ is such that the same holds there.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent For the heterotic string $c'=\kappa^2/g_{\rm YM}^2=\alpha'/4$ by \eqref{12.3.37}, so that $k=1$, and the central charges $24$ and $12$ of \eqref{14.3.1} have the difference that \eqref{19.1.5} requires. To find $c_L$ and $c_R$ separately we need supersymmetry. A string with the smallest tension for its charge leaves eight of the sixteen supersymmetries unbroken, all of them right-moving, as on the string of section~\hyperref[sec:14.3]{14.3}. These supercharges are spinors under the rotations $\mathrm{SO}(8)$ of the transverse directions. The rotations are thus an R-symmetry on the string, and their anomaly is contained in $\operatorname{tr}(R_{\textit 2}^2)$ as well. Supersymmetry relates it to the central charge,
+\begin{equation}
+	c_R=12k \:, \qquad c_L=24k \:. \label{19.1.6}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For a rotation in one transverse plane, with generator $J_{12}$ and field strength $f_{\textit 2}$,
+		\begin{equation*}
+			R_{\textit 2}=\begin{pmatrix}0&f_{\textit 2}\\-f_{\textit 2}&0\end{pmatrix} \:, \qquad \operatorname{tr}(R_{\textit 2}^2)=-2f_{\textit 2}^2 \:, \qquad \hat I_{\textit 4}=\frac k4\operatorname{tr}(R_{\textit 2}^2)=-\frac k2f_{\textit 2}^2 \:.
+		\end{equation*}
+		The current of $J_{12}$ is therefore right-moving and has $\hat k_R=k$. Two of the eight supercharges with $J_{12}=\pm\frac12$ form an $N=2$ superconformal algebra, in which $T_F^\pm$ have the charges $\pm1$ under $j$ by \eqref{11.1.4e}. Hence $j=2J_{12}$, and
+		\begin{equation*}
+			j(z)j(0)\sim\frac{2^2\,\hat k_R}{z^2}=\frac{4k}{z^2}\eqs{1}\frac{c_R}{3z^2} \quad\Longrightarrow\quad c_R=12k \:, \qquad c_L\eqs{2}c_R+12k=24k \:.
+		\end{equation*}
+		At (1) we compared with \eqref{11.1.4f}, and at (2) we used \eqref{19.1.5}.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The central charge limits the gauge group, as in section~\hyperref[sec:11.5]{11.5}. Of the $24k$ on the left, 8 belong to the positions $X^m$ of the string, which are neutral. The gauge currents live in the remaining part, whose states have positive norm. All levels in \eqref{19.1.5} are positive, so every photon couples to a left-moving current of its own. Each simple factor $g_i$ of the gauge group then needs at least the central charge \eqref{11.5.25} of its current algebra, and each $\mathrm U(1)$ needs $1$. With \eqref{11.5.32} and \eqref{11.5.37},
+\begin{equation}
+	\operatorname{rank}(g)\leq\sum_ic^{g_i,k}\leq24k-8 \:. \label{19.1.7}
+\end{equation}
+For $k=1$ this is the bound 16 that we found there for the heterotic string. There it was a property of the construction, whereas here the string is only a probe, and nothing has been said about the theory from which it comes. Table~\ref{tab:19.1} shows that the two known groups use the central charge completely and that the other two exceed it by far.\footnote{In \eqref{19.1.5} the constants $c$ and $c'$ have the same sign. For $\mathrm U(1)^{496}$ the anomaly alone does not determine the sign. If it were the opposite one, $k$ would be negative for a string with right-moving supersymmetry, and $c_R=12k<0$ is impossible in a unitary theory.}
+
+\begin{table}[htbp]
+	\caption{The four gauge groups that satisfy the anomaly conditions with $n=496$. A string with $k=1$ has the central charge 16 available for the gauge currents. The third column is the smallest $k$ for which \eqref{19.1.7} holds.}
+	\label{tab:19.1}
+	\centering
+	\small
+	\begin{tabular}[c]{lccl}
+		\hline\hline
+		$\vphantom{\Big[}$Gauge group & $\operatorname{rank}(g)=\sum_ic^{g_i,1}$ & Smallest $k$ & Realization \\
+		\hline
+		$\vphantom{\Big[}\mathrm{SO}(32)$ & 16 & 1 & heterotic string, Type I string \\
+		$E_8\times E_8$ & 16 & 1 & heterotic string, M-theory on an interval \\
+		$E_8\times\mathrm U(1)^{248}$ & 256 & 14 & none \\
+		$\vphantom{\Big[}\mathrm U(1)^{496}$ & 496 & 21 & none \\
+		\hline\hline
+	\end{tabular}
+\end{table}
+
+The value of $k$ is related to the quantization of charge. An instanton of $E_8$ is a magnetic source of $B_{\textit 2}$ with $c\int\operatorname{Tr}_{\rm v}(F_{\textit 2}^2)=16\pi^2c$. The phase of the string around it is unobservable, as in \eqref{13.3.10}, if
+\begin{equation*}
+	\mu\cdot16\pi^2c=2\pi n \quad\Longrightarrow\quad k=8\pi\mu c=n \:.
+\end{equation*}
+With an $E_8$ factor $k$ is therefore an integer, and the smallest charge is $k=1$ if there is no magnetic charge smaller than that of an instanton. We need less than this. The argument excludes $E_8\times\mathrm U(1)^{248}$ if a string of the smallest possible tension with $k<14$ exists, and $\mathrm U(1)^{496}$ if one with $k<21$ exists. Two assumptions are behind this. Every charge allowed by the quantization condition is carried by some object, and for a small charge this object has the smallest tension that supersymmetry allows. The first assumption is called completeness of the spectrum. It holds in the string theories that we know, where D-branes supply the charges of the R--R fields, but it is not a consequence of the low energy action.
+
+The two arguments are not completely independent. Both rely on supersymmetry for the coupling \eqref{19.1.1} of the photons to $B_{\textit 2}$. The first needs nothing more than gauge and Lorentz invariance. The second needs in addition the existence of the string and the supersymmetry on its world-sheet, but it uses the interaction $\int B_{\textit 2}X_{\textit 8}$ only through the constant $c'$, which the gravitational anomaly requires. Within these assumptions the exclusion of the two groups is proved. The massless fields that are still allowed with $N=1$ supersymmetry in ten dimensions are then those of the known string theories.
+
+\subsection*{The Swampland}
+
+Before 2010 the two theories with $\mathrm U(1)$ factors were an example of a more general situation. We know an effective theory, that is, the light fields, their symmetries and their interactions up to an energy $\Lambda$. The theory passes all the tests that can be made below $\Lambda$, and still there may be no quantum theory of gravity that reduces to it at low energies. Vafa called the set of these theories the swampland, in contrast to the landscape of theories that do arise.\footnote{C. Vafa, hep-th/0509212. The two groups are among his examples, with the remark that there is no proof. For reviews see E. Palti, Fortsch. Phys. 67 (2019) 1900037, and M. van Beest, J. Calder\'on-Infante, D. Mirfendereski and I. Valenzuela, Phys. Rept. 989 (2022) 1.} The cutoff belongs to the definition. A theory can be in the swampland as a description up to $\Lambda$ and be correct up to a lower energy, at which new particles appear.
+
+The definition refers to quantum gravity, while the examples come from string theory. That quantum gravity and string theory agree here, so that every consistent theory of gravity is found in string theory, is a conjecture, called string universality. In ten dimensions with supersymmetry and gauge fields it is confirmed for the massless fields by the result above. With less supersymmetry or in fewer dimensions, a property shared by all known vacua may belong to string theory, or only to the vacua that we are able to construct.
+
+A condition for the swampland must come from gravity. Without gravity the condition $n=496$ is absent, since it is the coefficient of $\operatorname{tr}(R_{\textit 2}^6)$, and $n$ photons with their neutral partners are a free supersymmetric theory for any $n$. The probe shows how the condition disappears. For the tension of a string that is as light as its charge allows, \eqref{19.1.5} with $c'=\kappa^2/g_{\rm YM}^2$ gives
+\begin{equation}
+	\mu=\frac{k\,g_{\rm YM}^2}{8\pi\kappa^2}\longrightarrow\infty \qquad\text{for}\quad \kappa\to0 \:, \quad g_{\rm YM}\ \text{fixed} \:, \label{19.1.8}
+\end{equation}
+in agreement with \eqref{14.3.2} for $k=1$. The string becomes infinitely heavy, and its world-sheet no longer restricts the light fields. At the same time $c=\kappa^2/g_{\rm YM}^2\to0$ and the photons separate from $B_{\textit 2}$. Every condition for the swampland has to become empty in this limit. If a proposed condition also excludes a theory at $\kappa=0$, then either this field theory is inconsistent for an ordinary reason, such as an anomaly, or the proposal is wrong.
+
+\subsection*{Kinds of Evidence}
+
+Most conditions that have been proposed are not proved, and the reasons for them are of different kinds. The first source is the vacua themselves. They show what is possible, and a single vacuum is enough to refute a general statement. The bound $\operatorname{rank}(g)\leq26-d$ of section~\hyperref[sec:11.5]{11.5} holds for the left-moving gauge bosons of all perturbative heterotic strings, and one could take it for a property of quantum gravity. For $d=6$ it allows the rank 20, but the Type I string on a K3 orbifold, which leaves eight supersymmetries, has a gauge group that contains $\mathrm{SU}(16)\times\mathrm{SU}(16)$, with the rank 30.\footnote{E. G. Gimon and J. Polchinski, Phys. Rev. D54 (1996) 1667.} One factor lives on D9-branes and the other on D5-branes, and D-branes are not seen in heterotic perturbation theory. With 16 supersymmetries, on the other hand, the same bound for the vectors that are not partners of the graviton has been derived without string theory from the strings that couple to $B_{\textit 2}$, as in \eqref{19.1.7}. Besides completeness the derivation assumes a strong form of the distance conjecture of section~\hyperref[sec:19.4]{19.4}.\footnote{H.-C. Kim, H.-C. Tarazi and C. Vafa, Phys. Rev. D102 (2020) 026003.} The heterotic examples alone could not have shown that the bound needs the 16 supersymmetries.
+
+The second source is black holes. Every theory with gravity contains them, and at large mass their properties follow from the light fields alone, whatever the theory is at short distances. For example, an extremal black hole can lose its charge only if there is a particle with $\kappa m\leq\sqrt2\,q$ (section~\hyperref[sec:bh.1]{15.1}). This inequality relates the mass and the charge of a particle to Newton's constant, as a condition for the swampland should, and it becomes empty for $\kappa\to0$. That extremal black holes must be able to decay does not follow from the semiclassical calculation, however. An argument of this kind makes a condition plausible for all theories at once, but it proves nothing as long as the end of the evaporation is not understood.
+
+In the AdS/CFT correspondence quantum gravity has a definition, the gauge theory on the boundary. A question about gravity then becomes a question about a quantum field theory without gravity, which can be answered by a proof. In section~\hyperref[sec:15.2]{\ref*{sec:15.2}} each conserved current of the gauge theory gave a gauge field on $\mathrm{AdS}_5$. Statements of this form can be derived from the axioms of field theory, and they then hold for every theory of gravity that has a dual of this kind. They are proved for spaces with a negative cosmological constant, and in flat space or in a universe with accelerated expansion they are extrapolations.
+
+Finally, there is scattering at low energies, which must be compatible with unitarity and causality at all energies. We take a D-brane that can move in one transverse direction $Y$. The square root in \eqref{13.3.14}, expanded in the derivatives of $Y$, gives
+\begin{equation}
+	\mathcal L=\tau\Bigl[-\frac12\,\partial_aY\partial^aY+a\,(\partial_aY\partial^aY)^2+\cdots\Bigr] \:, \qquad a=\frac18 \:. \label{19.1.9}
+\end{equation}
+On a brane that moves with the small velocity $v$, waves of $Y$ propagate with
+\begin{equation*}
+	v_{\rm w}^2\simeq1-8av^2 \:.
+\end{equation*}
+For $a<0$ they would be faster than light. The effective theory with $a<0$ has the same fields and symmetries, and nothing is wrong with it when the brane is at rest, but it cannot come from a theory in which signals are causal.\footnote{A. Adams, N. Arkani-Hamed, S. Dubovsky, A. Nicolis and R. Rattazzi, JHEP 10 (2006) 014.} Such bounds are derived without string theory and without examples. They restrict the coefficients of higher terms, and not the gauge group or the particles. They also hold without gravity, so they are not conditions for the swampland by themselves. With gravity they even become weaker. In more than four dimensions a small negative coefficient, proportional to $\kappa^2$, is no longer excluded, because the exchange of a massless graviton diverges in the forward direction, where the bound is derived.\footnote{S. Caron-Huot, D. Maz\'a\v{c}, L. Rastelli and D. Simmons-Duffin, JHEP 07 (2021) 110.}
+
+The four sources are strongest together. The probe string is an example, because a property of the known vacua, the existence of all charges, was combined with unitarity on the world-sheet. The same can be tried for another property that all the vacua have in common. Each conserved current on the world-sheet of the heterotic string gave a massless gauge boson in spacetime, and the R-symmetry of the gauge theory on the D3-branes appeared on the gravity side as a gauge field. In no vacuum did we meet an exact continuous symmetry in spacetime without a gauge field that belongs to it. Were the examples too special, or does gravity forbid them?
+
+
+\section{No Global Symmetries} \label{sec:19.2}
+
+The electric charge of a body can be measured without touching it. By Gauss's law it is the flux through any surface that encloses the body,
+\begin{equation}
+	Q=\oint\dif S_i\,E_i \:, \label{19.2.1}
+\end{equation}
+even if the surface is far away. Baryon number is conserved in the Standard Model as well, as long as we stay with the classical theory, but no field belongs to it. To find the baryon number of a body, one has to look inside and count the quarks. A symmetry of this second kind, whose charge is not the source of a gauge field, is called a \textbf{global symmetry}. In field theory both kinds are common. With gravity there is much evidence that the second kind does not exist as an exact symmetry, because the charge would have to survive in processes in which nobody can look inside. The evidence consists of four arguments. They do not all cover the same symmetries, and they differ in strength.
+
+We begin with string perturbation theory. In the examples of section~\hyperref[sec:19.1]{19.1} we started from a current on the world-sheet and found a gauge boson. We now start from the symmetry. A continuous symmetry under which strings are charged transforms the states of the string, and it is respected when strings split and join. It is then a symmetry of the conformal field theory of the compact dimensions, and by Noether's theorem its charge is the integral of a current with the components $j$ and $\tilde\jmath$,
+\begin{equation}
+	Q=\oint\frac1{2\pi\mi}\,(\dif z\,j-\dif\bar z\,\tilde\jmath) \:, \qquad \bar\partial j+\partial\tilde\jmath=0 \:. \label{19.2.2}
+\end{equation}
+Only the sum of the two terms has to vanish for the charge to be conserved. In a unitary theory with discrete weights, such as that of a compact space, each of them vanishes by itself,
+\begin{equation}
+	\bar\partial j=0 \:, \qquad \partial\tilde\jmath=0 \:, \label{19.2.3}
+\end{equation}
+where $j$ has the weights $(1,0)$ and $\tilde\jmath$ has $(0,1)$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Between two states of equal weights, the part of $j$ with the weights $(h,\tilde h)$ is $\propto z^{-h}\bar z^{-\tilde h}$. On a circle of radius $r$ only $h-\tilde h=1$ contributes to the charge,
+		\begin{equation*}
+			\oint_{\lvert z\rvert=r}\frac{\dif z}{2\pi\mi}\,z^{-h}\bar z^{-\tilde h}=r^{-2\tilde h} \qquad (h-\tilde h=1) \:.
+		\end{equation*}
+		The charge is conserved, so it does not depend on $r$. The parts with $\tilde h>0$ must therefore cancel against those of $\tilde\jmath$, and we can leave them out of the current without changing $Q$. What remains of $j$ has the weights $(1,0)$. For its state $\lvert j\rangle$ the Virasoro algebra gives
+		\begin{equation*}
+			\|\tilde L_{-1}\lvert j\rangle\|^2=2\tilde h\,\langle j\vert j\rangle+\|\tilde L_1\lvert j\rangle\|^2\eqs{1}0 \:.
+		\end{equation*}
+		At (1) we used $\tilde h=0$ and that $\tilde L_1\lvert j\rangle$ would have the weight $\tilde h=-1$, which does not occur in a unitary theory. A state of zero norm vanishes, so $\tilde L_{-1}\lvert j\rangle=0$. The same argument with $L_{-1}$ applies to $\tilde\jmath$. In terms of the operators this is
+		\begin{equation*}
+			\bar\partial j=0 \:, \qquad \partial\tilde\jmath=0 \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent A continuous symmetry thus supplies operators of weight one, and these are what a vertex operator needs. The products
+\begin{equation}
+	j\,\bar\partial X^\mu\,\me^{\mi k\cdot X} \:, \qquad\qquad \partial X^\mu\,\tilde\jmath\,\me^{\mi k\cdot X} \label{19.2.4}
+\end{equation}
+have the weights $(1+\frac{\alpha'}4k^2,1+\frac{\alpha'}4k^2)$, so with a transverse polarization they are physical for $k^2=0$. They are massless vectors, and for $k\to0$ their coupling to a string is its charge $Q$. The symmetry is therefore a gauge symmetry.\footnote{T. Banks and L. Dixon, Nucl. Phys. B307 (1988) 93. On a side with world-sheet supersymmetry the charge has to commute with $T_F$. The current is then the superpartner of a field of weight $\frac12$, and this field replaces it in the vertex operator of the $-1$ picture.} The step from \eqref{19.2.2} to \eqref{19.2.3} fails for rotations in noncompact directions, whose current contains $X^\mu$ without a derivative. These rotations are part of the Lorentz group, which gravity turns into a gauge symmetry.
+
+Within perturbation theory this is a proof, but two kinds of symmetry escape it. The first are shifts of a field that couples to strings only through its derivative. An example is $C_{\textit 0}\to C_{\textit 0}+b$ in the Type IIB theory, together with the corresponding change of $C_{\textit 2}$. No state of the string is charged under it, so there is no current on the world-sheet and no massless vector. The D-instantons, however, contribute terms with the factors
+\begin{equation}
+	\me^{2\pi\mi n\tau}\;\longrightarrow\;\me^{2\pi\mi nb}\,\me^{2\pi\mi n\tau} \qquad (n=1,2,\dots) \:, \label{19.2.5}
+\end{equation}
+which are invariant only for integer $b$. The continuous symmetry is broken, although only by effects of order $\me^{-2\pi/g}$. The shift by 1 remains, and it is a gauge symmetry.
+Around a D7-brane, which is a magnetic source of $C_{\textit 0}$, the flux \eqref{13.3.12} is $\oint\dif C_{\textit 0}=2\kappa_{10}^2\mu_7=1$. After one turn $C_{\textit 0}$ has increased by 1, although we are back at the same point, so $C_{\textit 0}$ and $C_{\textit 0}+1$ describe the same physics. The other fields of this kind come from $B_{\textit 2}$ and the R--R potentials on the cycles of the compact space. They lose their continuous symmetry in the same way, through world-sheets and D-branes that wrap the cycles.
+
+The second kind are discrete symmetries, for which there is no current at all. They have to be examined one by one. In section~\hyperref[sec:8.3]{8.3} the T-duality of the circle turned out to be a rotation in $\mathrm{SU}(2)\times\mathrm{SU}(2)$ and thus a gauge symmetry, and many others can be recognized in the same way at special points of the moduli space. A general proof on the world-sheet is not known, and a symmetry under which only D-branes are charged is not visible there at all.
+
+\subsection*{Black Holes with a Global Charge}
+
+Black holes exist in every theory of gravity, and they treat the two kinds of charge differently. Let a star with $n$ baryons collapse. Its electric field, if it has one, remains outside the horizon. The baryon number leaves no trace, because the metric \eqref{bh.1.2} contains only the mass, and the radiation cannot depend on it either. Baryons and antibaryons are emitted with equal probability (Figure~\ref{fig:19.2a}), and as long as $T$ is small compared with their mass $m$, there are practically none of either. When the black hole is hot enough to emit them, little of its mass is left. Even if it emitted only baryons from then on, their number would be at most
+\begin{equation}
+	n_{\rm out}\leq\frac1{8\pi G_{\rm N}m^2} \:. \label{19.2.6}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Below the temperature $T=m$ the emission of a particle of mass $m$ is suppressed by $\me^{-m/T}$, and particles and antiparticles are emitted equally often. By \eqref{bh.1.5} this temperature is reached at the mass
+		\begin{equation*}
+			\frac1{8\pi G_{\rm N}M_m}=m \quad\Longrightarrow\quad M_m=\frac1{8\pi G_{\rm N}m} \:.
+		\end{equation*}
+		The average charge is still $n$ at this point. Every particle that carries one unit of it takes away at least the energy $m$, so
+		\begin{equation*}
+			n_{\rm out}\leq\frac{M_m}m=\frac1{8\pi G_{\rm N}m^2} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent For nucleons this is $6.7\times10^{36}$, whereas the Sun contains $1.2\times10^{57}$ of them. Nearly all of the baryon number would still be in the black hole when its mass has decreased from $2\times10^{30}\,{\rm kg}$ to $M_m=1.1\times10^{10}\,{\rm kg}$.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.66\textwidth]{figure/fig_19_2a.pdf}
+	\caption{Evaporation of a black hole that has swallowed $n$ charged particles of mass $m$. Top: nothing outside depends on a global charge, and the radiation (wavy lines) does not remove it. Bottom: a gauge charge has a field outside (blue), which drives out particles of the same sign (red), and the black hole can disappear completely.}
+	\label{fig:19.2a}
+\end{figure}
+
+What can happen to this baryon number? If the black hole evaporates completely, the baryon number is gone, and the symmetry was not exact. If the symmetry is exact, an object has to remain that carries the $n$ units. It cannot decay when its mass is smaller than $nm$, because the energy does not suffice for $n$ particles. Such an object is called a \textbf{remnant}. Now $n$ has no upper limit, since any amount of matter can collapse. At every mass $M_{\rm f}\leq M_m$ there would be infinitely many different black holes, one for each $n$. The entropy \eqref{bh.1.7}, on the other hand, allows a finite number of states,
+\begin{equation}
+	\me^{S}=\me^{4\pi G_{\rm N}M_{\rm f}^2} \:, \label{19.2.7}
+\end{equation}
+and the two statements contradict each other while the black hole is still large and its horizon weakly curved. For the matter of the Sun alone, the contradiction appears when $M_{\rm f}$ has fallen to $3.2\,G_{\rm N}^{-1/2}=7\times10^{-8}\,{\rm kg}$. For smaller masses $\me^S$ is smaller than the number of possible values of $n$.
+
+One can avoid this conclusion if $\me^S$ is not the number of all states, but counts only those that can be distinguished from outside. The infinitely many remnants would then be real particles, and gravity couples to each of them. An observer at rest at the proper distance $\rho$ from any horizon finds radiation of the local temperature $1/2\pi\rho$. A remnant occurs in it with the small probability $\me^{-2\pi\rho M_{\rm f}}$, but this probability is the same for every $n$, and
+\begin{equation*}
+	\sum_{n}\me^{-2\pi\rho M_{\rm f}}=\infty \:.
+\end{equation*}
+The space outside every horizon would be filled with remnants. They would also contribute to the graviton propagator in loops, each kind the same amount to $1/G_{\rm N}$, and the sum would diverge.\footnote{L. Susskind, hep-th/9501106.} It is debated whether a remnant with an enormous interior can be treated like an ordinary particle in this calculation. The argument is therefore a strong reason against exact global symmetries, but it is not a proof.
+
+A gauge charge does not lead to this problem. The black hole has the potential $Q/4\pi r_+$ at the horizon, and a particle whose charge $q$ has the same sign gains the energy
+\begin{equation}
+	\frac{qQ}{4\pi r_+}\;\longrightarrow\;\frac{\sqrt2\,q}\kappa \qquad (\kappa M\to\sqrt2\,Q) \label{19.2.8}
+\end{equation}
+when it leaves. Close to the extremal state this is enough to create the particle if $m\leq\sqrt2\,q/\kappa$, the condition of section~\hyperref[sec:bh.1]{15.1}. The number of black holes is finite in any case, because \eqref{bh.1.14} allows only the charges $\lvert Q\rvert\leq\kappa M/\sqrt2$ at the mass $M$.
+
+The argument uses that $n$ can be arbitrarily large, and it is weak for discrete symmetries. If the charge is defined only modulo $N$, there are $N$ kinds of remnants, and \eqref{19.2.7} only requires $N\leq\me^S$.
+
+\subsection*{A Proof in Anti-de Sitter Space}
+
+In the AdS/CFT correspondence the question can be asked in a theory without gravity. Suppose that a string theory on AdS space had an exact global symmetry $U$, continuous or discrete. In the interior there is a field $\phi$ that is charged under it,
+\begin{equation}
+	U^\dagger\phi\,U=\me^{\mi q\theta}\phi \:, \qquad \me^{\mi q\theta}\neq1 \:. \label{19.2.9}
+\end{equation}
+The gauge theory has the same states, so $U$ acts on them as well. Its local operators are the limits $\mathcal O(x)=\lim_{z\to0}z^{-\Delta}\phi(x,z)$ of the fields in the interior. Up to the factor $2\Delta-4$, this is the relation \eqref{15.C.7} for a field without a source. The symmetry $U$ takes each of these operators to an operator at the same point. Therefore $U$ is a global symmetry of the gauge theory. If it is continuous and has a conserved current $J^\mu$, we know from section~\hyperref[sec:15.2]{\ref*{sec:15.2}} what this means. The operator $J^\mu$ belongs to a gauge field on AdS space, so the symmetry was not a global one there. Harlow and Ooguri found an argument that needs no current and therefore includes discrete symmetries.\footnote{D. Harlow and H. Ooguri, Phys. Rev. Lett. 122 (2019) 191601 and Commun. Math. Phys. 383 (2021) 1669.}
+
+It rests on the locality of the gauge theory. We divide the boundary at a fixed time into regions $R_1,\dots,R_k$. A symmetry of a local theory can be applied to each region separately,
+\begin{equation}
+	U=U_1U_2\cdots U_k\,U_{\rm edge} \:, \label{19.2.10}
+\end{equation}
+where $U_i$ is made of the operators in $R_i$, and $U_{\rm edge}$ contains only operators in thin strips along the edges between the regions. For a continuous symmetry $U_i=\exp\bigl(\mi\theta\int_{R_i}\dif^3x\,J^0\bigr)$.
+
+How much of the interior can the operators in one region describe? The fields in AdS space obey wave equations, and a field close to the boundary is determined by its boundary values nearby. How far into the interior this reaches is given by a surface. Let $\gamma_i$ be the surface of smallest area in the interior that ends on the edge of $R_i$, and $W_i$ the part of space between $R_i$ and $\gamma_i$ (Figure~\ref{fig:19.2b}). A field in $W_i$ can be written in terms of the operators in $R_i$, and a field at a point beyond $\gamma_i$ commutes with all of them. This property of the correspondence comes from the study of its entanglement entropy, and we use it here without derivation.\footnote{S. Ryu and T. Takayanagi, Phys. Rev. Lett. 96 (2006) 181602, for the surface $\gamma$; X. Dong, D. Harlow and A. C. Wall, Phys. Rev. Lett. 117 (2016) 021601, for the operators. It holds to all orders in $1/N$ for states with a fixed classical geometry.}
+
+For a small region this property can be understood from causality. In units of time in which the boundary sphere has the radius $L$, a light signal from the center of AdS space needs the time $\pi L/2$ to reach the boundary. Let $R_i$ be a cap of the sphere with the angles $\vartheta<\alpha$ from its middle. The fields in it at $t=0$ determine the events on the boundary with $\lvert t\rvert+L\vartheta<\alpha L$. If $\alpha<\pi/2$, no signal connects any of these events with the center at $t=0$. The surface $\gamma_i$ agrees with this. For $\varrho_+=0$ the space \eqref{15.4.13} has the metric $\dif\varrho^2/V+\varrho^2\,\dif\Omega_3^2$ with $V=1+\varrho^2/L^2$ at fixed time, and the point of $\gamma_i$ closest to the center is at
+\begin{equation}
+	\varrho_{\min}=L\cot\alpha \:. \label{19.2.11}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The space is the surface $(Y^0)^2-Y^iY^i=L^2$ in flat space with the metric $-(\dif Y^0)^2+\dif Y^i\dif Y^i$, where $Y^iY^i=\varrho^2$. Let $Y^1=\varrho\cos\vartheta$, with $\vartheta$ measured from the middle of the cap, and take
+		\begin{equation*}
+			Y^1=Y^0\cos\alpha \quad\Longleftrightarrow\quad \varrho\cos\vartheta=(L^2+\varrho^2)^{1/2}\cos\alpha \:.
+		\end{equation*}
+		For $\varrho\to\infty$ this gives $\vartheta=\alpha$, so the surface ends on the edge of the cap. Its points are the fixed points of the reflection
+		\begin{equation*}
+			Y\to Y-2N\,(N\cdot Y) \:, \qquad N=\frac1{\sin\alpha}\,(\cos\alpha,1,0,\dots) \:, \qquad N\cdot N=1 \:,
+		\end{equation*}
+		which is a symmetry of the space. The reflection turns a small displacement $\eta$ of the surface into $-\eta$ without changing the area $A$. At first order, therefore,
+		\begin{equation*}
+			\delta A(\eta)=\delta A(-\eta)=-\delta A(\eta)=0 \:,
+		\end{equation*}
+		and the surface is the extremal one. At $\vartheta=0$
+		\begin{equation*}
+			\varrho^2=(L^2+\varrho^2)\cos^2\alpha \quad\Longrightarrow\quad \varrho_{\min}=L\cot\alpha \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.86\textwidth]{figure/fig_19_2b.pdf}
+	\caption{Space at fixed time in $\mathrm{AdS}_3$. The boundary is divided into five regions with $\alpha=36^\circ$, and distances are distorted such that infinity is on the circle. The operators in $R_i$ describe the shaded region $W_i$ up to the geodesic $\gamma_i$. (a) A field at the center lies in none of the $W_i$. (b) If $\phi$ has a gauge charge, a line of flux connects it with the boundary and passes through one of them.}
+	\label{fig:19.2b}
+\end{figure}
+
+\noindent For $\alpha<\pi/2$ the center is not in $W_i$. On the boundary circle of $\mathrm{AdS}_3$ three equal regions are already enough, and in $\mathrm{AdS}_5$ the three-sphere can be divided into small cells. Now let $\phi$ be the field at the center. Then
+\begin{equation}
+	U^\dagger\phi\,U=\phi \:, \label{19.2.12}
+\end{equation}
+in contradiction to \eqref{19.2.9}.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		All $R_i$ are chosen with $\alpha<\pi/2$, and the strips along the edges are so thin that their surfaces also stay away from the center. Then
+		\begin{align*}
+			\bigl[U_i,\phi\bigr]&\eqs{1}0 \:, \qquad \bigl[U_{\rm edge},\phi\bigr]\eqs{1}0 \:,\\
+			U^\dagger\phi\,U&\eqs{2}U_{\rm edge}^\dagger\,U_k^\dagger\cdots U_1^\dagger\,\phi\,U_1\cdots U_k\,U_{\rm edge}\eqs{3}U^\dagger U\,\phi=\phi \:.
+		\end{align*}
+		At (1) $\phi$ lies beyond $\gamma_i$, so it commutes with every operator in $R_i$, and $U_i$ is one of them. At (2) we inserted \eqref{19.2.10}, and at (3) we moved $\phi$ to the right through one factor after the other. Hence
+		\begin{equation*}
+			U^\dagger\phi\,U=\phi \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The operators on the separate regions and on the edges leave the center unchanged, and since the symmetry is their product, it cannot act on the center at all.
+
+One step needs more care. The energy of $\phi$ has a gravitational field that reaches the boundary, so $\phi$ is an observable only together with a line of this field, which passes through one of the $W_i$. The line does not commute with the energy density in $R_i$. A global symmetry does not change the energy density, however, so the line is the same whatever the charge of $\phi$ is, and the $U_i$ cannot detect the charge.
+
+For a gauge symmetry step (1) of the proof is not valid. The charged field changes under a gauge transformation, $\phi\to\me^{\mi q\chi}\phi$, so it is not an observable by itself. The operator that creates a charge must also create the flux \eqref{19.2.1}, which reaches the boundary. An example is
+\begin{equation}
+	\phi(x)\,\exp\Bigl(\mi q\int_x^{\partial\mathrm{AdS}}A_{\textit 1}\Bigr) \:. \label{19.2.13}
+\end{equation}
+The line ends in one of the regions and passes through its $W_i$, so the operator does not commute with $U_i$ and receives the phase $\me^{\mi q\theta}$ from it. The charge inside can be measured at the boundary, as with Gauss's law in flat space.
+
+This is a proof, with three assumptions. The theory of gravity must be equivalent to a local quantum field theory on the boundary, so that \eqref{19.2.10} holds. The operators in $R_i$ must know the interior only up to $\gamma_i$. This has been derived in the expansion in $1/N$, and since \eqref{19.2.9} and \eqref{19.2.12} differ by a phase of order one, small corrections cannot reconcile them. Finally the symmetry must be exact, leave the energy density unchanged and act on every state of the theory, including black holes. The result covers discrete symmetries and also symmetries that are spontaneously broken. It says nothing about flat space or an expanding universe, for which a theory on the boundary is not known. In two dimensions it does not apply. A world-sheet with its metric is a theory of gravity in two dimensions, and the currents in \eqref{19.2.2} do generate global symmetries there.
+
+\subsection*{Every Charge Occurs}
+
+In section~\hyperref[sec:19.1]{19.1} we assumed that every charge allowed by the quantization condition is carried by some object. This assumption is closely related to the absence of global symmetries. We take a $\mathrm U(1)$ gauge field whose charges are integers $n$, with the action $-\frac1{4g^2}\int F_{\mu\nu}F^{\mu\nu}$. Without charged particles $\partial_\mu F^{\mu\nu}=0$, and the flux through a closed surface $S$ does not change when the surface is moved. It is a conserved quantity, and it generates
+\begin{equation}
+	U_\theta=\exp\Bigl(\frac{\mi\theta}{g^2}\oint_S\dif S_i\,E_i\Bigr) \:, \qquad U_\theta\,W_n\,U_\theta^\dagger=\me^{\mi n\theta}\,W_n \:, \qquad W_n=\exp\Bigl(\mi n\int_PA_{\textit 1}\Bigr) \:, \label{19.2.14}
+\end{equation}
+where the line $P$ passes through $S$ once. The symmetries considered so far act on particles, and this one acts on lines.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The line adds a source to the action,
+		\begin{equation*}
+			-\frac1{4g^2}\int\dif^4x\,F_{\mu\nu}F^{\mu\nu}+n\int_PA_{\textit 1} \quad\Longrightarrow\quad \frac1{g^2}\,\partial_iE_i=n\,\delta^3(\bm x-\bm x_P) \:,
+		\end{equation*}
+		where $\bm x_P$ is the point at which $P$ passes through the space at the given time. For a surface $S$ around this point Gauss's theorem gives
+		\begin{equation*}
+			\frac1{g^2}\oint_S\dif S_i\,E_i=\frac1{g^2}\int\dif^3x\,\partial_iE_i=n \:.
+		\end{equation*}
+		If $\bm x_P$ is outside $S$, the flux is zero. The operator $W_n$ thus raises the flux by $n$, and
+		\begin{equation*}
+			\Bigl[\frac1{g^2}\oint_S\dif S_i\,E_i\,,\,W_n\Bigr]=n\,W_n \quad\Longrightarrow\quad U_\theta\,W_n\,U_\theta^\dagger=\me^{\mi n\theta}\,W_n \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent This symmetry is called a one-form symmetry, since its parameter is a potential, $A_{\textit 1}\to A_{\textit 1}+\lambda_{\textit 1}$ with $\dif\lambda_{\textit 1}=0$. Charged particles break it. A line $W_n$ can end on a particle of charge $n$, so the flux through $S$ changes when a particle crosses the surface. For $U_\theta$ to remain a symmetry, the phase has to be 1 for every charge that occurs. If all charges are multiples of an integer $N$, there remain
+\begin{equation}
+	\theta=\frac{2\pi k}N \:, \qquad k=0,\dots,N-1 \:, \label{19.2.15}
+\end{equation}
+and nothing is left only if every integer is the total charge of some state. The absence of a global symmetry for lines and the completeness of the charges are thus the same statement. We have met such a symmetry in field theory. At the end of section~\hyperref[sec:15.4]{\ref*{sec:15.4}} the Wilson line of the $\mathrm{SU}(N)$ gauge theory received the phase $\me^{2\pi\mi k/N}$, because fields in the adjoint representation cannot screen a quark.\footnote{For a general gauge group the relation needs a wider notion of symmetry: B. Heidenreich, J. McNamara, M. Montero, M. Reece, T. Rudelius and I. Valenzuela, JHEP 09 (2021) 203.}
+
+In string perturbation theory by itself the charges are not complete. Strings carry no R--R charge, so at every order in $g$ the flux of $F_{\textit 2}$ in the Type IIA theory is conserved, and its Wilson lines have such a symmetry. The D0-branes, with a mass proportional to $1/g$, remove it, and by the results of section~\hyperref[sec:13.6]{13.6} we expect bound states of any number of them. In the Type IIB theory the $(p,q)$ strings do the same for $B_{\textit 2}$ and $C_{\textit 2}$, whose Wilson operators are surfaces.
+
+Black holes again provide an argument that does not rely on examples. In the coordinates \eqref{bh.1.3} the solution can be continued to $X^1<0$, where there is a second exterior region. A black hole in AdS space continued in this way has two boundaries, on which there are two copies of the gauge theory without any interaction between them. The line
+\begin{equation}
+	W_n=\exp\Bigl(\mi n\int_{\rm left}^{\rm right}A_{\textit 1}\Bigr) \:, \qquad [Q_{\rm right},W_n]=n\,W_n \label{19.2.16}
+\end{equation}
+goes from one boundary through the interior to the other. The charge $Q_{\rm right}$ is an operator in the right copy alone, and $W_n$ raises it by $n$. A single copy must therefore contain states whose charges differ by any integer. Since the vacuum has the charge zero, every charge occurs.\footnote{D. Harlow, JHEP 01 (2016) 122, for $\mathrm U(1)$, and the paper of Harlow and Ooguri for every compact group.} This, too, is a proof within the AdS/CFT correspondence. It does not say how heavy the charged states are, and they may all be black holes.
+
+McNamara and Vafa applied the idea to space itself.\footnote{J. McNamara and C. Vafa, arXiv:1909.10355.} Suppose that two compactifications exist which no process can transform into each other. The type of the compact space would then be a label that is conserved in every process, like a charge without a gauge field. If there are no such charges, any two compactifications can be connected by a domain wall, and each of them can also end on a wall with nothing behind it. M-theory in eleven dimensions does have such a wall, the boundary with one $E_8$ in section~\hyperref[sec:14.3]{14.3}. In general the statement is a conjecture, and it has been used to predict new objects.
+
+\subsection*{Approximate Symmetries}
+
+None of the arguments forbids a symmetry that is only weakly violated, and baryon number is of this kind. The fields of the Standard Model allow no gauge invariant interaction of dimension four or less that changes it. Interactions of higher dimension are suppressed at low energies, and so the symmetry appears by itself. Even within the Standard Model it is broken by nonperturbative effects of the weak interactions. If gravity breaks it, the interaction with the lowest dimension contains three quarks and a lepton,
+\begin{equation}
+	\mathcal L=\frac1{\Lambda^2}\,qqq\ell \:, \label{19.2.17}
+\end{equation}
+with an energy $\Lambda$ at which it originates. A proton can then decay into a positron and a neutral pion with the rate
+\begin{equation}
+	\Gamma=\frac{m_{\rm p}}{32\pi}\Bigl(1-\frac{m_\pi^2}{m_{\rm p}^2}\Bigr)^2\frac{w^2}{\Lambda^4} \:, \qquad w\simeq0.13\,{\rm GeV}^2 \:, \label{19.2.18}
+\end{equation}
+where $w$ is the matrix element of three quarks between the proton and the pion.\footnote{Y. Aoki, T. Izubuchi, E. Shintani and A. Soni, Phys. Rev. D96 (2017) 014506, from a calculation on a lattice. The change of the operator between the energy $\Lambda$ and $2\,{\rm GeV}$, a factor of order one, is neglected in \eqref{19.2.18}.} The decay has not been observed. The Super-Kamiokande detector gives $1/\Gamma>2.4\times10^{34}$ years,\footnote{A. Takenaka et al. (Super-Kamiokande Collaboration), Phys. Rev. D102 (2020) 112011, at 90\% confidence level.} and therefore
+\begin{equation*}
+	\Lambda>3.6\times10^{15}\,{\rm GeV} \:.
+\end{equation*}
+If the violation comes only from gravity, with $\Lambda\sim1/\kappa=2.4\times10^{18}\,{\rm GeV}$, the lifetime is about $5\times10^{45}$ years, far beyond any experiment. Baryon number thus appears to be conserved even if gravity violates it without any small coefficient, because the lowest dimension at which this is possible is six.
+
+In other cases the breaking has to be extremely small. The theta angle of the strong interactions is smaller than about $10^{-10}$, and a popular explanation makes it a field $\theta(x)=a(x)/f$, the axion, which settles at $\theta=0$. This works only if the shift $a\to a+{\rm const}$ is broken by almost nothing except the instantons of the strong interactions. An operator of dimension five that violates it, with the coefficient $c\,\kappa$, moves the minimum too far for $f=10^{12}\,{\rm GeV}$ unless
+\begin{equation*}
+	c\lesssim10^{-56} \:.
+\end{equation*}
+The arguments above only say that $c$ is not zero.\footnote{M. Kamionkowski and J. March-Russell, Phys. Lett. B282 (1992) 137, on the sensitivity of the axion to such operators; R. Kallosh, A. Linde, D. Linde and L. Susskind, Phys. Rev. D52 (1995) 912, on their size.} The shifts in string theory show how the breaking can be small, because they are exact in perturbation theory and broken by factors like $\me^{-2\pi/g}$ in \eqref{19.2.5}. How small the breaking can be in general is not known. For symmetries that come from a gauge symmetry at higher energies, a lower bound of the form $\me^{-1/\kappa^2\Lambda^2}$ has been proposed, where $\Lambda$ is the cutoff of the effective theory.\footnote{T. Daus, A. Hebecker, S. Leonhardt and J. March-Russell, Nucl. Phys. B960 (2020) 115167, who also discuss how it could be avoided.}
+
+What is excluded is therefore an exact global symmetry. For continuous symmetries under which strings are charged this is proved in perturbation theory, and in AdS space it is proved for all symmetries, continuous and discrete, with the assumptions above. In flat space it is a conjecture, and black holes supply the best reason for it. Gauge symmetries are not affected, but the border between the two kinds is not sharp. For a gauge field whose coupling goes to zero, the field outside a black hole disappears, the condition \eqref{bh.1.14} no longer restricts the number of charged particles in it, and the remnants return. In this limit a gauge symmetry looks like a global one. What prevents this?
+
+\section{Gravity as the Weakest Force} \label{sec:19.3}
+
+A gauge symmetry differs from a global one because its charges have a field, which can be measured far away. For a very small gauge coupling $g$ this field is hardly noticeable, and at $g=0$ a global symmetry is left, which gravity does not allow (section~\hyperref[sec:19.2]{19.2}). If $g=0$ is forbidden, is $g=10^{-30}$ allowed?
+
+The black holes that carry the charge give a first answer. In the action \eqref{bh.1.11} let the smallest charge be $g$, so that $Q=ng$ with an integer $n$. By \eqref{bh.1.14} the black holes of mass $M$ have the charges
+\begin{equation}
+	n\leq\frac{\kappa M}{\sqrt2\,g} \:, \label{19.3.1}
+\end{equation}
+and their number goes to infinity for $g\to0$. A global charge has infinitely many values at every mass, which was the difficulty in section~\hyperref[sec:19.2]{19.2}. For a small $g$ there are finitely many, but their number can be made arbitrarily large. Much then depends on what happens to these black holes in the end. Neutral radiation brings each of them to the extremal mass, where the temperature is zero. If they can go no further, every $n$ leaves behind a black hole that lives forever. Whether they can go further depends on the particles in the theory. As we found in section~\hyperref[sec:bh.1]{15.1}, an extremal black hole can decay only if there is a particle with
+\begin{equation}
+	\kappa m\leq\sqrt2\,q \:. \label{19.3.2}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Let an extremal black hole with $\kappa M=\sqrt2\,Q$ decay into objects with masses $m_i$ and charges $q_i$. Their kinetic energies are positive, so that
+		\begin{equation*}
+			\sum_im_i\leq M \:, \qquad \sum_iq_i=Q \:.
+		\end{equation*}
+		If $\kappa m_i>\sqrt2\,q_i$ held for all of them, then
+		\begin{equation*}
+			\kappa M\geq\sum_i\kappa m_i>\sqrt2\sum_iq_i=\sqrt2\,Q=\kappa M \:,
+		\end{equation*}
+		which is impossible. For at least one $i$ therefore $\kappa m_i\leq\sqrt2\,q_i$.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent A black hole satisfies the opposite inequality. Extremal black holes can at best separate into smaller extremal ones, which stay at rest as in \eqref{bh.1.17}. To lose the charge completely they need a particle that is not a black hole (Figure~\ref{fig:19.3a}(a)).
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.98\textwidth]{figure/fig_19_3_1.pdf}
+	\caption{(a) Decay of an extremal black hole. The masses and charges of the products add up to those of the black hole, so one product lies below the line if the other one lies above it. (b) Energy \eqref{19.3.4} of a charged particle at rest in the field of an extremal black hole, for $\kappa m/\sqrt2\,q=\frac12$, 1 and $\frac32$.}
+	\label{fig:19.3a}
+\end{figure}
+
+The same inequality compares two forces. Two equal particles at rest at the distance $r$ repel each other with the force
+\begin{equation}
+	F=\frac{q^2}{4\pi r^2}-\frac{G_{\rm N}m^2}{r^2}=\frac1{4\pi r^2}\Bigl(q^2-\frac12\,\kappa^2m^2\Bigr) \:, \label{19.3.3}
+\end{equation}
+and $F\geq0$ is again \eqref{19.3.2}. Gravity is then the weaker force. For electrons this is satisfied by an enormous margin, $\kappa m/\sqrt2\,q=5\times10^{-22}$, and the repulsion is $4\times10^{42}$ times as strong as the attraction.
+
+The comparison of forces explains how the black hole loses its charge although it has no temperature. In the metric \eqref{bh.1.16} a particle at rest has the energy
+\begin{equation}
+	E(r)=\frac{\sqrt2\,q}\kappa+\Bigl(m-\frac{\sqrt2\,q}\kappa\Bigr)\frac1{H(r)} \:, \qquad H=1+\frac{r_0}r \:. \label{19.3.4}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		From \eqref{bh.1.16}, with a potential that vanishes far away,
+		\begin{equation*}
+			(-G_{tt})^{1/2}=\frac1H \:, \qquad A_t=\frac{\sqrt2}\kappa\Bigl(\frac1H-1\Bigr) \:.
+		\end{equation*}
+		The action $-m\int\dif s+q\int A_\mu\,\dif x^\mu$ of a particle at rest is $-\int E\,\dif t$ with
+		\begin{equation*}
+			E=m\,(-G_{tt})^{1/2}-qA_t=\frac mH+\frac{\sqrt2\,q}\kappa\Bigl(1-\frac1H\Bigr) \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent At the bottom of the throat $E=\sqrt2\,q/\kappa$ for every mass, as in \eqref{19.2.8}. This is exactly the amount by which the mass of an extremal black hole decreases when it loses the charge $q$, so a particle can be released there at no cost. If $\kappa m>\sqrt2\,q$, the energy increases outwards (Figure~\ref{fig:19.3a}(b)) and the particle falls back. For $\kappa m<\sqrt2\,q$ it is pushed out of the throat and arrives far away with the kinetic energy $\sqrt2\,q/\kappa-m$. The particles come from the electric field, which creates pairs of opposite charge by a quantum mechanical process. One particle of each pair escapes, and the other reduces the charge of the black hole.
+
+In 2006 Arkani-Hamed, Motl, Nicolis and Vafa proposed that a particle with \eqref{19.3.2} exists for every $\mathrm U(1)$ gauge field in a theory with gravity.\footnote{N. Arkani-Hamed, L. Motl, A. Nicolis and C. Vafa, JHEP 06 (2007) 060.} This is the weak gravity conjecture. The connection between \eqref{19.3.2} and the decay follows from two conservation laws and is proved for the action \eqref{bh.1.11}. That extremal black holes have to decay is not proved. If $g\neq0$, there are finitely many of them below each mass, and no contradiction has been derived from their existence. The black holes make the conjecture plausible, and the evidence for it consists of examples.
+
+\subsection*{The Magnetic Charge}
+
+What does the conjecture say for $g=10^{-30}$? If a particle with $q=g$ satisfies \eqref{19.3.2}, its mass is at most $\sqrt2\,g/\kappa$. A light particle alone is no obstacle to a field theory with a very weak coupling. More follows if the conjecture also holds for magnetic charges. The smallest one is $2\pi/g$ by \eqref{13.3.11}. If it satisfies the inequality, there is a magnetic monopole with
+\begin{equation}
+	\kappa m_{\rm mon}\leq\sqrt2\,\frac{2\pi}g \:. \label{19.3.5}
+\end{equation}
+Its field is strong, and the energy of the field cannot exceed the mass. Let $1/\Lambda$ be the radius below which the field is no longer that of a point charge. Then
+\begin{equation}
+	\Lambda\leq4\sqrt2\,\frac g\kappa\sim\frac g\kappa \:. \label{19.3.6}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The energy of the field $B=(2\pi/g)/4\pi r^2$ outside the radius $1/\Lambda$ is
+		\begin{equation*}
+			\int_{1/\Lambda}^\infty4\pi r^2\,\dif r\;\frac12\Bigl(\frac1{2gr^2}\Bigr)^2=\frac{\pi\Lambda}{2g^2}\leq m_{\rm mon}\leq\frac{2\sqrt2\,\pi}{g\kappa} \quad\Longrightarrow\quad \Lambda\leq4\sqrt2\,\frac g\kappa \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The monopole has no sharp boundary, so only the order of magnitude $g/\kappa$ is meaningful. At the energy $\Lambda$ the theory of a photon and point charges ends, and new fields must appear that form the interior of the monopole. For $g\to0$ this happens at lower and lower energies. The action has a limit with a global symmetry, but the range of energies in which it is valid shrinks to zero at the same time. This answers the question above. The coupling $g=10^{-30}$ is possible, but the effective theory then fails 30 orders of magnitude below the Planck mass.
+
+In the examples we can see what appears at this energy. For the Kaluza--Klein gauge field on a circle of radius $\rho$, \eqref{8.1.11} gives
+\begin{equation*}
+	\frac g\kappa=\frac{\sqrt2}\rho \:,
+\end{equation*}
+which is the energy at which the circle becomes visible as a fifth dimension. For the gauge group of the heterotic string \eqref{12.3.37} gives $g_{\rm YM}/\kappa=2/\alpha'^{1/2}$, and there the oscillations of the string appear. In general \eqref{19.3.6} is a conjecture like \eqref{19.3.2}, supported by the same examples.
+
+\subsection*{Black Holes with a Scalar Field}
+
+In these examples $g$ depends on a scalar field, the radius or the dilaton. In the neighborhood of a charge the scalar changes, and this changes the smallest mass of a black hole. We take one massless scalar, with $\varphi=0$ far away, and a coupling that depends exponentially on it as in \eqref{8.1.9},
+\begin{equation}
+	\mathbf S=\int\dif^4x\,(-G)^{1/2}\Bigl(\frac{\mathbf R}{2\kappa^2}-\frac12\,\partial_\mu\varphi\,\partial^\mu\varphi-\frac14\,\me^{-\lambda\kappa\varphi}F_{\mu\nu}F^{\mu\nu}\Bigr) \:. \label{19.3.7}
+\end{equation}
+At fixed charge the energy of the field is proportional to $\me^{\lambda\kappa\varphi}$. For $\lambda>0$ the scalar becomes negative near the charge, which lowers this energy, and a black hole can be lighter than for $\lambda=0$. The extremal mass is
+\begin{equation}
+	\Bigl(\frac12+\frac{\lambda^2}4\Bigr)\kappa^2M^2=Q^2 \:. \label{19.3.8}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The fields depend only on $r$. With $\tau=1/r$, the metric and Gauss's law are
+		\begin{equation*}
+			\dif s^2=-\me^{2U}\,\dif t^2+\me^{-2U}\,\dif x^i\dif x^i \:, \qquad F_{rt}=\frac Q{4\pi r^2}\,\me^{X} \:, \qquad X=2U+\lambda\kappa\varphi \:.
+		\end{equation*}
+		With a dot for $\dif/\dif\tau$, the equations of the metric and of the scalar become
+		\begin{equation*}
+			\ddot U=b\,\me^X \:, \qquad \kappa\ddot\varphi=\lambda b\,\me^X \:, \qquad \dot U^2+\frac{\kappa^2}2\,\dot\varphi^2=b\,\me^X \:, \qquad b=\frac{\kappa^2Q^2}{32\pi^2} \:.
+		\end{equation*}
+		The first two have the solution $\kappa\varphi=\lambda U$ with $\varphi=U=0$ far away. Then $X=(2+\lambda^2)\,U$, and the third equation gives
+		\begin{equation*}
+			\Bigl(1+\frac{\lambda^2}2\Bigr)\dot U^2=b\,\me^{(2+\lambda^2)U} \quad\Longrightarrow\quad \me^{-(2+\lambda^2)U/2}=1+r_0\tau\equiv H \:, \qquad r_0^2=\frac{(2+\lambda^2)\,\kappa^2Q^2}{64\pi^2} \:.
+		\end{equation*}
+		Far away $-G_{tt}=1-2G_{\rm N}M/r$ determines the mass,
+		\begin{equation*}
+			-G_{tt}=H^{-4/(2+\lambda^2)}\simeq1-\frac4{2+\lambda^2}\,\frac{r_0}r \quad\Longrightarrow\quad \kappa^2M=\frac{16\pi r_0}{2+\lambda^2} \:,
+		\end{equation*}
+		and with the value of $r_0$ we obtain $\kappa^2M^2=4Q^2/(2+\lambda^2)$, which is \eqref{19.3.8}.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent All black holes with a horizon and the same charge are heavier than this.\footnote{G. W. Gibbons and K. Maeda, Nucl. Phys. B298 (1988) 741. D. Garfinkle, G. T. Horowitz and A. Strominger, Phys. Rev. D43 (1991) 3140.} For $\lambda\neq0$ the area of the horizon goes to zero in the extremal limit, as in section~\hyperref[sec:bh.1]{15.1}. The proof of \eqref{19.3.2} used only the ratio of mass and charge of the extremal black hole. With a massless scalar the condition for the decay is therefore
+\begin{equation}
+	\Bigl(\frac12+\frac{\lambda^2}4\Bigr)\kappa^2m^2\leq q^2 \:. \label{19.3.9}
+\end{equation}
+
+For the circle, the states with momentum $n$ have $m=\lvert n\rvert/\rho$ and $q=\lvert n\rvert g$, hence $2\kappa^2m^2=q^2$. The scalar is the radius, with
+\begin{equation}
+	\lambda^2=6 \quad\Longrightarrow\quad 2\kappa^2M^2=Q^2 \:, \label{19.3.10}
+\end{equation}
+and all the states with momentum lie exactly on the extremal line.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		If the higher-dimensional dilaton is constant, $\Phi_4=-\frac12\sigma$ up to a constant. In the Einstein metric the last terms of \eqref{8.1.9} for $d=4$ are
+		\begin{equation*}
+			\frac1{2\kappa^2}\Bigl[-2(\partial\Phi_4)^2-(\partial\sigma)^2-\frac14\,\me^{2\sigma-2\Phi_4}F^2\Bigr]=\frac1{2\kappa^2}\Bigl[-\frac32\,(\partial\sigma)^2-\frac14\,\me^{3\sigma}F^2\Bigr] \:.
+		\end{equation*}
+		The field with the usual kinetic term is $\kappa\varphi=-(3/2)^{1/2}\sigma$, so that $\me^{3\sigma}=\me^{-\lambda\kappa\varphi}$ with $\lambda=3\,(2/3)^{1/2}=6^{1/2}$.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent This result should have been expected. The charge is the momentum on the circle, and in five dimensions these states are gravitons, with $E=\lvert p\rvert$. The extremal line says that nothing has less energy than a massless particle with the same momentum. The D-particles \eqref{14.2.2} lie on their extremal line for the same reason, since their charge is the momentum on the circle of M-theory.
+
+That these states lie on the line also has a meaning for the forces. A particle whose mass depends on $\varphi$ is a source of the scalar, and between equal particles the scalar attracts, as gravity does. In place of \eqref{19.3.3} we have
+\begin{equation}
+	F=\frac1{4\pi r^2}\Bigl[q^2-\frac12\,\kappa^2m^2-\Bigl(\frac{\partial m}{\partial\varphi}\Bigr)^2\Bigr] \:. \label{19.3.11}
+\end{equation}
+For the states on the circle $m\propto\me^{\lambda\kappa\varphi/2}$ at fixed $n$, and the bracket is $2\kappa^2m^2-\frac12\kappa^2m^2-\frac32\kappa^2m^2=0$. Two of them are attracted by gravity and by the radius precisely as strongly as they are repelled by their common $\mathrm U(1)$ charge.
+
+The heterotic string on $T^6$ is a stricter test, because most of its charged states are not BPS states and no symmetry fixes their masses. The charges are the components of $k_L$ and $k_R$, and the scalars are the dilaton and the moduli of the torus. The extremal mass for the charges $(k_L,k_R)$ is
+\begin{equation}
+	M_{\rm ext}=\max\bigl(\lvert k_L\rvert,\lvert k_R\rvert\bigr) \:. \label{19.3.12}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The low energy action is invariant under the rotations of $k_L$ and of $k_R$. We rotate both to one direction, where they are the momentum and the winding on one circle, $k_{L,R}=n/\rho\pm w\rho/\alpha'$. The scalars $\kappa\varphi=\sqrt2\,\Phi_4$ and $\kappa\chi=\sigma$ have the usual kinetic terms, and the gauge fields $F$ of the momentum and $F'$ of the winding appear as
+		\begin{equation*}
+			-\frac14\,\me^{-\sqrt2\,\kappa\varphi}\bigl(\me^{2\kappa\chi}F_{\mu\nu}F^{\mu\nu}+\me^{-2\kappa\chi}F'_{\mu\nu}F'^{\mu\nu}\bigr) \:.
+		\end{equation*}
+		The two charges act on independent combinations of $U$, $\varphi$ and $\chi$, and each has its own function $H_n=1+r_n/r$, $H_w=1+r_w/r$,
+		\begin{equation*}
+			\me^{-2U}=(H_nH_w)^{1/2} \:, \qquad \me^{-\sqrt2\,\kappa\varphi}=(H_nH_w)^{1/2} \:, \qquad \me^{2\kappa\chi}=\frac{H_n}{H_w} \:.
+		\end{equation*}
+		Either charge alone gives \eqref{19.3.8} with $\lambda^2=6$, that is, $\kappa M=Q/\sqrt2$. In $\me^{2U}\simeq1-(r_n+r_w)/2r$ the masses add. With $Q_n=\sqrt2\,\kappa\lvert n\rvert/\rho$ and its T-dual $Q_w=\sqrt2\,\kappa\lvert w\rvert\rho/\alpha'$,
+		\begin{equation*}
+			M_{\rm ext}=\frac{Q_n+Q_w}{\sqrt2\,\kappa}=\frac{\lvert n\rvert}\rho+\frac{\lvert w\rvert\rho}{\alpha'}=\max\bigl(\lvert k_L\rvert,\lvert k_R\rvert\bigr) \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent This agrees with the general solution found by Sen.\footnote{A. Sen, Nucl. Phys. B440 (1995) 421.} For $\lvert k_R\rvert\geq\lvert k_L\rvert$ the extremal mass is the BPS bound \eqref{11.6.25}, and no state can be lighter. For $\lvert k_L\rvert>\lvert k_R\rvert$ it is larger than the bound, and supersymmetry allows lighter states. Whether they exist depends on the spectrum. For each point $l=(\alpha'/2)^{1/2}k$ of the lattice the lightest state has
+\begin{equation}
+	M^2=\begin{cases}
+		k_R^2 & \quad(l\circ l\leq2)\:, \\
+		k_L^2-4/\alpha' & \quad(l\circ l\geq2)\:.
+	\end{cases} \label{19.3.13}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The two mass-shell conditions \eqref{11.6.26} and \eqref{11.6.27} are
+		\begin{equation*}
+			M^2=k_L^2+\frac4{\alpha'}(N-1)=k_R^2+\frac4{\alpha'}\Bigl(\tilde N-\frac12\Bigr) \quad\Longrightarrow\quad \tilde N-\frac12=N-1+\frac12\,l\circ l \:.
+		\end{equation*}
+		Here $N$ and $\tilde N-\frac12$ are integers that are not negative, and $\frac12\,l\circ l$ is an integer because the lattice is even. All values of $N$ and $\tilde N$ that satisfy the condition occur. If $\frac12\,l\circ l\leq1$, the smallest possible value is $\tilde N-\frac12=0$ with $N=1-\frac12\,l\circ l$, and $M^2=k_R^2$. If $\frac12\,l\circ l\geq1$, it is $N=0$ with $\tilde N-\frac12=\frac12\,l\circ l-1$, and $M^2=k_L^2-4/\alpha'$.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent For $l\circ l\leq0$ the lightest state is a BPS state with $M=M_{\rm ext}$. For $l\circ l>0$ it is lighter than every black hole of the same charge. In this example the conjecture is therefore proved in tree-level string theory, for every electric charge and at every point of the moduli space. Magnetic charges are not carried by strings and are not covered. At a sufficiently small string coupling the corrections cannot change this for a given charge, because the BPS masses are exact and the lightest states of all other charges are a finite distance below the line.
+
+The decisive term is the $-1$ in \eqref{11.6.27}, the zero-point energy of the left-moving oscillators. For $l\circ l>0$ the states with $N=1$ lie exactly on the line, and with a positive zero-point energy all of them would lie above it. At large charge
+\begin{equation*}
+	\frac M{M_{\rm ext}}=\Bigl(1-\frac4{\alpha'k_L^2}\Bigr)^{1/2}\simeq1-\frac2{\alpha'k_L^2} \:,
+\end{equation*}
+and the lightest states approach the line from below (Figure~\ref{fig:19.3b}). This is what we expect from section~\hyperref[sec:bh.1]{15.1}. At a fixed coupling a string becomes a black hole when it is heavy enough, and its mass then has to agree with that of the classical solution.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.56\textwidth]{figure/fig_19_3_2.pdf}
+	\caption{Masses of the heterotic string states with $n_m=w^m=0$ and no Wilson lines, for the $\mathrm{SO}(32)$ lattice $\Gamma_{16}$. The points have $\alpha'k_L^2=2q^Iq^I=4,8,12,\dots$ and $k_R=0$. The line is the extremal mass $M=\lvert k_L\rvert$.}
+	\label{fig:19.3b}
+\end{figure}
+
+\subsection*{How Many Charged States}
+
+The conjecture in its first form asks for a single particle. This particle could be very heavy, with a large charge, and then the conjecture says nothing about the energies that can be reached. In the examples we found much more, a state on or below the line for every charge. Compactification on a further circle gives a reason to expect this. The black holes then carry the charge $Q$ and a momentum as well, and the condition must be satisfied for every direction of the charge vector. One particle with \eqref{19.3.2} before the reduction is not enough for this when the circle is small.\footnote{B. Heidenreich, M. Reece and T. Rudelius, JHEP 02 (2016) 140. For several gauge fields see C. Cheung and G. N. Remmen, Phys. Rev. Lett. 113 (2014) 051601.}
+
+It was therefore proposed that every point of the charge lattice has a state on or below the extremal line. This version is wrong. The counterexample was found by its own authors, and it is a string vacuum with 16 supersymmetries.\footnote{B. Heidenreich, M. Reece and T. Rudelius, JHEP 08 (2017) 025. The space is $T^6$ with identifications that have no fixed points. They also act on the three coordinates that we do not write.} We take a Type II string on a large flat space, three of whose coordinates have the periods $2\pi R_w$, $2\pi R_y$, $2\pi R_z$ and the further identifications
+\begin{equation*}
+	(x_w,x_y,x_z)\cong(x_w+\pi R_w,\:x_y+\pi R_y,\:x_z)\cong(-x_w,\:x_y,\:x_z+\pi R_z) \:.
+\end{equation*}
+The reflection of $x_w$ removes the gauge field that belongs to the momentum $n_w$, so $n_w$ is not a charge, while $n_y$ remains one. Because of the first identification, however, a wave with odd $n_y$ also has momentum in the direction $x_w$,
+\begin{equation}
+	(-1)^{n_w+n_y}=1 \quad\Longrightarrow\quad m^2=\frac{n_y^2}{R_y^2}+\frac{n_w^2}{R_w^2}\geq\frac{n_y^2}{R_y^2}+\frac1{R_w^2} \qquad(n_y\text{ odd}) \:. \label{19.3.14}
+\end{equation}
+The extremal black holes are those of \eqref{19.3.10}, with $M=\lvert n_y\rvert/R_y$. The states with even $n_y$ are on the line, and all those with odd $n_y$ are above it. Wound strings and branes do not help, because they are much heavier when the radii are large. For suitable radii the same example refutes the versions in which the lightest charged particle, or the one with the smallest charge, has to satisfy the inequality. It also calls into question the decay of every extremal black hole. If $n_y$ is odd, one of the products has odd $n_y$ again, and with the masses \eqref{19.3.14} the lightest state of each odd charge is stable. These are masses at tree level, however, which cannot be used for states as heavy as a black hole, and it is not known what happens there.
+
+Two versions are left that hold in all the known examples. In the sublattice version there is an integer $j$ such that for every charge vector $\bm q$ the charge $j\bm q$ has a state on or below the line. Here $j=2$ is sufficient, and the largest value found in the original work was 3. The tower version is weaker and asks only for infinitely many such states in each direction of the lattice.\footnote{S. Andriolo, D. Junghans, T. Noumi and G. Shiu, Fortsch. Phys. 66 (2018) 1800020. In four dimensions both versions need a modification where loops of massless charged particles drive $g$ to zero logarithmically, as at the conifold \eqref{17.3.22}.} Both are conjectures. For the charges of perturbative strings the states of the sublattice follow from modular invariance, and for the bosonic string in six or more large dimensions it has also been shown that they lie on or below the line of the black holes.\footnote{Heidenreich, Reece and Rudelius (2017), and M. Montero, G. Shiu and P. Soler, JHEP 10 (2016) 159. For the black holes, B. Heidenreich and M. Lotito, JHEP 05 (2025) 102.} This argument does not include charges that are carried by D-branes.
+
+The repulsion between equal particles leads to yet another version. Without a massless scalar, \eqref{19.3.9} and $F\geq0$ are the same condition. With scalars the mass of the extremal black hole depends on how the coupling $g$ varies, while the force depends on how $m$ varies. The requirement that some particle repels an equal particle is therefore a separate conjecture.\footnote{E. Palti, JHEP 08 (2017) 034. B. Heidenreich, M. Reece and T. Rudelius, JHEP 10 (2019) 055.} Heterotic strings show the difference. The force between two equal ones is
+\begin{equation}
+	F=\frac{\kappa^2}{4\pi r^2}\,\frac{(k_L^2-M^2)(M^2-k_R^2)}{M^2} \:. \label{19.3.15}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We rotate the charges to one circle, as for \eqref{19.3.12}. The gauge fields contribute $Q_n^2+Q_w^2=\kappa^2(k_L^2+k_R^2)$. At fixed $n$, $w$ and $N$ the mass in the Einstein metric is $\me^{\Phi_4}$ times that of \eqref{11.6.27}, so
+		\begin{equation*}
+			\Bigl(\frac{\partial M}{\partial\varphi}\Bigr)^2=\frac{\kappa^2M^2}2 \:, \qquad \frac{\partial k_R}{\partial\sigma}=-k_L \:, \qquad \Bigl(\frac{\partial M}{\partial\chi}\Bigr)^2=\kappa^2\Bigl(\frac{k_R}M\,\frac{\partial k_R}{\partial\sigma}\Bigr)^2=\kappa^2\,\frac{k_L^2k_R^2}{M^2} \:.
+		\end{equation*}
+		With both scalars in \eqref{19.3.11},
+		\begin{equation*}
+			4\pi r^2F=\kappa^2\Bigl(k_L^2+k_R^2-\frac{M^2}2-\frac{M^2}2-\frac{k_L^2k_R^2}{M^2}\Bigr)=\kappa^2\,\frac{(k_L^2-M^2)(M^2-k_R^2)}{M^2} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent States between the two bounds, $k_R^2<M^2<k_L^2$, repel each other. The force vanishes for BPS states and for $M=\lvert k_L\rvert$. The BPS states with $l\circ l\leq0$ lie on the extremal line, but those with $l\circ l=2$ lie strictly below it. An extremal black hole can release them with energy left over, although two of them at rest exert no force on each other. In the examples that have been checked some particle satisfies both conditions, but in general neither follows from the other.
+
+Finally, the line itself is exact only for infinitely large black holes. The action \eqref{bh.1.11} is the beginning of an expansion in derivatives, and the next terms change the extremal mass at finite charge. For example, a term $c\,(F_{\mu\nu}F^{\mu\nu})^2$ with $c>0$ lowers the energy density of the field at fixed charge, and the extremal mass becomes
+\begin{equation*}
+	\frac{\kappa M}{\sqrt2\,Q}=1-\frac{256\pi^2}5\,\frac c{\kappa^4Q^2}+\dots \:.
+\end{equation*}
+Kats, Motl and Padi calculated the effect of all terms of this order, and in a compactification of the heterotic string they found that the mass decreases.\footnote{Y. Kats, L. Motl and M. Padi, JHEP 12 (2007) 068.} If the sign is always this one, a large black hole can decay into smaller ones, and the first form of the conjecture is satisfied by the black holes themselves, without a light particle. The sign has been derived from the entropy and from the unitarity and causality of scattering, in both cases with further assumptions about the heavy fields.\footnote{C. Cheung, J. Liu and G. N. Remmen, JHEP 10 (2018) 004. Y. Hamada, T. Noumi and G. Shiu, Phys. Rev. Lett. 123 (2019) 051601.} Restrictions on the physics at low energies then come only from the stronger versions, those with many states and the one for the smallest magnetic charge.
+
+\subsection*{Axions and Instantons}
+
+Charges can also belong to objects other than particles. The membranes of section~\hyperref[sec:18.2]{18.2} have the charge $q=2^{1/2}\kappa_4T$ under a potential with three indices, and an inequality between charge and tension can be written for branes of other dimensions. The last case is a potential without an index, a scalar $\theta$. An object with this charge is a point in spacetime, an instanton. The path integral contains it with the weight $\me^{-S+\mi\theta}$, where $S$ is its Euclidean action.
+
+In a compactified theory such objects come from branes. A D3-brane on a three-cycle is a particle in the large dimensions, and on a four-cycle $\Sigma$ in Euclidean space it is an instanton (Figure~\ref{fig:19.3c}). With \eqref{17.4.15} its weight is
+\begin{equation}
+	\exp\Bigl(-\tau_3\operatorname{Vol}(\Sigma)+\mi\mu_3\int_\Sigma C_{\textit4}\Bigr)=\me^{2\pi\mi\rho} \:, \qquad \theta=2\pi\operatorname{Re}\rho \:, \qquad S=2\pi\operatorname{Im}\rho \:. \label{19.3.16}
+\end{equation}
+The scalar $\theta$ has the period $2\pi$ and appears in the leading action only with derivatives. Such a field is an axion, as in section~\hyperref[sec:19.2]{19.2}. Its kinetic term $-\frac12f^2\,\partial_\mu\theta\,\partial^\mu\theta$ contains a constant $f$ with the dimension of a mass, the decay constant, and $1/f$ takes the place of the coupling $g$. For a Calabi--Yau space with a single size,
+\begin{equation}
+	f\,S=\Bigl(\frac32\Bigr)^{1/2}\frac1{\kappa_4} \:. \label{19.3.17}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The kinetic term of $\operatorname{Re}\rho=\theta/2\pi$ is contained in \eqref{17.4.18},
+		\begin{equation*}
+			\frac12\,f^2=\frac3{4\kappa_4^2(\operatorname{Im}\rho)^2}\,\frac1{(2\pi)^2}=\frac3{4\kappa_4^2S^2} \quad\Longrightarrow\quad f\,S=\Bigl(\frac32\Bigr)^{1/2}\frac1{\kappa_4} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.8\textwidth]{figure/fig_19_3_3.pdf}
+	\caption{A D3-brane on cycles of the compact space. (a) On a three-cycle $\Sigma_3$ one direction of the world-volume is left, the world-line of a charged particle. (b) On a four-cycle $\Sigma$ in Euclidean space only a point is left.}
+	\label{fig:19.3c}
+\end{figure}
+
+\noindent The size of the cycle has dropped out of $f\,S$, just as the radius did for the states on the circle. For the D-instanton and the axion $C_{\textit0}$ the kinetic term of $\tau$ in \eqref{12.1.31} gives in the same way $S=2\pi/g$, where $g$ is now the string coupling, and $f\,S=1/\sqrt2\,\kappa_4$. A larger $f$ thus always comes with an instanton of smaller action. It is conjectured that every axion has an instanton with
+\begin{equation}
+	f\,S\lesssim\frac1\kappa \:. \label{19.3.18}
+\end{equation}
+This version of the conjecture is also from 2006. Its coefficient is a number of order one that is not known, because there is no extremal black hole of this charge with which the instanton could be compared. The support comes from the string examples.
+
+The inequality matters for cosmology. Observations suggest that the early universe went through a period of accelerated expansion, called inflation, driven by the potential energy of a scalar that changes slowly. An axion seems ideal for this, because its potential comes only from instantons. The leading one gives
+\begin{equation}
+	V(\varphi)=V_0\Bigl(1-\cos\frac\varphi f\Bigr) \:, \qquad \varphi=f\theta \:. \label{19.3.19}
+\end{equation}
+The field changes slowly only if $V$ varies little over a distance $1/\kappa$ in $\varphi$, and so $f$ has to be large. The fluctuations of $\varphi$ during inflation are seen in the microwave background, where their power at the wave number $k$ varies as $k^{n_s-1}$. The value $n_s=0.965\pm0.004$ requires\footnote{Planck Collaboration, Astron. Astrophys. 641 (2020) A6. The expression for $n_s$ in the proof is quoted from D. Baumann, arXiv:0907.5424.}
+\begin{equation}
+	f\geq\frac1{\kappa\,(1-n_s)^{1/2}}\simeq\frac{5.3}\kappa \:. \label{19.3.20}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For a slowly changing field
+		\begin{align*}
+			1-n_s&=\frac1{\kappa^2}\Bigl(\frac{3V'^2}{V^2}-\frac{2V''}V\Bigr)=\frac1{\kappa^2f^2}\,\frac{3\sin^2\theta-2\cos\theta\,(1-\cos\theta)}{(1-\cos\theta)^2} \\
+			&=\frac1{\kappa^2f^2}\,\frac{3+\cos\theta}{1-\cos\theta} \:.
+		\end{align*}
+		The last fraction is smallest at $\theta=\pi$, where it is equal to 1. Hence $1-n_s\geq1/\kappa^2f^2$.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent With \eqref{19.3.17} this large $f$ means $S\leq0.23$. A brane that is wrapped $n$ times contributes a term with $\me^{-nS}\cos n\theta$, and $\me^{-S}\geq0.79$ does not suppress the higher terms. The potential is then no longer \eqref{19.3.19}, and it can vary over distances much shorter than $2\pi f$. The cycle is also so small that the geometry cannot be trusted. Banks, Dine, Fox and Gorbatov had found this pattern in several string compactifications before the conjecture was formulated.\footnote{T. Banks, M. Dine, P. J. Fox and E. Gorbatov, JCAP 06 (2003) 001.} If the instanton in \eqref{19.3.18} generates the potential, \eqref{19.3.19} is a good approximation only for $S\gg1$, where $f$ is far below the value that \eqref{19.3.20} requires.
+
+This is not a proof that inflation with axions is impossible. The instanton with the small action may contribute little to $V$, and the potential can then come from another one with a much larger $f\,S$. With two axions, a long direction can also arise from two short periods.\footnote{J. E. Kim, H. P. Nilles and M. Peloso, JCAP 01 (2005) 005. For the relation to \eqref{19.3.18} see T. Rudelius, JCAP 09 (2015) 020, and A. de la Fuente, P. Saraswat and R. Sundrum, Phys. Rev. Lett. 114 (2015) 151303.} Whether such models exist as string vacua is not known.
+
+We return to the gauge coupling. On the circle $g=\sqrt2\,\kappa/\rho$ goes to zero at large radius, and with it go the masses $\lvert n\rvert/\rho$ of all charged states. A whole tower becomes light, and its appearance at the energy $g/\kappa$ ends the four-dimensional theory. The tower version of the conjecture says that this happens whenever a gauge coupling goes to zero. The coupling depends on a scalar, and zero is reached only at the end of the range of this scalar, here at infinite radius. A radius or a dilaton can go to such an end also when no gauge field is present. Is there always a tower of light states at the ends of field space?
+
+\section{Large Distances in Field Space} \label{sec:19.4}
+
+The simplest end of this kind belongs to a string on a circle, and it has two sides. In \eqref{8.3.2a} the states that carry only momentum become light at large radius $\rho$, and those that carry only winding become light at small radius. How fast this happens depends on how the radius is measured. As a coordinate $\rho$ is no better than $\rho^2$ or $\ln\rho$, but its kinetic term gives a distance that does not depend on the coordinate. In \eqref{8.1.9} with constant $\Phi_d$ it is
+\begin{equation}
+	-\frac1{2\kappa_d^2}\,\partial_\mu\ln\rho\,\partial^\mu\ln\rho=-\frac12\,\partial_\mu\varphi\,\partial^\mu\varphi \quad\Longrightarrow\quad \kappa_d\varphi=\ln\frac\rho{\alpha'^{1/2}} \:, \label{19.4.1}
+\end{equation}
+where $\varphi$ is the field with the usual kinetic term. With it the masses of the bosonic string are
+\begin{equation}
+	\alpha'm^2=n^2\,\me^{-2\kappa_d\varphi}+w^2\,\me^{2\kappa_d\varphi}+2\,(N+\tilde N-2) \:. \label{19.4.2}
+\end{equation}
+One formula describes both sides, and T-duality is the reflection $\varphi\to-\varphi$. The radii $\rho=\infty$ and $\rho=0$ are both infinitely far from every finite radius, and towards each of them a tower of states becomes light exponentially (Figure~\ref{fig:19.4a}(a)). In a theory of particles only one of the towers would exist. The point $\rho=0$ would still be infinitely far away, but nothing would become light there. That a tower appears on this side as well is due to the string.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.98\textwidth]{figure/fig_19_4_1.pdf}
+	\caption{Towers of light states as functions of the distance in field space. (a) Circle of radius $\rho$ at constant $\Phi_d$: states with momentum $\lvert n\rvert\leq6$ (blue) and with winding $\lvert w\rvert\leq6$ (red) without oscillators, and oscillations with $n=w=0$ (horizontal lines). (b) Type IIA string in ten dimensions, in units of the Planck length and without numerical factors: bound states of D0-branes (blue) and excited strings (red). In the shaded region Einstein's theory of gravity does not apply. Its boundary $\Lambda_{\rm s}$ is given by \eqref{19.4.10}.}
+	\label{fig:19.4a}
+\end{figure}
+
+With several scalar fields $\phi^i$ the kinetic term is $-\frac12G_{ij}(\phi)\,\partial_\mu\phi^i\partial^\mu\phi^j$, as in \eqref{17.4.18}. The functions $G_{ij}$ are a metric on the space whose points are the values of the fields, and the distance between two vacua is the length of the shortest curve that connects them,
+\begin{equation}
+	\varDelta=\int\bigl(G_{ij}\,\dif\phi^i\,\dif\phi^j\bigr)^{1/2} \:. \label{19.4.3}
+\end{equation}
+It has the dimension of $1/\kappa_d$, so $\kappa_d\varDelta$ is a pure number. In four dimensions $\kappa_4\varDelta=1$ is a change of the field by one Planck mass. An end of field space is a direction in which $\varDelta$ grows without limit. We write the masses of a tower near an end as $m\propto\me^{-\alpha\kappa_d\varDelta}$, always in the Einstein metric of the large dimensions, where $\kappa_d$ is constant. On the circle $\alpha=1$ in both directions.
+
+\subsection*{The Known Ends}
+
+The radius can also go to infinity in another way. In \eqref{19.4.1} we kept $\Phi_d$ constant. If instead the coupling of the higher-dimensional theory is constant, or if that theory has no dilaton at all, the kinetic term is \eqref{17.1.3}. For $k$ dimensions with the common radius $R$
+\begin{equation}
+	m\propto\me^{-\alpha\kappa_d\varDelta} \:, \qquad \alpha=\Bigl(\frac{k+d-2}{k\,(d-2)}\Bigr)^{1/2} \:. \label{19.4.4}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The kinetic term in \eqref{17.1.3} is $-\frac12(\partial\varDelta)^2$ with
+		\begin{equation*}
+			\kappa_d\varDelta=\Bigl(\frac{k\,(k+d-2)}{d-2}\Bigr)^{1/2}\ln\frac R{R_0} \:.
+		\end{equation*}
+		A mode with the mass $\lvert n\rvert/R$ in the higher-dimensional metric has in the Einstein metric of \eqref{17.1.2} the mass
+		\begin{align*}
+			m&=\frac{\lvert n\rvert}R\Bigl(\frac{R_0}R\Bigr)^{k/(d-2)}\propto\exp\Bigl(-\frac{k+d-2}{d-2}\,\ln\frac R{R_0}\Bigr)\\
+			&=\exp\Bigl[-\Bigl(\frac{k+d-2}{k\,(d-2)}\Bigr)^{1/2}\kappa_d\varDelta\Bigr] \:. \qedhere
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+\noindent For a single circle in four dimensions $\alpha=(3/2)^{1/2}$, larger than the 1 in \eqref{19.4.2}. The two directions differ, because a constant $\Phi$ means a changing $\Phi_d=\Phi-\frac12\ln\rho$. Part of the way then leads along the dilaton, which also makes the states lighter in Planck units.
+
+The dilaton itself has two ends. For $g\to0$ the string scale falls below the Planck scale, and the oscillations of the string become light. If the radii are constant in the string metric, this end has
+\begin{equation}
+	\kappa_d\varDelta=-\frac{2\,\Phi_d}{(d-2)^{1/2}} \:, \qquad m\propto\frac{\me^{-\alpha\kappa_d\varDelta}}{\alpha'^{1/2}} \:, \qquad \alpha=\frac1{(d-2)^{1/2}} \:. \label{19.4.5}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In the Einstein metric \eqref{3.7.25}, now in $d$ dimensions, the kinetic term is
+		\begin{equation*}
+			-\frac1{2\kappa_d^2}\,\frac4{d-2}\,\partial_\mu\Phi_d\,\partial^\mu\Phi_d \quad\Longrightarrow\quad \kappa_d\,\lvert\dif\varDelta\rvert=\frac{2\,\lvert\dif\Phi_d\rvert}{(d-2)^{1/2}} \:.
+		\end{equation*}
+		In this metric every mass of the string spectrum has the factor
+		\begin{equation*}
+			\me^{2\Phi_d/(d-2)}=\me^{-\kappa_d\varDelta/(d-2)^{1/2}} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The opposite end, $g\to\infty$, was the subject of chapter~\hyperref[cha:14]{\ref*{cha:14}}. The D0-branes \eqref{14.2.2} of the Type IIA theory have $\alpha=3/2\sqrt2$, which is \eqref{19.4.4} for $d=10$ and $k=1$, since the end is a theory in eleven dimensions (Figure~\ref{fig:19.4a}(b)). In the Type IIB theory the D-string becomes the light string, and $\alpha=1/2\sqrt2$ at both ends agrees with \eqref{19.4.5} for $d=10$.
+
+If two fields change together, the exponent depends on the direction. Let $\bm\varphi$ be fields with the usual kinetic terms and $m\propto\exp(-\kappa_d\,\bm\alpha\cdot\bm\varphi)$. In the direction of the unit vector $\bm e$ the exponent is
+\begin{equation}
+	\alpha=\bm\alpha\cdot\bm e \:, \label{19.4.6}
+\end{equation}
+and the tower with the largest value is the lightest. The Type II theories in nine dimensions show how this works. All of them are M-theory on a torus with the radii $R_9$ and $R_{10}$, the left part of Figure~\ref{fig:14.8}. The angle between the two circles is periodic and has no end of its own, so we take a rectangular torus and two fields. There are three kinds of particles with masses on the BPS bound, the momentum modes along either circle and the membranes wrapped on the torus. Their vectors are
+\begin{equation}
+	\bm\alpha_9=\Bigl(\frac3{\sqrt{14}},\frac1{\sqrt2}\Bigr) \:, \qquad \bm\alpha_{10}=\Bigl(\frac3{\sqrt{14}},-\frac1{\sqrt2}\Bigr) \:, \qquad \bm\alpha_{\rm M2}=\Bigl(-\Bigl(\frac87\Bigr)^{1/2},0\Bigr) \:. \label{19.4.7}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $u_i=\ln(R_i/\ell_{11})$ the kinetic term is quadratic and symmetric in $u_9$ and $u_{10}$. Two cases of \eqref{17.1.3} determine it, $k=1$ for constant $u_{10}$ and $k=2$ for $u_9=u_{10}$,
+		\begin{equation*}
+			-\frac1{2\kappa_9^2}\Bigl[(\partial u_9)^2+(\partial u_{10})^2+\frac17\,(\partial u_9+\partial u_{10})^2\Bigr] \:.
+		\end{equation*}
+		The fields with the usual kinetic terms are
+		\begin{equation*}
+			\kappa_9\varphi_1=\frac3{\sqrt{14}}\,(u_9+u_{10}) \:, \qquad \kappa_9\varphi_2=\frac{u_9-u_{10}}{\sqrt2} \:.
+		\end{equation*}
+		In the Einstein metric all masses contain $\me^{-(u_9+u_{10})/7}$. For the momentum along the first circle and for the wrapped membranes, up to constants,
+		\begin{align*}
+			\ln m_9&=-u_9-\frac{u_9+u_{10}}7=-\frac3{\sqrt{14}}\,\kappa_9\varphi_1-\frac1{\sqrt2}\,\kappa_9\varphi_2 \:,\\
+			\ln m_{\rm M2}&=(u_9+u_{10})-\frac{u_9+u_{10}}7=\Bigl(\frac87\Bigr)^{1/2}\kappa_9\varphi_1 \:.
+		\end{align*}
+		The exchange $u_9\leftrightarrow u_{10}$ changes the sign of $\varphi_2$ and gives $\bm\alpha_{10}$.
+	\end{proof}
+\end{tcolorbox}
+\noindent All three have the length $(8/7)^{1/2}$, the value of \eqref{19.4.4} for one circle in $d=9$. The wrapped membranes do not look like momentum modes, but in the Type IIB theory they are the momentum along its circle. A membrane wrapped on only one of the two circles is a string. Its oscillations have the vectors
+\begin{equation*}
+	\Bigl(-\frac1{\sqrt{56}},\pm\frac1{\sqrt8}\Bigr) \:, \qquad \lvert\bm\alpha\rvert=\frac1{\sqrt7} \:,
+\end{equation*}
+again as in \eqref{19.4.5}. Figure~\ref{fig:19.4b} shows the vectors together with the theories of Figure~\ref{fig:14.8}. Whichever direction we choose, one of the three towers becomes light. The exponent of the lightest tower is smallest, $\alpha=1/\sqrt7$, at the two points where the triangle touches the circle. These are the dashed lines of Figure~\ref{fig:14.8}, along which $g\to0$ while the radius stays at the string length. There momentum and winding states are as light as the oscillations of the string, and in every other direction one of these towers is lighter than the string.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.96\textwidth]{figure/fig_19_4_2.pdf}
+	\caption{Type II strings and M-theory in nine dimensions. (a) The plane of the fields $\varphi_1$, $\varphi_2$ with the theory that applies far out in each direction, and the vectors \eqref{19.4.7} (blue points). The red points belong to the oscillations of the strings, and the red circle has the radius $1/\sqrt7$. (b) The exponent of the lightest tower as a function of the angle $\vartheta$ between the direction and the $\varphi_1$ axis.}
+	\label{fig:19.4b}
+\end{figure}
+
+The four-dimensional examples of section~\hyperref[sec:17.4]{17.4} follow the same pattern. For the volume of a Calabi--Yau space, \eqref{17.4.18} is \eqref{17.1.3} with $k=6$, and \eqref{19.4.4} gives $\alpha=(2/3)^{1/2}$ for the momentum modes. The coupling and the shape of a torus both have a kinetic term of the form \eqref{17.4.19}. The distance to $\operatorname{Im}\tau=\infty$,
+\begin{equation*}
+	\kappa_4\varDelta=\int\frac{\dif\operatorname{Im}\tau}{\sqrt2\,\operatorname{Im}\tau}=\frac1{\sqrt2}\ln\operatorname{Im}\tau+\text{const} \:,
+\end{equation*}
+is infinite, whereas $\operatorname{Re}\tau$ is periodic and has no end of its own. For the shapes of a general Calabi--Yau space the kinetic term follows from the periods \eqref{17.3.13}. A large class of their ends has been studied, and the light towers found there are D3-branes on three-cycles.\footnote{T. W. Grimm, E. Palti and I. Valenzuela, JHEP 08 (2018) 143.}
+
+The conifold is different. Its singular point $\varepsilon=0$ lies at a finite distance, which we calculated in section~\hyperref[sec:17.3]{17.3}, and only one hypermultiplet becomes massless there. We can include it as a field and continue through the point. Here a single light particle goes with a finite distance, while at all the ends above a tower goes with an infinite one.
+
+\subsection*{The Distance Conjecture}
+
+In 2006 Ooguri and Vafa proposed that every theory with gravity has such towers.\footnote{H. Ooguri and C. Vafa, Nucl. Phys. B766 (2007) 21.} At a large distance $\varDelta$ from any chosen vacuum there are infinitely many states with masses that start at
+\begin{equation}
+	m\sim m_0\,\me^{-\alpha\kappa_d\varDelta} \:, \qquad \alpha>0 \:, \label{19.4.8}
+\end{equation}
+where $m_0$ belongs to the first vacuum and $\alpha$ is a number of order one that depends on the direction. This is the distance conjecture. The effective theory of one vacuum therefore cannot be continued to arbitrary values of its massless fields. At a finite distance a state that was left out as heavy has become light, and infinitely many others follow. Gravity is essential for this. Two parallel D-branes in flat noncompact space can be moved apart without limit, and the distance in the space of their scalar $X$ is infinite, but the strings stretched between them only become heavier. The conjecture does not apply, because the transverse space has an infinite volume and the gravitational coupling on the branes is zero.
+
+The examples suggest more than \eqref{19.4.8}. All the towers consist of momentum modes, possibly those of a dual theory, or of the oscillations of a string whose coupling goes to zero. According to the proposal mentioned at the end of section~\hyperref[sec:14.3]{14.3} there are no others. An end of field space is then either a theory in more dimensions or a weakly coupled string. For the first kind \eqref{19.4.4} applies when nothing else changes in the higher-dimensional theory. The exponent is largest for $k=1$, decreases with $k$ and approaches the value \eqref{19.4.5} of the string from above. This leads to the sharper conjecture that the lightest tower always has
+\begin{equation}
+	\alpha\geq\frac1{(d-2)^{1/2}} \:, \label{19.4.9}
+\end{equation}
+with the equal sign for a string.\footnote{M. Etheredge, B. Heidenreich, S. Kaya, Y. Qiu and T. Rudelius, JHEP 12 (2022) 114.}
+
+A bound of this kind should not be lost when $k$ of $D$ dimensions are compactified. For the string this can be checked. In $D$ dimensions its exponent is $1/(D-2)^{1/2}$. In the $d$-dimensional Einstein metric its mass depends also on the volume, so the exponent becomes a vector, and the length of this vector is $1/(d-2)^{1/2}$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		A mass that is constant in $D$ dimensions is proportional to $R^{-k/(d-2)}$ in the metric \eqref{17.1.2}. With the kinetic term \eqref{17.1.3} its component along the volume is
+		\begin{equation*}
+			\alpha_{\rm vol}=\frac k{d-2}\Bigl(\frac{d-2}{k\,(k+d-2)}\Bigr)^{1/2}=\Bigl(\frac k{(d-2)(k+d-2)}\Bigr)^{1/2} \:.
+		\end{equation*}
+		The $D$-dimensional dilaton keeps its kinetic term, and with $D=d+k$ the two components together give
+		\begin{equation*}
+			\lvert\bm\alpha\rvert^2=\frac1{d+k-2}+\frac k{(d-2)(k+d-2)}=\frac1{d-2} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The bound concerns the lightest tower only. A particle of constant mass in five dimensions has $\alpha=1/\sqrt6$ in four, below $1/\sqrt2$, but the momentum modes on the circle are lighter. The Type IIB string on $T^6$ is a more surprising case. When $\operatorname{Im}\tau\to\infty$ at a fixed radius in the ten-dimensional Einstein metric, the oscillations keep the ten-dimensional exponent $1/\sqrt8$. In units of the string length, however, the torus shrinks as $g^{1/4}$, and the wound strings have $\alpha=1/\sqrt2$. A D7-brane wrapped on the whole torus is a string in four dimensions, and its oscillations have $\alpha=1/\sqrt2$ too. T-duality on all six circles followed by S-duality turns it into the fundamental string, with the coupling $g^{1/2}$ and a torus of constant size. Seen in this way, the end is that of \eqref{19.4.5} for $d=4$, and the bound is satisfied with the equal sign.
+
+How well is this established? For the torus in nine dimensions we have derived \eqref{19.4.9}, with masses that supersymmetry keeps exact. In the literature the same has been done for 32 supercharges in every dimension from ten to four, and for 16 supercharges in ten dimensions. With less supersymmetry there are many examples, but often only the existence of a tower is known and not its exponent. The conjecture is not a theorem, and its converse does not hold. For M-theory on a Calabi--Yau space a surface $\mathds{CP}^2$ can shrink to a point, and infinitely many states of membranes wrapped on its cycles become massless although the distance is finite.\footnote{This example is given in the paper of Ooguri and Vafa.} Finally, \eqref{19.4.8} describes the behavior at large $\varDelta$ and does not say where it begins. That it always begins at $\kappa_d\varDelta$ of order one is a further conjecture.\footnote{D. Klaewer and E. Palti, JHEP 01 (2017) 088.}
+
+\subsection*{Gravity with Many Light Fields}
+
+Why should the number of light states matter for gravity? All forms of energy gravitate, so every light field takes part in the interaction of gravitons. A loop of one field changes the propagator of a graviton with momentum $p$ by a relative amount $\kappa_d^2\,p^{d-2}$, the only combination without dimension. With $N$ light fields the correction is $N$ times as large, and it reaches order one at the energy
+\begin{equation}
+	\Lambda_{\rm s}\sim\Bigl(\frac1{N\kappa_d^2}\Bigr)^{1/(d-2)} \:. \label{19.4.10}
+\end{equation}
+There Einstein's theory stops being a good approximation, and for large $N$ this happens below the Planck scale. The energy $\Lambda_{\rm s}$ is called the species scale.\footnote{G. Dvali, Fortsch. Phys. 58 (2010) 528. G. Dvali and M. Redi, Phys. Rev. D77 (2008) 045027.} In four dimensions $\Lambda_{\rm s}=1$\,TeV would require $N\approx6\times10^{30}$ species.
+
+An estimate from loops is least reliable at the energy where the loops become large. Black holes give the same energy without a loop calculation. A black hole emits every light field, so with many species it evaporates faster. Below a certain radius it would lose its mass in less time than light needs to cross it, and then it cannot be an almost static object with a horizon and a temperature. This smallest radius is $1/\Lambda_{\rm s}$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Without numerical factors a black hole of radius $r$ in $d$ dimensions has
+		\begin{equation*}
+			M\sim\frac{r^{d-3}}{\kappa_d^2} \:, \qquad T\sim\frac1r \:, \qquad \frac{\dif M}{\dif t}\sim-N\,r^{d-2}\,T^d\sim-\frac N{r^2} \:,
+		\end{equation*}
+		where the last expression is \eqref{bh.1.8} with $N$ fields. The lifetime is at least $r$ if
+		\begin{equation*}
+			t_{\rm evap}\sim\frac{r^{d-1}}{N\kappa_d^2}\gtrsim r \quad\Longrightarrow\quad \frac1r\lesssim\Bigl(\frac1{N\kappa_d^2}\Bigr)^{1/(d-2)}\sim\Lambda_{\rm s} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The same condition is $S\gtrsim N$ for the entropy $S\sim r^{d-2}/\kappa_d^2$. A black hole that can radiate $N$ kinds of particles needs at least about $N$ states of its own. Both arguments are estimates, but one uses loops of gravitons and the other a classical solution, and they agree.
+
+A tower supplies the species. If the momentum modes of $k$ dimensions are light, with the mass scale $m\sim1/R$, then $N$ counts those below $\Lambda_{\rm s}$ and has to be determined together with it. The result is the Planck scale of the theory in $D=d+k$ dimensions,
+\begin{equation}
+	N\sim\Bigl(\frac{\Lambda_{\rm s}}m\Bigr)^k \:, \qquad \Lambda_{\rm s}\sim\Bigl(\frac{m^k}{\kappa_d^2}\Bigr)^{1/(D-2)}\sim\Bigl(\frac1{\kappa_D^2}\Bigr)^{1/(D-2)} \:. \label{19.4.11}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The number of integer vectors $\bm n$ with $k$ components and $m\lvert\bm n\rvert<\Lambda_{\rm s}$ is of order $(\Lambda_{\rm s}/m)^k$. Inserted into \eqref{19.4.10}, this gives
+		\begin{equation*}
+			\Lambda_{\rm s}^{d-2}\sim\frac1{\kappa_d^2}\Bigl(\frac m{\Lambda_{\rm s}}\Bigr)^k \quad\Longrightarrow\quad \Lambda_{\rm s}^{d+k-2}\sim\frac{m^k}{\kappa_d^2} \:.
+		\end{equation*}
+		In the $D$-dimensional metric the volume is of order $R^k\sim m^{-k}$, and $1/\kappa_d^2\sim R^k/\kappa_D^2$ as in \eqref{17.1.3}, so that
+		\begin{equation*}
+			\Lambda_{\rm s}\sim\Bigl(\frac1{\kappa_D^2}\Bigr)^{1/(D-2)} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent Above the energy $1/R$ the theory has $D$ dimensions, and gravity in $D$ dimensions becomes strong at its own Planck scale. An observer who knows only the $d$-dimensional theory finds the same energy by counting particles.
+
+For a weakly coupled string the smallest black hole was found in section~\hyperref[sec:bh.1]{15.1}. By \eqref{bh.1.10} its radius is of order $\alpha'^{1/2}$ and its entropy of order $1/g^2$. So $N\sim1/g^2$, and $\Lambda_{\rm s}$ is the string scale. Gravity is still weak at this energy, but the string has replaced Einstein's theory. A direct count of the string states below $\Lambda_{\rm s}$ changes the result only by a logarithm of $g$. Along the direction of \eqref{19.4.4} and along that of \eqref{19.4.5} we therefore have $\Lambda_{\rm s}\propto\me^{-\alpha_{\rm s}\kappa_d\varDelta}$ with
+\begin{equation}
+	\alpha_{\rm s}=\Bigl(\frac k{(d-2)(k+d-2)}\Bigr)^{1/2} \quad\text{or}\quad \alpha_{\rm s}=\frac1{(d-2)^{1/2}} \:, \qquad \alpha\,\alpha_{\rm s}=\frac1{d-2} \:. \label{19.4.12}
+\end{equation}
+The first value is the $\alpha_{\rm vol}$ found above, since $\kappa_D$ is constant in $D$ dimensions. The last relation holds in both cases. The faster the masses of the tower fall, the more slowly $\Lambda_{\rm s}$ falls, because a tower with widely spaced levels contains fewer states.\footnote{A. Castellano, I. Ruiz and I. Valenzuela, Phys. Rev. Lett. 132 (2024) 181601, propose that the relation is general. With several fields it holds for the scalar product of the two vectors.}
+
+An effective theory with Einstein gravity is used up to some energy $\Lambda<\Lambda_{\rm s}$. If $\Lambda_{\rm s}$ is at most of order $1/\kappa$ where the field starts, then in four dimensions
+\begin{equation}
+	\kappa_4\varDelta\lesssim\frac1{\alpha_{\rm s}}\,\ln\frac1{\kappa_4\Lambda} \:, \qquad \frac1{\sqrt6}\leq\alpha_{\rm s}\leq\frac1{\sqrt2} \:. \label{19.4.13}
+\end{equation}
+A single effective theory thus covers only a finite part of an infinitely long direction in field space. This range is not a universal number of order one. It becomes longer, but only logarithmically, if we are content with lower energies.
+
+So far the towers and the distances have been two separate facts about the examples. The loops connect them. A particle whose mass depends on a scalar field changes the kinetic term of this scalar as well. If the kinetic term came from this effect alone, up to the energy $\Lambda_{\rm s}$, a tower with the masses $nm$ would give
+\begin{equation}
+	-\frac12\,(\partial\varDelta)^2\sim-\frac1{\kappa_d^2}\,(\partial\ln m)^2 \quad\Longrightarrow\quad m\sim m_0\,\me^{-\alpha\kappa_d\varDelta} \label{19.4.14}
+\end{equation}
+with $\alpha$ of order one, and this is \eqref{19.4.8}.\footnote{B. Heidenreich, M. Reece and T. Rudelius, Phys. Rev. Lett. 121 (2018) 051601, and the paper of Grimm, Palti and Valenzuela.}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		If the scalar changes the mass $m$ of the lowest state by $\delta m$, it couples to the $n$th state with the strength $n\,\delta m$. By dimensional analysis the loop of this state contributes $\Lambda_{\rm s}^{d-4}\,n^2(\partial m)^2$ to the kinetic term. All states with $n\leq N=\Lambda_{\rm s}/m$ together give
+		\begin{align*}
+			\Lambda_{\rm s}^{d-4}\sum_{n\leq N}n^2\,(\partial m)^2&\sim\Lambda_{\rm s}^{d-4}N^3(\partial m)^2=N\Lambda_{\rm s}^{d-2}\,\frac{(\partial m)^2}{m^2}\\
+			&\sim\frac1{\kappa_d^2}\,(\partial\ln m)^2 \:.
+		\end{align*}
+		The last step uses \eqref{19.4.10}. For $d=4$ a logarithm takes the place of $\Lambda_{\rm s}^{d-4}$. It is of order one for the states near $\Lambda_{\rm s}$, which dominate the sum.
+	\end{proof}
+\end{tcolorbox}
+\noindent A single light particle in four dimensions contributes only $\ln(\Lambda/m)\,(\partial m)^2$. The distance to $m=0$ is then finite, and this is the kinetic term of $\varepsilon$ at the conifold. In this estimate the number of light states decides whether a point is at a finite or at an infinite distance. That the kinetic term comes entirely from the loops is an assumption, and the argument does not explain why a tower must exist. It shows that the logarithms in $\varDelta\propto\ln R$ and $\varDelta\propto\ln\operatorname{Im}\tau$ are to be expected if gravity and the scalars become strongly coupled at the same energy.
+
+\subsection*{A Field That Moves Far}
+
+We come back to the gauge couplings of section~\hyperref[sec:19.3]{19.3}. If a coupling goes to zero at an end of field space, a tower becomes light there already by the distance conjecture. On the circle it is the tower of charged states. On a space with D7-branes it is the tower of momentum modes. By \eqref{17.4.16} and \eqref{17.4.18}
+\begin{equation*}
+	\frac1{g_{\rm YM}^2}\propto\operatorname{Im}\rho \quad\Longrightarrow\quad g_{\rm YM}\propto\me^{-\kappa_4\varDelta/\sqrt6} \:, \qquad m\propto\me^{-(2/3)^{1/2}\kappa_4\varDelta} \:.
+\end{equation*}
+The momentum modes with the mass $m$ do not need to carry the charge, and they become light faster than the energy $g/\kappa$ of \eqref{19.3.6} decreases. They end the four-dimensional theory before this energy is reached. The two conjectures lead to the same conclusion, that a very weak coupling lowers the energy up to which the effective theory can be used, but neither of them follows from the other.
+
+The energy at which a tower appears matters most when a field moves far. During inflation the scalar $\varphi$ changes slowly while the universe expands by the factor $\me^{\mathcal N}$, where $\mathcal N$ is called the number of e-folds. This change is connected with the gravitational waves that inflation produces. Their power relative to that of the density fluctuations is called the tensor-to-scalar ratio $r$, and\footnote{D. H. Lyth, Phys. Rev. Lett. 78 (1997) 1861.}
+\begin{equation}
+	\kappa\varDelta=\int\dif\mathcal N\,\Bigl(\frac r8\Bigr)^{1/2} \:, \qquad \kappa H=\pi\Bigl(\frac{A_{\rm s}\,r}2\Bigr)^{1/2} \:. \label{19.4.15}
+\end{equation}
+Here $H$ is the expansion rate, and $A_{\rm s}=2.1\times10^{-9}$ is the measured power of the density fluctuations.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The powers of the gravitational waves and of the density fluctuations for a slowly changing field are\footnotemark
+		\begin{equation*}
+			P_{\rm t}=\frac{2\kappa^2H^2}{\pi^2} \:, \qquad A_{\rm s}=\frac{\kappa^2H^2}{8\pi^2\epsilon} \:, \qquad \epsilon=\frac{\kappa^2}2\Bigl(\frac{\dif\varphi}{\dif\mathcal N}\Bigr)^2 \:.
+		\end{equation*}
+		Their ratio is
+		\begin{equation*}
+			r=\frac{P_{\rm t}}{A_{\rm s}}=16\,\epsilon=8\kappa^2\Bigl(\frac{\dif\varphi}{\dif\mathcal N}\Bigr)^2 \quad\Longrightarrow\quad \kappa\,\lvert\dif\varphi\rvert=\Bigl(\frac r8\Bigr)^{1/2}\dif\mathcal N \:.
+		\end{equation*}
+		With $P_{\rm t}=r\,A_{\rm s}$ the first of the three expressions gives
+		\begin{equation*}
+			\kappa H=\pi\Bigl(\frac{A_{\rm s}\,r}2\Bigr)^{1/2} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\footnotetext{Quoted from D. Baumann, arXiv:0907.5424.}
+\noindent The gravitational waves have not been seen, and $r<0.036$.\footnote{BICEP/Keck Collaboration, Phys. Rev. Lett. 127 (2021) 151301, at 95\% confidence. The value of $A_{\rm s}$ is that of the Planck Collaboration.} If $r$ had this value during 60 units of $\mathcal N$, the field would move by $\kappa\varDelta=4.0$ at $H=1.9\times10^{-5}/\kappa$, which is $5\times10^{13}$\,GeV.
+
+What would the conjecture say if this happened in a direction towards an end of field space? A tower that starts at the Planck scale is lowered by $\me^{-4/\sqrt2}=0.06$ for a string and by $\me^{-4(3/2)^{1/2}}=0.007$ for a circle. All its states remain heavier than $H$, so they are not produced, and the calculation with one field is consistent. The tower reaches $H$ at
+\begin{equation}
+	\kappa\varDelta=\frac1\alpha\,\ln\frac{m_0}H=\begin{cases}
+		15 & \quad(\alpha=1/\sqrt2)\:, \\
+		9 & \quad(\alpha=(3/2)^{1/2})
+	\end{cases} \label{19.4.16}
+\end{equation}
+for $m_0=1/\kappa$, and already at 9 and 5 for $m_0=10^{-2}/\kappa$. The largest signal that is still allowed is therefore not in conflict with the conjecture, but a field that moves by several tens of Planck masses in such a direction cannot be described by a theory of this field alone.\footnote{For the limit on $\varDelta$ as a function of $r$ see M. Scalisi and I. Valenzuela, JHEP 08 (2019) 160.}
+
+Three assumptions enter here. The conjecture has been tested for massless scalars, while the field during inflation has a potential. The masses have to decrease from the beginning, although this is certain only far out. And the direction must lead to an end. An axion moves around a circle and returns to the same vacuum, so no tower becomes light in this way, and its difficulty is the short period of \eqref{19.3.18}. If the energy of a flux or a brane depends on how often the axion has gone around, the potential does not return to its value after one period, and the field can move further.\footnote{E. Silverstein and A. Westphal, Phys. Rev. D78 (2008) 106003.} The energy stored in this way also acts on the radii and the dilaton, and through them on the towers. How far the axion can go in a controlled solution is an open question.
+
+The scalars of all these examples were massless, or we looked only at the kinetic term near an end. Each value of a field was then a different vacuum. We have not observed any massless scalar, so in our world a potential must select the values. The simplest vacua that it can produce have a negative energy. We know one family of them well, $\mathrm{AdS}_5\times S^5$ with $N$ units of flux, whose radius goes to infinity with $N$. A tower of light states appears there too, the harmonics on the sphere. What does the potential look like towards the ends of field space, and which vacua with negative energy exist?
+
+\section{Which AdS Spaces Occur} \label{sec:19.5}
+
+In every vacuum with negative energy that we have met with a complete solution in ten or eleven dimensions, the compact space is about as large as the AdS space. By \eqref{17.1.14} the ratio of the two radii is 1 for $\mathrm{AdS}_5\times S^5$ and $\frac12$ for $\mathrm{AdS}_4\times S^7$. The harmonics on the sphere then have masses of order $1/\ell$, where $\ell$ is the AdS radius, and in $d$-dimensional Planck units $1/\ell\propto\lvert V\rvert^{1/2}$. For $N\to\infty$ the vacuum energy goes to zero and the whole tower becomes massless. This looks like an end of field space as in section~\hyperref[sec:19.4]{19.4}, although no massless scalar connects the vacua with different $N$. L\"ust, Palti and Vafa proposed that it is a general property.\footnote{D. L\"ust, E. Palti and C. Vafa, Phys. Lett. B797 (2019) 134867.} In every family of AdS vacua whose energy goes to zero there should be a tower of states with
+\begin{equation}
+	m\sim\lvert V\rvert^a \:, \qquad a>0 \qquad (\kappa_d=1) \:, \label{19.5.1}
+\end{equation}
+and in the strong form of the conjecture $a=\frac12$ for all supersymmetric vacua. A world like ours could then hardly be reached from such a vacuum by a small change of the energy, because the additional dimensions would never be small compared with the curvature of spacetime. Is there a string vacuum in which the radius $R$ of the compact space is much smaller than $\ell$? Such a vacuum is said to have a separation of scales.
+
+\subsection*{Few Operators of Low Dimension}
+
+An AdS vacuum has a dual field theory, so we can ask what a separation of scales would mean there. A field of mass $m\gg1/\ell$ belongs to an operator of dimension $\Delta\simeq m\ell$. The lightest momentum modes on the compact space have $m\sim1/R$, and their operators have
+\begin{equation}
+	\Delta\sim\frac\ell R\gg1 \:. \label{19.5.2}
+\end{equation}
+Apart from a few operators, among them the energy-momentum tensor, all single traces must have a very large dimension. In the gauge theory on the D3-branes the strings are not the obstacle. By \eqref{15.2.22} their operators have $\Delta\propto\lambda^{1/4}$ and disappear from the low dimensions at strong coupling. What remains is the tower $\mathcal O_k$ of \eqref{15.2.12} with its partners. A field on the five-sphere has $(k+1)(k+2)^2(k+3)/12$ harmonics of degree $k$, and up to the degree $K$ their number grows as $K^5/60$. In the field theory this growth shows how many dimensions the compact space has. If the dual has only the large dimensions, the number of single traces must stay finite up to a dimension that goes to infinity with $N$. No field theory with this property is known whose dual is described by Einstein's theory in four or more dimensions.
+
+There is an argument why the known examples fail, and it uses the conjecture of section~\hyperref[sec:19.3]{19.3}. They are supersymmetric, and their superconformal algebra contains an R-symmetry. In AdS space this is a gauge field, whose coupling is not free. For a $\mathrm U(1)$ R-symmetry in four dimensions\footnote{This agrees with the supergravity action of D. Z. Freedman and A. Das, Nucl. Phys. B120 (1977) 221.}
+\begin{equation}
+	g=\frac\kappa{\sqrt2\,\ell} \:. \label{19.5.3}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We normalize the charge $J$ such that the operators protected by supersymmetry have $\Delta=J$. For large $J$ such an operator creates a heavy particle with
+		\begin{equation*}
+			m=\frac J\ell \:, \qquad q=Jg \:.
+		\end{equation*}
+		Since $m\gg1/\ell$, the particle does not notice the curvature of AdS space. It is a BPS state of a supersymmetric theory in flat space and has the smallest mass that is possible for its charge. For the gauge field in the multiplet of the graviton this is \eqref{19.3.2} with the equal sign, so that
+		\begin{equation*}
+			\kappa\,\frac J\ell=\sqrt2\,Jg \quad\Longrightarrow\quad g=\frac\kappa{\sqrt2\,\ell} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The supercharges themselves have $J=\pm1$, so the smallest charge in the theory is at most $g$. According to \eqref{19.3.6} the effective theory in four dimensions then ends at an energy
+\begin{equation*}
+	\Lambda\leq4\sqrt2\,\frac g\kappa=\frac4\ell \:,
+\end{equation*}
+and there is no range between $1/\ell$ and $\Lambda$ in which it could be used.\footnote{N. Cribiori and G. Dall'Agata, JHEP 06 (2022) 006, who show the relation between $g$ and $\ell$ for the vacua of $\mathcal N=2$ and $\mathcal N=8$ supergravity. See also M. Montero, M. Ro\v{c}ek and C. Vafa, JHEP 01 (2023) 094.} In the known examples the new states at this energy are the modes on the compact space. This is a conclusion from a conjecture, but it tells us where to look. In five large dimensions every superconformal algebra has a continuous R-symmetry, and in four dimensions only the one with the smallest supersymmetry, $\mathcal N=1$, has none. A separation of scales is thus to be expected in $\mathrm{AdS}_4$ with $\mathcal N=1$, or without supersymmetry.
+
+\subsection*{A Family with a Separation of Scales}
+
+The potential of section~\hyperref[sec:17.1]{\ref*{sec:17.1}} shows what else is needed. In \eqref{17.1.13} the negative energy is the curvature of the compact space, and $1/\ell^2$ is of the same order as this curvature. We therefore take a compact space with $\mathbf R_{mn}=0$. The negative term must then come from an orientifold plane, whose energy also contains the coupling $g$ and can be much smaller than $1/R^2$. In 2005 DeWolfe, Giryavets, Kachru and Taylor found such vacua in the Type IIA theory.\footnote{O. DeWolfe, A. Giryavets, S. Kachru and W. Taylor, JHEP 07 (2005) 066, called DGKT in the literature. A related family was given by P. G. C\'amara, A. Font and L. E. Ib\'a\~nez, JHEP 09 (2005) 013.} The compact space is $T^6/(\mathbb Z_3\times\mathbb Z_3)$, where $T^6$ is a product of three two-dimensional tori and the group acts on them by rotations and shifts. This leaves only the three radii as moduli of the metric.\footnote{The nine points of the space at which the first $\mathbb Z_3$ has a fixed point are singular. They can be made smooth, and further fluxes of $F_{\textit 4}$ fix the size of the surfaces that take their place.} O6-planes fill the four large dimensions and three of the compact ones. Their charge has to be canceled, and this is done by fluxes. With the field strength $F_{\textit 0}=M$ of the massive theory \eqref{12.1.24} and a flux of $H_{\textit 3}$ the Bianchi identity is
+\begin{equation}
+	\dif F_{\textit 2}=F_{\textit 0}H_{\textit 3}+(\text{O6-planes}) \:. \label{19.5.4}
+\end{equation}
+The integral over a closed three-dimensional surface is zero on the left, so the product of the two flux numbers is fixed, and both are small integers. The flux of $F_{\textit 4}$ is not restricted by a condition of this kind. Its number $N$ through each of the four-dimensional tori is free.
+
+We use units with $\alpha'=1$ and measure $V$ in the four-dimensional Einstein metric. If the three radii are equal, the potential is
+\begin{equation}
+	V=a_H\,\frac{g^2}{R^{12}}+a_0\,\frac{g^4}{R^6}+a_4N^2\,\frac{g^4}{R^{14}}-a_6\,\frac{g^3}{R^9} \:, \label{19.5.5}
+\end{equation}
+where the coefficients are positive and do not depend on $N$. At fixed $g$ the powers of $R$ are those of Table~\ref{tab:17.1}. There are minima for arbitrarily large $N$, with
+\begin{equation}
+	R\propto N^{1/4} \:, \qquad g\propto N^{-3/4} \:, \qquad V\propto-N^{-9/2} \:, \qquad \frac\ell R\propto N^{1/2} \:. \label{19.5.6}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In the string metric the energy density of the fluxes is $\frac12\me^{-2\Phi}\lvert H_{\textit 3}\rvert^2+\frac12\lvert F_{\textit q}\rvert^2$, and that of the planes is proportional to $-\me^{-\Phi}$. Integrated over the compact space the terms with $H_{\textit 3}$, $F_{\textit 0}$, $F_{\textit 4}$ and the planes are proportional to
+		\begin{equation*}
+			\frac1{g^2} \:, \qquad R^6 \:, \qquad \frac{N^2}{R^2} \:, \qquad -\frac{R^3}g \:.
+		\end{equation*}
+		The curvature $\mathbf R$ of the four large dimensions has the coefficient $R^6/g^2$, so the string metric is $g^2/R^6$ times the Einstein metric. The volume element supplies $(g^2/R^6)^2$, and this gives \eqref{19.5.5}. With
+		\begin{equation*}
+			R=N^{1/4}\hat R \:, \qquad g=N^{-3/4}\hat g
+		\end{equation*}
+		we have $V=N^{-9/2}\,\hat V(\hat R,\hat g)$ with a function $\hat V$ that does not contain $N$. A minimum of $\hat V$ therefore gives a vacuum for every $N$. In the Einstein metric $\ell\propto\lvert V\rvert^{-1/2}\propto N^{9/4}$, and in the string metric
+		\begin{equation*}
+			\ell\propto\frac g{R^3}\,N^{9/4}\propto N^{3/4} \quad\Longrightarrow\quad \frac\ell R\propto N^{1/2} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent More flux makes the compact space larger, the coupling weaker, and the AdS space larger still (Figure~\ref{fig:19.5a}). Both approximations on which the calculation rests, small curvature and small coupling, improve with $N$. In four-dimensional Planck units the compact radius is $R^4/g\propto N^{7/4}$, so the lightest momentum modes have
+\begin{equation}
+	m\propto N^{-7/4}\propto\lvert V\rvert^{7/18} \:. \label{19.5.7}
+\end{equation}
+A tower becomes light, in agreement with \eqref{19.5.1}, but $a=\frac7{18}$ is smaller than $\frac12$. If these vacua exist, the strong form of the conjecture is wrong.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.95\textwidth]{figure/fig_19_5_1.pdf}
+	\caption{Radii in the string metric in units of $\alpha'^{1/2}$ as functions of the flux number, without numerical factors. (a) $\mathrm{AdS}_5\times S^5$ at fixed $g$. (b) The vacua \eqref{19.5.6}. At lengths in the shaded region the world has four dimensions and the curvature of spacetime is not noticed.}
+	\label{fig:19.5a}
+\end{figure}
+
+It remains to show that $\hat V$ has a minimum. This depends on the coefficients, and they are related. The O6-planes have equal tension and charge, and by \eqref{19.5.4} the charge is $F_{\textit 0}H_{\textit 3}$. If it is averaged over the torus,
+\begin{equation}
+	a_6^2=16\,a_0\,a_H \:. \label{19.5.8}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Let the Lagrangian density in ten dimensions be $-\frac12F_{\textit 0}^2-\frac12\me^{-2\Phi}\lvert H_{\textit 3}\rvert^2+\me^{-\Phi}\rho$, where $\rho$ is the tension of the planes per volume of the compact space. At $R=1$
+		\begin{equation*}
+			a_6=\rho \:, \qquad a_0=\frac12F_{\textit 0}^2 \:, \qquad a_H=\frac12\,\lvert H_{\textit 3}\rvert^2 \:.
+		\end{equation*}
+		In the complex coordinates $z_1,z_2,z_3$ of the three tori one plane lies at $\operatorname{Re}z_i=0$. The group turns it into nine planes, in which the $z_i$ are rotated by third roots of unity with the product 1. The charge density of a plane is a three-form along the directions normal to it, and the mean over the nine planes is
+		\begin{equation*}
+			F_{\textit 0}H_{\textit 3}=\frac\rho9\sum_{\text{planes}}\operatorname{Re}\dif z_1\wedge\operatorname{Re}\dif z_2\wedge\operatorname{Re}\dif z_3=\frac\rho4\operatorname{Re}\bigl(\dif z_1\wedge\dif z_2\wedge\dif z_3\bigr) \:,
+		\end{equation*}
+		up to the sign. The last form has four components $\pm1$, so
+		\begin{equation*}
+			F_{\textit 0}^2\,\lvert H_{\textit 3}\rvert^2=4\,\frac{\rho^2}{16} \quad\Longrightarrow\quad a_6^2=\rho^2=16\,a_0\,a_H \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent With this relation the potential has one extremum. Let $V_6$ be the magnitude of the O6 term there. The energy and the masses $m$ of the two fields $R$ and $g$ are, for all values of the fluxes,
+\begin{equation}
+	V=-\frac3{20}\,V_6 \:, \qquad m^2\ell^2=18,\ 70 \quad\Longrightarrow\quad \Delta=6,\ 10 \:. \label{19.5.9}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Let $V_H$, $V_0$, $V_4$ and $V_6$ be the magnitudes of the four terms at the extremum. The derivatives with respect to $\ln R$ and $\ln g$ vanish, and \eqref{19.5.8} relates three of the terms:
+		\begin{align*}
+			12V_H+6V_0+14V_4&=9V_6 \:,\\
+			2V_H+4V_0+4V_4&=3V_6 \:, \qquad V_6^2=16\,V_0V_H \:.
+		\end{align*}
+		The only positive solution is
+		\begin{equation*}
+			(V_H,V_0,V_4)=\Bigl(\frac15,\frac5{16},\frac{27}{80}\Bigr)V_6 \quad\Longrightarrow\quad V=V_H+V_0+V_4-V_6=-\frac3{20}\,V_6 \:.
+		\end{equation*}
+		With $V=-3/\kappa_4^2\ell^2$ we have $\kappa_4^2V_6=20/\ell^2$. For the fluctuations $u=\delta\ln R$ and $w=\delta\ln g$ the kinetic terms of $\Phi_4=\Phi-3\ln R$ and of the six radii, as in the proof of \eqref{19.3.10}, and the second derivatives of $V$ give
+		\begin{equation*}
+			-\frac1{\kappa_4^2}\Bigl[\bigl(\partial(w-3u)\bigr)^2+3\,(\partial u)^2+\frac{10}{\ell^2}\Bigl(\frac{126}5\,u^2-\frac{42}5\,uw+\frac{11}5\,w^2\Bigr)\Bigr] \:.
+		\end{equation*}
+		The field equations have the solutions $w=-3u$ with $m^2\ell^2=18$ and $w=\frac72u$ with $m^2\ell^2=70$. Both values are positive, so the extremum is a minimum. With $\Delta(\Delta-3)=m^2\ell^2$ we obtain $\Delta=6$ and $\Delta=10$.
+	\end{proof}
+\end{tcolorbox}
+\noindent If the three tori have different radii, two more fields with $\Delta=6$ appear. The axions that supersymmetry pairs with these fields have $\Delta=5$ and 11.\footnote{J. P. Conlon, S. Ning and F. Revello, JHEP 04 (2022) 117. F. Apers, M. Montero, T. Van Riet and T. Wrase, JHEP 05 (2022) 167.} The dual theory would thus have a finite number of operators with integer dimensions, and for all others $\Delta$ would grow as $N^{1/2}$. This is the spectrum we asked for. The number of its degrees of freedom, measured by $\ell^2/\kappa_4^2$, would grow as $N^{9/2}$.\footnote{O. Aharony, Y. E. Antebi and M. Berkooz, JHEP 02 (2008) 093.}
+
+Twenty years later it is still disputed whether these vacua are solutions of string theory. The first objection concerns the planes. In \eqref{19.5.5} the energy of the O6-planes is averaged over the compact space, although the planes are at fixed positions. For large $N$ the error is small at most points. The corrections have been calculated to first order. The metric, the dilaton and $F_{\textit 4}$ change by a fraction of order $1/N$, and the planes produce an $F_{\textit 2}$ whose contribution to the energy is also smaller by $1/N$.\footnote{D. Junghans, Fortsch. Phys. 68 (2020) 2000040. F. Marchesano, E. Palti, J. Quirant and A. Tomasiello, JHEP 08 (2020) 087.} Close to a plane, however, the expansion fails, and no complete solution is known there.
+
+The second objection comes from the walls between vacua with different $N$. A D4-brane that is wrapped on one of the two-dimensional tori is a membrane in four dimensions, and it changes a flux of $F_{\textit 4}$ by one unit. To leading order in $1/N$ its tension is the largest value in \eqref{18.6.12},
+\begin{equation}
+	T=\frac2{\kappa_4^2}\,\Bigl\lvert\Delta\frac1\ell\Bigr\rvert \:, \label{19.5.10}
+\end{equation}
+as it must be for a BPS wall. With $\mathcal N=1$ supersymmetry quantum corrections to this relation are possible. Montero and Valenzuela calculated them and found that they raise the tension.\footnote{M. Montero and I. Valenzuela, JHEP 07 (2025) 057.} The BPS bound allows this, but then no known membrane satisfies the weak gravity conjecture for this flux. If none has been overlooked, either the vacua or the conjecture for membranes has to be given up. For membranes in four dimensions the conjecture has less support than for particles, since there are no extremal black branes from which it could be derived.
+
+Third, the dual field theory is not known. It has been argued that it cannot exist, because the D4-branes would not separate from the space around them at low energies.\footnote{A. Bedroya and P. J. Steinhardt, arXiv:2509.25313.} Calculations with an explicit brane solution find the opposite.\footnote{F. Apers, JHEP 09 (2026) 157. F. Apers and N. S\'anchez Gonz\'alez, arXiv:2609.17342.} The integer dimensions led to another test. For three fields with $\Delta_3=\Delta_1+\Delta_2$, such as $10=5+5$, a cubic coupling seemed to contradict the $1/N$ expansion, and in the simplest of the vacua these couplings are indeed absent. By the end of 2026 it had been found that such a coupling only mixes a single trace with a double trace, so that without a further assumption nothing follows from it.\footnote{N. Bobev, H. Paul and F. Revello, Phys. Rev. Lett. 136 (2026) 181601. R. Mouland, arXiv:2612.24438. F. Revello, arXiv:2612.29173.}
+
+What is agreed on is the potential \eqref{19.5.5} with its minima, the powers \eqref{19.5.6}, and the first corrections in ten dimensions. The solution near the planes and the dual theory are missing, and no contradiction has been proved. Without supersymmetry the difficulty with the planes can be avoided. M-theory on a flat space $T^7/\mathbb Z_2^3$ has a family of vacua with a separation of scales and no orientifold planes, in which the negative energy is the Casimir energy of the fields in eleven dimensions, and no scalar has $m^2<0$.\footnote{M. Aparici, I. Basile, B. Valeixo Bento and M. Montero, arXiv:2610.27058.} But these vacua decay by emitting membranes. Is this instability a coincidence?
+
+\subsection*{The Brane That Reaches the Boundary}
+
+A flux can decrease if a brane that carries one unit of it appears inside the AdS space and grows. In section~\hyperref[sec:18.6]{\ref*{sec:18.6}} we compared the energy of the volume with the tension of the wall. For a large flux the change of this energy is the work that the field strength does on the charge of the brane, and it is enough to consider a probe. In $\mathrm{AdS}_5$ the brane is a D3-brane, and by \eqref{13.8.2} a flat one at rest feels no force. The complete AdS space is
+\begin{equation}
+	\dif s^2=L^2\bigl(-\cosh^2\!\rho\,\dif t^2+\dif\rho^2+\sinh^2\!\rho\,\dif\Omega_3^2\bigr) \:, \label{19.5.11}
+\end{equation}
+and a brane that appears in it has the form of a three-sphere. Let $q$ be the ratio of its charge to its tension, in units in which $q=1$ for the brane without force. A spherical brane at rest has the energy
+\begin{equation}
+	E(\rho)=N\bigl(\sinh^3\!\rho\,\cosh\rho-q\sinh^4\!\rho\bigr) \label{19.5.12}
+\end{equation}
+conjugate to the time $t$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The brane with the tension $\tau$ covers a sphere with the volume $2\pi^2L^3\sinh^3\!\rho$, and its proper time is $L\cosh\rho\,\dif t$. A field strength of constant magnitude does work in proportion to the volume that the brane has swept over,
+		\begin{align*}
+			E&=2\pi^2\tau L^4\Bigl(\sinh^3\!\rho\,\cosh\rho-4q\int_0^\rho\dif\rho'\,\cosh\rho'\sinh^3\!\rho'\Bigr)\\
+			&=2\pi^2\tau L^4\bigl(\sinh^3\!\rho\,\cosh\rho-q\sinh^4\!\rho\bigr) \:.
+		\end{align*}
+		The coefficient 4 follows from the comparison with the flat brane. For large $\rho$ a small piece of the sphere is flat, and
+		\begin{equation*}
+			E\simeq2\pi^2\tau L^4\,(1-q)\,\frac{\me^{4\rho}}{16}
+		\end{equation*}
+		has to vanish for $q=1$. With $\tau=1/(2\pi)^3g\alpha'^2$ and $L^4=4\pi gN\alpha'^2$ we have $2\pi^2\tau L^4=N$.
+	\end{proof}
+\end{tcolorbox}
+\noindent Figure~\ref{fig:19.5b}(a) shows the three cases. For $q<1$ the tension wins at every radius and the brane contracts. For $q=1$ the leading terms cancel, but $E\simeq\frac18N\me^{2\rho}$ still grows. This remainder is known in the gauge theory. The position of the brane is an eigenvalue $\varphi$ of the scalar fields, with $\varphi^2=\tau r^2$ and $r=L\sinh\rho$. In a conformal theory on a sphere of radius $L$ a scalar couples to the curvature and has the energy density $\varphi^2/2L^2$, which gives the same result. For $q>1$ the energy is unbounded below. The brane can appear with $E=0$ at the radius $\rho_0$ and is then driven outwards,
+\begin{equation}
+	\tanh\rho_0=\frac1q \:, \qquad \cosh\rho=\frac{\cosh\rho_0}{\cos t} \:. \label{19.5.13}
+\end{equation}
+It reaches the boundary, at infinite distance, at the finite time $t=\pi/2$ (Figure~\ref{fig:19.5b}(b)). Behind it the flux is $N-1$. In the field theory on flat space the eigenvalue has the potential
+\begin{equation}
+	V(\varphi)=\frac{2\pi^2}N\,(1-q)\,\varphi^4 \:, \label{19.5.14}
+\end{equation}
+and for $q>1$ it runs to infinity in a finite time.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.97\textwidth]{figure/fig_19_5_2.pdf}
+	\caption{(a) The energy \eqref{19.5.12} of a spherical D3-brane in $\mathrm{AdS}_5$. (b) The brane \eqref{19.5.13} for $q=1.2$. The horizontal coordinate $\theta$ with $\cos\theta=1/\cosh\rho$ is chosen such that light rays (dashed) have an angle of $45^\circ$. The shaded region has one unit of flux less.}
+	\label{fig:19.5b}
+\end{figure}
+
+The brane has to cross the barrier in Figure~\ref{fig:19.5b}(a) by tunneling. As in \eqref{18.6.5} the exponent is the action of a sphere in the Euclidean space,
+\begin{equation}
+	B=2N\Bigl[\frac{3q^2-2}{3\,(q^2-1)}-\frac q2\ln\frac{q+1}{q-1}\Bigr]\simeq\begin{cases}
+		\dfrac N{3\,(q-1)} & \quad(q\to1)\:, \\[2ex]
+		\dfrac{4N}{15\,q^4} & \quad(q\to\infty)\:.
+	\end{cases} \label{19.5.15}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Euclidean $\mathrm{AdS}_5$ has the metric $L^2(\dif\chi^2+\sinh^2\!\chi\,\dif\Omega_4^2)$, and the unit four-sphere has the volume $8\pi^2/3$. With $\tau L^4=N/2\pi^2$ the action of a brane at $\chi$ is
+		\begin{align*}
+			B(\chi)&=\frac{4N}3\Bigl(\sinh^4\!\chi-4q\int_0^\chi\dif\chi'\sinh^4\!\chi'\Bigr)\\
+			&=\frac{4N}3\Bigl[\sinh^4\!\chi-q\Bigl(\frac32\,\chi-\sinh2\chi+\frac18\sinh4\chi\Bigr)\Bigr] \:.
+		\end{align*}
+		The derivative vanishes for $\tanh\chi=1/q$, the radius $\rho_0$ of \eqref{19.5.13}. There
+		\begin{equation*}
+			\sinh^2\!\chi=\frac1{q^2-1} \:, \qquad \sinh2\chi=\frac{2q}{q^2-1} \:, \qquad \cosh2\chi=\frac{q^2+1}{q^2-1} \:, \qquad \chi=\frac12\ln\frac{q+1}{q-1} \:,
+		\end{equation*}
+		and with $\sinh4\chi=2\sinh2\chi\cosh2\chi$
+		\begin{equation*}
+			B=\frac{4N}3\Bigl[\frac{3q^2-2}{2\,(q^2-1)}-\frac{3q}4\ln\frac{q+1}{q-1}\Bigr]=2N\Bigl[\frac{3q^2-2}{3\,(q^2-1)}-\frac q2\ln\frac{q+1}{q-1}\Bigr] \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The exponent is finite for every $q>1$. For large $N$ it is large, and in flat space or in de Sitter space such a vacuum would live long. In AdS space this does not help. The brane can appear at every point with the same probability per volume, and the total rate is
+\begin{equation}
+	\Gamma\propto\me^{-B}\int_0^\infty\dif\rho\,\cosh\rho\,\sinh^3\!\rho=\infty \:. \label{19.5.16}
+\end{equation}
+Branes that appear near the boundary reach it at once. In every time interval, no matter how short, some of them arrive. The field theory allows no other result. A conformal theory has no scale, so the rate of a decay can only be zero or infinite. If the vacuum is not stable, there is no field theory at all, not even one that lives for a long time.\footnote{G. T. Horowitz, J. Orgera and J. Polchinski, Phys. Rev. D77 (2008) 024004. A theory with a cutoff can live long. The calculation with branes is from J. Maldacena, J. Michelson and A. Strominger, JHEP 02 (1999) 011, and N. Seiberg and E. Witten, JHEP 04 (1999) 017.}
+
+Everything thus depends on whether $q$ is larger than one. The condition \eqref{18.6.12} for the loss of one unit of flux becomes, in five dimensions and for large $N$,
+\begin{equation}
+	T<\frac3{\kappa_5^2}\,\Bigl\lvert\Delta\frac1\ell\Bigr\rvert=\frac1{(2\pi)^3g\alpha'^2} \:. \label{19.5.17}
+\end{equation}
+The right-hand side is the tension of the D3-brane.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For a flat wall Einstein's equations in $d$ dimensions give the jump $(d-2)\,\lvert\Delta(1/\ell)\rvert=\kappa_d^2T$. This is \eqref{18.6.12} for $d=4$, and the coefficient is 3 for $d=5$. Let the compact space have the volume $\hat{\mathcal V}$ for unit radius. At fixed $\kappa_5$ the AdS radius in the Einstein metric of \eqref{17.1.2} is
+		\begin{equation*}
+			\ell=L\Bigl(\frac L{R_0}\Bigr)^{5/3}\propto L^{8/3}\propto N^{2/3} \quad\Longrightarrow\quad \Bigl\lvert\Delta\frac1\ell\Bigr\rvert=\frac2{3N\ell} \:.
+		\end{equation*}
+		For $R_0=L$ we have $\ell=L$ and $1/\kappa_5^2=\hat{\mathcal V}L^5/\kappa^2$. With $\hat{\mathcal V}L^4=4\pi^4gN\alpha'^2$ from \eqref{17.1.16} and $\kappa^2=\frac12(2\pi)^7g^2\alpha'^4$ it follows that
+		\begin{equation*}
+			\frac3{\kappa_5^2}\,\Bigl\lvert\Delta\frac1\ell\Bigr\rvert=\frac{2\hat{\mathcal V}L^4}{N\kappa^2}=\frac{16\pi^4}{(2\pi)^7g\alpha'^2}=\frac1{(2\pi)^3g\alpha'^2} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The volume of the compact space has dropped out. For every Einstein space in place of $S^5$ the D3-brane has $q=1$ to leading order in $1/N$, whether or not supersymmetry is broken. The same is true of the D4-branes in \eqref{19.5.10}, because the potential \eqref{19.5.5} contains only $N^2$. With the opposite sign of the $F_{\textit 4}$ flux there is a vacuum of the same energy without supersymmetry, and the calculation of the tension does not change.
+
+The corrections in $\alpha'$ and $g$ can make $q$ larger or smaller than one. In a supersymmetric vacuum the BPS bound \eqref{18.6.13} excludes $q>1$. Without supersymmetry nothing does. Ooguri and Vafa proposed in 2016 that there is always a brane for which they give $q>1$.\footnote{H. Ooguri and C. Vafa, Adv. Theor. Math. Phys. 21 (2017) 1787. A similar conjecture was made by B. Freivogel and M. Kleban, arXiv:1610.04564.} They sharpen the weak gravity conjecture by the statement that the equal sign in \eqref{19.3.2} occurs only for BPS states in a supersymmetric theory. The spectrum \eqref{19.3.13} of the heterotic string is an example, since the states with $l\circ l>2$ are not BPS states and are lighter than the extremal mass. Applied to the branes, the statement means
+\begin{equation}
+	\text{AdS vacuum with flux, supersymmetry broken}\quad\Longrightarrow\quad q>1\quad\Longrightarrow\quad\text{unstable} \:. \label{19.5.18}
+\end{equation}
+The second step is the calculation above. The first step is the conjecture.
+
+\subsection*{A Bubble of Nothing}
+
+A vacuum without supersymmetry can also decay in another way, in which no brane needs $q>1$. Witten found in 1982 that even flat spacetime with a circle is unstable.\footnote{E. Witten, Nucl. Phys. B195 (1982) 481.} The metric
+\begin{equation}
+	\dif s^2=\frac{\dif r^2}{1-R^2/r^2}+\Bigl(1-\frac{R^2}{r^2}\Bigr)\dif y^2+r^2\bigl(-\dif t^2+\cosh^2\!t\,\dif\Omega_2^2\bigr) \:, \qquad y\cong y+2\pi R \:, \label{19.5.19}
+\end{equation}
+has $\mathbf R_{MN}=0$ in five dimensions, and for $r\to\infty$ it approaches four-dimensional flat spacetime times a circle of radius $R$. At $r=R$ the circle shrinks to a point. With $r=R+x^2/2R$ the first two terms become $\dif x^2+x^2\,\dif y^2/R^2$ for small $x$, the flat plane in polar coordinates, since $y/R$ has the period $2\pi$. The space ends there smoothly, and $r<R$ does not exist (Figure~\ref{fig:19.5c}(a)). For an observer in four dimensions with $X=r\cosh t$ and $T=r\sinh t$ the end is the surface
+\begin{equation*}
+	X^2-T^2=R^2 \:,
+\end{equation*}
+which is \eqref{18.6.4}, a bubble whose wall is accelerated to the velocity of light. Its interior, however, contains no other vacuum and not even space.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.96\textwidth]{figure/fig_19_5_3.pdf}
+	\caption{The bubble of nothing \eqref{19.5.19}. (a) The circle $y$ at each $r$ for fixed $t$ and fixed angles. (b) The edge of space (red) as seen in the four large dimensions.}
+	\label{fig:19.5c}
+\end{figure}
+
+The probability of the decay contains $\me^{-B}$ with
+\begin{equation}
+	B=\frac{\pi^2R^2}{\kappa_4^2} \:. \label{19.5.20}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For $t=\mi(\vartheta-\frac\pi2)$ the last bracket in \eqref{19.5.19} is the metric of the unit three-sphere, and \eqref{19.5.19} is the metric of a black hole in five dimensions in which $y$ is the Euclidean time. The horizon has the radius $R$, and the period of $y$ is the inverse temperature $\beta=2\pi R$. The Euclidean action of a black hole is $\beta M-S$. With the entropy $S$ and the first law $\dif M=\dif S/\beta$
+		\begin{equation*}
+			S=\frac{2\pi^2R^3}{4G_5} \:, \qquad M=\int\frac{\dif S}{2\pi R}=\frac{3\pi R^2}{8G_5} \quad\Longrightarrow\quad B=\beta M-S=\frac{\pi^2R^3}{4G_5} \:.
+		\end{equation*}
+		With $G_5=2\pi R\,G_{\rm N}$ and $\kappa_4^2=8\pi G_{\rm N}$
+		\begin{equation*}
+			B=\frac{\pi R^2}{8G_{\rm N}}=\frac{\pi^2R^2}{\kappa_4^2} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent For $R=10\,\kappa_4$ we have $B\approx1000$. Supersymmetry forbids this decay in a simple way. At $r=R$ a path around the circle becomes a rotation by $2\pi$ about a point, which changes the sign of a fermion. The bubble therefore exists only if the fermions are antiperiodic in $y$, and then there is no constant spinor on the circle.
+
+The same process occurs in a vacuum of the type we are discussing. We rotate the five-sphere by the angle $2\pi/k$ in each of the three planes of $\mathbb R^6$ and identify the points that are related in this way. For odd $k>3$ all supersymmetry is broken. The rotation has no fixed points on the sphere, and for $\lambda\gg k^4$ the strings between identified points are long, so that there is no tachyon. By \eqref{19.5.17} the D3-brane has $q=1$. The dual is a gauge theory without supersymmetry, and to leading order in $1/N$ it has the same correlation functions as the $\mathcal N=4$ theory for all operators that are invariant under the rotation.\footnote{S. Kachru and E. Silverstein, Phys. Rev. Lett. 80 (1998) 4855. A. E. Lawrence, N. Nekrasov and C. Vafa, Nucl. Phys. B533 (1998) 199.} It seemed to be an example of a conformal theory of the kind we are looking for. But $S^5/\mathbb Z_k$ contains circles of radius $L/k$, and Horowitz, Orgera and Polchinski showed that such a circle can shrink to a point. The bubble that dominates is small compared with $L$, a black hole in ten dimensions with one direction as the Euclidean time. As in \eqref{19.5.20} its action is of the order of the horizon area in Planck units,
+\begin{equation}
+	B\sim\frac{(L/k)^8}{\kappa^2}\sim\frac{N^2}{k^8} \:, \label{19.5.21}
+\end{equation}
+where $N$ is the flux through the sphere before the identification. The bubble grows to the boundary in a time of order $L$. If the circle has shrunk everywhere on the compact space, no closed surface is left through which the flux could pass, and D3-branes must appear at the edge to carry it. By the argument of \eqref{19.5.16} the rate is infinite, although $B$ is large. At weak coupling the gauge theory is not conformal either, since the couplings of its double traces have no fixed point.\footnote{A. Dymarsky, I. R. Klebanov and R. Roiban, JHEP 08 (2005) 011 and JHEP 11 (2005) 038.}
+
+How far has the conjecture \eqref{19.5.18} been tested? It has not been proved, and the evidence consists of examples. In some of them no field has a forbidden negative $m^2$, and the bubble was found only by a later search, as for a vacuum $\mathrm{AdS}_4\times S^6$ of the massive Type IIA theory.\footnote{A. Guarino, E. Malek and H. Samtleben, Phys. Rev. Lett. 126 (2021) 061601. P. Bomans, D. Cassani, G. Dibitetto and N. Petri, SciPost Phys. 12 (2022) 099.} In other vacua no single D-brane and no bound state of D-branes with $q>1$ was found, among them families of $\mathrm{AdS}_4$ and one of $\mathrm{AdS}_5$. Some of the $\mathrm{AdS}_4$ vacua decay nevertheless, through a stack of D2-branes whose positions do not commute.\footnote{V. Menet and A. Tomasiello, JHEP 11 (2025) 070 and arXiv:2512.09884.} For the vacua \eqref{19.5.6} without supersymmetry, wrapped branes with $q>1$ are found in most cases but not in all.\footnote{F. Marchesano, J. Quirant and M. Zatti, JHEP 10 (2022) 026. N. Engelhardt and R. Nally, arXiv:2611.21722, exclude the decay by bubbles within the four-dimensional theory for one of the remaining cases.} A list of decays that do not occur is no proof of stability, because a single one that was overlooked is sufficient. Supersymmetry excludes all of them at once, and in string theory nothing is known that would do the same without it.
+
+If the conjecture is right, it is a statement about quantum field theories without gravity. A second conjecture of Ooguri and Vafa, which does not follow from the first, drops the condition that there is a flux. Then no conformal theory without supersymmetry has a dual with Einstein's gravity and a finite number of light fields. Conformal theories without supersymmetry exist in large numbers, from the Ising model to the $\mathrm O(N)$ model at large $N$. The dual of the latter contains light fields of arbitrarily high spin, and Einstein's theory is not an approximation to it.\footnote{I. R. Klebanov and A. M. Polyakov, Phys. Lett. B550 (2002) 213.} Nor does the conjecture say anything about states that break supersymmetry in a supersymmetric theory, such as the plasma of section~\hyperref[sec:15.4]{\ref*{sec:15.4}}. But a model for a metal or for the quarks that starts from an AdS space without supersymmetry could be correct only as an approximation at intermediate energies.
+
+Our own vacuum has no supersymmetry either, but its energy has the other sign. In AdS space a slow decay is as fatal as a fast one, whereas a vacuum with $\Lambda_4>0$ only has to live longer than the age of the universe, as in \eqref{18.6.18}. Whether string theory has a vacuum with $\Lambda_4>0$ at all is the subject of section~\hyperref[sec:19.6]{19.6}.
+
+\section{De Sitter Space} \label{sec:19.6}
+
+The expansion of the universe accelerates, and a positive vacuum energy of the order of $10^{-120}\,\kappa_4^{-4}$ explains all observations at least approximately. String theory does not give this sign easily. The field equations of ten-dimensional supergravity have no solution with a compact space and a positive cosmological constant unless there are O-planes (section~\hyperref[sec:18.3]{18.3}). Quantum corrections generate a potential that goes to zero for weak coupling and large volume, so there the fields run away (section~\hyperref[sec:17.4]{17.4}). The constructions with an anti-D3-brane combine several small effects into a minimum with $V>0$, but it has not been shown that all corrections remain small in it (section~\hyperref[sec:18.4]{18.4}). After twenty years there are many candidates and no example that everybody accepts.
+
+Is this only a difficulty of the calculation, or does quantum gravity forbid such vacua? In 2018 Obied, Ooguri, Spodyneiko and Vafa conjectured the second.\footnote{G. Obied, H. Ooguri, L. Spodyneiko and C. Vafa, arXiv:1806.08362.} In every effective theory that comes from quantum gravity the potential should satisfy
+\begin{equation}
+	\lvert\nabla V\rvert\ge c\,\kappa_d\,V \:, \qquad \lvert\nabla V\rvert^2=G^{ij}\,\partial_iV\,\partial_jV \:, \label{19.6.1}
+\end{equation}
+where $G_{ij}$ is the metric in the kinetic term $-\frac12G_{ij}\,\partial_\mu\phi^i\partial^\mu\phi^j$ and $c$ is a positive number of order one. For $V\le0$ the condition is empty, and without gravity, for $\kappa_d\to0$, it is empty as well. For $V>0$ it excludes every point where the gradient vanishes, and with it every de Sitter vacuum, even one that decays. The standard cosmological model with a constant $\Lambda_4>0$ has $\nabla V=0$, so it contradicts \eqref{19.6.1} directly. Dark energy would have to be a field that rolls down a potential. The support for the conjecture came from classical compactifications in which the slope could be calculated.
+
+A minimum is not the only point with $\nabla V=0$. The potential of the Higgs field has a maximum at $h=0$, where the electroweak symmetry is unbroken, and the axion potential \eqref{19.3.19} has one at $\varphi=\pi f$. There
+\begin{equation}
+	\frac{V''}{\kappa_4^2V}\biggr|_{h=0}=-\frac4{\kappa_4^2v^2}=-3.9\times10^{32} \:, \qquad \frac{V''}{\kappa_4^2V}\biggr|_{\varphi=\pi f}=-\frac1{2\kappa_4^2f^2} \:. \label{19.6.2}
+\end{equation}
+The first value follows from $V=\frac{m_h^2}{8v^2}(h^2-v^2)^2$ with $v=246$\,GeV. The energy at the maximum is $V(0)=\frac18m_h^2v^2=(104\,\mathrm{GeV})^4$ for $m_h=125$\,GeV. If dark energy is a separate field with $\lvert V'\rvert\sim\kappa_4V$, its slope is all that remains at $h=0$, and
+\begin{equation*}
+	\frac{\lvert\nabla V\rvert}{\kappa_4V}\sim\frac{(2.3\times10^{-3}\,\mathrm{eV})^4}{(104\,\mathrm{GeV})^4}\approx2\times10^{-55} \:.
+\end{equation*}
+A coupling of the two fields could restore the gradient, but it has to be chosen very specially to be compatible with the tests of the equivalence principle.\footnote{F. Denef, A. Hebecker and T. Wrase, Phys. Rev. D98 (2018) 086004.} In the form \eqref{19.6.1} the conjecture is therefore given up in the interior of field space.
+
+These maxima are unstable, and the instability is strong when the field has a range below the Planck mass. The version that is defended today allows this case. At each point with $V>0$ one of the two conditions
+\begin{equation}
+	\lvert\nabla V\rvert\ge c\,\kappa_d\,V \qquad\text{or}\qquad \min\bigl(\nabla_i\nabla_jV\bigr)\le-c'\,\kappa_d^2\,V \label{19.6.3}
+\end{equation}
+should hold, where $\min$ denotes the lowest eigenvalue in an orthonormal basis and $c'$ is a second number of order one.\footnote{H. Ooguri, E. Palti, G. Shiu and C. Vafa, Phys. Lett. B788 (2019) 180. A closely related condition was given before by S. K. Garg and C. Krishnan, JHEP 11 (2019) 075.} The top of the Higgs potential satisfies the second one, and an axion with $f\lesssim1/\kappa_4$ as in \eqref{19.3.18} does so too. What remains excluded are minima with positive energy and wide plateaus (Figure~\ref{fig:19.6a}).
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=.95\textwidth]{figure/fig_19_6_1.pdf}
+	\caption{Potentials with $V>0$ and the refined conjecture \eqref{19.6.3}. (a) A metastable minimum and (c) a plateau are excluded. (b) A maximum with $V''\lesssim-\kappa_d^2V$ and (d) a steep decrease are allowed. The first form \eqref{19.6.1} excludes (b) as well.}
+	\label{fig:19.6a}
+\end{figure}
+
+Why should gravity forbid a flat potential? The argument of Ooguri, Palti, Shiu and Vafa combines the towers of section~\hyperref[sec:19.4]{19.4} with the entropy of de Sitter space. As a field moves by the distance $\varDelta$ towards an end of field space, the masses of a tower decrease, and the number of light states grows like $N\sim\me^{b\kappa_4\varDelta}$. An observer in a universe with $V>0$ has a horizon of the radius $\ell\sim1/\kappa_4V^{1/2}$, and the entropy inside it should not exceed \eqref{18.6.16}, $S\sim \ell^2/\kappa_4^2$. Suppose that the tower contributes $N^\gamma(\ell/\kappa_4)^\delta$ to the entropy and that near the end it provides all of it. The two expressions are then equal, and
+\begin{equation}
+	V\sim\frac1{\kappa_4^2\ell^2}\sim\kappa_4^{-4}\,N^{-2\gamma/(2-\delta)}\sim\kappa_4^{-4}\,\me^{-c\kappa_4\varDelta} \:, \qquad c=\frac{2b\gamma}{2-\delta} \:. \label{19.6.4}
+\end{equation}
+The potential has to fall exponentially with an exponent that is given by the tower. Free particles have $\gamma=\frac14$ and $\delta=\frac32$, so that $c=b$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We fill a region of the radius $\ell$ with $N$ kinds of massless particles at the temperature $T$. Without numerical factors
+		\begin{equation*}
+			E\sim NT^4\ell^3 \:, \qquad S\sim NT^3\ell^3 \:.
+		\end{equation*}
+		The region is not a black hole as long as $E\lesssim \ell/\kappa_4^2$. At the largest energy
+		\begin{equation*}
+			T\sim\Bigl(\frac1{\kappa_4^2N\ell^2}\Bigr)^{1/4} \quad\Longrightarrow\quad S\sim N\ell^3\,\Bigl(\frac1{\kappa_4^2N\ell^2}\Bigr)^{3/4}=N^{1/4}\Bigl(\frac \ell{\kappa_4}\Bigr)^{3/2} \:,
+		\end{equation*}
+		which is $\gamma=\frac14$ and $\delta=\frac32$. This entropy is equal to $\ell^2/\kappa_4^2$ for
+		\begin{equation*}
+			N\sim\frac{\ell^2}{\kappa_4^2} \:, \qquad T\sim\frac1\ell \quad\Longrightarrow\quad V\sim\frac1{\kappa_4^2\ell^2}\sim\frac1{\kappa_4^4N}\sim\kappa_4^{-4}\,\me^{-b\kappa_4\varDelta} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent
+Two steps of this argument are assumptions. That the tower provides the whole entropy is not derived. For free particles it means $N\sim \ell^2/\kappa_4^2$, and then the energy \eqref{19.4.10}, at which Einstein's theory stops being valid, is as low as $\Lambda_{\rm s}\sim1/\ell$. The effective theory with the potential $V$ is used exactly at its limit. The other assumption is the horizon, which exists only if the potential is flat and has no strong instability. This is the origin of the alternative in \eqref{19.6.3}. The argument is therefore about the ends of field space. For the interior, where the minima of section~\hyperref[sec:18.4]{18.4} lie, \eqref{19.6.3} is an extrapolation.
+
+\subsection*{The Ends of Field Space}
+
+For weak coupling and large volume no conjecture is needed, because there the classical contributions to the potential dominate, and they are known. At fixed ten-dimensional dilaton they are the terms of \eqref{17.1.6}. We now let the dilaton vary as well and measure the radius $R$ of the $k=10-d$ compact dimensions in the string metric. The two fields with the kinetic term $-\frac12(\partial\phi)^2$ are
+\begin{equation}
+	\kappa_d\,\phi_1=k^{1/2}\ln\frac R{R_0} \:, \qquad \kappa_d\,\phi_2=-\frac{2\,\Phi_d}{(d-2)^{1/2}} \:, \label{19.6.5}
+\end{equation}
+where the second one is the distance \eqref{19.4.5}. Weak coupling in $d$ dimensions is $\phi_2\to\infty$. Each contribution is an exponential,
+\begin{equation}
+	V=\sum_iV_i\,\me^{-\kappa_d(\lambda_1\phi_1+\lambda_2\phi_2)} \:, \qquad (\lambda_1,\lambda_2)=\begin{cases}
+		\dfrac2{k^{1/2}},\ \dfrac2{(d-2)^{1/2}} & \text{curvature} \\[2ex]
+		\dfrac6{k^{1/2}},\ \dfrac2{(d-2)^{1/2}} & H_{\textit3} \\[2ex]
+		\dfrac{2q-k}{k^{1/2}},\ \dfrac d{(d-2)^{1/2}} & F_{\textit q} \\[2ex]
+		\dfrac{4+d/2-p}{k^{1/2}},\ \dfrac{d+2}{2(d-2)^{1/2}} & \text{D$p$-branes, O$p$-planes}
+	\end{cases} \label{19.6.6}
+\end{equation}
+where the branes fill the $d$ large dimensions.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In the string metric the reduced action contains $\me^{-2\Phi_d}\mathbf R$, and
+		\begin{equation*}
+			G_{\mu\nu}=\me^{4\Phi_d/(d-2)}\,G^{\rm E}_{\mu\nu} \quad\Longrightarrow\quad (-G)^{1/2}=\me^{2d\Phi_d/(d-2)}\,(-G^{\rm E})^{1/2} \:.
+		\end{equation*}
+		In the Einstein metric the kinetic terms are those of the box after \eqref{19.4.5} and of the $k$ radii,
+		\begin{equation*}
+			-\frac1{2\kappa_d^2}\Bigl[\frac4{d-2}\,(\partial\Phi_d)^2+k\,(\partial\ln R)^2\Bigr]=-\frac12(\partial\phi_1)^2-\frac12(\partial\phi_2)^2 \:.
+		\end{equation*}
+		With $\me^{-2\Phi}R^k\propto\me^{-2\Phi_d}$ the energy densities in the string metric are
+		\begin{equation*}
+			\frac{\me^{-2\Phi_d}}{R^2} \:, \qquad \frac{\me^{-2\Phi_d}}{R^6} \:, \qquad R^{k-2q} \:, \qquad \me^{-\Phi}R^{p+1-d}=\me^{-\Phi_d}R^{p+1-d-k/2}
+		\end{equation*}
+		for curvature, $H_{\textit3}$, $F_{\textit q}$ and branes. In the Einstein metric each has the additional factor $\me^{2d\Phi_d/(d-2)}$. With $\Phi_d=-\frac12(d-2)^{1/2}\kappa_d\phi_2$ and $\ln R=k^{-1/2}\kappa_d\phi_1$ up to a constant, they are
+		\begin{equation*}
+			\me^{-\frac{2\kappa_d\phi_2}{(d-2)^{1/2}}-\frac{2\kappa_d\phi_1}{k^{1/2}}} \:, \quad \me^{-\frac{2\kappa_d\phi_2}{(d-2)^{1/2}}-\frac{6\kappa_d\phi_1}{k^{1/2}}} \:, \quad \me^{-\frac{d\,\kappa_d\phi_2}{(d-2)^{1/2}}-\frac{(2q-k)\kappa_d\phi_1}{k^{1/2}}} \:, \quad \me^{-\frac{(d+2)\kappa_d\phi_2}{2(d-2)^{1/2}}-\frac{(4+d/2-p)\kappa_d\phi_1}{k^{1/2}}} \:,
+		\end{equation*}
+		where $d+k=10$ was used in the last exponent. These are the exponents in \eqref{19.6.6}. \qedhere
+	\end{proof}
+\end{tcolorbox}
+\noindent
+For $d=4$ the curvature term has $(\lambda_1^2+\lambda_2^2)^{1/2}=(8/3)^{1/2}=1.6$, and all other terms are steeper. In the direction $\phi_1$ the exponents have both signs. In the direction $\phi_2$ they are all positive, and none is smaller than $2/(d-2)^{1/2}$. The derivative of \eqref{19.6.6} gives
+\begin{equation}
+	-\frac{\partial V}{\partial\phi_2}-\frac{2\kappa_d}{(d-2)^{1/2}}\,V=(d-2)^{1/2}\,\kappa_d\,\Bigl(V_F+\frac12\,V_{\rm loc}\Bigr) \:, \label{19.6.7}
+\end{equation}
+where $V_F$ is the energy of the R--R fluxes and $V_{\rm loc}$ that of the D-branes and O-planes. Curvature and $H_{\textit3}$ have dropped out, whatever their sign, and so have all $\alpha'$ corrections at string tree level that contain only NS--NS fields, because they have the same power of the coupling. The fluxes $F_{\textit q}$ and the D-branes are positive. Without O-planes the slope is therefore at least $2\kappa_dV/(d-2)^{1/2}$ at every point where the classical potential can be trusted. The other fields can only increase it, because in the string metric their kinetic terms do not mix with that of $\Phi_d$. Only a negative tension can produce a flatter potential, and at large volume this means O-planes, as in section~\hyperref[sec:18.3]{18.3}.
+
+What does a slope of this size mean for the expansion? In the metric $\dif s^2=-\dif t^2+a(t)^2\,\dif\vec x^2$ a scalar field with the potential $V\propto\me^{-\lambda\kappa_d\phi}$ approaches the solution
+\begin{equation}
+	a\propto t^s \:, \qquad s=\frac4{(d-2)\lambda^2} \:, \qquad \ddot a>0 \quad\Longleftrightarrow\quad \lambda<\frac2{(d-2)^{1/2}} \:. \label{19.6.8}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For a field that depends only on $t$ the equations are, with $H=\dot a/a$,
+		\begin{equation*}
+			\frac{(d-1)(d-2)}{2\kappa_d^2}\,H^2=\frac12\dot\phi^2+V \:, \qquad \ddot\phi+(d-1)H\dot\phi=\lambda\kappa_dV \:.
+		\end{equation*}
+		We insert $H=s/t$ and $\kappa_d\phi=\frac2\lambda\ln t+\text{const}$, for which $V=V_1/t^2$. Then
+		\begin{equation*}
+			\frac{(d-1)(d-2)}2\,s^2=\frac2{\lambda^2}+\kappa_d^2V_1 \:, \qquad \frac2{\lambda^2}\bigl[(d-1)s-1\bigr]=\kappa_d^2V_1 \:.
+		\end{equation*}
+		The difference of the two equations is
+		\begin{equation*}
+			\frac{(d-1)(d-2)}2\,s^2=\frac{2(d-1)}{\lambda^2}\,s \quad\Longrightarrow\quad s=\frac4{(d-2)\lambda^2} \:, \qquad \kappa_d^2V_1=\frac2{\lambda^4}\Bigl[\frac{4(d-1)}{d-2}-\lambda^2\Bigr] \:.
+		\end{equation*}
+		The solution exists for $\lambda^2<4(d-1)/(d-2)$. For steeper potentials the kinetic energy dominates, and the expansion decelerates. From $\ddot a\propto s(s-1)\,t^{s-2}$ the expansion accelerates for
+		\begin{equation*}
+			s>1 \quad\Longleftrightarrow\quad \lambda<\frac2{(d-2)^{1/2}} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent
+The weakest dependence on the coupling that a classical contribution can have is exactly the slope at which the expansion stops accelerating (Figure~\ref{fig:19.6b}). In four dimensions both are $\sqrt2$. With several fields the motion can follow a curve, but if all terms are positive and the dilaton enters each of them with at least this exponent, acceleration is still excluded at late times.\footnote{G. Shiu, F. Tonioni and H. V. Tran, Phys. Rev. D108 (2023) 063527. The solution \eqref{19.6.8} was found by F. Lucchin and S. Matarrese, Phys. Rev. D32 (1985) 1316, and J. J. Halliwell, Phys. Lett. B185 (1987) 341.} O-planes give a negative term, and with them this conclusion does not hold in general.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=.72\textwidth]{figure/fig_19_6_2.pdf}
+	\caption{The exponents \eqref{19.6.6} for $d=4$. A single term gives accelerated expansion if its point lies inside the circle with the radius $\sqrt2$. No classical contribution of string theory lies below the dashed line $\lambda_2=\sqrt2$. A positive vacuum energy in ten dimensions (open circle) would lie inside.}
+	\label{fig:19.6b}
+\end{figure}
+
+The value $2/(d-2)^{1/2}$ is also distinguished by compactification. Let the $D$-dimensional potential have the slope $\lambda_D$, and let $k=D-d$ of the dimensions be compact. As in the box after \eqref{19.4.9} the volume gives a second component of the slope,
+\begin{equation}
+	\lambda_d^2=\lambda_D^2+\frac{4k}{(d-2)(D-2)} \:, \qquad \lambda_D=\frac2{(D-2)^{1/2}} \quad\Longrightarrow\quad \lambda_d=\frac2{(d-2)^{1/2}} \:. \label{19.6.9}
+\end{equation}
+A bound with this constant is preserved when dimensions become compact. A positive vacuum energy in $D$ dimensions has $\lambda_D=0$ and leads to a smaller slope, which for $D=10$ and $d=4$ is $(3/2)^{1/2}=1.2$. Hebecker, Schreyer and Venken conjecture that this is the only way to accelerated expansion at the ends of field space, so that it would require a de Sitter vacuum in more than four dimensions.\footnote{A. Hebecker, S. Schreyer and V. Venken, JHEP 11 (2023) 173.}
+
+These observations led to the conjecture that $\lvert\nabla V\rvert\ge2\kappa_dV/(d-2)^{1/2}$ holds at every end of field space.\footnote{T. Rudelius, JHEP 08 (2021) 041. The same bound for a rolling field at an end is found in A. Bedroya and C. Vafa, JHEP 09 (2020) 123.} For weak coupling and large volume without O-planes it is the result \eqref{19.6.7}. At other ends it has not been proved. Calder\'on-Infante, Ruiz and Valenzuela studied potentials from fluxes in F-theory at the ends of the space of shapes, and they found directions with the slopes $(2/7)^{1/2}=0.53$ and $2/5^{1/2}=0.89$.\footnote{J. Calder\'on-Infante, I. Ruiz and I. Valenzuela, JHEP 06 (2023) 129.} The sizes of the compact space are not fixed in these examples, and if they also run away, the total slope is larger. Whether they can be fixed there is an open question.
+
+\subsection*{Trans-Planckian Modes}
+
+A different argument for a bound starts from the wavelengths. In an accelerating universe every wavelength grows with $a$, while the horizon stays at $1/H$ or grows more slowly. A quantum fluctuation that leaves the horizon stops oscillating, and the density fluctuations of our universe are supposed to have arisen in this way. If the expansion lasts long enough, the modes that leave the horizon had at the beginning a wavelength below the Planck length, where the effective theory cannot be trusted.\footnote{J. Martin and R. H. Brandenberger, Phys. Rev. D63 (2001) 123501.} Bedroya and Vafa conjectured in 2019 that this never happens in quantum gravity. In four dimensions
+\begin{equation}
+	\frac{a_{\rm f}}{a_{\rm i}}\,\kappa_4<\frac1{H_{\rm f}} \quad\Longleftrightarrow\quad \int_{t_{\rm i}}^{t_{\rm f}}\dif t\,H<\ln\frac1{\kappa_4H_{\rm f}} \label{19.6.10}
+\end{equation}
+for all initial and final times. This is called the trans-Planckian censorship conjecture. A decelerating universe satisfies it automatically, because $aH$ decreases. For constant $H$ it limits the lifetime of de Sitter space,
+\begin{equation}
+	T\le\frac1H\,\ln\frac1{\kappa_4H} \:. \label{19.6.11}
+\end{equation}
+For the observed vacuum energy $1/H=\ell=1.7\times10^{26}$\,m and the logarithm is 139, so our vacuum would have to decay within $2.5\times10^{12}$ years. The bound \eqref{18.6.15} allows times up to $\me^S$ with $S\approx3\times10^{122}$. Thus de Sitter vacua are not forbidden altogether, only those that live long. The proposed KKLT and large volume vacua, whose decay rates are exponentially small in $1/\kappa_4^4V$, would be excluded.
+
+The two conditions on the decay leave little room. One bubble per horizon volume within the time \eqref{19.6.11} requires $\Gamma\ell^4\gtrsim1/139$, and with \eqref{18.6.3} this is
+\begin{equation}
+	B\lesssim4\ln\frac\ell{r_0}+\ln139 \:. \label{19.6.12}
+\end{equation}
+The age of the universe gave the opposite bound $B\gtrsim4\ln(t_0/r_0)$ in \eqref{18.6.18}. For $r_0=\kappa_4$ the exponent would have to lie between 555 and 561. It would be a surprise to find it in such a narrow interval, so with this conjecture it is more natural that dark energy is a rolling field.
+
+For a rolling field \eqref{19.6.10} becomes a statement about the average slope of the potential,
+\begin{equation}
+	V\le\frac{(d-1)(d-2)}{2\,\kappa_d^{2d/(d-2)}}\,\exp\biggl(-\frac{2\,\kappa_d\lvert\varDelta\phi\rvert}{[(d-1)(d-2)]^{1/2}}\biggr) \:, \label{19.6.13}
+\end{equation}
+where $\varDelta\phi$ is the distance that the field has covered before it reaches the point with the energy $V$. In four dimensions the exponent is $(2/3)^{1/2}=0.82$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		While the field moves in one direction and $V>0$, the Friedmann equation gives
+		\begin{equation*}
+			\kappa_d^2\dot\phi^2=(d-1)(d-2)H^2-2\kappa_d^2V<(d-1)(d-2)H^2 \:,
+		\end{equation*}
+		and the integral in \eqref{19.6.10} is
+		\begin{equation*}
+			\int\dif t\,H=\int\frac{\lvert\dif\phi\rvert}{\lvert\dot\phi\rvert}\,H>\frac{\kappa_d\lvert\varDelta\phi\rvert}{[(d-1)(d-2)]^{1/2}} \:.
+		\end{equation*}
+		The Planck length in $d$ dimensions is $\kappa_d^{2/(d-2)}$ and takes the place of $\kappa_4$ in \eqref{19.6.10}, so that
+		\begin{equation*}
+			\kappa_d^{2/(d-2)}H_{\rm f}<\exp\Bigl(-\int\dif t\,H\Bigr)<\exp\biggl(-\frac{\kappa_d\lvert\varDelta\phi\rvert}{[(d-1)(d-2)]^{1/2}}\biggr) \:.
+		\end{equation*}
+		With $V<(d-1)(d-2)H_{\rm f}^2/2\kappa_d^2$ from the first equation
+		\begin{equation*}
+			V\le\frac{(d-1)(d-2)}{2\,\kappa_d^{2d/(d-2)}}\,\exp\biggl(-\frac{2\,\kappa_d\lvert\varDelta\phi\rvert}{[(d-1)(d-2)]^{1/2}}\biggr) \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent
+The same exponent follows from the towers. The effective theory requires $H<\Lambda_{\rm s}$, and by the box after \eqref{19.4.9} the species scale decreases most slowly when one dimension opens up, with $k=1$ and $\alpha_{\rm vol}=[(d-1)(d-2)]^{-1/2}$. Therefore $V\lesssim\Lambda_{\rm s}^2/\kappa_d^2$ falls at least as fast as \eqref{19.6.13}.\footnote{D. van de Heisteeg, C. Vafa, M. Wiesner and D. H. Wu, JHEP 02 (2024) 175.} At an end of field space, where the field rolls forever, more can be said. On the solution \eqref{19.6.8} $aH\propto t^{s-1}$ stays bounded only for $s\le1$, and this is again $\lambda\ge2/(d-2)^{1/2}$.
+
+The strongest consequence concerns inflation. The largest wavelength that we observe today, of the order $1/H_0$, was inside the horizon when inflation began. This requires a minimal expansion, and \eqref{19.6.10} allows only a limited one. If all the energy turns into radiation immediately after inflation, both are possible only for
+\begin{equation}
+	V^{1/4}<7\times10^8\,\mathrm{GeV} \:, \qquad r<2\times10^{-31} \:. \label{19.6.14}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Let $H=\kappa_4(V/3)^{1/2}$ be constant during the $\mathcal N$ e-folds of inflation. The radiation at the end has the temperature $T_{\rm R}$ with $V=\frac{\pi^2}{30}g_*T_{\rm R}^4$. The entropy $g_*T^3a^3$ is constant afterwards, and today $T_0=2.7$\,K and $g_0=43/11$. The wavelength $1/H_0$ was then inside the horizon at the beginning if
+		\begin{equation*}
+			\me^{\mathcal N}\ge\frac H{H_0}\,\frac{T_0}{T_{\rm R}}\Bigl(\frac{g_0}{g_*}\Bigr)^{1/3} \:.
+		\end{equation*}
+		With $\me^{\mathcal N}<1/\kappa_4H$ from \eqref{19.6.10} this gives
+		\begin{equation*}
+			\frac{\kappa_4H^2}{H_0}\,\frac{T_0}{T_{\rm R}}\Bigl(\frac{g_0}{g_*}\Bigr)^{1/3}<1 \quad\Longrightarrow\quad V^{3/4}<\frac{3H_0}{\kappa_4^3T_0}\Bigl(\frac{g_*}{g_0}\Bigr)^{1/3}\Bigl(\frac{30}{\pi^2g_*}\Bigr)^{1/4} \:.
+		\end{equation*}
+		For $g_*=107$ and $H_0=67$\,km/(s\,Mpc) the right-hand side is $(6.8\times10^8\,\mathrm{GeV})^3$. Then $H<0.11$\,GeV and $\mathcal N<45$, and \eqref{19.4.15} gives
+		\begin{equation*}
+			r=\frac{2\,(\kappa_4H)^2}{\pi^2A_s}<2\times10^{-31} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent
+Observations allow $H$ up to $5\times10^{13}$\,GeV, where 61 e-folds are needed and \eqref{19.6.10} permits 11. Primordial gravitational waves from the vacuum fluctuations of the metric could then never be observed.\footnote{A. Bedroya, R. Brandenberger, M. Loverde and C. Vafa, Phys. Rev. D101 (2020) 103502.} The number depends on the history after inflation. With several stages of inflation and a very low temperature of 1\,MeV at the beginning of the radiation era the limit is about $r<10^{-8}$, which is still far below the reach of every planned experiment.\footnote{S. Mizuno, S. Mukohyama, S. Pi and Y.-L. Zhang, Phys. Rev. D102 (2020) 021301.} If the waves were found and came from vacuum fluctuations, \eqref{19.6.10} would be refuted.
+
+Dvali, Kehagias and Riotto argue that there is no problem for censorship to solve. A mode that is stretched from a wavelength below $\kappa_4$ stays in its ground state as long as $\kappa_4H\ll1$, because the background changes slowly compared with its frequency. This is the usual decoupling of heavy modes, and nothing about the short distances becomes visible. Saito, Shirai and Yamazaki object to the form of the statement. The other conjectures of this chapter say which theories are possible, whereas \eqref{19.6.10} restricts the solutions of a given theory. If every solution has to satisfy it, even a rare fluctuation of a field to the top of its potential, where it stays for a long time, would exclude the whole theory. This happens in every model of inflation and already for the Higgs potential. If only our own universe has to satisfy it, it is no longer a condition on the theory.\footnote{G. Dvali, A. Kehagias and A. Riotto, arXiv:2005.05146. R. Saito, S. Shirai and M. Yamazaki, Phys. Rev. D101 (2020) 046022.} The conjecture has not been derived from string theory. Its support is that its slopes agree with those found in \eqref{19.6.7} and from the towers.
+
+\subsection*{Inflation and Dark Energy}
+
+The universe may have had two periods of accelerated expansion, and both can be compared with \eqref{19.6.3}. For inflation with one slowly rolling field the slope follows from the tensor-to-scalar ratio, and the box after \eqref{19.3.20} gives the second derivative. With $r<0.036$ and $n_s=0.965$
+\begin{equation}
+	\frac{\lvert V'\rvert}{\kappa_4V}=\Bigl(\frac r8\Bigr)^{1/2}<0.067 \:, \qquad \frac{V''}{\kappa_4^2V}=\frac12\Bigl[\frac{3r}8-(1-n_s)\Bigr]\simeq-0.018\ \text{to}\ {-0.011} \:. \label{19.6.15}
+\end{equation}
+In 2018 the first number was $0.09$.\footnote{P. Agrawal, G. Obied, P. J. Steinhardt and C. Vafa, Phys. Lett. B784 (2018) 271, from $\varepsilon_V<0.0044$, that is $r<0.07$. The present limit is that of section~\hyperref[sec:19.4]{19.4}.} The two values explain why almost all models of inflation that agree with the data use a plateau or the region near a maximum. Without gravitational waves the slope is small, and then the observed $n_s$ requires a negative $V''$. In \eqref{19.6.3} this is possible only if $c<0.067$ or $c'<0.018$. If both constants are really of order one, inflation with a single slowly rolling field did not take place. The arguments for \eqref{19.6.3} do not determine the constants in the interior of field space, so there is a tension here but no contradiction.
+
+Today only a field with a very small mass could still roll. If it has the potential $V\propto\me^{-\lambda\kappa_4\phi}$ over the distance it covers, the expansion rate keeps it almost at rest while matter dominates. It begins to move when its own energy becomes important. Such a field is called quintessence, and its pressure divided by its energy density is $w=(\frac12\dot\phi^2-V)/(\frac12\dot\phi^2+V)$. For small $\lambda$ the value today is
+\begin{equation}
+	1+w_0=\frac{\lambda^2}3\,\biggl[\frac1{\Omega_\phi^{1/2}}-\Bigl(\frac1{\Omega_\phi}-1\Bigr)\operatorname{artanh}\Omega_\phi^{1/2}\biggr]^2\simeq0.15\,\lambda^2 \qquad(\Omega_\phi=0.69) \:, \label{19.6.16}
+\end{equation}
+where $\Omega_\phi$ is the fraction of the total energy density.\footnote{R. J. Scherrer and A. A. Sen, Phys. Rev. D77 (2008) 083515.}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		To lowest order in $\lambda$ the field moves in the expansion of matter with a constant $V$,
+		\begin{equation*}
+			a^3\propto\sinh^2x \:, \qquad x=\frac32H_\Lambda t \:, \qquad H_\Lambda^2=\frac{\kappa_4^2V}3 \:, \qquad \Omega_\phi=\tanh^2x \:.
+		\end{equation*}
+		The field equation is $(a^3\dot\phi)^{\textstyle\cdot}=\lambda\kappa_4V\,a^3$. With $\dot\phi=0$ at the beginning
+		\begin{equation*}
+			\dot\phi=\frac{\lambda\kappa_4V}{\sinh^2x}\,\frac2{3H_\Lambda}\int_0^x\dif y\,\sinh^2y=\frac{\lambda\kappa_4V}{3H_\Lambda}\Bigl(\coth x-\frac x{\sinh^2x}\Bigr) \:.
+		\end{equation*}
+		To this order $1+w=\dot\phi^2/V$, and $\kappa_4^2V/9H_\Lambda^2=\frac13$. With $\coth x=\Omega_\phi^{-1/2}$ and $1/\sinh^2x=1/\Omega_\phi-1$
+		\begin{equation*}
+			1+w=\frac{\lambda^2}3\,\biggl[\frac1{\Omega_\phi^{1/2}}-\Bigl(\frac1{\Omega_\phi}-1\Bigr)\operatorname{artanh}\Omega_\phi^{1/2}\biggr]^2 \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent
+The numerical solution of the equations with matter gives $w_0=-0.93$ for $\lambda=0.66$, $-0.85$ for $\lambda=1$ and $-0.68$ for $\lambda=\sqrt2$, so even there \eqref{19.6.16} is a good approximation. With $\lambda=\sqrt2$ the expansion still accelerates today, since $\Omega_\phi w_0=-0.47<-\frac13$. It is the measured distances that distinguish the values of $\lambda$. Dinda, Maartens and Saito obtain
+\begin{equation}
+	\lambda=0.35^{+0.34}_{-0.30} \:, \qquad \lambda=0.66^{+0.15}_{-0.20} \label{19.6.17}
+\end{equation}
+from the cosmic microwave background with the DESI distances described below, without and with the recalibrated supernovae of the Dark Energy Survey.\footnote{B. R. Dinda, R. Maartens and S. Saito, arXiv:2605.13546, medians with 68\,\% intervals. With the data of 2024 S. Bhattacharya, G. Borghetto, A. Malhotra, S. Parameswaran and G. Tasinato, JCAP 09 (2024) 073, found $\lambda=0.48^{+0.28}_{-0.21}$, $0.68^{+0.31}_{-0.20}$ and $0.77^{+0.18}_{-0.15}$ for three samples of supernovae and concluded that $\lambda>\sqrt2$ is excluded.} Both lie below $\sqrt2$. If dark energy is a field of this kind, it is not near an end of field space where the slope is as large as in \eqref{19.6.7}. The bound \eqref{19.6.13} on the average slope is no obstacle, because it allows a smaller slope over a distance of order $1/\kappa_4$. In the interior, however, there is no reason why the potential should be an exponential.
+
+Whether dark energy changes at all is now being measured. The Dark Energy Spectroscopic Instrument (DESI) determines the positions of millions of galaxies and quasars. In their distribution the sound waves of the early universe have left a preferred distance, and its apparent size at different redshifts $z=1/a-1$ gives the expansion history. The results are expressed with two parameters,
+\begin{equation}
+	w(a)=w_0+w_a\,(1-a) \:, \label{19.6.18}
+\end{equation}
+and a cosmological constant is $w_0=-1$, $w_a=0$. This form is a convenient description and not a model. Table~\ref{tab:19.6} contains the published values.
+
+\begin{table}[htbp]
+	\caption{Published values of the parameters in \eqref{19.6.18}, with 68\,\% intervals. The last column is the preference over a cosmological constant in standard deviations. CMB is the cosmic microwave background. The combinations share DESI and CMB data and many of the supernovae at small redshift, so they are not independent.}
+	\label{tab:19.6}
+	\centering
+	\renewcommand{\arraystretch}{1.25}
+	\begin{tabular}{lccc}
+		\hline
+		Data & $w_0$ & $w_a$ & \\
+		\hline
+		\multicolumn{4}{l}{DESI 2024, first year} \\
+		DESI + CMB & $-0.45^{+0.34}_{-0.21}$ & $-1.79^{+0.48}_{-1.0}$ & 2.6 \\
+		DESI + CMB + Pantheon+ & $-0.827\pm0.063$ & $-0.75^{+0.29}_{-0.25}$ & 2.5 \\
+		DESI + CMB + Union3 & $-0.64\pm0.11$ & $-1.27^{+0.40}_{-0.34}$ & 3.5 \\
+		DESI + CMB + DESY5 & $-0.727\pm0.067$ & $-1.05^{+0.31}_{-0.27}$ & 3.9 \\
+		\hline
+		\multicolumn{4}{l}{DESI 2025, three years} \\
+		DESI + CMB & $-0.42\pm0.21$ & $-1.75\pm0.58$ & 3.1 \\
+		DESI + CMB + Pantheon+ & $-0.838\pm0.055$ & $-0.62^{+0.22}_{-0.19}$ & 2.8 \\
+		DESI + CMB + Union3 & $-0.667\pm0.088$ & $-1.09^{+0.31}_{-0.27}$ & 3.8 \\
+		DESI + CMB + DESY5 & $-0.752\pm0.057$ & $-0.86^{+0.23}_{-0.20}$ & 4.2 \\
+		\hline
+		\multicolumn{4}{l}{The same DESI data with revised supernova samples, 2025 and 2026} \\
+		DESI + CMB + Pantheon+ (corrected) & $-0.813\pm0.055$ & $-0.68^{+0.22}_{-0.19}$ & 3.2 \\
+		DESI + CMB + Union3.1 & $-0.719\pm0.084$ & $-0.95^{+0.29}_{-0.26}$ & 3.4 \\
+		DESI + CMB + DES-Dovekie & $-0.803\pm0.054$ & $-0.72\pm0.21$ & 3.2 \\
+		DESI + DES + CMB + Unite & $-0.861^{+0.044}_{-0.042}$ & $-0.60^{+0.17}_{-0.19}$ & 3.3 \\
+		\hline
+	\end{tabular}
+\end{table}
+
+DESI alone shows no strong preference for a change. Its data of 2025 differ from a cosmological constant by $1.7$ standard deviations, and with the microwave background by $3.1$, or $2.7$ if the gravitational lensing of the background is left out.\footnote{DESI Collaboration, JCAP 02 (2025) 021, arXiv:2404.03002, and Phys. Rev. D112 (2025) 083515, arXiv:2503.14738.} The supernovae raise or lower this number, depending on the sample. The result with DESY5 was the largest, and it has changed. The comparison of nearby supernovae with distant ones, which were observed with different telescopes, depends on the calibration. After a new calibration the Dark Energy Survey obtained $3.2$ in place of $4.2$, and a corrected treatment of the host galaxies raised Pantheon+ from $2.8$ to $3.2$. All samples now give between $3.2$ and $3.4$.\footnote{B. Popovic et al., Mon. Not. R. Astron. Soc. 548 (2026) stag632, arXiv:2511.07517. T. J. Hoyt et al., Astrophys. J. 1012 (2026) 151, arXiv:2601.19424, who find $3.4$ also for DES-Dovekie. The sample Unite combines Pantheon+ and the Dark Energy Survey, with distances from both surveys: R. Camilleri et al., arXiv:2609.05053.} The analysis of the complete Dark Energy Survey, which adds the lensing and clustering of its galaxies, finds $3.0$ for all data together and $2.6$ without supernovae.\footnote{DES Collaboration, arXiv:2605.27221.}
+
+These numbers compare the best fits. A Bayesian comparison also takes into account that \eqref{19.6.18} has two more parameters, and its result depends on the range that is allowed for them. For DES-Dovekie Popovic et al.\ obtain odds of 5 to 1 for \eqref{19.6.18} and call this weak evidence. With other priors Dinda, Maartens and Saito find for similar data that the evidence for \eqref{19.6.18} is smaller than for the cosmological constant by a factor of $\me^{1.4}$, while that for the exponential potential is larger by $\me^{1.8}$, each compared with a cosmological constant with the same priors. The authors of the DESI paper remark that the least contorted way to save the cosmological constant is to leave out the supernovae and to regard the remaining $3.1$ standard deviations as a fluctuation. At present neither possibility is established.
+
+If the change is real, a rolling field alone does not explain the fits. In all of them $w$ crosses $-1$, for DES-Dovekie at
+\begin{equation}
+	1-a=-\frac{1+w_0}{w_a}=0.27 \quad\Longrightarrow\quad z=0.38 \:, \label{19.6.19}
+\end{equation}
+and for larger $z$ it is below $-1$ (Figure~\ref{fig:19.6c}(a)). Fields with a positive kinetic term cannot do this. Their energy density $\rho$ and pressure $P$ satisfy
+\begin{equation}
+	\rho+P=G_{ij}\,\dot\phi^i\dot\phi^j\ge0 \:, \qquad \dot\rho=-3H(\rho+P)\le0 \:, \label{19.6.20}
+\end{equation}
+so for $\rho>0$ always $w\ge-1$, however many fields there are and whatever their potential is. A value $w<-1$ means that the energy density grows while the universe expands. This needs a kinetic term with the wrong sign, interactions with more derivatives, a coupling of the field to the curvature, or an exchange of energy with matter. In the last case $w$ is only an effective quantity. If the mass of the dark matter particles depends on $\phi$ and the data are analysed with a constant mass, the difference is attributed to dark energy. Bedroya, Obied, Vafa and Wu fit the data in this way with $m\propto\me^{-\beta\kappa_4\phi}$ and $\beta\simeq0.05\pm0.01$, about as well as with \eqref{19.6.18}.\footnote{A. Bedroya, G. Obied, C. Vafa and D. H. Wu, Phys. Rev. D114 (2026) 103506.} Such a dependence is what the towers of section~\hyperref[sec:19.4]{19.4} suggest, though the exponent is much smaller than at an end of field space.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=\textwidth]{figure/fig_19_6_3.pdf}
+	\caption{(a) $w(z)$ for a field with the potential $\me^{-\lambda\kappa_4\phi}$ and matter, with $\Omega_\phi=0.69$ today, and the fit \eqref{19.6.18} for DES-Dovekie (dashed). (b) The fits with revised supernova samples from Table~\ref{tab:19.6}: Pantheon+ (P, open circle), Union3.1 (U), DES-Dovekie (D) and Unite (S). The bars are 68\,\% intervals for each parameter. The errors of $w_0$ and $w_a$ are strongly correlated, so the bars do not show the significance. In the shaded region \eqref{19.6.18} has $w\ge-1$ at all times. The line shows $w_0$ and $w_a=-\dif w/\dif a$ today for exponential potentials with $\lambda\leq1.45$. It leaves the shaded region because their $w$ is not linear in $a$.}
+	\label{fig:19.6c}
+\end{figure}
+
+How firmly do the data require the crossing? The DESI collaboration has also fitted fields that always have $w\ge-1$. With DESY5 the best $\chi^2$ is lower than for a cosmological constant by $13$, compared with $21$ for \eqref{19.6.18}. Models without a crossing are disfavoured but, in the words of the authors, cannot yet be ruled out.\footnote{K. Lodha et al., Phys. Rev. D112 (2025) 083511, arXiv:2503.14743.} Keeley, Shafieloo and Matthewson simulated data from such a field. In $3.2\,\%$ of the cases the fit with a crossing was better by more than in the real data.\footnote{R. E. Keeley, A. Shafieloo and W. L. Matthewson, arXiv:2506.15091.} Both studies used the supernovae before the new calibration. More data are needed to answer this question.
+
+\subsection*{One Vacuum or Many}
+
+String theory has no adjustable constants, and for a long time one could hope that it also has only one vacuum. Instead its equations have many solutions with four large dimensions. The couplings and masses in them depend on integers, on the fluxes and the topology of the compact space, and nothing that we know selects the values that we observe. The theory therefore does not predict the constants of nature in the way in which it predicts the ratio of the entropy of a black hole to its area. It does, however, restrict the combinations in which they can occur. In the vacua that we know, gravity and gauge fields come with charged particles and with towers of states, with 16 supersymmetries the rank of the gauge group is limited, and symmetries are broken or gauged. Some of these properties are proved within the known vacua, others are conjectures. For the sign that we observe, $\Lambda_4>0$, not even one vacuum is established with all its corrections, and no proof excludes one in the interior of field space.
+
+A calculation can decide whether one of the candidates of section~\hyperref[sec:18.4]{18.4} is a solution of string theory. The open problems are well defined. They are the corrections to the K\"ahler potential from string loops, the energy of an anti-brane in a strongly curved throat, and the dual field theory of the AdS vacuum with which the construction starts, a question of the type of section~\hyperref[sec:19.5]{19.5}. A single controlled example would refute \eqref{19.6.3}, and it would show that a constant vacuum energy is possible. Observation can decide other questions. Primordial gravitational waves from vacuum fluctuations would contradict \eqref{19.6.10} and would fix the energy of inflation. If dark energy changes with time because a field rolls, we do not live in a vacuum but at a point on a slope of the potential. This slope and the coupling of the field to matter can then be measured. If $w$ remains at $-1$ as the errors decrease, the slope must be small. By \eqref{19.6.16} an error of $0.01$ in $w_0$ corresponds to $\lambda\lesssim0.26$. The simplest explanation is then a constant energy with $\kappa_4^4\Lambda_4\approx10^{-120}$, and in this case string theory has to contain a de Sitter space that lives for at least $10^{10}$ years.

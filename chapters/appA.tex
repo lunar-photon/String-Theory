@@ -1,0 +1,171 @@
+\setcounter{equation}{0}
+\setcounter{figure}{0}
+\numberwithin{equation}{chapter}
+\numberwithin{figure}{chapter}
+
+\chapter{\texorpdfstring{Anti-de Sitter Space}{A Anti-de Sitter Space}} \label{cha:A}
+
+Anti-de Sitter space is the solution of Einstein's equations with the largest possible symmetry for a negative cosmological constant, as Minkowski space is for a vanishing one. The AdS/CFT correspondence uses its isometries, the motion of light and of massive particles in it, and the energies of its fields. All of these follow with little calculation when the space is written as a surface in a flat space with one more dimension.
+
+\subsection*{The Surface and Its Coordinates}
+
+A sphere of radius $L$ is the surface $X\cdot X=L^2$ in a flat space. The rotations about the origin take the surface to itself and are its isometries. Five-dimensional anti-de Sitter space, $\mathrm{AdS}_5$, is obtained in the same way from a flat space with two timelike coordinates $X^{-1},X^0$ and four spacelike coordinates $X^1,\dots,X^4$, as the surface
+\begin{equation}
+	X\cdot X=-(X^{-1})^2-(X^0)^2+(X^1)^2+(X^2)^2+(X^3)^2+(X^4)^2=-L^2 \:. \label{15.A.1}
+\end{equation}
+The linear transformations that preserve this product form the group $\mathrm{SO}(4,2)$. It has one parameter for each plane of the flat space, $\frac{6\cdot5}{2}=15=5+10$, as many as there are translations and Lorentz transformations in five flat dimensions. As on a sphere, the normal at the point $X$ is the vector $X$ itself, since $X\cdot\dif X=0$, and here it is timelike, $X\cdot X<0$. One of the two time directions is therefore normal to the surface, and $\mathrm{AdS}_5$ has a single time. Its curvature follows from that of a sphere by $L^2\to-L^2$,
+\begin{equation}
+	R_{MN}=-\frac{4}{L^2}\,G_{MN} \:, \label{15.A.2}
+\end{equation}
+as in the first line of \eqref{13.8.19}. This solves Einstein's equations without matter for the cosmological constant $-6/L^2$.
+
+For a comparison with a theory in four dimensions we need coordinates that contain the $x^\mu$ of a flat spacetime. They are defined together with a fifth coordinate $z>0$ by
+\begin{equation}
+	X^\mu=\frac{L\,x^\mu}{z} \:, \qquad X^{-1}+X^4=\frac{L^2}{z} \:, \qquad X^{-1}-X^4=\frac{z^2+x^2}{z} \:, \label{15.A.3}
+\end{equation}
+where $\mu=0,\dots,3$ and $x^2=\eta_{\mu\nu}x^\mu x^\nu$. The third relation is the equation of the surface once the first two are given. In these \textbf{Poincar\'e coordinates} the metric is the one found close to the D3-branes in \eqref{13.8.17},
+\begin{equation*}
+	\dif s^2=\frac{L^2}{z^2}\bigl(\eta_{\mu\nu}\dif x^\mu\dif x^\nu+\dif z^2\bigr) \:.
+\end{equation*}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $-(\dif X^{-1})^2+(\dif X^4)^2=-\dif(X^{-1}+X^4)\,\dif(X^{-1}-X^4)$ the metric $\dif X\cdot\dif X$ of the flat space is on the surface
+		\begin{align*}
+			\dif s^2&=\eta_{\mu\nu}\,\dif\Bigl(\frac{Lx^\mu}{z}\Bigr)\dif\Bigl(\frac{Lx^\nu}{z}\Bigr)-\dif\Bigl(\frac{L^2}{z}\Bigr)\,\dif\Bigl(z+\frac{x^2}{z}\Bigr)\\
+			&=\frac{L^2}{z^2}\Bigl(\dif x^2-\frac{2}{z}\,x_\mu\dif x^\mu\,\dif z+\frac{x^2}{z^2}\,\dif z^2\Bigr)+\frac{L^2}{z^2}\,\dif z\Bigl(\dif z+\frac{2}{z}\,x_\mu\dif x^\mu-\frac{x^2}{z^2}\,\dif z\Bigr)\\
+			&=\frac{L^2}{z^2}\bigl(\dif x^2+\dif z^2\bigr)=\frac{L^2}{z^2}\bigl(\eta_{\mu\nu}\dif x^\mu\dif x^\nu+\dif z^2\bigr) \:.
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+\noindent At fixed $z$ the metric describes a flat four-dimensional spacetime, in which an object of extension $\delta x$ along the $x^\mu$ has the proper length $(L/z)\,\delta x$. The isometry
+\begin{equation*}
+	x^\mu\to ax^\mu \:, \quad z\to az \qquad\Longrightarrow\qquad X^\mu\to X^\mu \:, \quad X^{-1}\pm X^4\to a^{\mp1}\,(X^{-1}\pm X^4)
+\end{equation*}
+is a boost in the plane of $X^{-1}$ and $X^4$. It takes an object of extension $\delta x$ at $z$ to one of extension $a\,\delta x$ at $az$. In this sense $z$ is a length scale of the four-dimensional spacetime.
+
+The Poincar\'e coordinates cover only the part of the surface with $X^{-1}+X^4>0$, which is called the \textbf{Poincar\'e patch}. At its edge the redshift factor vanishes, $L/z\to0$ for $z\to\infty$. A body released at rest arrives there after the finite proper time $\pi L/2$, as calculated below \eqref{13.8.18}, so $z=\infty$ is a horizon and the surface continues behind it. Coordinates for the whole surface keep the two times apart from the four spatial directions. With an angle $t/L$ in the plane of $X^{-1}$ and $X^0$, a unit vector $n^i$ in the directions $X^1,\dots,X^4$, and $0\le\theta<\pi/2$, we write
+\begin{equation}
+	X^{-1}=\frac{L\cos(t/L)}{\cos\theta} \:, \qquad X^0=\frac{L\sin(t/L)}{\cos\theta} \:, \qquad X^i=L\tan\theta\;n^i \:. \label{15.A.4}
+\end{equation}
+In these \textbf{global coordinates} the metric is
+\begin{equation}
+	\dif s^2=\frac{1}{\cos^2\theta}\bigl(-\dif t^2+L^2\,\dif\theta^2+L^2\sin^2\theta\;\dif\Omega_3^2\bigr) \:. \label{15.A.8}
+\end{equation}
+In terms of the radius $\varrho=L\tan\theta$ of the three-sphere it takes the static form
+\begin{equation}
+	\dif s^2=-\Bigl(1+\frac{\varrho^2}{L^2}\Bigr)\dif t^2+\Bigl(1+\frac{\varrho^2}{L^2}\Bigr)^{-1}\dif\varrho^2+\varrho^2\,\dif\Omega_3^2 \:, \label{15.A.5}
+\end{equation}
+which is flat for $\varrho\ll L$. On the surface $t$ and $t+2\pi L$ are the same point, so a body at rest would return to its own past. The metric does not require this identification, and we let $t$ run from $-\infty$ to $\infty$. This covering space of the surface is what is meant by AdS space.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The point $(X^{-1},X^0)$ moves on a circle of radius $L/\cos\theta$, and $X^i$ on a three-sphere of radius $L\tan\theta$, so
+		\begin{align*}
+			\dif s^2&=-\frac{L^2}{\cos^2\theta}\,\frac{\dif t^2}{L^2}+L^2\tan^2\theta\;\dif\Omega_3^2+L^2\,(\dif\tan\theta)^2-L^2\Bigl(\dif\frac{1}{\cos\theta}\Bigr)^2\\
+			&=-\frac{\dif t^2}{\cos^2\theta}+L^2\tan^2\theta\;\dif\Omega_3^2+L^2\,\frac{1-\sin^2\theta}{\cos^4\theta}\,\dif\theta^2\\
+			&=\frac{1}{\cos^2\theta}\bigl(-\dif t^2+L^2\,\dif\theta^2+L^2\sin^2\theta\;\dif\Omega_3^2\bigr) \:.
+		\end{align*}
+		With $\varrho=L\tan\theta$ we have $1/\cos^2\theta=1+\varrho^2/L^2$ and $L\,\dif\theta/\cos\theta=\cos\theta\,\dif\varrho$, so
+		\begin{equation*}
+			\dif s^2=-\Bigl(1+\frac{\varrho^2}{L^2}\Bigr)\dif t^2+\Bigl(1+\frac{\varrho^2}{L^2}\Bigr)^{-1}\dif\varrho^2+\varrho^2\,\dif\Omega_3^2 \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\subsection*{Light, Massive Particles and the Boundary}
+
+For light rays $\dif s^2=0$, so the factor $1/\cos^2\theta$ in \eqref{15.A.8} does not affect them, and their paths can be found from the metric in the bracket. This is a solid cylinder with the time $t$ along its axis and $\theta$ as the radius, and at each $\theta$ there is a three-sphere. The boundary of AdS space is its surface $\theta=\pi/2$. A radial light ray has $\dif t=\pm L\,\dif\theta$, and it goes from the center to the boundary in the time
+\begin{equation}
+	t=L\int_0^{\pi/2}\dif\theta=\frac{\pi L}{2} \:, \label{15.A.7}
+\end{equation}
+although the proper distance is infinite, $\int_0^{\pi/2}L\,\dif\theta/\cos\theta=\infty$. If the ray is reflected there, it is back at the center at $t=\pi L$, which is also the time measured by a clock at the center. The Penrose diagrams in Figure~\ref{fig:15.ads} show the difference from flat space, where a light ray ends on future null infinity and does not return. The boundary of AdS space is timelike. A light ray that has reached it can come back, and new signals can enter from it at any time.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.86\textwidth]{figure/fig_A_penrose.pdf}
+	\caption{Penrose diagrams, with opposite directions in space to the left and to the right of the center (dashed line). (a) $\mathrm{AdS}_5$, with $n^4=1$ on the right and $n^4=-1$ on the left. A light ray (red) that leaves the center at $t=0$ is reflected at the boundary at $t=\pi L/2$. A massive particle (black) turns around before the boundary, and both are back at the center at $t=\pi L$. The triangle is the Poincar\'e patch with the horizon $z=\infty$ (blue), and the thin curves are slices of constant $z$. (b) In Minkowski space the light ray and the particle do not return.}
+	\label{fig:15.ads}
+\end{figure}
+
+A massive particle never reaches the boundary. Its motion follows from the isometries, which take every free motion to another one. A particle at rest at the center has $X^i=0$. A boost in the plane of $X^0$ and $X^1$ gives it the velocity $\beta$ there, and its path becomes $X^1=\beta X^0$. In the coordinates \eqref{15.A.4} this is
+\begin{equation}
+	\sin\theta=\beta\sin\frac tL \:. \label{15.A.6}
+\end{equation}
+The particle turns around where $\sin\theta=\beta<1$ and returns to the center at $t=\pi L$, together with the light ray and however large its energy is. For small $\beta$ this is the oscillation in the Newtonian potential $\Phi=\varrho^2/2L^2$, which \eqref{15.A.5} contains as $G_{tt}=-(1+2\Phi)$. The potential attracts all particles to the center. The center can be any point of the space, since the isometries take every point to every other one.
+
+In Poincar\'e coordinates only a part of this motion is seen. By \eqref{15.A.4} the condition $X^{-1}+X^4>0$ is
+\begin{equation}
+	\cos\frac tL+n^4\sin\theta>0 \:, \label{15.A.9}
+\end{equation}
+which in the plane of Figure~\ref{fig:15.ads}(a) is a triangle. Its vertical side is the boundary $z=0$, and the other two sides are the horizon, which is a null surface. A particle at rest at the center moves along $z^2=L^2+(x^0)^2$ in Poincar\'e coordinates. It falls towards the horizon and reaches it at $x^0=\infty$, which is the finite time $t=\pi L/2$, and its return lies outside the patch.
+
+Because light reaches the boundary, the fields have to be prescribed there, and the isometries act on the prescribed functions. This action can be found from the surface \eqref{15.A.1}. Far out on the surface $X=\rho\,q$ with $\rho\to\infty$, and $X\cdot X=-L^2$ becomes $q\cdot q=-L^2/\rho^2\to0$. A point of the boundary is therefore a direction of null vectors $q$,
+\begin{equation}
+	q\cdot q=0 \:, \qquad q\sim\rho\,q \quad(\rho>0) \:, \label{15.A.12}
+\end{equation}
+and $\mathrm{SO}(4,2)$ acts on $q$ as it does on $X$. To measure distances on the boundary, one vector $q$ has to be chosen in each direction. Another choice $\rho\,q$, with a factor $\rho$ that depends on the position, gives
+\begin{equation*}
+	\dif(\rho q)\cdot\dif(\rho q)=\rho^2\,\dif q\cdot\dif q \:,
+\end{equation*}
+because $q\cdot q=0$ and $q\cdot\dif q=0$. The metric of the boundary is thus determined only up to the factor $\rho^2$. An isometry $q\to\Lambda q$ preserves $\dif q\cdot\dif q$ but not the choice of the vectors, and restoring this choice, $\Lambda q\to\rho\,\Lambda q$, gives $\dif q\cdot\dif q\to\rho^2\,\dif q\cdot\dif q$. The isometries of $\mathrm{AdS}_5$ therefore act on its boundary as conformal transformations. The choice $q^{-1}+q^4=L$ belongs to the Poincar\'e coordinates and gives the flat metric $\eta_{\mu\nu}\dif x^\mu\dif x^\nu$. The choice $(q^{-1})^2+(q^0)^2=L^2$ belongs to the global coordinates and gives $-\dif t^2+L^2\,\dif\Omega_3^2$. A conformal field theory does not distinguish between them, apart from a constant in the energy, and it can be considered on flat spacetime as well as on a three-sphere of radius $L$.
+
+\subsection*{The Energies of a Field}
+
+A field is confined in AdS space in the same way as a particle, so its energies are discrete, as in a cavity. The condition that confines it follows from its form near the boundary. For a scalar $\phi$ of mass $m$ in Poincar\'e coordinates, the field equation $\nabla^2\phi=m^2\phi$ is
+\begin{equation*}
+	z^5\,\partial_z\Bigl(\frac{1}{z^3}\,\partial_z\phi\Bigr)+\underbrace{z^2\,\eta^{\mu\nu}\partial_\mu\partial_\nu\phi}_{\text{negligible for }z\to0}=m^2L^2\phi \:,
+\end{equation*}
+so at small $z$ the solutions are $\phi\propto z^s$ with $s(s-4)=m^2L^2$. If $\Delta$ is the larger root, the other one is $4-\Delta$, and the field near the boundary is
+\begin{equation}
+	\phi\;\longrightarrow\;\phi_0(x)\,z^{4-\Delta}+A(x)\,z^\Delta \:, \qquad \Delta(\Delta-4)=m^2L^2 \:. \label{15.A.10}
+\end{equation}
+Since $4-\Delta<\Delta$, the first term dominates for $z\to0$, and its coefficient $\phi_0(x)$ is the function that is prescribed at the boundary. No energy passes through the boundary when $\phi_0=0$.\footnote{The roots are real for $m^2L^2\ge-4$. A scalar with a negative $m^2$ in this range is stable, because its gradient energy in AdS space outweighs the negative potential energy: P. Breitenlohner and D. Z. Freedman, Ann. Phys. 144 (1982) 249. For $-4<m^2L^2<-3$ the condition $A=0$ is possible as well.}
+
+With this condition the state of lowest energy should have no zeros, and it should vanish as $z^\Delta$ at the boundary. A function with these properties is a power of the coordinates of the flat space,
+\begin{equation}
+	\phi=\Bigl(\frac{X^{-1}+\mi X^0}{L}\Bigr)^{-\Delta}=\me^{-\mi\Delta t/L}\cos^\Delta\theta \:, \label{15.A.14}
+\end{equation}
+and it solves the field equation. Its energy is $\Delta/L$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For a constant null vector $q$ the power $(q\cdot X)^{-\Delta}$ solves the wave equation of the flat space,
+		\begin{equation*}
+			\frac{\partial}{\partial X}\cdot\frac{\partial}{\partial X}\,(q\cdot X)^{-\Delta}=\Delta(\Delta+1)\;q\cdot q\;(q\cdot X)^{-\Delta-2}=0 \:.
+		\end{equation*}
+		We write $X=RY$ with $Y\cdot Y=-1$, so that $R$ is the distance from the origin. The metric is $-\dif R^2+R^2\,\dif Y\cdot\dif Y$, and $R=L$ is the surface \eqref{15.A.1}. With $\nabla^2$ the Laplacian on the surface,
+		\begin{align*}
+			0&=\Bigl[-\frac{1}{R^5}\,\partial_R\bigl(R^5\,\partial_R\bigr)+\frac{L^2}{R^2}\,\nabla^2\Bigr]R^{-\Delta}\,(q\cdot Y)^{-\Delta}\\
+			\Longrightarrow\quad L^2\,\nabla^2(q\cdot X)^{-\Delta}&=\Delta(\Delta-4)\,(q\cdot X)^{-\Delta} \:,
+		\end{align*}
+		because $R^{-5}\partial_R(R^5\partial_RR^{-\Delta})=\Delta(\Delta-4)R^{-\Delta-2}$. This is the field equation with $m^2L^2=\Delta(\Delta-4)$. For the real null vector of a point $x'^\mu$ of the boundary, with $q^{-1}+q^4=L$, we have
+		\begin{equation*}
+			-2\,q\cdot X=\frac Lz\,\bigl(z^2+(x-x')^2\bigr) \:,
+		\end{equation*}
+		so $\bigl[z/(z^2+(x-x')^2)\bigr]^\Delta$ is a solution. It is the one used for correlation functions in section~\hyperref[sec:15.D]{\ref*{sec:15.D}}. The null vector with $q^{-1}=1/L$, $q^0=\mi/L$ and $q^i=0$ is complex, and with \eqref{15.A.4}
+		\begin{equation*}
+			(-q\cdot X)^{-\Delta}=\Bigl(\frac{X^{-1}+\mi X^0}{L}\Bigr)^{-\Delta}=\Bigl(\frac{\me^{\mi t/L}}{\cos\theta}\Bigr)^{-\Delta}=\me^{-\mi\Delta t/L}\cos^\Delta\theta \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The isometries lead from this state to all others in steps of $\pm1/L$, and the energies are
+\begin{equation}
+	\omega L=\Delta+\ell+2n \:, \qquad \ell,n=0,1,2,\dots \:, \label{15.A.11}
+\end{equation}
+where $\ell$ is the degree of the harmonic function on the three-sphere and $n$ is the number of zeros in the radial direction.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The time $t/L$ is the angle in the plane of $X^{-1}$ and $X^0$, so $X^{-1}\pm\mi X^0\propto\me^{\pm\mi t/L}$ by \eqref{15.A.4}. The rotations that mix one of these combinations with the four $X^i$ therefore change the energy by $\pm1/L$. Four of them raise it. They commute with each other and form a vector $P_i$ under the rotations of the $X^i$. The part of $P_{i_1}\cdots P_{i_\ell}$ that is symmetric and traceless in $i_1,\dots,i_\ell$ gives a harmonic function of degree $\ell$ on the three-sphere. The explicit solutions of the radial equation, which are hypergeometric functions, show that all states are obtained in this way from the lowest state $\lvert\Delta\rangle$. With $\ell+2n$ factors of $P_i$ the states and their energies are
+		\begin{equation*}
+			(P_jP_j)^n\,P_{i_1}\cdots P_{i_\ell}\,\lvert\Delta\rangle \:, \qquad \omega L=\Delta+\ell+2n \:, \qquad \ell,n=0,1,2,\dots \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+For a heavy field these are the energies of a particle in the potential $\Phi$. When $mL\gg1$, the root is $\Delta\simeq mL+2$ and
+\begin{equation*}
+	\omega\simeq m+\frac1L\,(\ell+2n+2) \:.
+\end{equation*}
+The first term is the rest energy. The second is the spectrum of a harmonic oscillator of frequency $1/L$ in four dimensions, with the zero-point energy $4\cdot\frac12\cdot\frac1L$. The levels have equal distances because the period of the classical motion \eqref{15.A.6} does not depend on its amplitude.
+
+A conformal field theory in four dimensions has the same energies when its space is a three-sphere of radius $L$. An operator of dimension $\Delta$ then creates a state of energy $\Delta/L$ above the vacuum, as an operator in two dimensions does on a circle. Each derivative raises the dimension by 1 and the energy by $1/L$, so the operators $(\partial^2)^n\,\partial_{\mu_1}\cdots\partial_{\mu_\ell}\mathcal O$, symmetric and traceless in $\mu_1,\dots,\mu_\ell$, have the energies \eqref{15.A.11}. The states of one particle in $\mathrm{AdS}_5$ thus correspond to an operator and its derivatives. The relation $\Delta(\Delta-4)=m^2L^2$ between the mass of the particle and the dimension of the operator follows from the symmetry alone.

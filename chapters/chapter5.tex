@@ -5,31 +5,35 @@
 
 \chapter{\texorpdfstring{The String $S$-matrix}{5 The string S-matrix}} \label{cha:5}
 
-In Chapter~\hyperref[cha:3]{3}, we expressed the $S$-matrix as a path integral over two-dimensional compact surfaces with vertex operators. In this chapter, we will reduce this path integral to a gauge-fixed form.
+In Chapter~\hyperref[cha:3]{3}, we expressed the $S$-matrix as a path integral over two-dimensional compact surfaces with vertex operators. This path integral still contains an integral over all metrics on each surface, and most of it is gauge redundancy. In Section~\ref{sec:3.3} we counted three gauge functions for the three components of the metric and concluded that the metric can be fixed completely. That argument was local, because it solved differential equations in a small region. A compact surface closes on itself, and a solution must agree with itself after going around the surface. For this reason a finite number of parameters of the metric cannot be removed, and a finite number of symmetries remain unfixed. In this chapter, we will reduce the path integral to a gauge-fixed form, in which the integral over all metrics is replaced by an ordinary integral over these parameters.
 
 \section{The Circle and the Torus}\label{sec:5.1}
 
-We identify a gauge slice, as shown in figure 3.7, as a choice of one configuration from each ($\text{diff} \times \text{Weyl}$) equivalence class. Locally, we achieve this by fixing the metric. However, globally, there exists a slight mismatch between the space of metrics and the worldsheet gauge group.
+We want to identify a gauge slice, a choice of one configuration from each ($\text{diff} \times \text{Weyl}$) equivalence class, as shown in Figure~\ref{Fig:3.7}. Locally, we achieved this by fixing the metric. Globally, however, there is a slight mismatch between the space of metrics and the worldsheet gauge group.
 
-Once again, the point particle serves as an excellent illustration. We wish to calculate the Euclidean path integral:
+Once again, the point particle is a good illustration. We want to calculate the Euclidean path integral
 \begin{equation}
 	\int[d e d X] \exp \left[-\frac{1}{2} \int d \tau\left(e^{-1} \dot{X}^{\mu} \dot{X}_{\mu}+e m^{2}\right)\right]
 \end{equation}
-Consider paths that form closed loops in spacetime, so the topology is a circle. The parameter $\tau$ takes values between 0 and 1, where the endpoints are equivalent. That is, $X^{\mu}(\tau)$ and $e(\tau)$ are periodic on $0 \leq \tau \leq 1$. The einbein $e(\tau)$ has one component, and there exists a local symmetry that completely determines the einbein.
+We consider paths that form closed loops in spacetime, such as the worldline of a particle in the loop of a Feynman diagram, so the topology is a circle. The parameter $\tau$ runs from 0 to 1, and the endpoints are identified. That is, $X^{\mu}(\tau)$ and $e(\tau)$ are periodic on $0 \leq \tau \leq 1$. The einbein $e(\tau)$ has one component, and $e\,d\tau$ is the element of length on the worldline. There is also one local symmetry, the choice of the parameter $\tau$. As for the string, this is just enough local symmetry to fix the einbein completely.
 
 The einbein transforms as $e^{\prime} d \tau^{\prime}=e d \tau$, so the gauge choice $e^{\prime}=1$ yields a differential equation for $\tau^{\prime}(\tau)$:
 \begin{equation}
 	\frac{\partial \tau^{\prime}}{\partial \tau}=e(\tau)
 \end{equation}
-Integrating this with the boundary condition $\tau^{\prime}(0)=0$ determines:
+Integrating this with the boundary condition $\tau^{\prime}(0)=0$ gives
 \begin{equation}
 	\tau^{\prime}(\tau)=\int_{0}^{\tau} d \tau^{\prime \prime} e\left(\tau^{\prime \prime}\right)
 \end{equation}
-The problem is that, in general, $\tau^{\prime}(1) \neq 1$, so periodicity is not preserved. In fact,
+The problem is that, in general, $\tau^{\prime}(1) \neq 1$, so the periodicity is not preserved. In fact,
 \begin{equation}
 	\tau^{\prime}(1)=\int_{0}^{1} d \tau e(\tau)=l
 \end{equation}
-is the invariant length of the circle. Therefore, we cannot set $e^{\prime}=1$ while keeping the coordinate range invariant. We can either keep the coordinate range fixed and let $e^{\prime}$ be a constant value $e^{\prime}=l$, or let $e^{\prime}=1$ and allow the coordinate range to vary:
+is the invariant length of the circle. Therefore, we cannot set $e^{\prime}=1$ and keep the coordinate range fixed. On the fixed range we can still make the einbein constant, with
+\begin{equation*}
+	\tau^{\prime}(\tau)=\frac{1}{l}\int_{0}^{\tau} d \tau^{\prime \prime} e\left(\tau^{\prime \prime}\right)\:,\qquad \tau^{\prime}(1)=1\:,\qquad e^{\prime}=e\left(\frac{\partial\tau^{\prime}}{\partial\tau}\right)^{-1}=l\:.
+\end{equation*}
+So we can either keep the coordinate range fixed and let $e^{\prime}$ be the constant value $e^{\prime}=l$, or let $e^{\prime}=1$ and allow the coordinate range to vary:
 \begin{subequations}
 	\begin{equation}
 		e^{\prime}=l, \quad 0 \leq \tau \leq 1
@@ -39,46 +43,60 @@ is the invariant length of the circle. Therefore, we cannot set $e^{\prime}=1$ w
 		e^{\prime}=1, \quad 0 \leq \tau \leq l
 	\end{equation}\label{5.1.5}
 \end{subequations}
-In either case, after fixing the gauge invariance, we are left with an ordinary integral over $l$.
+In either case, after fixing the gauge invariance, we are left with an ordinary integral over $l$. Field theory shows that this integral has to be there. On an open worldline, $l$ is the Schwinger parameter, whose integral produces the propagator of the particle,
+\begin{equation*}
+	\int_{0}^{\infty}dl\,\exp\left[-\frac{1}{2}\left(k^{2}+m^{2}\right)l\right]=\frac{2}{k^{2}+m^{2}}\:,
+\end{equation*}
+and the region of small $l$ contains the short distances.
 
-In other words, not all einbeins on a circle are equivalent. There exists a single-parameter family of inequivalent einbeins, parameterized by $l$. The two descriptions in (5.1.5) both have analogs in string theory. Actually, we will use a description similar to (5.1.5a) to define the path integral, where the fields are functions on a fixed coordinate range, and then transform to a description like (5.1.5b), where the metric is fixed and the moduli are encoded within the coordinate range.
+In other words, not all einbeins on a circle are equivalent. There is a one-parameter family of inequivalent einbeins, parameterized by $l$. A parameter of the metric that no gauge transformation can change is called a modulus. The two descriptions in (5.1.5) both have analogs in string theory. We will use a description like (5.1.5a) to define the path integral, where the fields are functions on a fixed coordinate range. We then transform to a description like (5.1.5b), where the metric is fixed and the moduli are encoded in the coordinate range.
 
 There is a second difficulty related to gauge fixing. The condition $e = \text{constant}$ is preserved by rigid translations:
 \begin{equation}
 	\tau \rightarrow \tau+v \bmod 1
 \end{equation}
-That is, on a circle, we cannot say where the origin is. Consequently, fixing the metric leaves a small portion of unfixed local symmetry, resulting in a mismatch in both directions. There are metrics that no gauge transformation turns into one another, and there are gauge transformations that the choice of metric leaves unfixed.
+That is, nothing on the circle tells us where to put the origin. Fixing the metric therefore leaves a small part of the local symmetry unfixed, and the mismatch goes in both directions. There are metrics that no gauge transformation turns into one another, and there are gauge transformations that the choice of metric leaves unfixed. For the circle there is one parameter of each kind, the length $l$ and the translation $v$.
 
-Moving to strings, we take the torus as an example, where the same difficulties arise. Starting from the coordinate region:
+Moving to strings, we take the torus as an example, where the same difficulties arise. It is the worldsheet of a closed string that propagates and returns to itself, the analog of the closed worldline. We start from the coordinate region
 \begin{equation}
 	0 \leq \sigma^{1} \leq 2 \pi, \quad 0 \leq \sigma^{2} \leq 2 \pi
 \end{equation}
-where $X^{\mu}\left(\sigma^{1}, \sigma^{2}\right)$ and $g_{a b}\left(\sigma_{1}, \sigma_{2}\right)$ are periodic in both directions. Equivalently, we can view this as point equivalence on the $\sigma$ plane:
+where $X^{\mu}\left(\sigma^{1}, \sigma^{2}\right)$ and $g_{a b}\left(\sigma^{1}, \sigma^{2}\right)$ are periodic in both directions. Equivalently, we can identify points of the $\sigma$ plane:
 \begin{equation}
 	\left(\sigma^{1}, \sigma^{2}\right) \cong\left(\sigma^{1}, \sigma^{2}\right)+2 \pi(m, n)\label{5.1.8}
 \end{equation}
-where $m, n$ are integers.
+where $m, n$ are integers. The points identified with the origin form a lattice, and the torus is the plane in which points that differ by a lattice vector are the same.
 
-To what extent is the field space $\text{diff} \times \text{Weyl}$ redundant? The theorem is that it is impossible to transform a general metric into a unit form through a $\text{diff} \times \text{Weyl}$ transformation that keeps the periodicity (5.1.7) invariant, but it can be transformed into:
+To what extent is the space of metrics $\text{diff} \times \text{Weyl}$ redundant? The result is that a $\text{diff} \times \text{Weyl}$ transformation that keeps the periodicity (5.1.7) cannot bring a general metric to unit form, but it can bring it to the form
 \begin{equation}
 	d s^{2}=\left|d \sigma^{1}+\tau d \sigma^{2}\right|^{2};\qquad g_{ab}=\begin{bmatrix}
 		1 & \Re{\tau}\\
 		\Re{\tau} & |\tau|^2
 	\end{bmatrix}\label{5.1.9}
 \end{equation}
-where $\tau$ is a complex constant. When $\tau=i$, this is the unit metric $\delta_{a b}$.
+where $\tau$ is a complex constant. When $\tau=i$, this is the unit metric $\delta_{a b}$. The constant $\tau$ takes the place of $l$. The worldline parameter used the same letter, but the two are not related.
 
-To see this, we repeat the steps used in the local discussion of section \ref{sec:3.3}. First, we can make the metric flat through a Weyl transformation satisfying $2 \nabla^{2} \omega=R$. By expanding the eigenmodes of $\nabla^{2}$, it can be seen that under periodic boundary conditions, there is a unique solution for $\omega$ up to an additive constant. What is important here is $\int d^{2} \sigma g^{1 / 2} R$, which is $4 \pi$ times the Euler number, and for a torus, this is zero. Afterwards, a transformation to new coordinates $\tilde{\sigma}^{a}$ turns the metric into unit form. However, just as in the point particle case, there is no guarantee that this reflects the original periodicity. Instead, we may now have:
+To see this, we repeat the steps of the local discussion in Section~\ref{sec:3.3}. First, we make the metric flat through a Weyl transformation satisfying $2 \nabla^{2} \omega=R$. This is Poisson's equation with $R$ in the place of the charge density. On a compact surface the field lines have nowhere to end except on other charges, so a solution requires that the total charge is zero. We see this by expanding in the eigenfunctions of $\nabla^{2}$, where $f_{0}$ is constant and $\lambda_{0}=0$:
+\begin{equation*}
+	\nabla^{2}f_{n}=-\lambda_{n}f_{n}\:,\qquad \omega=\sum_{n}\omega_{n}f_{n}\:,\quad R=\sum_{n}R_{n}f_{n}\qquad\Rightarrow\qquad -2\lambda_{n}\omega_{n}=R_{n}\:.
+\end{equation*}
+For $n=0$ this requires $R_{0}=0$ and leaves $\omega_{0}$ free. With periodic boundary conditions there is thus a unique solution for $\omega$ up to an additive constant. It is important here that $\int d^{2} \sigma g^{1 / 2} R$, which is $4 \pi$ times the Euler number, is zero for a torus.
+
+A transformation to new coordinates $\tilde{\sigma}^{a}$ then turns the metric into unit form. Just as for the point particle, however, there is no guarantee that this respects the original periodicity. Instead, we may now have
 \begin{equation}
 	\tilde{\sigma}^{a} \cong \tilde{\sigma}^{a}+2 \pi\left(m u^{a}+n v^{a}\right)
 \end{equation}
-where $u^{a}, v^{a}$ are general translations. By rotating and scaling the coordinate system, accompanied by an $\omega$ shift that keeps the metric normalized, we can always set $u=(1,0)$. This leaves two parameters, the components of $v$.
+where $u^{a}, v^{a}$ are general translations. The metric is now as simple as possible, and all information about it is in the two vectors that span the lattice. By rotating and scaling the coordinate system, accompanied by a shift of $\omega$ that keeps the metric normalized, we can always set $u=(1,0)$. This leaves two parameters, the components of $v$. These two cannot be removed. If we write $u$ and $v$ as complex numbers $u^{1}+iu^{2}$ and $v^{1}+iv^{2}$, a rotation and a scaling act together as one complex factor $\lambda$,
+\begin{equation*}
+	u\to\lambda u\:,\quad v\to\lambda v\:,\qquad \frac{v}{u}=\frac{|v|}{|u|}\,\mathrm{e}^{i\theta}\to\frac{v}{u}\:,
+\end{equation*}
+where $\theta$ is the angle between the two vectors. The size and the orientation of the lattice can be changed, but its shape, given by the angle $\theta$ and the ratio $|v|/|u|$, cannot. A Weyl transformation that depends on the position does not help, because the metric would no longer be flat.
 
-Defining $w=\tilde{\sigma}^{1}+i \tilde{\sigma}^{2}$, the metric is $d w d \bar{w}$ and the periodicity is:
+Defining $w=\tilde{\sigma}^{1}+i \tilde{\sigma}^{2}$, the metric is $d w d \bar{w}$ and the periodicity is
 \begin{equation}
 	w \cong w+2 \pi(m+n \tau)\label{5.1.11}
 \end{equation}
-where $\tau=v^{1}+i v^{2}$. The torus is a parallelogram with periodic boundary conditions in the $w$ plane, as shown in figure (\ref{Fig5.1}).
+where $\tau=v^{1}+i v^{2}$, the ratio $v/u$ for $u=1$. The torus is a parallelogram with periodic boundary conditions in the $w$ plane, as shown in Figure~\ref{Fig5.1}. For the string we take $\operatorname{Re}w$ as the position along a closed string of length $2\pi$ and $\operatorname{Im}w$ as the Euclidean time. The string propagates for the time $2\pi\operatorname{Im}\tau$, is shifted along itself by $2\pi\operatorname{Re}\tau$, and is then joined to its beginning. So $\operatorname{Im}\tau$ corresponds to the length $l$ of the worldline. The shift has no analog there, because a point cannot be rotated.
 
 \begin{figure}[!htbp]
 	\begin{center}
@@ -87,19 +105,41 @@ where $\tau=v^{1}+i v^{2}$. The torus is a parallelogram with periodic boundary 
 	\end{center}
 \end{figure}
 
-Alternatively, using $\sigma^{a}$, $w=\sigma^{1}+\tau \sigma^{2}$ is defined. The original periodicity is preserved, but the metric takes the more general form \eqref{5.1.9}. The integration over the metric reduces to two integrals over the real and imaginary parts of $\tau$. The metric \eqref{5.1.9} is invariant under complex conjugation of $\tau$ and degenerates for real $\tau$, so we can focus our attention on $\operatorname{Im} \tau > 0$. Just as in the circular case \eqref{5.1.5}, we can put these parameters into the metric \eqref{5.1.9} or the periodicity \eqref{5.1.11}. The parameter $\tau$ is called a Teichmüller parameter or, more commonly, a modulus.
+Alternatively, we define $\sigma^{a}$ by $w=\sigma^{1}+\tau \sigma^{2}$. The original periodicity \eqref{5.1.8} is then preserved, but the metric takes the more general form \eqref{5.1.9}. The integration over the metric reduces to two ordinary integrals over the real and imaginary parts of $\tau$. The metric \eqref{5.1.9} is invariant under complex conjugation of $\tau$, and it degenerates for real $\tau$, where the parallelogram collapses to a line and $\det g=(\operatorname{Im}\tau)^{2}=0$, so we can restrict our attention to $\operatorname{Im} \tau > 0$. Just as for the circle \eqref{5.1.5}, we can put these parameters into the metric \eqref{5.1.9} or into the periodicity \eqref{5.1.11}. The parameter $\tau$ is called a Teichmüller parameter or, more commonly, a modulus.
 
-Unlike the point particle, there is no simple invariant expression for $\tau$ analogous to the invariant length of a circle. There is some additional redundancy that has no analog in the point particle case. The value $\tau+1$ generates the same equivalence set (5.1.11) as $\tau$, replacing $(m, n) \rightarrow(m-n, n)$. The same is true for $-1 / \tau$, defining $w^{\prime}=\tau w$ and replacing $(m, n) \rightarrow(n,-m)$. Repeated use of these two transformations,
+Unlike for the point particle, there is no simple invariant expression for $\tau$ analogous to the invariant length of a circle. The torus is given by its lattice, but $\tau$ is the ratio of two vectors that span this lattice, and they can be chosen in many ways. This is an additional redundancy that has no analog in the point particle case. The value $\tau+1$ generates the same set of identifications (5.1.11) as $\tau$, replacing $(m, n) \rightarrow(m-n, n)$. The same is true for $-1 / \tau$, defining $w^{\prime}=\tau w$ and replacing $(m, n) \rightarrow(n,-m)$. In Figure~\ref{Fig5.1b}, the lattice is the same in all three cases, and only the choice of the two vectors differs. The modulus is the ratio of the second vector (red) to the first (blue). In (c) the two vectors exchange their roles, so that $2\pi\tau$ becomes the direction along the string. Under $w^{\prime}=\tau w$ the two vectors of a torus with modulus $-1/\tau$ become the vectors in (c), $2\pi\to2\pi\tau$ and $-2\pi/\tau\to-2\pi$. Repeated use of these two transformations,
 \begin{equation}
 	T: \quad \tau^{\prime}=\tau+1, \quad S: \tau^{\prime}=-1 / \tau
 \end{equation}
-generates:
+generates
 \begin{equation}
 	\tau^{\prime}=\frac{a \tau+b}{c \tau+d}\label{5.1.13}
 \end{equation}
-where $a, b, c, d$ are integers satisfying $a d-b c=1$.
+where $a, b, c, d$ are integers satisfying $a d-b c=1$. These are all possible choices of the two vectors. The new vectors belong to the lattice, so their components are integers,
+\begin{equation*}
+	2\pi\to2\pi(c\tau+d)\:,\qquad 2\pi\tau\to2\pi(a\tau+b)\:,
+\end{equation*}
+and their ratio is $\tau^{\prime}$. They span the whole lattice only if the new parallelogram has the same area as the old one, and the ratio of the two areas is $ad-bc$.
 
-We can also consider it as follows: the transformation
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.9\textwidth]{figure/fig_5_1b.pdf}\\
+		\caption{One lattice in the $w$ plane with three choices of the two vectors. The first vector is blue, the second is red, and the shaded parallelogram is the torus. (a) The vectors $2\pi$ and $2\pi\tau$, with modulus $\tau$. (b) The vectors $2\pi$ and $2\pi(\tau+1)$, with modulus $\tau+1$. (c) The vectors $2\pi\tau$ and $-2\pi$, with modulus $-1/\tau$.}\label{Fig5.1b}
+	\end{center}
+\end{figure}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		If we write the coefficients in \eqref{5.1.13} as a matrix, carrying out two transformations one after the other corresponds to the product of their matrices. Acting from the left,
+		\begin{align*}
+			T^{n}&=\begin{bmatrix}1&n\\0&1\end{bmatrix}\:,& T^{n}\begin{bmatrix}a&b\\c&d\end{bmatrix}&=\begin{bmatrix}a+nc&b+nd\\c&d\end{bmatrix}\:,\\
+			S&=\begin{bmatrix}0&-1\\1&0\end{bmatrix}\:,& S\begin{bmatrix}a&b\\c&d\end{bmatrix}&=\begin{bmatrix}-c&-d\\a&b\end{bmatrix}\:.
+		\end{align*}
+		If $c\neq0$, there is an $n$ with $|a+nc|<|c|$, and $S$ then puts this smaller number in the place of $c$. We repeat this until $c=0$, as in the calculation of a greatest common divisor. The condition $ad-bc=1$ then gives $a=d=\pm1$, so what remains is $\tau^{\prime}=\tau\pm b$, a power of $T$. The original transformation is obtained by reversing these steps. The matrices satisfy $S^{2}=(ST)^{3}=-1$, and since a common sign of $a,b,c,d$ cancels in \eqref{5.1.13}, both products leave $\tau$ unchanged.
+	\end{proof}
+\end{tcolorbox}
+
+We can also think about this as a change of coordinates on a fixed torus. The transformation
 \begin{equation}
 	\left[\begin{array}{l}
 		\sigma^{1} \\
@@ -112,9 +152,18 @@ We can also consider it as follows: the transformation
 		\sigma^{\prime 2}
 	\end{array}\right]\label{5.1.14}
 \end{equation}
-turns the $\sigma$ metric \eqref{5.1.9} into the same form of metric in $\sigma^{\prime}$ but with modulus $\tau^{\prime}$. This is a diffeomorphism mapping of the torus. Since $a d-b c=1$, it is a one-to-one mapping and preserves the periodicity \eqref{5.1.8}. However, it cannot be obtained from a continuous infinitesimal transformation starting from the identity---it is a so-called large coordinate transformation. Curve $A$ in coordinates $\sigma$ maps to a curve in $\sigma^{\prime}$ that runs $a$ times along the $A^{\prime}$ direction and $-c$ times along the $B^{\prime}$ direction.
+turns the $\sigma$ metric \eqref{5.1.9} into a metric of the same form in $\sigma^{\prime}$, but with modulus $\tau^{\prime}$:
+\begin{equation*}
+	\sigma^{1}+\tau\sigma^{2}=(c\tau+d)\,\sigma^{\prime1}+(a\tau+b)\,\sigma^{\prime2}\qquad\Rightarrow\qquad ds^{2}=\underbrace{|c\tau+d|^{2}}_{\text{Weyl}}\,\left|d\sigma^{\prime1}+\tau^{\prime}d\sigma^{\prime2}\right|^{2}\:.
+\end{equation*}
+A Weyl transformation removes the constant factor. This is a diffeomorphism of the torus. Since $a d-b c=1$, the inverse matrix also has integer entries, and so the mapping is one-to-one and preserves the periodicity \eqref{5.1.8}. However, it cannot be built up from infinitesimal transformations starting from the identity. It is a so-called large coordinate transformation. Curve $A$ in the coordinates $\sigma$, which consists of the points $(\sigma^{1},\sigma^{2})=(s,0)$ with $0\leq s\leq2\pi$, has $(\sigma^{\prime1},\sigma^{\prime2})=(as,-cs)$. It therefore maps to a curve in $\sigma^{\prime}$ that runs $a$ times along the $A^{\prime}$ direction and $-c$ times along the $B^{\prime}$ direction. These winding numbers are integers, so they cannot change under a continuous deformation of the coordinates that starts from the identity. For $T$ this can be seen directly. We cut the torus along $A$, rotate one edge by a full turn, and join the edges again. Every point of the edge returns to its place, but a curve along $B$ now also winds once around $A$.
 
-These large coordinate transformations form the group $SL(2, \mathbf{Z})$. The group on the $\tau$ plane is $SL(2, \mathbf{Z}) / \mathbf{Z}_{2} = PSL(2, \mathbf{Z})$, because if the signs of $a, b, c, d$ are all flipped, $\tau^{\prime}$ remains invariant. The group of transformations \eqref{5.1.14} is called the modular group. Using the modular transformation \eqref{5.1.13}, it can be proved that every $\tau$ is equivalent to exactly one point in the region $F_{0}$ shown in figure (\ref{Fig5.2}), apart from points on the boundary.
+These large coordinate transformations form the group $SL(2, \mathbf{Z})$, the $2\times2$ matrices with integer entries and determinant 1. The group on the $\tau$ plane is $SL(2, \mathbf{Z}) / \mathbf{Z}_{2} = PSL(2, \mathbf{Z})$, because $\tau^{\prime}$ does not change if the signs of $a, b, c, d$ are all flipped. The group of transformations \eqref{5.1.14} is called the modular group. A function with $f(\tau^{\prime})=f(\tau)$ for all these transformations is called modular invariant. Since $\tau$ and $\tau^{\prime}$ describe the same torus, the integrand of a string amplitude, together with the measure $d^{2}\tau$, must be modular invariant. For the same reason each torus should be counted only once in the integral over $\tau$.
+
+Using the modular transformation \eqref{5.1.13}, one can show that every $\tau$ is equivalent to exactly one point in the region $F_{0}$ shown in Figure~\ref{Fig5.2}, apart from points on the boundary. For the lattice, this means that we take its two shortest vectors. We choose the shortest lattice vector as the first one and rescale it to $2\pi$, and we choose the shortest vector in any other direction as $2\pi\tau$, with $\operatorname{Im}\tau>0$. Then $|\tau|\geq1$, and $2\pi(\tau\pm1)$ is not shorter than $2\pi\tau$, which gives $|\operatorname{Re}\tau|\leq\frac{1}{2}$. The region is therefore
+\begin{equation}
+	-\frac{1}{2} \leq \operatorname{Re} \tau \leq \frac{1}{2}, \quad|\tau| \geq 1
+\end{equation}
 
 \begin{figure}[!htbp]
 	\begin{center}
@@ -123,47 +172,93 @@ These large coordinate transformations form the group $SL(2, \mathbf{Z})$. The g
 	\end{center}
 \end{figure}
 
-\begin{equation}
-	-\frac{1}{2} \leq \operatorname{Re} \tau \leq \frac{1}{2}, \quad|\tau| \geq 1
-\end{equation}
-The boundary points are equivalent in pairs, as the figure shows. $F_{0}$ is called a fundamental region of the upper half-plane modulo $PSL(2, \mathbf{Z})$. Because the boundaries are identified, $F_{0}$ can be considered rolled up, open only at $\operatorname{Im} \tau \rightarrow \infty$. The fundamental region $F_{0}$ is a representation of the moduli space of ($\text{diff} \times \text{Weyl}$) inequivalent metrics.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		\textit{At least one point.} With the two vectors chosen as above, $|\tau|\geq1$ and $|\tau\pm1|^{2}-|\tau|^{2}=1\pm2\operatorname{Re}\tau\geq0$. It remains to see that $2\pi$ and $2\pi\tau$ span the whole lattice. If they did not, we could subtract integer multiples of them from a missing vector and find a lattice vector $2\pi(x+y\tau)\neq0$ with $|x|,|y|\leq\frac{1}{2}$. Since the two directions differ,
+		\begin{equation*}
+			|x+y\tau|<\frac{1}{2}\bigl(1+|\tau|\bigr)\leq|\tau|\qquad (x,y\neq0)\:,
+		\end{equation*}
+		and for $x=0$ or $y=0$ the length is at most $\frac{1}{2}|\tau|$ or $\frac{1}{2}$. In each case this vector would have been chosen in the place of $2\pi\tau$ or $2\pi$.
 
-There are further difficulties, as with the point particle. Requiring the metric to take the form (5.1.9) where $\tau$ is in a given fundamental region does not fix all $\text{diff} \times \text{Weyl}$ invariance. The metric and periodicity are invariant under rigid translations:
+		\textit{At most one point.} The imaginary part of \eqref{5.1.13} is
+		\begin{equation*}
+			\operatorname{Im}\tau^{\prime}=\frac{\operatorname{Im}\,(a\tau+b)(c\bar\tau+d)}{|c\tau+d|^{2}}=\frac{(ad-bc)\operatorname{Im}\tau}{|c\tau+d|^{2}}=\frac{\operatorname{Im}\tau}{|c\tau+d|^{2}}\:.
+		\end{equation*}
+		Inside $F_{0}$ we have $|\tau|>1$ and $|\operatorname{Re}\tau|<\frac{1}{2}$, so for $c\neq0$
+		\begin{equation*}
+			|c\tau+d|^{2}=c^{2}|\tau|^{2}+2cd\operatorname{Re}\tau+d^{2}>c^{2}-|cd|+d^{2}=\bigl(|c|-|d|\bigr)^{2}+|cd|\geq1\:,
+		\end{equation*}
+		and $\operatorname{Im}\tau^{\prime}<\operatorname{Im}\tau$. If $\tau^{\prime}$ were inside $F_{0}$ as well, the inverse transformation, whose lower left entry is $-c$, would give $\operatorname{Im}\tau<\operatorname{Im}\tau^{\prime}$ in the same way. So $c=0$ and $\tau^{\prime}=\tau\pm b$, and two such points lie inside $F_{0}$ only for $b=0$.
+	\end{proof}
+\end{tcolorbox}
+
+The boundary points are equivalent in pairs, as the figure shows: $T$ takes I to I', and $S$ takes II to II'. $F_{0}$ is called a fundamental region of the upper half-plane modulo $PSL(2, \mathbf{Z})$. It contains one representative of each torus, just as the first Brillouin zone of a crystal contains one representative of each set of equivalent momenta. Because the boundaries are identified, $F_{0}$ can be considered rolled up, open only at $\operatorname{Im} \tau \rightarrow \infty$. The fundamental region $F_{0}$ is one representation of the moduli space of ($\text{diff} \times \text{Weyl}$) inequivalent metrics.
+
+The region $F_{0}$ does not reach the real axis. At its lowest points $|\operatorname{Re}\tau|=\frac{1}{2}$ and $|\tau|=1$, so $\operatorname{Im}\tau\geq\frac{1}{2}\sqrt{3}$ everywhere. For the point particle the integral extends to $l=0$, and the ultraviolet divergences of field theory come from this end. For the string, small $\operatorname{Im}\tau$ would be the corresponding region, in which it propagates only for a short time. But a parallelogram with a short side can be read in the other direction, with the short side as the string, for example
+\begin{equation*}
+	\tau=i\epsilon\qquad\cong\qquad -\frac{1}{\tau}=\frac{i}{\epsilon}\:.
+\end{equation*}
+A short propagation time for a string of length $2\pi$ is therefore the same torus as a long propagation time, and it is already counted at large $\operatorname{Im}\tau$. The torus amplitude has no ultraviolet region. This is seen explicitly in Section~\ref{sec:7.3}, where the integrals over $F_{0}$ and over the region of field theory are compared.
+
+The measure on the moduli space must respect the redundancy as well. With $\tau=\tau_{1}+i\tau_{2}$, the area element $d\tau_{1}d\tau_{2}$ is not modular invariant, but
+\begin{equation*}
+	\tau_{2}^{\prime}=\frac{\tau_{2}}{|c\tau+d|^{2}}\:,\quad \frac{d\tau^{\prime}}{d\tau}=\frac{1}{(c\tau+d)^{2}}\qquad\Rightarrow\qquad \frac{d\tau_{1}^{\prime}\,d\tau_{2}^{\prime}}{\tau_{2}^{\prime2}}=\frac{d\tau_{1}\,d\tau_{2}}{\tau_{2}^{2}}\:.
+\end{equation*}
+In this measure the moduli space has a finite area, although it extends to $\tau_{2}\to\infty$:
+\begin{equation*}
+	\int_{F_{0}}\frac{d\tau_{1}\,d\tau_{2}}{\tau_{2}^{2}}=\int_{-1/2}^{1/2}d\tau_{1}\int_{\sqrt{1-\tau_{1}^{2}}}^{\infty}\frac{d\tau_{2}}{\tau_{2}^{2}}=\int_{-1/2}^{1/2}\frac{d\tau_{1}}{\sqrt{1-\tau_{1}^{2}}}=\frac{\pi}{3}\:.
+\end{equation*}
+If the rest of the integrand is finite at every $\tau$ in $F_{0}$, the integral can therefore diverge only at $\tau_{2}\to\infty$, where the string propagates for a long time.
+
+There is a further difficulty, as with the point particle. Requiring the metric to take the form (5.1.9), with $\tau$ in a given fundamental region, does not fix all of the $\text{diff} \times \text{Weyl}$ invariance. The metric and the periodicity are invariant under rigid translations
 \begin{equation}
 	\sigma^{a} \rightarrow \sigma^{a}+v^{a}
 \end{equation}
-So this two-parameter $\text{diff} \times \text{Weyl}$ subgroup is not fixed. Additionally, the discrete transformation $\sigma^{a} \rightarrow-\sigma^{a}$ leaves the metric invariant, and in the non-oriented case, $\tau \rightarrow-\bar{\tau}$ via $\left(\sigma^{1}, \sigma^{2}\right) \rightarrow\left(-\sigma^{1}, \sigma^{2}\right)$ also leaves the metric invariant. Thus, there is again a mismatch between metric degrees of freedom and local symmetries: parameters in the metric cannot be removed by symmetry, and symmetry is not fixed by the choice of metric. Unfixed symmetries are called the Conformal Killing Group (CKG).
+because no point of a flat torus is distinguished from the others, so this two-parameter subgroup of $\text{diff} \times \text{Weyl}$ is not fixed. Additionally, the discrete transformation $\sigma^{a} \rightarrow-\sigma^{a}$ leaves the metric invariant, and in the unoriented case so does $\left(\sigma^{1}, \sigma^{2}\right) \rightarrow\left(-\sigma^{1}, \sigma^{2}\right)$ together with $\tau \rightarrow-\bar{\tau}$. Thus, there are again two kinds of mismatch between the metric degrees of freedom and the local symmetries: parameters in the metric that the symmetries cannot remove, and symmetries that the choice of metric does not fix. The unfixed symmetries are called the Conformal Killing Group (CKG). On a general surface these coordinate transformations preserve the metric only up to a local scale factor, which a Weyl transformation removes. They are therefore conformal transformations, and the translations of the torus are the special case without a scale factor.
 
-When there are enough vertex operators in the amplitude, we can completely fix the gauge invariance by fixing the positions of certain vertex operators. On a torus with $n$ vertex operators, the invariance (5.1.16) can be used to fix the position of one vertex operator, leaving the integral over $\tau$ and $n-1$ other positions. The $\mathbf{Z}_{2}$ from $\sigma^{a} \rightarrow-\sigma^{a}$ can be fixed by restricting the position of a second vertex operator to half of the torus. In practice, for finite redundancy counts, it is often more convenient to leave some symmetries unfixed and divide by a suitable factor. Additionally, if there are too few vertex operators and some Conformal Killing invariance remains unfixed, then we must explicitly account for the redundancy count.
+When there are enough vertex operators in the amplitude, we can completely fix the gauge invariance by fixing the positions of some of them. On a torus with $n$ vertex operators, the invariance (5.1.16) can be used to fix the position of one vertex operator, because only the relative positions matter, leaving the integral over $\tau$ and over the $n-1$ other positions. The $\mathbf{Z}_{2}$ from $\sigma^{a} \rightarrow-\sigma^{a}$ can be fixed by restricting the position of a second vertex operator to half of the torus. In practice, when the overcounting is finite, it is often more convenient to leave some of the symmetry unfixed and divide by a suitable factor. If there are too few vertex operators and some of the conformal Killing invariance remains unfixed, we must account for the overcounting explicitly.
 
 \subsubsection*{\Large Note to the Reader}
-In the remainder of this chapter, we will discuss moduli more generally and obtain the measure for the gauge-fixed integral. The primary goal is the gauge-fixed expression for the string $S$-matrix \eqref{5.3.9}. In fact, most interesting string physics can be seen in tree-level and one-loop amplitudes. For these amplitudes, the measure can be obtained through shortcuts. For tree amplitudes, there are no metric moduli but the positions of certain vertex operators must be fixed. The measure can be reasoned out as explained below \eqref{6.4.4}. For one-loop amplitudes, the measure can be understood in a relatively intuitive way by analogy with the discussion of point particles below \eqref{7.3.9}. The reader can therefore skip the rest of this chapter, or skim it as far as \eqref{5.3.9}, and leave out all sections on the Faddeev-Popov ghosts.
+In the remainder of this chapter, we will discuss moduli more generally and obtain the measure for the gauge-fixed integral. The primary goal is the gauge-fixed expression for the string $S$-matrix \eqref{5.3.9}. In fact, most of the interesting string physics can be seen in tree-level and one-loop amplitudes, and for these the measure can be obtained through shortcuts. For tree amplitudes, there are no metric moduli, but the positions of some vertex operators must be fixed. The measure can be deduced as explained below \eqref{6.4.4}. For one-loop amplitudes, the measure can be understood in a fairly intuitive way by analogy with the discussion of the point particle below \eqref{7.3.9}. The reader can therefore skip the rest of this chapter, or skim it as far as \eqref{5.3.9}, and leave out all sections on the Faddeev-Popov ghosts.
 
 \section{Moduli and Riemann Surfaces}\label{sec:5.2}
 
-Now, we repeat the above discussion in a more general and abstract way. We integrate over all metrics on some given topology $r$. Call this metric space $\mathscr{G}_{r}$. For closed oriented surfaces, we can label $r$ by the number of handles $g$, also called the genus. After accounting for $\text{diff} \times \text{Weyl}$ redundancy, we are left with the moduli space:
+We now repeat the above discussion in a more general and abstract way. On a surface with several handles we can count the moduli and the unfixed symmetries without solving for the coordinates, and the measure needs this count. We integrate over all metrics on some given topology $r$, and we call this space of metrics $\mathscr{G}_{r}$. For closed oriented surfaces, we can label $r$ by the number of handles $g$, also called the genus. After accounting for the $\text{diff} \times \text{Weyl}$ redundancy, we are left with the moduli space
 \begin{equation}
 	\mathscr{M}_{r}=\frac{\mathscr{G}_{r}}{(\text { diff } \times \mathrm{Weyl})_{r}}
 \end{equation}
-Just as in the torus case, this space is parameterized by a finite number of moduli. For the torus, $\mathscr{M}_{1}$ is the upper half-plane modulo $PSL(2, \mathbf{Z})$, or equivalently any fundamental region such as $F_{0}$. There may also exist a $\text{diff} \times \text{Weyl}$ subgroup, the CKG, that leaves the metric invariant.
+in which each point stands for one whole gauge orbit, as shown in Figure~\ref{Fig5.2a} for the torus. Just as for the torus, this space is parameterized by a finite number of moduli. For the torus, $\mathscr{M}_{1}$ is the upper half-plane modulo $PSL(2, \mathbf{Z})$, or equivalently any fundamental region such as $F_{0}$. There may also be a subgroup of $\text{diff} \times \text{Weyl}$, the CKG, that leaves the metric invariant.
 
-When vertex operators are present in the path integral, it is useful to treat their positions on an equal footing with the moduli in the metric and to call all of them moduli. When we need to make a distinction, we will refer to metric moduli. One way to handle the CKG, which is applicable if vertex operators exist in the path integral, is to further specify the gauge by fixing the positions of certain vertex operators. The Polyakov path integral includes an integration over $\mathscr{G}_{r}$ and integrations of the $n$ vertex operator positions over the worldsheet $M$. The moduli space with vertex operators on topology $r$ is:
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.7\textwidth]{figure/fig_5_2a.pdf}\\
+		\caption{The space of metrics on the torus (schematic). Along a gauge orbit (blue) the shape of the torus stays the same, while a Weyl transformation changes its size and a coordinate transformation bends the coordinate lines. The slice (red) meets each orbit once, and its points are the points of the moduli space below, which is drawn as a line although it has two dimensions. The variations $\delta g_{ab}$ along the orbit and $\delta^{\prime}g_{ab}$ orthogonal to it are those of \eqref{5.2.4} and \eqref{5.2.5}.}\label{Fig5.2a}
+	\end{center}
+\end{figure}
+
+When vertex operators are present in the path integral, it is useful to treat their positions on an equal footing with the moduli in the metric and to call all of them moduli. When we need to make a distinction, we will refer to metric moduli. One way to handle the CKG, if there are vertex operators in the path integral, is to specify the gauge further by fixing the positions of some of them. The Polyakov path integral includes an integration over $\mathscr{G}_{r}$ and integrations of the $n$ vertex operator positions over the worldsheet $M$. The moduli space with $n$ vertex operators on topology $r$ is therefore
 \begin{equation}
 	\mathscr{M}_{r, n}=\frac{\mathscr{G}_{r} \times M^{n}}{(\text { diff } \times \mathrm{Weyl})_{r}}
 \end{equation}
-As we saw for the torus, $\operatorname{diff}_{r}$ is generally not connected. Selecting the connected component $\text{diff}_{r 0}$ containing the identity, the quotient
+As we saw for the torus, $\operatorname{diff}_{r}$ is generally not connected. If $\text{diff}_{r 0}$ is the connected component containing the identity, the quotient
 \begin{equation}
 	\frac{\operatorname{diff}_{r}}{\operatorname{diff}_{r 0}}
 \end{equation}
-is the modular group.
+is the modular group. For the torus it is $SL(2,\mathbf{Z})$, since the integers $a,b,c,d$ label the different components.
 
-It is interesting to study the $\text{diff} \times \text{Weyl}$ redundancy of the metric at the infinitesimal level. That is, searching for metric variations that are not equivalent to a $\text{diff} \times \text{Weyl}$ transformation and are thus equivalent to a change in moduli. We also want to find certain $\text{diff} \times \text{Weyl}$ transformations that do not change the metric; these are the infinitesimal elements of the CKG, called Conformal Killing Vectors (CKVs). This will show more clearly where the moduli and the CKG come from.
+It is interesting to study the $\text{diff} \times \text{Weyl}$ redundancy of the metric at the infinitesimal level, where the counting becomes a linear problem. We look for small variations of the metric that are not equivalent to a $\text{diff} \times \text{Weyl}$ transformation and therefore correspond to a change of the moduli. We also look for small $\text{diff} \times \text{Weyl}$ transformations that do not change the metric. These are the infinitesimal elements of the CKG, called conformal Killing vectors (CKVs). This will show more clearly where the moduli and the CKG come from.
 
-An infinitesimal $\text{diff} \times \text{Weyl}$ transformation changes the metric by:
+The circle with $e=l$ shows the method. Under $\tau\to\tau+\delta\tau(\tau)$, the transformation $e^{\prime}d\tau^{\prime}=e\,d\tau$ changes the einbein by $\delta e=-l\,\partial_{\tau}\delta\tau$. The unfixed symmetries are the solutions of $\delta e=0$, so $\delta\tau$ is a constant, which is the rigid translation (5.1.6). A change $\delta^{\prime}e$ that contains no gauge transformation is one that is orthogonal to every $\delta e$, and an integration by parts gives
+\begin{equation*}
+	0=\int_{0}^{1}d\tau\:\delta^{\prime}e\,\delta e=-l\int_{0}^{1}d\tau\:\delta^{\prime}e\,\partial_{\tau}\delta\tau=l\int_{0}^{1}d\tau\:\left(\partial_{\tau}\delta^{\prime}e\right)\delta\tau\qquad\Rightarrow\qquad \partial_{\tau}\delta^{\prime}e=0\:.
+\end{equation*}
+So $\delta^{\prime}e$ is also a constant, and it changes the length $l$. In electrodynamics, a potential orthogonal to all gauge transformations, $0=\int A^{\prime a}\partial_{a}\lambda$, satisfies $\partial_{a}A^{\prime a}=0$ for the same reason. For the string, an operator $P_{1}$ takes the place of the derivative $\partial_{\tau}$.
+
+An infinitesimal $\text{diff} \times \text{Weyl}$ transformation changes the metric by \eqref{3.3.16},
 \begin{equation}
 	\delta g_{a b}=-2\left(P_{1} \delta \sigma\right)_{a b}+(2 \delta \omega-\nabla \cdot \delta \sigma) g_{a b}\label{5.2.4}
 \end{equation}
-where $P_{1}$ is the traceless symmetric linear combination of derivatives (3.3.17). The metric variation $\delta^{\prime} g_{a b}$ corresponding to the moduli is orthogonal to all variations (5.2.4):
+where $P_{1}$ is the traceless symmetric linear combination of derivatives \eqref{3.3.17}. The second term changes only the local scale of the metric. The first changes the angles, and only the coordinate transformation contributes to it. A general small change of the metric consists of a part of the form \eqref{5.2.4} and a remainder $\delta^{\prime}g_{ab}$, which changes the moduli. The variation $\delta^{\prime} g_{a b}$ is orthogonal to all variations \eqref{5.2.4}:
 \begin{equation}
 	\begin{aligned}
 		0 &=\int d^{2} \sigma g^{1 / 2} \delta^{\prime} g_{a b}\left[-2\left(P_{1} \delta \sigma\right)^{a b}+(2 \delta \omega-\nabla \cdot \delta \sigma) g^{a b}\right] \\
@@ -173,138 +268,277 @@ where $P_{1}$ is the traceless symmetric linear combination of derivatives (3.3.
 where the adjoint is $\left(P_{1}^{T} u\right)_{a}=-\nabla^{b} u_{a b}$.
 
 \begin{tcolorbox}[breakable]
-	Note:
-	\begin{align*}
-		(P_1\delta \sigma)^{a b}&=\frac{1}{2}\left(\nabla^{a} \delta \sigma^{b}+\nabla^{b} \delta \sigma^{a}-g^{a b} \nabla \cdot \delta \sigma\right) \\
-		\delta^{\prime} g_{a b}(P_1 \delta \sigma)^{a b}&=\frac{1}{2}\left(\delta^{\prime} g_{a b} \nabla^{a} \delta \sigma^{b}+\delta^{\prime} g_{a b} \nabla^{b} \delta \sigma^{a}-\delta^{\prime} g_{a b} g^{a b} \nabla \cdot \delta \sigma\right)
-	\end{align*}
+	\begin{proof}
+		With the definition \eqref{3.3.17},
+		\begin{align*}
+			(P_1\delta \sigma)^{a b}&=\frac{1}{2}\left(\nabla^{a} \delta \sigma^{b}+\nabla^{b} \delta \sigma^{a}-g^{a b} \nabla \cdot \delta \sigma\right) \\
+			\delta^{\prime} g_{a b}(P_1 \delta \sigma)^{a b}&=\frac{1}{2}\left(\delta^{\prime} g_{a b} \nabla^{a} \delta \sigma^{b}+\delta^{\prime} g_{a b} \nabla^{b} \delta \sigma^{a}-\delta^{\prime} g_{a b} g^{a b} \nabla \cdot \delta \sigma\right)
+		\end{align*}
+		Since $P_{1}\delta\sigma$ is traceless, only the traceless part $u_{ab}$ of $\delta^{\prime}g_{ab}$ contributes to the product, and $P_{1}^{T}$ acts on this part. For $u_{ab}$ the last term is zero, and the first two are equal because $u_{ab}$ is symmetric:
+		\begin{align*}
+			\int d^{2}\sigma\,g^{1/2}\,u_{ab}(P_{1}\delta\sigma)^{ab}&=\int d^{2}\sigma\,g^{1/2}\,u_{ab}\nabla^{b}\delta\sigma^{a}\\
+			&=-\int d^{2}\sigma\,g^{1/2}\,(\nabla^{b}u_{ab})\,\delta\sigma^{a}=\int d^{2}\sigma\,g^{1/2}\,(P_{1}^{T}u)_{a}\,\delta\sigma^{a}\:.
+		\end{align*}
+		On a closed surface there is no boundary term in the integration by parts, and this is the second line of \eqref{5.2.5}.
+	\end{proof}
 \end{tcolorbox}
 
-In order to make the overlap \eqref{5.2.5} zero for general $\delta \omega$ and $\delta \sigma$, we require
+For the overlap \eqref{5.2.5} to be zero for general $\delta \omega$ and $\delta \sigma$, we need
 \begin{subequations}
 	\begin{equation}
-		g^{a b} \delta^{\prime} g_{a b} =0 
-	\end{equation}	
+		g^{a b} \delta^{\prime} g_{a b} =0
+	\end{equation}
 	\begin{equation}
 		\left(P_{1}^{T} \delta^{\prime} g\right)_{a} =0
 	\end{equation}			\label{5.2.6}
 \end{subequations}
-The first condition requires $\delta^{\prime} g_{a b}$ to be traceless, and $P_{1}^{T}$ acts on traceless symmetric tensors. For each solution to these equations, there exists a modulus.
+The first condition comes from the Weyl transformations and the second from the coordinate transformations. The second is the analog of $\partial_{\tau}\delta^{\prime}e=0$ on the circle. The first requires $\delta^{\prime} g_{a b}$ to be traceless, and it is on traceless symmetric tensors that $P_{1}^{T}$ acts. For each solution of these equations there is a modulus.
 
-CKVs are those $\delta \sigma$ such that $\delta g_{a b}=0$ in \eqref{5.2.4}. The trace of this equation uniquely determines $\delta \omega$, leaving the Conformal Killing Equation:
+CKVs are the transformations \eqref{5.2.4} with $\delta g_{a b}=0$. The trace of this equation determines $\delta \omega$ uniquely, $\delta\omega=\frac{1}{2}\nabla\cdot\delta\sigma$, leaving the conformal Killing equation
 \begin{equation}
 	\left(P_{1} \delta \sigma\right)_{a b}=0\label{5.2.7}
 \end{equation}
-Equations \eqref{5.2.6} and (\ref{5.2.7}) become simple for variations around the conformal gauge:
+An ordinary Killing vector, such as a rotation of the round sphere, is the special case that needs no Weyl transformation.
+
+Equations \eqref{5.2.6} and \eqref{5.2.7} become simple for variations around the conformal gauge. In complex coordinates only $g_{z\bar z}$ is non-zero, so a traceless symmetric tensor has only the components $zz$ and $\bar z\bar z$. No connection appears in the derivatives, as in \eqref{3.3.24}:
+\begin{equation*}
+	\left(P_{1}^{T}\delta^{\prime}g\right)_{z}=-g^{z\bar z}\,\partial_{\bar z}\delta^{\prime}g_{zz}\:,\qquad \left(P_{1}\delta\sigma\right)_{\bar z\bar z}=g_{z\bar z}\,\partial_{\bar z}\delta z\:.
+\end{equation*}
+Together with the complex conjugates, the equations are
 \begin{subequations}
 	\begin{equation}
-		\partial_{\bar{z}} \delta^{\prime} g_{z z} =\partial_{z} \delta^{\prime} g_{\bar{z} \bar{z}}=0 
-	\end{equation}	
+		\partial_{\bar{z}} \delta^{\prime} g_{z z} =\partial_{z} \delta^{\prime} g_{\bar{z} \bar{z}}=0
+	\end{equation}
 	\begin{equation}
 		\partial_{\bar{z}} \delta z =\partial_{z} \delta \bar{z}=0
 	\end{equation}			\label{5.2.8}
 \end{subequations}
-Thus, the variation of the moduli corresponds to holomorphic quadratic differentials, and CKVs correspond to holomorphic vector fields. On a torus, the only holomorphic bi-periodic functions are constants, so there are two real moduli and two real CKVs, consistent with the previous section's discussion.
+Thus, the variations of the moduli correspond to holomorphic quadratic differentials, and the CKVs correspond to holomorphic vector fields. These names describe how the functions change from one coordinate to another, $z\to z^{\prime}(z)$. A quadratic differential is a function for which $\delta^{\prime}g_{zz}\,dz^{2}$ is invariant, as the two lower indices require:
+\begin{equation*}
+	\delta^{\prime}g_{z^{\prime}z^{\prime}}=(\partial_{z}z^{\prime})^{-2}\,\delta^{\prime}g_{zz}\:,\qquad \delta z^{\prime}=(\partial_{z}z^{\prime})\,\delta z\:.
+\end{equation*}
+The ghosts $b_{zz}$ and $c^{z}$ of Section~\ref{sec:3.3} transform in the same way and have the equations of motion $\partial_{\bar z}b_{zz}=0$ and $\partial_{\bar z}c^{z}=0$. The moduli and the CKVs therefore correspond to the solutions of the ghost equations of motion on the whole surface.
 
-The metric moduli correspond to the kernel of $P_{1}^{T}$ \eqref{5.2.6}, while CKVs correspond to the kernel of $P_{1}$ \eqref{5.2.7}. The Riemann-Roch theorem relates the number of metric moduli $\mu=\operatorname{dim} \operatorname{ker} P_{1}^{T}$ and the number of CKVs $\kappa=\operatorname{dim} \operatorname{ker} P_{1}$ to the Euler number $\chi$:
+On a torus, the coordinate $w$ covers the whole surface, and both kinds of solutions are holomorphic functions with the two periods $2\pi$ and $2\pi\tau$. Such a function is bounded in the whole plane, and a bounded holomorphic function is constant. Thus the only holomorphic doubly periodic functions are the constants, and there are two real moduli and two real CKVs, consistent with the discussion in the previous section. The constant $\delta w$ is a translation, and the constant $\delta^{\prime}g_{ww}$ is a change of $\tau$ in \eqref{5.1.9}.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We change $\tau\to\tau+\delta\tau$ in the metric \eqref{5.1.9}. With $dw=d\sigma^{1}+\tau d\sigma^{2}$ we have $d\sigma^{2}=(dw-d\bar w)/(2i\operatorname{Im}\tau)$, so
+		\begin{align*}
+			\delta(dw\,d\bar w)&=\delta\tau\,d\sigma^{2}\,d\bar w+\delta\bar\tau\,dw\,d\sigma^{2}\\
+			&=\underbrace{\frac{\delta\bar\tau}{2i\operatorname{Im}\tau}}_{\delta^{\prime}g_{ww}}dw^{2}+\underbrace{\left(-\frac{\delta\tau}{2i\operatorname{Im}\tau}\right)}_{\delta^{\prime}g_{\bar w\bar w}}d\bar w^{2}+\underbrace{\frac{\delta\operatorname{Im}\tau}{\operatorname{Im}\tau}\,dw\,d\bar w}_{\text{Weyl}}\:.
+		\end{align*}
+		The last term is the change of the area, which a Weyl transformation removes. The other two are the traceless part, and their coefficients are constants, as \eqref{5.2.8} requires.
+
+		This also gives a distance between two nearby shapes, the average of $\delta^{\prime}g_{ab}\,\delta^{\prime}g^{ab}$ over the torus. With $g^{w\bar w}=2$,
+		\begin{equation*}
+			\delta^{\prime}g_{ab}\,\delta^{\prime}g^{ab}=2\,(g^{w\bar w})^{2}\,\delta^{\prime}g_{ww}\,\delta^{\prime}g_{\bar w\bar w}=\frac{2\,|\delta\tau|^{2}}{(\operatorname{Im}\tau)^{2}}\:.
+		\end{equation*}
+		It does not depend on the choice of the two lattice vectors, and the area element that belongs to it is proportional to the modular invariant measure $d\tau_{1}d\tau_{2}/\tau_{2}^{2}$ of Section~\ref{sec:5.1}.
+	\end{proof}
+\end{tcolorbox}
+
+The metric moduli correspond to the kernel of $P_{1}^{T}$ \eqref{5.2.6}, while the CKVs correspond to the kernel of $P_{1}$ \eqref{5.2.7}, where the kernel of an operator is the set of all solutions of $P_{1}^{T}u=0$ or $P_{1}\delta\sigma=0$. The Riemann-Roch theorem relates the number of metric moduli $\mu=\operatorname{dim} \operatorname{ker} P_{1}^{T}$ and the number of CKVs $\kappa=\operatorname{dim} \operatorname{ker} P_{1}$ to the Euler number $\chi$:
 \begin{equation}
 	\mu-\kappa=-3 \chi\label{5.2.9}
 \end{equation}
 We will derive it later in this chapter. For closed oriented surfaces, $-3 \chi=6 g-6$. This count is for real moduli, splitting complex moduli like $\tau$ into real and imaginary parts.
 
-Furthermore, $\kappa$ is zero for $\chi < 0$, and $\mu$ is zero for $\chi > 0$. To prove this, we cite the following property: one can always find a metric via Weyl transformation such that the scalar curvature $R$ is constant. In this case, $R$ has the same sign as $\chi$. Now, $P_{1}^{T} P_{1}=-\frac{1}{2} \nabla^{2}-\frac{1}{4} R$, so
+Furthermore, $\kappa$ is zero for $\chi < 0$, and $\mu$ is zero for $\chi > 0$. To show this, we use the fact that a Weyl transformation can always bring the metric to one with constant scalar curvature $R$. In general $R$ then has the same sign as $\chi$, because $\int d^{2}\sigma g^{1/2}R=4\pi\chi$. Now, $P_{1}^{T} P_{1}=-\frac{1}{2} \nabla^{2}-\frac{1}{4} R$, so
 \begin{equation}
 	\begin{aligned}
 		\int d^{2} \sigma g^{1 / 2}\left(P_{1} \delta \sigma\right)_{a b}\left(P_{1} \delta \sigma\right)^{a b} &=\int d^{2} \sigma g^{1 / 2} \delta \sigma_{a}\left(P_{1}^{T} P_{1} \delta \sigma\right)^{a} \\
 		&=\int d^{2} \sigma g^{1 / 2}\left(\frac{1}{2} \nabla_{a} \delta \sigma_{b} \nabla^{a} \delta \sigma^{b}-\frac{R}{4} \delta \sigma_{a} \delta \sigma^{a}\right)
 	\end{aligned}\label{5.2.10}
 \end{equation}
-For negative $\chi$, the right side is strictly positive definite, so $P_{1} \delta \sigma$ cannot be zero. A similar argument shows that for positive $\chi$, $P_{1}^{T} \delta^{\prime} g$ cannot be zero. Combining these results, we have:
+For negative $\chi$, the right side is strictly positive unless $\delta\sigma=0$, so $P_{1} \delta \sigma$ cannot be zero.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		By \eqref{3.3.17} and $(P_{1}^{T}u)_{a}=-\nabla^{b}u_{ab}$, and with $R_{bc}=\frac{1}{2}g_{bc}R$ from \eqref{3.3.6} in the commutator of covariant derivatives,
+		\begin{align*}
+			(P_{1}^{T}P_{1}v)_{b}&=-\frac{1}{2}\nabla^{a}\left(\nabla_{a}v_{b}+\nabla_{b}v_{a}-g_{ab}\nabla\cdot v\right)
+			=-\frac{1}{2}\nabla^{2}v_{b}-\frac{1}{2}\left(\nabla^{a}\nabla_{b}-\nabla_{b}\nabla^{a}\right)v_{a}\\
+			&=-\frac{1}{2}\nabla^{2}v_{b}-\frac{1}{2}R_{bc}v^{c}=-\frac{1}{2}\nabla^{2}v_{b}-\frac{1}{4}R\,v_{b}\:.
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+\noindent A similar argument shows that for positive $\chi$, $P_{1}^{T} \delta^{\prime} g$ cannot be zero. For a traceless symmetric tensor the curvature enters with the opposite sign, $P_{1}P_{1}^{T}=-\frac{1}{2}\nabla^{2}+\frac{1}{2}R$, and
+\begin{equation*}
+	\int d^{2}\sigma g^{1/2}\left(P_{1}^{T}\delta^{\prime}g\right)_{a}\left(P_{1}^{T}\delta^{\prime}g\right)^{a}=\int d^{2}\sigma g^{1/2}\left(\frac{1}{2}\nabla_{c}\delta^{\prime}g_{ab}\nabla^{c}\delta^{\prime}g^{ab}+\frac{R}{2}\,\delta^{\prime}g_{ab}\delta^{\prime}g^{ab}\right)
+\end{equation*}
+is strictly positive for $R>0$ unless $\delta^{\prime}g=0$.
+
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For a traceless symmetric tensor $u_{ab}$ we write $D_{a}=\nabla^{c}u_{ac}=-(P_{1}^{T}u)_{a}$. In two dimensions the antisymmetric part of $\nabla_{a}u_{bc}$ in $a$ and $b$ has only two components, so it is determined by its trace $D_{a}$. Acting with $\nabla^{a}$ on this relation gives
+		\begin{align*}
+			\nabla_{a}u_{bc}-\nabla_{b}u_{ac}&=g_{ac}D_{b}-g_{bc}D_{a}\\
+			\Rightarrow\qquad \nabla^{2}u_{bc}-\underbrace{\nabla^{a}\nabla_{b}u_{ac}}_{\nabla_{b}D_{c}\,+\,R\,u_{bc}}&=\nabla_{c}D_{b}-g_{bc}\nabla\cdot D\:.
+		\end{align*}
+		Each of the two indices of $u_{ac}$ contributes $\frac{1}{2}R\,u_{bc}$ to the commutator. Therefore
+		\begin{align*}
+			(P_{1}P_{1}^{T}u)_{bc}=-\frac{1}{2}\left(\nabla_{b}D_{c}+\nabla_{c}D_{b}-g_{bc}\nabla\cdot D\right)=-\frac{1}{2}\nabla^{2}u_{bc}+\frac{1}{2}R\,u_{bc}\:.
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+
+
+\noindent Combining these results with \eqref{5.2.9}, we have
 \begin{subequations}
 	\begin{equation}
-		\chi>0:  \kappa=3 \chi, \quad \mu=0 
+		\chi>0:  \kappa=3 \chi, \quad \mu=0
 	\end{equation}
 	\begin{equation}
 		\chi<0:  \kappa=0, \quad \mu=-3 \chi
-	\end{equation}				\label{5.2.11}		
+	\end{equation}				\label{5.2.11}
 \end{subequations}
+For $R=0$ both curvature terms are absent, so on the torus the solutions are constant, as we found. The closed oriented surfaces therefore have
+\begin{equation*}
+	\begin{array}{c|cccc}
+		& \chi & \kappa & \mu & \mu-\kappa=-3\chi\\ \hline
+		\text{sphere, } g=0 & 2 & 6 & 0 & -6\\
+		\text{torus, } g=1 & 0 & 2 & 2 & 0\\
+		g\geq2 & 2-2g & 0 & 6g-6 & 6g-6
+	\end{array}
+\end{equation*}
+The six CKVs of the sphere are given in \eqref{6.1.5}.
+
+Feynman diagrams explain the number $6g-6$. When the handles of the surface are long and thin, it looks like a diagram with $g$ loops in which closed strings meet in cubic vertices, as shown in Figure~\ref{Fig5.2b} for two loops. Such a diagram has $2g-2$ vertices and $3g-3$ propagators. Each propagator is a tube with two parameters. One is its length, the Schwinger parameter of the closed string, and the other is the angle by which the string is rotated before the tube is joined to the next vertex. Together this gives
+\begin{equation*}
+	2\,(3g-3)=6g-6
+\end{equation*}
+moduli. The torus is a single tube joined to itself without a vertex. Its length and angle are the two moduli $\operatorname{Im}\tau$ and $\operatorname{Re}\tau$, and because there is no vertex, the tube can still be translated along itself and rotated, which gives the two CKVs.
+
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.75\textwidth]{figure/fig_5_2b.pdf}\\
+		\caption{A surface with two handles as a Feynman diagram with two loops (schematic). The two vertices 1 and 2 are joined by three tubes. Each tube has a length $\ell_{i}$ and an angle $\theta_{i}$, by which it is rotated before it is joined to vertex 2. These are the six real moduli.}\label{Fig5.2b}
+	\end{center}
+\end{figure}
+
+Both numbers enter the gauge-fixed path integral. The integral over the $\mu$ moduli remains, because no gauge transformation relates nearby values of them. The $\kappa$ CKVs are gauge transformations that the metric does not fix, so they can be used to fix $\kappa$ of the $2n$ coordinates of the vertex operators. If there are enough vertex operators, the number of real integrals that remain is
+\begin{equation*}
+	\mu+(2n-\kappa)=6g-6+2n\:.
+\end{equation*}
+For the scattering of four closed strings at tree level, with $g=0$ and $n=4$, this is $0+(8-6)=2$, the position of one vertex operator. The measure of these integrals has to be found from the Faddeev-Popov determinant.
 
 \subsubsection*{\Large Riemann Surfaces}
-A common way to describe the moduli space is to choose a metric from each equivalence class, which forms a family of metrics $\hat{g}_{a b}(t ; \sigma)$ depending on moduli $t^{k}$. For the torus, \eqref{5.1.9} gives such a slice. Using the other description \eqref{5.1.11} is often more convenient, where $d w d \bar{w}$ is fixed and the moduli are encoded in the coordinate range. We can formalize this concept as follows.
+The moduli and the CKVs satisfy the equations \eqref{5.2.8}, which contain only the complex coordinate $z$ and no metric. This suggests that the complex coordinates alone describe the moduli space. A common way to describe it is to choose a metric from each equivalence class, which gives a family of metrics $\hat{g}_{a b}(t ; \sigma)$ depending on the moduli $t^{k}$. For the torus, \eqref{5.1.9} gives such a slice. It is often more convenient to use the other description \eqref{5.1.11}, where the metric $d w d \bar{w}$ is fixed and the moduli are encoded in the coordinate range. We can formalize this idea as follows.
 
-Recall how a differentiable manifold is defined. A manifold is covered by a set of overlapping charts, where $\sigma_{m}^{a}$ are the coordinates in the $m$-th coordinate chart and $a$ runs from 1 to the dimension of the manifold. When charts $m$ and $n$ overlap, the coordinates in the two charts are related by:
+We first recall how a differentiable manifold is defined. The manifold is covered by a set of overlapping charts, where $\sigma_{m}^{a}$ are the coordinates in the $m$-th chart and $a$ runs from 1 to the dimension of the manifold. Where the charts $m$ and $n$ overlap, their coordinates are related by
 \begin{equation}
-	\sigma_{m}^{a}=f_{m n}^{a}\left(\sigma_{n}\right) \label{5.2.12}		
+	\sigma_{m}^{a}=f_{m n}^{a}\left(\sigma_{n}\right) \label{5.2.12}
 \end{equation}
 where the transition functions $f_{mn}$ are required to be differentiable a given number of times. For a Riemannian manifold, each chart is also given a metric $g_{m, a b}\left(\sigma_{m}\right)$, and the values in the overlap region are related by the usual tensor laws.
 
-For a complex manifold, each chart has complex coordinates $z_{m}^{a}$, where $a$ now runs from 1 to half the dimension of the manifold. Transition functions are required to be holomorphic:
+For a complex manifold, each chart has complex coordinates $z_{m}^{a}$, where $a$ now runs from 1 to half the dimension of the manifold. The transition functions are required to be holomorphic:
 \begin{equation}
-	z_{m}^{a}=f_{m n}^{a}\left(z_{n}\right)\label{5.2.13}		
+	z_{m}^{a}=f_{m n}^{a}\left(z_{n}\right)\label{5.2.13}
 \end{equation}
-Holomorphic functions on the manifold can now be defined, since holomorphicity does not depend on the coordinates $z_{m}^{a}$ used. Just as two differentiable manifolds are equivalent if there exists a one-to-one differentiable mapping between them, two complex manifolds are equivalent if there exists a one-to-one holomorphic mapping between them. In particular, a holomorphic change of coordinates within each chart gives an equivalent surface.
+Holomorphic functions on the manifold can now be defined, since whether a function is holomorphic does not depend on the coordinates $z_{m}^{a}$ used. Just as two differentiable manifolds are equivalent if there is a one-to-one differentiable mapping between them, two complex manifolds are equivalent if there is a one-to-one holomorphic mapping between them. In particular, a holomorphic change of coordinates within each chart gives an equivalent surface.
 
-In the two-dimensional case (one complex coordinate), the complex manifold is called a Riemann surface. In this case, there is a one-to-one correspondence:
+In the two-dimensional case, with one complex coordinate, a complex manifold is called a Riemann surface. In this case, there is a one-to-one correspondence
 \begin{equation}
 	\text{Riemann surfaces} \leftrightarrow \text{Riemannian manifolds mod Weyl}
 \end{equation}
-We place 'mod Weyl' on the right because 'mod diff' is already implied in the definition of a Riemannian manifold. To see this isomorphism, start from the Riemannian manifold. From our discussion of conformal gauge, we know we can find $z_{m}$ in each chart such that:
+We write only `mod Weyl' on the right because `mod diff' is already implied in the definition of a Riemannian manifold. The reason for the correspondence is that both sides know angles but no lengths. A Weyl transformation changes the length of a vector and keeps the angle between two vectors, so what remains of a metric modulo Weyl is how angles are measured. A holomorphic change of coordinate, $dz_{m}=(\partial z_{m}/\partial z_{n})\,dz_{n}$, acts on small vectors as a scaling and a rotation, so it keeps the same angles.
+
+To see the correspondence in detail, we start from the Riemannian manifold. From our discussion of the conformal gauge, we know that we can find a coordinate $z_{m}$ in each chart such that
 \begin{equation}
 	d s^{2} \propto d z_{m} d \bar{z}_{m}
 \end{equation}
-In adjacent charts, coordinates need not be identical, but since $d s^{2} \propto d z_{m} d \bar{z}_{m} \propto d z_{n} d \bar{z}_{n}$, the transition functions are holomorphic.\footnote{An antiholomorphic transition function is possible too. For the oriented string it is excluded by choosing a standard orientation, and for the unoriented string it is allowed. In the strict sense, a Riemann surface is an oriented manifold without boundary.} This is a mapping from Riemannian manifolds to two-real-dimensional complex manifolds. For the inverse mapping, one can take metric $d z_{m} d \bar{z}_{m}$ in the $m$-th chart and smooth it in the overlap region (the standard construction uses a partition of unity) to produce a Riemannian manifold. The two characterizations of Riemann surfaces are thus equivalent.
+In adjacent charts the coordinates need not be the same, but since $d s^{2} \propto d z_{m} d \bar{z}_{m} \propto d z_{n} d \bar{z}_{n}$, the transition functions are holomorphic.\footnote{An antiholomorphic transition function is possible too. For the oriented string it is excluded by choosing a standard orientation, and for the unoriented string it is allowed. In the strict sense, a Riemann surface is an oriented manifold without boundary.} The reason is that a general change of coordinates would also produce $dz_{n}^{2}$ in the metric,
+\begin{equation*}
+	dz_{m}\,d\bar z_{m}=\left|\frac{\partial z_{m}}{\partial z_{n}}dz_{n}+\frac{\partial z_{m}}{\partial\bar z_{n}}d\bar z_{n}\right|^{2}\ni\frac{\partial z_{m}}{\partial z_{n}}\,\frac{\partial\bar z_{m}}{\partial z_{n}}\,dz_{n}^{2}\:,
+\end{equation*}
+and with a fixed orientation this term is absent only for $\partial z_{m}/\partial\bar z_{n}=0$. This is a mapping from Riemannian manifolds to complex manifolds of two real dimensions.
 
-The description of the torus using the complex coordinate $w$ of the parallelogram (\ref{Fig5.1}) illustrates the idea of a complex manifold. Imagine taking a single coordinate chart slightly larger than the basic parallelogram of (\ref{Fig5.1}). The periodicity conditions
+For the inverse mapping, one can take the metric $d z_{m} d \bar{z}_{m}$ in the $m$-th chart and smooth it in the overlap regions (the standard construction uses a partition of unity) to produce a Riemannian manifold. A partition of unity is a set of smooth functions $f_{m}\geq0$, each different from zero only in its chart, with $\sum_{m}f_{m}=1$. The metric
+\begin{equation*}
+	ds^{2}=\sum_{m}f_{m}\,dz_{m}\,d\bar z_{m}=\left(\sum_{m}f_{m}\left|\frac{\partial z_{m}}{\partial z_{n}}\right|^{2}\right)dz_{n}\,d\bar z_{n}
+\end{equation*}
+is then defined on the whole surface. Because the transition functions are holomorphic, it has the form \eqref{3.3.4} of the conformal gauge in every chart. The two characterizations of Riemann surfaces are thus equivalent.
+
+The description of the torus by the complex coordinate $w$ of the parallelogram in Figure~\ref{Fig5.1} illustrates the idea of a complex manifold. We take a single coordinate chart that is slightly larger than the basic parallelogram of Figure~\ref{Fig5.1}. The periodicity conditions
 \begin{equation}
 	w \cong w+2 \pi \cong w+2 \pi \tau
 \end{equation}
-are the transition functions on the overlap of the two opposite edges of the coordinate chart. These transition functions define the surface. To define the original path integral over the metric, the simplest starting point is a metric that is a function of fixed coordinates, such as those of the square (5.1.7), or at least of the coordinates in a fixed set of charts with fixed transition functions. To study quantum field theory on a given surface, the simplest approach is to use the unit metric and let the transition functions depend on the moduli, as in the parallelogram (5.1.11).
+are the transition functions on the overlap of the opposite edges of the chart. These transition functions define the surface. Two tori are equivalent as Riemann surfaces under the same condition as for metrics, namely when their moduli are related by \eqref{5.1.13}.
 
-One can also see Riemann surfaces as follows. Define the worldsheet as a union of coordinate charts. We can use $\text{diff} \times \text{Weyl}$ degrees of freedom to reach the metric $d z d \bar{z}$ in each chart. Then the gauge choices in the chart overlap can only differ by the $\text{diff} \times \text{Weyl}$ invariance of this metric. This is exactly the conformal transformation we discussed. Thus, Riemann surfaces are the natural place for a CFT to live, because fields in CFT have clear transformation properties under conformal transformations.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		If a holomorphic function $\tilde w(w)$ maps the torus with modulus $\tau$ one-to-one to a torus with modulus $\tilde\tau$, then $\partial\tilde w/\partial w$ is holomorphic and doubly periodic. It is therefore constant, and $\tilde w=\alpha w+\beta$ with constants $\alpha$ and $\beta$. This map rotates and scales the first lattice into the second, so $\tilde\tau$ is related to $\tau$ by a modular transformation \eqref{5.1.13}. Conversely, every modular transformation comes from such a map, for example $w^{\prime}=\tau w$ for $S$.
+	\end{proof}
+\end{tcolorbox}
+
+To define the original path integral over the metric, the simplest starting point is a metric that is a function of fixed coordinates, such as those of the square (5.1.7), or at least of the coordinates in a fixed set of charts with fixed transition functions. To study quantum field theory on a given surface, the simplest approach is to use the unit metric and let the transition functions depend on the moduli, as in the parallelogram (5.1.11).
+
+One can also think of a Riemann surface as follows. We define the worldsheet as a union of coordinate charts, and use the $\text{diff} \times \text{Weyl}$ freedom to reach the metric $d z d \bar{z}$ in each chart. The gauge choices in overlapping charts can then differ only by a $\text{diff} \times \text{Weyl}$ transformation that leaves this metric invariant, and these are exactly the conformal transformations we discussed in \eqref{3.3.7} and \eqref{3.3.9}. Riemann surfaces are therefore the natural place for a CFT to live, because the fields of a CFT have definite transformation properties under conformal transformations.
 
 \section{The Measure for Moduli}\label{sec:5.3}
-We now review the gauge fixing of the Polyakov path integral. We already know that gauge redundancy does not completely eliminate the path integral over the metric, but leaves a finite-dimensional integral over the moduli space. To account for this, it is necessary to refine the discussion of section~\hyperref[sec:3.3]{3.3}.
+We now return to the gauge fixing of the Polyakov path integral. In section~\hyperref[sec:3.3]{3.3} the integral over the metric was divided by the volume of the gauge group, and nothing remained of it except the Faddeev-Popov determinant. We now know that the gauge redundancy does not completely eliminate the integral over the metric, but leaves a finite-dimensional integral over the moduli space. The conformal Killing group also has to be fixed, by the positions of some of the vertex operators. What is missing is the weight with which each shape of the worldsheet and each position contributes, which is the measure on the moduli space. It is the Jacobian of the change of variables from metrics to gauge transformations and moduli. To find it, we refine the discussion of section~\hyperref[sec:3.3]{3.3}.
 
-The path integral for the $S$-matrix is:
+The path integral for the $S$-matrix is
 \begin{equation}
 	\begin{aligned}
 		&S_{j_{1} \ldots j_{n}}\left(k_{1}, \ldots, k_{n}\right) \\
 		&\quad=\sum_{\text { topologies }} \int \frac{[d \phi d g]}{V_{\text {diff } \times \text { Weyl }}} \exp \left(-S_{\mathrm{m}}-\lambda \chi\right) \prod_{i=1}^{n} \int d^{2} \sigma_{i} g\left(\sigma_{i}\right)^{1 / 2} \mathscr{V}_{j_{i}}\left(k_{i}, \sigma_{i}\right)
 	\end{aligned}\label{5.3.1}
 \end{equation}
-This is the previous expression \eqref{3.5.5}, but now for a general matter theory with $c=\tilde{c}=26$, whose fields are labeled by $\phi$. In gauge fixing, the integration over the metric and positions is replaced by an integration over the gauge group, moduli, and unfixed positions:
+This is the previous expression \eqref{3.5.5}, but now for a general matter theory with $c=\tilde{c}=26$, whose fields are denoted by $\phi$. In gauge fixing, the integral over the metric and the positions is replaced by an integral over the gauge group, the moduli, and the unfixed positions:
 \begin{equation}
 	[d g] d^{2 n} \sigma \rightarrow[d \zeta] d^{\mu} t d^{2 n-\kappa} \sigma\label{5.3.2}
 \end{equation}
-After factoring out the gauge volume, the Jacobian of this transformation becomes the measure on the moduli space.
+Here $\zeta$ is an element of the gauge group and $t^k$ with $k=1,\ldots,\mu$ are the moduli of the metric. In exchange, $\kappa$ of the $2n$ coordinates of the vertex operators are fixed, because the conformal Killing group moves the positions without changing the metric. After the gauge volume has been factored out, the Jacobian of this transformation becomes the measure on the moduli space.
 
-This step is identical to section \ref{sec:3.3}, now accounting for moduli and CKVs. Specifically, the gauge choice now fixes $\kappa$ vertex coordinates, $\sigma_{i}^{a} \rightarrow \hat{\sigma}_{i}^{a}$. Denoting the set of fixed coordinates $(a, i)$ as $f$, define the Faddeev-Popov measure on the moduli space as:
+The plane of section~\hyperref[sec:3.3]{3.3} already shows the form of the answer. There the integral of a rotation-invariant function $f(r)$ was reduced to the slice $(r,0)$. The radius $r$ plays the role of a modulus, since no rotation changes it. A general displacement of a point is
+\begin{equation*}
+	\delta x^{i}=\delta r\,n^{i}+\delta\theta\,r\,e^{i}\:,\qquad n=(\cos\theta,\sin\theta)\:,\quad e=(-\sin\theta,\cos\theta)\:.
+\end{equation*}
+The Jacobian is the determinant of the $2\times2$ matrix with the columns $n$ and $re$. As in section~\hyperref[sec:3.3]{3.3}, we write it as an integral over anticommuting variables, with $b_1,b_2$ for the two components of $\delta x^i$, $c$ for $\delta\theta$ and $\xi$ for $\delta r$. Up to the sign,
+\begin{equation*}
+	\int d^{2}b\,dc\,d\xi\:e^{\,r\,(b\cdot e)\,c+(b\cdot n)\,\xi}
+	=\int d^{2}b\,dc\:\underbrace{(b\cdot n)}_{\text{from }\delta r}\,e^{\,r\,(b\cdot e)\,c}=r\:.
+\end{equation*}
+There are two variables $b_i$ but only one $c$, and $b\cdot n$ does not appear in the exponent that belongs to the rotations. Without the insertion of $b\cdot n$ the integral would be zero. In the same way, each modulus of the metric will supply an insertion of the ghost field $b_{ab}$. A conformal Killing vector is the opposite case. It is a component of $c^a$ that does not appear in the ghost action, because it does not change the shape of the metric, and it is supplied by the condition that a vertex operator is fixed. We therefore expect $\mu$ insertions of $b$ and $\kappa$ insertions of $c$.
+
+The steps are those of section \ref{sec:3.3}, now with the moduli and the CKVs taken into account. In particular, the gauge choice now also fixes $\kappa$ coordinates of the vertex operators, $\sigma_{i}^{a} \rightarrow \hat{\sigma}_{i}^{a}$. We denote the set of fixed coordinates $(a, i)$ by $f$ and define the Faddeev-Popov measure on the moduli space by
 \begin{equation}
 	1=\Delta_{\mathrm{FP}}(g, \sigma) \int_{F} d^{\mu} t \int_{\mathrm{diff} \times \mathrm{Weyl}}[d \zeta] \delta\left(g-\hat{g}(t)^{\zeta}\right) \prod_{(a, i) \in f} \delta\left(\sigma_{i}^{a}-\hat{\sigma}_{i}^{\zeta a}\right)\label{5.3.3}
 \end{equation}
-By definition, each metric is related to $\hat{g}(t)$ by a $\text{diff} \times \text{Weyl}$ transformation $\zeta$, for at least one $t$ and $\zeta$. The delta function for the fixed coordinates then picks out a unique value of $\zeta$. In fact, as discussed at the end of section \ref{sec:5.1}, there might be a residual discrete symmetry group of finite order $n_{R}$, so the delta function is non-zero at $n_{R}$ points.
+By definition, each metric is related to $\hat{g}(t)$ by a $\text{diff} \times \text{Weyl}$ transformation $\zeta$, for at least one $t$ and $\zeta$. This $\zeta$ is not unique if some transformations leave $\hat g(t)$ unchanged. The delta function for the fixed coordinates then picks out a unique value of $\zeta$. In fact, as discussed at the end of section \ref{sec:5.1}, there might be a residual discrete symmetry group of finite order $n_{R}$, so the delta functions are non-zero at $n_{R}$ points. On the torus this is the symmetry $\sigma^a\rightarrow-\sigma^a$, with $n_R=2$.
 
-Substituting \eqref{5.3.3} into the path integral \eqref{5.3.1} and using the same steps as before gives:
+Substituting \eqref{5.3.3} into the path integral \eqref{5.3.1} and repeating the steps of section \ref{sec:3.3} gives
 \begin{equation}
 	\begin{aligned}
 		S_{j_{1} \ldots j_{n}}\left(k_{1}, \ldots, k_{n}\right)=& \sum_{\text {topologies}} \int_{F} d^{\mu} t \Delta_{\mathrm{FP}}(\hat{g}(t), \hat{\sigma}) \int[d \phi] \int \prod_{(a, i) \notin f} d \sigma_{i}^{a} \\	
 		&\times \exp \left(-S_{\mathrm{m}}[\phi, \hat{g}(t)]-\lambda \chi\right) \prod_{i=1}^{n}\left[\hat{g}\left(\sigma_{i}\right)^{1 / 2} \mathscr{V}_{j_{i}}\left(k_{i} ; \sigma_{i}\right)\right]
 	\end{aligned}\label{5.3.4}
 \end{equation}
-The integration over metrics and vertex operator coordinates now reduces to an integration over the moduli space $F$ plus unfixed coordinates with the measure given by $\Delta_{\mathrm{FP}}$. In the vertex operators, $\kappa$ positions are fixed.
+The integral over the metric and the vertex operator coordinates is now reduced to an integral over the moduli space $F$ and over the unfixed coordinates, with the measure given by $\Delta_{\mathrm{FP}}$. In the vertex operators, $\kappa$ of the coordinates are fixed.
 
-Now we calculate the Faddeev-Popov measure. The delta function is non-zero at $n_R$ points related by symmetry, so we consider one such point and divide by $n_R$. Expand the definition of $\Delta_{\mathrm{FP}}$ in \eqref{5.3.3} near this point. A general metric variation equals a local symmetry variation plus a change in moduli $t^k$:
+Now we calculate the Faddeev-Popov measure. The delta functions are non-zero at $n_R$ points related by symmetry, so we consider one such point and divide by $n_R$. Only the neighborhood of this point contributes, so we expand the definition \eqref{5.3.3} of $\Delta_{\mathrm{FP}}$ near it. A general variation of the metric is a local symmetry transformation plus a change of the moduli $t^k$:
 \begin{equation}
 	\delta g_{a b}=\sum_{k=1}^{\mu} \delta t^{k} \partial_{t^{k}} \hat{g}_{a b}-2\left(\hat{P}_{1} \delta \sigma\right)_{a b}+(2 \delta \omega-\hat{\nabla} \cdot \delta \sigma) \hat{g}_{a b}\label{5.3.5}
 \end{equation}
-The Faddeev-Popov inverse determinant is:
+The last two terms are the gauge transformation \eqref{5.2.4}, taken at the metric $\hat g$. The first term is new and corresponds to $\delta r\,n^i$ in the plane. Figure~\ref{Fig5.3a} shows the two decompositions side by side. In (b) the slice need not cross the gauge orbit at a right angle, and only the component of $\partial_t\hat g$ in the orthogonal direction $\mathrm B_0$ will count in the measure.
+
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.85\textwidth]{figure/fig_5_3a.pdf}
+		\caption{(a) A displacement in the plane, split into a change of the radius and a rotation. The arcs are orbits of the rotations. (b) The same for a small change $\delta g$ of the metric with one modulus $t$ (schematic). The curves are orbits of $\text{diff}\times\text{Weyl}$, and the blue line is the slice $\hat g(t)$.}\label{Fig5.3a}
+	\end{center}
+\end{figure}
+
+The inverse Faddeev-Popov determinant is then
 \begin{equation}
 	\begin{aligned}
 		\Delta_{\mathrm{FP}}(\hat{g}, \hat{\sigma})^{-1} &=n_{R} \int d^{\mu} \delta t[d \delta \omega d \delta \sigma] \delta\left(\delta g_{a b}\right) \prod_{(a, i) \in f} \delta\left(\delta \sigma^{a}\left(\hat{\sigma}_{i}\right)\right)\\
 		&=n_{R}  \int d^{\mu} \delta t d^{\kappa} x\left[d \beta^{\prime} d \delta \sigma\right]  \exp \left[2 \pi i\left(\beta^{\prime}, 2 \hat{P}_{1} \delta \sigma-\delta t^{k} \partial_{k} \hat{g}\right)+2 \pi i \sum_{(a, i) \in f} x_{a i} \delta \sigma^{a}\left(\hat{\sigma}_{i}\right)\right]
 	\end{aligned}\label{5.3.6}
 \end{equation}
-The inner product definition in the second line refers to Exercise 3.2. We followed the same local discussion as in section \ref{sec:3.3}, writing the delta function and functional as integrals over $x$ and $\beta_{ab}$, and integrating over $\delta \omega$ to obtain the constraint that $\beta_{ab}^{\prime}$ is traceless.
+We followed the same steps as in the local discussion of section \ref{sec:3.3}. The delta functions and functionals are written as integrals over $x_{ai}$ and $\beta_{ab}$, and the integral over $\delta \omega$ gives the constraint that $\beta_{ab}^{\prime}$ is traceless. The inner product in the second line is that of Exercise 3.2 of the book, $(\beta^{\prime},u)=\int d^2\sigma\,\hat g^{1/2}\beta^{\prime ab}u_{ab}$.
 
 As before, we invert the integral \eqref{5.3.6} by replacing all bosonic variables with Grassmann variables:
 \begin{subequations}
@@ -321,7 +555,7 @@ As before, we invert the integral \eqref{5.3.6} by replacing all bosonic variabl
 		\delta t^{k}  \rightarrow \xi^{k}
 	\end{equation}
 \end{subequations}
-Then, with a convenient normalization of the fields:
+In addition to the ghost fields $c^a$ and $b_{ab}$ of section \ref{sec:3.3} there is now one variable $\eta_{ai}$ for each fixed coordinate and one variable $\xi^k$ for each modulus. Then, with a convenient normalization of the fields,
 \begin{equation}
 	\begin{aligned}
 		\Delta_{\mathrm{FP}}(\hat{\mathrm{g}}, \hat{\sigma})=& \frac{1}{n_{R}} \int[d b d c] d^{\mu} \xi d^{\kappa} \eta \\
@@ -329,9 +563,9 @@ Then, with a convenient normalization of the fields:
 		=& \frac{1}{n_{R}} \int[d b d c] \exp \left(-S_{\mathrm{g}}\right) \prod_{k=1}^{\mu} \frac{1}{4 \pi}\left(b, \partial_{k} \hat{g}\right) \prod_{(a, i) \in f} c^{a}\left(\hat{\sigma}_{i}\right)
 	\end{aligned}\label{5.3.8}
 \end{equation}
-In the last line, we integrated out the Grassmann variables $\eta_{ai}$ and $\xi^k$. The appropriate integration measure on the moduli space is generated by the ghost path integral with this insertion.
+In the last line, we integrated out the Grassmann variables $\eta_{ai}$ and $\xi^k$. Each of them appears once and linearly in the exponent, so its integral only leaves the ghost field to which it was coupled. The ghost path integral with these insertions therefore generates the appropriate measure on the moduli space.
 \begin{tcolorbox}[breakable]
-	\begin{remark}
+	\begin{proof}
 		\textit{Inverting the integral.} For $N$ variables $x$ and $N$ variables $y$ coupled by a matrix $M$, the integral over commuting variables gives the inverse of the one over anticommuting variables $\chi$ and $\psi$:
 		\begin{align*}
 			\int d^Nx\,d^Ny\,e^{2\pi i\,y\cdot Mx} \eqs{1} \frac{1}{|\det M|}\,,\qquad
@@ -354,9 +588,9 @@ In the last line, we integrated out the Grassmann variables $\eta_{ai}$ and $\xi
 			\int d\eta_{ai}\,e^{\eta_{ai}c^a(\hat\sigma_i)} = c^a(\hat\sigma_i) ,
 		\end{align*}
 		with no sum over $k$, $a$ and $i$. What is left in the exponent is $-\frac{1}{2\pi}(b,\hat P_1c)=-S_{\mathrm{g}}$ by \eqref{3.3.21}, and this is the second form of \eqref{5.3.8}.
-	\end{remark}
+	\end{proof}
 \end{tcolorbox}
-We do not attempt to keep track of the overall sign in intermediate steps; since this is a Jacobian, we can implicitly choose the overall sign to yield a positive result. The complete expression for the $S$-matrix is:
+We do not keep track of the overall sign in intermediate steps. Since $\Delta_{\mathrm{FP}}$ is a Jacobian, we choose the overall sign such that the result is positive. The complete expression for the $S$-matrix is
 \begin{equation}
 	\begin{aligned}
 		&S_{j_{1} \ldots j_{n}}\left(k_{1}, \ldots, k_{n}\right)\\
@@ -364,32 +598,41 @@ We do not attempt to keep track of the overall sign in intermediate steps; since
 		&\times \prod_{(a, i) \notin f} \int d \sigma_{i}^{a} \prod_{k=1}^{\mu} \frac{1}{4 \pi}\left(b, \partial_{k} \hat{g}\right) \prod_{(a, i) \in f} c^{a}\left(\hat{\sigma}_{i}\right) \prod_{i=1}^{n} \hat{g}\left(\sigma_{i}\right)^{1 / 2} \mathscr{V}_{j_{i}}\left(k_{i}, \sigma_{i}\right)
 	\end{aligned}\label{5.3.9}
 \end{equation}
-This result is ready to be extended to all bosonic string theories—closed or open, oriented or non-oriented—the only difference being what topologies to include and what vertex operators to allow. Eq. \eqref{5.3.9} is a useful and beautiful result. The complexities introduced by moduli and CKVs are accounted for by inserting $b$ and $c$ into the path integral. For each fixed coordinate, $d \sigma_{i}^{a}$ is replaced by $c_{i}^{a}$, and each metric modulus gives a $b$ insertion.
+This result extends readily to all bosonic string theories, closed or open, oriented or unoriented. The only difference is which topologies are included and which vertex operators are allowed. Eq. \eqref{5.3.9} is a useful and beautiful result. The complications due to the moduli and the CKVs are taken into account by the insertions of $b$ and $c$ in the path integral. For each fixed coordinate, $d \sigma_{i}^{a}$ is replaced by $c_{i}^{a}$, and each metric modulus gives a $b$ insertion. For closed oriented surfaces the numbers \eqref{5.2.11} of moduli and conformal Killing vectors give
+\begin{equation*}
+	\begin{array}{lcccc}
+		& \mu & \kappa & \text{fixed vertex operators} & \text{insertions of }b\\
+		\text{sphere} & 0 & 6 & 3 & 0\\
+		\text{torus} & 2 & 2 & 1 & 2\\
+		\text{genus }g\geq2 & 6g-6 & 0 & 0 & 6g-6
+	\end{array}
+\end{equation*}
+so that at tree level the ghosts only fix three vertex operators, and from two loops on they only appear in the measure for the moduli.
 
 \subsubsection*{\Large Representation in Determinant Form}
-In \eqref{5.3.8}, we expressed the Faddeev-Popov determinant as an integral over Grassmann variables and fields. We now want to simplify it into a product of finite-dimensional determinants and a functional determinant. As we continue to study the string $S$-matrix in the following chapters, this direct path integral approach is only one of the methods we will use.
+In \eqref{5.3.8}, we expressed the Faddeev-Popov determinant as an integral over Grassmann variables and fields. We now reduce it to a product of two finite-dimensional determinants and a functional determinant. This separates three contributions: the change of the shape of the worldsheet with the moduli, the motion of the fixed points under the conformal Killing group, and the Jacobian of all other coordinate transformations. When we go on to study the string $S$-matrix in the following chapters, this direct path integral approach is only one of the methods we will use.
 
-Expand the ghost fields in a suitable complete basis:
+We expand the ghost fields in suitable complete sets,
 \begin{equation}
 	c^{a}(\sigma)=\sum_{J} c_{J} \mathrm{C}_{J}^{a}(\sigma), \quad b_{a b}(\sigma)=\sum_{K} b_{K} \mathrm{~B}_{K a b}(\sigma)
 \end{equation}
-The complete bases $\mathrm{C}_{J}^{a}$ and $\mathrm{B}_{K a b}$ are defined as follows. The derivative $P_{1}$ appearing in the ghost action converts a vector into a traceless symmetric tensor. Its transpose performs the opposite function. 
+so that the functional integrals become integrals over the anticommuting coefficients $c_J$ and $b_K$. The complete sets $\mathrm{C}_{J}^{a}$ and $\mathrm{B}_{K a b}$ are defined as follows. The derivative $P_{1}$ in the ghost action turns a vector into a traceless symmetric tensor, and its transpose does the opposite.
 \begin{tcolorbox}[breakable]
 	\begin{remark}
-		We expand the ghost fields in a complete set of eigenfunctions of the operators $P_1$ and $P_1^\dagger$. For the $c$ ghost we write
+		The two complete sets each contain zero modes and nonzero modes of the operators $P_1$ and $P_1^T$. For the $c$ ghost we write
 		\begin{align}
 			c^{a}(\sigma) = \sum_{j=1}^{\kappa} c_{0j} \, C_{0j}^{a}(\sigma) \;+\; \sum_{J=1}^{\infty} c_{J} \, C_{J}^{a}(\sigma),
 		\end{align}
-		where the $C_{0j}$ are the \textbf{zero modes} satisfying $P_1 C_{0j} = 0$ (the conformal Killing vectors), and the $C_{J}$ are the \textbf{nonzero modes} with $P_1 C_{J} = \nu_J B_J \neq 0$.
-		
+		where the $C_{0j}$ are the \textbf{zero modes} satisfying $P_1 C_{0j} = 0$ (the conformal Killing vectors), and the $C_{J}$ are the \textbf{nonzero modes} with $P_1 C_{J} = v_J B_J \neq 0$.
+
 		Similarly, for the $b$ ghost we have
 		\begin{align}
 			b_{ab}(\sigma) = \sum_{k=1}^{\mu} b_{0k} \, B_{0k\,ab}(\sigma) \;+\; \sum_{K=1}^{\infty} b_{K} \, B_{K\,ab}(\sigma),
 		\end{align}
-		where the $B_{0k}$ are the \textbf{zero modes} satisfying $P_1^\dagger B_{0k} = 0$, and the $B_{K}$ are the nonzero modes with $P_1^\dagger B_K = \nu_K C_K$. The zero modes $c_{0j}$ and $b_{0k}$ do \textbf{not} appear in $S_g$ because $P_1 C_{0j}=0$ and $(B_{0k}, P_1 c)=0$.
+		where the $B_{0k}$ are the \textbf{zero modes} satisfying $P_1^T B_{0k} = 0$ (the moduli), and the $B_{K}$ are the nonzero modes with $P_1^T B_K = v_K C_K$. The zero modes $c_{0j}$ and $b_{0k}$ do \textbf{not} appear in $S_{\mathrm{g}}$ because $P_1 C_{0j}=0$ and $(B_{0k}, P_1 c)=0$.
 	\end{remark}
 \end{tcolorbox}
-The ghost action can be written as:
+The ghost action can be written with either of the two operators:
 \begin{equation}
 	S_{\mathrm{g}}=\frac{1}{2 \pi}\left(b, P_{1} c\right)=\frac{1}{2 \pi}\left(P_{1}^{T} b, c\right)\label{5.3.11}
 \end{equation}
@@ -404,11 +647,11 @@ The ghost action can be written as:
 		At (1), $P_1\mathrm C_{0j}=0$, so the $c_{0j}$ drop out. At (2), $P_1\mathrm C_J=v_J\mathrm B_J$. At (3), the $\mathrm B$'s are orthonormal, and $(\mathrm B_{0k},\mathrm B_J)=v_J^{-1}(P_1^T\mathrm B_{0k},\mathrm C_J)=0$, so the $b_{0k}$ drop out too.
 	\end{remark}
 \end{tcolorbox}
-We cannot diagonalize $P_{1}$ in a $\text{diff}$-invariant way because it converts one type of field into another, but we can diagonalize $P_{1}^{T} P_{1}$ and $P_{1} P_{1}^{T}$:
+We cannot diagonalize $P_{1}$ in a $\text{diff}$-invariant way, because it turns one kind of field into another. But we can diagonalize $P_{1}^{T} P_{1}$, which takes vectors to vectors, and $P_{1} P_{1}^{T}$, which takes tensors to tensors:
 \begin{equation}
 	P_{1}^{T} P_{1} \mathrm{C}_{J}^{a}=v_{J}^{\prime 2} \mathrm{C}_{J}^{a}, \quad P_{1} P_{1}^{T} \mathrm{~B}_{K a b}=v_{K}^{2} \mathrm{~B}_{K a b}
 \end{equation}
-The eigenfunctions can be chosen to be real and normalized in the following inner products:
+The eigenfunctions can be chosen real, and they are normalized in the inner products
 \begin{subequations}
 	\begin{equation}
 		\left(\mathrm{C}_{J}, \mathrm{C}_{J^{\prime}}\right) =\int d^{2} \sigma g^{1 / 2} \mathrm{C}_{J}^{a} \mathrm{C}_{J^{\prime} a}=\delta_{J J^{\prime}} 
@@ -417,18 +660,18 @@ The eigenfunctions can be chosen to be real and normalized in the following inne
 		\left(\mathrm{B}_{K}, \mathrm{~B}_{K^{\prime}}\right) =\int d^{2} \sigma g^{1 / 2} \mathrm{~B}_{K a b} \mathrm{~B}_{K^{\prime}}^{a b}=\delta_{K K^{\prime}}
 	\end{equation}
 \end{subequations}
-Now note that:
+Now note that
 \begin{equation}
 	\left(P_{1} P_{1}^{T}\right) P_{1} \mathrm{C}_{J}=P_{1}\left(P_{1}^{T} P_{1}\right) \mathrm{C}_{J}=v_{J}^{\prime 2} P_{1} \mathrm{C}_{J}
 \end{equation}
-So $P_{1} \mathrm{C}_{J}$ is an eigenfunction of $P_{1} P_{1}^{T}$. In the same way, $P_{1}^{T} \mathrm{~B}_{K}$ is an eigenfunction of $P_{1}^{T} P_{1}$. Therefore, unless $P_{1} \mathrm{C}_{J}=0$ or $P_{1}^{T} \mathrm{~B}_{K}=0$, there exists a one-to-one mapping between the eigenfunctions $(C_J\leftrightarrow B_J)$. This pairing fails if the eigenfunctions correspond to zero eigenvalues, i.e. $P_{1}^{T} P_{1}\mathrm{C}=0$ or $P_{1} P_{1}^{T}\mathrm{B}=0$. They are precisely the CKVs $(\in \ker P_1)$ and holomorphic quadratic differentials $(\in \ker P^{T}_1)$, and their numbers are $\kappa$ and $\mu$, respectively.
+So $P_{1} \mathrm{C}_{J}$ is an eigenfunction of $P_{1} P_{1}^{T}$ with the same eigenvalue. In the same way, $P_{1}^{T} \mathrm{~B}_{K}$ is an eigenfunction of $P_{1}^{T} P_{1}$. There is therefore a one-to-one correspondence $\mathrm C_J\leftrightarrow \mathrm B_J$ between the eigenfunctions, except when $P_{1} \mathrm{C}_{J}=0$ or $P_{1}^{T} \mathrm{~B}_{K}=0$. The exceptions belong to the eigenvalue zero, $P_{1}^{T} P_{1}\mathrm{C}=0$ or $P_{1} P_{1}^{T}\mathrm{B}=0$. They are precisely the CKVs $(\in \ker P_1)$ and the holomorphic quadratic differentials $(\in \ker P^{T}_1)$, and their numbers are $\kappa$ and $\mu$, respectively.
 
-We denote the \textbf{zero-eigenvalue eigenfunctions} of $P_{1}^{T} P_{1}$ or $P_{1} P_{1}^{T}$ as $\mathrm{C}_{0 j}$ or $\mathrm{B}_{0 k}$, and non-zero eigenvalues are labeled $J, K=1, \ldots$. For the latter, the normalization of the associated functions is:
+We denote the \textbf{eigenfunctions with eigenvalue zero} of $P_{1}^{T} P_{1}$ and $P_{1} P_{1}^{T}$ by $\mathrm{C}_{0 j}$ and $\mathrm{B}_{0 k}$, and label the non-zero eigenvalues by $J, K=1, \ldots$. For the latter, the normalized eigenfunctions are related by
 \begin{equation}
 	\mathrm{B}_{J a b}=\frac{1}{v_{J}}\left(P_{1} \mathrm{C}_{J}\right)_{a b}, \quad v_{J}=v_{J}^{\prime} \neq 0\label{5.3.15}
 \end{equation}
 \begin{tcolorbox}[breakable]
-	\begin{remark}
+	\begin{proof}
 		With $\mathrm B_J=v_J^{-1}P_1\mathrm C_J$, the operator $P_1^T$ takes $\mathrm B_J$ back to $\mathrm C_J$, and the normalization of $\mathrm C_J$ carries over to $\mathrm B_J$:
 		\begin{align*}
 			P_1^T\mathrm B_J &= \frac{1}{v_J}P_1^TP_1\mathrm C_J = v_J\,\mathrm C_J\,,\qquad
@@ -438,80 +681,156 @@ We denote the \textbf{zero-eigenvalue eigenfunctions} of $P_{1}^{T} P_{1}$ or $P
 			\eqs{3} \frac{v_J}{v_{J^{\prime}}}(\mathrm C_J,\mathrm C_{J^{\prime}}) = \delta_{JJ^{\prime}} .
 		\end{align*}
 		At (1), we wrote out $\mathrm B_{J^{\prime}}$. At (2), $P_1^T$ is the transpose of $P_1$ in the inner product. At (3), the first line was used.
-	\end{remark}
+	\end{proof}
 \end{tcolorbox}
-In this basis, the ghost path integral $\Delta_{\mathrm{FP}}$ from \eqref{5.3.8} becomes:
+In terms of these modes, the ghost path integral $\Delta_{\mathrm{FP}}$ from \eqref{5.3.8} becomes, apart from the factor $1/n_R$,
 \begin{equation}
 	\int \prod_{k=1}^{\mu} d b_{0 k} \prod_{j=1}^{\kappa} d c_{0 j} \prod_{J} d b_{J} d c_{J} \exp \left(-\frac{v_{J} b_{J} c_{J}}{2 \pi}\right) \prod_{k^{\prime}=1}^{\mu} \frac{1}{4 \pi}\left(b, \partial_{k^{\prime}} \hat{g}\right) \prod_{(a, i) \in f} c^{a}\left(\sigma_{i}\right)
 \end{equation}
+
 \begin{tcolorbox}[breakable]
 	\begin{remark}
-		\textit{Zero modes.} An integral $\int dc_{0j}$ is nonzero only if $c_{0j}$ appears once in the integrand. The action does not contain $c_{0j}$, so it must come from one of the insertions $c^a(\hat\sigma_i)$. There are $\kappa$ of these, one for each coordinate that the $\kappa$ conformal Killing vectors allow us to fix, and there are $\kappa$ zero modes. So every insertion is used up by a zero mode. The same counting holds for the $\mu$ insertions $(b,\partial_k\hat g)$ and the $\mu$ zero modes $b_{0k}$. Inside the integral we can therefore replace
+		An integral $\int dc_{0j}$ is nonzero only if $c_{0j}$ appears once in the integrand. The action does not contain $c_{0j}$, so it must come from one of the insertions $c^a(\hat\sigma_i)$. There are $\kappa$ of these, one for each coordinate that the $\kappa$ conformal Killing vectors allow us to fix, and there are $\kappa$ zero modes. So every insertion is used up by a zero mode. The same counting holds for the $\mu$ insertions $(b,\partial_k\hat g)$ and the $\mu$ zero modes $b_{0k}$. Inside the integral we can therefore replace
 		\begin{align*}
 			c^a(\hat\sigma_i)\;\to\;\sum_{j=1}^{\kappa}c_{0j}\,\mathrm C^a_{0j}(\hat\sigma_i)\,,\qquad
 			(b,\partial_{k^{\prime}}\hat g)\;\to\;\sum_{k=1}^{\mu}b_{0k}\,(\mathrm B_{0k},\partial_{k^{\prime}}\hat g) .
 		\end{align*}
 		A term in which an insertion supplies a nonzero mode $c_J$ has at most $\kappa-1$ factors $c_{0j}$ and vanishes. This is so even when another insertion supplies the matching $b_J$, although $\int db_J\,dc_J\,b_Jc_J$ by itself is not zero.
-
-		\textit{Nonzero modes.} The integral over each pair $b_J,c_J$ then contains only the action. With $\int db_J\,dc_J\,c_Jb_J=1$,
-		\begin{align*}
-			\int db_J\,dc_J\,\exp\Bigl(-\frac{v_Jb_Jc_J}{2\pi}\Bigr) = \int db_J\,dc_J\,\Bigl(1-\frac{v_J}{2\pi}b_Jc_J\Bigr) = \frac{v_J}{2\pi} ,
-		\end{align*}
-		and the product over $J$ gives the functional determinant in \eqref{5.3.18}, since the $v_J^2$ are the nonzero eigenvalues of $P_1^TP_1$.
 	\end{remark}
 \end{tcolorbox}
-From section A.2, we know that unless a variable appears in the integrand, the Grassmann integral is zero. $c_{0 j}$ and $b_{0 k}$ do not appear in the action, but only in the insertions. In fact, the number of each type of insertion in the integral (5.3.16), $\kappa$ and $\mu$, matches the ghost zero modes respectively. We have exactly enough insertions to give a non-zero result, and in the insertions, only the zero-mode part of the ghost fields contributes. Therefore:
+
+A Grassmann integral is zero unless the variable appears in the integrand (section A.2 of the book), since $\int dc\,1=0$ and $\int dc\,c=1$. The modes $c_{0 j}$ and $b_{0 k}$ do not appear in the action, but only in the insertions. In fact, the numbers of insertions of each type in (5.3.16), $\kappa$ and $\mu$, are just the numbers of ghost zero modes. We have exactly enough insertions for a non-zero result, and only the zero-mode part of the ghost fields contributes in the insertions. Therefore
 \begin{equation}
 	\begin{aligned}
 		\Delta_{\mathrm{FP}}=\int \prod_{k=1}^{\mu} & d b_{0 k} \prod_{k^{\prime}=1}^{\mu}\left[\sum_{k^{\prime \prime}=1}^{\mu} \frac{b_{0 k^{\prime \prime}}}{4 \pi}\left(\mathrm{B}_{0 k^{\prime \prime}}, \partial_{k^{\prime}} \hat{g}\right)\right] \int \prod_{j=1}^{\kappa} d c_{0 j} \prod_{(a, i) \in f}\left[\sum_{j^{\prime}=1}^{\kappa} c_{0 j^{\prime}} \mathrm{C}_{0 j^{\prime}}^{a}\left(\sigma_{i}\right)\right] \\
 		& \times \int \prod_{J} d b_{J} d c_{J} \exp \left(-\frac{v_{J} b_{J} c_{J}}{2 \pi}\right)
 	\end{aligned}
 \end{equation}
-Summing over all ways to fill the Grassmann variables in the zero-mode integrals, in each case, the integral generates a finite determinant, and the non-zero modes produce an infinite product, a functional determinant. Combined:
+In the zero-mode integrals we sum over all ways in which the insertions can supply the Grassmann variables, and each of the two integrals gives a finite-dimensional determinant. For two modes $c_{01},c_{02}$ and two fixed coordinates, for example, the anticommutation of $c_{01}$ and $c_{02}$ gives the minus sign:
+\begin{equation*}
+	\int dc_{02}\,dc_{01}\,\prod_{i=1}^{2}\bigl[c_{01}\mathrm C_{01}(\sigma_i)+c_{02}\mathrm C_{02}(\sigma_i)\bigr]
+	=\mathrm C_{01}(\sigma_1)\,\mathrm C_{02}(\sigma_2)-\mathrm C_{02}(\sigma_1)\,\mathrm C_{01}(\sigma_2)\:.
+\end{equation*}The non-zero modes produce an infinite product, a functional determinant. Combined, this is
 \begin{equation}
 	\Delta_{\mathrm{FP}}=\operatorname{det} \frac{\left(\mathrm{B}_{0 k}, \partial_{k^{\prime}} \hat{g}\right)}{4 \pi} \operatorname{det} \mathrm{C}_{0 j}^{a}\left(\sigma_{i}\right) \operatorname{det}^{\prime}\left(\frac{P_{1}^{T} P_{1}}{4 \pi^{2}}\right)^{1 / 2} \label{5.3.18}
 \end{equation}
-Note that $\mathrm{C}_{0 j}^{a}\left(\sigma_{i}\right)$ is a square matrix, where $(a, i) \in f$ ranges over $\kappa$ values like $j$. The prime on the functional determinant indicates that the zero eigenvalues are removed.
+Note that $\mathrm{C}_{0 j}^{a}\left(\sigma_{i}\right)$ is a square matrix, because $(a, i) \in f$ takes $\kappa$ values, as $j$ does. The prime on the functional determinant indicates that the zero eigenvalues are omitted.
+\begin{tcolorbox}[breakable]
+	\begin{remark}
+		The integral over each pair of nonzero modes $b_J,c_J$ contains only the action. With $\int db_J\,dc_J\,c_Jb_J=1$,
+		\begin{align*}
+			\int db_J\,dc_J\,\exp\Bigl(-\frac{v_Jb_Jc_J}{2\pi}\Bigr) = \int db_J\,dc_J\,\Bigl(1-\frac{v_J}{2\pi}b_Jc_J\Bigr) = \frac{v_J}{2\pi} ,
+		\end{align*}
+		and since the $v_J^2$ are the nonzero eigenvalues of $P_1^TP_1$, the product over $J$ is
+		\begin{equation*}
+			\prod_J\frac{v_J}{2\pi}=\operatorname{det}^{\prime}\left(\frac{P_1^TP_1}{4\pi^2}\right)^{1/2} ,
+		\end{equation*}
+		the last factor in \eqref{5.3.18}.
+	\end{remark}
+\end{tcolorbox}
+
+
+Each factor has a direct meaning. In the first, $\mathrm B_{0k}$ is orthogonal to all gauge transformations, so only the change of the shape with $t^k$ contributes. The second is the volume that the conformal Killing group covers in the space of the fixed coordinates. On the sphere it is proportional to $|z_{12}z_{13}z_{23}|^2$, as we will find in \eqref{6.3.4}, and it is zero when two of the three points coincide, because two points do not fix the group. The third is the Jacobian of all coordinate transformations that change the metric by more than a Weyl factor.
+
+The circle of section~\hyperref[sec:5.1]{5.1} shows the three factors explicitly. In the gauge $e=l$ its modulus is the length $l$, and its only symmetry is the translation of $\tau$. In the order of \eqref{5.3.18}, and up to constants, the measure is
+\begin{equation*}
+	\Delta_{\mathrm{FP}}=\underbrace{l^{-1/2}}_{\text{change of }l}\;\underbrace{l^{-3/2}}_{\text{translation}}\;\underbrace{l}_{\text{non-zero modes}}=\frac{1}{l}\:.
+\end{equation*}
+A vertex operator on the worldline is integrated as $\int d\tau\,e\,V(\tau)$, so the one at the fixed point contributes $l\,V$, and the powers of $l$ cancel. With the proper length $s=l\tau$ along the circle and $n_R=2$ from the reversal of $\tau$, the amplitude with $n$ insertions is
+\begin{equation*}
+	\frac{1}{2}\int_0^\infty dl\,\Bigl\langle V(0)\prod_{i=2}^{n}\int_0^l ds_i\,V(s_i)\Bigr\rangle\:.
+\end{equation*}
+This is the one-loop diagram of a particle. One vertex is the origin of the loop, the others are integrated along it, and the total proper length is integrated as well. Without vertex operators only $\Delta_{\mathrm{FP}}=1/l$ remains, which is the measure $dl/2l$ in \eqref{7.3.9}.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		On the circle the einbein is $e=l$ for $0\leq\tau\leq1$. The ghosts $c$ and $b$ are a vector and a scalar with the inner products
+		\begin{equation*}
+			(c,c^{\prime})=\int_0^1d\tau\,e\,(ec)(ec^{\prime})\:,\qquad (b,b^{\prime})=\int_0^1d\tau\,e\,bb^{\prime}\:.
+		\end{equation*}
+		The einbein changes by $\partial_l e\,\delta l-\partial_\tau(e\,\delta\tau)$. For the scalar $\delta e/e$, the operator that takes the place of $P_1$ and its transpose are
+		\begin{equation*}
+			Pc=\frac{1}{e}\,\partial_\tau(ec)=\partial_\tau c\:,\qquad P^Tb=-\frac{1}{l^2}\,\partial_\tau b\:.
+		\end{equation*}
+		\textit{Zero modes.} Both are constants, $\mathrm C_0=l^{-3/2}$ and $\mathrm B_0=l^{-1/2}$ after normalization. The first two factors are
+		\begin{equation*}
+			\Bigl(\mathrm B_0,\frac{\partial_le}{e}\Bigr)=l\cdot l^{-1/2}\cdot\frac{1}{l}=l^{-1/2}\:,\qquad \mathrm C_0(\hat\tau)=l^{-3/2}\:.
+		\end{equation*}
+		\textit{Nonzero modes.} The functions $\cos2\pi n\tau$ and $\sin2\pi n\tau$ with $n\geq1$ are eigenfunctions of $P^TP$ with the eigenvalue $(2\pi n/l)^2$. We cut off the frequencies at $2\pi n/l\leq2\pi\Lambda$, so that $n\leq N=\Lambda l$, and use Stirling's formula:
+		\begin{align*}
+			\operatorname{det}^{\prime}(P^TP)^{1/2}&=\prod_{n=1}^{N}\Bigl(\frac{2\pi n}{l}\Bigr)^2=\Bigl(\frac{2\pi}{l}\Bigr)^{2N}(N!)^2\\
+			&\simeq2\pi N\,\exp\Bigl[2N\ln\frac{2\pi N}{l}-2N\Bigr]
+			=2\pi\Lambda\,l\,\exp\bigl[2\Lambda l\,(\ln2\pi\Lambda-1)\bigr]\:.
+		\end{align*}
+		The exponent is proportional to $l=\int d\tau\,e$ and only shifts $m^2$ in the action of the particle. The constant $2\pi\Lambda$ goes into the normalization, and the factor $l$ remains. Together,
+		\begin{equation*}
+			\Delta_{\mathrm{FP}}=l^{-1/2}\;l^{-3/2}\;l=\frac{1}{l}\:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 \subsubsection*{\Large Riemann-Roch Theorem}
-We now give a path integral derivation of the Riemann-Roch theorem. For the ghost current of the holomorphic $bc$ system (no $\tilde{b}, \tilde{c}$), the current conservation anomaly derived in Exercise 3.6 is:
+We now give a path integral derivation of the Riemann-Roch theorem. The path integral is non-zero only if the insertions of $c$ and $b$ match the numbers $\kappa$ and $\mu$ of zero modes. The ghost number of the same insertions also has to cancel the anomaly of the ghost number current, and this anomaly is proportional to the curvature of the worldsheet. The two conditions together relate $\kappa-\mu$ to $\chi$. For the ghost current of a holomorphic $bc$ system (without $\tilde{b}, \tilde{c}$), the anomaly in the conservation of the current, derived in Exercise 3.6 of the book, is
 \begin{equation}
 	\nabla_{a} j^{a}=\frac{1-2 \lambda}{4} R
 \end{equation}
-Noether's theorem relates current conservation to invariance. For a non-conserved current, the same argument gives:
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In the conformal gauge $ds^2=e^{2\omega}dz\,d\bar z$, a conformal transformation $\delta z=\epsilon v(z)$ leaves $ds^2$ unchanged, so the changes of $\omega$ and, by \eqref{2.5.16}, of the ghost number current $j$ at a fixed value of $z$ are
+		\begin{align*}
+			\epsilon^{-1}\delta\omega&=-v\,\partial\omega-\bar v\,\bar\partial\omega-\frac12\bigl(\partial v+\bar\partial\bar v\bigr)\:,\\
+			\epsilon^{-1}\delta j&=-v\,\partial j-j\,\partial v+\frac{2\lambda-1}{2}\,\partial^2v\:.
+		\end{align*}
+		The term with $\partial^2v$ shows that $j$ is not a component of a vector. In $\partial\omega$ the same term appears with the coefficient $-\frac12$, and it cancels in the sum
+		\begin{equation*}
+			j_z\equiv j+(2\lambda-1)\,\partial\omega\:,\qquad \epsilon^{-1}\delta j_z=-\bigl(v\,\partial+\bar v\,\bar\partial+\partial v\bigr)j_z\:.
+		\end{equation*}
+		This is the covariant current on a curved worldsheet, with $j_{\bar z}=0$. Since $\bar\partial j=0$, its divergence contains only $\omega$:
+		\begin{equation*}
+			\nabla_aj^a=g^{z\bar z}\,\bar\partial j_z=2e^{-2\omega}(2\lambda-1)\,\partial\bar\partial\omega
+			\eqs{1}\frac{1-2\lambda}{4}\,R\:.
+		\end{equation*}
+		At (1), $R=-8e^{-2\omega}\partial\bar\partial\omega$ by \eqref{3.3.5} with a flat metric on the right-hand side.
+	\end{proof}
+\end{tcolorbox}
+Noether's theorem relates conserved currents to invariances. For a current that is not conserved, the same argument gives
 \begin{equation}
 	\frac{\delta([d \phi] \exp (-S))}{[d \phi] \exp (-S)}=\frac{i \epsilon}{2 \pi} \int d^{2} \sigma g^{1 / 2} \nabla_{a} j^{a} \rightarrow-i \epsilon \frac{2 \lambda-1}{2} \chi
 \end{equation}
-The ghost number symmetry acts as $\delta b = -i \epsilon b, \delta c = i \epsilon c$. When the path integral is non-zero, the transformations of the measure, action, and insertions must cancel each other. Thus, from the anomaly, we learn that the number of $c$ insertions minus the number of $b$ insertions is $3\chi/2$. The path integral calculation relates the number of insertions to the number of zero modes, thus giving the same difference:
+where the last step uses $\int d^2\sigma\,g^{1/2}R=4\pi\chi$. The ghost number symmetry acts as $\delta b = -i \epsilon b, \delta c = i \epsilon c$. When the path integral is non-zero, the transformations of the measure, the action, and the insertions must cancel. Insertions of $N_c$ fields $c$ and $N_b$ fields $b$ change by $i\epsilon(N_c-N_b)$, so
+\begin{equation*}
+	N_c-N_b=\frac{2\lambda-1}{2}\,\chi\:.
+\end{equation*}Thus, with $\lambda=2$, we learn from the anomaly that the number of $c$ insertions minus the number of $b$ insertions is $3\chi/2$. The path integral calculation relates the number of insertions to the number of zero modes, and so gives for the same difference
 \begin{equation}
 	\frac{1}{2}(\kappa-\mu)=\frac{1}{2}\left(\operatorname{dim} \operatorname{ker} P_{1}-\operatorname{dim} \operatorname{ker} P_{1}^{T}\right)
 \end{equation}
-The factor of $1/2$ appears because we only considered the holomorphic theory; the anti-holomorphic theory gives the same contribution. Equating the result from the anomaly with the result from the zero modes gives the Riemann-Roch theorem $\kappa-\mu=3\chi$. For a general $bc$ system, the same method will find:
+The factor of $1/2$ appears because we have taken only the holomorphic theory. The anti-holomorphic theory gives an equal contribution. Equating the result from the anomaly with the result from the zero modes gives the Riemann-Roch theorem $\kappa-\mu=3\chi$.
+
+The mode expansion shows why the measure is not invariant. The non-zero modes come in pairs $(b_J,c_J)$ whose phases are opposite, so $db_J\,dc_J$ does not change. The zero modes have no partners, and the difference of their numbers is what the curvature determines. The chiral anomaly of a fermion in a gauge field has the same origin, with the winding number of the gauge field in the place of $\chi$. For a general $bc$ system one finds in the same way
 \begin{equation}
 	\operatorname{dim} \operatorname{ker} P_{n}-\operatorname{dim} \operatorname{ker} P_{n}^{T}=(2 n+1) \chi \label{5.3.22}
 \end{equation}
-where the $P_n$ operator is defined in Exercise 3.2.
+where the operator $P_n$ is defined in Exercise 3.2 of the book. It turns a traceless symmetric tensor with $n$ indices into one with $n+1$ indices. The field $b$ then has the weight $\lambda=n+1$, and $2\lambda-1=2n+1$.
 
 \section{More about the measure}\label{sec:5.4}
-Here we collect some general properties of gauge-fixed string amplitudes. They are mainly useful for the more formal considerations in Chapter \ref{cha:9}.
+The measure \eqref{5.3.9} was calculated with choices that have no physical meaning: coordinates $t^k$ on the moduli space, one metric $\hat g(t)$ for each shape of the worldsheet, and one vertex operator for each physical state. The amplitude must not depend on any of them, and the ghost insertions turn out to be what guarantees this. Here we collect these and some other general properties of the gauge-fixed string amplitude. They are mainly useful for the more formal considerations in Chapter \ref{cha:9}.
 
 \subsubsection*{\Large Gauge Invariance}
-The gauge-fixed amplitudes generated by the Faddeev-Popov treatment are BRST-invariant and independent of the gauge choice. However, it is useful to explicitly check whether it has all the expected properties.
+The Faddeev-Popov procedure guarantees that the gauge-fixed amplitude is BRST-invariant and independent of the gauge choice. Nevertheless, it is useful to check explicitly that it has all the expected properties.
 
-First, it is independent of the choice of coordinates $t$ on the moduli space. For new coordinates $t^{\prime k}(t)$:
+First, it is independent of the choice of coordinates $t$ on the moduli space. For new coordinates $t^{\prime k}(t)$,
 \begin{equation}
 	\begin{aligned}
 		d^{\mu} t^{\prime} &=\left|\operatorname{det} \frac{\partial t^{\prime}}{\partial t}\right| d^{\mu} t \\
 		\prod_{k=1}^{\mu} \frac{1}{4 \pi}\left(b, \partial_{k}^{\prime} \hat{g}\right) &=\operatorname{det}\left(\frac{\partial t}{\partial t^{\prime}}\right) \prod_{k=1}^{\mu} \frac{1}{4 \pi}\left(b, \partial_{k} \hat{g}\right)
 	\end{aligned}
 \end{equation}
-And these two Jacobians cancel each other out (up to a sign, which we manually fix to give a positive measure). In other words, with the $b$ ghost insertions the integrand transforms as a density on the moduli space.
+The two Jacobians cancel (up to a sign, which we fix by hand to give a positive measure). The insertions anticommute, so a product of $\mu$ linear combinations of them gives the determinant of the coefficients. In other words, because of the $b$ ghost insertions the integrand transforms as a density on the moduli space.
 
-Second, let us see that the measure is invariant under Weyl transformations of the gauge slice. Under a Weyl transformation:
+Second, the measure is invariant under a Weyl transformation of the gauge slice, that is, under a different choice of the local scale of the metric for each $t$. Under a Weyl transformation
 \begin{equation}
 	\delta \hat{g}_{a b}^{\prime}(t ; \sigma)=2 \delta \omega(t ; \sigma) \hat{g}_{a b}(t ; \sigma)
 \end{equation}
-The variation of the action and measure produces an insertion of the local operator $T_a^a$, which is zero for $D=26$ due to the equations of motion. Thus, we only need to worry about the effects on the individual insertions. The vertex operators were constructed to be Weyl-invariant, and the insertions $c^a(\sigma_i)$ are Weyl-invariant by the discussion below (3.3.24). For the $b$ insertions:
+the variation of the action and the measure gives an insertion of the local operator $T_a^a$, which is zero for $D=26$ by the equations of motion. We therefore only need to consider the effect on the insertions. The vertex operators are Weyl-invariant by construction, and the insertions $c^a(\sigma_i)$ are Weyl-invariant by the discussion below \eqref{3.3.24}. For the $b$ insertions,
 \begin{equation}
 	\begin{aligned}
 		\left(b, \partial_{k} \hat{g}^{\prime}\right) &=\int d^{2} \sigma \hat{g}^{\prime 1 / 2} b_{a b} \hat{g}^{\prime a c} \hat{g}^{\prime b d} \partial_{k} \hat{g}_{c d}^{\prime} \\
@@ -519,9 +838,13 @@ The variation of the action and measure produces an insertion of the local opera
 		&=\left(b, \partial_{k} \hat{g}\right)
 	\end{aligned}
 \end{equation}
-The last equality holds due to the tracelessness of $b$.
+The last equality holds because $b$ is traceless. The insertion therefore depends only on the change of the shape of the worldsheet with $t^k$. This is why the metric \eqref{5.1.9} of the torus can be used for every $\tau$, although its area $(2\pi)^2\operatorname{Im}\tau$ changes with $\tau$.
 
-Third, we check the invariance under infinitesimal $\text{diff}$ transformations $\delta \sigma = \xi(t; \sigma)$. Extension to general $\text{diff}$ transformations is direct. In the amplitude \eqref{5.3.9}, the only terms that are not immediately invariant are the $b$ insertions and the vertex operators with fixed coordinates. The former transforms as:
+Third, we check the invariance under an infinitesimal $\text{diff}$ transformation $\delta \sigma = \xi(t; \sigma)$. The vector field $\xi$ depends on $t$, because the coordinates can be chosen independently for each shape of the worldsheet. The extension to a general $\text{diff}$ transformation is straightforward. In the amplitude \eqref{5.3.9}, the only terms that are not immediately invariant are the $b$ insertions and the vertex operators with fixed coordinates. The slice changes by $-\hat\nabla_a\xi_b-\hat\nabla_b\xi_a$, which is minus the Lie derivative $\mathcal L_\xi\hat g_{ab}$ as in \eqref{3.3.16}, and the derivative with respect to $t^k$ acts on $\hat g$ and on $\xi$:
+\begin{equation*}
+	\delta\bigl(\partial_k\hat g_{ab}\bigr)=-\underbrace{\mathcal L_\xi\bigl(\partial_k\hat g_{ab}\bigr)}_{\text{transformation of a tensor}}-\underbrace{\mathcal L_{\partial_k\xi}\,\hat g_{ab}}_{\text{dependence of }\xi\text{ on }t}\:.
+\end{equation*}
+The first term is compensated by the transformation of $b_{ab}$ and of the coordinates. From the second, the $b$ insertions change by
 \begin{equation}
 	\begin{aligned}
 		\delta\left(b, \partial_{k} \hat{g}\right) &=-2\left(b, P_{1} \partial_{k} \xi\right) \\
@@ -529,40 +852,109 @@ Third, we check the invariance under infinitesimal $\text{diff}$ transformations
 		&=0
 	\end{aligned}
 \end{equation}
-where the equations of motion for $b$ are used. The $b$ equations of motion come from $\delta S / \delta c = 0$, so source terms will exist on the $c$ insertions; they are needed to explain the effect of coordinate transformations on the fixed vertex operators.
+where the equation of motion of $b$ was used, $P_1^Tb=0$ by \eqref{5.3.11}. This equation of motion comes from $\delta S / \delta c = 0$, so there are source terms at the $c$ insertions. They are precisely what is needed to account for the effect of the coordinate transformation on the fixed vertex operators.
+
+To see this, we follow a fixed vertex operator. The coordinate transformation moves it from $\hat\sigma_i$ to $\hat\sigma_i+\xi(t;\hat\sigma_i)$, so its coordinates now depend on the moduli. In the Jacobian \eqref{5.3.6} the change of a fixed position is then $\delta\sigma^a(\hat\sigma_i)+\delta t^k\,\partial_k\hat\sigma_i^a$, and the insertion that belongs to $t^k$ becomes
+\begin{equation*}
+	\frac{1}{4\pi}\bigl(b,\partial_k\hat g\bigr)-\sum_{(a,i)\in f}\partial_k\hat\sigma_i^a\,\frac{\partial}{\partial c^a(\hat\sigma_i)}\:.
+\end{equation*}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		When the fixed positions depend on $t$, the field $c^a(\hat\sigma_i)$ in the first form of \eqref{5.3.8} is replaced by $c^a(\hat\sigma_i)+\xi^k\,\partial_k\hat\sigma_i^a$, where $\xi^k$ is the anticommuting variable of the modulus. With sums over $(a,i)\in f$ understood, the terms with $\xi^k$ in the exponent are
+		\begin{equation*}
+			-\xi^k\Bigl[\frac{1}{4\pi}\bigl(b,\partial_k\hat g\bigr)+\eta_{ai}\,\partial_k\hat\sigma_i^a\Bigr]\:,\qquad
+			\eta_{ai}\,e^{\eta_{bj}c^b(\hat\sigma_j)}=-\frac{\partial}{\partial c^a(\hat\sigma_i)}\,e^{\eta_{bj}c^b(\hat\sigma_j)}\:.
+		\end{equation*}
+		The integrals over $\xi^k$ and $\eta_{ai}$ give
+		\begin{equation*}
+			\frac{1}{4\pi}\bigl(b,\partial_k\hat g\bigr)-\sum_{(a,i)\in f}\partial_k\hat\sigma_i^a\,\frac{\partial}{\partial c^a(\hat\sigma_i)}\:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The second term removes the ghost of a fixed operator and puts the velocity of this operator in its place. The source terms are equal to it with the opposite sign, so the two cancel.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We write $F=\prod_{(a,i)\in f}c^a(\hat\sigma_i)$ for the $c$ insertions, and sums over $(a,i)\in f$ are understood. The integral of a total derivative with respect to $c^a(\sigma)$ is zero. With $S_{\mathrm{g}}=\frac{1}{2\pi}(\hat P_1^Tb,c)$,
+		\begin{align*}
+			0&=\int[db\,dc]\,\frac{\delta}{\delta c^a(\sigma)}\bigl(e^{-S_{\mathrm{g}}}F\bigr)
+			\eqs{1}\int[db\,dc]\,e^{-S_{\mathrm{g}}}\Bigl[\frac{1}{2\pi}\,\hat g^{1/2}(\hat P_1^Tb)_a(\sigma)\,F+\frac{\delta F}{\delta c^a(\sigma)}\Bigr]\:.
+		\end{align*}
+		At (1), the derivative is moved past $b$, which gives the plus sign of the first term. In the path integral $\hat P_1^Tb$ is therefore not zero at the points $\hat\sigma_i$, and the change of the insertion is
+		\begin{equation*}
+			\delta\,\frac{1}{4\pi}\bigl(b,\partial_k\hat g\bigr)\,F=-\frac{1}{2\pi}\bigl(\hat P_1^Tb,\partial_k\xi\bigr)F
+			=+\,\partial_k\xi^a(\hat\sigma_i)\,\frac{\partial F}{\partial c^a(\hat\sigma_i)}\:.
+		\end{equation*}
+
+		After the coordinate transformation $\partial_k\hat\sigma_i^a=\partial_k\xi^a(\hat\sigma_i)$ to first order, so the two contributions cancel. The vertex operator itself does not change under the transformation, because $\hat g^{1/2}\,c^1c^2\,\mathscr V$ is a scalar.
+	\end{proof}
+\end{tcolorbox}
+
+In \eqref{5.3.9} each of the two contributions is zero by itself. It removes one $b$ and one $c$ from insertions that are just enough for the zero modes, so one zero mode is left without an insertion. The cancellation is needed as soon as there are more $c$ insertions than zero modes, as in the form \eqref{5.4.19} below, where all vertex operators are fixed. The sphere with four fixed points is the simplest example.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For the holomorphic fields $b$ and $c$ on the sphere there are three zero modes of $c$, so with four insertions of $c$ there is one $b$, and the four points have one modulus $t$. From $b(z)c(z_i)\sim1/(z-z_i)$ and $\langle c(z_1)c(z_2)c(z_3)\rangle=z_{12}z_{13}z_{23}$, see \eqref{6.3.4},
+		\begin{equation*}
+			G(z)=\langle b(z)c(z_1)c(z_2)c(z_3)c(z_4)\rangle
+			=\sum_{i=1}^{4}\frac{(-1)^{i-1}}{z-z_i}\,\Bigl\langle\prod_{j\neq i}c(z_j)\Bigr\rangle
+			=\frac{\prod_{i<j}z_{ij}}{\prod_i(z-z_i)}\:.
+		\end{equation*}
+		It falls off as $z^{-4}$, as is necessary for $b_{zz}$ to be regular at infinity.
+
+		We take a coordinate transformation that depends on $t$ through $\partial_t\xi^z=v(z,\bar z)=(1+z\bar z)^{-1}$. The change $-\frac{1}{2\pi}(b,P_1\partial_t\xi)$ of the $b$ insertion is
+		\begin{align*}
+			-\frac{1}{2\pi}\int d^2z\,G\,\partial_{\bar z}v
+			&=\sum_{i=1}^{4}(-1)^{i-1}\Bigl\langle\prod_{j\neq i}c(z_j)\Bigr\rangle\,\frac{1}{2\pi}\int d^2z\,\frac{z}{(1+z\bar z)^2\,(z-z_i)}\\
+			&\eqs{1}\sum_{i=1}^{4}(-1)^{i-1}\Bigl\langle\prod_{j\neq i}c(z_j)\Bigr\rangle\int_{|z_i|}^{\infty}\frac{2r\,dr}{(1+r^2)^2}\\
+			&=\sum_{i=1}^{4}v(z_i)\,(-1)^{i-1}\Bigl\langle\prod_{j\neq i}c(z_j)\Bigr\rangle\:.
+		\end{align*}
+		At (1), $z=re^{i\theta}$ and $d^2z=2r\,dr\,d\theta$. The integral of $z/(z-z_i)$ over $\theta$ is $2\pi$ for $r>|z_i|$ and zero for $r<|z_i|$.
+
+		The result is $\sum_iv(z_i)\,\partial/\partial c(z_i)$ acting on the four insertions of $c$, obtained here without the equation of motion or a delta function. The four points move with the velocities $v(z_i)$, and by the second term of the insertion stated above, this motion contributes the same sum with a minus sign. The total change is zero.
+	\end{proof}
+\end{tcolorbox}
 
 \subsubsection*{\Large BRST Invariance}
-We now prove the full BRST invariance of \eqref{5.3.9}. From the local analysis, we know that the path integral measure and action are invariant, so we must examine the effect of BRST transformations on the insertions. In the gauge-fixed path integral (5.3.9), fixed vertex operators are accompanied by a factor of $c$ or $\tilde{c} c$. This is our description of the BRST-invariant vertex operators corresponding to OCQ states at the end of section \ref{sec:4.4}.
+We now verify the full BRST invariance of \eqref{5.3.9}. It has a further physical consequence: states that differ by $Q_{\mathrm B}|\chi\rangle$ represent the same physical state and must have the same amplitudes. From the local analysis, we know that the path integral measure and the action are invariant, so we only have to examine the effect of the BRST transformation on the insertions. In the gauge-fixed path integral \eqref{5.3.9}, the fixed vertex operators are accompanied by a factor of $c$ or $\tilde{c} c$. This is exactly our description of the BRST-invariant vertex operators corresponding to OCQ states at the end of section \ref{sec:4.4}.
 
-On the other hand, integrated vertex operators are not BRST-invariant; they have the BRST property:
+The integrated vertex operators, on the other hand, are not BRST-invariant. The BRST transformation \eqref{4.3.1} of a matter field is a conformal transformation with the ghost $c$ as its parameter. For a tensor of weight $(1,1)$ it is $i\epsilon(c\,\partial+\partial c+\tilde c\,\bar\partial+\bar\partial\tilde c)$ acting on $\mathscr{V}_{\mathrm m}$, so the BRST variation is
 \begin{equation}
 	\delta_{\mathrm{B}} \mathscr{V}_{\mathrm{m}}=i \epsilon \partial_{a}\left(c^{a} \mathscr{V}_{\mathrm{m}}\right)
 \end{equation}
-which is zero in the integral sense. Finally, there is the variation of the $b$ insertion:
+which vanishes upon integration over the position. The weight $(1,1)$, which gave the mass-shell condition, is what makes the variation a total derivative. Finally, there is the variation of the $b$ insertion,
 \begin{equation}
 	\delta_{\mathrm{B}}\left(b, \partial_{k} \hat{g}\right)=i \epsilon\left(T, \partial_{k} \hat{g}\right) \label{5.4.6}
 \end{equation}
-The insertion of the energy-momentum tensor only produces a derivative with respect to $t^{k}$, so the BRST variation is zero except for a term that might come from the boundary of the moduli space. We will examine the boundary of the moduli space in the coming chapters. In most cases, there is no surface contribution, which is due to the so-called "canceled propagator" argument. In certain situations, this argument does not apply, and we will see how to handle this.
+The energy-momentum tensor is the response of the path integral to a change of the metric, and here the metric changes with the modulus. By \eqref{3.4.4},
+\begin{equation*}
+	\bigl\langle\bigl(T,\partial_k\hat g\bigr)\ldots\bigr\rangle=-4\pi\,\frac{\partial}{\partial t^k}\,\bigl\langle\ldots\bigr\rangle\:.
+\end{equation*}The insertion of the energy-momentum tensor thus only produces a derivative with respect to $t^{k}$, so the BRST variation is zero except for a possible term from the boundary of the moduli space. We will examine the boundary of the moduli space in the coming chapters. In most cases there is no surface contribution, due to the so-called ``canceled propagator'' argument. Near the boundary the worldsheet contains a long tube, for example the torus with $\operatorname{Im}\tau\rightarrow\infty$. A string of momentum $k$ and mass $m$ propagates along the tube, and the integral over the length $s$ of the tube gives its propagator,
+\begin{equation*}
+	\int_0^\infty ds\,e^{-s(L_0+\tilde L_0)}=\frac{1}{L_0+\tilde L_0}\:,\qquad L_0+\tilde L_0=\frac{\alpha^{\prime}}{2}\bigl(k^2+m^2\bigr)\:.
+\end{equation*}
+A derivative with respect to $s$ cancels the propagator. The surface term at $s\rightarrow\infty$ is zero for $k^2+m^2>0$, and for other momenta it is zero by analytic continuation. In certain situations this argument does not apply, and we will see how to deal with them. They occur when momentum conservation fixes $k^2+m^2=0$, so that no continuation is possible (section~\hyperref[sec:9.5]{9.5}).
 
-Importantly, the gauge-fixed result \eqref{5.3.9} can be written directly from the requirement of BRST invariance without referring to the gauge-invariant form. As we saw when calculating the path integral, there exist at least $\mu$ $b$ insertions and $\kappa$ $c$ insertions, otherwise the path integral is zero. In the amplitude \eqref{5.3.9}, there are exactly the correct number of ghost insertions to give a non-zero result. Once we introduce the necessary $b$ factors, the BRST transformation brings in the energy-momentum tensor, integrated over the worldsheet against the $t^{k}$ derivative of the metric. This is proportional to a derivative with respect to the moduli, so the result is invariant only after integrating over the moduli space, as we did before.
+It is important that the gauge-fixed result \eqref{5.3.9} could be written down directly from the requirement of BRST invariance, without reference to the gauge-invariant form. As we saw when we calculated the ghost path integral, there must be at least $\mu$ insertions of $b$ and $\kappa$ insertions of $c$, since otherwise the path integral is zero. The amplitude \eqref{5.3.9} contains exactly the right number of ghost insertions for a non-zero result. Once we include the necessary $b$ factors, the BRST transformation brings in the energy-momentum tensor, integrated over the worldsheet against the $t^{k}$ derivative of the metric. This is proportional to a derivative with respect to the moduli, so the result is invariant only after the integration over the moduli space, which we have in \eqref{5.3.9}. BRST invariance thus requires the sum over all shapes of the worldsheet.
 
-The result \eqref{5.3.9} can be generalized in various ways (e.g., to the case where part of the conformal Killing invariance is left unfixed). In Chapter \ref{cha:7}, for the torus without vertex operators, we will explicitly exemplify this point. BRST invariance implies that the amplitudes of BRST-equivalent states are the same. If we add a null part $Q_{B}|\chi\rangle$ to any state, the effect is to insert the variation $\delta_{B} \mathscr{V}_{\chi}$ into the path integral; this integral is zero. This is important because the physical Hilbert space is equivalent to the cohomology, so equivalent states should have the same amplitude.
+The result \eqref{5.3.9} can be generalized in various ways, for example to the case where part of the conformal Killing invariance is left unfixed. We will show this explicitly in Chapter \ref{cha:7} for the torus without vertex operators.
+
+BRST invariance implies that the amplitudes of BRST-equivalent states are equal. If we add a null part $Q_{\mathrm B}|\chi\rangle$ to any state, the effect is to insert the variation $\delta_{\mathrm B} \mathscr{V}_{\chi}$ into the path integral, and this integral is zero. This is important because the physical Hilbert space is the cohomology, so equivalent states must have equal amplitudes. For the photon of the open string, adding a null state is the gauge transformation $e_\mu\rightarrow e_\mu+\lambda k_\mu$ of the polarization, as in \eqref{4.3.28}. BRST invariance on the worldsheet therefore gives gauge invariance in spacetime.
 
 \subsubsection*{\Large The Measure for Riemann Surfaces}
-We derived the Faddeev-Popov measure in the framework where the gauge-fixed worldsheet is derived from a moduli-dependent metric. We now recast this result in the framework of Riemann surfaces, where the structure is encoded into moduli-dependent transition functions.
+We derived the Faddeev-Popov measure in the framework where the gauge-fixed worldsheet is described by a moduli-dependent metric. We now recast the result in the framework of Riemann surfaces, where the structure is encoded in moduli-dependent transition functions. For the torus these are the two descriptions \eqref{5.1.9} and \eqref{5.1.11}, a metric that depends on $\tau$ with a fixed periodicity, and the flat metric $dw\,d\bar w$ with a periodicity that depends on $\tau$. The second one is suited to CFT calculations, because the fields are then the free fields of Chapter \ref{cha:2} in every chart, and the moduli enter only where the charts are glued.
 
-To express the value of the measure at a given point $t_{0}$ in the moduli space, we take a set of coordinate charts, where the $m$-th coordinate chart has complex coordinate $z_{m}$, and holomorphic transition functions, where the metric $\hat{g}\left(t_{0}\right)$ in each coordinate chart is Weyl-equivalent to $d z_{m} d \bar{z}_{m}$. Now consider the change in moduli. We first describe it as a transformation in a metric with fixed transition functions, and then convert it into a transformation of transition functions with a fixed metric.
+To express the measure at a given point $t_{0}$ in the moduli space, we take a set of coordinate charts, with a complex coordinate $z_{m}$ in the $m$-th chart and holomorphic transition functions, such that the metric $\hat{g}\left(t_{0}\right)$ in each chart is Weyl-equivalent to $d z_{m} d \bar{z}_{m}$. Now we consider a change of the moduli. We first describe it as a change of the metric with fixed transition functions, and then convert it into a change of the transition functions with a fixed metric.
 
-In the first description, define the Beltrami differential:
+In the first description, we define the Beltrami differential
 \begin{equation}
 	\mu_{k a}^{b}=\frac{1}{2} \hat{g}^{b c} \partial_{k} \hat{g}_{a c}\label{5.4.7}
 \end{equation}
-The $b$ insertion for $\delta t^{k}$ becomes:
+It is the change of the metric with $t^k$, with one index raised. Its component $\mu_{k\bar z}{}^z$ mixes $d\bar z$ into $dz$: up to a Weyl factor, the metric $dz\,d\bar z$ becomes $|dz+\delta t^k\mu_{k\bar z}{}^z\,d\bar z|^2$. A small circle of the old metric is then an ellipse in the new one, and this change of angles is what a Weyl transformation cannot do. The $b$ insertion for $\delta t^{k}$ becomes
 \begin{equation}
 	\frac{1}{2 \pi}\left(b, \mu_{k}\right)=\frac{1}{2 \pi} \int d^{2} z\left(b_{z z} \mu_{k \bar{z}}^{z}+b_{\bar{z} \bar{z}} \mu_{k z}^{\bar{z}}\right)\label{5.4.8}
 \end{equation}
 \begin{tcolorbox}[breakable]
-	\begin{remark}
+	\begin{proof}
 		\textit{Comparison with \eqref{5.3.9}.} With the definition \eqref{5.4.7},
 		\begin{align*}
 			\frac{1}{2\pi}(b,\mu_k) = \frac{1}{2\pi}\int d^2\sigma\,\hat g^{1/2}\,b^a{}_b\,\mu_{ka}{}^b
@@ -576,18 +968,18 @@ The $b$ insertion for $\delta t^{k}$ becomes:
 			= \frac{1}{2\pi}\int d^2z\,\bigl(b_{zz}\,\mu_{k\bar z}{}^z+b_{\bar z\bar z}\,\mu_{kz}{}^{\bar z}\bigr) ,
 		\end{align*}
 		which is \eqref{5.4.8}. A Weyl factor in $d\hat s^2$ would cancel between $\hat g^{1/2}$ and $\hat g^{ac}$.
-	\end{remark}
+	\end{proof}
 \end{tcolorbox}
-In the second description, after the transformation $\delta t^{k}$ in the moduli, there will be new coordinates in each chart:
+In the second description, after a change $\delta t^{k}$ of the moduli, there will be new coordinates in each chart, chosen such that the changed metric is again flat up to a Weyl factor:
 \begin{equation}
 	z_{m}^{\prime}=z_{m}+\delta t^{k} v_{k m}^{z_{m}}\left(z_{m}, \bar{z}_{m}\right)\label{5.4.9}
 \end{equation}
-The superscript on $v_{k m}^{a}$ is a vector index; note that $v_{k m}^{a}$ is only defined in the $m$-th coordinate chart. By the definition of Riemann surfaces, $d z_{m}^{\prime} d \bar{z}_{m}^{\prime}$ is Weyl-equivalent to the metric at $t_{0}+\delta t$:
+The superscript on $v_{k m}^{a}$ is a vector index. Note that $v_{k m}^{a}$ is only defined in the $m$-th chart. By the definition of a Riemann surface, $d z_{m}^{\prime} d \bar{z}_{m}^{\prime}$ is Weyl-equivalent to the metric at $t_{0}+\delta t$:
 \begin{equation}
 	d z_{m}^{\prime} d \bar{z}_{m}^{\prime} \propto d z_{m} d \bar{z}_{m}+\delta t^{k}\left(\mu_{k z_{m}}^{\bar{z}_{m}} d z_{m} d z_{m}+\mu_{k \bar{z}_{m}}^{z_{m}} d \bar{z}_{m} d \bar{z}_{m}\right)\label{5.4.10}
 \end{equation}
 \begin{tcolorbox}[breakable]
-	\begin{remark}
+	\begin{proof}
 		We drop the chart label $m$ and choose the Weyl factor so that $d\hat s^2=dz\,d\bar z$ at $t_0$, with $\hat g_{z\bar z}=\frac12$. Solved for the derivative of the metric, \eqref{5.4.7} reads $\partial_k\hat g_{ac}=2\,\mu_{ka}{}^b\,\hat g_{bc}$. At $t_0+\delta t$ the line element in the same coordinates is
 		\begin{align*}
 			d\hat s^2 &= dz\,d\bar z+\delta t^k\,\partial_k\hat g_{ac}\,d\sigma^ad\sigma^c
@@ -597,15 +989,15 @@ The superscript on $v_{k m}^{a}$ is a vector index; note that $v_{k m}^{a}$ is o
 			&\eqs{2} \bigl(1+\delta t^k\mu_{ka}{}^a\bigr)\Bigl[dz\,d\bar z+\delta t^k\bigl(\mu_{kz}{}^{\bar z}\,dz\,dz+\mu_{k\bar z}{}^{z}\,d\bar z\,d\bar z\bigr)\Bigr] .
 		\end{align*}
 		At (1), $\hat g_{bc}\,d\sigma^c$ is $\frac12d\bar z$ for $b=z$ and $\frac12dz$ for $b=\bar z$. At (2), we kept the first order in $\delta t$. The trace of the Beltrami differential only changes the Weyl factor, and the bracket is the right-hand side of \eqref{5.4.10}.
-	\end{remark}
+	\end{proof}
 \end{tcolorbox}
-Therefore, the relation between the coordinate change $v_{k m}^{a}$ and the Beltrami differential is:
+The coordinate change $v_{k m}^{a}$ is thus related to the Beltrami differential by
 \begin{equation}
 	\mu_{k z_{m}}^{\bar{z}_{m}}=\partial_{z_{m}} v_{k m}^{\bar{z}_{m}}, \quad \mu_{k \bar{z}_{m}}^{z_{m}}=\partial_{\bar{z}_{m}} v_{k m}^{z_{m}}\label{5.4.11}
 \end{equation}
-This is the infinitesimal version of the Beltrami equation. It implies that $v_{k m}^{z_{m}}$ is not holomorphic, otherwise it would not correspond to a change in moduli. Additionally, there is a holomorphic part in $v_{k m}^{z_{m}}$ not determined by the Beltrami equation, and an anti-holomorphic part for $v_{k m}^{\bar{z}_{m}}$; these correspond to the degrees of freedom for performing holomorphic reparameterizations in each chart.
+This is the infinitesimal version of the Beltrami equation. It implies that $v_{k m}^{z_{m}}$ is not holomorphic, since otherwise it would not correspond to a change of the moduli. The Beltrami equation leaves a holomorphic part of $v_{k m}^{z_{m}}$ undetermined, and an anti-holomorphic part of $v_{k m}^{\bar{z}_{m}}$. They correspond to the freedom to make holomorphic reparameterizations in each chart.
 \begin{tcolorbox}[breakable]
-	\begin{remark}
+	\begin{proof}
 		We again drop the label $m$ and work to first order in $\delta t$. The differential of \eqref{5.4.9} is
 		\begin{align*}
 			dz^{\prime} &= \bigl(1+\delta t^k\,\partial_zv_k^z\bigr)dz+\delta t^k\,\partial_{\bar z}v_k^z\,d\bar z
@@ -617,27 +1009,27 @@ This is the infinitesimal version of the Beltrami equation. It implies that $v_{
 			&= dz\,d\bar z+\delta t^k\bigl(\partial_zv_k^{\bar z}\,dz\,dz+\partial_{\bar z}v_k^z\,d\bar z\,d\bar z\bigr) .
 		\end{align*}
 		The coefficients of $dz\,dz$ and $d\bar z\,d\bar z$ in \eqref{5.4.10} are $\mu_{kz}{}^{\bar z}$ and $\mu_{k\bar z}{}^z$, and comparing them with the last line gives \eqref{5.4.11}.
-	\end{remark}
+	\end{proof}
 \end{tcolorbox}
-Integrating by parts, the $b$ insertion \eqref{5.4.8} becomes:
+Since $b_{zz}$ is holomorphic, the integrand $b_{zz}\,\partial_{\bar z}v_k^z$ of \eqref{5.4.8} is a total derivative in each chart, and only the borders of the charts contribute. Integrating by parts, the $b$ insertion \eqref{5.4.8} becomes
 \begin{equation}
 	\frac{1}{2 \pi}\left(b, \mu_{k}\right)=\frac{1}{2 \pi i} \sum_{m} \oint_{C_{m}}\left(d z_{m} v_{k m}^{z_{m}} b_{z_{m} z_{m}}-d \bar{z}_{m} v_{k m}^{\bar{z}_{m}} b_{\bar{z}_{m} \bar{z}_{m}}\right)\label{5.4.12}
 \end{equation}
-The contour $C_{m}$ surrounds the $m$-th coordinate chart counter-clockwise. 
+The contour $C_{m}$ surrounds the $m$-th chart counterclockwise.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-	Using \eqref{5.4.11} in \eqref{5.4.8} we have
+	With \eqref{5.4.11}, the $b$ insertion \eqref{5.4.8} is
 	\begin{align}
 		\frac{1}{2\pi}(b,\mu_k)
 		&= \frac{1}{2\pi} \int d^2 z \left( b_{zz}\,\partial_{\bar z} v_k^z + b_{\bar z \bar z}\,\partial_z v_k^{\bar z} \right) \notag \\
 		&= \frac{1}{2\pi} \int d^2 z \left[ \partial_{\bar z}(b_{zz} v_k^z) + \partial_z (b_{\bar z \bar z} v_k^{\bar z}) \right]
 	\end{align}
-	where we have used $\bar\partial b = \partial \bar b = 0$. We now use the divergence theorem \eqref{2.1.9}
+	where we used $\partial_{\bar z} b_{zz} = \partial_z b_{\bar z\bar z} = 0$. The divergence theorem \eqref{2.1.9}
 	\begin{align}
 		\int_M d^2 z \left( \partial_z v^z + \partial_{\bar z} v^{\bar z} \right)
 		= i \oint_{\partial M} \left( v^z d\bar z - v^{\bar z} dz \right)
 	\end{align}
-	we have
+	in each chart, with the sum over the charts, then gives
 	\begin{align}
 		\frac{1}{2\pi}(b,\mu_k)
 		&= \frac{i}{2\pi} \sum \oint_{C_m} \left( b_{\bar z \bar z} v_k^{\bar z}\, d\bar z - b_{zz} v_k^z\, dz \right) \notag \\
@@ -645,21 +1037,43 @@ The contour $C_{m}$ surrounds the $m$-th coordinate chart counter-clockwise.
 	\end{align}
 \end{proof}
 \end{tcolorbox}
-By \eqref{5.4.9}, the derivative of the coordinates with respect to the moduli at a given point is:
+By \eqref{5.4.9}, the derivative of the coordinates with respect to the moduli at a given point is
 \begin{equation}
 	\frac{d z_{m}}{d t^{k}}=v_{k m}^{z_{m}}\label{5.4.13}
 \end{equation}
-Thus, the change of the transition functions under a change of the moduli is:
+In the overlap of two charts the same point has the coordinates $z_m$ and $z_n$, related by the transition function $z_m(z_n;t)$. The total change of $z_m$ is therefore
+\begin{equation*}
+	\frac{dz_m}{dt^k}=\left.\frac{\partial z_m}{\partial t^k}\right|_{z_n}+\left.\frac{\partial z_m}{\partial z_n}\right|_t\frac{dz_n}{dt^k}\:.
+\end{equation*}Thus, the change of the transition functions under a change of the moduli is
 \begin{equation}
 	\left.\frac{\partial z_{m}}{\partial t^{k}}\right|_{z_{n}}=v_{k m}^{z_{m}}-\left.\frac{\partial z_{m}}{\partial z_{n}}\right|_{t} v_{k n}^{z_{n}}=v_{k m}^{z_{m}}-v_{k n}^{z_{m}}\label{5.4.14}
 \end{equation}
-Then, combining the contour integrals surrounding adjacent charts, \eqref{5.4.12} gives:
+In the last form, $v_{kn}$ is written in the coordinate $z_m$ by the transformation of a vector. At the common border of two charts, $C_m$ and $C_n$ run in opposite directions. Since $dz\,v^zb_{zz}$ has the same form in both coordinates, only the difference $v_{km}-v_{kn}$ remains there. The contour integrals \eqref{5.4.12} around adjacent charts thus combine to give
 \begin{equation}
 	\frac{1}{2 \pi}\left(b, \mu_{k}\right)=\frac{1}{2 \pi i} \sum_{(m n)} \int_{C_{m n}}\left(\left.d z_{m} \frac{\partial z_{m}}{\partial t^{k}}\right|_{z_{n}} b_{z_{m} z_{m}}-\left.d \bar{z}_{m} \frac{\partial \bar{z}_{m}}{\partial t^{k}}\right|_{z_{n}} b_{\bar{z}_{m} \bar{z}_{m}}\right)\label{5.4.15}
 \end{equation}
-This is proportional to the derivative of the transition functions. The sum is taken over all pairs of overlapping charts. The contour $C_{mn}$ runs between charts $m$ and $n$, and is counter-clockwise from the perspective of $m$. The $(mn)$ terms are symmetric with respect to $m$ and $n$, though this is not obvious. Each contour is either closed or terminates at triple overlaps of charts $m, n, p$, where contours $C_{mn}, C_{np}$, and $C_{pm}$ meet at a point. The $b$ insertion is now expressed explicitly in terms of the data defining the Riemann surface, where the transition functions are taken modulo holomorphic equivalence.
+which is proportional to the derivatives of the transition functions. The sum runs over all pairs of overlapping charts. The contour $C_{mn}$ runs between the charts $m$ and $n$, counterclockwise as seen from $m$. The $(mn)$ term is symmetric in $m$ and $n$, though this is not obvious. When $m$ and $n$ are exchanged, $v_{km}-v_{kn}$ changes its sign and the contour changes its direction. Each contour is either closed or ends at a triple overlap of charts $m, n, p$, where the contours $C_{mn}, C_{np}$, and $C_{pm}$ meet at a point. The $b$ insertion is now expressed entirely in terms of the data that define the Riemann surface, the transition functions up to holomorphic reparameterizations of each chart.
 
-As an illustration, we can use this to place the moduli of the metric and the moduli of the vertex operator positions on a more equal footing. Consider a vertex operator at $z_{v}$ in coordinate system $z$. Take a small new coordinate chart $z^{\prime}$ centered at the vertex operator, as shown in figure (\ref{Fig5.3}).
+On the torus the two forms of the $b$ insertion can be compared. A point with fixed $\sigma^a$ has the coordinate $w=\sigma^1+\tau\sigma^2$, so with \eqref{5.4.9} and \eqref{5.4.11}
+\begin{equation*}
+	v_\tau^w=\sigma^2=\frac{w-\bar w}{2i\operatorname{Im}\tau}\:,\qquad \mu_{\tau\bar w}{}^w=\partial_{\bar w}v_\tau^w=\frac{i}{2\operatorname{Im}\tau}\:.
+\end{equation*}
+In the second description, the transition function between the lower and the upper edge of the parallelogram is $w\rightarrow w+2\pi\tau$, and its derivative is $2\pi$. For the constant zero mode of $b_{ww}$ the two forms give
+\begin{equation*}
+	\frac{1}{2\pi}\,\frac{i}{2\operatorname{Im}\tau}\,b_{ww}\underbrace{\int d^2w}_{2(2\pi)^2\operatorname{Im}\tau}
+	=2\pi i\,b_{ww}
+	=\frac{1}{2\pi i}\,\underbrace{2\pi}_{\partial w/\partial\tau}\,b_{ww}\underbrace{\int dw}_{-2\pi}\:,
+\end{equation*}
+where a counterclockwise contour runs along the upper edge from right to left. This is the insertion for $d\tau$ in the torus amplitude \eqref{7.3.2}. Figure~\ref{Fig5.4a} shows the two descriptions.
+
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.85\textwidth]{figure/fig_5_4a.pdf}
+		\caption{A change $\delta\tau$ of the modulus of the torus, drawn large. (a) The parallelogram is fixed and the metric changes. The small circles of the metric at $\tau$ (dashed) are replaced by the ellipses, which are the circles of the metric at $\tau+\delta\tau$. (b) The metric is fixed, the points move by $\delta\tau\,\sigma^2$, and the upper edge is glued to the lower one with a different shift. The contour $C$ of the $b$ insertion runs along this edge.}\label{Fig5.4a}
+	\end{center}
+\end{figure}
+
+As an illustration, we can use \eqref{5.4.15} to put the moduli of the metric and the positions of the vertex operators on a more equal footing. Consider a vertex operator at the position $z_{v}$ in the coordinate $z$. We take a small new chart $z^{\prime}$ centered at the vertex operator, as shown in figure (\ref{Fig5.3}).
 
 \begin{figure}[!htbp]
 	\begin{center}
@@ -668,30 +1082,31 @@ As an illustration, we can use this to place the moduli of the metric and the mo
 	\end{center}
 \end{figure}
 
-We keep the vertex operator at $z^{\prime}=0$ and encode its position into the transition function in the annular overlap region:
+We keep the vertex operator at $z^{\prime}=0$ and encode its position in the transition function in the annular overlap region:
 \begin{equation}
 	z=z^{\prime}+z_{v}\label{5.4.16}
 \end{equation}
-The measure for $z_{v}, \bar{z}_{v}$ is given by \eqref{5.4.15}, where:
+Moving the operator over the worldsheet is then the same as gluing in the small disk at another place, so $z_v$ is a modulus like those of the metric. The measure for $z_{v}, \bar{z}_{v}$ is given by \eqref{5.4.15}, where
 \begin{equation}
 	\left.\frac{\partial z^{\prime}}{\partial z_{v}}\right|_{z}=-1\label{5.4.17}
 \end{equation}
-Therefore, the ghost insertion is:
+The ghost insertion is therefore
 \begin{equation}
-	\int_{C} \frac{d z^{\prime}}{2 \pi i} b_{z^{\prime} z^{\prime}} \int_{C} \frac{d \bar{z}_{m}^{\prime}}{-2 \pi i} b_{\bar{z}^{\prime} \bar{z}^{\prime}}=b_{-1} \tilde{b}_{-1}\label{5.4.18}
+	\int_{C} \frac{d z^{\prime}}{2 \pi i} b_{z^{\prime} z^{\prime}} \int_{C} \frac{d \bar{z}^{\prime}}{-2 \pi i} b_{\bar{z}^{\prime} \bar{z}^{\prime}}=b_{-1} \tilde{b}_{-1}\label{5.4.18}
 \end{equation}
-where $C$ is any contour surrounding the vertex operator as shown. Then, the complete expression for the $S$-matrix can be compactly written as:
+where $C$ is any contour around the vertex operator, as shown in the figure. The two signs from \eqref{5.4.17} cancel, and by \eqref{2.7.16} the contour integral of $b(z^{\prime})$ is the mode $b_{-1}$. The complete expression for the $S$-matrix can then be written compactly as
 \begin{equation}
 	S(1 ; \ldots ; n)=\sum_{\text {compact topologies}} e^{-\lambda \chi} \int_{F} \frac{d^{m} t}{n_{R}}\left\langle\prod_{k=1}^{m} B_{k} \prod_{i=1}^{n} \hat{\mathscr{V}}_{i}\right\rangle\label{5.4.19}
 \end{equation}
-Here, $B_{k}$ is shorthand for the $b$ ghost insertion \eqref{5.4.15}, and $\hat{\mathscr{V}}$ represents $\tilde{c} c \mathscr{V}_{\mathrm{m}}$ for closed strings and $t_{a} c^{a} \mathscr{V}_{\mathrm{m}}$ for open strings. That is, we now treat all vertex operators as fixed and replace their coordinates with extra parameters in the transition functions. The number of moduli $m$ is:
+Here, $B_{k}$ is shorthand for the $b$ ghost insertion \eqref{5.4.15}, and $\hat{\mathscr{V}}$ stands for $\tilde{c} c \mathscr{V}_{\mathrm{m}}$ for a closed string and $t_{a} c^{a} \mathscr{V}_{\mathrm{m}}$ for an open string. That is, we now treat all vertex operators as fixed and have traded their coordinates for extra parameters in the transition functions. The number of moduli $m$ is
 \begin{equation}
 	m=\mu+2 n_{\mathrm{c}}+n_{\mathrm{o}}-\kappa=-3 \chi+2 n_{\mathrm{c}}+n_{\mathrm{o}}
 \end{equation}
 where $n_{\mathrm{c}}$ and $n_{\mathrm{o}}$ are the numbers of closed string and open string vertex operators, respectively.
+There are $2n_{\mathrm c}+n_{\mathrm o}$ insertions of $c$ and $m$ insertions of $b$, and their difference is $3\chi$, as the ghost number anomaly requires.
 
-\eqref{5.4.19} shows that hatted vertex operators, i.e., those containing $\tilde{c} c$ or $t_{a} c^{a}$, are fundamental. This is exactly what the state-operator correspondence produces, and it is BRST-invariant. If the vertex operator is integrated, the ghost insertion \eqref{5.4.18} will remove $\tilde{c} c$ or $t_{a} c^{a}$. For example:
+Equation \eqref{5.4.19} shows that the hatted vertex operators, those with $\tilde{c} c$ or $t_{a} c^{a}$, are the fundamental ones. They are what the state-operator correspondence produces, and they are BRST-invariant. If the vertex operator is integrated, the ghost insertion \eqref{5.4.18} simply removes $\tilde{c} c$ or $t_{a} c^{a}$. For example,
 \begin{equation}
 	b_{-1} \tilde{b}_{-1} \cdot \tilde{c} c \mathscr{V}_{\mathrm{m}}=\mathscr{V}_{\mathrm{m}}
 \end{equation}
-leaving the integrated form of the vertex operator. We wrote \eqref{5.4.19} from the Polyakov path integral, so vertex operators appear in the form of OCQ, but now we can use any BRST-invariant vertex operator.
+which leaves the integrated form of the vertex operator. The reason is the OPE $b(z)c(0)\sim1/z$, whose residue is 1. We derived \eqref{5.4.19} from the Polyakov path integral, so the vertex operators appear in the OCQ form, but now we can use any BRST-invariant vertex operator.

@@ -1,0 +1,1478 @@
+\setcounter{section}{0}
+\numberwithin{equation}{section}
+\numberwithin{figure}{section}
+\setcounter{chapter}{17}
+
+\chapter{\texorpdfstring{Fluxes and the Landscape}{18 Fluxes and the Landscape}} \label{cha:18}
+
+A compactification of the Type II theories to flat four-dimensional spacetime leaves massless scalars, among them the size and the shape of the compact space and the coupling $g$. They transmit forces like \eqref{17.1.5}, which are excluded, so each of them needs a potential with a minimum. The expansion in $g$ and in $\alpha'/R^2$ supplies one, but a minimum lies where two orders are equally large, and the next orders are negligible there only if the coefficients contain large integers (section~\hyperref[sec:17.4]{17.4}). The five-sphere near the D3-branes has an integer of this kind. Its radius $L=(4\pi gN)^{1/4}\alpha'^{1/2}$ is fixed by a flux, and it is large in string units because the number $N$ of flux units is large.
+
+The field equations do not determine $N$. Every value gives a solution with its own radius and its own cosmological constant in the large dimensions. The five-sphere has one such integer, whereas the quintic has 204 independent three-cycles (section~\hyperref[sec:17.3]{17.3}), and there can be a flux through each of them. A theory without free parameters then has a very large number of vacua, and observers in different vacua measure different constants of nature. The set of these vacua is called the landscape. Which fields do the fluxes hold at fixed values, how many vacua are there, and what can still be predicted?
+
+\section{One Flux, Many Vacua} \label{sec:18.1}
+
+The flux through a five-sphere around the D3-branes is $2\kappa_{10}^2N\mu_3$ by \eqref{13.8.13}, because there are $N$ branes inside the sphere. The space $\mathrm{AdS}_5\times S^5$ is a solution by itself. It has the same flux, but it contains no branes, and nothing lies inside the five-sphere.
+
+\subsection*{Flux Without a Charge}
+
+We consider a field strength with two indices, as in electrodynamics. Away from magnetic charges it obeys $\dif F_{\textit 2}=0$. If a closed surface $S$ is the boundary of a region $B$ that contains no charge, then
+\begin{equation}
+	\int_SF_{\textit 2}=\int_B\dif F_{\textit 2}=0 \:. \label{18.1.1}
+\end{equation}
+In flat space every closed surface is the boundary of a region, so a flux different from zero shows that there is a charge inside (Figure~\ref{fig:18.1a}(a) and (b)). A compact space can contain closed surfaces that are not the boundary of anything. The simplest example is a spacetime that consists of four large dimensions and a two-sphere. The sphere is then all of the compact space, and it has no inside, because the three-dimensional space in which it is usually drawn does not exist. It cannot be the boundary of some other region of this spacetime either. The form $F_{\textit 2}=\sin\theta\,\dif\theta\wedge\dif\varphi$ obeys $\dif F_{\textit 2}=0$ everywhere and has the flux $4\pi$, in contradiction to \eqref{18.1.1} if there were such a region. Closed surfaces of this kind are the cycles of section~\hyperref[sec:17.3]{17.3}, and only through a cycle can there be a flux without a charge.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.86\textwidth]{figure/fig_18_1.pdf}
+	\caption{Flux through a closed surface (schematic). (a) A sphere $S$ in flat space without a charge. Every field line that enters the region $B$ also leaves it. (b) A sphere around a magnetic charge. (c) A two-sphere as compact space. The closed path $P$ divides it into the parts $D$ and $D'$, and there is no space inside or outside.}
+	\label{fig:18.1a}
+\end{figure}
+
+The value of the flux is restricted by the same argument as for the magnetic monopole. When a particle of unit charge is carried around a closed path $P$ on the sphere, the phase \eqref{13.3.9} can be calculated with either of the two parts $D$ and $D'$ in Figure~\ref{fig:18.1a}(c). The two results agree only if $\exp\bigl(\mi\int_{S^2}F_{\textit 2}\bigr)=1$. Maxwell's equation $\nabla^mF_{mn}=0$ on the sphere requires in addition that $F_{\theta\varphi}/\sin\theta$ is constant, so
+\begin{equation}
+	\int_{S^2}F_{\textit 2}=2\pi n \:, \qquad F_{\theta\varphi}=\frac n2\,\sin\theta \:, \qquad n\in\mathds{Z} \:. \label{18.1.2}
+\end{equation}
+The integer $n$ is called the flux number. For the monopole it counts the magnetic charge at the center of the sphere. Here there is neither a charge nor a center, and $n$ belongs to the solution in the same way as the topology of the compact space does. Both indices of $F_{\theta\varphi}$ lie in the sphere, so an observer in the large dimensions sees no magnetic field.
+
+The flux number does not change with time. By Faraday's law the change of a flux is a line integral of the electric field along the edge of the surface, and a sphere has no edge,
+\begin{equation*}
+	\frac{\dif}{\dif t}\int_{S^2}F_{\textit 2}=\int_{S^2}\dif\theta\,\dif\varphi\,\bigl(\partial_\theta F_{t\varphi}-\partial_\varphi F_{t\theta}\bigr)=0 \:.
+\end{equation*}
+Each $n$ therefore belongs to a separate four-dimensional theory. The flux number can change only at an object with magnetic charge, where $\dif F_{\textit 2}\neq0$. In six dimensions such an object is a membrane. It can be a point on the sphere and a plane in the three large spatial dimensions, and the flux numbers on the two sides of the plane then differ by its charge. A field strength with $q$ indices has in the same way one integer for each independent $q$-dimensional cycle, and it changes across branes that carry the corresponding charge.
+
+\subsection*{A Sphere in Six Dimensions}
+
+What the integer does can be calculated completely in a model with two compact dimensions. It contains gravity, a Maxwell field and a positive cosmological constant in six dimensions,
+\begin{equation}
+	\mathbf S=\int\dif^6x\,(-G)^{1/2}\Bigl(\frac{\mathbf R}{2\kappa^2}-\frac1{4g_6^2}F_{MN}F^{MN}-\Lambda_6\Bigr) \:. \label{18.1.3}
+\end{equation}
+The constant $\Lambda_6$ is an energy density, and the gauge field is normalized to the unit charge of \eqref{18.1.2}, so $\kappa^2$ has the dimension length$^4$ and $g_6^2$ the dimension length$^2$. This is a toy model, because string theory has no free parameter like $\Lambda_6$. A solution in which the four large dimensions are flat was found by Randjbar-Daemi, Salam and Strathdee.\footnote{S. Randjbar-Daemi, A. Salam and J. Strathdee, Nucl. Phys. B214 (1983) 491. The vacua for all $n$ and the transitions between them are studied in J. J. Blanco-Pillado, D. Schwartz-Perlov and A. Vilenkin, arXiv:0904.3106, and spheres of other dimensions in S. M. Carroll, M. C. Johnson and L. Randall, arXiv:0904.3115.}
+
+The flux and the energy of the flux depend on the radius in different ways. The flux through a sphere of radius $R$ is $2\pi n$ for every $R$. The energy density of the field and the energy on the whole sphere are
+\begin{equation}
+	\rho_F=\frac1{4g_6^2}F_{MN}F^{MN}=\frac{n^2}{8g_6^2R^4} \:, \qquad 4\pi R^2\rho_F=\frac{\pi n^2}{2g_6^2R^2} \:. \label{18.1.4}
+\end{equation}
+The energy decreases when the sphere grows, and the flux therefore acts against the contraction that the curvature causes. The potential of $R$ follows from \eqref{17.1.2} with $d=4$ and $k=2$. An energy density $\rho$ in six dimensions contributes $4\pi R^2(R_0/R)^4\rho$, where the first factor is the area of the sphere and the second comes from the Einstein metric. With $\hat{\mathbf R}=2$ in \eqref{17.1.4},
+\begin{equation}
+	V(R)=4\pi R_0^2\Bigl(\frac{R_0}R\Bigr)^2\Bigl(\Lambda_6-\frac1{\kappa^2R^2}+\frac{n^2}{8g_6^2R^4}\Bigr) \:. \label{18.1.5}
+\end{equation}
+
+At small $R$ the flux is the largest contribution, and at large $R$ it is $\Lambda_6$, so the potential is positive at both ends and goes to zero for $R\to\infty$. Between them the negative curvature term can produce a minimum (Figure~\ref{fig:18.1b}(a)). The derivative $\dif V/\dif R$ vanishes where
+\begin{equation}
+	\Lambda_6-\frac2{\kappa^2R^2}+\frac{3n^2}{8g_6^2R^4}=0 \:. \label{18.1.6}
+\end{equation}
+This is a quadratic equation for $1/R^2$, and its two solutions are a minimum and a maximum. The radius at the minimum is
+\begin{equation}
+	R_n^2=\frac{1-s_n}{\kappa^2\Lambda_6} \:, \qquad s_n=\Bigl(1-\frac{3n^2}{4n_0^2}\Bigr)^{1/2} \:, \qquad n_0^2=\frac{2g_6^2}{\kappa^4\Lambda_6} \:. \label{18.1.7}
+\end{equation}
+The potential at the minimum is the energy density $\Lambda_4$ of the four-dimensional vacuum. We choose $R_0=R_n$, so that $G_{\mu\nu}$ is the metric in the large dimensions, and measure $\Lambda_4$ in units of the four-dimensional Planck mass $1/\kappa_4$, because only this ratio can be compared between different vacua,
+\begin{equation}
+	\kappa_4^4\Lambda_4=\frac{\kappa^6\Lambda_6^2}{12\pi}\,\frac{1-2s_n}{(1-s_n)^2} \:. \label{18.1.8}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The solutions of \eqref{18.1.6} are
+		\begin{equation*}
+			\frac1{R^2}=\frac{8g_6^2}{3n^2}\biggl[\frac1{\kappa^2}\pm\Bigl(\frac1{\kappa^4}-\frac{3n^2\Lambda_6}{8g_6^2}\Bigr)^{1/2}\biggr]\eqs{1}\frac{4n_0^2}{3n^2}\,\kappa^2\Lambda_6\,(1\pm s_n)\eqs{2}\frac{\kappa^2\Lambda_6}{1\mp s_n} \:.
+		\end{equation*}
+		At (1) we inserted $g_6^2=\frac12n_0^2\kappa^4\Lambda_6$. At (2) we used $3n^2/4n_0^2=1-s_n^2=(1-s_n)(1+s_n)$. Since $V\to+\infty$ for $R\to0$, the solution with the smaller radius is the minimum. This is the upper sign,
+		\begin{equation*}
+			R_n^2=\frac{1-s_n}{\kappa^2\Lambda_6} \:.
+		\end{equation*}
+		For $R=R_0=R_n$ the Planck mass is given by $1/\kappa_4^2=4\pi R_n^2/\kappa^2$, and the value of the potential is
+		\begin{align*}
+			\kappa_4^4\Lambda_4&=\frac{\kappa^4}{4\pi R_n^2}\Bigl(\Lambda_6-\frac1{\kappa^2R_n^2}+\frac{n^2}{8g_6^2R_n^4}\Bigr)\eqs{3}\frac{\kappa^4}{12\pi R_n^2}\Bigl(2\Lambda_6-\frac1{\kappa^2R_n^2}\Bigr)\\
+			&\eqs{4}\frac{\kappa^6\Lambda_6^2}{12\pi}\,\frac1{1-s_n}\Bigl(2-\frac1{1-s_n}\Bigr)=\frac{\kappa^6\Lambda_6^2}{12\pi}\,\frac{1-2s_n}{(1-s_n)^2} \:.
+		\end{align*}
+		At (3) we eliminated the flux with \eqref{18.1.6}, $n^2/8g_6^2R_n^4=\frac13(2/\kappa^2R_n^2-\Lambda_6)$. At (4) we inserted $R_n^2$.
+	\end{proof}
+\end{tcolorbox}
+
+For small flux numbers the constant $\Lambda_6$ has no influence on the minimum. The expansion of \eqref{18.1.7} and \eqref{18.1.8} for $n\ll n_0$ gives
+\begin{equation}
+	R_n^2\simeq\frac{3\kappa^2n^2}{16g_6^2} \:, \qquad \kappa_4^4\Lambda_4\simeq-\frac{64\,g_6^4}{27\pi\kappa^2n^4} \:. \label{18.1.9}
+\end{equation}
+These are AdS vacua whose radius is $3R_n$, in agreement with \eqref{17.1.14}. For $g_6^2\sim\kappa$ and $n\sim1$ the sphere is as small as the Planck length $\kappa^{1/2}$ of the six-dimensional theory, and the classical field equations are not valid. They are valid for $n\gg1$, since $R_n\propto n$.
+
+When $n$ increases, the energy of the vacuum rises. It passes through zero at $n=n_0$, where $s_n=\frac12$. The three terms in the bracket of \eqref{18.1.5} are then in the ratio $1:-2:1$ and cancel, as is necessary for flat spacetime together with a curved compact space. For $n>n_0$ the vacuum energy is positive, and the four large dimensions form de Sitter space, which expands at a constant rate. The minimum becomes shallower until it meets the maximum at $s_n=0$. For larger $n$ there is no radius at which the sphere can be at rest. It expands without limit, and all six dimensions become large. The model thus has a vacuum only for a finite number of integers,
+\begin{equation}
+	\Lambda_4<0:\quad 1\le n<n_0 \:, \qquad\qquad \Lambda_4>0:\quad n_0<n<\frac{2n_0}{\sqrt3}\simeq1.15\,n_0 \:. \label{18.1.10}
+\end{equation}
+Flux numbers $-n$ give the same energies, because a reflection of the sphere changes the sign of $F_{\theta\varphi}$. For $g_6^2=\kappa$ and $\kappa^3\Lambda_6=1/210$ we have $n_0=20.5$ and $2n_0/\sqrt3=23.7$. There are twenty vacua with $\Lambda_4<0$ and three with $\Lambda_4>0$, those with $n=21$, 22 and 23 (Figure~\ref{fig:18.1b}(b)).
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.97\textwidth]{figure/fig_18_2.pdf}
+	\caption{(a) The potential \eqref{18.1.5} in units of the four-dimensional Planck mass for four flux numbers. The points are the minima. For $n=1.25\,n_0$ there is none. (b) The vacuum energy \eqref{18.1.8} for $g_6^2=\kappa$ and $\kappa^3\Lambda_6=1/210$, where $n_0=20.5$. The curve is \eqref{18.1.8} for continuous $n$ and ends at $2n_0/\sqrt3$.}
+	\label{fig:18.1b}
+\end{figure}
+
+The reason for the change of sign is visible in six dimensions. There the vacuum is a product of a sphere and a spacetime of constant curvature, and Einstein's equations become
+\begin{equation}
+	\mathbf R_{\mu\nu}=\frac{\kappa^2}2\,(\Lambda_6-\rho_F)\,G_{\mu\nu} \:, \qquad \mathbf R_{mn}=\frac{\kappa^2}2\,(\Lambda_6+3\rho_F)\,G_{mn} \:. \label{18.1.11}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For the field \eqref{18.1.2} the products with free indices are $F_{\mu L}F_\nu{}^L=0$ and $F_{mL}F_n{}^L=2g_6^2\rho_F\,G_{mn}$. The stress tensor of \eqref{18.1.3} is therefore
+		\begin{align*}
+			T_{MN}&=\frac1{g_6^2}\Bigl(F_{ML}F_N{}^L-\frac14G_{MN}F_{KL}F^{KL}\Bigr)-\Lambda_6G_{MN} \:,\\
+			T_{\mu\nu}&=-(\Lambda_6+\rho_F)\,G_{\mu\nu} \:, \qquad T_{mn}=-(\Lambda_6-\rho_F)\,G_{mn} \:.
+		\end{align*}
+		Its trace is $T=-4(\Lambda_6+\rho_F)-2(\Lambda_6-\rho_F)=-6\Lambda_6-2\rho_F$. In six dimensions Einstein's equation is $\mathbf R_{MN}=\kappa^2(T_{MN}-\frac14G_{MN}T)$, and with $-\frac14T=\frac12(3\Lambda_6+\rho_F)$ it gives
+		\begin{align*}
+			\mathbf R_{\mu\nu}&=\kappa^2\Bigl(-\Lambda_6-\rho_F+\frac{3\Lambda_6+\rho_F}2\Bigr)G_{\mu\nu}=\frac{\kappa^2}2\,(\Lambda_6-\rho_F)\,G_{\mu\nu} \:,\\
+			\mathbf R_{mn}&=\kappa^2\Bigl(-\Lambda_6+\rho_F+\frac{3\Lambda_6+\rho_F}2\Bigr)G_{mn}=\frac{\kappa^2}2\,(\Lambda_6+3\rho_F)\,G_{mn} \:.
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent On the sphere $\mathbf R_{mn}=G_{mn}/R^2$, and the second equation is \eqref{18.1.6}. The minimum of the potential is thus a solution of the six-dimensional theory. The first equation shows that the large dimensions are flat when $\rho_F=\Lambda_6$. The gravity of a constant energy density is repulsive, while that of the flux is attractive in the large dimensions. With few units of flux the sphere is small and $\rho_F$ is large, so spacetime is AdS. With more units the sphere grows so much that $\rho_F$ decreases, $\rho_F\propto n^2/R_n^4\propto n^{-2}$ for $n\ll n_0$, until it falls below $\Lambda_6$.
+
+The flux also gives the size a mass. The kinetic term in \eqref{17.1.3} is $-(2/\kappa_4^2)\,\partial_\mu\ln R\,\partial^\mu\ln R$, and with \eqref{18.1.6} the second derivative at the minimum becomes
+\begin{equation}
+	m^2=\frac{\kappa_4^2}4\,\frac{\dif^2V}{\dif(\ln R)^2}\bigg|_{R_n}=\frac2{R_n^2}\bigl(1-\kappa^2\Lambda_6R_n^2\bigr)=\frac{2s_n}{R_n^2} \:. \label{18.1.12}
+\end{equation}
+The force that the size transmits then has a range of the order of $R_n$. The mass goes to zero at $s_n=0$, where the minimum disappears. The other fluctuations of the metric and of the gauge field do not make the vacuum unstable.\footnote{K. Hinterbichler, J. Levin and C. Zukowski, arXiv:1310.6353. For spheres of four and more dimensions some of the vacua are unstable because the sphere changes its shape.} A vacuum with $\Lambda_4>0$ is nevertheless not the state of lowest energy, since $V\to0$ for $R\to\infty$. The sphere can tunnel through the maximum of the potential and then expand (section~\hyperref[sec:18.6]{18.6}).
+
+\subsection*{The Constants of the Four-Dimensional Theory}
+
+An observer whose experiments reach only energies below $1/R_n$ cannot resolve the sphere. The observer finds gravity and electrodynamics in four dimensions, and the integral of \eqref{18.1.3} over the sphere gives the two couplings,
+\begin{equation}
+	\frac1{\kappa_4^2}=\frac{4\pi R_n^2}{\kappa^2} \:, \qquad \frac1{g_4^2}=\frac{4\pi R_n^2}{g_6^2} \:. \label{18.1.13}
+\end{equation}
+In the example of Figure~\ref{fig:18.1b}(b) the coupling $g_4^2$ is $4.0\times10^{-3}$ for $n=10$ and $8.1\times10^{-4}$ for $n=20$, although $\kappa$, $g_6$ and $\Lambda_6$ are the same in both vacua. The strength of the electric force that an observer measures is therefore not a constant of the fundamental theory, and it cannot be calculated without knowing $n$. The relation $g_4^2/\kappa_4^2=g_6^2/\kappa^2$ holds in every vacuum and can be predicted.
+
+Even the list of the light particles depends on $n$. A charged fermion in six dimensions gives a massless fermion in four dimensions for each solution of the Dirac equation $\not\!\!D\psi=0$ on the sphere. Without flux there is none. With $n>0$ units of flux and unit charge there are $n$ solutions, and in all of them the same component of the spinor vanishes.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We use the frame $R\,\dif\theta$, $R\sin\theta\,\dif\varphi$ on the sphere. Its spin connection is $\omega_{12}=-\cos\theta\,\dif\varphi$, and the Dirac operator is
+		\begin{align*}
+			\not\!\!D&=\frac1R\Bigl[\sigma_1\partial_\theta+\frac{\sigma_2}{\sin\theta}\Bigl(\partial_\varphi-\frac\mi2\cos\theta\,\sigma_3-\mi A_\varphi\Bigr)\Bigr]\\
+			&=\frac1R\Bigl[\sigma_1\Bigl(\partial_\theta+\frac12\cot\theta\Bigr)+\frac{\sigma_2}{\sin\theta}\bigl(\partial_\varphi-\mi A_\varphi\bigr)\Bigr] \:.
+		\end{align*}
+		The frame turns once when $\varphi$ increases by $2\pi$, so the components $\psi_\pm$ of the spinor are proportional to $\me^{\mi j\varphi}$ with $j=\pm\frac12,\pm\frac32,\dots$. For $A_\varphi=\frac n2(1-\cos\theta)$, whose field strength is \eqref{18.1.2}, the equation $\not\!\!D\psi=0$ is
+		\begin{equation*}
+			\Bigl(\frac{\dif}{\dif\theta}+\frac12\cot\theta\Bigr)\psi_\pm=\pm\frac{j-\frac n2(1-\cos\theta)}{\sin\theta}\,\psi_\pm \:.
+		\end{equation*}
+		With $\int\dif\theta/\sin\theta=\ln\tan\frac\theta2$ and $\int\dif\theta\,(1-\cos\theta)/\sin\theta=-2\ln\cos\frac\theta2$ the solutions are
+		\begin{equation*}
+			\psi_\pm\propto(\sin\theta)^{-1/2}\Bigl(\tan\frac\theta2\Bigr)^{\pm j}\Bigl(\cos\frac\theta2\Bigr)^{\pm n}\propto\Bigl(\sin\frac\theta2\Bigr)^{\pm j-1/2}\Bigl(\cos\frac\theta2\Bigr)^{\pm(n-j)-1/2} \:.
+		\end{equation*}
+		Both exponents must not be negative, because otherwise the integral of $\lvert\psi\rvert^2$ diverges at a pole. For $\psi_-$ this requires $j\le-\frac12$ and $j\ge n+\frac12$, so there is no solution. For $\psi_+$ there are the $n$ solutions with
+		\begin{equation*}
+			j=\tfrac12,\tfrac32,\dots,n-\tfrac12 \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The number of solutions is the index of the Dirac operator. If the fermion in six dimensions has a definite chirality, the $n$ massless fermions in four dimensions all have the same helicity, and the partner of opposite helicity in \eqref{17.1.18} is missing.\footnote{A single charged fermion of this kind has a gauge anomaly in six dimensions (section~\hyperref[sec:12.2]{12.2}). A consistent model needs further fields whose anomalies cancel it.} They are $n$ copies of one particle with the same charge, as the electron, the muon and the tau lepton are three copies. In this model the number of copies is the flux number.
+
+The energy of the vacuum depends on $n$ as well, and here an observed number is available for comparison. Close to $n_0$ the expansion of \eqref{18.1.8} is
+\begin{equation}
+	\kappa_4^4\Lambda_4\simeq\frac{\kappa^6\Lambda_6^2}\pi\,\frac{n-n_0}{n_0}=\frac{4g_6^4}{\pi\kappa^2}\,\frac{n-n_0}{n_0^5} \:. \label{18.1.14}
+\end{equation}
+In general $n_0$ is not an integer. The integer closest to it is at a distance of up to $\frac12$, so the smallest $\lvert\Lambda_4\rvert$ is of the order of the step from one vacuum to the next. In the example the step is $\kappa_4^4\,\Delta\Lambda_4=3.5\times10^{-7}$, and the smallest value is $1.6\times10^{-7}$ for $n=21$.
+
+The curvature length $\ell\approx1.7\times10^{26}$\,m of the observed spacetime corresponds to $\kappa_4^4\Lambda_4=3\kappa_4^2/\ell^2\approx7\times10^{-121}$. With $g_6^2=\kappa$ the step in \eqref{18.1.14} is as small as this for $n_0\approx1.1\times10^{24}$. The radius of the sphere at $n\simeq n_0$ is then
+\begin{equation*}
+	R=\frac{\kappa n_0}{2g_6}=(4\pi)^{1/2}\,\frac{\kappa n_0^2}{4g_6^2}\,\kappa_4\approx9\times10^{13}\,\mathrm m \:,
+\end{equation*}
+twenty times the radius of the orbit of Neptune, whereas the tests of Newton's law allow at most $3\times10^{-5}$\,m. A sphere of this largest allowed size has $n_0\approx6\times10^{14}$, and the step is $10^{-74}$. The parameter $\Lambda_6$ could be chosen such that $n_0$ lies extremely close to an integer, but then the small number would not be explained. One integer gives many vacua, and none of them can be expected to have a vacuum energy as small as the observed one.
+
+The compact spaces of string theory differ from the sphere in two respects. The sphere has a single size, and once it is fixed there are no other massless scalars. A Calabi--Yau space has many moduli, and $g$ is a field as well, so the fluxes have to hold all of them at the same time. In place of the free parameter $\Lambda_6$ there are the energies of branes and orientifold planes, which depend on these fields too (Table~\ref{tab:17.1}).
+
+The other difference is the number of cycles. The sphere has only one, so vacua with neighboring energies are also neighbors in $n$, and the step between them is large because a single unit of flux changes $\rho_F$ by a large amount. With fluxes through many cycles, two very different sets of integers can lead to almost the same energy, although each unit still changes it by as much as before. How close the values of $\Lambda_4$ come to each other, and to zero, then depends on the number of cycles.
+
+\section{Many Fluxes and the Cosmological Constant} \label{sec:18.2}
+
+The observed vacuum energy tells us how close the values have to be. In units of the four-dimensional Planck mass it is of order $10^{-120}$, while the zero-point energies of the known particles alone exceed it by more than 50 orders of magnitude \eqref{7.3.26}. No symmetry that holds in nature is known to make the total vanish. In a theory with a single vacuum all contributions would have to cancel to this accuracy, and the cancellation would have to be explained. In a theory with many vacua each has its own $\Lambda_4$, and there are two questions instead. Does one of them have a value as small as the observed one, and why should we find ourselves in this one? The second question can be answered in part without string theory.
+
+\subsection*{A Bound from the Existence of Galaxies}
+
+The repulsion of a positive vacuum energy acts against the formation of galaxies. A galaxy begins as a region in which the density of matter $\rho_{\rm m}$ is larger than the average by a small fraction $\delta=\delta\rho_{\rm m}/\rho_{\rm m}$. The region expands with the rest of the universe, but its own gravity slows it down more, and $\delta$ grows. As long as matter dominates the energy density, $\delta\propto a(t)$, where $a(t)$ is the scale factor of the universe. The density of matter falls as $a^{-3}$ and $\Lambda_4$ stays constant, so the vacuum energy takes over at some time. From then on the universe expands too fast for gravity to collect more matter, and $\delta$ stops growing (Figure~\ref{fig:18.2a}). A galaxy forms only if the region has reached $\delta\sim1$ before, because then it stops expanding and collapses under its own gravity.
+
+The vacuum energy must therefore be smaller than the density of matter at the time when $\delta$ reaches one. For a spherical region the numerical factor in this bound can be calculated. If the average density is $\rho_1$ and the region has the excess $\delta_1\ll1$ at an early time, it collapses only for
+\begin{equation}
+	\Lambda_4<\frac{500}{729}\,\delta_1^3\,\rho_1 \:. \label{18.2.1}
+\end{equation}
+The early time can be chosen freely, since $\delta_1^3\rho_1\propto a^3\cdot a^{-3}$ is constant. This is the bound that Weinberg found in 1987, when no vacuum energy had been observed.\footnote{S. Weinberg, Phys. Rev. Lett. 59 (1987) 2607. Reviews are S. Weinberg, Rev. Mod. Phys. 61 (1989) 1, and J. Polchinski, arXiv:hep-th/0603249.}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In general relativity a homogeneous ball expands like a universe with its own scale factor $a_{\rm b}$ and a positive spatial curvature, whatever the matter outside does. With $C=\frac13\kappa_4^2\rho_1a_1^3$ the Friedmann equations inside and outside are
+		\begin{equation*}
+			\dot a_{\rm b}^2=\frac C{a_{\rm b}}-k+\frac{\kappa_4^2\Lambda_4}3\,a_{\rm b}^2 \:, \qquad \dot a^2=\frac Ca+\frac{\kappa_4^2\Lambda_4}3\,a^2 \:.
+		\end{equation*}
+		At early times the terms with $\Lambda_4$ are negligible, and $k$ is a small correction. The time since $a=0$ is the same for both,
+		\begin{equation*}
+			\int_0^{a_{\rm b}}\dif x\,\Bigl(\frac Cx-k\Bigr)^{-1/2}\simeq\frac1{C^{1/2}}\Bigl(\frac23a_{\rm b}^{3/2}+\frac k{5C}a_{\rm b}^{5/2}\Bigr)=\frac2{3C^{1/2}}\,a^{3/2} \:,
+		\end{equation*}
+		so $a_{\rm b}\simeq a\,(1-ka/5C)$, and the excess of the density is
+		\begin{equation*}
+			\delta=\frac{a^3}{a_{\rm b}^3}-1\simeq\frac{3k}{5C}\,a \quad\Longrightarrow\quad k=\frac{5C\delta_1}{3a_1} \:.
+		\end{equation*}
+		The ball collapses if its expansion comes to a halt, $\dot a_{\rm b}=0$ for some $a_{\rm b}$. The two terms $C/a_{\rm b}+\frac13\kappa_4^2\Lambda_4a_{\rm b}^2$ together are smallest at $a_{\rm b}^3=3C/2\kappa_4^2\Lambda_4$, and $k$ must be larger than this smallest value,
+		\begin{equation*}
+			k>\frac32\Bigl(\frac{2\kappa_4^2\Lambda_4C^2}3\Bigr)^{1/3} \quad\overset{(1)}{\Longrightarrow}\quad \frac{125\,C\delta_1^3}{27\,a_1^3}>\frac{9\,\kappa_4^2\Lambda_4}4 \quad\overset{(2)}{\Longrightarrow}\quad \Lambda_4<\frac{500}{729}\,\delta_1^3\,\rho_1 \:.
+		\end{equation*}
+		At (1) we inserted $k$ and took the third power on both sides. At (2) we inserted $C$.
+	\end{proof}
+\end{tcolorbox}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.66\textwidth]{figure/fig_18_3.pdf}
+	\caption{Growth of a density excess in the linear approximation, for a region that forms a galaxy at $a=0.2\,a_{\rm today}$ if there is no vacuum energy. The same excess is shown for the observed $\Lambda_4$ and for values $10^2$ and $10^4$ times as large. A spherical region collapses if its curve reaches the dashed line.}
+	\label{fig:18.2a}
+\end{figure}
+
+To obtain a number, we use that galaxies already existed at the redshift $z=4$. The density of matter was then $(1+z)^3=125$ times its present value, which is 57 times the observed vacuum energy. The region in Figure~\ref{fig:18.2a} collapses at this time. If its linear growth is continued up to this time, it has $\delta=1.69$, and \eqref{18.2.1} gives
+\begin{equation*}
+	\frac{\Lambda_4}{\Lambda_{\rm observed}}<\frac{500}{729}\times1.69^3\times57\simeq190 \:.
+\end{equation*}
+In a universe with our matter and our density excesses, such galaxies thus exist only for $\kappa_4^4\Lambda_4\lesssim10^{-118}$. A negative $\Lambda_4$ is restricted as well, because the universe then collapses after the time $2\pi/(3^{1/2}\kappa_4\lvert\Lambda_4\rvert^{1/2})$. This is $4\times10^{10}$ years for the observed absolute value, and it must be longer than the $10^{10}$ years that stars and planets need, so $\lvert\Lambda_4\rvert$ can be at most about ten times as large.
+
+The bound \eqref{18.2.1} follows from general relativity, but its use as an explanation rests on further assumptions. Observers must need galaxies, and the density excesses must be the same in all vacua. If $\delta_1$ also varies, a larger $\delta_1$ allows a larger $\Lambda_4$. There must be many vacua in the allowed range, and all of them must be realized somewhere, so that observers can exist in the few that are suitable. The value $\Lambda_4=0$ is not distinguished within this very narrow range, and a typical observer then finds a value of the order at which the number of galaxies begins to decrease. Under these assumptions Martel, Shapiro and Weinberg estimated that 5 to 12\,\% of all observers find a vacuum energy as small as ours or smaller.\footnote{H. Martel, P. R. Shapiro and S. Weinberg, arXiv:astro-ph/9701099. The numbers are quoted from S. Weinberg, arXiv:astro-ph/0005265.} The argument does not make the vacuum energy small. It needs a theory whose vacua are so numerous that some of them have $\kappa_4^4\lvert\Lambda_4\rvert\lesssim10^{-118}$.
+
+\subsection*{A Field Strength with Four Indices}
+
+To count the vacua we need the energy of each flux as it appears in four dimensions. The flux in \eqref{18.1.2} has both indices in the sphere and is not visible as a field in the large dimensions. Its dual $\ast F_{\textit 2}$ has the other four of the six indices, all of them in the large dimensions. For the four-dimensional observer it is a field strength $F_{\textit 4}=\dif A_{\textit 3}$ with the action
+\begin{equation}
+	\mathbf S=\int\dif^4x\,(-G)^{1/2}\Bigl(\frac{\mathbf R}{2\kappa_4^2}-\Lambda_{\rm bare}-\frac12\lvert F_{\textit 4}\rvert^2\Bigr) \:, \label{18.2.2}
+\end{equation}
+where $\Lambda_{\rm bare}$ contains all energies that do not depend on this flux. Like the ten-form in \eqref{12.1.23}, a four-form in four dimensions has no propagating states. Its field equation has only the solution
+\begin{equation}
+	\partial_\mu\bigl[(-G)^{1/2}F^{\mu\nu\rho\sigma}\bigr]=0 \quad\Longrightarrow\quad F_{\mu\nu\rho\sigma}=c\,\epsilon_{\mu\nu\rho\sigma} \:, \qquad \epsilon_{0123}=(-G)^{1/2} \:, \label{18.2.3}
+\end{equation}
+with the same constant $c$ at every point. A constant energy density is a contribution to the vacuum energy. Since $\lvert F_{\textit 4}\rvert^2=-c^2$, the Lagrangian contains $+\frac12c^2$ in the place of $-\Lambda_4$, and it seems that the contribution is $-\frac12c^2$. This sign is wrong, and the correct one is
+\begin{equation}
+	\Lambda_4=\Lambda_{\rm bare}+\frac12c^2 \:. \label{18.2.4}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The component $F_{0123}$ is a derivative of the potential and does not contain the metric, so $\lvert F_{\textit 4}\rvert^2=F_{0123}^2/G$. With $c=(-G)^{-1/2}F_{0123}$ the variation of the metric at fixed $A_{\textit 3}$ is
+		\begin{align*}
+			\delta\int\dif^4x\,\frac{F_{0123}^2}{2(-G)^{1/2}}&\eqs{1}-\frac14\int\dif^4x\,\frac{F_{0123}^2}{(-G)^{1/2}}\,G^{\mu\nu}\delta G_{\mu\nu}\\
+			&=\frac12\int\dif^4x\,(-G)^{1/2}\Bigl(-\frac{c^2}2\,G^{\mu\nu}\Bigr)\delta G_{\mu\nu} \:.
+		\end{align*}
+		At (1) we used $\delta(-G)^{1/2}=\frac12(-G)^{1/2}G^{\mu\nu}\delta G_{\mu\nu}$. The bracket is the stress tensor $T^{\mu\nu}$ of the four-form. The term $-\int\dif^4x\,(-G)^{1/2}\Lambda_{\rm bare}$ has $T^{\mu\nu}=-\Lambda_{\rm bare}G^{\mu\nu}$, and the total is
+		\begin{equation*}
+			T^{\mu\nu}=-\Bigl(\Lambda_{\rm bare}+\frac12c^2\Bigr)G^{\mu\nu} \quad\Longrightarrow\quad \Lambda_4=\Lambda_{\rm bare}+\frac12c^2 \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The same difficulty occurs for a particle in a central potential $U(r)$. Its Lagrangian is $L=\frac12m\dot r^2+\frac12mr^2\dot\varphi^2-U(r)$, and the angular momentum $l=mr^2\dot\varphi$ is constant. If $\dot\varphi=l/mr^2$ is inserted in the Lagrangian, the result contains $+l^2/2mr^2$, an attractive potential, whereas the centrifugal potential is repulsive. The variation of $r$ in the Lagrangian is made at fixed $\varphi(t)$, but in the potential for $r$ the angular momentum is fixed. The function to be used is then $L-l\dot\varphi$, which contains $-l^2/2mr^2$. In \eqref{18.2.2} the constant $c$ plays the role of $l$. It stands for the flux number, which does not change when the metric is varied. The term to be subtracted from the action is a boundary term, and with it the action has the correct value,\footnote{M. J. Duff, Phys. Lett. B226 (1989) 36. M. J. Duncan and L. G. Jensen, Nucl. Phys. B336 (1990) 100.}
+\begin{equation*}
+	\mathbf S'=\mathbf S-\int\dif\,(c\,A_{\textit 3})=\int\dif^4x\,(-G)^{1/2}\Bigl(\frac{\mathbf R}{2\kappa_4^2}-\Lambda_{\rm bare}-\frac12c^2\Bigr) \:.
+\end{equation*}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Under a variation of the potential the action \eqref{18.2.2} changes by
+		\begin{equation*}
+			\delta\mathbf S=\int c\,\dif\delta A_{\textit 3}=\int\dif\,(c\,\delta A_{\textit 3})-\int\dif c\wedge\delta A_{\textit 3} \:.
+		\end{equation*}
+		The last term gives the field equation $\dif c=0$. The first one is zero only if $A_{\textit 3}$ is fixed on the boundary of spacetime. If $c$ is fixed there instead, this term has to be removed,
+		\begin{equation*}
+			\mathbf S'=\mathbf S-\int\dif\,(c\,A_{\textit 3}) \:, \qquad \delta\mathbf S'=-\int\dif\,(\delta c\,A_{\textit 3})-\int\dif c\wedge\delta A_{\textit 3} \:.
+		\end{equation*}
+		For constant $c$ the new term is $-c\int F_{\textit 4}=-\int\dif^4x\,(-G)^{1/2}c^2$, and the value of the action is
+		\begin{equation*}
+			\mathbf S'=\int\dif^4x\,(-G)^{1/2}\Bigl(\frac{\mathbf R}{2\kappa_4^2}-\Lambda_{\rm bare}+\frac12c^2-c^2\Bigr)=\int\dif^4x\,(-G)^{1/2}\Bigl(\frac{\mathbf R}{2\kappa_4^2}-\Lambda_{\rm bare}-\frac12c^2\Bigr) \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The constant changes only across an object that is charged under $A_{\textit 3}$. This is a membrane, and with the coupling $q\int A_{\textit 3}$ over its world-volume the value of $c$ on its two sides differs by $q$, as the field of the D8-branes does in Figure~\ref{fig:12.1a}. A theory with only four dimensions would leave $c$ itself undetermined, since the membranes fix only its differences. In a compactification $c$ is a flux through a cycle, and the flux is quantized. For the sphere the energy \eqref{18.1.4} at fixed radius gives
+\begin{equation}
+	c=nq \:, \qquad \frac12\,n^2q^2=\frac{\pi n^2}{2g_6^2R^2} \quad\Longrightarrow\quad q=\frac{\pi^{1/2}}{g_6R} \:. \label{18.2.5}
+\end{equation}
+The charge $q$ has the dimension mass$^2$, so that $\kappa_4^2q$ is a number.
+
+In string theory $q$ can be calculated. A flux of $F_{\textit 3}$ or $H_{\textit 3}$ through a three-cycle changes across a D5-brane or an NS5-brane. If three of the five spatial directions of the brane are wrapped on a three-cycle that intersects the first one once, the two others form a membrane in the large dimensions (Figure~\ref{fig:18.2b}(a)). For a compact space that is a product of the two cycles, such as the torus, the charge follows from the tension $T$ of this membrane,
+\begin{equation}
+	q=2^{1/2}\kappa_4T \:. \label{18.2.6}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We write $V_3$ for the volume of the cycle with the flux and $V_3'$ for that of the cycle with the brane, and take a space with the volume $V_3V_3'$. By \eqref{13.3.12} the flux of $F_{\textit 3}$ is $2\kappa_{10}^2\mu_5n$, and spread uniformly over $V_3$ it gives $\lvert F_{\textit 3}\rvert=2\kappa_{10}^2\mu_5n/V_3$. The second term of \eqref{17.1.6} at $R=R_0$ is the energy density in four dimensions,
+		\begin{equation*}
+			\frac12\,n^2q^2=\frac{g^2}{4\kappa_4^2}\Bigl(\frac{2\kappa_{10}^2\mu_5n}{V_3}\Bigr)^2\eqs{1}\frac{n^2}{4\kappa_4^2}\Bigl(\frac{2\kappa^2\tau_5}{V_3}\Bigr)^2\eqs{2}\frac{n^2}{4\kappa_4^2}\bigl(2\kappa_4^2V_3'\tau_5\bigr)^2 \:.
+		\end{equation*}
+		At (1) we used $\kappa=g\kappa_{10}$ and $\tau_5=\mu_5/g$, at (2) $\kappa^2=\kappa_4^2V_3V_3'$. With $T=\tau_5V_3'$ this is
+		\begin{equation*}
+			q=2^{1/2}\kappa_4T \:.
+		\end{equation*}
+		For $H_{\textit 3}$ the factor $g^2$ in the energy is absent, the flux is $(2\pi)^2\alpha'n=2\kappa^2\tau_{\rm NS5}\,n$, and the result is the same with $\tau_{\rm NS5}$ in place of $\tau_5$.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent On $T^6$ with equal radii $R$ a D5-brane has $T=(2\pi R)^3\tau_5$, and $\kappa_4^2=\kappa^2/(2\pi R)^6$. With the values \eqref{13.3.22} and \eqref{13.3.23} of $\kappa^2$ and $\tau_5$ the charge is
+\begin{equation}
+	\kappa_4^2q=\frac{g^2}{2(2\pi)^{1/2}}\Bigl(\frac{\alpha'^{1/2}}R\Bigr)^6=0.20\,g^2\Bigl(\frac{\alpha'^{1/2}}R\Bigr)^6 \:. \label{18.2.7}
+\end{equation}
+An NS5-brane has $g$ in the place of $g^2$.\footnote{Bousso and Polchinski considered M-theory on a seven-dimensional space, with flux of $F_{\textit 4}$ and M5-branes wrapped on three-cycles. The relation \eqref{18.2.6} is the same, and for a torus with equal radii $\kappa_4^2q=0.20\,(\ell_{11}/R)^{15/2}$.} The charges are therefore below one in units of the Planck mass, but nowhere near $10^{-120}$ unless the cycles are enormous.
+
+On the side of the membrane with $n-1$ units the vacuum energy is lower by $(n-\frac12)q^2$. The difference is a pressure that accelerates the membrane towards the side with $n$ units (Figure~\ref{fig:18.2b}). A closed membrane that is large enough expands and leaves behind a region with one unit less. If a quantum fluctuation can create such a membrane, a vacuum with flux can decay into the next one, and its lifetime has to be calculated (section~\hyperref[sec:18.6]{18.6}).
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.92\textwidth]{figure/fig_18_4.pdf}
+	\caption{(a) A five-brane wrapped on three compact directions is a membrane of tension $T$ in the large dimensions (schematic). The flux through a cycle of the compact space differs by one unit on its two sides. (b) The vacuum energy along a line that crosses three membranes.}
+	\label{fig:18.2b}
+\end{figure}
+
+\subsection*{The Density of Vacua}
+
+For $J$ fluxes there are $J$ integers. We assume that the energies of the fluxes add, and that the size and the shape of the compact space and the coupling $g$ are the same for all values of the integers. Then
+\begin{equation}
+	\Lambda_4=\Lambda_{\rm bare}+\frac12\sum_{i=1}^Jn_i^2q_i^2 \:. \label{18.2.8}
+\end{equation}
+The first assumption is correct if the field strengths of different cycles are orthogonal to each other, $\int F_i\wedge\ast F_j=0$ for $i\ne j$, as for a torus with right angles. In general the energy is $\frac12\sum_{i,j}n_iM_{ij}n_j$ with a positive matrix $M_{ij}$, and in the results below $\prod_iq_i$ is replaced by $(\det M)^{1/2}$. The second assumption is not correct in string theory, and \eqref{18.2.8} is a model. Bousso and Polchinski proposed it to show how the values become dense.\footnote{R. Bousso and J. Polchinski, arXiv:hep-th/0004134.} The energy of the fluxes is positive, so vacua with small $\Lambda_4$ exist only if $\Lambda_{\rm bare}<0$. All zero-point energies are included in $\Lambda_{\rm bare}$, and its exact value need not be known.
+
+If each integer can take ten values, 120 integers have $10^{120}$ combinations. Their energies all lie in a range of order $\lvert\Lambda_{\rm bare}\rvert$, and unless many of them coincide, the average distance between them is of order $10^{-120}\lvert\Lambda_{\rm bare}\rvert$. It can be this small although a single unit of flux changes the energy by a large amount.
+
+With one flux, $\Lambda_4$ is close to zero for $n\simeq(2\lvert\Lambda_{\rm bare}\rvert)^{1/2}/q$, and there the step from one vacuum to the next is $nq^2\simeq(2\lvert\Lambda_{\rm bare}\rvert)^{1/2}q$. For $\kappa_4^4\lvert\Lambda_{\rm bare}\rvert\sim1$ the charge would have to be of order $10^{-120}$. With two fluxes the pairs $(n_1q_1,n_2q_2)$ form a rectangular lattice in a plane, and $\Lambda_4=0$ is a circle of radius $(2\lvert\Lambda_{\rm bare}\rvert)^{1/2}$ (Figure~\ref{fig:18.2c}(a)). The vacua with small $\lvert\Lambda_4\rvert$ are the lattice points in a thin ring around the circle. Two points of the ring that are far from each other have almost the same energy, although each step along an axis changes it by a large amount.
+
+For any $J$ the lattice has one point in each cell of volume $\prod_iq_i$, and the circle becomes a sphere in $J$ dimensions. If the points are evenly distributed, the number of vacua with $0<\Lambda_4<\delta\Lambda$ is the number of cells that fit into the spherical shell,
+\begin{equation}
+	N=\frac{2\pi^{J/2}}{\Gamma(J/2)}\,\frac{(2\lvert\Lambda_{\rm bare}\rvert)^{J/2-1}}{\prod_iq_i}\,\delta\Lambda \:, \label{18.2.9}
+\end{equation}
+and the typical distance $\Delta\Lambda_4=\delta\Lambda/N$ between the energies of two vacua is
+\begin{equation}
+	\Delta\Lambda_4=\frac{\Gamma(J/2)}{2\pi^{J/2}}\,\frac{\prod_iq_i}{(2\lvert\Lambda_{\rm bare}\rvert)^{J/2-1}} \:. \label{18.2.10}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $r^2=\sum_in_i^2q_i^2=2(\Lambda_4+\lvert\Lambda_{\rm bare}\rvert)$ the vacua with energies below $\Lambda_4$ lie inside a ball of radius $r$, whose volume is $\pi^{J/2}r^J/\Gamma(\frac J2+1)$. The number of cells in it is
+		\begin{equation*}
+			N_{\rm ball}(\Lambda_4)=\frac{\pi^{J/2}}{\Gamma(\frac J2+1)\prod_iq_i}\bigl[2(\Lambda_4+\lvert\Lambda_{\rm bare}\rvert)\bigr]^{J/2} \:.
+		\end{equation*}
+		The number in a small interval at $\Lambda_4=0$ follows from the derivative,
+		\begin{equation*}
+			N=\frac{\dif N_{\rm ball}}{\dif\Lambda_4}\bigg|_{\Lambda_4=0}\delta\Lambda\eqs{1}\frac{2\pi^{J/2}}{\Gamma(J/2)}\,\frac{(2\lvert\Lambda_{\rm bare}\rvert)^{J/2-1}}{\prod_iq_i}\,\delta\Lambda \:.
+		\end{equation*}
+		At (1) we used $\Gamma(\frac J2+1)=\frac J2\Gamma(\frac J2)$.
+	\end{proof}
+\end{tcolorbox}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.97\textwidth]{figure/fig_18_5.pdf}
+	\caption{(a) The lattice for two fluxes with $q_1^2=\sqrt2/40$ and $q_2^2=\sqrt3/40$ in units of $\lvert\Lambda_{\rm bare}\rvert$. The twelve red points lie in the ring $\lvert\Lambda_4\rvert<0.05\,\lvert\Lambda_{\rm bare}\rvert$. (b) All values of $\Lambda_4$ close to zero for $J=1$ to 4, where the third and the fourth flux have $q_3^2=\sqrt5/40$ and $q_4^2=\sqrt7/40$. For $J=1$ there is none in this interval.}
+	\label{fig:18.2c}
+\end{figure}
+
+The formula \eqref{18.2.9} is an estimate, because the number of lattice points in a region is not exactly its volume in units of the cell. It can be compared with an enumeration by computer. For $q_i^2=\sqrt{p_i}/40$ with the prime numbers $p_i=2,3,5,7,11$, in units of $\lvert\Lambda_{\rm bare}\rvert$, the interval $\lvert\Lambda_4\rvert<0.1$ contains 404 vacua for $J=3$, 3352 for $J=4$ and 21702 for $J=5$, and the estimates are 384, 3319 and 21732. Vacua that differ only in the signs of the $n_i$ have the same energy in \eqref{18.2.8}, so there are fewer different values than vacua, by a factor of up to $2^J$. This degeneracy enlarges the distance between neighboring values. For $J=5$ the 21702 vacua have 1194 different energies at an average distance of $1.7\times10^{-4}$, and \eqref{18.2.10} with the factor $2^J$ gives $2.9\times10^{-4}$. The value closest to zero is $7.1\times10^{-5}$. If $M_{ij}$ is not diagonal, in general only a change of all signs together leaves the energy the same, and the factor is 2.
+
+The estimate of the distance fails if the energies are not spread evenly. When all charges are equal, $\Lambda_4-\Lambda_{\rm bare}=\frac12kq^2$ with an integer $k$ for any $J$. The number of vacua is still given by \eqref{18.2.9} on average, but they share a few energies, and the gaps of $\frac12q^2$ between these remain however large $J$ is. The same happens for commensurate $q_i^2$, with a smaller step. In a compact space without special symmetry such relations are not expected. If the ratios of the $q_i^2$ are not all rational and $J\ge5$, it has been proved that the gaps between neighboring values of $\sum_in_i^2q_i^2$ go to zero when the values become large.\footnote{F. G\"otze, Invent. Math. 157 (2004) 195.} The theorem does not show that for given charges a vacuum lies in an interval as narrow as $10^{-120}$. Such a vacuum is expected if the energies are distributed like random numbers on such a small scale.
+
+The formula \eqref{18.2.10} also shows how the distance decreases when fluxes are added. If two fluxes with the charge $q$ join $J$ others, it changes by the factor
+\begin{equation*}
+	\frac{\Delta\Lambda_4(J+2)}{\Delta\Lambda_4(J)}=\frac{Jq^2}{4\pi\lvert\Lambda_{\rm bare}\rvert} \:.
+\end{equation*}
+This is small as long as $q^2\ll\lvert\Lambda_{\rm bare}\rvert/J$, so that each flux can have many units. For large $J$ we write $q$ for the geometric mean of the charges and $\langle n^2\rangle=2\lvert\Lambda_{\rm bare}\rvert/Jq^2$ for the average of $n_i^2$ in the vacua with $\Lambda_4\simeq0$. Stirling's formula then gives
+\begin{equation}
+	\frac{\lvert\Lambda_{\rm bare}\rvert}{\Delta\Lambda_4}\simeq\Bigl(\frac J{4\pi}\Bigr)^{1/2}\bigl(2\pi\me\,\langle n^2\rangle\bigr)^{J/2} \:. \label{18.2.11}
+\end{equation}
+Each flux contributes the factor $(2\pi\me\langle n^2\rangle)^{1/2}=4.1\,\langle n^2\rangle^{1/2}$, which is roughly the number of values that its integer can take. The large number $10^{120}$ thus comes from the number of cycles, and no extremely small parameter is needed. For $\langle n^2\rangle=1$ about 200 fluxes are enough, and for $\langle n^2\rangle=9$ about 110, if $M_{ij}$ is not diagonal. In \eqref{18.2.8} the signs of the $n_i$ do not change the energy, and about 260 and 140 are needed. The volume of the shell is a good approximation only if $\langle n^2\rangle\gtrsim\frac12$. For $J=100$ and equal charges its error is $0.3\,\%$ at $\langle n^2\rangle=0.5$, but at $\langle n^2\rangle=0.2$ the true number of vacua is nine times as large, because most $n_i$ are then zero.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.68\textwidth]{figure/fig_18_6.pdf}
+	\caption{The number of different values of $\kappa_4^4\Lambda_4$ per unit interval near zero, for $\kappa_4^4\lvert\Lambda_{\rm bare}\rvert=1$ and four charges. All $q_i$ are close to $q$. The counting includes the vacua with many $n_i=0$, for which \eqref{18.2.9} is not accurate. In the shaded region the average distance between the values is smaller than $10^{-120}$.}
+	\label{fig:18.2d}
+\end{figure}
+
+Figure~\ref{fig:18.2d} shows the result for $\kappa_4^4\lvert\Lambda_{\rm bare}\rvert=1$. The average distance between different values falls below $10^{-120}$ at $J\simeq110$ for $\kappa_4^2q=0.025$, at $J\simeq160$ for $\kappa_4^2q=0.05$ and at $J\simeq310$ for $\kappa_4^2q=0.1$. For $\kappa_4^2q=0.2$, $\langle n^2\rangle$ is already $\frac12$ for a hundred fluxes. If there are more, most of the integers are zero, the density grows slowly, and several thousand fluxes would be needed. As a mass, $q=0.025/\kappa_4^2$ is $q^{1/2}=0.16/\kappa_4$, so the charges are not unusually small. The quintic has 204 three-cycles, and both $F_{\textit 3}$ and $H_{\textit 3}$ can have a flux through each of them.
+
+By \eqref{18.2.7}, however, a charge $\kappa_4^2q=0.05$ requires $g=\frac12$ and radii as small as $\alpha'^{1/2}$, where the corrections in $g$ and $\alpha'$ are not small. For a larger space and a smaller coupling both $q_i$ and $\Lambda_{\rm bare}$ decrease in units of the Planck mass, and the number of vacua depends on the ratios $q_i^2/\lvert\Lambda_{\rm bare}\rvert$. The model shows that a few hundred cycles can be sufficient, but it does not determine the spectrum of a given Calabi--Yau space.
+
+The enumeration also shows that vacua with neighboring energies are not neighbors in the lattice. For $J=5$ the vacuum closest to zero and the next one above it are
+\begin{equation}
+	\begin{aligned}
+		(n_1,\dots,n_5)&=(3,3,4,1,2) \:, &\qquad \Lambda_4&=0.7\times10^{-4}\,\lvert\Lambda_{\rm bare}\rvert \:,\\
+		(n_1,\dots,n_5)&=(1,1,0,3,4) \:, & \Lambda_4&=3.0\times10^{-4}\,\lvert\Lambda_{\rm bare}\rvert \:,
+	\end{aligned} \label{18.2.12}
+\end{equation}
+and twelve membranes separate them. A single membrane changes the energy of the first one by at least $0.03\,\lvert\Lambda_{\rm bare}\rvert$, more than 400 times its value.
+
+These large steps are important for the history of the universe. Abbott, and Brown and Teitelboim, had proposed that the vacuum energy decreases with time in very many small steps and becomes almost constant close to zero.\footnote{L. F. Abbott, Phys. Lett. B150 (1985) 427. J. D. Brown and C. Teitelboim, Phys. Lett. B195 (1987) 177, and Nucl. Phys. B297 (1988) 787.} With one four-form, a last value of $10^{-120}$ requires steps that are as small as this. Each step takes a very long time, and during this time the expansion dilutes all matter and radiation. The last step sets free only an energy of order $10^{-120}$, so the universe ends with a small vacuum energy but without matter. With many four-forms the last step begins in a vacuum whose energy is larger by $(n_j-\frac12)q_j^2$, which is a few times $10^{-3}$ for the three smaller charges in Figure~\ref{fig:18.2d}. Bousso and Polchinski argued that the quantum fluctuations in this rapidly expanding vacuum keep a scalar field away from the minimum of its potential. After the last step the field can then drive a period of accelerated expansion, called inflation, and its decay fills the universe with matter. Whether this happens depends on the potential of the scalar field, which the model does not contain.
+
+A dynamical process in the early universe could hardly have selected the vacuum with the small energy. Only gravity depends on the value of $\Lambda_4$, and the observed value was a negligible fraction of the energy density at that time, about $10^{-30}$ when the light nuclei formed. If membranes produce regions with every combination of the $n_i$, no selection is necessary, because galaxies form only in the regions that obey \eqref{18.2.1}.
+
+What remains is the assumption that the $q_i$ are constants. The charge \eqref{18.2.7} depends on $g$ and $R$, so the energy of each flux is a potential for these fields, and $\Lambda_{\rm bare}$ contains the curvature and the branes of Table~\ref{tab:17.1}, which depend on them too. For a small change of one flux this dependence has little effect. At the minimum $\partial V/\partial R=0$, and to first order the energy changes as if $R$ were fixed. For the sphere with $n=n_0$ the step $\kappa_4^4\,nq^2$ from \eqref{18.2.5} is indeed equal to the one in \eqref{18.1.14}, for which $R$ was not kept fixed. The vacua of the shell, however, differ in many units, and each of them has its own compact space and its own coupling, if it has a minimum at all. The fluxes thus also act on the fields that were left without a potential in chapter~\hyperref[cha:17]{\ref*{cha:17}}. For three-form flux in the Type IIB theory it can be calculated which values the coupling and the shape take for given integers.
+
+
+\section{Three-Form Flux in Type IIB} \label{sec:18.3}
+
+The three-form fluxes of the Type IIB string on $Y/\sigma$ are the integers in \eqref{17.4.6}. By \eqref{12.1.31} the two field strengths appear in the energy only in one complex combination. For constant $\tau$ the energy on the compact space, measured with the Einstein metric \eqref{12.1.30a}, is
+\begin{equation}
+	\begin{aligned}
+		G_{\textit 3}&=F_{\textit 3}-\tau H_{\textit 3} \:,\\
+		E_{\rm flux}&=\frac1{4\kappa_{10}^2}\int_{Y/\sigma}\frac{\lvert G_{\textit 3}\rvert^2}{\operatorname{Im}\tau}=\frac1{4\kappa_{10}^2}\int_{Y/\sigma}\Bigl(\me^{-\Phi}\lvert H_{\textit 3}\rvert^2+\me^\Phi\lvert F_{\textit 3}-C_{\textit 0}H_{\textit 3}\rvert^2\Bigr) \:,
+	\end{aligned} \label{18.3.1}
+\end{equation}
+where the integral of a function contains the volume element. The integers fix only the integrals of $F_{\textit 3}$ and $H_{\textit 3}$ over the three-cycles. The energy also depends on the coupling $g=\me^\Phi$, and in opposite ways for the two fields. With $H_{\textit 3}$ alone $g$ would grow without limit, and with $F_{\textit 3}$ alone it would go to zero. Only both together can hold it at a finite value. The metric in $\lvert G_{\textit 3}\rvert^2$ makes the energy depend on the shape of $Y$ as well.
+
+\subsection*{Flux on a Torus}
+
+All of this can be calculated on the torus $T^6$ of section~\hyperref[sec:17.4]{17.4}, where $\sigma$ reflects the six coordinates and there are 64 O3-planes. We take three equal tori with the metric \eqref{17.3.10} and the coordinates $z^i=x^i+\zeta y^i$, where $x^i$ and $y^i$ have period 1 and $\zeta$ is the shape. Constant three-forms are odd under the reflection and closed, so they are allowed fluxes. With two positive integers $n$ and $k$ we choose $F_{\textit 3}=(2\pi)^2\alpha'f$ and $H_{\textit 3}=(2\pi)^2\alpha'h$, where
+\begin{equation}
+	\begin{aligned}
+		f&=n\,\bigl(\dif y^1\wedge\dif x^2\wedge\dif x^3+\dif x^1\wedge\dif y^2\wedge\dif x^3+\dif x^1\wedge\dif x^2\wedge\dif y^3-\dif y^1\wedge\dif y^2\wedge\dif y^3\bigr) \:,\\
+		h&=k\,\bigl(\dif x^1\wedge\dif y^2\wedge\dif y^3+\dif y^1\wedge\dif x^2\wedge\dif y^3+\dif y^1\wedge\dif y^2\wedge\dif x^3-\dif x^1\wedge\dif x^2\wedge\dif x^3\bigr) \:.
+	\end{aligned} \label{18.3.2}
+\end{equation}
+Their D3-charge \eqref{17.4.5} is
+\begin{equation}
+	N_{\rm flux}=2nk \:. \label{18.3.3}
+\end{equation}
+
+We begin with right angles and $C_{\textit 0}=0$, so that $\zeta=\mi s$ and $\tau=\mi/g$. The energy density in four dimensions is then
+\begin{equation}
+	V_{\rm flux}=\frac1{8\pi\kappa_4^4\,(\operatorname{Im}\rho)^3}\,\biggl[\frac{k^2}g\Bigl(s^3+\frac3s\Bigr)+g\,n^2\Bigl(3s+\frac1{s^3}\Bigr)\biggr] \:, \label{18.3.4}
+\end{equation}
+where $\operatorname{Im}\rho$ is the size \eqref{17.4.15}.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The metric of one torus of area $A$ is $\frac As(\dif x^2+s^2\dif y^2)$, so $\lvert\dif x\rvert^2=s/A$ and $\lvert\dif y\rvert^2=1/sA$. The different components in \eqref{18.3.2} are orthogonal, and
+		\begin{equation*}
+			\lvert G_{\textit 3}\rvert^2=\lvert F_{\textit 3}\rvert^2+\frac{\lvert H_{\textit 3}\rvert^2}{g^2}=\frac{(2\pi)^4\alpha'^2}{A^3}\biggl[n^2\Bigl(3s+\frac1{s^3}\Bigr)+\frac{k^2}{g^2}\Bigl(s^3+\frac3s\Bigr)\biggr] \:.
+		\end{equation*}
+		The quotient has the volume $\frac12A^3$. With the factor $(A_0/A)^6$ of \eqref{17.1.2} for four large and six compact dimensions, the energy \eqref{18.3.1} becomes
+		\begin{align*}
+			V_{\rm flux}&=\Bigl(\frac{A_0}A\Bigr)^6\,\frac{(2\pi)^4\alpha'^2}{8\kappa_{10}^2}\,\bigl[\dots\bigr]\eqs{1}\frac{4\kappa_{10}^4}{\kappa_4^4\,(2\pi)^{12}\alpha'^6(\operatorname{Im}\rho)^3}\,\frac{(2\pi)^4\alpha'^2}{8\kappa_{10}^2}\,\bigl[\dots\bigr]\\
+			&\eqs{2}\frac1{8\pi\kappa_4^4\,(\operatorname{Im}\rho)^3}\,\biggl[\frac{k^2}g\Bigl(s^3+\frac3s\Bigr)+g\,n^2\Bigl(3s+\frac1{s^3}\Bigr)\biggr] \:.
+		\end{align*}
+		The bracket is the same everywhere. At (1), $1/\kappa_4^2=A_0^3/2\kappa_{10}^2$ and $\operatorname{Im}\rho=A^2/(2\pi)^4\alpha'^2$. At (2), $2\kappa_{10}^2=(2\pi)^7\alpha'^4$. \qedhere
+	\end{proof}
+\end{tcolorbox}
+
+\noindent A flux resists the compression of the directions along which its form extends. The component $\dif x^1\wedge\dif x^2\wedge\dif x^3$ of $H_{\textit 3}$ therefore favors long circles in the $x$-directions, that is small $s$, and the other three components favor large $s$. For $F_{\textit 3}$ it is the same with $x$ and $y$ interchanged. Both brackets have their minimum at $s=1$, where they are equal to 4, so each flux by itself already prefers square tori. What remains is $4(k^2/g+g\,n^2)$, and this is smallest at $g=k/n$.
+
+The energy at this point is not zero, $V_{\rm flux}\propto8nk\,(\operatorname{Im}\rho)^{-3}$, and with this term alone the torus would expand forever. The branes and planes contribute with the same power of the size. One D3-brane has the energy
+\begin{equation}
+	V_{\rm D3}=\mu_3\Bigl(\frac{A_0}A\Bigr)^6=\frac1{2\pi\kappa_4^4\,(\operatorname{Im}\rho)^3} \:, \label{18.3.5}
+\end{equation}
+since its tension in the Einstein metric is $\mu_3$. The tension of an O3-plane is $-\frac14\mu_3$. By \eqref{17.4.5} the planes are in excess, $N_{\rm D3}-\frac14N_{\rm O3}=-N_{\rm flux}$, and the total energy is
+\begin{equation}
+	V=\frac1{8\pi\kappa_4^4\,(\operatorname{Im}\rho)^3}\,\biggl[\frac{k^2}g\Bigl(s^3+\frac3s\Bigr)+g\,n^2\Bigl(3s+\frac1{s^3}\Bigr)-8nk\biggr]\ge0 \:. \label{18.3.6}
+\end{equation}
+The minimum is at $V=0$ for every size (Figure~\ref{fig:18.3a}). At this point the flux has not only the charge but also the energy of $N_{\rm flux}$ D3-branes. Spacetime is flat, and
+\begin{equation}
+	\zeta=\mi \:, \qquad g=\frac kn \:, \qquad N_{\rm D3}=16-2nk \:. \label{18.3.7}
+\end{equation}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.97\textwidth]{figure/fig_18_3_1.pdf}
+	\caption{The potential \eqref{18.3.6} for $n=4$ and $k=2$, in units of $1/8\pi\kappa_4^4(\operatorname{Im}\rho)^3$. (a) The energies of the two fluxes and of the branes and planes for square tori, $s=1$, and their sum. (b) Lines of constant $V$ in the plane of the shape and the coupling. The minimum with $V=0$ is at $s=1$, $g=\frac12$.}
+	\label{fig:18.3a}
+\end{figure}
+
+The string coupling, which was a free constant in \eqref{17.4.17}, is now a ratio of two integers. The planes limit these integers, because $N_{\rm D3}\geq0$ requires $nk\le8$. We take both even. An odd number of units is possible only if some of the O3-planes carry a flux of their own, and such planes have the charge $+\frac14$ in place of $-\frac14$, which changes \eqref{17.4.5}.\footnote{A. R. Frey and J. Polchinski, Phys. Rev. D65 (2002) 126009, hep-th/0201029. The fluxes \eqref{18.3.2} are among the examples studied there.} For $n=k=2$ the coupling is $g=1$ and eight D3-branes remain. For $n=4$ and $k=2$ it is $g=\frac12$, and the flux replaces all D3-branes. The third solution, $g=2$, is equivalent to this one by $\tau\to-1/\tau$ together with an exchange of $x^i$ and $y^i$. The coupling is not small in these vacua because the number 16 is small. If $\frac14N_{\rm O3}$ or $\chi(X)/24$ in \eqref{17.4.8} is large, larger ratios $n/k$ are possible.
+
+\subsection*{The Superpotential of the Flux}
+
+At the minimum the energy of the flux cancels that of the branes and planes exactly. This is a general property of three-forms in six dimensions. The operation $\ast$ takes a three-form on $Y$ to a three-form, and $\ast\ast=-1$. Every $G_{\textit 3}$ is therefore a sum of two parts,
+\begin{equation}
+	G_{\textit 3}=G_++G_- \:, \qquad \ast\,G_\pm=\pm\mi\,G_\pm \:, \qquad G_\pm=\tfrac12\bigl(G_{\textit 3}\mp\mi\ast G_{\textit 3}\bigr) \:. \label{18.3.8}
+\end{equation}
+In the total energy of flux, branes and planes, only one of them remains,
+\begin{equation}
+	E_{\rm flux}-N_{\rm flux}\,\mu_3=\frac1{2\kappa_{10}^2}\int_{Y/\sigma}\frac{\lvert G_-\rvert^2}{\operatorname{Im}\tau}\ge0 \:. \label{18.3.9}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Three-forms anticommute, so $G_{\textit 3}\wedge\overline{G_{\textit 3}}=(\tau-\bar\tau)\,F_{\textit 3}\wedge H_{\textit 3}$. The parts $G_+$ and $G_-$ are orthogonal, and from $\ast\,\overline{G_\pm}=\mp\mi\,\overline{G_\pm}$ we have $\overline{G_\pm}=\pm\mi\ast\overline{G_\pm}$. Hence
+		\begin{align*}
+			N_{\rm flux}\,\mu_3&\eqs{1}\frac1{2\kappa_{10}^2}\int_{Y/\sigma}F_{\textit 3}\wedge H_{\textit 3}=\frac1{2\kappa_{10}^2}\int_{Y/\sigma}\frac{G_{\textit 3}\wedge\overline{G_{\textit 3}}}{2\mi\operatorname{Im}\tau}=\frac1{4\kappa_{10}^2}\int_{Y/\sigma}\frac{\lvert G_+\rvert^2-\lvert G_-\rvert^2}{\operatorname{Im}\tau} \:,\\
+			E_{\rm flux}-N_{\rm flux}\,\mu_3&=\frac1{4\kappa_{10}^2}\int_{Y/\sigma}\frac{\lvert G_+\rvert^2+\lvert G_-\rvert^2-\lvert G_+\rvert^2+\lvert G_-\rvert^2}{\operatorname{Im}\tau}=\frac1{2\kappa_{10}^2}\int_{Y/\sigma}\frac{\lvert G_-\rvert^2}{\operatorname{Im}\tau} \:.
+		\end{align*}
+		At (1), $2\kappa_{10}^2\mu_3=(2\pi)^4\alpha'^2$ in \eqref{17.4.5}. \qedhere
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The energy is zero if $G_-=0$, and then
+\begin{equation}
+	\ast\,G_{\textit 3}=\mi\,G_{\textit 3} \:, \qquad N_{\rm flux}=\frac1{2\,(2\pi)^4\alpha'^2}\int_{Y/\sigma}\frac{\lvert G_{\textit 3}\rvert^2}{\operatorname{Im}\tau}>0 \:. \label{18.3.10}
+\end{equation}
+Such a $G_{\textit 3}$ is called imaginary self-dual. It contains $\tau$, and $\ast$ contains the shape of $Y$. The size does not appear, since $\ast$ acts on three-forms in six dimensions in the same way for the metrics $G_{mn}$ and $\lambda^2G_{mn}$. In the example $G_{\textit 3}=(2\pi)^2\alpha'\,\mi n\,\dif\bar z^1\wedge\dif\bar z^2\wedge\dif\bar z^3$ at the minimum, which is $\overline\Omega$ up to a constant.
+
+On a Calabi--Yau space the integers determine $F_{\textit 3}$ and $H_{\textit 3}$ as harmonic forms, and these are combinations of $\Omega$, the $(2,1)$-forms $\chi_a$ and their conjugates. By the box after \eqref{17.3.19}, $\ast\,\Omega=-\mi\,\Omega$. Replacing one $\dif z^i$ by $\dif\bar z^{\bar\imath}$ reverses the orientation of one plane, so $\ast\,\chi_a=\mi\,\chi_a$. The condition \eqref{18.3.10} therefore excludes $\Omega$ and $\bar\chi_a$ from $G_{\textit 3}$ and leaves $\chi_a$ and $\overline\Omega$,
+\begin{equation}
+	\int_YG_{\textit 3}\wedge\overline\Omega=0 \:, \qquad \int_YG_{\textit 3}\wedge\chi_a=0 \:, \qquad a=1,\dots,h^{2,1}_- \:. \label{18.3.11}
+\end{equation}
+For given integers these are $h^{2,1}_-+1$ complex equations. There are equally many unknowns, $\tau$ and the $h^{2,1}_-$ shapes $\zeta^a$. In general the solutions are then isolated points, and none of these scalars remains massless.
+
+In four dimensions the same statement must take the form $D_iW=0$ of section~\hyperref[sec:17.4]{17.4}. As in the example we write $G_{\textit 3}=(2\pi)^2\alpha'\,(f-\tau h)$, where $f$ and $h$ have integer integrals over the cycles of $Y$. The superpotential is\footnote{S. Gukov, C. Vafa and E. Witten, Nucl. Phys. B584 (2000) 69, hep-th/9906070, found the integral from the tension of the membranes across which the flux changes. The form for the Type IIB string is given by Giddings, Kachru and Polchinski.}
+\begin{equation}
+	W=\frac2{\sqrt\pi\,\kappa_4^3}\int_Y(f-\tau h)\wedge\Omega \:. \label{18.3.12}
+\end{equation}
+It is linear in $\Omega$ and in $F_{\textit 3}-\tau H_{\textit 3}$, as the symmetries in section~\hyperref[sec:17.4]{17.4} require. With the Kähler potential \eqref{17.4.17} its covariant derivatives are the integrals in \eqref{18.3.11},
+\begin{equation}
+	D_\tau W=-\frac1{\tau-\bar\tau}\,\frac2{\sqrt\pi\,\kappa_4^3}\int_Y(f-\bar\tau h)\wedge\Omega \:, \qquad D_aW=\frac2{\sqrt\pi\,\kappa_4^3}\int_Y(f-\tau h)\wedge\chi_a \:. \label{18.3.13}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $\partial_\tau K=-1/(\tau-\bar\tau)$,
+		\begin{equation*}
+			-\int_Yh\wedge\Omega-\frac1{\tau-\bar\tau}\int_Y(f-\tau h)\wedge\Omega=-\frac1{\tau-\bar\tau}\int_Y(f-\bar\tau h)\wedge\Omega \:.
+		\end{equation*}
+		By \eqref{17.3.13} the change of $\Omega$ with the shape is a $(2,1)$-form, up to a change of its normalization, $\partial_a\Omega=c_a\Omega+\chi_a$. Since $\overline\Omega$ does not depend on $\zeta^a$ and $\int\chi_a\wedge\overline\Omega=0$,
+		\begin{gather*}
+			\partial_aK=-\partial_a\ln\Bigl(\mi\int_Y\Omega\wedge\overline\Omega\Bigr)=-c_a \:,\\
+			\partial_a\int_Y(f-\tau h)\wedge\Omega+(\partial_aK)\int_Y(f-\tau h)\wedge\Omega=\int_Y(f-\tau h)\wedge\chi_a \:. \qedhere
+		\end{gather*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The potential \eqref{17.4.21} calculated from $K$ and $W$ is the energy \eqref{18.3.9},
+\begin{equation}
+	\kappa_4^2\,\me^K\Bigl(K^{\tau\bar\tau}\lvert D_\tau W\rvert^2+\sum_{a,b}K^{a\bar b}\,D_aW\,\overline{D_bW}\Bigr)=\Bigl(\frac{\operatorname{Vol}_0}{\operatorname{Vol}_{\rm E}(Y)}\Bigr)^2\,\frac1{2\kappa_{10}^2}\int_{Y/\sigma}\frac{\lvert G_-\rvert^2}{\operatorname{Im}\tau} \:, \label{18.3.14}
+\end{equation}
+where the factor on the right is that of the four-dimensional Einstein metric and $\operatorname{Vol}_0$ is the volume at which it is 1. The first term of \eqref{17.4.17} is written here as $-\ln\bigl[8\operatorname{Vol}_{\rm E}(Y)^2/(2\pi)^{12}\alpha'^6\bigr]$. For the product of three equal tori this is $-3\ln(2\operatorname{Im}\rho)$. For other spaces the two can differ by a constant, which changes $W$ by a constant factor as in \eqref{17.4.13}.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We expand the part $g_-$ of $f-\tau h$ and write $I=\mi\int_Y\Omega\wedge\overline\Omega$,
+		\begin{equation*}
+			g_-=c\,\Omega+\sum_a\bar b^{\bar a}\,\bar\chi_{\bar a} \:, \qquad \int_Y\lvert g_-\rvert^2\eqs{1}I\,\Bigl(\lvert c\rvert^2+\sum_{a,b}K_{a\bar b}\,b^a\,\bar b^{\bar b}\Bigr) \:.
+		\end{equation*}
+		At (1), $\int\Omega\wedge\ast\,\overline\Omega=I$ and $\int\chi_a\wedge\ast\,\bar\chi_{\bar b}=-\mi\int\chi_a\wedge\bar\chi_{\bar b}=K_{a\bar b}I$, because the second derivative of $-\ln I$ is $K_{a\bar b}=-\int\chi_a\wedge\bar\chi_{\bar b}\,\big/\int\Omega\wedge\overline\Omega$. The coefficients are the integrals in \eqref{18.3.13},
+		\begin{gather*}
+			\lvert c\rvert=\frac1I\,\Bigl\lvert\int_Y(f-\bar\tau h)\wedge\Omega\,\Bigr\rvert \:, \qquad \Bigl\lvert\sum_bK_{a\bar b}\,\bar b^{\bar b}\,\Bigr\rvert=\frac1I\,\Bigl\lvert\int_Y(f-\tau h)\wedge\chi_a\Bigr\rvert \:,\\
+			\int_Y\lvert g_-\rvert^2\eqs{2}\frac{\pi\kappa_4^6}{4I}\Bigl(K^{\tau\bar\tau}\lvert D_\tau W\rvert^2+\sum_{a,b}K^{a\bar b}\,D_aW\,\overline{D_bW}\Bigr) \:.
+		\end{gather*}
+		At (2), $K^{\tau\bar\tau}=4(\operatorname{Im}\tau)^2=\lvert\tau-\bar\tau\rvert^2$. The quotient has half the volume of $Y$, so $1/\kappa_4^2=\operatorname{Vol}_0/2\kappa_{10}^2$, and the right-hand side of \eqref{18.3.14} is
+		\begin{align*}
+			\Bigl(\frac{2\kappa_{10}^2}{\kappa_4^2\operatorname{Vol}_{\rm E}}\Bigr)^2\frac{(2\pi)^4\alpha'^2}{4\kappa_{10}^2\operatorname{Im}\tau}\int_Y\lvert g_-\rvert^2&\eqs{3}\frac{2}{\pi\kappa_4^4}\,\frac{(2\pi)^{12}\alpha'^6}{8\operatorname{Vol}_{\rm E}^2}\,\frac1{\operatorname{Im}\tau}\int_Y\lvert g_-\rvert^2\\
+			&\eqs{4}\kappa_4^2\,\me^K\Bigl(K^{\tau\bar\tau}\lvert D_\tau W\rvert^2+\sum_{a,b}K^{a\bar b}\,D_aW\,\overline{D_bW}\Bigr) \:.
+		\end{align*}
+		At (3), $2\kappa_{10}^2=(2\pi)^7\alpha'^4$. At (4), $\me^K=\frac{(2\pi)^{12}\alpha'^6}{8\operatorname{Vol}_{\rm E}^2}\cdot\frac1{2\operatorname{Im}\tau}\cdot\frac1I$. \qedhere
+	\end{proof}
+\end{tcolorbox}
+
+\noindent With $W$ the example can be completed, because the angles of the tori and $C_{\textit 0}$ are now included. For the fluxes \eqref{18.3.2}
+\begin{equation}
+	W=\frac2{\sqrt\pi\,\kappa_4^3}\,\bigl[n\,(3\zeta^2-1)+k\tau\,(3\zeta-\zeta^3)\bigr] \:. \label{18.3.15}
+\end{equation}
+The equations $D_\tau W=D_\zeta W=0$ have the solution $\zeta=\mi$, $\tau=\mi n/k$ and no other one with positive imaginary parts. The vacuum is isolated, and the four real scalars in $\tau$ and $\zeta$ all have the same mass,
+\begin{equation}
+	m_\tau^2=m_\zeta^2=\kappa_4^4\,\me^K\lvert W\rvert^2=\frac{2nk}{\pi\kappa_4^2\,(\operatorname{Im}\rho)^3} \:. \label{18.3.16}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		At the minimum $\partial_iD_jW=0$ for $i,j\in\{\tau,\zeta\}$, as follows from \eqref{18.3.15}. In the first order in the deviations $\delta\varphi^i$ only $\bar\varphi^{\bar\jmath}$ in $\partial_iK$ contributes,
+		\begin{equation*}
+			D_iW=\sum_jK_{i\bar\jmath}\,\delta\bar\varphi^{\bar\jmath}\,W \quad\Longrightarrow\quad V=\kappa_4^2\,\me^K\lvert W\rvert^2\sum_{i,j}K_{i\bar\jmath}\,\delta\varphi^i\,\delta\bar\varphi^{\bar\jmath} \:.
+		\end{equation*}
+		The kinetic term in \eqref{17.4.10} is $\kappa_4^{-2}\sum K_{i\bar\jmath}\,\partial_\mu\varphi^i\partial^\mu\bar\varphi^{\bar\jmath}$ with the same matrix, so all masses are equal. With $\lvert W\rvert=16n/\sqrt\pi\,\kappa_4^3$ and $\me^K=\bigl[(2\operatorname{Im}\rho)^3\cdot\frac{2n}k\cdot8\bigr]^{-1}$,
+		\begin{equation*}
+			m^2=\kappa_4^4\,\me^K\lvert W\rvert^2=\frac{256n^2}{\pi\kappa_4^2}\,\frac{k}{128\,n\,(\operatorname{Im}\rho)^3}=\frac{2nk}{\pi\kappa_4^2\,(\operatorname{Im}\rho)^3} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent For circles of radius $R$ in the string metric, $\operatorname{Im}\rho=R^4/g\alpha'^2$ and $\kappa_4^2=2\pi g^2\alpha'^4/R^6$, and the masses are
+\begin{equation}
+	m_\tau=m_\zeta=\frac k\pi\,\frac{\alpha'}{R^3} \:. \label{18.3.17}
+\end{equation}
+The momentum modes on the circles have masses of order $1/R$. For $R^2\gg\alpha'$ the scalars are no longer massless, but they are much lighter than these modes. This is why a four-dimensional potential can describe them.
+
+The mass \eqref{18.3.16} is that of the gravitino \eqref{17.4.14}. Since $W\neq0$, we have $D_\rho W\ne0$, and supersymmetry is broken at a scale that depends on the size, as in \eqref{17.4.22}. On a Calabi--Yau space with a single gravitino in four dimensions this breaks supersymmetry completely. The torus is an exception. Without flux it has four gravitinos in four dimensions, and only one of them gets the mass \eqref{18.3.16}. In the coordinates $z^1$, $\bar z^2$, $\bar z^3$ the same flux is a $(2,1)$-form, and Frey and Polchinski found that three supersymmetries remain.
+
+An unbroken supersymmetry requires $D_\rho W=0$ and hence $W=0$. Then $\overline\Omega$ is absent from $G_{\textit 3}$ as well, and only $(2,1)$-forms are left. There is then one equation more than there are unknowns, so it has solutions only for special integers. One example of Kachru, Schulz and Trivedi is, again with three equal tori,\footnote{S. Kachru, M. B. Schulz and S. P. Trivedi, JHEP 10 (2003) 007, hep-th/0201028, eqs.~(4.21)--(4.22). They write the flux number without the factor $\frac12$ of \eqref{17.4.6}. The metric components $G_{i\bar\jmath}$ of the torus are also restricted in their solutions, by the condition $J\wedge G_{\textit 3}=0$. On a Calabi--Yau space it is always fulfilled, because there is no harmonic five-form.}
+\begin{equation}
+	W=\frac2{\sqrt\pi\,\kappa_4^3}\,\bigl(\zeta^2+\zeta+1\bigr)\,\bigl[4(\zeta-1)-2\tau(\zeta+2)\bigr] \:, \label{18.3.18}
+\end{equation}
+where each coefficient again corresponds to an even number of flux units. The function $W$ and its first derivatives vanish at $\zeta=\me^{2\pi\mi/3}$, $\tau=2\zeta$. The coupling is $g=1/\sqrt3$, the flux has $N_{\rm flux}=12$, and four D3-branes remain.
+
+\subsection*{Why Planes Are Necessary}
+
+So far each energy was averaged over the compact space. The averages cancel, but the flux is spread over $Y$, and the branes and planes are points. The space reacts to the local densities, as the space around the D3-branes in section~\hyperref[sec:13.8]{13.8} does. For flat large dimensions, the metric and the five-form have the form
+\begin{equation}
+	\begin{aligned}
+		\dif s^2&=\me^{2A(y)}\,\eta_{\mu\nu}\,\dif x^\mu\dif x^\nu+\me^{-2A(y)}\,\tilde G_{mn}\,\dif y^m\dif y^n \:,\\
+		\tilde F_{\textit 5}&=(1+\ast)\,\dif\alpha\wedge\dif x^0\wedge\dif x^1\wedge\dif x^2\wedge\dif x^3 \:,
+	\end{aligned} \label{18.3.19}
+\end{equation}
+with two functions $A$ and $\alpha$ on $Y$. The components of Einstein's equation along the large dimensions give an equation for $A$ alone,
+\begin{equation}
+	\tilde\nabla^2A=\frac{\me^{4A}}{8\operatorname{Im}\tau}\,\lvert G_{\textit 3}\rvert^2+\frac{\me^{-8A}}4\,\lvert\dif\alpha\rvert^2+\frac{\kappa_{10}^2}8\,\me^{-2A}\,\bigl(T^m{}_m-T^\mu{}_\mu\bigr) \:. \label{18.3.20}
+\end{equation}
+From here on $\lvert\dots\rvert^2$ and $\tilde\nabla$ belong to the metric $\tilde G_{mn}$, and $T_{MN}$ is the stress tensor of the branes and planes.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The Ricci tensor of the metric \eqref{18.3.19} is $\mathbf R_{\mu\nu}=-\eta_{\mu\nu}\,\me^{4A}\,\tilde\nabla^2A$. For flat $\tilde G_{mn}$ this is the result in the box after \eqref{13.8.7} with $B=-A$. Einstein's equation in ten dimensions is $\mathbf R_{MN}=\kappa_{10}^2(T_{MN}-\frac18G_{MN}T)$, and its right-hand side has three parts. For the three-forms, whose indices all lie in $Y$,
+		\begin{equation*}
+			T_{\mu\nu}=-\frac{G_{\mu\nu}}{4\kappa_{10}^2\operatorname{Im}\tau}\,\lvert G_{\textit 3}\rvert_G^2 \:, \quad T^m{}_m=0 \:, \quad \kappa_{10}^2\Bigl(T_{\mu\nu}-\frac18G_{\mu\nu}T\Bigr)=-\frac{G_{\mu\nu}}{8\operatorname{Im}\tau}\,\lvert G_{\textit 3}\rvert_G^2 \:.
+		\end{equation*}
+		The index $G$ means the full metric. For the five-form the box after \eqref{13.8.6} gives $-\frac14G_{\mu\nu}\,\me^{-8A}\lvert\dif\alpha\rvert_G^2$. For the branes and planes $T_{\mu\nu}=\frac14G_{\mu\nu}T^\lambda{}_\lambda$, so
+		\begin{equation*}
+			\kappa_{10}^2\Bigl(T_{\mu\nu}-\frac18G_{\mu\nu}T\Bigr)=-\frac{\kappa_{10}^2}8\,G_{\mu\nu}\bigl(T^m{}_m-T^\lambda{}_\lambda\bigr) \:.
+		\end{equation*}
+		Each inverse metric contains $\me^{2A}$, so $\lvert G_{\textit 3}\rvert_G^2=\me^{6A}\lvert G_{\textit 3}\rvert^2$ and $\lvert\dif\alpha\rvert_G^2=\me^{2A}\lvert\dif\alpha\rvert^2$. With $G_{\mu\nu}=\me^{2A}\eta_{\mu\nu}$ the sum of the three parts is
+		\begin{equation*}
+			\tilde\nabla^2A=\frac{\me^{4A}}{8\operatorname{Im}\tau}\,\lvert G_{\textit 3}\rvert^2+\frac{\me^{-8A}}4\,\lvert\dif\alpha\rvert^2+\frac{\kappa_{10}^2}8\,\me^{-2A}\,\bigl(T^m{}_m-T^\mu{}_\mu\bigr) \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The left-hand side is a total derivative, and its integral over a compact space is zero. Therefore
+\begin{equation}
+	0=\int\dif^6y\,\tilde G^{1/2}\,\biggl[\frac{\me^{4A}}{8\operatorname{Im}\tau}\,\lvert G_{\textit 3}\rvert^2+\frac{\me^{-8A}}4\,\lvert\dif\alpha\rvert^2+\frac{\kappa_{10}^2}8\,\me^{-2A}\,\bigl(T^m{}_m-T^\mu{}_\mu\bigr)\biggr] \:. \label{18.3.21}
+\end{equation}
+The first two terms cannot be negative. Without branes and planes they must both vanish, so there is no flux and $A$ is constant. This is the no-go theorem for compactifications with flux.\footnote{B. de Wit, D. J. Smit and N. D. Hari Dass, Nucl. Phys. B283 (1987) 165. J. Maldacena and C. Nu\~nez, Int. J. Mod. Phys. A16 (2001) 822, hep-th/0007018.} It also excludes de Sitter space, because a positive curvature $\mathbf R_4$ of the large dimensions adds the term $\frac14\me^{-4A}\mathbf R_4$ to \eqref{18.3.20}, which is positive as well. Anti-de Sitter space is not excluded, as the five-sphere shows.
+
+An object with the tension $T_p$ that fills the large dimensions and $p-3$ compact ones contributes $T^m{}_m-T^\mu{}_\mu=-(p-3)T_p+4T_p=(7-p)\,T_p$ at its position. For $p<7$ ordinary branes make the integral larger, and seven-branes do not contribute. Without D9-branes a negative tension is therefore necessary (Figure~\ref{fig:18.3b}). In general relativity such an object would be unacceptable, because its kinetic energy would be negative, and its motion could supply any amount of energy to other objects. An O3-plane is a fixed point of $\sigma$ and cannot move, and it obtains its tension from the string theory. A positive curvature of the large dimensions would add the term $\mathbf R_4$ to \eqref{18.3.23}, so D3-branes and O3-planes alone do not allow de Sitter space at this order. Other ingredients of string theory avoid the theorem in a similar way. The curvature term \eqref{17.4.7} of a D7-brane has a negative tension together with its negative charge, and corrections in $\alpha'$ to the action change \eqref{18.3.20} itself. The theorem concerns ten-dimensional supergravity with ordinary branes, and string theory contains more than this.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.93\textwidth]{figure/fig_18_3_2.pdf}
+	\caption{The equation $A''=\rho$ on a circle with the period 1, as a model of \eqref{18.3.20} with one compact dimension. (a) With a positive density the slope of $A$ only increases, so at $y=1$ it is not the slope at $y=0$. (b) The same constant density of flux with a D3-brane at $y=0.3$ and two planes of negative tension at $y=0$ and $y=\frac12$. The total source is zero, and $A$ is periodic.}
+	\label{fig:18.3b}
+\end{figure}
+
+The argument so far concerns the tension. The Bianchi identity \eqref{17.4.4} contains the charge, and for the fields \eqref{18.3.19} it is
+\begin{equation}
+	\tilde\nabla^m\bigl(\me^{-8A}\,\partial_m\alpha\bigr)=\frac{\lvert G_+\rvert^2-\lvert G_-\rvert^2}{2\operatorname{Im}\tau}+2\kappa_{10}^2\mu_3\,\rho_3 \:, \qquad \rho_3=\sum_{\rm D3}\delta-\frac14\sum_{\rm O3}\delta \:. \label{18.3.22}
+\end{equation}
+For D3-branes and O3-planes the tension is proportional to the charge, and the density $\rho_3$ appears in both equations, where each $\delta$ has the integral 1 with the volume element $\tilde G^{1/2}$. The density cancels in the combination
+\begin{equation}
+	\tilde\nabla^2\bigl(\me^{4A}-\alpha\bigr)=\frac{\me^{8A}}{\operatorname{Im}\tau}\,\lvert G_-\rvert^2+\me^{-4A}\,\bigl\lvert\dif\,(\me^{4A}-\alpha)\bigr\rvert^2 \:. \label{18.3.23}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For these sources $T^m{}_m-T^\mu{}_\mu=4\mu_3\,\me^{6A}\rho_3$, where $\me^{6A}$ is the ratio of the volume elements of $\tilde G_{mn}$ and $\me^{-2A}\tilde G_{mn}$. With $u=\me^{4A}$ equation \eqref{18.3.20} is
+		\begin{align*}
+			\tilde\nabla^2u=4u\,\tilde\nabla^2A+\frac{\lvert\dif u\rvert^2}u&=u^2\biggl[\frac{\lvert G_+\rvert^2+\lvert G_-\rvert^2}{2\operatorname{Im}\tau}+2\kappa_{10}^2\mu_3\rho_3\biggr]+\frac{\lvert\dif\alpha\rvert^2+\lvert\dif u\rvert^2}u \:.
+		\end{align*}
+		The derivative in \eqref{18.3.22} acts on $\me^{-8A}=u^{-2}$ and on $\partial_m\alpha$, so
+		\begin{equation*}
+			\tilde\nabla^2\alpha=u^2\biggl[\frac{\lvert G_+\rvert^2-\lvert G_-\rvert^2}{2\operatorname{Im}\tau}+2\kappa_{10}^2\mu_3\rho_3\biggr]+\frac{2\,\partial_mu\,\partial^m\alpha}u \:.
+		\end{equation*}
+		The difference of the two equations is
+		\begin{equation*}
+			\tilde\nabla^2(u-\alpha)=\frac{u^2}{\operatorname{Im}\tau}\,\lvert G_-\rvert^2+\frac{\lvert\dif\,(u-\alpha)\rvert^2}u \:, \qquad u=\me^{4A} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The integral of the left-hand side over the compact space is zero again, and no term on the right can be negative. Both vanish,
+\begin{equation}
+	\ast\,G_{\textit 3}=\mi\,G_{\textit 3} \:, \qquad \alpha=\me^{4A} \:, \label{18.3.24}
+\end{equation}
+up to a constant in $\alpha$ that has no effect. The condition \eqref{18.3.10}, found from the averaged energy, therefore holds at every point, in the leading order of $\alpha'$ and $g$. If D3-branes and O3-planes are the only sources, every solution with flat four-dimensional spacetime is of this form.\footnote{Giddings, Kachru and Polchinski, section 2.2. They extend the result to seven-branes and to a $\tau$ that varies over the compact space.} An anti-D3-brane has the same tension and the opposite charge. It would add a positive term to \eqref{18.3.23}, so no such solution contains one.
+
+With $H=\me^{-4A}$ the last equation is linear, as it was for the D3-branes in \eqref{13.8.10},
+\begin{equation}
+	\dif s^2=H^{-1/2}\,\eta_{\mu\nu}\,\dif x^\mu\dif x^\nu+H^{1/2}\,\tilde G_{mn}\,\dif y^m\dif y^n \:, \qquad -\tilde\nabla^2H=\frac{\lvert G_{\textit 3}\rvert^2}{2\operatorname{Im}\tau}+(2\pi)^4\alpha'^2\,\rho_3 \:. \label{18.3.25}
+\end{equation}
+Here $\tilde G_{mn}$ is the metric with $\tilde{\mathbf R}_{mn}=0$ that $Y$ has without flux. The flux acts on spacetime like a cloud of D3-branes with the total charge $N_{\rm flux}$. Away from the branes and planes, in a space of the length $\ell$, the function $H$ differs from a constant by a term of order $N_{\rm flux}\,\alpha'^2/\ell^4\sim N_{\rm flux}/\operatorname{Im}\rho$. For $\operatorname{Im}\rho\gg N_{\rm flux}$ the reaction of the space is thus negligible almost everywhere, and there the potential \eqref{18.3.14} is valid. Very close to an O3-plane $H$ would become negative, but the distance is of order $g^{1/4}\alpha'^{1/2}$, where the classical equations cannot be used. If $\tilde G_{mn}$ is a solution then so is $\lambda^2\tilde G_{mn}$ with another function $H$. The size remains free in ten dimensions as well.
+
+\subsection*{Small Scales from Integers}
+
+Close to a stack of D3-branes the warping is not small. There \eqref{18.3.25} has the solution $H\simeq L^4/r^4$, and space is the throat of Figure~\ref{fig:13.7}. The only difference from section~\hyperref[sec:13.8]{13.8} is that at $r\sim L$ the throat now ends in the compact space $Y$ and not in flat space. An object with the energy $E_{\rm loc}$ for an observer next to it has the energy
+\begin{equation}
+	E=\me^A\,E_{\rm loc}=\frac rL\,E_{\rm loc}=\me^{-d/L}\,E_{\rm loc} \label{18.3.26}
+\end{equation}
+in four dimensions, where $d$ is the distance \eqref{13.8.18} from the beginning of the throat. Energies decrease exponentially with the distance. Randall and Sundrum used this property to explain why the masses of the known particles are so small in comparison with the Planck mass.\footnote{L. Randall and R. Sundrum, Phys. Rev. Lett. 83 (1999) 3370, hep-ph/9905221. In string theory the throat of D3-branes in a compact space was used for this purpose by H. Verlinde, Nucl. Phys. B580 (2000) 264, hep-th/9906182.} Their model is a piece of $\mathrm{AdS}_5$ between two branes, and we would be on the brane with the small $\me^A$. The factor $10^{-15}$ between $10^{18}\,\mathrm{GeV}$ and $1\,\mathrm{TeV}$ requires only $d\simeq35\,L$. In the model, however, $d$ is a free parameter. The same is true for the D3-branes, which exert no force on each other. A brane can be at any $r$, and the throat of the stack has no end.
+
+A flux can produce a throat with an end. For this the shape of $Y$ must be close to a value at which a three-cycle shrinks, so that a region of $Y$ is the deformed conifold \eqref{17.3.20}. Its cycles $\mathcal A$ and $\mathcal B$ are shown in Figure~\ref{fig:17.3c}. We put $n$ units of $F_{\textit 3}$ through the small sphere $\mathcal A$ and $k$ units of $H_{\textit 3}$ through $\mathcal B$,
+\begin{equation}
+	\int_{\mathcal A}F_{\textit 3}=(2\pi)^2\alpha'\,n \:, \qquad \int_{\mathcal B}H_{\textit 3}=-(2\pi)^2\alpha'\,k \:, \qquad N_{\rm flux}=nk \:. \label{18.3.27}
+\end{equation}
+The minus sign belongs to the orientation of $\mathcal B$ in \eqref{17.3.22}. The integrals are those of one conifold in $Y$. Its image under $\sigma$ is a different region of $Y$ with the same flux, so the sum of both cancels the factor $\frac12$ in \eqref{17.4.6}. In the flux energy $F_{\textit 3}$ prevents $\mathcal A$ from shrinking to a point, because the same flux through a smaller sphere costs more. The flux of $H_{\textit 3}$ has the opposite effect. The balance is at
+\begin{equation}
+	\lvert\varepsilon\rvert\simeq\exp\Bigl(-\frac{2\pi k}{gn}\Bigr) \:, \label{18.3.28}
+\end{equation}
+up to a factor of order one.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We use $X=\int_{\mathcal A}\Omega=\pi^2\varepsilon$ as the coordinate for this shape. By \eqref{17.3.22} the form $\chi=\partial_X\Omega$ has the integrals 1 over $\mathcal A$ and $\tau_{\mathcal B}=\frac1{2\pi\mi}\ln\varepsilon+\dots$ over $\mathcal B$. With forms $\alpha$ and $\beta$ that have the integral 1 over $\mathcal A$ and $\mathcal B$, respectively,
+		\begin{equation*}
+			\chi=\alpha+\tau_{\mathcal B}\,\beta \:, \qquad f-\tau h=n\,\alpha+\tau k\,\beta \:, \qquad \int\alpha\wedge\beta\eqs{1}-1 \:.
+		\end{equation*}
+		At (1), a $(2,1)$-form has $-\mi\int\chi\wedge\bar\chi>0$, while $\int\chi\wedge\bar\chi=(\bar\tau_{\mathcal B}-\tau_{\mathcal B})\int\alpha\wedge\beta$ and $\operatorname{Im}\tau_{\mathcal B}>0$. This also gives $\int f\wedge h=nk>0$ at the conifold. The condition $D_XW=0$ is now
+		\begin{equation*}
+			0=\int(f-\tau h)\wedge\chi=\tau k-n\,\tau_{\mathcal B} \quad\Longrightarrow\quad \ln\varepsilon=2\pi\mi\,\frac{k\tau}n+\dots \quad\Longrightarrow\quad \lvert\varepsilon\rvert\simeq\exp\Bigl(-\frac{2\pi k}{gn}\Bigr) \:.
+		\end{equation*}
+		The dots are regular at $\varepsilon=0$. They come from the regular part of $\tau_{\mathcal B}$, from the term $(\partial_XK)\,W$ and from the fluxes through other cycles. The factor in $\varepsilon$ is of order one if the integers of these fluxes are not large compared with $n$ for $F_{\textit 3}$ and with $gn$ for $H_{\textit 3}$. \qedhere
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The two fluxes alone do not fix $\tau$. Fluxes through other cycles of $Y$ have to do this and to fix the other shapes, and then $g$ in \eqref{18.3.28} is a given number. An exponentially small cycle needs only a ratio $k/gn$ of moderate size.
+
+The size of $\mathcal A$ determines where the throat ends. On the cone $\Omega$ scales as $r^3$, and by the expression before \eqref{17.3.21} it scales as $w^2$, so the radial distance is $r\propto\lvert w\rvert^{2/3}$. The cone is cut off at $\lvert w\rvert\sim\lvert\varepsilon\rvert^{1/2}$, that is at $r_{\min}\propto\lvert\varepsilon\rvert^{1/3}$, and the energies there are smaller by
+\begin{equation}
+	\me^{A_{\min}}\simeq\frac{r_{\min}}L\simeq\exp\Bigl(-\frac{2\pi k}{3gn}\Bigr) \:. \label{18.3.29}
+\end{equation}
+This is an estimate of the exponent. The throat becomes narrower towards its end, and in the solution of Klebanov and Strassler this gives an additional factor of about $1.5\,(k/gn)^{1/4}$. Here $Y$ is not much larger than $L$. In a larger space the fluxes fix $r_{\min}$ in units of the length $\ell$ of $Y$, and the right-hand side contains the additional factor $\ell/L$.
+
+The charge of the flux gives the same exponent without the superpotential. A throat needs D3-charge inside, and here no brane is present. The charge $N(r)$ within the distance $r$ comes only from the flux there, and on the cone
+\begin{equation}
+	\frac{\dif N}{\dif\ln r}=\frac{3gn^2}{2\pi} \:. \label{18.3.30}
+\end{equation}
+At the upper end of the throat the charge is $nk$. It is used up when $\ln r$ has decreased by $2\pi k/3gn$, in agreement with \eqref{18.3.29}. Without charge inside there is no throat any more, and space ends smoothly on the sphere $\mathcal A$ (Figure~\ref{fig:18.3c}).
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The metric of the cone is\footnotemark
+		\begin{gather*}
+			\dif r^2+r^2\biggl[\frac{\omega_{\textit 1}^2}9+\frac16\sum_{i=1}^2\bigl(\dif\theta_i^2+\sin^2\theta_i\,\dif\varphi_i^2\bigr)\biggr] \:, \qquad \omega_{\textit 1}=\dif\psi+\cos\theta_1\,\dif\varphi_1+\cos\theta_2\,\dif\varphi_2 \:,\\
+			\omega_{\textit 2}=\tfrac12\bigl(\sin\theta_1\,\dif\theta_1\wedge\dif\varphi_1-\sin\theta_2\,\dif\theta_2\wedge\dif\varphi_2\bigr) \:, \qquad \omega_{\textit 3}=\omega_{\textit 1}\wedge\omega_{\textit 2} \:,
+		\end{gather*}
+		where $\psi$ has the period $4\pi$. The integral of $\omega_{\textit 3}$ over the three-sphere $\theta_2=\varphi_2=0$ is $8\pi^2$, and in absolute value $\int\omega_{\textit 2}\wedge\omega_{\textit 3}=32\pi^3$. With \eqref{18.3.27} and $C_{\textit 0}=0$,
+		\begin{equation*}
+			F_{\textit 3}=\frac{\alpha'n}2\,\omega_{\textit 3} \:, \qquad H_{\textit 3}\eqs{1}g\ast F_{\textit 3} \:, \qquad \lvert H_{\textit 3}\rvert\eqs{2}\Bigl\lvert\frac{3g\alpha'n}2\,\frac{\dif r}r\wedge\omega_{\textit 2}\Bigr\rvert \:.
+		\end{equation*}
+		At (1), this is $\ast\,G_{\textit 3}=\mi\,G_{\textit 3}$ for $\tau=\mi/g$. At (2), in terms of unit forms $\omega_{\textit 1}$ contains $3/r$ and $\omega_{\textit 2}$ contains $6/r^2$. The charge between $r$ and $r+\dif r$ is
+		\begin{equation*}
+			\dif N=\frac1{(2\pi)^4\alpha'^2}\int F_{\textit 3}\wedge H_{\textit 3}=\frac1{(2\pi)^4}\,\frac n2\,\frac{3gn}2\,32\pi^3\,\frac{\dif r}r=\frac{3gn^2}{2\pi}\,\dif\ln r \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\footnotetext{P. Candelas and X. C. de la Ossa, Nucl. Phys. B342 (1990) 246. The forms $\omega_{\textit 2}$ and $\omega_{\textit 3}$ are those of I. R. Klebanov and M. J. Strassler, JHEP 08 (2000) 052, hep-th/0007191.}
+
+\noindent The complete solution was found by Klebanov and Strassler. We quote that it is smooth, and that the sphere at its end has a radius of order $(gn\alpha')^{1/2}$ in the string metric, so the classical equations are valid everywhere if $g\ll1$ and $gn\gg1$. In the language of section~\hyperref[sec:15.1]{16.1} the throat is a gauge theory whose coupling runs logarithmically and which confines at low energy. The exponent in \eqref{18.3.29} is inversely proportional to a coupling $gn$, as for the scale $\Lambda_{\rm QCD}$ at which the strong interaction confines.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.95\textwidth]{figure/fig_18_3_3.pdf}
+	\caption{(a) A compact space with a throat (schematic). The crosses are O3-planes. The flux of $F_{\textit 3}$ goes through the small sphere $\mathcal A$ at the end of the throat, and that of $H_{\textit 3}$ through the cycle $\mathcal B$ along it. (b) The factor $\me^A$ along the throat, with the distance $d$ in units of $L$ and a constant $L$. The throat of a stack of D3-branes continues without end (dashed), and the one with flux ends at \eqref{18.3.29}, here for $2\pi k/3gn=34$.}
+	\label{fig:18.3c}
+\end{figure}
+
+For the factor $10^{-15}$ we need $k/gn\simeq16.5$. With $g=\frac1{10}$, $n=50$ and $k=82$ we have $gn=5$, and \eqref{18.3.29} gives $1.2\times10^{-15}$, which the additional factor raises to about $4\times10^{-15}$. No large number has been put in, apart from the fluxes themselves. Their charge is $nk=4100$. This is far more than the 16 units on $T^6$, but less than the largest known $\chi(X)/24\simeq7.5\times10^4$. The base of the cone has the volume $16\pi^3/27$, and \eqref{17.1.16} gives $L^4=\frac{27}4\pi g\,nk\,\alpha'^2$ at the upper end of the throat, so $L\simeq10\,\alpha'^{1/2}$. The space $Y$ has to be larger than this for the throat to fit into it.
+
+Whether it is so large cannot be decided here. The fluxes fix $\tau$ and the shapes, and with them the small number $\varepsilon$, but every formula in this section holds for each value of $\operatorname{Im}\rho$. At energies below \eqref{18.3.16} the scalars $\tau$ and $\zeta^a$ stay at their minimum, and only the size is left,
+\begin{equation}
+	K=-3\ln\bigl(-\mi(\rho-\bar\rho)\bigr) \:, \qquad W=W_0=\text{constant} \:, \qquad V=0 \:, \label{18.3.31}
+\end{equation}
+where the constant values of the other terms of $K$ are included in $W_0$ by \eqref{17.4.13}. In the example $\lvert W_0\rvert=(16nk/\pi)^{1/2}\kappa_4^{-3}$, which is $6.4\,\kappa_4^{-3}$ for $n=4$ and $k=2$. A potential for the size must come from the corrections that depend on $\rho$. In $W$ these are exponentially small, like the instantons $\me^{2\pi\mi\rho}$ or the effects of strong coupling in a gauge theory on D7-branes, and it is not obvious how they can compete with a constant of this magnitude.
+
+\section{The Size of the Calabi--Yau Space} \label{sec:18.4}
+
+A potential for the size can come from $K$ or from $W$. The first correction to $K$ alone moves the size to infinity or to small values, by \eqref{17.4.23}. In $W$ two properties restrict the dependence on $\rho$. The superpotential is holomorphic, and $\rho\to\rho+1$ is a symmetry, because $2\pi\operatorname{Re}\rho$ is the phase that a Euclidean D3-brane on the four-cycle $\Sigma$ obtains from $C_{\textit4}$. Since $W$ must also stay finite for $\operatorname{Im}\rho\to\infty$, it has the form
+\begin{equation}
+	W=W_0+\sum_{m\ge1}A_m\,\me^{2\pi\mi m\rho} \:, \label{18.4.1}
+\end{equation}
+where $A_m$ depends on $\tau$ and on the shapes, which the fluxes have fixed. The term $m=1$ is the contribution of one Euclidean D3-brane that wraps $\Sigma$. Its action is $\mu_3\operatorname{Vol}_{\rm E}(\Sigma)=2\pi\operatorname{Im}\rho$. Not every four-cycle contributes. The brane has fermionic zero modes, and $A_1$ can be different from zero only if exactly two of them remain when the fluxes are included.\footnote{E. Witten, Nucl. Phys. B474 (1996) 343, hep-th/9604030, where the condition is expressed by the topology of the four-cycle.}
+
+A larger term arises if $N$ D7-branes wrap $\Sigma$. Let the four-cycle be such that they cannot move, and let there be no charged matter. The theory at low energy is then the supersymmetric $\mathrm{SU}(N)$ gauge theory with only gluons and gluinos. By \eqref{17.4.16} its coupling at the energy $M$ of the compactification is $4\pi/g_{\rm YM}^2=\operatorname{Im}\rho$. The coupling grows toward low energies and becomes strong at the scale $\Lambda$, where
+\begin{equation}
+	\Lambda^3=M^3\,\me^{-2\pi\operatorname{Im}\rho/N} \:, \qquad W=W_0+A\,\me^{2\pi\mi\rho/N} \:. \label{18.4.2}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The gluons contribute $\frac{11}3N$ to $b_0$ in \eqref{13.7.12} and the gluinos $-\frac23N$, so $b_0=3N$ and
+		\begin{equation*}
+			\frac{8\pi^2}{g_{\rm YM}^2(E)}=\frac{8\pi^2}{g_{\rm YM}^2(M)}-3N\ln\frac ME=2\pi\operatorname{Im}\rho-3N\ln\frac ME \:.
+		\end{equation*}
+		The left-hand side vanishes at $E=\Lambda$, which gives the first equation. Here $M$ is held fixed. The superpotential has the dimension 3, and $\Lambda$ is the only scale of the gauge theory, so $\lvert W-W_0\rvert\propto\Lambda^3$. The holomorphic function of $\rho$ with this absolute value is
+		\begin{equation*}
+			W-W_0=A\,\me^{2\pi\mi\rho/N} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent This argument gives the exponent. That $A\neq0$ is known from the gauge theory, where the gluinos form a condensate $\langle\lambda\lambda\rangle\propto\Lambda^3$.\footnote{G. Veneziano and S. Yankielowicz, Phys. Lett. B113 (1982) 231. For the string see J. P. Derendinger, L. E. Ib\'a\~nez and H. P. Nilles, Phys. Lett. B155 (1985) 65, and M. Dine, R. Rohm, N. Seiberg and E. Witten, Phys. Lett. B156 (1985) 55.} The shift $\rho\to\rho+1$ changes the new term by the phase $\me^{2\pi\mi/N}$. This does not contradict the symmetry, because the gauge theory has $N$ vacua, which differ by such phases and are exchanged by the shift. For large $N$ the condensate decreases much more slowly with the size than the instanton does.
+
+\subsection*{A Minimum with One Size}
+
+Kachru, Kallosh, Linde and Trivedi (KKLT) combined this term with the constant of the fluxes.\footnote{S. Kachru, R. Kallosh, A. Linde and S. P. Trivedi, Phys. Rev. D68 (2003) 046005, hep-th/0301240.} We write $t=\operatorname{Im}\rho$ and $a=2\pi/N$, where $N=1$ describes the instanton. A constant phase of $W$ has no effect and a shift of $\operatorname{Re}\rho$ changes the phase of $A$, so we can choose $A>0$ and $W_0=-\lvert W_0\rvert$. The energy is then smallest at $\operatorname{Re}\rho=0$, and there
+\begin{equation}
+	V=\frac{\kappa_4^2\,aA\,\me^{-at}}{2t^2}\,\Bigl[A\,\me^{-at}\Bigl(1+\frac{at}3\Bigr)-\lvert W_0\rvert\Bigr] \:. \label{18.4.3}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		From $K=-3\ln(2t)$ we have $\partial_\rho K=3\mi/2t$ and $K^{\rho\bar\rho}=\frac43t^2$. For $\operatorname{Re}\rho=0$ the superpotential $W=A\,\me^{-at}-\lvert W_0\rvert$ is real, and
+		\begin{align*}
+			D_\rho W&=\mi\,\Bigl(aA\,\me^{-at}+\frac3{2t}\,W\Bigr) \:,\\
+			V&=\frac{\kappa_4^2}{8t^3}\,\biggl[\frac{4t^2}3\Bigl(aA\,\me^{-at}+\frac3{2t}\,W\Bigr)^2-3W^2\biggr]\eqs{1}\frac{\kappa_4^2}{8t^3}\,\biggl[\frac{4t^2}3\,a^2A^2\,\me^{-2at}+4t\,aA\,\me^{-at}\,W\biggr]\\
+			&=\frac{\kappa_4^2\,aA\,\me^{-at}}{2t^2}\,\Bigl[\frac{at}3\,A\,\me^{-at}+W\Bigr] \:.
+		\end{align*}
+		At (1), the terms with $W^2$ cancel by \eqref{17.4.20}. For $\operatorname{Re}\rho\neq0$ the term with $\lvert W_0\rvert$ contains the additional factor $\cos(a\operatorname{Re}\rho)$. \qedhere
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The first term is repulsive and dominates at small size, the second is attractive, and between them there is a minimum (Figure~\ref{fig:18.4a}(a)). It lies at the point where $D_\rho W=0$, so supersymmetry is unbroken, and by \eqref{17.4.14} the energy is negative,
+\begin{equation}
+	\lvert W_0\rvert=A\,\me^{-at}\Bigl(1+\frac{2at}3\Bigr) \:, \qquad V_{\min}=-\frac{\kappa_4^2\,a^2A^2}{6t}\,\me^{-2at}=-\frac{3m_{3/2}^2}{\kappa_4^2} \:. \label{18.4.4}
+\end{equation}
+Four-dimensional spacetime is AdS space with the radius $1/m_{3/2}$. Both scalars in $\rho$ now have a mass. With the kinetic term \eqref{17.4.18} the second derivatives of the potential give
+\begin{equation}
+	m_{\operatorname{Im}\rho}^2=2\,(2+at)(1+2at)\,m_{3/2}^2 \:, \qquad m_{\operatorname{Re}\rho}^2=2at\,(3+2at)\,m_{3/2}^2 \:, \label{18.4.5}
+\end{equation}
+so for $at\gg1$ both masses are close to $2at\,m_{3/2}$.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We write $x=at$ and $w=A\,\me^{-at}$ at the minimum, where $\lvert W_0\rvert=w\,(1+\frac23x)$ and $m_{3/2}^2=\kappa_4^4\,a^2w^2/18t$. From \eqref{18.4.3}
+		\begin{align*}
+			\frac{\partial^2V}{\partial t^2}&=\frac{\kappa_4^2\,aw^2}{2t^4}\,\Bigl[\frac43x^3+\frac{16}3x^2+\frac{26}3x+6-\Bigl(1+\frac{2x}3\Bigr)(x^2+4x+6)\Bigr]\\
+			&=\frac{\kappa_4^2\,a^2w^2}{6t^3}\,(2+x)(1+2x) \:.
+		\end{align*}
+		The kinetic term is $\frac3{4\kappa_4^2t^2}\,\bigl[(\partial_\mu t)^2+(\partial_\mu\operatorname{Re}\rho)^2\bigr]$, so the mass is $m^2=\frac23\kappa_4^2t^2\,\partial^2V$ for both fields. The term with $\cos(a\operatorname{Re}\rho)$ gives
+		\begin{equation*}
+			\frac{\partial^2V}{\partial(\operatorname{Re}\rho)^2}=\frac{\kappa_4^2\,a^3w}{2t^2}\,\lvert W_0\rvert=\frac{\kappa_4^2\,a^2w^2}{6t^3}\,x\,(3+2x) \:.
+		\end{equation*}
+		With $\frac23\kappa_4^2t^2\cdot\kappa_4^2\,a^2w^2/6t^3=2m_{3/2}^2$ the masses are
+		\begin{equation*}
+			m_{\operatorname{Im}\rho}^2=2\,(2+x)(1+2x)\,m_{3/2}^2 \:, \qquad m_{\operatorname{Re}\rho}^2=2x\,(3+2x)\,m_{3/2}^2 \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.95\textwidth]{figure/fig_18_4_1.pdf}
+	\caption{(a) The potential \eqref{18.4.3} for $\kappa_4^3\lvert W_0\rvert=10^{-4}$, $\kappa_4^3A=1$ and $N=30$ (blue), and the potential \eqref{18.4.14} with $D=5.4\times10^{-11}$ (red). The dashed curve is the energy of the anti-D3-brane alone. (b) The potential \eqref{18.4.8} at the minimum with respect to $t_s$, in units of its depth, for $\mathds P^4_{[1,1,1,6,9]}$ with $g=\frac1{10}$, $N=14$ and $\lvert W_0\rvert=A$.}
+	\label{fig:18.4a}
+\end{figure}
+
+The right-hand side of the first equation in \eqref{18.4.4} decreases with $t$ and is never larger than $A$. A large space therefore needs a very small $\lvert W_0\rvert$, and the size grows only logarithmically, $t\approx(N/2\pi)\ln(A/\lvert W_0\rvert)$. The fluxes do not favor such values. The D3-charge \eqref{18.3.10} is a sum of positive contributions of $\overline\Omega$ and of the forms $\chi_a$, and only the first enters $W_0$. In the example of section~\hyperref[sec:18.3]{18.3} the flux consists of $\overline\Omega$ alone and has $\kappa_4^6\lvert W_0\rvert^2=16nk/\pi$ and $N_{\rm flux}=2nk$, so for every flux
+\begin{equation}
+	\kappa_4^6\,\lvert W_0\rvert^2\le\frac{8N_{\rm flux}}\pi \:. \label{18.4.6}
+\end{equation}
+For $N_{\rm flux}=210$ the bound is $\lvert W_0\rvert\le23\,\kappa_4^{-3}$. A value of $10^{-4}\,\kappa_4^{-3}$ means that the part of the flux along $\overline\Omega$ is almost zero, although the integers are not small. In \eqref{18.3.18} it was exactly zero, so $W_0=0$ is possible, but then \eqref{18.4.4} has no solution. The flux must preserve supersymmetry almost but not exactly.
+
+We take $\kappa_4^3\lvert W_0\rvert=10^{-4}$, $\kappa_4^3A=1$ and $N=30$. Then \eqref{18.4.4} gives $at=11.4$ and $t=54$. For $g=\frac1{10}$ the circles of a torus with this size have the radius $R=(gt)^{1/4}\alpha'^{1/2}=1.5\,\alpha'^{1/2}$. The energy is $V_{\min}=-1.8\times10^{-14}\,\kappa_4^{-4}$ and the gravitino has the mass $m_{3/2}=7.8\times10^{-8}\,\kappa_4^{-1}=1.9\times10^{11}\,\mathrm{GeV}$. The AdS radius $1/m_{3/2}$ is larger than $R$ by a factor of $6\times10^5$. Because of this separation the vacuum is really four-dimensional. In $\mathrm{AdS}_5\times S^5$ the two lengths are equal.
+
+This minimum answers the argument of Dine and Seiberg in section~\hyperref[sec:17.4]{17.4}. Two terms of different order balance each other, here a constant and an exponentially small term, and this is possible only because one coefficient is very small. The neglected terms can then be compared with those that were kept. The next term in \eqref{18.4.1} is smaller by $\me^{-at}\approx10^{-5}$. The correction in $\alpha'$ changes $\me^{-K/2}$ by a relative amount $\zeta(3)\lvert\chi(Y)\rvert/4\,(2\pi)^3(gt)^{3/2}$, which is $2\,\%$ for $\lvert\chi(Y)\rvert=200$. At the minimum $\lvert W_0\rvert$ and the exponential term are of similar magnitude, and therefore the change of $V$ is of the same relative order. For $\lvert W_0\rvert\gg A\,\me^{-at}$ the energy \eqref{17.4.23} would be larger than the exponential terms, and \eqref{18.4.3} could not be used.
+
+\subsection*{Large Volume}
+
+If $W_0$ is not small, the correction in $\alpha'$ has to be included. It can be balanced by an exponential term if $Y$ has two sizes, a large one and a small one. The volume in the Einstein metric is then often of the form\footnote{V. Balasubramanian, P. Berglund, J. P. Conlon and F. Quevedo, JHEP 03 (2005) 007, hep-th/0502058. The coefficient of $\hat\xi$ is the one of \eqref{17.4.23}, written for the volume itself.}
+\begin{equation}
+	\mathcal V=\frac{\operatorname{Vol}_{\rm E}(Y)}{(2\pi)^6\alpha'^3}=c\,\bigl(t_b^{3/2}-t_s^{3/2}\bigr) \:, \qquad K=-2\ln\Bigl(\mathcal V+\frac{\hat\xi}2\Bigr)-\ln8 \:, \qquad \hat\xi=-\frac{\zeta(3)\,\chi(Y)}{2\,(2\pi)^3g^{3/2}} \:, \label{18.4.7}
+\end{equation}
+with $t_b=\operatorname{Im}\rho_b$, $t_s=\operatorname{Im}\rho_s$ and a number $c$. The volume decreases when the small four-cycle grows. In $W$ we keep only the term with $\rho_s$, because $\me^{-at_b}$ is negligible, and $a=2\pi/N$ now belongs to the small cycle. For $\mathcal V\gg1$ and $\mathcal V\,\me^{-at_s}$ fixed the leading terms are of order $\mathcal V^{-3}$,
+\begin{equation}
+	V=\kappa_4^2\,\biggl[\frac{a^2A^2\,t_s^{1/2}\,\me^{-2at_s}}{3c\,\mathcal V}-\frac{aA\,\lvert W_0\rvert\,t_s\,\me^{-at_s}}{2\,\mathcal V^2}+\frac{3\,\hat\xi\,\lvert W_0\rvert^2}{32\,\mathcal V^3}\biggr] \:. \label{18.4.8}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $\partial_\rho=\frac1{2\mi}\partial_t$ the matrix $K_{i\bar\jmath}$ is $\frac14\partial_i\partial_jK$. For $\hat\xi=0$ and $\mathcal V\gg1$
+		\begin{gather*}
+			K^{s\bar s}\simeq4\,\Bigl(\frac{\partial^2K}{\partial t_s^2}\Bigr)^{-1}\simeq4\,\Bigl(\frac{3c}{2\,\mathcal V\,t_s^{1/2}}\Bigr)^{-1}=\frac{8\,t_s^{1/2}\,\mathcal V}{3c} \:, \qquad \sum_jK^{s\bar\jmath}\,\partial_{\bar\jmath}K\eqs{1}-2\mi\,t_s \:.
+		\end{gather*}
+		At (1), we use $\sum_j(\partial^2K)^{-1}_{sj}\,\partial_jK=-t_s$ from section~\hyperref[sec:17.4]{17.4}. With $\partial_sW=\mi aA\,\me^{-at_s}$, $W\simeq-\lvert W_0\rvert$ and $\me^K=1/8\mathcal V^2$ the terms with derivatives of $W$ are
+		\begin{align*}
+			&\frac{\kappa_4^2}{8\mathcal V^2}\Bigl[K^{s\bar s}\lvert\partial_sW\rvert^2+2\operatorname{Re}\Bigl(\partial_sW\sum_jK^{s\bar\jmath}\,\partial_{\bar\jmath}K\;\overline W\Bigr)\Bigr]\\
+			&\qquad=\frac{\kappa_4^2}{8\mathcal V^2}\Bigl[\frac{8\,t_s^{1/2}\,\mathcal V}{3c}\,a^2A^2\,\me^{-2at_s}-4\,t_s\,aA\,\lvert W_0\rvert\,\me^{-at_s}\Bigr] \:.
+		\end{align*}
+		These are the first two terms of \eqref{18.4.8}. The last one is \eqref{17.4.23} with $(2\operatorname{Im}\rho)^{3/2}=8^{1/2}\,\mathcal V$ and $\xi=8^{1/2}\,\hat\xi$,
+		\begin{equation*}
+			\frac{3\,\xi}4\,\frac{\kappa_4^2\,\lvert W_0\rvert^2}{(2\operatorname{Im}\rho)^{9/2}}=\frac34\,\frac{\kappa_4^2\,\hat\xi\,\lvert W_0\rvert^2}{8\,\mathcal V^3}=\frac{3\,\kappa_4^2\,\hat\xi\,\lvert W_0\rvert^2}{32\,\mathcal V^3} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent We first minimize with respect to $t_s$ at fixed $\mathcal V$. For $at_s\gg1$ only the exponentials have to be differentiated, and
+\begin{equation}
+	\mathcal V\,\me^{-at_s}=\frac{3c}4\,\frac{\lvert W_0\rvert\,t_s^{1/2}}{aA} \:. \label{18.4.9}
+\end{equation}
+Along this curve $t_s\simeq\ln\mathcal V/a$, and the potential depends only on the volume,
+\begin{equation}
+	V(\mathcal V)=\frac{3\,\kappa_4^2\,\lvert W_0\rvert^2}{32\,\mathcal V^3}\,\Bigl[\hat\xi-2c\,\Bigl(\frac{\ln\mathcal V}a\Bigr)^{3/2}\Bigr] \:. \label{18.4.10}
+\end{equation}
+If $\hat\xi>0$, that is $\chi(Y)<0$, the potential is positive at small volume. The logarithm makes it negative at large volume, and in the end it goes to zero from below. In between there is a minimum (Figure~\ref{fig:18.4a}(b)), where the bracket is $-c\,t_s^{1/2}/a$. This term is small compared with $\hat\xi$ for $at_s\gg1$, so
+\begin{equation}
+	t_s\simeq\Bigl(\frac{\hat\xi}{2c}\Bigr)^{2/3} \:, \qquad \mathcal V\simeq\frac{3c}4\,\frac{\lvert W_0\rvert\,t_s^{1/2}}{aA}\,\me^{at_s} \:, \qquad V_{\min}\simeq-\frac{3c\,\kappa_4^2}{32}\,\frac{t_s^{1/2}\,\lvert W_0\rvert^2}{a\,\mathcal V^3} \:. \label{18.4.11}
+\end{equation}
+The small cycle has a moderate size $t_s\propto1/g$, and the volume is exponentially large in it. No small $W_0$ is necessary. Supersymmetry is broken already at this minimum, because $V_{\min}$ is much smaller in absolute value than $3m_{3/2}^2/\kappa_4^2$. The masses are, again for $at_s\gg1$,
+\begin{equation}
+	m_{3/2}=\frac{\kappa_4^2\,\lvert W_0\rvert}{8^{1/2}\,\mathcal V} \:, \qquad m_s\simeq2at_s\,m_{3/2} \:, \qquad m_b\simeq\frac92\,\Bigl(\frac{c\,t_s^{1/2}}{2a\,\mathcal V}\Bigr)^{1/2}m_{3/2} \:. \label{18.4.12}
+\end{equation}
+
+The standard example is the hypersurface of degree 18 in the weighted projective space $\mathds P^4_{[1,1,1,6,9]}$. It has $h^{1,1}=2$, $h^{2,1}=272$ and $c=1/9\sqrt2$, so $\chi(Y)=-540$, $\hat\xi=1.3\,g^{-3/2}$ and $t_s\simeq4.1/g$. We take $g=\frac1{10}$ and $\kappa_4^3\lvert W_0\rvert=\kappa_4^3A=1$. For $N=14$ the minimum of \eqref{18.4.8} is at $\mathcal V=1.2\times10^8$, which corresponds to $R=12\,\alpha'^{1/2}$, and the masses are $m_{3/2}=7\times10^9\,\mathrm{GeV}$ and $m_b=2\times10^6\,\mathrm{GeV}$. The scalar $t_b$ of the total volume is by far the lightest of the massive fields. For $N=10$ one finds $\mathcal V=1.3\times10^{11}$ and $m_b=50\,\mathrm{GeV}$, and by \eqref{17.4.25} such a scalar would have destroyed the light nuclei in the early universe. The early universe therefore limits the volume from above.
+
+One size remains small in this vacuum. In the string metric $\operatorname{Vol}(\Sigma_s)=(2\pi)^4\alpha'^2\,gt_s$, where $gt_s\simeq4.1$ does not depend on $g$ or on $W_0$. Further corrections in $\alpha'$ on the small cycle are therefore not suppressed by the large volume, and they have to be estimated separately.
+
+\subsection*{Positive Energy}
+
+Both minima have negative energy, and our universe has a positive one. A small positive contribution is needed that does not remove the minimum. KKLT take it from an anti-D3-brane. By \eqref{18.3.23} it does not fit into the supersymmetric solution, and in the throat of section~\hyperref[sec:18.3]{18.3} the tension and the charge contribute equally to its energy, $2\mu_3\,\me^{4A}$. The brane is thus driven to the end of the throat, where $\me^{4A}$ is smallest. With \eqref{18.3.5} the energy of $p$ such branes is
+\begin{equation}
+	V_{\rm up}=\frac{p\,\me^{4A_{\min}}}{\pi\kappa_4^4\,t^3} \:, \qquad \me^{4A_{\min}}\propto\frac{\ell^4}{(gn\alpha')^2}\,\me^{-8\pi k/3gn}\propto\frac t{gn^2}\,\me^{-8\pi k/3gn} \:. \label{18.4.13}
+\end{equation}
+The first factor is $(\ell/L)^4$, as mentioned after \eqref{18.3.29}, but with the smaller radius $(gn\alpha')^{1/2}$ at the end of the throat in place of $L$. This factor grows with the size, because the flux fixes the end of the throat in units of $\ell$, while this radius does not depend on the size. The complete potential of the size is therefore
+\begin{equation}
+	V=\frac{\kappa_4^2\,aA\,\me^{-at}}{2t^2}\,\Bigl[A\,\me^{-at}\Bigl(1+\frac{at}3\Bigr)-\lvert W_0\rvert\Bigr]+\frac D{\kappa_4^4\,t^2} \:, \qquad D\propto\frac p{gn^2}\,\me^{-8\pi k/3gn} \:. \label{18.4.14}
+\end{equation}
+The power $t^{-2}$ results from $t^{-3}$ and the factor $t$ in \eqref{18.4.13}.\footnote{S. Kachru, R. Kallosh, A. Linde, J. Maldacena, L. McAllister and S. P. Trivedi, JCAP 10 (2003) 013, hep-th/0308055. The original paper has $t^{-3}$, which holds for fixed $\me^{4A_{\min}}$. }
+
+The brane does not annihilate with the flux at once. Kachru, Pearson and Verlinde found that $p$ anti-D3-branes expand into an NS5-brane.\footnote{S. Kachru, J. Pearson and H. Verlinde, JHEP 06 (2002) 021, hep-th/0112197.} It wraps a two-sphere inside the sphere $\mathcal A$ at the polar angle $\psi$ (Figure~\ref{fig:18.4c}(a)) and carries the charge of the anti-branes as a flux of its gauge field. Its energy is
+\begin{equation}
+	E(\psi)=\frac{n\mu_3}\pi\,\me^{4A_{\min}}\Bigl[\bigl(b_0^4\sin^4\psi+u^2\bigr)^{1/2}+u\Bigr] \:, \qquad u(\psi)=\frac{\pi p}n-\psi+\frac12\sin2\psi \:. \label{18.4.15}
+\end{equation}
+Here $b_0\,(gn\alpha')^{1/2}$ is the radius of $\mathcal A$, and $b_0^2\simeq0.93$ is taken from the solution of Klebanov and Strassler.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With the volume form $\omega$ of the unit two-sphere the flux through $\mathcal A$ and the flux of the gauge field are
+		\begin{equation*}
+			C_{\textit2}=\alpha'n\,\Bigl(\psi-\frac12\sin2\psi\Bigr)\,\omega \:, \qquad 2\pi\alpha'F_{\textit2}=\pi\alpha'p\,\omega \:, \qquad 2\pi\alpha'F_{\textit2}-C_{\textit2}=\alpha'n\,u\,\omega \:.
+		\end{equation*}
+		The action of the NS5-brane is the S-dual of that of a D5-brane, with the tension $\mu_5/g^2$ and with $g\,(2\pi\alpha'F_{\textit2}-C_{\textit2})$ under the root. The two-sphere has the area $4\pi b_0^2\,gn\alpha'\sin^2\psi$, so
+		\begin{equation*}
+			\frac{\mu_5}{g^2}\,4\pi\,\me^{4A_{\min}}\Bigl[\bigl(b_0^2\,gn\alpha'\sin^2\psi\bigr)^2+\bigl(g\alpha'n\,u\bigr)^2\Bigr]^{1/2}\eqs{1}\frac{n\mu_3}{\pi g}\,\me^{4A_{\min}}\bigl(b_0^4\sin^4\psi+u^2\bigr)^{1/2} \:.
+		\end{equation*}
+		At (1), $\mu_3=(2\pi)^2\alpha'\mu_5$. The factor $1/g$ is absent in the Einstein metric. The coupling to the six-form potential is proportional to the same $u$. Its coefficient follows from $\psi=0$, where the charge of $p$ anti-D3-branes contributes $p\mu_3\,\me^{4A_{\min}}$ and $u=\pi p/n$. The coupling is therefore $n\mu_3\,\me^{4A_{\min}}\,u/\pi$, and the sum is
+		\begin{equation*}
+			E(\psi)=\frac{n\mu_3}\pi\,\me^{4A_{\min}}\Bigl[\bigl(b_0^4\sin^4\psi+u^2\bigr)^{1/2}+u\Bigr] \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent At $\psi=0$ the energy is $2p\mu_3\,\me^{4A_{\min}}$, and at $\psi=\pi$ it is zero. The NS5-brane has then moved across $\mathcal A$ and disappeared together with the anti-branes. The flux $k$ has decreased by one unit, and by the conservation of charge $n-p$ D3-branes remain, which are supersymmetric. For small $p/n$ the energy has a minimum at $\psi\simeq2\pi p/b_0^4n$ and a barrier behind it (Figure~\ref{fig:18.4c}(b)). The state can then decay only by tunnelling. The barrier vanishes at $p/n=0.080$, so a single anti-brane needs $n\ge13$.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.86\textwidth]{figure/fig_18_4_3.pdf}
+	\caption{(a) The NS5-brane on a two-sphere in $\mathcal A$, drawn with one dimension less. (b) The energy \eqref{18.4.15} for three values of $p/n$. For $p/n=0.08$ the barrier has almost vanished.}
+	\label{fig:18.4c}
+\end{figure}
+
+In the example with $t=54$ the minimum reaches $V=0$ for $D=5.4\times10^{-11}$, which means $V_{\rm up}\simeq3m_{3/2}^2/\kappa_4^2$ and $\me^{A_{\min}}=1.0\times10^{-2}$. With $g=\frac1{10}$, $n=30$ and $k=7$ the exponential $\me^{-2\pi k/3gn}$ is $0.8\times10^{-2}$, so moderate fluxes are sufficient. The NS5-brane has its minimum at $\psi=0.25$, where the energy is $2\,\%$ smaller than at $\psi=0$, and the top of the barrier is higher by a factor of $1.7$. The radius of its two-sphere is only $0.4\,\alpha'^{1/2}$, however, so for a single anti-brane \eqref{18.4.15} is not reliable in detail. The size at the minimum moves only from $t=54.2$ to $54.6$, and the mass of $\operatorname{Im}\rho$ is now $22\,m_{3/2}$. For slightly larger $D$ the energy is positive, and spacetime is de Sitter space. If $D$ is larger by a factor of $3.7$, the minimum disappears.
+
+Beyond the minimum there is a maximum at $t=68$ with
+\begin{equation}
+	V_{\max}=1.0\times10^{-14}\,\kappa_4^{-4}=1.7\,\frac{m_{3/2}^2}{\kappa_4^2} \:. \label{18.4.16}
+\end{equation}
+For larger $t$ the potential falls to zero like $D/\kappa_4^4t^2$. In terms of the field $\phi=(3/2)^{1/2}\kappa_4^{-1}\ln t$ with the usual kinetic term, the maximum is at the distance $0.26/\kappa_4$ from the minimum, and at the distance $1/\kappa_4$ the potential has decreased to a third of $V_{\max}$. This fall-off is a general property of positive energy in string theory. Every contribution to the energy vanishes at infinite volume, so a vacuum with $V>0$ can never be the lowest state. Its decay is calculated in section~\hyperref[sec:18.6]{18.6}.
+
+The height of the barrier restricts inflation. The energy of inflation also depends on the size by the factor $\me^K$, and it acts like a larger $D$. If it exceeds $V_{\max}$ by much, the minimum disappears and the space expands without limit. In this model the Hubble rate during inflation can thus be at most of order $m_{3/2}$.\footnote{R. Kallosh and A. Linde, JHEP 12 (2004) 004, hep-th/0411011.} With a gravitino at $10^{11}\,\mathrm{GeV}$ this is no strong restriction, but for supersymmetry at the $\mathrm{TeV}$ scale it would be.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.86\textwidth]{figure/fig_18_4_2.pdf}
+	\caption{The energy scales of the two examples. (a) The potential \eqref{18.4.14} with $V=0$ at the minimum, $g=\frac1{10}$, $n=30$ and $k=7$. The mass of $\tau$ and the shapes is that of \eqref{18.3.16} for $N_{\rm flux}=210$. (b) The large volume with $\mathcal V=1.2\times10^8$. The dashed line is the lower bound of section~\hyperref[sec:17.4]{17.4} on the masses of the scalars.}
+	\label{fig:18.4b}
+\end{figure}
+
+The scales are ordered as the calculation requires (Figure~\ref{fig:18.4b}). In four-dimensional units
+\begin{equation}
+	\frac{\kappa_4}R=\frac{(2\pi)^{1/2}}t \:, \qquad \kappa_4\,m_\tau\simeq\Bigl(\frac{N_{\rm flux}}{\pi\,t^3}\Bigr)^{1/2} \:, \qquad \kappa_4\,m_{3/2}=\frac{\kappa_4^3\,\lvert W\rvert}{(2t)^{3/2}} \:. \label{18.4.17}
+\end{equation}
+The first two differ only by $(N_{\rm flux}/2\pi^2t)^{1/2}$, which is $0.4$ here. The third contains the small number $\lvert W\rvert$. Because of it the size is lighter than $\tau$ and the shapes by a factor of $10^4$, and it was justified to fix them first and to treat $W_0$ as a constant. Nothing comparable keeps the energy at the minimum small. For the observed value $\Lambda_4=7\times10^{-121}\,\kappa_4^{-4}$ the two contributions of order $10^{-14}\,\kappa_4^{-4}$ must cancel in 106 digits. The potential contains no reason for this, and only a large number of different fluxes can provide it.
+
+\subsection*{What Is Known and What Is Open}
+
+The calculation so far is four-dimensional and contains only a few terms of $K$ and $W$. Whether string theory has a solution with these properties is a different question, which has been debated since 2003. The objections concern separate steps, and some of them have been answered.
+
+The first one concerns the existence of a small $W_0$. Demirtas, Kim, McAllister and Moritz gave a method in 2019. They choose the integers so that $W$ and $D_iW$ vanish along a line in the space of $\tau$ and the shapes when exponentially small terms are neglected. These terms then fix the position on the line and give a small $W_0$. Their first example, on an orientifold of the space above, has $\lvert W_0\rvert\simeq2\times10^{-8}$, and later ones reach $10^{-95}$ with all the sizes fixed at a supersymmetric minimum.\footnote{M. Demirtas, M. Kim, L. McAllister and J. Moritz, Phys. Rev. Lett. 124 (2020) 211603, arXiv:1912.10047, with the normalization $(2/\pi)^{1/2}$ in place of $2/\pi^{1/2}$ in \eqref{18.3.12}. M. Demirtas, M. Kim, L. McAllister, J. Moritz and A. Rios-Tascon, JHEP 12 (2021) 136, arXiv:2107.09064.} In these vacua one combination of $\tau$ and the shapes is as light as the sizes and has to be included in the potential. The factors $A$ of the exponentials were not computed, but the minima exist for a wide range of values. In examples a small $W_0$ is thus established.
+
+The second objection concerns the reaction of the ten-dimensional geometry. Moritz, Retolaza and Westphal argued in 2017 that the condensate on the D7-branes reacts to the anti-brane so strongly that in the simplest case the energy stays negative. In the following two years several groups included the coupling of the gluinos to $G_{\textit3}$ in the ten-dimensional equations, which contain the condition \eqref{18.3.21}. Their result for the integrated equations agrees with the four-dimensional potential.\footnote{J. Moritz, A. Retolaza and A. Westphal, Phys. Rev. D97 (2018) 046010, arXiv:1707.08678. Y. Hamada, A. Hebecker, G. Shiu and P. Soler, JHEP 06 (2019) 019, arXiv:1902.01410. F. Carta, J. Moritz and A. Westphal, JHEP 08 (2019) 141, arXiv:1902.01412. S. Kachru, M. Kim, L. McAllister and M. Zimet, JHEP 12 (2021) 111, arXiv:1908.04788.} Two of the three authors of the objection are among them. A complete ten-dimensional solution with the condensate and the anti-brane is not known.
+
+The third one concerns the space that the throat needs. The energy of the brane must have the order of magnitude of $V_{\min}$, so the two exponents in \eqref{18.4.4} and \eqref{18.4.13} are related,
+\begin{equation}
+	\frac{4\pi t}N\simeq\frac{8\pi k}{3gn} \quad\Longrightarrow\quad \frac{N_{\rm flux}}{\operatorname{Im}\rho}\simeq\frac{nk}t\simeq\frac{3gn^2}{2N} \:. \label{18.4.18}
+\end{equation}
+By section~\hyperref[sec:18.3]{18.3} this ratio has to be small for the geometry outside the throat to be only weakly deformed. In our example it is $3.8$. The throat has $L=4.6\,\alpha'^{1/2}$ at its upper end, and there is no room for it in a torus whose circles have the length $2\pi R=9.6\,\alpha'^{1/2}$. Gao, Hebecker and Junghans showed that the function $H$ then becomes negative in a large part of $Y$ and not only close to the O-planes.\footnote{F. Carta, J. Moritz and A. Westphal, as above. X. Gao, A. Hebecker and D. Junghans, Fortsch. Phys. 68 (2020) 2000089, arXiv:2009.03914.} Large $N$ or many four-cycles lower the ratio. Gao, Hebecker and Junghans doubt that this is sufficient, because a large $N$ is only possible in a space with a complicated topology, which has other small cycles.
+
+The fourth objection makes the third one sharper. The shape $\varepsilon$ in \eqref{18.3.28} is itself a light field at the end of the throat, and the anti-brane pulls it toward zero. Bena, Dudas, Gra\~na and L\"ust found that $\varepsilon$ stays at a finite value only for $gn^2\gtrsim46\,p$, and with \eqref{18.4.18} this gives $N_{\rm flux}/\operatorname{Im}\rho\gtrsim70/N$. L\"ust and Randall later pointed out that the potential used for $\varepsilon$ neglects constraints of the warped geometry, and that with two of them the minimum exists for every value of $gn^2$. The effect of a third one is not known. In December 2026 L\"ust calculated the reaction of the throat numerically, with the anti-branes spread evenly over $\mathcal A$. He finds solutions only for $gn^2\ge93\,p$, and concludes that the KKLT vacuum is unlikely at weak coupling.\footnote{I. Bena, E. Dudas, M. Gra\~na and S. L\"ust, Fortsch. Phys. 67 (2019) 1800100, arXiv:1809.06861. S. L\"ust and L. Randall, Fortsch. Phys. 70 (2022) 2200103, arXiv:2206.04708. S. L\"ust, arXiv:2612.25294.} For a single brane this limit is at $gn\simeq3$ if $g=\frac1{10}$, where corrections in $\alpha'$ can change the number. The calculation does not include the expansion into an NS5-brane.
+
+For the large volume the first and the third problem are milder, and others take their place. The minimum is less deep than $m_{3/2}^2/\kappa_4^2$ by the factor $1/\mathcal V$, so the brane needs a longer throat with more charge. Junghans estimated the known types of corrections in the proposed de Sitter vacua of this kind. In an explicit model at least one of them is always large where $V>0$. Gao, Hebecker, Schreyer and Venken expressed the condition for control as a lower bound on the D3-charge of the O-planes and D7-branes, and it is difficult to satisfy in the known examples. In September 2026 Hebecker, Schachner and Sifo tried to obtain the powers of $\mathcal V$ in \eqref{18.4.8} directly from the ten-dimensional theory. For the first two terms they find a stronger decrease with the volume, and they could not explain the difference.\footnote{D. Junghans, Nucl. Phys. B990 (2023) 116179, arXiv:2201.03572. X. Gao, A. Hebecker, S. Schreyer and V. Venken, JHEP 07 (2022) 056, arXiv:2202.04087. A. Hebecker, A. Schachner and G. M. Sifo, arXiv:2609.16117.}
+
+The charge also limits the fluxes that fix the shapes. Bena, Bl\aa b\"ack, Gra\~na and L\"ust conjecture that for a large number $h$ of shapes a flux that gives a mass to all of them has $N_{\rm flux}>\frac13h$. In F-theory the available charge is $\chi(X)/24\simeq\frac14h$, so not all shapes of a complicated space could be fixed at a generic point. In the limits of the space of shapes where $\Omega$ is known explicitly the conjecture has been confirmed. It has not been proved in the interior, and terms of higher order in the scalars can fix fields that remain massless.\footnote{I. Bena, J. Bl\aa b\"ack, M. Gra\~na and S. L\"ust, JHEP 11 (2021) 223, arXiv:2010.10519. T. W. Grimm, M. Gra\~na, D. van de Heisteeg, A. Herr\'aez and E. Plauschinn, JHEP 08 (2022) 237, arXiv:2204.05331. K. Becker, M. Rajaguru, A. Sengupta, J. Walcher and T. Wrase, JHEP 08 (2024) 069, arXiv:2406.03435.} Since the conjecture concerns large $h$, it does not restrict spaces with few shapes.
+
+A last objection concerns the AdS minimum itself. If it exists, it should have a dual conformal field theory in three dimensions, whose number of degrees of freedom is about $1/\kappa_4^2m_{3/2}^2$, that is $10^{14}$ in our example. L\"ust, Vafa, Wiesner and Xu estimate the number that the branes behind the fluxes can provide. They find at most the order of $\chi(X)$, which is $2\times10^6$ for the largest known value, and conclude that the first step of KKLT already fails.\footnote{S. L\"ust, C. Vafa, M. Wiesner and K. Xu, JHEP 10 (2022) 188, arXiv:2204.07171.} The dual theory of a KKLT vacuum is not known, and the question is open.
+
+In 2024 the steps were carried out together in explicit examples. McAllister, Moritz, Nally and Schachner constructed orientifolds with a small $W_0$, a throat with one anti-D3-brane and all sizes fixed, and they found five compactifications with minima of positive energy.\footnote{L. McAllister, J. Moritz, R. Nally and A. Schachner, Phys. Rev. D111 (2025) 086015, arXiv:2406.13751.} Some of the integers are odd, and it was not known whether this is allowed (section~\hyperref[sec:18.3]{18.3}). One of the vacua has $\lvert W_0\rvert\simeq0.05\,\kappa_4^{-3}$, $g\simeq0.04$ and $V\simeq2\times10^{-15}\,\kappa_4^{-4}$. The corrections in $\alpha'$ to $K$ at the lowest order in $g$ are included completely. The corrections to $K$ from string loops are not known, and the energy of the anti-brane is calculated only at leading order in $\alpha'$, although $gn$ is at most $1.05$. Hebecker, Schreyer and Venken had estimated that curvature corrections to this energy are small only for $gn>20$.\footnote{A. Hebecker, S. Schreyer and V. Venken, JHEP 10 (2022) 166, arXiv:2208.02826. Not all corrections of this order were known.} The authors therefore call the vacua candidates.
+
+In December 2026 the same group, with Compagnin and MacFadden, reported $1.2\times10^6$ candidates, all of them in Calabi--Yau spaces constructed from a single polytope, with $h^{1,1}=347$ and $h^{2,1}=11$.\footnote{F. Compagnin, N. MacFadden, L. McAllister, J. Moritz, R. Nally and A. Schachner, arXiv:2612.06295.} Odd integers are used there too, together with gauge bundles on the D7-branes that are meant to make them consistent. The largest value of $gn$ is $3.45$, with $gn^2\simeq45$. This is close to the first bound for the throat and below the numerical one of L\"ust. The paper also corrects the four-dimensional potential of 2024 in three points, one of which is a factor of 2 in the energy of the anti-brane. Many of the smaller corrections are represented by estimates of their size and not computed, and the authors write that the existence of these vacua remains an open problem.
+
+It is agreed that the fluxes can fix $\tau$ and a small number of shapes, that $W_0$ can be small, and that the potentials \eqref{18.4.3} and \eqref{18.4.8} have the minima described here. It is not agreed whether the full theory has these minima, and whether a throat with an anti-brane can be combined with them while all corrections remain small. To decide this, string amplitudes in a background with R--R flux and warping would have to be calculated. For the rest of this chapter we assume that vacua of this kind exist. The energy of each of them depends on its integers through $W_0$, $g$ and the length of the throat, and the cancellation in 106 digits needs a very large number of them. How many choices of the integers are there, and in what fraction of them is $W_0$ as small as $10^{-4}\,\kappa_4^{-3}$?
+
+\section{How Many Vacua} \label{sec:18.5}
+
+For given integers the equations \eqref{18.3.11} have isolated solutions in general, so to count the vacua we have to count the integers. The planes and seven-branes set the limit $N_{\rm flux}\leq N_{\rm max}$, where $N_{\rm max}$ is $\frac14N_{\rm O3}$ or $\chi(X)/24$. This limit alone does not make the number finite, because $N_{\rm flux}$ in \eqref{17.4.6} is a difference of products and has no definite sign. If only one pair of cycles carries flux, the integers $n=1$, $m=0$, $\tilde m=2$ give
+\begin{equation*}
+	N_{\rm flux}=\frac12\,(n\tilde m-\tilde nm)=1 \qquad \text{for every } \tilde n \:.
+\end{equation*}
+
+Two properties of the vacua limit the integers further. At a minimum $G_{\textit 3}$ is imaginary self-dual, and by \eqref{18.3.10} each part of it contributes a positive amount to
+\begin{equation}
+	N_{\rm flux}=\frac1{4\operatorname{Im}\tau}\int_Y\lvert f-\tau h\rvert^2 \:. \label{18.5.1}
+\end{equation}
+Integers with $N_{\rm flux}\leq0$ therefore have no vacuum, and only a finite number of integers with $N_{\rm flux}\le N_{\rm max}$ can have their vacuum close to a given value of $\tau$ and the shapes. The second property is the symmetry of the Type IIB string under
+\begin{equation}
+	\tau\to\frac{a\tau+b}{c\tau+d} \:, \qquad f\to af+bh \:, \qquad h\to cf+dh \:, \qquad ad-bc=1 \:. \label{18.5.2}
+\end{equation}
+It relates different integers that describe the same vacuum. With $a=b=d=1$ and $c=0$ the integer $\tilde n$ in the example changes by 2, so the infinite series contains only the two vacua $\tilde n=0$ and $\tilde n=1$. We count integers that are related by \eqref{18.5.2} once, and this includes the reversal of all signs. The number of vacua with $N_{\rm flux}\le N_{\rm max}$ is $N_{\rm vac}$.
+
+\subsection*{A Space without Shapes}
+
+On the smoothed orbifold \eqref{17.3.8} with $h^{2,1}=0$ the only unknown is $\tau$, and the number can be calculated exactly. There is one pair of three-cycles. Since the rotation of a single $z^i$ by $\frac{2\pi}3$ is a symmetry, the integrals of $\Omega$ over the two cycles have the ratio $\omega=\me^{2\pi\mi/3}$,
+\begin{equation*}
+	\Omega\propto\alpha+\omega\beta \:, \qquad f=n\alpha+\tilde n\beta \:, \qquad h=m\alpha+\tilde m\beta \:.
+\end{equation*}
+The condition $D_\tau W=0$ in \eqref{18.3.13} is $\int_Y(f-\bar\tau h)\wedge\Omega=0$, and its solution is
+\begin{equation}
+	\tau=\frac{n\bar\omega-\tilde n}{m\bar\omega-\tilde m} \:, \qquad \operatorname{Im}\tau=\frac{\sqrt3\,N_{\rm flux}}{\lvert m\omega-\tilde m\rvert^2} \:. \label{18.5.3}
+\end{equation}
+Every choice of integers with $N_{\rm flux}>0$ thus has exactly one vacuum. How the projection acts on this space determines $N_{\rm max}$ and which integers are allowed. We admit all integers and leave $N_{\rm max}$ open. Then
+\begin{equation}
+	N_{\rm vac}=\sum_{D=1}^{2N_{\rm max}}\sigma(D)\simeq\frac{\pi^2}3\,N_{\rm max}^2 \:, \label{18.5.4}
+\end{equation}
+where $\sigma(D)$ is the sum of the divisors of $D$, for example $\sigma(4)=1+2+4=7$.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With \eqref{18.5.2} we can always reach $m=0$ and $n>0$. What remains is $f\to f+bh$, which changes $\tilde n$ by $b\,\tilde m$. For $D=2N_{\rm flux}$ the different vacua are
+		\begin{equation*}
+			n\tilde m=D \:, \qquad 0\leq\tilde n<\tilde m \:, \qquad \tau=\frac{\tilde n-n\bar\omega}{\tilde m} \:,
+		\end{equation*}
+		and there are $\sum_{\tilde m|D}\tilde m=\sigma(D)$ of them. In the sum over $D$ we first add up $\tilde m$ at fixed $n$,
+		\begin{equation*}
+			\sum_{D\leq2N_{\rm max}}\sigma(D)=\sum_n\,\sum_{\tilde m\leq2N_{\rm max}/n}\tilde m\simeq\sum_{n=1}^\infty\frac{(2N_{\rm max})^2}{2n^2}=\frac{\pi^2}6\,\frac{(2N_{\rm max})^2}2 \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent For $N_{\rm max}=4$ the sum is 56 and the approximation gives 53. For $N_{\rm max}=75$ the numbers are 18604 and 18506. The coupling is $g=1/\operatorname{Im}\tau$, and the smallest one is $1/\sqrt3\,N_{\rm max}$, with the largest possible flux of $F_{\textit 3}$ and one unit of $H_{\textit 3}$.
+
+Figure~\ref{fig:18.5a}(a) shows where these 18604 vacua lie. Every value of $\tau$ has been moved by \eqref{18.5.2} into the region $\lvert\operatorname{Re}\tau\rvert\leq\frac12$, $\lvert\tau\rvert\geq1$. The vacua fill the region more and more densely as $N_{\rm max}$ increases, but not evenly. There are empty discs, and at the center of each one many vacua have exactly the same $\tau$. The disc around $\omega$ can be calculated. We measure distances with the metric $K_{\tau\bar\tau}$ from \eqref{17.4.19}, which is unchanged under \eqref{18.5.2}. A vacuum with the integers in \eqref{18.5.3} has a distance $s$ from $\omega$ that satisfies
+\begin{equation}
+	\sinh^2s=\frac{\lvert\tau-\omega\rvert^2}{2\sqrt3\operatorname{Im}\tau}=\frac j{6N_{\rm flux}} \:, \qquad j=0,1,3,4,7,\dots \label{18.5.5}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For $\dif s^2=\dif\tau\dif\bar\tau/4(\operatorname{Im}\tau)^2$ the distance between $\tau$ and $\tau'$ is given by $\sinh^2s=\lvert\tau-\tau'\rvert^2/4\operatorname{Im}\tau\operatorname{Im}\tau'$. With \eqref{18.5.3} and $\operatorname{Im}\omega=\frac12\sqrt3$,
+		\begin{equation*}
+			\frac{\lvert\tau-\omega\rvert^2}{2\sqrt3\operatorname{Im}\tau}=\frac{\lvert n\bar\omega-\tilde n-\omega\,(m\bar\omega-\tilde m)\rvert^2}{6N_{\rm flux}}\eqs{1}\frac{\lvert k-l\omega\rvert^2}{6N_{\rm flux}}=\frac{k^2+kl+l^2}{6N_{\rm flux}} \:.
+		\end{equation*}
+		At (1), $\bar\omega=-1-\omega$, so $k=n+\tilde n+m$ and $l=\tilde m-n$ up to a common sign. The values of $k^2+kl+l^2$ for integers $k,l$ are $0,1,3,4,7,\dots$ \qedhere
+	\end{proof}
+\end{tcolorbox}
+
+\noindent A vacuum is either exactly at $\omega$ or at least at the distance given by $\sinh^2s=1/6N_{\rm max}$. For $N_{\rm max}=75$ this is $s=0.047$, and 91 vacua lie at the center. At a value of $\tau$ without special properties the smallest distance is much smaller. The steps in Figure~\ref{fig:18.5a}(b) show both cases.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.97\textwidth]{figure/fig_18_5_1.pdf}
+	\caption{Vacua of the space without shapes for $N_{\rm max}=75$. (a) Their positions for $\operatorname{Im}\tau<2.75$. The red points are $\omega$ and its image $\omega+1$. (b) Number of vacua within the distance $s$ from $\omega$, and one third of the number around $\tau=0.29+1.23\,\mi$. The gray curve is \eqref{18.5.6}. The transformations \eqref{18.5.2} contain a rotation by $\frac{2\pi}3$ around $\omega$, so only a third of its surroundings consists of different vacua.}
+	\label{fig:18.5a}
+\end{figure}
+
+On larger scales this fine structure no longer matters. If the integers are replaced by continuous variables, the vacua have a constant density in the metric $K_{\tau\bar\tau}$, and a region $\mathcal M$ of the $\tau$-plane contains
+\begin{equation}
+	N_{\rm vac}(\mathcal M)\simeq4\pi N_{\rm max}^2\int_{\mathcal M}\frac{\dif^2\tau}{4\,(\operatorname{Im}\tau)^2} \:. \label{18.5.6}
+\end{equation}
+Here $\dif^2\tau=\dif\operatorname{Re}\tau\,\dif\operatorname{Im}\tau$. The region in Figure~\ref{fig:18.5a}(a), continued to $\operatorname{Im}\tau=\infty$, has the area $\frac\pi{12}$, and \eqref{18.5.6} reproduces \eqref{18.5.4}. Within the distance 0.02 from $\omega$ the integral gives 30 instead of 91, within 0.1 it gives 743 instead of 772, and within 0.2 the two numbers are 3001 and 3004. The approximation becomes good for $s\gtrsim N_{\rm max}^{-1/2}$. A coupling below $g_0\leq1$ requires $\operatorname{Im}\tau>1/g_0$, which is the case for the fraction $3g_0/\pi$ of all vacua. Weak coupling is not exceptional. Of the 18604 vacua, 48\% have $g<\frac12$.
+
+\subsection*{The Density of Vacua}
+
+With shapes the solutions of \eqref{18.3.11} can rarely be written down, but the continuous approximation remains possible. Ashok and Douglas calculated the density of vacua in this way, first with a sign for each vacuum, and Denef and Douglas then found the number itself.\footnote{S. Ashok and M. R. Douglas, JHEP 01 (2004) 060, hep-th/0307049. F. Denef and M. R. Douglas, JHEP 05 (2004) 072, hep-th/0404116.} We consider one shape $\zeta$, so that $b_3=4$. At a vacuum only $\chi$ and $\overline\Omega$ appear in $f-\tau h$. With the unit forms
+\begin{equation*}
+	\hat\Omega=\frac{\Omega}{I^{1/2}} \:, \qquad \hat\chi=\frac\chi{(K_{\zeta\bar\zeta}\,I)^{1/2}} \:, \qquad I=\mi\int_Y\Omega\wedge\overline\Omega \:,
+\end{equation*}
+we introduce two complex numbers $X$ and $Z$,
+\begin{equation}
+	f-\tau h=2\,(\operatorname{Im}\tau)^{1/2}\,\bigl(X\,\overline{\hat\Omega}+Z\,\hat\chi\bigr) \:, \qquad N_{\rm flux}=\lvert X\rvert^2+\lvert Z\rvert^2 \:. \label{18.5.7}
+\end{equation}
+The second equation follows from \eqref{18.5.1}. By \eqref{18.3.12}, $W$ is proportional to $X$. The number of vacua also depends on how fast $\hat\chi$ changes with the shape. This is measured by
+\begin{equation*}
+	\lvert\mathcal C\rvert=\frac1{I\,K_{\zeta\bar\zeta}^{3/2}}\,\Bigl\lvert\int_Y\Omega\wedge\partial_\zeta^3\Omega\Bigr\rvert \:,
+\end{equation*}
+which does not depend on the normalization of $\Omega$ or on the choice of the coordinate $\zeta$. If all integers are allowed, the result is
+\begin{equation}
+	\begin{aligned}
+		N_{\rm vac}&\simeq\frac{(4\pi N_{\rm max})^4}{2\cdot4!}\int\dif^2\tau\,K_{\tau\bar\tau}\int\dif^2\zeta\,K_{\zeta\bar\zeta}\,\nu(\zeta) \:,\\
+		\nu&=\int\frac{\dif^2X\,\dif^2Z}{\pi^4}\,\me^{-\lvert X\rvert^2-\lvert Z\rvert^2}\,\Bigl\lvert\,\lvert X\rvert^4+\lvert Z\rvert^4-\bigl(2+\lvert\mathcal C\rvert^2\bigr)\lvert X\rvert^2\lvert Z\rvert^2\Bigr\rvert \:.
+	\end{aligned} \label{18.5.8}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Let $p$ and $q$ be the components of $f-\tau h$ along $\hat\Omega$ and $\overline{\hat\chi}$, which vanish at a vacuum. For $\tau\to\tau+\delta\tau$ and $\zeta\to\zeta+\delta\zeta$ at fixed $f$ and $h$, with $u=\mi\,\delta\tau/2\operatorname{Im}\tau$ and $v=K_{\zeta\bar\zeta}^{1/2}\,\delta\zeta$,
+		\begin{gather*}
+			\delta p\eqs{1}2\,(\operatorname{Im}\tau)^{1/2}\bigl(\bar X\,u+Z\,\bar v\bigr) \:, \qquad \delta q\eqs{1}2\,(\operatorname{Im}\tau)^{1/2}\bigl(\bar Z\,u+X\,\bar v+\mathcal C\,Z\,v\bigr) \:,\\
+			\biggl\lvert\frac{\partial(p,\bar p,q,\bar q)}{\partial(u,\bar u,v,\bar v)}\biggr\rvert=(4\operatorname{Im}\tau)^2\,P \:, \qquad P=\Bigl\lvert\,\lvert X\rvert^4+\lvert Z\rvert^4-\bigl(2+\lvert\mathcal C\rvert^2\bigr)\lvert X\rvert^2\lvert Z\rvert^2\Bigr\rvert \:.
+		\end{gather*}
+		The number of integer points is the volume in the space of the eight integers. Since $f$ and $h$ are real, $\dif^4f\,\dif^4h=(\operatorname{Im}\tau)^{-4}\,\dif^8(f-\tau h)$, and because $\int\alpha_I\wedge\beta^I=1$ the unit forms span the same volume as $\alpha_I$ and $\beta^I$. Hence
+		\begin{align*}
+			N_{\rm vac}&\simeq\frac12\int\frac{\dif^2p\,\dif^2q}{(\operatorname{Im}\tau)^4}\,(4\operatorname{Im}\tau)^2\,\dif^2X\,\dif^2Z\\
+			&\eqs{2}\frac{4^4}2\int\dif^2\tau\,K_{\tau\bar\tau}\int\dif^2\zeta\,K_{\zeta\bar\zeta}\int_{\lvert X\rvert^2+\lvert Z\rvert^2\leq N_{\rm max}}\!\!\dif^2X\,\dif^2Z\,P\\
+			&\eqs{3}\frac{(4N_{\rm max})^4}{2\cdot4!}\int\dif^2\tau\,K_{\tau\bar\tau}\int\dif^2\zeta\,K_{\zeta\bar\zeta}\int\dif^2X\,\dif^2Z\,\me^{-\lvert X\rvert^2-\lvert Z\rvert^2}\,P \:.
+		\end{align*}
+		At (1), $h=(\overline{f-\tau h}-(f-\tau h))/2\mi\operatorname{Im}\tau$, and up to multiples of the forms themselves $\partial_\zeta\hat\Omega=K_{\zeta\bar\zeta}^{1/2}\hat\chi$, $\partial_{\bar\zeta}\hat\chi=K_{\zeta\bar\zeta}^{1/2}\hat\Omega$ and $\partial_\zeta\hat\chi=K_{\zeta\bar\zeta}^{1/2}\,\mathcal C\,\overline{\hat\chi}$. The factor $\frac12$ removes the vacua that differ by the sign of $f$ and $h$. At (2), $\dif^2u=K_{\tau\bar\tau}\,\dif^2\tau$. At (3), $P$ is of fourth order, so the integral up to $N_{\rm max}$ is proportional to $N_{\rm max}^4$. \qedhere
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The energy \eqref{18.3.9} is proportional to $\lvert p\rvert^2+\lvert q\rvert^2$, so $P=0$ means that $\tau$ and $\zeta$ can move in one direction without any energy, and one scalar is massless. Where a mass is small, the vacua are also rare, because a small change of the fluxes then shifts the minimum by a large distance, and the vacua are far apart. The integral over $X$ and $Z$ can be calculated,
+\begin{equation}
+	\nu=\frac1{\pi^2}\,\biggl(2-\lvert\mathcal C\rvert^2+\frac{2\,\lvert\mathcal C\rvert^3}{(4+\lvert\mathcal C\rvert^2)^{1/2}}\biggr) \:. \label{18.5.9}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $r=\lvert X\rvert^2+\lvert Z\rvert^2$ and $x=\lvert X\rvert^2/r$,
+		\begin{align*}
+			\nu&=\frac1{\pi^2}\int_0^\infty\dif r\,r^3\,\me^{-r}\int_0^1\dif x\,\bigl\lvert1-(4+\lvert\mathcal C\rvert^2)\,x(1-x)\bigr\rvert\\
+			&\eqs{1}\frac6{\pi^2}\,\biggl[\,1-\frac{4+\lvert\mathcal C\rvert^2}6+\frac{4+\lvert\mathcal C\rvert^2}3\,(x_+-x_-)^3\biggr]=\frac1{\pi^2}\,\biggl(2-\lvert\mathcal C\rvert^2+\frac{2\,\lvert\mathcal C\rvert^3}{(4+\lvert\mathcal C\rvert^2)^{1/2}}\biggr) \:.
+		\end{align*}
+		At (1), the integrand is negative between $x_\pm=\frac12\bigl(1\pm\lvert\mathcal C\rvert\,(4+\lvert\mathcal C\rvert^2)^{-1/2}\bigr)$. \qedhere
+	\end{proof}
+\end{tcolorbox}
+
+\noindent We test \eqref{18.5.8} on the torus with three equal shapes $\zeta$, for which $K=-\ln\bigl(8(\operatorname{Im}\zeta)^3\bigr)$ and
+\begin{equation*}
+	K_{\zeta\bar\zeta}=\frac3{4\,(\operatorname{Im}\zeta)^2} \:, \qquad \lvert\mathcal C\rvert=\frac2{\sqrt3} \:, \qquad \nu=\frac2{\pi^2} \:.
+\end{equation*}
+The density is again constant. Even integers replace $4\pi$ by $\pi$ in \eqref{18.5.8}, and because two of the four products in $\int f\wedge h$ appear three times, as in \eqref{18.3.2}, there is one more factor $\frac19$. The symmetry of the shape restricts $\zeta$ to the same region as $\tau$, so that
+\begin{equation}
+	N_{\rm vac}\simeq\frac{(\pi N_{\rm max})^4}{2\cdot4!}\cdot\frac19\cdot\frac\pi{12}\cdot\frac{3\pi}{12}\cdot\frac2{\pi^2}=\frac{\pi^4N_{\rm max}^4}{10368} \:. \label{18.5.10}
+\end{equation}
+With the bound $N_{\rm max}=16$ of the 64 O3-planes this is 616.\footnote{Denef and Douglas obtain 1231, because they count $(f,h)$ and $(-f,-h)$ separately.} For the test we have solved \eqref{18.3.11} for all integers up to three values of $N_{\rm max}$, as if the number of planes could be larger. Fluxes that leave $\tau$ or $\zeta$ undetermined are not counted. The numbers are in Table~\ref{tab:18.5a}.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Number of vacua of the torus with three equal shapes and even integers, from the solution of \eqref{18.3.11} for all integers and from \eqref{18.5.10}. The last two columns contain only the vacua with $\operatorname{Im}\zeta<1.2$.}
+	\label{tab:18.5a}
+	\begin{tabular}{ccccc}
+		\hline\hline
+		$\vphantom{\Big[}N_{\rm max}$ & all & \eqref{18.5.10} & $\operatorname{Im}\zeta<1.2$ & \eqref{18.5.10} \\
+		\hline
+		$\vphantom{\Big[}16$ & 257 & 616 & 117 & 126 \\
+		40 & 15926 & 24052 & 4742 & 4912 \\
+		$\vphantom{\Big[}96$ & 695650 & 797975 & 161455 & 162967 \\
+		\hline\hline
+	\end{tabular}
+\end{table}
+
+For shapes that are not far from a square torus the density is correct within 7\% at $N_{\rm max}=16$ and within 1\% at $N_{\rm max}=96$. The missing vacua are those with large $\operatorname{Im}\zeta$. There the energies of the four components of the flux are proportional to $(\operatorname{Im}\zeta)^{\pm3}$ and $(\operatorname{Im}\zeta)^{\pm1}$, as in \eqref{18.3.4}. Integers with a large energy per unit can only be 0 or very small, and they cannot be replaced by continuous variables. In the enumeration no isolated vacuum has $\operatorname{Im}\zeta>N_{\rm max}/4\sqrt3$, while the density \eqref{18.5.8} extends to infinity. Figure~\ref{fig:18.5b}(a) shows this decrease and the fine structure around special shapes. For the real torus with $N_{\rm max}=16$ the density gives the order of magnitude, and little more.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.97\textwidth]{figure/fig_18_5_2.pdf}
+	\caption{(a) The shapes $\zeta$ of the vacua in Table~\ref{tab:18.5a} for $N_{\rm max}=40$ and $\operatorname{Im}\zeta<2.75$. (b) Distribution of $\lvert X\rvert^2/N_{\rm flux}$ for $N_{\rm max}=96$ and $\operatorname{Im}\zeta<1.6$, normalized to 1. The red curve is \eqref{18.5.15}.}
+	\label{fig:18.5b}
+\end{figure}
+
+Near a conifold $\nu$ is not constant. With $\varepsilon$ from \eqref{17.3.20} as the coordinate, $\lvert\mathcal C\rvert$ becomes infinite for $\varepsilon\to0$. The number of vacua for which the small three-sphere is almost a point is
+\begin{equation}
+	N_{\rm vac}\bigl(\lvert\varepsilon\rvert<\varepsilon_*\bigr)\simeq\frac{4\pi^4N_{\rm max}^4}{9\,\ln(\mu^2/\varepsilon_*^2)} \:, \label{18.5.11}
+\end{equation}
+where $\mu$ is a constant of order one.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We use the coordinate $\int_{\mathcal A}\Omega\propto\varepsilon$ and the form $\chi=\alpha+\tau_{\mathcal B}\,\beta$ from the box after \eqref{18.3.28}, where $\tau_{\mathcal B}=\frac1{2\pi\mi}\ln\varepsilon+\dots$ and $\int\alpha\wedge\beta=-1$. Near $\varepsilon=0$ the integral $I$ is constant, and
+		\begin{gather*}
+			K_{\varepsilon\bar\varepsilon}=\frac{2\operatorname{Im}\tau_{\mathcal B}}I\simeq c\,\ln\frac{\mu^2}{\lvert\varepsilon\rvert^2} \:, \qquad c=\frac1{2\pi I} \:, \qquad \Bigl\lvert\int_Y\Omega\wedge\partial_\varepsilon^3\Omega\Bigr\rvert=\Bigl\lvert\frac{\partial\tau_{\mathcal B}}{\partial\varepsilon}\Bigr\rvert=\frac1{2\pi\lvert\varepsilon\rvert} \:,\\
+			K_{\varepsilon\bar\varepsilon}\,\nu\simeq\frac{K_{\varepsilon\bar\varepsilon}\lvert\mathcal C\rvert^2}{\pi^2}=\frac{c^2}{\pi^2\,\lvert\varepsilon\rvert^2\,K_{\varepsilon\bar\varepsilon}^2}=\frac1{\pi^2\,\lvert\varepsilon\rvert^2\ln^2(\mu^2/\lvert\varepsilon\rvert^2)} \:.
+		\end{gather*}
+		The integral over $\lvert\varepsilon\rvert<\varepsilon_*$ is $1/\pi\ln(\mu^2/\varepsilon_*^2)$. With the area $\frac\pi{12}$ of the $\tau$-region in \eqref{18.5.8} we obtain
+		\begin{equation*}
+			\frac{(4\pi N_{\rm max})^4}{2\cdot4!}\cdot\frac\pi{12}\cdot\frac1{\pi\ln(\mu^2/\varepsilon_*^2)}=\frac{4\pi^4N_{\rm max}^4}{9\,\ln(\mu^2/\varepsilon_*^2)} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The logarithm decreases so slowly that very small values of $\varepsilon$ are common. For the throat of section~\hyperref[sec:18.3]{18.3} with $\me^{A_{\min}}\simeq10^{-15}$ we need $\lvert\varepsilon\rvert\simeq10^{-45}$, and $1/\ln(1/\lvert\varepsilon\rvert^2)$ is still $\frac1{200}$. By \eqref{18.3.28}, integers $k$ and $n$ of ordinary size are sufficient, since $\varepsilon$ depends on them exponentially.
+
+\subsection*{Large Numbers}
+
+For several shapes the powers in \eqref{18.5.8} become $b_3=2\,(h^{2,1}_-+1)$, and the integral extends over all of them. If a vacuum is counted with the sign of the determinant that led to $P$, the density depends only on the metric of the scalars and its curvature. We quote the result of Ashok and Douglas in our normalization,
+\begin{equation}
+	N_{\rm vac}^+-N_{\rm vac}^-\simeq\pm\frac{(4\pi N_{\rm max})^{b_3}}{2\,b_3!}\,\frac1{\pi^{b_3/2}}\int\det\bigl(\mathcal R+\mathcal J\,\mathds 1\bigr) \:, \label{18.5.12}
+\end{equation}
+where $\mathcal R$ is the curvature two-form of $K_{i\bar\jmath}$ and $\mathcal J$ its Kähler form, for $\tau$ and all shapes. For one shape it is \eqref{18.5.8} without the bars around the polynomial, with $\frac1{\pi^2}(2-\lvert\mathcal C\rvert^2)$ in place of $\nu$.
+
+The integral has been calculated only for a few spaces. In these it is of order one or, if the shapes have many symmetries, considerably smaller. The common estimate leaves it out and also ignores which integers are allowed,
+\begin{equation}
+	N_{\rm vac}\sim\frac{(2\pi N_{\rm max})^{b_3}}{b_3!} \:. \label{18.5.13}
+\end{equation}
+Denef, Douglas and Florea studied three spaces on which the sizes can probably be fixed as well (section~\hyperref[sec:18.4]{18.4}).\footnote{F. Denef, M. R. Douglas and B. Florea, JHEP 06 (2004) 034, hep-th/0404257. The number $10^{500}$ as a typical value is from M. R. Douglas and S. Kachru, Rev. Mod. Phys. 79 (2007) 733, hep-th/0610102.} Their data give
+\begin{equation*}
+	\begin{array}{rrcl}
+		b_3=180 \:, & N_{\rm max}=552 \:: & \quad & N_{\rm vac}\sim10^{308} \:,\\
+		b_3=224 \:, & N_{\rm max}=762 \:: & & N_{\rm vac}\sim10^{394} \:,\\
+		b_3=546 \:, & N_{\rm max}=273 \:: & & N_{\rm vac}\sim10^{507} \:.
+	\end{array}
+\end{equation*}
+The last line is the origin of the often quoted $10^{500}$. Compared with \eqref{18.5.8} the estimate lacks a factor $2^{b_3}$ if all integers are allowed, and it is too large by this factor if only the even ones are. For $b_3=180$ this is $10^{54}$, which changes the exponent but not the conclusion.
+
+A more serious problem is that the volume of a region is the number of its integer points only if a typical integer is large. With $2b_3$ integers and $N_{\rm flux}\leq N_{\rm max}$ this requires $N_{\rm max}\gg b_3$. In the third example $N_{\rm max}$ is only half of $b_3$. The extreme case is the Calabi--Yau space $X$ of \eqref{17.4.8} with the largest known Euler number, for which Taylor and Wang estimated $10^{272000}$ vacua.\footnote{W. Taylor and Y.-N. Wang, JHEP 12 (2015) 164, arXiv:1511.03209.} It has $N_{\rm max}=75852$, and the fluxes of the branes and of the three-forms together are $b_4=1819942$ integers $n_I$ with $\sum n_I^2\leq2N_{\rm max}$, if all of them are self-dual. The volume of this ball in $b_4$ dimensions, which is \eqref{18.5.13} with $\frac12b_4$ in place of $b_3$, would give $10^{140000}$. The number of integer points can be found directly. Most of the $n_I$ must be zero, and $2N_{\rm max}$ of them can be $\pm1$, so
+\begin{equation}
+	N_{\rm vac}\sim2^{2N_{\rm max}}\binom{b_4}{2N_{\rm max}}\simeq10^{272000} \:. \label{18.5.14}
+\end{equation}
+Only one flux in twelve is different from zero. The number is so large because there are so many ways to choose which ones.
+
+The numbers $10^{500}$ and $10^{272000}$ have a limited meaning. They count choices of integers, and it is assumed that each choice, or a fraction of them that does not change the exponent, has a minimum for all shapes. For large $b_4$ this is doubtful. If the conjecture on the charge in section~\hyperref[sec:18.4]{18.4} is correct, none of the $10^{272000}$ choices fixes all the shapes as long as $X$ is not singular. The sizes are not included, and neither is the question of whether the Standard Model appears in any of these vacua. On the other hand, other spaces and other string theories are missing from the count.
+
+It is known that the number is finite in the following sense. For a given family of spaces $Y$ or $X$ and a given $N_{\rm flux}$, only a finite number of integers has a solution of \eqref{18.3.11}, up to symmetries. This was proved for all shapes, including the limits in which the density can fail.\footnote{B. Bakker, T. W. Grimm, C. Schnell and J. Tsimerman, arXiv:2112.06995. That the integral in \eqref{18.5.12} is finite was proved before by Z. Lu and M. R. Douglas, arXiv:0902.3839.} It is not known whether there is a finite number of Calabi--Yau spaces. In the Type IIA theory there are even infinite series of vacua with negative energy, because some of the fluxes do not contribute to a total charge that has to vanish.\footnote{O. DeWolfe, A. Giryavets, S. Kachru and W. Taylor, JHEP 07 (2005) 066, hep-th/0505160.} The compact space becomes larger and larger along these series. Acharya and Douglas conjecture that the number is finite as soon as the volume and the vacuum energy are bounded from above and the mass of the lightest momentum mode from below.\footnote{B. S. Acharya and M. R. Douglas, hep-th/0606212.}
+
+\subsection*{The Distribution of $W_0$}
+
+If it is not possible to list the vacua, we can still ask which fraction of them has a certain property. The most important one is the size of the constant $W_0$ in \eqref{18.3.31}, because it has to be small if the weak corrections that depend on $\rho$ are to compete with it. With \eqref{18.3.12}, \eqref{17.4.17} and \eqref{18.5.7}
+\begin{equation*}
+	\lvert W_0\rvert^2=\frac{\lvert W\rvert^2}{2\operatorname{Im}\tau\,I}=\frac4{\pi\kappa_4^6}\,\frac{4\operatorname{Im}\tau\,\lvert X\rvert^2\,I}{2\operatorname{Im}\tau\,I}=\frac8{\pi\kappa_4^6}\,\lvert X\rvert^2 \:.
+\end{equation*}
+Since $\lvert X\rvert^2\leq N_{\rm flux}$, there is a largest value of $\lvert W_0\rvert$. The space without shapes has only $\overline\Omega$, so $\lvert X\rvert^2=N_{\rm flux}$ and $W_0$ is never small. With shapes, $\chi$ can carry the charge in the place of $\overline\Omega$. For the torus the integrand in the box after \eqref{18.5.9} gives the probability of $x=\lvert X\rvert^2/N_{\rm flux}$,
+\begin{equation}
+	\frac{\dif N_{\rm vac}}{\dif x}=N_{\rm vac}\,\bigl\lvert(1-4x)(3-4x)\bigr\rvert \:. \label{18.5.15}
+\end{equation}
+Figure~\ref{fig:18.5b}(b) compares it with the enumeration. At $x=\frac14$ and $x=\frac34$ one scalar is massless, and there are almost no vacua. At $x=0$ nothing special happens. The density is finite there, so the number of vacua with $\lvert X\rvert^2<x_0N_{\rm flux}$ is proportional to $x_0$.
+
+This proportionality holds in general. The condition that the complex number $X$ is close to zero restricts it to a disc in the plane, and the area of the disc is proportional to $\lvert X\rvert^2$. If $P$ does not vanish at $X=0$, the fraction of vacua with small $W_0$ is
+\begin{equation}
+	\frac{N_{\rm vac}(\lvert W_0\rvert<w)}{N_{\rm vac}}\propto\frac{\kappa_4^6\,w^2}{N_{\rm max}} \:, \label{18.5.16}
+\end{equation}
+and for the torus the factor is $\frac\pi2$. The smallest value that can be expected is thus $w\sim(N_{\rm max}/N_{\rm vac})^{1/2}\kappa_4^{-3}$. A space with $10^{308}$ vacua should contain some with $\lvert W_0\rvert\kappa_4^3<10^{-100}$. To find one of them is a different problem, which has been solved in examples (section~\hyperref[sec:18.4]{18.4}). Vacua with $W=0$ exactly, such as \eqref{18.3.18}, are not described by a density. On the torus with three equal shapes there are 2 among the 257 for $N_{\rm max}=16$.
+
+In a supersymmetric vacuum the energy \eqref{17.4.14} is proportional to $-\lvert W_0\rvert^2$. At a fixed size its distribution is therefore constant near zero, and the fraction with $\lvert\Lambda_4\rvert<\Lambda_*$ is proportional to $\Lambda_*$. If the size follows from \eqref{18.4.4}, this changes only by powers of a logarithm. For the four-forms in section~\hyperref[sec:18.2]{18.2} this uniform distribution came from the many directions of the lattice. Here it is a property of the solutions of \eqref{18.3.11}, in which the charges are no longer constants but depend on the scalars. Each of the three spaces considered by Denef, Douglas and Florea has enough vacua for an energy of $10^{-120}$, with a large margin.
+
+The same argument applies to other measured numbers. The Standard Model has about 20 constants. If a vacuum with its fields has all of them correct to 1\% with a probability of $10^{-40}$, then $10^{308}$ choices still leave $10^{148}$ vacua in which the vacuum energy is correct too. This is an argument and not a calculation. It assumes that the constants are distributed independently and without gaps, and Figure~\ref{fig:18.5a}(a) shows that gaps can occur.
+
+The energy must also be positive, and supersymmetry has to be broken. The distribution of the scale $M_{\rm s}$ at which this happens is not settled. If the fluxes themselves break it, one of the $D_iW$ is not zero at the minimum and determines $M_{\rm s}^2$. Denef and Douglas calculated for several shapes how many such vacua have a small vacuum energy, again without the sizes. One fermion must have a small mass of order $M_{\rm s}^2$, which has a probability proportional to $M_{\rm s}^2\,\dif M_{\rm s}^2$. The two scalars in its multiplet are then light too, and as for $P$ in \eqref{18.5.8} this makes the vacua rare, by the factor $M_{\rm s}^4$. Finally, both scalars have a positive mass squared only in a fraction of the cases that is itself proportional to $M_{\rm s}^4$. Together
+\begin{equation}
+	\dif N_{\rm vac}\propto M_{\rm s}^2\cdot M_{\rm s}^4\cdot M_{\rm s}^4\,\dif M_{\rm s}^2 \quad\Longrightarrow\quad N_{\rm vac}(M_{\rm s}<M_*)\propto M_*^{12} \:, \label{18.5.17}
+\end{equation}
+and almost all vacua have a high scale.\footnote{F. Denef and M. R. Douglas, JHEP 03 (2005) 061, hep-th/0411183.} If the breaking comes from an antibrane at the end of a throat, the number follows instead from \eqref{18.5.11} and depends on $M_*$ only through a logarithm. Low scales are then common. Which mechanism is realized more often is unknown.
+
+A fraction of vacua is also not yet a probability. For this we would have to know that each vacuum is realized equally often in the universe, and the counting contains no information about it. The integers are fixed in each vacuum, but they need not be the same everywhere and at all times. A membrane changes them by one unit, and the process that produces it decides which vacua occur.
+
+\section{Tunnelling and Prediction} \label{sec:18.6}
+
+The number of vacua is known only roughly, and even the exact number would not tell us in which of them we live. One condition on our vacuum is certain. Our vacuum has existed for $1.4\times10^{10}$ years, and this is not a matter of course, because a vacuum with positive energy is not the state of lowest energy. Other fluxes give lower values of $\Lambda_4$, and at large volume the potential goes to zero (section~\hyperref[sec:18.4]{18.4}). In classical physics the fields stay in a minimum forever, but in quantum mechanics they can tunnel through the barrier. The same process can also produce the vacua. If a region of one vacuum can arise inside another, many of them exist in a single universe, as Weinberg's argument in section~\hyperref[sec:18.2]{18.2} assumes.
+
+\subsection*{The Decay of a Vacuum}
+
+The fields cannot cross the barrier everywhere at the same time, because the energy of the barrier is proportional to the volume of space. A decay begins in a small region instead. Inside this bubble the vacuum energy is $\Lambda_{\rm in}$, and outside it still has the higher value $\Lambda_{\rm out}$. The two regions are separated by a wall with the tension $T$. If they differ by one unit of flux, the wall is the membrane of section~\hyperref[sec:18.2]{18.2}, and
+\begin{equation*}
+	\varepsilon=\Lambda_{\rm out}-\Lambda_{\rm in}=\Bigl(n-\frac12\Bigr)q^2 \:.
+\end{equation*}
+If they are two minima of a potential $V(\phi)$, the field crosses the barrier inside the wall. For $\varepsilon$ much smaller than the height of the barrier the tension is then $T=\int\dif\phi\,(2V)^{1/2}$, where $V$ is measured from the minima. We assume that the wall is thin compared with the radius $r$ of the bubble, and we first neglect gravity.
+
+The bubble gains energy from its volume, and its surface costs energy. A spherical wall that moves with the velocity $\dot r$ has the energy
+\begin{equation}
+	E=\frac{4\pi r^2\,T}{(1-\dot r^2)^{1/2}}-\frac{4\pi r^3}3\,\varepsilon \:. \label{18.6.1}
+\end{equation}
+A bubble that arises from the vacuum must have $E=0$. For $\dot r=0$ this is satisfied at the radius
+\begin{equation}
+	r_0=\frac{3T}\varepsilon \:. \label{18.6.2}
+\end{equation}
+A smaller bubble at rest has $E>0$, so there is a barrier between $r=0$ and $r=r_0$ (Figure~\ref{fig:18.6a}(a)). The probability of tunnelling through it contains the factor $\me^{-B}$, and since $r_0$ is the only length in the problem, the number of bubbles per volume and time is of the order\footnote{I. Yu. Kobzarev, L. B. Okun and M. B. Voloshin, Sov. J. Nucl. Phys. 20 (1975) 644. S. Coleman, Phys. Rev. D15 (1977) 2929.}
+\begin{equation}
+	\Gamma\sim\frac{\me^{-B}}{r_0^4} \:, \qquad B=\frac{27\pi^2T^4}{2\varepsilon^3} \:. \label{18.6.3}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The Lagrangian of the wall is $L=-4\pi r^2T(1-\dot r^2)^{1/2}+\frac{4\pi}3r^3\varepsilon$, and its momentum is
+		\begin{equation*}
+			p=\frac{\partial L}{\partial\dot r}=\frac{4\pi r^2T\,\dot r}{(1-\dot r^2)^{1/2}} \:.
+		\end{equation*}
+		For $E=0$ equation \eqref{18.6.1} gives $(1-\dot r^2)^{1/2}=r_0/r$, and
+		\begin{equation*}
+			p^2=(4\pi r^2T)^2\Bigl(\frac{r^2}{r_0^2}-1\Bigr) \:.
+		\end{equation*}
+		Under the barrier $p$ is imaginary. The amplitude is $\me^{-\int\dif r\,\lvert p\rvert}$, and its square has the exponent
+		\begin{equation*}
+			B=2\int_0^{r_0}\dif r\,4\pi r^2T\Bigl(1-\frac{r^2}{r_0^2}\Bigr)^{1/2}=\frac{\pi^2}2\,T\,r_0^3=\frac{27\pi^2T^4}{2\varepsilon^3} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent After its creation the bubble keeps $E=0$. With $(1-\dot r^2)^{1/2}=r_0/r$ and $r=r_0$ at $t=0$ the solution is
+\begin{equation}
+	r^2-t^2=r_0^2 \:. \label{18.6.4}
+\end{equation}
+The wall accelerates and approaches the velocity of light, and all the energy set free in the volume goes into its motion. The light emitted by the wall is hardly faster than the wall itself, so an observer outside sees the bubble only shortly before it arrives. The surface \eqref{18.6.4} is invariant under Lorentz transformations. This must be so, because the vacuum outside has no preferred frame in which the bubble could be at rest.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.93\textwidth]{figure/fig_18_6x_a.pdf}
+	\caption{(a) The energy \eqref{18.6.1} of a bubble at rest. (b) The wall of the bubble in imaginary time (red) and in real time (blue). The dashed lines are the light cone.}
+	\label{fig:18.6a}
+\end{figure}
+
+The motion under the barrier has the same form in the imaginary time $\tau=\mi t$, namely $r^2+\tau^2=r_0^2$. This is a three-sphere in four-dimensional Euclidean space, and it joins the hyperboloid \eqref{18.6.4} at $t=0$ (Figure~\ref{fig:18.6a}(b)). The exponent $B$ is the Euclidean action of this sphere. A ball of radius $r$ in four dimensions has the volume $\frac12\pi^2r^4$ and the surface $2\pi^2r^3$, so the action is
+\begin{equation}
+	B(r)=2\pi^2r^3\,T-\frac{\pi^2}2\,r^4\,\varepsilon \:. \label{18.6.5}
+\end{equation}
+Its derivative is zero at $r=r_0$, and $B(r_0)$ is the exponent in \eqref{18.6.3}. In this form the calculation can be extended to curved spacetime.
+
+\subsection*{The Influence of Gravity}
+
+Each side of the wall is a maximally symmetric space whose curvature is determined by its vacuum energy. With $\dif\Omega_3^2$ for the unit three-sphere, the Euclidean metric with the symmetry of the bubble and its field equation are
+\begin{equation}
+	\dif s^2=\dif\xi^2+r(\xi)^2\,\dif\Omega_3^2 \:, \qquad r'^2=1-\frac{\kappa_4^2\Lambda_4}3\,r^2 \:. \label{18.6.6}
+\end{equation}
+For $\Lambda_4=0$ this is flat space with $r=\xi$. For $\Lambda_4>0$ it is a four-sphere with $r=\ell\sin(\xi/\ell)$, the Euclidean form of de Sitter space, and for $\Lambda_4<0$ the function is $r=\ell\sinh(\xi/\ell)$, the Euclidean form of anti-de Sitter space. In both cases $\ell^2=3/(\kappa_4^2\lvert\Lambda_4\rvert)$. For the bubble we cut a ball out of the outer space and put a ball of the inner space with the same radius $r_0$ in its place. The exponent is the resulting change of the Euclidean action,\footnote{S. Coleman and F. De Luccia, Phys. Rev. D21 (1980) 3305.}
+\begin{equation}
+	B(r_0)=2\pi^2r_0^3\,T-\frac{12\pi^2}{\kappa_4^2}\int_0^{r_0}\dif r\,r\,\bigl(r'_{\rm in}-r'_{\rm out}\bigr) \:, \label{18.6.7}
+\end{equation}
+where $r'_{\rm in}$ and $r'_{\rm out}$ are the functions of $r$ that \eqref{18.6.6} gives for the two vacuum energies.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The curvature of the metric \eqref{18.6.6} is $\mathbf R=-6r''/r+6(1-r'^2)/r^2$, and the unit three-sphere has the volume $2\pi^2$. The Euclidean action with the wall is
+		\begin{align*}
+			\mathbf S_{\rm E}&=2\pi^2\int\dif\xi\,r^3\Bigl(\Lambda_4-\frac{\mathbf R}{2\kappa_4^2}\Bigr)+2\pi^2r_0^3\,T\\
+			&\eqs{1}2\pi^2\int\dif\xi\,\Bigl[r^3\Lambda_4-\frac3{\kappa_4^2}\bigl(r\,r'^2+r\bigr)\Bigr]+2\pi^2r_0^3\,T\\
+			&\eqs{2}-\frac{12\pi^2}{\kappa_4^2}\int\dif\xi\,r\,r'^2+2\pi^2r_0^3\,T \:.
+		\end{align*}
+		At (1) we integrated $r^2r''$ by parts, and at (2) we used $r^2\Lambda_4=3(1-r'^2)/\kappa_4^2$. The outer space beyond the wall is the same with and without the bubble. With $\dif\xi\,r'=\dif r$ the difference of the two actions is therefore
+		\begin{equation*}
+			B(r_0)=2\pi^2r_0^3\,T-\frac{12\pi^2}{\kappa_4^2}\int_0^{r_0}\dif r\,r\,\bigl(r'_{\rm in}-r'_{\rm out}\bigr) \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The radius is again the one at which $B(r_0)$ is stationary. The condition $\dif B/\dif r_0=0$ relates the tension of the wall to a jump of $r'$,
+\begin{equation}
+	6\pi^2r_0^2\,T=\frac{12\pi^2}{\kappa_4^2}\,r_0\,\bigl(r'_{\rm in}-r'_{\rm out}\bigr) \quad\Longrightarrow\quad r'_{\rm in}-r'_{\rm out}=\frac12\,\kappa_4^2\,T\,r_0 \:. \label{18.6.8}
+\end{equation}
+The field equations at the position of the wall, where the wall is a source of curvature, give the same jump.
+
+By \eqref{18.6.6} we also have $r'^2_{\rm in}-r'^2_{\rm out}=\frac13\kappa_4^2\varepsilon r_0^2$. Together with \eqref{18.6.8} this gives the two slopes and the radius,
+\begin{equation}
+	\frac{r'_{\rm in}}{r_0}=\frac\varepsilon{3T}+\frac{\kappa_4^2T}4 \:, \qquad \frac{r'_{\rm out}}{r_0}=\frac\varepsilon{3T}-\frac{\kappa_4^2T}4 \:, \qquad \frac1{r_0^2}=\frac{\kappa_4^2\Lambda_{\rm out}}3+\Bigl(\frac\varepsilon{3T}-\frac{\kappa_4^2T}4\Bigr)^2 \:. \label{18.6.9}
+\end{equation}
+For $\kappa_4\to0$ the radius is \eqref{18.6.2}. The exponent is\footnote{Written in terms of $\varepsilon$, $T$ and $\Lambda_{\rm out}+\Lambda_{\rm in}$ this is the formula of S. J. Parke, Phys. Lett. B121 (1983) 313.}
+\begin{equation}
+	B=\frac{12\pi^2}{\kappa_4^4}\Bigl(\frac{1-r'_{\rm out}}{\Lambda_{\rm out}}-\frac{1-r'_{\rm in}}{\Lambda_{\rm in}}\Bigr) \:. \label{18.6.10}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We calculate the integral in \eqref{18.6.7} for each of the two spaces and eliminate $\Lambda_4$ with \eqref{18.6.6}:
+		\begin{equation*}
+			\frac{12\pi^2}{\kappa_4^2}\int_0^{r_0}\dif r\,r\,\Bigl(1-\frac{\kappa_4^2\Lambda_4}3\,r^2\Bigr)^{1/2}=\frac{12\pi^2}{\kappa_4^4}\,\frac{1-r'^3}{\Lambda_4}=\frac{4\pi^2r_0^2}{\kappa_4^2}\,\frac{1-r'^3}{1-r'^2}=\frac{4\pi^2r_0^2}{\kappa_4^2}\Bigl(r'+\frac1{1+r'}\Bigr) \:.
+		\end{equation*}
+		By \eqref{18.6.8} the wall contributes $2\pi^2r_0^3T=4\pi^2r_0^2\,(r'_{\rm in}-r'_{\rm out})/\kappa_4^2$, which cancels the terms linear in $r'$:
+		\begin{equation*}
+			B=\frac{4\pi^2r_0^2}{\kappa_4^2}\Bigl(\frac1{1+r'_{\rm out}}-\frac1{1+r'_{\rm in}}\Bigr)\eqs{1}\frac{12\pi^2}{\kappa_4^4}\Bigl(\frac{1-r'_{\rm out}}{\Lambda_{\rm out}}-\frac{1-r'_{\rm in}}{\Lambda_{\rm in}}\Bigr) \:.
+		\end{equation*}
+		At (1) we used $r_0^2=3(1-r'^2)/\kappa_4^2\Lambda_4$ for each space. For $\Lambda_4=0$ the slope is $r'=1$, and $(1-r')/\Lambda_4$ stands for its limit $\kappa_4^2r_0^2/6$.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent We first apply \eqref{18.6.9} and \eqref{18.6.10} to flat space, $\Lambda_{\rm out}=0$, which can only decay to a vacuum with $\Lambda_{\rm in}=-\varepsilon$. The result is
+\begin{equation}
+	r_0=\frac{3T}\varepsilon\,\frac1{1-T^2/T_{\rm c}^2} \:, \qquad B=\frac{27\pi^2T^4}{2\varepsilon^3}\,\frac1{(1-T^2/T_{\rm c}^2)^2} \:, \qquad T_{\rm c}=\frac2{\kappa_4}\Bigl(\frac\varepsilon3\Bigr)^{1/2}=\frac2{\kappa_4^2\,\ell_{\rm in}} \:. \label{18.6.11}
+\end{equation}
+Gravity makes the decay slower, and for $T\geq T_{\rm c}$ the vacuum does not decay at all. The reason is the condition $E=0$. In flat space the volume of a large ball grows faster than its surface, so a large enough bubble can compensate any tension. In a space of negative curvature the volume of a large ball grows only in proportion to its surface. If $T$ is too large, no radius is sufficient.
+
+If the outer vacuum has negative energy as well, the outer space reaches to infinity only for $r'_{\rm out}>0$, and by \eqref{18.6.9} a decay then requires
+\begin{equation}
+	T<\frac2{\kappa_4^2}\Bigl(\frac1{\ell_{\rm in}}-\frac1{\ell_{\rm out}}\Bigr) \:. \label{18.6.12}
+\end{equation}
+The right-hand side is known from supersymmetry. A supersymmetric vacuum has $1/\ell=\kappa_4^2\,\me^{K/2}\lvert W\rvert$ by \eqref{17.4.14}, and for a wall between two such vacua the supersymmetry algebra gives the BPS bound\footnote{M. Cveti\v{c}, S. Griffies and S.-J. Rey, arXiv:hep-th/9201007. If $W$ passes through zero inside the wall, the values of $\me^{K/2}\lvert W\rvert$ on the two sides are added.}
+\begin{equation}
+	T\geq2\,\Bigl\lvert\Delta\bigl(\me^{K/2}\lvert W\rvert\bigr)\Bigr\rvert=\frac2{\kappa_4^2}\,\Bigl\lvert\Delta\frac1\ell\Bigr\rvert \:, \label{18.6.13}
+\end{equation}
+where $\Delta$ is the difference between the two sides. If $W$ does not pass through zero, the tension of a BPS wall is the limiting value in \eqref{18.6.12}, for which $r_0\to\infty$. The wall is then flat and at rest, and it can separate the two vacua forever. Supersymmetric vacua are thus stable, and a vacuum with $\Lambda_4\leq0$ can decay to another vacuum only if there is a wall whose tension is below the BPS value.
+
+Whether a vacuum can lose a unit of flux therefore depends on the ratio of the charge of the membrane to its tension. We take a flat vacuum of the model \eqref{18.2.8}, in which all scalar fields are held fixed. For a membrane of charge $q$ the condition $T<T_{\rm c}$ is
+\begin{equation}
+	q^2>\frac3{4n-2}\,\kappa_4^2T^2 \:. \label{18.6.14}
+\end{equation}
+The membranes of \eqref{18.2.6} have $q^2=2\kappa_4^2T^2$ and satisfy it for every $n$. If the charge were smaller at the same tension, the flux would be stable. In a supersymmetric vacuum the scalar fields change together with the flux. They contribute to the tension, and the wall as a whole obeys \eqref{18.6.13}.\footnote{A. Ceresole, G. Dall'Agata, A. Giryavets, R. Kallosh and A. Linde, arXiv:hep-th/0605266.}
+
+\subsection*{De Sitter Space and the Longest Lifetime}
+
+For $\Lambda_{\rm out}>0$ the last equation in \eqref{18.6.9} has a solution for any tension. The outer space is now a four-sphere with a finite volume, and $r'_{\rm out}$ can be negative. The equator then belongs to the part that is cut out, and only a small cap of the sphere remains (Figure~\ref{fig:18.6b}(a)). The outer integral in \eqref{18.6.7} then runs to the equator and back to $r_0$, and \eqref{18.6.10} is unchanged. A de Sitter vacuum thus decays whenever a wall to a vacuum of lower energy exists. Since $r'_{\rm out}\geq-1$, and the second term in \eqref{18.6.10} is never positive, the exponent is limited,
+\begin{equation}
+	B<S_{\rm dS} \:, \qquad S_{\rm dS}=\frac{24\pi^2}{\kappa_4^4\Lambda_{\rm out}} \:. \label{18.6.15}
+\end{equation}
+
+The quantity $S_{\rm dS}$ is an entropy. An observer in de Sitter space is surrounded by a horizon at the distance $\ell$, because the expansion carries everything beyond it away faster than its light can approach. In the coordinates of this observer the metric contains the function $f=1-r^2/\ell^2$, and as for a black hole \eqref{bh.1.6} the horizon has a temperature,
+\begin{equation}
+	T_{\rm dS}=\frac{\lvert f'(\ell)\rvert}{4\pi}=\frac1{2\pi\ell} \:, \qquad S_{\rm dS}=\frac{4\pi\ell^2}{4G_{\rm N}}=\frac{8\pi^2\ell^2}{\kappa_4^2}=\frac{24\pi^2}{\kappa_4^4\Lambda_4} \:. \label{18.6.16}
+\end{equation}
+Here the entropy is a quarter of the area of the horizon, as in \eqref{bh.1.7}, and $\kappa_4^2=8\pi G_{\rm N}$.\footnote{G. W. Gibbons and S. W. Hawking, Phys. Rev. D15 (1977) 2738.} For the observed vacuum energy with $\ell\approx1.7\times10^{26}$\,m the temperature is $2\times10^{-30}$\,K and the entropy is $S_{\rm dS}\approx3\times10^{122}$.
+
+A system with the finite entropy $S$ returns to an improbable state after a time of order $\me^S$, simply by its thermal fluctuations. By \eqref{18.6.15} a de Sitter vacuum decays before this time has passed.\footnote{S. Kachru, R. Kallosh, A. Linde and S. P. Trivedi, arXiv:hep-th/0301240.} The entropy also determines the reverse process. If $\Lambda_{\rm in}$ is positive, the same Euclidean space describes a bubble of the higher vacuum inside the lower one, and only the action of the original vacuum, which is $-S$, is different. The two rates are related by
+\begin{equation}
+	\frac{\Gamma_{\rm in\to out}}{\Gamma_{\rm out\to in}}\simeq\me^{S_{\rm out}-S_{\rm in}} \:, \label{18.6.17}
+\end{equation}
+which is the relation between the rates of a process and its reverse in thermal equilibrium. The lower vacuum has the larger entropy, so a transition to a higher energy is very rare, but it occurs. A vacuum with $\Lambda_4\leq0$ has no such way back.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.93\textwidth]{figure/fig_18_6x_b.pdf}
+	\caption{(a) The part of the four-sphere that remains outside of the bubble (shaded), for the decay of a de Sitter vacuum to flat space through a wall (red) of small and of large tension. Only two of the four dimensions are drawn. (b) The exponent \eqref{18.6.10} for four values of $\Lambda_{\rm out}$. The points are the membranes of \eqref{18.2.6} in a flat vacuum with $n$ units of flux.}
+	\label{fig:18.6b}
+\end{figure}
+
+The lifetime has to be compared with the age of the universe $t_0$. No bubble has reached us, so the expected number of bubbles in our past, which is of order $\Gamma t_0^4$, cannot be large. By \eqref{18.6.3} this requires
+\begin{equation}
+	B\gtrsim4\ln\frac{t_0}{r_0}=555-4\ln\frac{r_0}{\kappa_4} \:. \label{18.6.18}
+\end{equation}
+We compare this with the decay through the membranes of section~\hyperref[sec:18.2]{18.2}. The observed vacuum energy is negligible compared with $\varepsilon$, so \eqref{18.6.11} for flat space can be used. With $\varepsilon=(n-\frac12)q^2$ and $T=q/2^{1/2}\kappa_4$ it becomes
+\begin{equation}
+	B=\frac{432\pi^2}{(2n-1)(8n-7)^2}\,\frac1{(\kappa_4^2q)^2} \:, \qquad r_0=\frac{12\cdot2^{1/2}}{(8n-7)\,\kappa_4^2q}\,\kappa_4 \:. \label{18.6.19}
+\end{equation}
+For $\kappa_4^2q=0.05$ the exponent is $7000$ for $n=2$ and $1200$ for $n=3$, but only $390$ for $n=4$ and $92$ for $n=6$, where $r_0\approx8\kappa_4$. A flux of four units thus decays too fast. In Figure~\ref{fig:18.2d} a hundred and sixty fluxes with this charge were necessary, with $\langle n^2\rangle=5$ on average. Among so many integers there are on average 18 with $\lvert n\rvert\geq4$, and such a vacuum would not have reached the present age of the universe.
+The charge \eqref{18.2.7} is much smaller at weak coupling and in a larger compact space, and $B\propto g^{-4}(R/\alpha'^{1/2})^{12}$. For $g=0.1$ and $R=3\alpha'^{1/2}$ we have $\kappa_4^2q=2.7\times10^{-6}$. Even $n=100$ then gives $B=5\times10^6$, with a bubble that is 17 times larger than $R$, so that the description in four dimensions is consistent. These numbers are estimates, since they assume that the scalar fields do not change across the wall. They show that a long life is not a general property of the vacua. It is found where the coupling is weak and the compact space is large, and there the calculations are also reliable.
+
+The other decay is the one to large volume. The vacuum energy goes to zero there, and for $\Lambda_{\rm in}=0$ equation \eqref{18.6.10} gives
+\begin{equation}
+	B=\frac{S_{\rm dS}}{\bigl(1+4\Lambda_{\rm out}/3\kappa_4^2T^2\bigr)^2} \:. \label{18.6.20}
+\end{equation}
+The scalar field that measures the size changes by about $1/\kappa_4$ across the barrier, so with the height $V_{\max}$ of the barrier the tension is $T\sim V_{\max}^{1/2}/\kappa_4$. The bracket is close to one for $V_{\max}\gg\Lambda_{\rm out}$. With the observed $\Lambda_4$ this is true for any realistic barrier, so that $B\simeq S_{\rm dS}\approx3\times10^{122}$, and our vacuum would reach almost the longest possible lifetime.
+If the vacuum energy is larger, the barrier can be so broad that the wall is not thin. In this case a whole region of size $\ell$ fluctuates to the top of the barrier, and the exponent is the difference of the two entropies,\footnote{S. W. Hawking and I. G. Moss, Phys. Lett. B110 (1982) 35. This process dominates if $\lvert\partial^2V/\partial\phi^2\rvert\leq\frac43\kappa_4^2V$ at the maximum. For the sphere the left-hand side is larger by a factor of $1.1$, so the formula is still a good approximation.}
+\begin{equation*}
+	B=\frac{24\pi^2}{\kappa_4^4}\Bigl(\frac1{\Lambda_4}-\frac1{V_{\max}}\Bigr) \:.
+\end{equation*}
+The sphere of section~\hyperref[sec:18.1]{18.1} with $n=21$ has $\kappa_4^4\Lambda_4=1.6\times10^{-7}$ and $\kappa_4^4V_{\max}=5.4\times10^{-7}$, and $B\approx1\times10^9$. This is far less than for our vacuum but still far above the bound \eqref{18.6.18}.
+
+\subsection*{Predictions}
+
+The vacua are reached by the same transitions. A region with $\Lambda_4>0$ expands as $\me^{Ht}$ with $H=1/\ell$. A bubble that arises in it grows almost with the velocity of light, but because of the expansion it finally covers only the region that had the radius $1/H$ when the bubble was created. The fraction of space that no bubble has covered therefore decreases as $\exp(-4\pi\Gamma t/3H^3)$, and the volume of this uncovered region changes as
+\begin{equation}
+	\exp\Bigl[\Bigl(3H-\frac{4\pi\Gamma}{3H^3}\Bigr)t\Bigr] \:. \label{18.6.21}
+\end{equation}
+For $\Gamma<9H^4/4\pi$ the volume in the old vacuum grows although the vacuum decays all the time.\footnote{A. H. Guth and E. J. Weinberg, Nucl. Phys. B212 (1983) 321. The subject is reviewed in A. H. Guth, arXiv:hep-th/0702178.} The inflation never ends as a whole, and an unlimited number of bubbles arises. Inside a bubble with positive energy the process continues, and by \eqref{18.6.17} higher vacua appear too. In the course of time every vacuum that can be reached through a chain of transitions is realized in some region (Figure~\ref{fig:18.6c}). Regions with $\Lambda_{\rm in}<0$ collapse after a time of order $\ell_{\rm in}$. The existence of many vacua side by side, which Weinberg's argument needs, thus follows if a single vacuum with positive energy lives long enough.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.95\textwidth]{figure/fig_18_6x_c.pdf}
+	\caption{Schematic. (a) A potential with three vacua and a direction to large volume (4), with some of the possible decays. (b) The resulting spacetime, drawn such that light moves at $45^\circ$ and the infinite future is the upper edge. The regions 3 have negative vacuum energy and end in a collapse.}
+	\label{fig:18.6c}
+\end{figure}
+
+How often a vacuum occurs is a more difficult question. Every vacuum occurs infinitely often, and a ratio of two infinite numbers depends on the order in which we count. Half of the integers are odd, but in the order $1,3,2,5,7,4,\dots$ two thirds of them are. In the same way, the result for the bubbles depends on how the counting is stopped at a finite time, and the theory has not yet provided a rule. This is the measure problem. The number of vacua alone is therefore not a probability, and a statistical argument has to assume that the measure does not prefer certain values of the quantity in question.
+
+Some predictions do not depend on the measure. If our universe began as a bubble, the space inside consists of the hyperboloids $t^2-\mathbf x^2=s^2$ in the light cone of Figure~\ref{fig:18.6a}(b), on which the density is constant. With $\mathbf x^2=s^2\sinh^2u$ the flat metric is
+\begin{equation}
+	\dif s^2_4=-\dif s^2+s^2\,\bigl(\dif u^2+\sinh^2u\,\dif\Omega_2^2\bigr) \:, \label{18.6.22}
+\end{equation}
+an expanding universe whose space has constant negative curvature. With gravity a scale factor $a(s)^2$ takes the place of $s^2$, but the curvature is still negative. A period of inflation after the tunnelling makes the curvature small, and no curvature has been observed so far. If a positive curvature were measured that is larger than the density fluctuations can explain, an origin in a bubble would be excluded.\footnote{M. Kleban and M. Schillo, arXiv:1202.5037. A. H. Guth and Y. Nomura, arXiv:1203.6876.}
+
+Relations between constants are another example. The couplings $g_4^2$ and $\kappa_4^2$ of section~\hyperref[sec:18.1]{18.1} are different in every vacuum, but their ratio $g_6^2/\kappa^2$ is not. In a compactification of the weakly coupled heterotic string with gauge groups of level one both couplings contain the same volume, and by \eqref{14.3.2}
+\begin{equation}
+	\frac{g_4^2}{\kappa_4^2}=\frac{g_{\rm YM}^2}{\kappa^2}=\frac4{\alpha'} \:. \label{18.6.23}
+\end{equation}
+Since the strength of gravity and of the gauge forces is known, the string scale $1/\alpha'^{1/2}$ would have to be of order $10^{18}$\,GeV in each of these vacua, whatever their fluxes are.
+
+For a quantity that varies from vacuum to vacuum, only its distribution can be compared with observation. If observers are possible only in a part of its range, we expect a typical value of this part. The bound \eqref{18.2.1} is an argument of this kind. Such an argument cannot explain why a quantity is much smaller than observers need. The angle $\theta$ of the strong interactions is below $10^{-10}$, but no reason is known why life would need such a small value. The proton lives longer than $10^{34}$ years, and $10^{16}$ years would be enough to protect us from the radiation of its decay. In a random collection of vacua such values would be extremely rare. They point to a symmetry or a dynamical reason, for instance a light scalar, the axion, that takes $\theta$ to zero (section~\hyperref[sec:19.2]{19.2}), and it would have to be present in most of the vacua that permit observers.
+
+Banks, Dine and Gorbatov concluded from these examples that a random distribution of all constants is already in conflict with observation. They also doubted the vacua themselves.\footnote{T. Banks, M. Dine and E. Gorbatov, arXiv:hep-th/0309170. The other view is presented in J. Polchinski, arXiv:hep-th/0603249.} The potential $V$ belongs to an effective theory in four dimensions, and this theory fails in the regions to which a de Sitter vacuum decays, at the end of a collapse or at large volume. For anti-de Sitter space the dual field theory is an exact definition (chapter~\hyperref[cha:15]{\ref*{cha:15}}), but none is known for a vacuum with positive energy. In the other view the bubbles and the membranes are ordinary processes at low curvature, where the effective theory is reliable, and an exact formulation will have to reproduce them. The existence of the many vacua is supported by calculations in controlled approximations, but it is not proved.
+
+The arguments with distributions use the frequency of the vacua, which is known only in part. A property that all vacua have in common needs neither a distribution nor a measure, and a single observation could contradict it. The relation \eqref{18.6.23} is common to one class of vacua. To find a property that is common to all of them, we have to ask which theories do not occur among the vacua at all.

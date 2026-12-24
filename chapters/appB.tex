@@ -1,0 +1,265 @@
+\chapter{Representations} \label{cha:B}
+
+The states of a string at one mass level are transformed into each other by rotations, and those of the heterotic string also by gauge transformations. To find the particles, one divides the states into sets that do not mix. This is the addition of angular momenta of quantum mechanics, extended to rotations in more than three dimensions and to groups such as $SU(5)$ and $E_{8}$.
+
+\section{Tensors} \label{sec:B.1}
+
+Two vectors $u_{i}$ and $v_{j}$ in three dimensions have nine products $u_{i}v_{j}$, which can be written as
+\begin{equation}
+	u_{i}v_{j}=\tfrac13\delta_{ij}\,u_{k}v_{k}+\tfrac12\bigl(u_{i}v_{j}-u_{j}v_{i}\bigr)
+	+\Bigl[\tfrac12\bigl(u_{i}v_{j}+u_{j}v_{i}\bigr)-\tfrac13\delta_{ij}\,u_{k}v_{k}\Bigr] \:. \label{B.1.1}
+\end{equation}
+The first term contains one number, the scalar product. The second is antisymmetric and has three independent components, those of the cross product. The third is symmetric with vanishing trace and has $6-1=5$. A rotation acts on both indices in the same way, so a symmetric tensor stays symmetric and a trace stays the same number, and the three terms do not mix. In quantum mechanics this is the addition of two angular momenta $j=1$. The result is $j=0,1,2$, with $2j+1=1,3,5$ states, and one writes
+\begin{equation}
+	\mathbf{3}\times\mathbf{3}=\mathbf{1}+\mathbf{3}+\mathbf{5} \:. \label{B.1.2}
+\end{equation}
+
+A set of states that the rotations transform into each other is a representation. It is irreducible if it does not contain a smaller set of this kind. A bold number denotes an irreducible representation by its dimension, the number of its states, and $\mathbf{1}$ is a singlet, a state that does not change. In the product $\times$ the states are pairs, one from each factor, so the dimensions multiply, $3\cdot3=9$. The sum $+$ says that the states divide into sets that do not mix, so the dimensions add, $9=1+3+5$.
+
+The decomposition \eqref{B.1.1} uses only that $\delta_{ij}$ and $\epsilon_{ijk}$ have the same components in every rotated frame. The rotations $SO(n)$ in $n$ dimensions have the invariant tensors $\delta_{ij}$ and $\epsilon_{i_{1}\cdots i_{n}}$, and the procedure is the same for them: separate the symmetric and antisymmetric parts, subtract the traces, and count the components that remain. For two vectors this gives
+\begin{equation}
+	\mathbf{n}\times\mathbf{n}=[0]+[2]+(2)\:,\qquad
+	n^{2}=1+\frac{n(n-1)}{2}+\Bigl(\frac{n(n+1)}{2}-1\Bigr) \:. \label{B.1.3}
+\end{equation}
+Here $(2)$ is the traceless symmetric tensor, and $[k]$ denotes the antisymmetric tensor with $k$ indices. Its indices must all be different, and their order changes only the sign, so $[k]$ has $\binom{n}{k}$ components. In particular, $[0]$ is a singlet and $[1]$ is the vector.
+
+These tensors describe the polarizations of massless particles. The momentum of the particle distinguishes one direction in space, and in $D$ dimensions the rotations $SO(D-2)$ of the transverse directions remain. In ten dimensions this is $SO(8)$. Its vector is written $\mathbf{8}_{v}$, since we shall find two more representations with eight states. The polarizations of the massless NS--NS states are products of a left-moving and a right-moving vector,
+\begin{equation}
+	\mathbf{8}_{v}\times\mathbf{8}_{v}=[0]+[2]+(2)=\mathbf{1}+\mathbf{28}+\mathbf{35} \:, \label{B.1.4}
+\end{equation}
+and the three parts are the dilaton, the antisymmetric tensor $B_{\mu\nu}$ and the graviton. In the bosonic string the same formula with $n=24$ gives $\mathbf{1}+\mathbf{276}+\mathbf{299}$.
+
+The tensor $\epsilon$ relates antisymmetric tensors with different numbers of indices. The dual of $F_{i_{1}\cdots i_{k}}$,
+\begin{equation}
+	\tilde F_{j_{1}\cdots j_{n-k}}=\frac{1}{k!}\,\epsilon_{i_{1}\cdots i_{k}j_{1}\cdots j_{n-k}}F_{i_{1}\cdots i_{k}} \:, \label{B.1.5}
+\end{equation}
+has as its components those of $F$ with the complementary set of indices, for example $\tilde F_{k+1\cdots n}=F_{1\cdots k}$, up to signs. It contains the same information and rotates as a tensor, so $[n-k]$ and $[k]$ are the same representation. For $n=3$ this turns the antisymmetric tensor of \eqref{B.1.1} into the vector $\mathbf{3}$.
+
+For $n=2k$ the dual of $[k]$ is again a $[k]$, and one can require that a tensor is equal to its dual up to a factor. The dual of the dual is
+\begin{equation*}
+	\tilde{\tilde F}=(-1)^{k}F\ \ \text{in}\ SO(2k)\:,\qquad \tilde{\tilde F}=-(-1)^{k}F\ \ \text{in}\ SO(2k-1,1)\:.
+\end{equation*}
+For $k=4$ in $SO(8)$ this is $\tilde{\tilde F}=F$, so $\tilde F=\pm F$ are both possible, and the 70 components divide into a self-dual and an anti-self-dual tensor,
+\begin{equation}
+	[4]=[4]_{+}+[4]_{-}=\mathbf{35}_{+}+\mathbf{35}_{-} \:. \label{B.1.6}
+\end{equation}
+For $k=5$ in $SO(9,1)$ again $\tilde{\tilde F}=F$, and the $\binom{10}{5}=252$ components form two real tensors $[5]_{+}$ and $[5]_{-}$ with 126 components each, and the five-form field strength of the IIB theory is one of them. In $SO(10)$ without time $\tilde{\tilde F}=-F$ and $\tilde F=\pm\mi F$, so the two halves are complex and conjugate to each other. The label $+$ or $-$ depends on the sign chosen for $\epsilon$.
+
+For larger representations it is easier to compare spins than components. When two angular momenta are added, the eigenvalues of $J_{3}$ are $m=m_{1}+m_{2}$. For the nine states of \eqref{B.1.2} this gives
+\begin{equation*}
+	m=2,1^{2},0^{3},-1^{2},-2=\underbrace{2,1,0,-1,-2}_{\mathbf{5}}\;+\;\underbrace{1,0,-1}_{\mathbf{3}}\;+\;\underbrace{0}_{\mathbf{1}}\:,
+\end{equation*}
+where the exponent is the number of states. In Figure~\ref{fig:B.1} every line of constant $m$ holds as many states on the left as on the right. In $SO(8)$ the rotations in the four planes $(2,3)$, $(4,5)$, $(6,7)$, $(8,9)$ commute, and a state can have a definite spin in each of them. The list $(w_{1},w_{2},w_{3},w_{4})$ of these spins is the weight of the state. The combinations $e^{2}\pm\mi e^{3}$ of two unit vectors have spin $\pm1$ in the first plane and 0 in the others, so the eight weights of $\mathbf{8}_{v}$ are
+\begin{equation}
+	(\pm1,0,0,0)\:,\quad(0,\pm1,0,0)\:,\quad(0,0,\pm1,0)\:,\quad(0,0,0,\pm1) \:. \label{B.1.7}
+\end{equation}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.62\textwidth]{figure/fig_B_1.pdf}
+	\caption{The nine states of $\mathbf{3}\times\mathbf{3}$. On the left they are the points $(m_1,m_2)$, turned so that states with the same $m=m_1+m_2$ lie on one horizontal line. On the right the same values of $m$ are divided into the sets $\mathbf{5}$, $\mathbf{3}$ and $\mathbf{1}$. A dot there stands for one state with this $m$, in general a combination of the points on the left.}
+	\label{fig:B.1}
+\end{figure}
+
+In a product of two states $w=w_{1}+w_{2}$, and a representation is determined by the list of its weights, so every decomposition can be found by dividing a list. An antisymmetric combination $u_{i}v_{j}-u_{j}v_{i}$ needs two different states and is counted once for each pair. With an exponent for the number of states, as before, and including all permutations of the entries, \eqref{B.1.4} is
+\begin{align*}
+	\mathbf{8}_{v}\times\mathbf{8}_{v}:&\quad (\pm2,0,0,0)\:,\ (\pm1,\pm1,0,0)^{2}\:,\ (0,0,0,0)^{8}\:, &&8+2\cdot24+8=64\:,\\
+	[2]:&\quad (\pm1,\pm1,0,0)\:,\ (0,0,0,0)^{4}\:, &&24+4=28\:,\\
+	[0]:&\quad (0,0,0,0)\:, &&1\:,\\
+	(2):&\quad (\pm2,0,0,0)\:,\ (\pm1,\pm1,0,0)\:,\ (0,0,0,0)^{3}\:, &&8+24+3=35\:.
+\end{align*}
+
+\section{Spinors} \label{sec:B.2}
+
+The weights of tensors are integers. For a spin $\frac12$ in three dimensions $m=\pm\frac12$, and the rotations in $n$ dimensions have representations with half-integer weights as well. They are constructed from matrices that satisfy
+\begin{equation}
+	\Gamma^{i}\Gamma^{j}+\Gamma^{j}\Gamma^{i}=2\delta^{ij} \:. \label{B.2.1}
+\end{equation}
+The matrices $\Sigma^{ij}=-\frac{\mi}{4}[\Gamma^{i},\Gamma^{j}]$ then have the commutators of the generators of rotations, and under these rotations $\Gamma^{i}$ transforms as a vector. In three dimensions $\Gamma^{i}$ are the Pauli matrices and $\Sigma^{12}=\frac12\sigma_{3}$ is the usual spin. In eight dimensions we combine the two matrices of each plane,
+\begin{gather}
+	\Gamma^{a\pm}=\tfrac12\bigl(\Gamma^{2a}\pm\mi\Gamma^{2a+1}\bigr)\:,\qquad a=1,\dots,4\:, \nonumber\\
+	\{\Gamma^{a+},\Gamma^{b-}\}=\delta^{ab}\:,\qquad \{\Gamma^{a+},\Gamma^{b+}\}=\{\Gamma^{a-},\Gamma^{b-}\}=0 \:. \label{B.2.2}
+\end{gather}
+These are the relations of the raising and lowering operators of four independent systems with two states each. The spin in the plane $a$ is
+\begin{equation}
+	S_{a}=\Sigma^{2a,2a+1}=\Gamma^{a+}\Gamma^{a-}-\tfrac12 \:. \label{B.2.3}
+\end{equation}
+The operator $\Gamma^{a+}\Gamma^{a-}$ has the eigenvalues 0 and 1, so $S_{a}$ has the eigenvalues $s_{a}=\pm\frac12$. Starting from the state with all $s_{a}=-\frac12$, the operators $\Gamma^{a+}$ generate the $2^{4}=16$ states
+\begin{equation}
+	\lvert s_{1},s_{2},s_{3},s_{4}\rangle\:,\qquad s_{a}=\pm\tfrac12 \:. \label{B.2.4}
+\end{equation}
+In $n=2k$ dimensions there are $k$ planes and $2^{k}$ states. This gives 32 states for the five planes of ten dimensions and 256 for $SO(16)$. The zero modes of the world-sheet fermions satisfy \eqref{B.2.1} up to a normalization, and for this reason the R ground states are spinors.
+
+The 16 states \eqref{B.2.4} are not yet irreducible. Every generator $\Sigma^{ij}$ is a product of two $\Gamma$ matrices, and each of these changes the sign of one $s_{a}$. A rotation therefore connects only states that differ in an even number of signs, so the number of minus signs remains even or remains odd. The two cases are distinguished by the chirality
+\begin{equation}
+	\Gamma_{(8)}=(2S_{1})(2S_{2})(2S_{3})(2S_{4})=(-1)^{n_{-}} \:, \label{B.2.5}
+\end{equation}
+where $n_{-}$ is the number of minus signs. With $+$ and $-$ for $s_{a}=\pm\frac12$, the two irreducible spinors are
+\begin{align}
+	\mathbf{8}:&\quad (++++)\:,\quad (++--)\ \text{and permutations}\:,\quad (----)\:, &&1+6+1\:, \nonumber\\
+	\mathbf{8}^{\prime}:&\quad (+++\,-)\ \text{and permutations}\:,\quad (+-\,--)\ \text{and permutations}\:, &&4+4 \:. \label{B.2.6}
+\end{align}
+In the same way $\mathbf{32}=\mathbf{16}+\mathbf{16}^{\prime}$ in ten dimensions and $\mathbf{256}=\mathbf{128}+\mathbf{128}^{\prime}$ for $SO(16)$, where the representation without a prime has an even number of minus signs.
+
+In ten dimensions the first of the five planes is $(0,1)$ and contains the time. With $S_{0}=\mi\Sigma^{01}$ its two matrices give the same relations \eqref{B.2.2}, so the states are $\lvert s_{0},s_{1},\dots,s_{4}\rangle$. The decomposition under the $SO(8)$ of the other four planes follows by reading off $s_{0}$. In the $\mathbf{16}$ the total number of minus signs is even. The other four entries therefore have $n_{-}$ even for $s_{0}=+\frac12$ and odd for $s_{0}=-\frac12$, so $\mathbf{16}\to(+\frac12,\mathbf{8})+(-\frac12,\mathbf{8}^{\prime})$, which is \eqref{10.5.17a}.
+
+There are now three representations of $SO(8)$ with eight states. They are different, since a rotation by the angle $\alpha$ in one plane gives the phases $\me^{\pm\mi\alpha}$ and 1 in $\mathbf{8}_{v}$ and $\me^{\pm\mi\alpha/2}$ in $\mathbf{8}$ and $\mathbf{8}^{\prime}$, and the last two have different combinations of signs. They nevertheless enter in the same way. As vectors in the four-dimensional space of weights all 24 weights have $w\cdot w=1$, and the matrix
+\begin{equation}
+	T=\frac12\begin{pmatrix}1&1&1&-1\\1&1&-1&1\\1&-1&1&1\\1&-1&-1&-1\end{pmatrix} \label{B.2.7}
+\end{equation}
+is a rotation of this space that takes the weights of $\mathbf{8}_{v}\to\mathbf{8}\to\mathbf{8}^{\prime}\to\mathbf{8}_{v}$. The weights of $[2]$, which are those of the generators, are mapped into themselves. A relation between the three representations therefore remains true when they are permuted. This symmetry is called triality. It exists only for $SO(8)$, because the dimensions of a spinor and of the vector agree, $2^{k-1}=2k$, only for $k=4$. In the plane that $T$ rotates, triality can be seen directly (Figure~\ref{fig:B.2}).
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.78\textwidth]{figure/fig_B_3.pdf}
+	\caption{The weights of $\mathbf{8}_v$, $\mathbf{8}$ and $\mathbf{8}'$ projected onto the plane that $T$ rotates, with $(w_1-w_2-w_3)/\sqrt3$ horizontal and $w_4$ vertical. $T$ turns each pattern by $120^\circ$ into the next. A dot with two rings is three weights with the same projection. The circle has radius 1, the length of every weight. Points inside it are weights that also have a component in the plane that $T$ leaves fixed.}
+	\label{fig:B.2}
+\end{figure}
+
+\section{Products with Spinors} \label{sec:B.3}
+
+The entries of the sum of two spinor weights are $\pm\frac12\pm\frac12=0,\pm1$, so the product of two spinors contains only tensors. To see which, we regard the products $u_{\mathbf{s}}\tilde u_{\mathbf{s}^{\prime}}$ of their components as a $2^{k}\times2^{k}$ matrix $M$. Every matrix of this size is a linear combination of products of $\Gamma$ matrices,
+\begin{equation}
+	M=\sum_{p=0}^{2k}\frac{1}{p!}F_{i_{1}\cdots i_{p}}\Gamma^{i_{1}\cdots i_{p}} \:, \label{B.3.1}
+\end{equation}
+where $\Gamma^{i_{1}\cdots i_{p}}$ is the antisymmetrized product, since by \eqref{B.2.1} the symmetric part $\frac12\{\Gamma^{i},\Gamma^{j}\}=\delta^{ij}$ is a number.\footnote{The matrix $M$ is $u\tilde u^{T}$ times a fixed invariant matrix, which ensures that $M\to SMS^{-1}$ under a rotation $S$. For the spinors of $SO(9,1)$ this matrix is contained in $\bar{\tilde u}=\tilde u^{\dagger}\Gamma^{0}$.} Each $\Gamma^{i}$ transforms as a vector, so the coefficients $F_{i_{1}\cdots i_{p}}$ form the tensor $[p]$. The numbers agree, because $\sum_{p}\binom{2k}{p}=2^{2k}$. For $SO(8)$ this gives
+\begin{equation}
+	(\mathbf{8}+\mathbf{8}^{\prime})\times(\mathbf{8}+\mathbf{8}^{\prime})=[0]+[1]+\cdots+[8]\:,\qquad [8-p]=[p] \:. \label{B.3.2}
+\end{equation}
+
+The chiralities decide whether $p$ is even or odd. Let $w=s+s^{\prime}$ be the weight of a product state, and let $n_{-}$ and $n_{-}^{\prime}$ be the numbers of minus signs in $s$ and $s^{\prime}$. Since a spinor weight has the sum $\sum_{a}s_{a}=\frac{k}{2}-n_{-}$,
+\begin{equation}
+	\sum_{a=1}^{k}w_{a}=k-n_{-}-n_{-}^{\prime} \:. \label{B.3.3}
+\end{equation}
+A weight of $[p]$ is the sum of $p$ vector weights \eqref{B.1.7}, each with $\sum_{a}w_{a}=\pm1$. Therefore
+\begin{equation*}
+	(-1)^{p}=(-1)^{\sum_{a}w_{a}}=(-1)^{k}\underbrace{(-1)^{n_{-}}(-1)^{n_{-}^{\prime}}}_{\text{chiralities}}=\begin{cases}+(-1)^{k} & \text{for equal chiralities}\:,\\ -(-1)^{k} & \text{for opposite chiralities}\:.\end{cases}
+\end{equation*}
+For equal chiralities $p$ is thus even in $SO(8)$, where $k=4$, and odd in ten dimensions, where $k=5$. The dimensions then fix the rest:
+\begin{subequations} \label{B.3.4}
+	\begin{align}
+		SO(8):\qquad&\mathbf{8}\times\mathbf{8}=[0]+[2]+[4]_{+}=\mathbf{1}+\mathbf{28}+\mathbf{35}_{+} \:, \label{B.3.4a}\\
+		&\mathbf{8}\times\mathbf{8}^{\prime}=[1]+[3]=\mathbf{8}_{v}+\mathbf{56}_{t} \:, \label{B.3.4b}\\
+		SO(9,1):\qquad&\mathbf{16}\times\mathbf{16}=[1]+[3]+[5]_{+}=\mathbf{10}+\mathbf{120}+\mathbf{126} \:, \label{B.3.4c}\\
+		&\mathbf{16}\times\mathbf{16}^{\prime}=[0]+[2]+[4]=\mathbf{1}+\mathbf{45}+\mathbf{210} \:. \label{B.3.4d}
+	\end{align}
+\end{subequations}
+The tensor in the middle of the list is shared between the two products of equal chirality. For $s^{\prime}=s$ the weight of the product is $w=2s=(\pm1,\pm1,\pm1,\pm1)$, with $n_{-}$ even in $\mathbf{8}\times\mathbf{8}$ and odd in $\mathbf{8}^{\prime}\times\mathbf{8}^{\prime}$. All these weights belong to $[4]$, so one half of it, $[4]_{+}$, is in $\mathbf{8}\times\mathbf{8}$ and the other, $[4]_{-}$, in $\mathbf{8}^{\prime}\times\mathbf{8}^{\prime}$.
+
+The weights confirm \eqref{B.3.4a} without any $\Gamma$ matrix. Two weights of the $\mathbf{8}$ are equal, or they differ in two signs, or in all four:
+\begin{align*}
+	s^{\prime}=s:&\quad w=(\pm1,\pm1,\pm1,\pm1)\:, &&8\ \text{pairs}\:,\\
+	\text{two signs differ}:&\quad w=(\pm1,\pm1,0,0)^{2}\ \text{and permutations}\:, &&8\cdot6=48=2\cdot24\ \text{pairs}\:,\\
+	s^{\prime}=-s:&\quad w=(0,0,0,0)^{8}\:, &&8\ \text{pairs}\:.
+\end{align*}
+Table~\ref{tab:B.1} compares this list with the one for two vectors. The $[2]$ and the $[0]$ have the same weights in both products, and what remains is $8+24+3=35$ in both, although the two $\mathbf{35}$'s are different representations.
+\begin{table}[htbp]
+	\caption{Number of times each weight occurs in the products of two vectors and of two spinors of $SO(8)$, and in the representations contained in them.}
+	\label{tab:B.1}
+	\centering
+	\begin{tabular}[c]{lccccccc}
+		\hline\hline
+		$\vphantom{\Big[}$Weights & Number & $\mathbf{8}_{v}\times\mathbf{8}_{v}$ & $\mathbf{8}\times\mathbf{8}$ & $[0]$ & $[2]$ & $(2)$ & $[4]_{+}$ \\
+		\hline
+		$\vphantom{\Big[}(\pm2,0,0,0)$ and permutations & 8 & 1 & 0 & 0 & 0 & 1 & 0 \\
+		$(\pm1,\pm1,\pm1,\pm1)$, even number of $-$ & 8 & 0 & 1 & 0 & 0 & 0 & 1 \\
+		$(\pm1,\pm1,0,0)$ and permutations & 24 & 2 & 2 & 0 & 1 & 1 & 1 \\
+		$(0,0,0,0)$ & 1 & 8 & 8 & 1 & 4 & 3 & 3 \\
+		\hline
+		$\vphantom{\Big[}$States & & 64 & 64 & 1 & 28 & 35 & 35 \\
+		\hline\hline
+	\end{tabular}
+\end{table}
+
+The same list gives the symmetry under the exchange of the two factors, which is needed for the type I theory. An antisymmetric combination of states of two $\mathbf{8}$'s needs two different states, so there are $\frac{8\cdot7}{2}=28=24+4$ of them, with the weights $(\pm1,\pm1,0,0)$ and $(0,0,0,0)^{4}$. These are the weights of $[2]$. The antisymmetric part of $\mathbf{8}\times\mathbf{8}$ is therefore $[2]$, and the symmetric part is $[0]+[4]_{+}$ with $1+35=36$ states. World-sheet parity exchanges the two factors, and since the R vertex operators anticommute, the $[2]$ is the part that survives the projection. In ten dimensions the antisymmetric part of $\mathbf{16}\times\mathbf{16}$ has $16\cdot15/2=120$ states and is $[3]$, and $[1]+[5]_{+}$ is symmetric.
+
+The R--R states appear as $[1]+[3]+[5]_{+}$ in Table~\ref{tab:10.1} and as $[0]+[2]+[4]_{+}$ in Table~\ref{tab:10.3}. The first are tensors of $SO(9,1)$ and are the field strengths. The second are tensors of $SO(8)$ and are the physical polarizations. The Dirac equation keeps $s_{0}=+\frac12$ on both sides, so the physical states have the weight $s_{0}+s_{0}^{\prime}=+1$ in the plane $(0,1)$. A component of a field strength $F_{p+1}$ with this weight has one light-cone index and $p$ transverse indices, and the transverse indices are those of the potential $C_{p}$. The field strengths $[1]$, $[3]$, $[5]_{+}$ of the IIB theory therefore belong to $C_{\textit{0}}$, $C_{\textit{2}}$ and $C_{\textit{4}}$, with $1+28+35=64$ states. In the IIA theory $[2]$ and $[4]$ belong to $C_{\textit{1}}$ and $C_{\textit{3}}$, with $8+56=64$. The $[0]$ of $\mathbf{16}\times\mathbf{16}^{\prime}$ has only the weight 0 and contains no propagating state.
+
+The product of a vector and a spinor has half-integer weights and contains only spinors. The matrix $\Gamma^{i}_{\mathbf{s}^{\prime}\mathbf{s}}$ is itself an invariant tensor, with one vector index and two spinor indices of opposite chirality, and it takes the place of $\delta_{ij}$. From the 64 components $u_{i\mathbf{s}}$ of $\mathbf{8}_{v}\times\mathbf{8}$ it forms the spinor $\Gamma^{j}u_{j}$, and because $\Gamma^{i}\Gamma_{i}=8$ this trace is subtracted as in \eqref{B.1.1},
+\begin{equation}
+	u_{i}=\tfrac18\Gamma_{i}\,\Gamma^{j}u_{j}+\rho_{i}\:,\qquad \Gamma^{i}\rho_{i}=0 \:. \label{B.3.5}
+\end{equation}
+The first term is an $\mathbf{8}^{\prime}$, and $\rho_{i}$ has $64-8=56$ components,
+\begin{equation}
+	\mathbf{8}_{v}\times\mathbf{8}=\mathbf{8}^{\prime}+\mathbf{56}\:,\qquad \mathbf{8}_{v}\times\mathbf{8}^{\prime}=\mathbf{8}+\mathbf{56}^{\prime} \:. \label{B.3.6}
+\end{equation}
+In terms of weights, one entry changes as $\pm\frac12\pm1=\pm\frac32$ or $\pm\frac12\mp1=\mp\frac12$. The $64=32+4\cdot8$ sums are thus 32 weights with an entry $\pm\frac32$ and the 8 weights of the $\mathbf{8}^{\prime}$, each four times. The $\mathbf{56}$ has $64-8=32+3\cdot8$ states and contains the spin $\frac32$ of the gravitino, and the $\mathbf{8}^{\prime}$ is the dilatino.
+
+By triality, \eqref{B.3.6} is the same statement as $\mathbf{8}\times\mathbf{8}^{\prime}=\mathbf{8}_{v}+\mathbf{56}_{t}$, where $\mathbf{56}_{t}$ is the tensor $[3]$. Table~\ref{tab:10.3} thus contains only two different calculations. The product of one of the three representations with itself is $\mathbf{1}+\mathbf{28}$ and a $\mathbf{35}$, and the product of two different ones is the third and a $\mathbf{56}$.
+
+\section{Unitary Groups and Subgroups} \label{sec:B.4}
+
+The gauge groups of the heterotic string and of grand unification contain unitary groups, whose vectors are complex. A vector of $SU(n)$ transforms as $\psi^{i}\to U^{i}{}_{j}\psi^{j}$ with a unitary matrix $U$, and its complex conjugate, written with a lower index, as $\psi^{\ast}_{i}\to(U^{i}{}_{j})^{\ast}\psi^{\ast}_{j}$. The two representations are $\mathbf{n}$ and $\bar{\mathbf{n}}$. The tensor $\delta^{i}{}_{j}$ is invariant because $U$ is unitary, and $\epsilon_{i_{1}\cdots i_{n}}$ and $\epsilon^{i_{1}\cdots i_{n}}$ are invariant because $\det U=1$. There is no invariant $\delta$ with two upper indices, so a trace can be taken only between an upper and a lower index. For $SU(3)$ this gives
+\begin{equation}
+	\mathbf{3}\times\bar{\mathbf{3}}=\mathbf{1}+\mathbf{8}\:,\qquad \mathbf{3}\times\mathbf{3}=\bar{\mathbf{3}}+\mathbf{6} \:. \label{B.4.1}
+\end{equation}
+In the first product $\psi^{i}\chi_{j}$ divides into its trace and a traceless matrix with $9-1=8$ components. The generators of $SU(n)$ are also traceless matrices with one upper and one lower index, so this is the adjoint representation, in which the gauge bosons transform, and its dimension is $n^{2}-1$. In the second product the antisymmetric part $\epsilon_{ijk}\psi^{j}\phi^{k}$ has one lower index and is a $\bar{\mathbf{3}}$. The symmetric part has $3\cdot4/2=6$ components and no trace. Figure~\ref{fig:B.3} shows both decompositions in terms of the weights $(w_1,w_2)$, the eigenvalues of the two traceless matrices $\mathrm{diag}(1,-1,0)/2$ and $\mathrm{diag}(1,1,-2)/(2\sqrt3)$.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.74\textwidth]{figure/fig_B_2.pdf}
+	\caption{Weights of $SU(3)$. Top: the $\mathbf{3}$ and the $\bar{\mathbf{3}}$, whose weights have opposite signs. Below: in a product the weights add, so the triangle of the second factor is placed on each weight of the first (open circles), and its corners are the weights of the product. A dot with one ring is a weight that occurs twice, with two rings three times. The points divide into $\mathbf{3}\times\mathbf{3}=\bar{\mathbf{3}}+\mathbf{6}$ and $\mathbf{3}\times\bar{\mathbf{3}}=\mathbf{1}+\mathbf{8}$.}
+	\label{fig:B.3}
+\end{figure}
+
+For the antisymmetric tensors $[k]$ of $SU(n)$ the tensor $\epsilon$ exchanges upper and lower indices, so $[n-k]$ is the conjugate of $[k]$. In $SU(5)$ one has $\mathbf{10}=[2]$, $\overline{\mathbf{10}}=[3]$ and $\bar{\mathbf{5}}=[4]$. In $SU(4)$ the $[2]$ is a $\mathbf{6}$ and its own conjugate. It is the vector of $SO(6)$, whose algebra is the same as that of $SU(4)$, and the two spinors of $SO(6)$, with $2^{3-1}=4$ states each, are $\mathbf{4}$ and $\bar{\mathbf{4}}$. For $SO(n)$ the generators are antisymmetric matrices, and the adjoint is $[2]$. Its dimension is 45 for $SO(10)$, 120 for $SO(16)$ and 496 for $SO(32)$.
+
+With several groups, a state carries an index for each of them, and $(\mathbf{a},\mathbf{b})$ denotes the $a\cdot b$ states with an index of $\mathbf{a}$ for the first group and one of $\mathbf{b}$ for the second. A transformation of one group leaves the other index alone. Products are therefore taken separately for each group, and a singlet $\mathbf{1}$ in one position says that this group does not act. For a $U(1)$ a state has only a charge, which is written as a subscript and adds in products. This notation is used mostly when a group is broken to a subgroup. The smaller group mixes fewer states, so an irreducible representation of the larger one divides. Under the subgroup $SU(3)\times SU(2)\times U(1)$ of $SU(5)$, for example, the values $1,2,3$ and $4,5$ of the index no longer mix, and $\mathbf{5}\to(\mathbf{3},\mathbf{1})_{-2}+(\mathbf{1},\mathbf{2})_{3}$, where the charges satisfy $3\cdot(-2)+2\cdot3=0$ because the generators are traceless.
+
+The spinor of $SO(10)$ shows how a generation of quarks and leptons is obtained. The five planes give operators $\Gamma^{a\pm}$ with $a=1,\dots,5$. The relations \eqref{B.2.2} are invariant under $\Gamma^{a-}\to U^{a}{}_{b}\Gamma^{b-}$, $\Gamma^{a+}\to(U^{a}{}_{b})^{\ast}\Gamma^{b+}$ with a unitary $5\times5$ matrix $U$. These transformations form the subgroup $SU(5)\times U(1)$ of $SO(10)$, and the operators $\Gamma^{a-}$ carry the index of the $\mathbf{5}$. The state $(+++++)$ is a singlet of $SU(5)$, and since the operators anticommute, the states $\Gamma^{a_{1}-}\cdots\Gamma^{a_{r}-}\lvert+++++\rangle$ form the antisymmetric tensor $[r]$. Here $r$ is the number of minus signs, which is even in the $\mathbf{16}$. With the $U(1)$ charge $Q=-2\sum_{a}s_{a}=2r-5$,
+\begin{equation}
+	\mathbf{16}\to[0]+[2]+[4]=\mathbf{1}_{-5}+\mathbf{10}_{-1}+\bar{\mathbf{5}}_{3} \:. \label{B.4.2}
+\end{equation}
+The $\mathbf{10}$ and the $\bar{\mathbf{5}}$ are the 15 states of one generation, and the $\mathbf{1}$ is a right-handed neutrino.
+
+The second gauge group of the heterotic string is found in the opposite direction, by enlarging a group. The currents of $SO(16)$ are the $\mathbf{120}=[2]$, and the R sector adds a spinor $\mathbf{128}$. For these to be the generators of one group, their commutators must close. A generator of $SO(16)$ rotates the spinor, so the commutator of a $\mathbf{120}$ with a $\mathbf{128}$ is a $\mathbf{128}$. The commutator of two $\mathbf{128}$'s is antisymmetric, and the $128\cdot127/2=8128$ antisymmetric pairs are $[2]+[6]$ with $120+8008$ components. They contain the $\mathbf{120}$ once, so the commutator can be a generator of $SO(16)$. The resulting group is $E_{8}$, with
+\begin{equation}
+	\mathbf{248}=\mathbf{120}+\mathbf{128} \:. \label{B.4.3}
+\end{equation}
+If a gauge field in an $SU(3)$ subgroup breaks $E_{8}$, the generators that commute with this $SU(3)$ remain. They are the singlets of $SU(3)$ in the $\mathbf{248}$, and they form the group $E_{6}$. In
+\begin{equation}
+	\mathbf{248}\to(\mathbf{8},\mathbf{1})+(\mathbf{1},\mathbf{78})+(\mathbf{3},\mathbf{27})+(\bar{\mathbf{3}},\overline{\mathbf{27}}) \label{B.4.4}
+\end{equation}
+the first term is the adjoint of $SU(3)$ and the second that of $E_{6}$, with $248-8-81-81=78$.
+
+Whether such a representation can describe the fermions of the Standard Model depends on its complex conjugate. Conjugation takes $w\to-w$ and $q\to-q$ for all weights and charges. If the list of weights does not change, the representation is its own conjugate and is called real, and otherwise it is complex.\footnote{The $\mathbf{2}$ of $SU(2)$ is its own conjugate but cannot be made real by a choice of basis. It is called pseudoreal.} For a spinor weight with $k$ entries this gives $n_{-}\to k-n_{-}$. In $SO(8)$ and $SO(16)$, with $k=4$ and 8, an even $n_{-}$ remains even, and $\mathbf{8}$, $\mathbf{8}^{\prime}$ and $\mathbf{128}$ are real. In $SO(10)$, with $k=5$, an even $n_{-}$ becomes odd, and the conjugate of the $\mathbf{16}$ is the $\mathbf{16}^{\prime}$, which is then also written $\overline{\mathbf{16}}$. For the Lorentz group $SO(9,1)$ this is different. A boost with rapidity $\eta$ in the plane $(0,1)$ gives the real factors $\me^{\pm\eta/2}$, so conjugation reverses only $s_{1},\dots,s_{4}$. The $\mathbf{16}$ and the $\mathbf{16}^{\prime}$ of $SO(9,1)$ are therefore both real, and one is not the conjugate of the other.
+
+The antiparticle of a left-handed fermion in a representation $r$ is right-handed and in the representation $\bar r$. If $r$ is real, the left-handed and right-handed particles have the same charges, and the gauge symmetry allows a mass. If $r$ is complex, the gauge interactions distinguish left from right, as the weak interactions do. The $\mathbf{16}$ of $SO(10)$ and the $\mathbf{27}$ of $E_{6}$ are complex, while the $\mathbf{248}$ of $E_{8}$ is real, so a generation of quarks and leptons in four dimensions can appear only after $E_{8}$ is broken.
+
+\begin{table}[htbp]
+	\caption{Symbols for representations. The last column gives the section in which each is first used or explained.}
+	\label{tab:B.2}
+	\centering
+	\small
+	\renewcommand{\arraystretch}{1.12}
+	\begin{tabular}[c]{llcl}
+		\hline\hline
+		$\vphantom{\Big[}$Symbol & Meaning & Dimension & Section \\
+		\hline
+		$\vphantom{\Big[}[k]$ of $SO(n)$ & antisymmetric tensor with $k$ indices & $\binom{n}{k}$ & \hyperref[sec:10.2]{10.2} \\
+		$[5]_{\pm}$ of $SO(9,1)$ & self-dual and anti-self-dual five-form & 126 & \hyperref[sec:10.2]{10.2} \\
+		$\mathbf{16}$, $\mathbf{16}^{\prime}$ of $SO(9,1)$ & spinors with even and odd number of $s_{a}=-\frac12$ & 16 & \hyperref[sec:10.2]{10.2} \\
+		$\mathbf{8}_{v}=[1]$ of $SO(8)$ & vector, transverse polarizations & 8 & \hyperref[sec:10.5]{10.5} \\
+		$\mathbf{8}$, $\mathbf{8}^{\prime}$ of $SO(8)$ & spinors with even and odd number of $s_{a}=-\frac12$ & 8 & \hyperref[sec:10.5]{10.5} \\
+		$(\pm\frac12,\mathbf{8})$ & value of $s_{0}$ and representation of $SO(8)$ & 8 & \hyperref[sec:10.5]{10.5} \\
+		$\mathbf{28}=[2]$ & antisymmetric tensor $B_{\mu\nu}$, $C_{\mu\nu}$ & 28 & \hyperref[sec:10.5]{10.5} \\
+		$\mathbf{35}=(2)$ & traceless symmetric tensor, graviton & 35 & \hyperref[sec:10.5]{10.5} \\
+		$\mathbf{35}_{\pm}=[4]_{\pm}$ & self-dual and anti-self-dual four-form & 35 & \hyperref[sec:10.5]{10.5} \\
+		$\mathbf{56}_{t}=[3]$ & antisymmetric tensor $C_{\mu\nu\lambda}$ & 56 & \hyperref[sec:10.5]{10.5} \\
+		$\mathbf{56}$, $\mathbf{56}^{\prime}$ & vector-spinors with $\Gamma^{i}\rho_{i}=0$, gravitinos & 56 & \hyperref[sec:10.5]{10.5} \\
+		$[2]=\mathbf{496}$ of $SO(32)$ & adjoint & 496 & \hyperref[sec:11.2]{11.2} \\
+		$\mathbf{120}=[2]$ of $SO(16)$ & adjoint & 120 & \hyperref[sec:11.2]{11.2} \\
+		$\mathbf{128}$, $\mathbf{128}^{\prime}$ of $SO(16)$ & spinors with even and odd number of $q_{K}=-\frac12$ & 128 & \hyperref[sec:11.2]{11.2} \\
+		$\mathbf{248}=\mathbf{120}+\mathbf{128}$ & adjoint of $E_{8}$ & 248 & \hyperref[sec:11.2]{11.2} \\
+		$(\mathbf{a},\mathbf{b})$ & one index for each of two groups & $a\cdot b$ & \hyperref[sec:8.3]{8.3}, \hyperref[sec:11.2]{11.2} \\
+		$\mathbf{a}_{q}$ & representation $\mathbf{a}$ with $U(1)$ charge $q$ & $a$ & \hyperref[sec:11.4]{11.4} \\
+		$\mathbf{3}$, $\bar{\mathbf{3}}$, $\mathbf{8}$ of $SU(3)$ & vector, its conjugate, adjoint & 3, 3, 8 & \hyperref[sec:11.4]{11.4} \\
+		$\mathbf{5}$, $\mathbf{10}$, $\mathbf{24}$ of $SU(5)$ & vector, $[2]$, adjoint & 5, 10, 24 & \hyperref[sec:11.4]{11.4} \\
+		$\mathbf{10}$, $\mathbf{16}$, $\mathbf{45}$ of $SO(10)$ & vector, spinor ($\overline{\mathbf{16}}=\mathbf{16}^{\prime}$), adjoint & 10, 16, 45 & \hyperref[sec:11.4]{11.4} \\
+		$\mathbf{27}$, $\mathbf{78}$ of $E_{6}$ & smallest complex representation, adjoint & 27, 78 & \hyperref[sec:11.4]{11.4} \\
+		$\mathbf{2}$, $\mathbf{2}^{\prime}$ of $SO(4)$ & spinors, $(\mathbf{2},\mathbf{1})$ and $(\mathbf{1},\mathbf{2})$ of $SU(2)\times SU(2)$ & 2 & \hyperref[sec:13.5]{13.5} \\
+		$\mathbf{4}$, $\bar{\mathbf{4}}$, $\mathbf{6}$ of $SU(4)$ & spinors and vector of $SO(6)$, $\mathbf{6}=[2]$ of $SU(4)$ & 4, 4, 6 & \hyperref[sec:13.7]{13.7} \\
+		$\mathbf{10}$, $\mathbf{15}$, $\mathbf{20}$ of $SU(4)$ & symmetric part of $\mathbf{4}\times\mathbf{4}$, adjoint, $(2)$ of $SO(6)$ & 10, 15, 20 & \hyperref[sec:15.2]{\ref*{sec:15.2}} \\
+		\hline\hline
+	\end{tabular}
+\end{table}

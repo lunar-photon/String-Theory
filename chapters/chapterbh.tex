@@ -1,0 +1,807 @@
+\setcounter{section}{0}
+\numberwithin{equation}{section}
+\numberwithin{figure}{section}
+\setcounter{chapter}{14}
+
+\chapter{\texorpdfstring{Black Holes from Branes}{15 Black Holes from Branes}} \label{cha:bh}
+
+At the end of chapter~\hyperref[cha:14]{14} the same mass and the same charges appeared in two forms. At small $g$ they belong to a number of D-branes in flat space, whose states are those of the open strings on them. At larger $g$ their gravitational field is strong, and they form a black hole. With quantum fields around it, a black hole in general relativity has a temperature and an entropy. In every other system the entropy $S$ is the logarithm of the number of quantum states with the given energy and charges, but a black hole at rest is a single solution of the field equations, fixed by its mass, its charges and its angular momentum. Nothing in this solution shows what the $\me^S$ states are.
+
+String theory can address this question because Newton's constant depends on the coupling, $G_{\rm N}\propto g^2\alpha'$ in four dimensions. An object whose states are known at small $g$ can be followed until it is a black hole. For most objects the mass and the number of states change on the way, and the comparison is only approximate. For some charged black holes supersymmetry fixes the mass, and it also protects a number that counts the states. For a black hole made of D-branes with large charges, the logarithm of this number is $A_{\rm h}/4G_{\rm N}$, where $A_{\rm h}$ is the area of the horizon.
+
+\section{The Entropy of a Black Hole} \label{sec:bh.1}
+
+An object of mass $M$ is a black hole if it is smaller than its Schwarzschild radius, which in four dimensions is $r_{\rm s}=2G_{\rm N}M$. We compactify the directions $x^4,\dots,x^9$ on a torus of volume $V$. Then \eqref{8.1.12} for all six directions, \eqref{13.3.22} and $\kappa^2=8\pi G_{\rm N}$ give
+\begin{equation}
+	G_{\rm N}=\frac{(2\pi)^6g^2{\alpha'}^4}{8V} \:, \label{bh.1.1}
+\end{equation}
+which is $g^2\alpha'/8$ if all six radii are equal to $\alpha'^{1/2}$. We keep $V$ fixed at a value of this order. A string at the excitation level $N$ has the mass $M\sim(N/\alpha')^{1/2}$, and $N$ D-branes wrapped on some of the compact directions have $M\sim N/g\alpha'^{1/2}$, so the two Schwarzschild radii are
+\begin{equation*}
+	\frac{r_{\rm s}}{\alpha'^{1/2}}\sim g^2N^{1/2} \:, \qquad\qquad \frac{r_{\rm s}}{\alpha'^{1/2}}\sim gN \:.
+\end{equation*}
+A classical spacetime with a horizon describes the object only if $r_{\rm s}$ is larger than the string length. The string thus becomes a black hole at $g\sim N^{-1/4}$ and the branes at $g\sim1/N$, in agreement with the parameter $gN$ of section~\hyperref[sec:13.8]{13.8}. For large $N$ both couplings are small, so the loop expansion of the closed strings is still valid there. Whether a given state is a black hole is therefore a question of $g$.
+
+\subsection*{Temperature and Entropy}
+
+The temperature of a horizon follows from comparing two observers, one who falls freely through it and one who stays outside and has to accelerate. The metric of a black hole without charge is
+\begin{equation}
+	\dif s^2=-\Bigl(1-\frac{r_{\rm s}}r\Bigr)\dif t^2+\Bigl(1-\frac{r_{\rm s}}r\Bigr)^{-1}\dif r^2+r^2\,\dif\Omega_2^2 \:. \label{bh.1.2}
+\end{equation}
+Close to the horizon we write $r=r_{\rm s}+\rho^2/4r_{\rm s}$, where $\rho$ is the proper distance from the horizon, and find
+\begin{equation}
+	\dif s^2\simeq-\rho^2\Bigl(\frac{\dif t}{2r_{\rm s}}\Bigr)^2+\dif\rho^2+r_{\rm s}^2\,\dif\Omega_2^2 \:, \qquad
+	\begin{aligned}
+		X^0&=\rho\,\sinh(t/2r_{\rm s}) \:,\\
+		X^1&=\rho\,\cosh(t/2r_{\rm s}) \:.
+	\end{aligned} \label{bh.1.3}
+\end{equation}
+In the coordinates $X^0$ and $X^1$ the first two terms are $-(\dif X^0)^2+(\dif X^1)^2$. Spacetime is thus flat near the horizon, over distances small compared with $r_{\rm s}$, and a freely falling observer notices nothing when crossing $\rho=0$. We assume that this observer finds the quantum fields in their vacuum there. An observer at rest has constant $\rho$, and the worldline is the hyperbola $(X^1)^2-(X^0)^2=\rho^2$ on the left of figure~\ref{fig:bh1}, with the acceleration $1/\rho$.
+
+What the observer at rest measures follows from the two-point functions of the fields along this worldline. In the vacuum of flat space they depend only on the interval between two points, which for the times $t$ and $t'$ is
+\begin{equation}
+	(\Delta X^1)^2-(\Delta X^0)^2=-4\rho^2\sinh^2\frac{t-t'}{4r_{\rm s}} \:. \label{bh.1.4}
+\end{equation}
+It is periodic under $t\to t+4\pi\mi r_{\rm s}$. At a temperature $T$ correlation functions are periodic in imaginary time with the period $1/T$, as in section~\hyperref[sec:9.8]{9.8}. The observer therefore finds thermal radiation, and with respect to the time $t$ of a distant observer its temperature is\footnote{S. W. Hawking, Commun. Math. Phys. 43 (1975) 199. The clock of the observer at rest shows $\rho\,\dif t/2r_{\rm s}$, so the local temperature is $1/2\pi\rho$. This is $a/2\pi$ for the acceleration $a=1/\rho$, as for any uniformly accelerated observer in flat space (W. G. Unruh, Phys. Rev. D14 (1976) 870).}
+\begin{equation}
+	T=\frac1{4\pi r_{\rm s}}=\frac1{8\pi G_{\rm N}M} \:. \label{bh.1.5}
+\end{equation}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.95\textwidth]{figure/fig_bh_1.pdf}
+	\caption{Spacetime near the horizon. Left: the flat coordinates $X^0$ and $X^1$. Observers at rest (blue) stay outside, and one in free fall (red) crosses the horizon at the red point. The dashed lines have constant $t$. Right: the region outside the horizon for imaginary time $\tau=\mi t$. The circles have constant $\rho$, and the horizon is the point at the center.}
+	\label{fig:bh1}
+\end{figure}
+
+The period can also be read off from the metric. For $\tau=\mi t$ the first two terms of \eqref{bh.1.3} are
+\begin{equation*}
+	\rho^2\Bigl(\frac{\dif\tau}{2r_{\rm s}}\Bigr)^2+\dif\rho^2 \:,
+\end{equation*}
+a plane in polar coordinates with the angle $\tau/2r_{\rm s}$, shown on the right of figure~\ref{fig:bh1}. Its full angle is $2\pi$ only if $\tau$ has the period $4\pi r_{\rm s}$. For any other period the plane is a cone with a curvature concentrated at its tip, and the field equations have no source there. In the same way a metric with $-G_{tt}=1/G_{rr}=f(r)$ and a horizon at $r_{\rm h}$ has the temperature
+\begin{equation}
+	T=\frac{f'(r_{\rm h})}{4\pi} \:. \label{bh.1.6}
+\end{equation}
+
+A body with the energy $M$ and the temperature \eqref{bh.1.5} has an entropy, which follows from $\dif M=T\,\dif S$. With $S=0$ for $M=0$,
+\begin{equation}
+	S=\int_0^M8\pi G_{\rm N}M'\,\dif M'=4\pi G_{\rm N}M^2=\frac{A_{\rm h}}{4G_{\rm N}} \:, \qquad A_{\rm h}=4\pi r_{\rm s}^2 \:. \label{bh.1.7}
+\end{equation}
+Bekenstein had concluded before Hawking's calculation that a black hole must have an entropy proportional to $A_{\rm h}$.\footnote{J. D. Bekenstein, Phys. Rev. D7 (1973) 2333.} The horizon hides the entropy of everything that falls through it, and the total entropy would decrease if the horizon had none. The result $S=A_{\rm h}/4G_{\rm N}$ holds for every horizon with $T\neq0$ as long as the action is that of Einstein, for any charge and in any number of dimensions, because it comes from the centre of the plane in figure~\ref{fig:bh1} alone. A horizon with $T=0$ has no such plane, and its entropy is defined as the limit $T\to0$.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The partition function $Z(\beta)$ is a path integral over metrics that are periodic in $\tau$ with the period $\beta=1/T$ far away. Its classical approximation is $Z=\me^{-I(\beta)}$ with
+		\begin{equation*}
+			I=-\frac1{16\pi G_{\rm N}}\int\dif^dx\,G^{1/2}\mathbf R+\cdots \:, \qquad S=\Bigl(\beta\frac{\partial}{\partial\beta}-1\Bigr)I \:.
+		\end{equation*}
+		The dots are the matter action and a term at infinity. For a charged black hole the derivative is taken at fixed electric potential. We need it at the period $\beta_{\rm h}$ of the smooth solution. The solution is a stationary point of $I$, so to first order in $\beta-\beta_{\rm h}$ we may keep the metric of the black hole and change only the period. The total angle at $\rho=0$ is then $2\pi\beta/\beta_{\rm h}$. We round off the tip with $\dif s^2=\dif\rho^2+L(\rho)^2\dif\phi^2$, where $\phi\cong\phi+2\pi$, $L'=1$ at $\rho=0$ and $L'=\beta/\beta_{\rm h}$ further out. Its curvature is $\mathbf R=-2L''/L$, so
+		\begin{equation*}
+			\int\dif\rho\,\dif\phi\,L\,\mathbf R\eqs{1}-4\pi\int\dif\rho\,L''\eqs{2}4\pi\Bigl(1-\frac{\beta}{\beta_{\rm h}}\Bigr) \:.
+		\end{equation*}
+		At (1) the integral over $\phi$ is $2\pi$. At (2) we inserted $L'$ at both ends. Outside the tip nothing depends on $\tau$, so the action there is $\beta E_0$ with a constant $E_0$, and
+		\begin{equation*}
+			I=\beta E_0-\frac{A_{\rm h}}{4G_{\rm N}}\Bigl(1-\frac\beta{\beta_{\rm h}}\Bigr) \quad\Longrightarrow\quad S=\frac{A_{\rm h}}{4G_{\rm N}} \:.
+		\end{equation*}
+		For the metric \eqref{bh.1.2} the term at infinity makes the total action $I=\beta M-A_{\rm h}/4G_{\rm N}$, and $\partial I/\partial M=0$ gives $\beta=8\pi G_{\rm N}M$ again.\footnotemark
+	\end{proof}
+\end{tcolorbox}
+\footnotetext{G. W. Gibbons and S. W. Hawking, Phys. Rev. D15 (1977) 2752, where the action is evaluated on the smooth solution. The calculation with a cone gives the same entropy.}
+\noindent For a black hole with the mass of the Sun the numbers are
+\begin{equation*}
+	r_{\rm s}=3.0\,{\rm km} \:, \qquad T=6.2\times10^{-8}\,{\rm K} \:, \qquad S=1.0\times10^{77} \:.
+\end{equation*}
+The entropy of the hot gas in the Sun is of order $10^{58}$, about 20 for each of its $1.2\times10^{57}$ nucleons. A star that collapses thus ends with far more entropy than it had, although the black hole looks simpler than the star. The dependence on the size is unusual as well. The entropy of a gas at fixed temperature and density grows with its volume, whereas that of a black hole grows with the area of its horizon, one unit for every area $4G_{\rm N}$.
+
+The temperature \eqref{bh.1.5} decreases when $M$ increases, so the specific heat is negative, $\dif M/\dif T=-1/8\pi G_{\rm N}T^2$. An isolated black hole radiates, loses mass, becomes hotter and radiates more. If it emits photons like a black body of area $A_{\rm h}$, then
+\begin{equation}
+	\frac{\dif M}{\dif t}=-\frac{\pi^2}{60}A_{\rm h}T^4=-\frac1{15360\pi G_{\rm N}^2M^2} \quad\Longrightarrow\quad t_{\rm evap}=5120\pi G_{\rm N}^2M^3 \:, \label{bh.1.8}
+\end{equation}
+which is $2.1\times10^{67}$ years for one solar mass.\footnote{The black hole scatters waves of length $1/T\sim r_{\rm s}$, and it emits every light particle and not only photons. These effects change the numerical factor (D. N. Page, Phys. Rev. D13 (1976) 198).} The solution \eqref{bh.1.2} is therefore not a stationary state of the quantum theory. A black hole without charge has no definite mass, just as an unstable particle has none, and this is one reason why its states are difficult to count.
+
+\subsection*{Strings and Black Holes}
+
+A string of large mass also has many states. According to \eqref{9.8.11} their number is $\exp(4\pi\alpha'^{1/2}M)$ for the bosonic string. For the Type II string \eqref{7.2.30} with $c=\tilde c=12$ in place of 24 gives $\exp(2\sqrt2\pi\alpha'^{1/2}M)$. The entropy \eqref{bh.1.7} is quadratic in $M$, so string and black hole have
+\begin{equation}
+	S_{\rm string}=2\sqrt2\pi\,\alpha'^{1/2}M \:, \qquad\qquad S_{\rm bh}=2\pi\,r_{\rm s}M \:. \label{bh.1.9}
+\end{equation}
+Written in this way, the two differ only by the length that appears next to $M$. They are equal, up to a number, when the horizon has the size of a string,
+\begin{equation}
+	r_{\rm s}\sim\alpha'^{1/2} \quad\Longrightarrow\quad S_{\rm string}\sim S_{\rm bh}\sim\alpha'^{1/2}M\sim\frac1{g^2} \:. \label{bh.1.10}
+\end{equation}
+
+The value $r_{\rm s}\sim\alpha'^{1/2}$ is also the one at which each description ends. A black hole with a smaller horizon has a curvature larger than $1/\alpha'$, and the action of Einstein cannot be used. The gravitational field of a string with a larger mass is strong beyond the string length, so its states are not those of a string in flat space. Figure~\ref{fig:bh2} shows both entropies as functions of $M$. At a fixed mass, for example along the dashed vertical line, the state is a string for $g=0.01$ and a black hole for $g=0.1$. This is the correspondence principle of Horowitz and Polchinski, who also found it in other dimensions and for black holes with many kinds of charges.\footnote{G. T. Horowitz and J. Polchinski, Phys. Rev. D55 (1997) 6189. A free string of this mass is longer than $\alpha'^{1/2}$, and already at a coupling below the transition the attraction between its parts contracts it (G. T. Horowitz and J. Polchinski, Phys. Rev. D57 (1998) 2557). For Type II strings the contracted string and the black hole cannot be deformed smoothly into each other as worldsheet theories, while no obstruction is known for heterotic strings (Y. Chen, J. Maldacena and E. Witten, arXiv:2109.08563).} In $d$ dimensions $S_{\rm bh}=4\pi r_{\rm s}M/(d-2)$, and the conclusion is the same.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.72\textwidth]{figure/fig_bh_2.pdf}
+	\caption{The entropies \eqref{bh.1.9} of a Type II string and of a black hole without charge, for $G_{\rm N}=g^2\alpha'/8$. The lines are solid where the description applies. They meet at $r_{\rm s}=\sqrt2\,\alpha'^{1/2}$ (points).}
+	\label{fig:bh2}
+\end{figure}
+
+The agreement in \eqref{bh.1.10} could have failed. Suppose that the entropy of a black hole grew with its volume, $S\sim r_{\rm s}^3/G_{\rm N}^{3/2}$. At $r_{\rm s}\sim\alpha'^{1/2}$ it would be of order $1/g^3$, larger than the $1/g^2$ of the string. The entropy of a black hole without charge depends only on $G_{\rm N}M^2$, and each large value of $G_{\rm N}M^2$ occurs at the transition for some $g$. If the number of states does not jump there, the states of a string therefore explain the area law for every large mass, up to a factor of order one. The factor $\frac14$ is out of reach of the argument, because near the transition the corrections in $\alpha'$ to the black hole and the gravitational attraction within the string are both of order one. The mass changes there by a factor of order one as well, and we cannot tell which string becomes which black hole. An exact comparison needs states whose mass and number can be followed from small to large $g$.
+
+\subsection*{Charged Black Holes of Smallest Mass}
+
+The masses that can be followed are those on the BPS bound, and they belong to charged objects. The corresponding black hole is a solution of the low energy theory with a gauge field. The motion of one string in a background $G_{\mu\nu}$, $B_{\mu\nu}$, $\Phi$ is a two-dimensional field theory, and it is consistent only if the beta functions \eqref{3.7.14} vanish. These conditions are the field equations of the low energy action, which for the superstring contains also the R--R fields and was found in section~\hyperref[sec:12.1]{12.1}. The metric of a black hole is a solution of these equations. The D-branes enter through their action \eqref{13.3.14} as sources, and far away they are visible only through the constants of the solution, which are the mass and the charges. The solution can be trusted where the curvature is small compared with $1/\alpha'$ and $\me^\Phi$ is small. Appendix~\hyperref[cha:C]{C} contains the derivation for branes of any dimension.
+
+After the compactification the R--R potentials contain gauge fields $A_\mu$ in four dimensions, whose charges are D-branes wrapped on compact directions. For one of them the action is
+\begin{equation}
+	\mathbf S=\int\dif^4x\,(-G)^{1/2}\Bigl(\frac{\mathbf R}{2\kappa^2}-\frac14F_{\mu\nu}F^{\mu\nu}\Bigr) \:, \qquad \kappa^2=8\pi G_{\rm N} \:. \label{bh.1.11}
+\end{equation}
+The compactification also produces scalars, the radii of the torus and the dilaton. We take them to be constant here and determine at the end of this section for which charges this is correct. The black hole with mass $M$ and charge $Q$ has the metric
+\begin{equation}
+	\dif s^2=-f\,\dif t^2+\frac{\dif r^2}f+r^2\,\dif\Omega_2^2 \:, \qquad f=1-\frac{2G_{\rm N}}r\Bigl(M-\frac{Q^2}{8\pi r}\Bigr) \:. \label{bh.1.12}
+\end{equation}
+For $Q=0$ this is \eqref{bh.1.2}. The energy density of the electric field $Q/4\pi r^2$ is $Q^2/32\pi^2r^4$, and the field outside the radius $r$ has the energy $Q^2/8\pi r$. The bracket is therefore the mass inside $r$.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		A static metric with spherical symmetry can be written as
+		\begin{equation*}
+			\dif s^2=-f(r)\,\dif t^2+\frac{\dif r^2}{h(r)}+r^2(\dif\theta^2+\sin^2\theta\,\dif\varphi^2) \:, \qquad F_{rt}=\Bigl(\frac fh\Bigr)^{1/2}E(r) \:,
+		\end{equation*}
+		where the area of the sphere defines $r$, and $E$ is the electric field that an observer at rest measures. With $(-G)^{1/2}=(f/h)^{1/2}r^2\sin\theta$ and $F^{tr}=(h/f)F_{rt}$ Gauss's law $\partial_\mu\bigl[(-G)^{1/2}F^{t\mu}\bigr]=0$ is
+		\begin{equation*}
+			\frac{\dif}{\dif r}(r^2E)=0 \quad\Longrightarrow\quad E=\frac{Q}{4\pi r^2} \:.
+		\end{equation*}
+		The stress tensor $T^\mu{}_\nu=F^{\mu\lambda}F_{\nu\lambda}-\frac14\delta^\mu_\nu F_{\lambda\sigma}F^{\lambda\sigma}$ is diagonal,
+		\begin{equation*}
+			T^t{}_t=T^r{}_r=-\frac{E^2}2 \:, \qquad T^\theta{}_\theta=T^\varphi{}_\varphi=\frac{E^2}2 \:.
+		\end{equation*}
+		Its trace vanishes, so $\mathbf R=0$, and Einstein's equation is $\mathbf R^\mu{}_\nu=\kappa^2T^\mu{}_\nu$. The Christoffel symbols that are not zero are
+		\begin{gather*}
+			\Gamma^t_{tr}=\frac{f'}{2f} \:, \qquad \Gamma^r_{tt}=\frac{hf'}2 \:, \qquad \Gamma^r_{rr}=-\frac{h'}{2h} \:, \qquad \Gamma^r_{\theta\theta}=\frac{\Gamma^r_{\varphi\varphi}}{\sin^2\theta}=-rh \:,\\
+			\Gamma^\theta_{r\theta}=\Gamma^\varphi_{r\varphi}=\frac1r \:, \qquad \Gamma^\theta_{\varphi\varphi}=-\sin\theta\cos\theta \:, \qquad \Gamma^\varphi_{\theta\varphi}=\cot\theta \:.
+		\end{gather*}
+		Inserted in $\mathbf R_{\mu\nu}=\partial_\lambda\Gamma^\lambda_{\mu\nu}-\partial_\nu\Gamma^\lambda_{\mu\lambda}+\Gamma^\lambda_{\lambda\sigma}\Gamma^\sigma_{\mu\nu}-\Gamma^\lambda_{\nu\sigma}\Gamma^\sigma_{\mu\lambda}$ they give
+		\begin{align*}
+			\mathbf R^t{}_t-\mathbf R^r{}_r&=\frac hr\Bigl(\frac{h'}h-\frac{f'}f\Bigr) \:,\\
+			\mathbf R^\theta{}_\theta&=\frac1{r^2}-\frac h{r^2}-\frac{h}{2r}\Bigl(\frac{f'}f+\frac{h'}h\Bigr) \:.
+		\end{align*}
+		Because $T^t{}_t=T^r{}_r$, the first line vanishes, so $h/f$ is constant, and the constant is absorbed in the unit of $t$. With $h=f$ the second line is a linear equation,
+		\begin{equation*}
+			\frac{1-(rf)'}{r^2}\eqs{1}\frac{\kappa^2Q^2}{32\pi^2r^4} \quad\Longrightarrow\quad f\eqs{2}1-\frac Cr+\frac{\kappa^2Q^2}{32\pi^2r^2} \:.
+		\end{equation*}
+		At (1) we inserted $\kappa^2E^2/2$. At (2) we integrated $rf$, and $C$ is the constant of integration. The remaining equation, $\mathbf R^t{}_t=-(r^2f')'/2r^2=-\kappa^2E^2/2$, then holds for any $C$. Far away $f$ has to be $1+2\phi$ with Newton's potential $\phi=-G_{\rm N}M/r$, so $C=2G_{\rm N}M$. With $\kappa^2=8\pi G_{\rm N}$ the function found by Reissner and Nordstr\"om is
+		\begin{equation*}
+			f=1-\frac{2G_{\rm N}M}r+\frac{G_{\rm N}Q^2}{4\pi r^2}=1-\frac{2G_{\rm N}}r\Bigl(M-\frac{Q^2}{8\pi r}\Bigr) \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The function $f$ has two zeros,
+\begin{equation}
+	f=\Bigl(1-\frac{r_+}r\Bigr)\Bigl(1-\frac{r_-}r\Bigr) \:, \qquad r_\pm=G_{\rm N}M\pm\Bigl(G_{\rm N}^2M^2-\frac{G_{\rm N}Q^2}{4\pi}\Bigr)^{1/2} \:, \label{bh.1.13}
+\end{equation}
+and the horizon is at the larger one. If the root is imaginary there is no horizon, and the singularity at $r=0$ is visible from outside. A black hole therefore obeys
+\begin{equation}
+	\kappa M\ge\sqrt2\,Q \:, \label{bh.1.14}
+\end{equation}
+and its temperature and entropy follow from \eqref{bh.1.6} and the area,
+\begin{equation}
+	T=\frac{r_+-r_-}{4\pi r_+^2} \:, \qquad S=\frac{\pi r_+^2}{G_{\rm N}} \:. \label{bh.1.15}
+\end{equation}
+
+When a charged black hole radiates particles without charge, its mass decreases at fixed $Q$ until $r_+$ and $r_-$ coincide. There $T=0$ and the radiation ends. The black hole of smallest mass for its charge is called extremal, and it is the state in which every other one ends if its charge stays constant. Black branes behave in the same way. A brane with a horizon at a nonzero temperature radiates and is unstable, while the D3-branes of section~\hyperref[sec:13.8]{13.8} have the smallest tension for their charge. An extremal black hole can lose charge only if a particle of mass $m$ and charge $q$ exists for which the remaining black hole still obeys \eqref{bh.1.14}. Since $\kappa M=\sqrt2\,Q$, this requires $\kappa m\le\sqrt2\,q$, the opposite of the bound for black holes.
+
+The extremal metric is simplest in the coordinate that vanishes at the horizon. We replace $r$ by $r+r_0$ with $r_0=G_{\rm N}M$ and obtain the metric quoted in section~\hyperref[sec:13.8]{13.8},
+\begin{equation}
+	\dif s^2=-H^{-2}\,\dif t^2+H^2\,\dif x^i\dif x^i \:, \qquad F_{it}=\frac{\sqrt2}\kappa\,\partial_iH^{-1} \:, \qquad H=1+\frac{r_0}r \:. \label{bh.1.16}
+\end{equation}
+For any function $H(x)$ of the three coordinates $x^i$, Gauss's law for this field is linear in $H$,
+\begin{equation*}
+	\partial_i\bigl[(-G)^{1/2}F^{ti}\bigr]=\frac{\sqrt2}\kappa\,\partial_i\bigl(H^2\,\partial_iH^{-1}\bigr)=-\frac{\sqrt2}\kappa\,\partial_i\partial_iH=0 \:,
+\end{equation*}
+and Einstein's equations lead to the same condition. Solutions can therefore be added. For masses $M_a$ at arbitrary points $\bm x_a$,
+\begin{equation}
+	H=1+\sum_a\frac{G_{\rm N}M_a}{\lvert\bm x-\bm x_a\rvert} \label{bh.1.17}
+\end{equation}
+describes several extremal black holes at rest. Their gravitational attraction and electric repulsion cancel at every distance, as for parallel D-branes.
+
+At the horizon $r\to0$ the function is $H\simeq r_0/r$, and the metric becomes
+\begin{equation}
+	\dif s^2\simeq-\frac{r^2}{r_0^2}\,\dif t^2+\frac{r_0^2}{r^2}\,\dif r^2+r_0^2\,\dif\Omega_2^2 \:. \label{bh.1.18}
+\end{equation}
+This is $\mathrm{AdS}_2\times S^2$, where both spaces have the radius $r_0$. The sphere does not shrink, and the proper distance $\int r_0\,\dif r/r$ to $r=0$ is infinite. Figure~\ref{fig:bh3} shows how this throat forms as the mass approaches its smallest value. The horizon of the extremal black hole is at the end of an infinitely long throat, but its area is finite, and with $r_0^2=G_{\rm N}Q^2/4\pi$ the entropy is
+\begin{equation}
+	S=\frac{\pi r_0^2}{G_{\rm N}}=\frac{Q^2}4 \:. \label{bh.1.19}
+\end{equation}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.88\textwidth]{figure/fig_bh_3.pdf}
+	\caption{The plane $\theta=\pi/2$ of the metric \eqref{bh.1.12} outside the horizon at fixed $t$, drawn as a surface in flat space with the correct distances. The three black holes have the same charge, and $M_{\rm ext}=\sqrt2\,Q/\kappa$. The surface on the right continues downwards without end.}
+	\label{fig:bh3}
+\end{figure}
+
+Newton's constant has disappeared from \eqref{bh.1.19}, so for a charge that does not depend on $g$ the entropy could be compared with a number of states at small $g$. The entropy is also different from zero at $T=0$. The extremal black hole then has $\me^{Q^2/4}$ states of the same lowest energy, and in an ordinary system such a degeneracy is lifted by a small interaction unless a symmetry prevents it. Here the symmetry is supersymmetry. In a theory with two supersymmetries in four dimensions the anticommutator of two supercharges can contain, besides the momentum, a charge that commutes with all generators. Such a term is a central extension of the algebra, like the charges in section~\hyperref[sec:13.2]{13.2}, and for the gauge field that belongs to the graviton multiplet the central charge is $Q$. The bound on the mass that follows from this algebra is exactly \eqref{bh.1.14}.\footnote{G. W. Gibbons and C. M. Hull, Phys. Lett. B109 (1982) 190.} The extremal black hole is invariant under four of the eight supercharges, and as long as its multiplet has this form the algebra fixes its mass to be $\sqrt2\,Q/\kappa$. With only eight supercharges, quantum corrections can still change the value of $Q$ that belongs to given integer charges. With sixteen or more this does not happen, and a Type II string on a torus has 32.\footnote{Without supersymmetry the entropy at $T=0$ cannot be trusted. For small $T$ the energy above the smallest mass is $2\pi^2r_0^3T^2/G_{\rm N}$, which is less than the energy $T$ of a single particle of the radiation if $T<G_{\rm N}/2\pi^2r_0^3$ (J. Preskill et al., Mod. Phys. Lett. A6 (1991) 2353). The quantum fluctuations of the throat are then strong. For the black hole of \eqref{bh.1.11} alone they reduce the number of states to zero as the energy approaches its lowest value (L. V. Iliesiu and G. J. Turiaci, arXiv:2003.02860). In supergravity $\me^S$ states of exactly the lowest energy remain, separated by a gap from the others (M. Heydeman, L. V. Iliesiu, G. J. Turiaci and W. Zhao, arXiv:2011.01953).}
+
+\subsection*{A Number That Does Not Depend on the Coupling}
+
+A mass that does not change is not enough, since the number of states with this mass could change with $g$. A BPS state is annihilated by some of the supercharges, and its multiplet is shorter than that of a state above the bound. When $g$ changes, several short multiplets can combine into a long one and leave the bound together, or a long multiplet can come down to the bound and split. The number of BPS states is then not constant. In a trace with the sign $(-1)^{2J}$, however, the short multiplets that combine cancel each other. For $4n$ broken supercharges this trace is
+\begin{equation}
+	B_{2n}=\frac1{(2n)!}\operatorname{Tr}\,(-1)^{2J}(2J)^{2n} \:, \label{bh.1.20}
+\end{equation}
+where $J$ is the component of the angular momentum along one axis, and all states at rest with the given charges contribute.\footnote{C. Bachas and E. Kiritsis, Nucl. Phys. Proc. Suppl. 55B (1997) 194.} The number $B_{2n}$ is called an index. If no state breaks fewer than $4n$ supercharges, only the multiplets that break exactly $4n$ contribute to it.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For a particle at rest, four broken real supercharges form two raising and two lowering operators. The raising operators change $J$ by $\frac12$ and by $-\frac12$. From one state with $J=j$ they create the four states $j$, $j+\frac12$, $j-\frac12$ and $j$. In a trace with a parameter $s$ these give
+		\begin{equation*}
+			\operatorname{Tr}\,(-1)^{2J}\me^{2Js}=(-1)^{2j}\me^{2js}(2-\me^s-\me^{-s})\eqs{1}(-1)^{2j}\me^{2js}\bigl(-s^2+O(s^4)\bigr) \:.
+		\end{equation*}
+		At (1) we expanded in $s$. With $4n$ broken supercharges the bracket occurs $n$ times, and with more the expansion starts with $s^{2n+2}$ or a higher power. The number $B_{2n}$ is the coefficient of $s^{2n}$, so
+		\begin{equation*}
+			B_{2n}=(-1)^n\operatorname{Tr}'(-1)^{2J} \:,
+		\end{equation*}
+		where the trace $\operatorname{Tr}'$ contains one state of each multiplet with exactly $4n$ broken supercharges, the one with $J=j$. For eight supercharges and $j=0$ the short multiplet has the four states above, and the long one has 16. The long multiplet consists of four short ones, two with $j=0$ and two with $j=\pm\frac12$, and their contributions to $B_2$ are $-1-1+1+1=0$.
+	\end{proof}
+\end{tcolorbox}
+
+The index is a topological invariant in the sense that it is an integer that changes only if a multiplet with a nonzero contribution appears or disappears. It therefore stays constant under small changes of $g$ and of the other moduli. In supersymmetric quantum mechanics the number of bosonic ground states minus the number of fermionic ones is constant for the same reason, and for a particle on a compact manifold it is the Euler number.\footnote{E. Witten, Nucl. Phys. B202 (1982) 253.} The number of BPS states itself has no such protection. The proof for the index requires that the BPS states stay separated from the continuum of several particles. The index can jump where the mass of a bound state is equal to the total mass of its constituents. This happens on surfaces of codimension one in the space of all moduli, to which $g$ belongs. For the Type II string on $T^6$ the index was found to jump only for charges whose supersymmetric black holes have no horizon of finite area.\footnote{A. Sen, arXiv:0803.1014.}
+
+A calculation at small $g$ thus gives the index of the black hole. That it is also the number of its states is a separate step, for which Sen has given an argument.\footnote{A. Sen, arXiv:0903.1477. I. Mandal and A. Sen, arXiv:1008.3801.} The states produced by the broken supercharges live outside the horizon, and they supply the factor $(-1)^n$ in the box. If there are no other states outside the horizon, what remains is $\operatorname{Tr}'(-1)^{2J}$ over the states of the horizon. The unbroken supercharges together with the symmetry of $\mathrm{AdS}_2$ generate an algebra that contains the rotations, so a supersymmetric horizon is invariant under rotations. In $\mathrm{AdS}_2$ the charges and $J$ are fixed and do not fluctuate, so every state of the horizon has $J=0$, and
+\begin{equation}
+	\operatorname{Tr}'(-1)^{2J}=\operatorname{Tr}'1=\me^{S} \:. \label{bh.1.21}
+\end{equation}
+There is no cancellation, and up to its sign the index is the number of states of the black hole. The constancy of the index is a consequence of the algebra, while \eqref{bh.1.21} rests on the properties of the throat and on two assumptions. There are no further states outside the horizon, which is expected for D-branes alone but not if the charges include momentum, and there are no other solutions with the same charges, such as several black holes bound to each other. The argument also uses that spacetime has four dimensions. In five dimensions the algebra contains only one of the two $SU(2)$ factors of the rotations $SO(4)$, and a supersymmetric black hole can rotate. For many supersymmetric black holes $B_{2n}$ has been calculated, and at large charges $\ln\lvert B_{2n}\rvert$ is equal to $A_{\rm h}/4G_{\rm N}$, which supports both steps.
+
+\subsection*{Branes with a Finite Horizon}
+
+It remains to find branes that form a black hole with a horizon of finite area. The obvious candidate, $N$ D3-branes, is not one of them. If the three directions along the branes are compact with the volume $V_3$, the horizon at $r=0$ in the metric \eqref{13.8.10a} has no area, because the sphere at the distance $r$ has the area
+\begin{equation*}
+	V_3H^{-3/4}\cdot\pi^3r^5H^{5/4}=\pi^3V_3\,r^5H^{1/2} \:\propto\: r^3
+\end{equation*}
+for small $r$. For the other D$p$-branes the area in the Einstein metric goes to zero as $r^{(9-p)/2}$, and $\me^\Phi=gH^{(3-p)/4}$ does not stay finite either, since it diverges for $p<3$ and goes to zero for $p>3$. In the classical approximation the entropy of these branes is zero, in agreement with the small number of their ground states.
+
+The area vanishes because the charge drives a scalar in one direction. The coupling $e$ of a gauge field in four dimensions is a function of the dilaton and the radii. With $n$ units of electric charge we have $Q=ne$, and the energy of the field is proportional to $Q^2$. Towards the horizon the scalars are driven to values at which this energy is smaller. For a single charge nothing stops them, so $e\to0$, and the area shrinks to zero. If the same gauge field also carries $m$ units of magnetic charge, and no scalar couples to $\epsilon^{\mu\nu\lambda\sigma}F_{\mu\nu}F_{\lambda\sigma}$, then
+\begin{equation}
+	Q^2=n^2e^2+\frac{4\pi^2m^2}{e^2}\ge4\pi nm \:, \label{bh.1.22}
+\end{equation}
+and the two charges drive $e$ in opposite directions. At the horizon $e^2$ takes the value $2\pi m/n$ at which $Q^2$ is smallest, whatever its value far away. For large $n$ and $m$ the entropy \eqref{bh.1.19} is then
+\begin{equation}
+	S=\pi nm \:, \label{bh.1.23}
+\end{equation}
+and it contains only integers. This behaviour of the scalars is called the attractor mechanism.\footnote{S. Ferrara, R. Kallosh and A. Strominger, Phys. Rev. D52 (1995) 5412. The value at the horizon does not depend on supersymmetry (K. Goldstein, N. Iizuka, R. P. Jena and S. P. Trivedi, Phys. Rev. D72 (2005) 124021).} It also shows when the scalars are constant. They are constant if they have the value of the horizon already far away, and then the solution is \eqref{bh.1.16}.
+
+The number of charges that are needed depends on the dimension $D$ of the noncompact spacetime. In the supersymmetric solutions with several kinds of branes each kind has its own harmonic function $H_i=1+r_i^{D-3}/r^{D-3}$, and the area in the Einstein metric contains the factor $H_i^{1/2}$ for each of them. With $k$ kinds the horizon has the area
+\begin{equation}
+	A_{\rm h}\:\propto\:\lim_{r\to0}\,r^{D-2}\prod_{i=1}^k H_i^{1/2}\:\propto\:\lim_{r\to0}\,r^{D-2-k(D-3)/2} \:, \label{bh.1.24}
+\end{equation}
+which is finite and not zero for $k=2(D-2)/(D-3)$. In four dimensions this number is $k=4$, and for four equal functions the area $4\pi r^2H^2$ is that of \eqref{bh.1.16}. In five dimensions it is $k=3$, and for $D\ge6$ it is not an integer. The simplest black hole of this kind therefore has five noncompact dimensions and three charges. Two of them can be D1-branes and D5-branes, which have $\#{\rm ND}=4$ and are supersymmetric together, and the third is the momentum along the compact direction that the two branes share.
+
+\section{Counting the States of the D1-D5 System} \label{sec:bh.2}
+
+The black hole with three charges consists of $N_1$ D1-branes on a circle $x^5$ of radius $R$, $N_5$ D5-branes on the same circle and on a torus $x^6,\dots,x^9$ of volume $(2\pi)^4V$, and $n$ units of momentum along the circle. In the five dimensions $t,x^1,\dots,x^4$ it is a point. Its fields are derived in Appendix~\hyperref[cha:C]{C}. In the metric \eqref{C.4.2} the directions along a brane contract towards the horizon, and the transverse directions expand. The D1-branes therefore contract the circle and expand the torus, while the D5-branes contract both. The momentum expands the circle, because its energy $n/R$ is smaller on a longer circle. Since $\me^\Phi=g(H_1/H_5)^{1/2}$, the D1-branes increase the string coupling near the horizon and the D5-branes decrease it. For one or two charges at least one of these scalars goes to zero or to infinity. With all three charges present, the circle, the torus and the coupling are each driven in both directions and take finite values at the horizon (figure~\ref{fig:C.3}). The horizon then has a finite area as well, and by \eqref{C.5.6} the entropy is
+\begin{equation}
+	S=\frac{A_{\rm h}}{4G_5}=2\pi\,(N_1N_5n)^{1/2} \:. \label{bh.2.1}
+\end{equation}
+
+Neither $g$ nor $R$ nor $V$ appears in this result, although the area, Newton's constant and the mass \eqref{C.5.4} depend on them. If $\me^S$ is a number of states, this is necessary. The three parameters are values of scalars far away from the black hole, and they can be changed continuously, while the charges $N_1$, $N_5$ and $n$ are integers and stay fixed. A number of states is also an integer, so it cannot follow a continuous change. It can only jump, and for an index of the kind \eqref{bh.1.20} a jump requires that a bound state can decay. As long as this does not happen, the logarithm of the index is a function of the charges alone. The entropy \eqref{bh.2.1} has this form for all values of $g$, $R$ and $V$ for which the metric can be used, and so it can be compared with the number of states at a coupling so small that there is no black hole.
+
+\subsection*{The Same Charges at Small Coupling}
+
+For $gN_1\ll1$, $gN_5\ll1$ and $V\sim\alpha'^2$ the radii $r_1$ and $r_5$ in \eqref{C.4.3} are much smaller than the string length. No string can resolve the region in which the metric differs from the flat one, and the system consists of D-branes in flat space with open strings on them. Its supersymmetry is the same as for the black hole. The D1-branes and the D5-branes together leave eight of the 32 supercharges unbroken, and the momentum leaves four.
+
+If the circle is much longer than the string and the torus, the excitations of low energy are the massless open strings with momentum along $x^5$ only. They are the quanta of a field theory in the two dimensions $t$ and $x^5$. A quantum with the momentum $k_i/R$, where $k_i$ is an integer, has the energy $\lvert k_i\rvert/R$, and therefore
+\begin{equation}
+	E=\frac1R\sum_i\lvert k_i\rvert\:\ge\:P=\frac1R\sum_ik_i=\frac nR \:. \label{bh.2.2}
+\end{equation}
+The energy has its smallest value $n/R$ if all quanta move in the same direction. This is the last term of the mass \eqref{C.5.4}, so these states have the same mass and the same charges as the black hole. Every way to divide $n$ into positive integers $k_i$ gives such a state, and for each $k_i$ there is a choice between the different kinds of massless open strings. The number of states thus depends on the number of these kinds.
+
+The open strings on the branes are of three types (figure~\ref{fig:bh.2a}). The 1-1 strings contain the positions of the D1-branes, which are Hermitian $N_1\times N_1$ matrices $X^i$ in the noncompact directions $i=1,\dots,4$ and $X^m$ on the torus, $m=6,\dots,9$. The 5-5 strings contain the positions $Y^i$ of the D5-branes and the components $A_m$ of their gauge field along the torus, which are $N_5\times N_5$ matrices. The 1-5 strings have $\#{\rm ND}=4$. As in section~\hyperref[sec:13.5]{13.5}, their massless bosons are doublets of an $SU(2)$. The rotations $SO(4)$ of $x^6,\dots,x^9$ are locally a product of two groups $SU(2)$, and $\chi_1,\chi_2$ are the two components of a spinor $\mathbf2$ of one of them (section~\hyperref[sec:B.2]{B.2}). Each end of the string can be on any brane of its kind, so $\chi_i$ is a complex $N_1\times N_5$ matrix, and the 1-5 strings supply $4N_1N_5$ real bosons.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.92\textwidth]{figure/fig_bh_2_a.pdf}
+	\caption{Schematic picture of the branes. Left: at different points $x^i$ of the noncompact space, the 1-5 strings and the 1-1 strings between different D1-branes are stretched and massive. Right: with all branes at one point the bound state carries $n$ units of momentum along the circle.}
+	\label{fig:bh.2a}
+\end{figure}
+
+The potential of these fields is \eqref{13.6.25} for matrices, with the coefficient of the D-term from \eqref{13.5.21},
+\begin{equation}
+	V(X,Y,\chi)=\frac{1}{(2\pi\alpha')^2}\sum_{i,j}\operatorname{Tr}\,\bigl\lvert X^i\chi_j-\chi_jY^i\bigr\rvert^2+\frac{g_1^2}2\sum_{A=1}^3\operatorname{Tr}\,(D^A)^2+\frac{g_5^2}2\sum_{A=1}^3\operatorname{Tr}\,(D'^A)^2 \:, \label{bh.2.3}
+\end{equation}
+together with the commutators that contain $X^i$ or $Y^i$. Here $\lvert M\rvert^2=M^\dagger M$, the constants $g_1$ and $g_5$ are the gauge couplings in two dimensions, and $D^A$ and $D'^A$ are Hermitian matrices of dimension $N_1$ and $N_5$, quadratic in the fields $\chi$, $X^m$ and $A_m$. The index $A$ belongs to a vector of the same $SU(2)$. The first term gives a 1-5 string a mass if its two branes are at different points $x^i$. The potential is zero on two branches, as for the D0-D4 system. On the Coulomb branch $\chi=0$, the matrices are diagonal, and each brane has a position of its own. The parts of the system can then move away from each other, and it is not a single particle.
+
+On the Higgs branch $\chi\ne0$. The first term now gives a mass to all differences of the positions $x^i$. For generic $\chi$ only $X^i=x^i\mathds{1}$, $Y^i=x^i\mathds{1}$ is possible, with the same four numbers $x^i$, so all branes are at one point of the noncompact space. This is the bound state that can become a single black hole. Its massless fields are the coordinates along the directions in which $D^A=D'^A=0$ holds, and two field configurations related by a transformation of $U(N_1)\times U(N_5)$ are the same state. There is one condition for each of the three values of $A$ and one gauge transformation for every generator of the two groups. For large charges the number of coordinates is therefore
+\begin{equation}
+	4N_1^2+4N_5^2+4N_1N_5-3\,(N_1^2+N_5^2)-(N_1^2+N_5^2)=4N_1N_5 \:. \label{bh.2.4}
+\end{equation}
+The first three terms are the variables $X^m$, $A_m$ and $\chi_i$. In section~\hyperref[sec:13.6]{13.6} one D0-brane and two D4-branes had $8-3-1=4$ such directions in $\chi$. The D4-branes were infinite there, so only the conditions and the gauge symmetry of the D0-brane counted. For finite $N_1,N_5\ge2$ the exact number of flat directions of \eqref{bh.2.3} with $\chi\neq0$ is $4N_1N_5+4$.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $\eta^A_{mn}=\epsilon_{Amn}$ for $m,n=1,2,3$ and $\eta^A_{m4}=-\eta^A_{4m}=\delta_{Am}$, where $m=1,\dots,4$ stands for $x^6,\dots,x^9$, and with fields normalized so that no constants appear, the D-terms are
+		\begin{align*}
+			D^A&=\sum_{i,j}\sigma^A_{ij}\,\chi_j\chi_i^\dagger+\frac{\mi}2\sum_{m,n}\eta^A_{mn}[X^m,X^n] \:,\\
+			D'^A&=-\sum_{i,j}\sigma^A_{ij}\,\chi_i^\dagger\chi_j+\frac{\mi}2\sum_{m,n}\eta^A_{mn}[A_m,A_n] \:.
+		\end{align*}
+		For $\chi=0$ the potential of the commutators is of this form, since $-\frac14\operatorname{Tr}[X^m,X^n]^2=\frac12\operatorname{Tr}(D^A)^2$ by the Jacobi identity.
+
+		The trace of a commutator is zero, and $\operatorname{Tr}\chi_j\chi_i^\dagger=\operatorname{Tr}\chi_i^\dagger\chi_j$, so
+		\begin{equation*}
+			\operatorname{Tr}D^A+\operatorname{Tr}D'^A=0 \:.
+		\end{equation*}
+		Three of the $3(N_1^2+N_5^2)$ conditions are satisfied by themselves.
+
+		Under a gauge transformation $\chi\to U\chi U'^\dagger$ does not change if $U$ and $U'$ are the same phase, and neither do $X^m$ and $A_m$. Only $N_1^2+N_5^2-1$ transformations act.
+
+		At generic points with $\chi\neq0$ the remaining conditions are independent, and the number of flat directions is
+		\begin{equation*}
+			4(N_1^2+N_5^2+N_1N_5)-4(N_1^2+N_5^2-1)=4N_1N_5+4 \:.
+		\end{equation*}
+		The four additional directions are the constant gauge fields $A_m\propto\mathds{1}$ on the D5-branes. Together with the common position $x^i$ there are $4N_1N_5+8$ massless bosons.
+	\end{proof}
+\end{tcolorbox}
+
+The meaning of these coordinates is known from section~\hyperref[sec:13.6]{13.6}. A D0-brane that is dissolved in D4-branes is an instanton of their gauge field, and T-duality along $x^5$ turns this into a D1-brane in D5-branes. The $N_1$ D1-branes are $N_1$ instantons of the $U(N_5)$ gauge field on the torus, extended along $x^5$. Their positions on the torus, their sizes and their orientations in the gauge group are the $4N_1N_5$ coordinates of the Higgs branch. A quantum with momentum along $x^5$ is a wave in which these parameters vary along the circle. The eight supercharges that the branes leave unbroken relate each boson to a fermion, so there are $4N_1N_5$ fermions as well.
+
+In two dimensions a boson contributes 1 to the central charge and a real fermion $\frac12$. The fields of the bound state have
+\begin{equation}
+	c=4N_1N_5\Bigl(1+\frac12\Bigr)=6N_1N_5 \:. \label{bh.2.5}
+\end{equation}
+Without interactions, the quanta that move in one direction form a gas, whose number $d_n$ of states with the momentum $n/R$ follows from the generating function
+\begin{equation}
+	\sum_{n=0}^\infty d_n\,q^n=\prod_{k=1}^\infty\Bigl(\frac{1+q^k}{1-q^k}\Bigr)^{4N_1N_5} \:, \label{bh.2.6}
+\end{equation}
+which has the form of \eqref{13.6.24}. The bosons supply the denominator. The fermions are periodic on the circle, like the bosons, because otherwise the supersymmetry would be broken, and they supply the numerator. For large $n$ the logarithm of $d_n$ is
+\begin{equation}
+	\ln d_n\simeq2\pi\Bigl(\frac{cn}6\Bigr)^{1/2}=2\pi\,(N_1N_5n)^{1/2} \:, \qquad n\gg N_1N_5 \:. \label{bh.2.7}
+\end{equation}
+This is the entropy \eqref{bh.2.1} of the black hole. It was first obtained in this way by Strominger and Vafa, for K3 in place of the torus, the other compact four-dimensional space on which part of the supersymmetry is unbroken.\footnote{A. Strominger and C. Vafa, Phys. Lett. B379 (1996) 99. For the torus see C. G. Callan and J. M. Maldacena, Nucl. Phys. B472 (1996) 591.}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $q=\me^{-\epsilon}$ and $\epsilon\ll1$ the sum over $k$ in the logarithm of \eqref{bh.2.6} becomes an integral over $x=\epsilon k$:
+		\begin{align*}
+			\ln Z(\epsilon)&=4N_1N_5\sum_{k=1}^\infty\ln\frac{1+\me^{-\epsilon k}}{1-\me^{-\epsilon k}}\simeq\frac{4N_1N_5}\epsilon\int_0^\infty\dif x\,\ln\frac{1+\me^{-x}}{1-\me^{-x}}\\
+			&\eqs{1}\frac{4N_1N_5}\epsilon\Bigl(\frac{\pi^2}{12}+\frac{\pi^2}6\Bigr)=\frac{\pi^2N_1N_5}\epsilon \:.
+		\end{align*}
+		At (1) the first term comes from the fermions and the second from the bosons. The same result follows from \eqref{7.2.30} with $\ell=\epsilon/2\pi$, $c=6N_1N_5$ and $\tilde c=0$.
+
+		The coefficient of $q^n$ is an integral over imaginary $\epsilon$, which we evaluate at the saddle point,
+		\begin{equation*}
+			d_n=\int\frac{\dif\epsilon}{2\pi\mi}\,\me^{n\epsilon}Z(\epsilon) \:, \qquad \frac{\dif}{\dif\epsilon}\Bigl(n\epsilon+\frac{\pi^2N_1N_5}\epsilon\Bigr)=0 \quad\Longrightarrow\quad \epsilon=\pi\Bigl(\frac{N_1N_5}n\Bigr)^{1/2} \:.
+		\end{equation*}
+		Both terms of the exponent are then $\pi(N_1N_5n)^{1/2}$, and their sum is \eqref{bh.2.7}.
+
+		The assumption $\epsilon\ll1$ is $n\gg N_1N_5$.
+	\end{proof}
+\end{tcolorbox}
+
+At the saddle point the factor $q^k=\me^{-\epsilon k}$ is a Boltzmann factor for a quantum of energy $k/R$, at the temperature
+\begin{equation}
+	T=\frac1{\epsilon R}=\frac1{\pi R}\Bigl(\frac n{N_1N_5}\Bigr)^{1/2} \:. \label{bh.2.8}
+\end{equation}
+Only the quanta that move in the direction of the momentum have this temperature. Those of the opposite direction are in their ground state, and the black hole as a whole has $T=0$. The condition $n\gg N_1N_5$ means $TR\gg1$, so the typical wavelength $1/T$ is much shorter than the circle.
+
+The quanta of the actual system do interact, because the Higgs branch is a curved space. For $n\gg N_1N_5$ this does not affect the result. The theory at low energy is a conformal field theory, and \eqref{7.2.30} contains only its central charge. For a supersymmetric theory of this kind $c$ is determined by the number of coordinates, so \eqref{bh.2.5} remains correct. The number of coordinates also shows why the bound state dominates. On the Coulomb branch there are only $8(N_1+N_5)$ bosons and as many fermions, with $c=12(N_1+N_5)$, and the entropy $2\pi(2(N_1+N_5)n)^{1/2}$ is much smaller than \eqref{bh.2.7} for large $N_1$ and $N_5$.
+
+\subsection*{One Long String}
+
+The black hole exists for smaller $n$ as well. For $N_1\sim N_5\sim N$ and $V\sim\alpha'^2$ the conditions \eqref{C.5.8} are $gN\gg1$ and $g\ll1$, and by \eqref{C.5.7} the circle at the horizon is longer than the string if $gn\gg N$. There is a wide range $N/g\ll n\ll N^2$ in which the metric can be used although $n\ll N_1N_5$. By \eqref{bh.2.8} the gas would then have $TR\ll1$, with a typical wavelength longer than the circle. Such quanta do not exist, and the gas has far fewer states. For $n\ll N_1N_5$ nearly all quanta have the smallest momentum $1/R$, and distributing them over $8N_1N_5$ kinds gives
+\begin{equation}
+	d_n\simeq\frac{(8N_1N_5)^n}{n!} \quad\Longrightarrow\quad \ln d_n\simeq n\ln\frac{8\me N_1N_5}n\ll2\pi\,(N_1N_5n)^{1/2} \:. \label{bh.2.9}
+\end{equation}
+The entropy of the black hole, on the other hand, is still \eqref{bh.2.1}. Most of its states are not states of this gas.
+
+The missing states exist because the branes do not have to close after one circuit. The gauge field of the D1-branes can have a component $A_5$ for which a path around the circle permutes the branes. If the permutation takes brane 1 to brane 2, brane 2 to brane 3 and finally brane $N_1$ to brane 1, there is a single D-string that winds $N_1$ times around the circle. It has the same mass and the same charge as $N_1$ separate D-strings, but it can carry waves that are $N_1$ times longer. The $N_5$ D5-branes can be joined in the same way.
+
+A 1-5 string on such branes is labeled by its two ends $(i,j)$, with $i=1,\dots,N_1$ and $j=1,\dots,N_5$. After one circuit along $x^5$ it has become the string $(i+1,j+1)$. It returns to $(i,j)$ after a number of circuits that is a multiple of both $N_1$ and $N_5$. If the two numbers have no common divisor, this number is $N_1N_5$, and on the way the string has taken all possible labels $(i,j)$. The $N_1N_5$ copies of the field $\chi$ are then a single field on a circle of length $2\pi RN_1N_5$ (figure~\ref{fig:bh.2b}).\footnote{J. M. Maldacena and L. Susskind, Nucl. Phys. B475 (1996) 679.}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.66\textwidth]{figure/fig_bh_2_b.pdf}
+	\caption{Schematic picture for $N_1N_5=6$, in which the circle $x^5$ is the angle and the radius only separates the lines. Left: six strings that close after one circuit, on which the longest wavelength is $2\pi R$. Right: one string that closes after six circuits, with the longest wavelength $12\pi R$.}
+	\label{fig:bh.2b}
+\end{figure}
+
+This field has four real bosonic and four fermionic components, so $c=6$. Its momentum is quantized in units of $1/N_1N_5R$. The total momentum of the state is still $n/R$, which is $N_1N_5n$ of the smaller units, and \eqref{bh.2.7} becomes
+\begin{equation}
+	S=2\pi\Bigl(\frac66\,N_1N_5n\Bigr)^{1/2}=2\pi\,(N_1N_5n)^{1/2} \:, \qquad N_1N_5n\gg1 \:. \label{bh.2.10}
+\end{equation}
+The entropy is the same as before, while the condition on $n$ has disappeared. The long string and the $N_1N_5$ short strings have equally many fields per unit length and the same temperature \eqref{bh.2.8}. As long as the wavelength $1/T$ is shorter than the string, the ends do not matter and the entropies agree. The long string satisfies this condition for all large charges, because its length exceeds the wavelength by the factor $2\pi N_1N_5RT=2(N_1N_5n)^{1/2}$. For strings of any winding number $w$ the condition is $n\,w^2\gg N_1N_5$.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		There are $N_1N_5/w$ strings of winding number $w$, each with $c=6$ and with momenta in units of $1/wR$. In $\me^{-\epsilon k}$ the exponent becomes $\epsilon k/w$, and with the integral of the previous box
+		\begin{equation*}
+			\ln Z=\frac{N_1N_5}w\cdot\frac{\pi^2}{\epsilon/w}=\frac{\pi^2N_1N_5}\epsilon \:.
+		\end{equation*}
+		The winding number cancels, so $S$ and $\epsilon$ are the same as before. The condition for the integral is now
+		\begin{equation*}
+			\frac\epsilon w\ll1 \quad\Longleftrightarrow\quad n\,w^2\gg N_1N_5 \:.
+		\end{equation*}
+		For short strings, $w=1$, this is $n\gg N_1N_5$, and for $w=N_1N_5$ it is \eqref{bh.2.10}.
+
+		If $N_1$ and $N_5$ have a common divisor, a 1-5 string closes after fewer circuits. For $N_1=N_5$ this happens after $w=N_1$ circuits. There are $N_1$ such strings, and the condition is $n\gg1$.
+	\end{proof}
+\end{tcolorbox}
+
+Figure~\ref{fig:bh.2c} shows the logarithm of the exact coefficients of \eqref{bh.2.6} for $N_1N_5=30$. For the long string the exponent is 4, and $q^{30n}$ takes the place of $q^n$. At $n=3$ the thirty short strings have $\ln d_n=15$ and the long string has 48, where \eqref{bh.2.10} gives 60. At $n=N_1N_5$ the entropy of the long string is smaller than \eqref{bh.2.10} by 15 out of 188, and that of the short strings is only half of it. The short strings approach the asymptotic value for $n\gg N_1N_5$. For $n\gg1$ of the order of $N_1N_5$ or smaller, almost all states with the given charges are therefore states of strings whose length is comparable with $2\pi RN_1N_5$. In this sense the long string is the typical state. The lowest excitation of a long string has the energy $1/N_1N_5R$, far below the value $1/R$ for a field on the original circle, so the bound state can absorb and emit quanta with wavelengths much longer than the circle.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.62\textwidth]{figure/fig_bh_2_c.pdf}
+	\caption{The logarithm of the exact number of states for $N_1N_5=30$, for thirty strings that close after one circuit (blue) and for one string of thirty circuits (red), and the entropy \eqref{bh.2.1} of the black hole (black).}
+	\label{fig:bh.2c}
+\end{figure}
+
+Strings of all lengths are contained in the conformal field theory of the Higgs branch. For suitable values of the moduli, the Higgs branch can be described, apart from the four constant gauge fields $A_m\propto\mathds{1}$, as the space of $N_1N_5$ identical points on $T^4$, the orbifold $(T^4)^{N_1N_5}/S_{N_1N_5}$ by the permutations of the points. On an orbifold there are twisted sectors, in which the fields return to themselves only up to an element of the group (section~\hyperref[sec:8.5]{8.5}). Here the group element is a permutation, and each of its cycles of length $w$ is a string of winding number $w$.
+
+\subsection*{What Was Compared}
+
+The two sides of the comparison belong to different values of the coupling,
+\begin{equation}
+	\begin{aligned}
+		gN&\gg1: &\qquad \frac{A_{\rm h}}{4G_5}&=2\pi\,(N_1N_5n)^{1/2} \:,\\
+		gN&\ll1: &\qquad \ln d_n&\simeq2\pi\,(N_1N_5n)^{1/2} \:,
+	\end{aligned} \label{bh.2.11}
+\end{equation}
+with $N_1\sim N_5\sim N$, $V\sim\alpha'^2$ and $g\ll1$ in both cases. In the first line the horizon is much larger than the string, and the field equations of supergravity can be used. In the second there is no horizon. In the range between them neither the metric nor the free strings are a good approximation, so the agreement would be a coincidence unless a protected quantity connects the two sides. The mass \eqref{C.5.4} is protected, since all states are BPS states. For the number of states the protected quantity is an index.
+
+The index \eqref{bh.1.20} was defined for four dimensions, where a particle at rest is classified by the rotations $SU(2)$. In five dimensions these are $SO(4)$, locally $SU(2)_{\rm L}\times SU(2)_{\rm R}$, and the angular momentum has two components $J_{\rm L}$ and $J_{\rm R}$. The black hole breaks 28 of the 32 supercharges. The four unbroken ones and 12 of the broken ones are doublets of $SU(2)_{\rm R}$, and the other 16 are doublets of $SU(2)_{\rm L}$. The index is\footnote{A. Dabholkar, J. Gomes, S. Murthy and A. Sen, arXiv:1009.3226. The states with these charges on the torus were counted by J. M. Maldacena, G. W. Moore and A. Strominger, arXiv:hep-th/9903163.}
+\begin{equation}
+	C_6=-\frac1{6!}\operatorname{Tr}\,(-1)^{2J_{\rm R}}(2J_{\rm R})^6 \:, \label{bh.2.12}
+\end{equation}
+where the trace contains all states with the given charges and a given $J_{\rm L}$. The power 6 belongs to the 12 broken supercharges with $J_{\rm R}=\pm\frac12$, as in the box after \eqref{bh.1.20}, and the sign cancels the one found there. In long multiplets, which break more supercharges, the contributions to $C_6$ cancel. The index therefore has the same value at small and at large $g$, as long as no bound state decays on the way.
+
+At small $g$ the index has been calculated for charges $N_1$ and $N_5$ without a common divisor, and for $J_{\rm L}=0$ its logarithm grows as \eqref{bh.2.7}. This holds for $n\to\infty$ with fixed $N_1N_5$ and also for $N_1\to\infty$ with fixed $n$, which is the range where only the long string has enough states. The cancellations in the index are thus not large enough to change the leading term. The absolute number of states at small $g$ differs slightly from the index. It includes the waves of the common position $x^i$ and of the four gauge fields $A_m\propto\mathds{1}$ along the circle, and with these eight bosons and their fermions $c=6(N_1N_5+2)$. The index grows with $c=6N_1N_5$.
+
+At large $g$ the argument of section~\ref{sec:bh.1} has to be repeated with less symmetry. The algebra that is generated by the unbroken supercharges and the symmetry of $\mathrm{AdS}_2$ contains $SU(2)_{\rm R}$ but not $SU(2)_{\rm L}$. A supersymmetric horizon thus has $J_{\rm R}=0$, and each of its states contributes with the same sign to the index, whereas $J_{\rm L}$ does not have to vanish. Supersymmetric black holes in five dimensions can rotate, and they have the entropy\footnote{J. C. Breckenridge, R. C. Myers, A. W. Peet and C. Vafa, Phys. Lett. B391 (1997) 93.}
+\begin{equation}
+	S=2\pi\,(N_1N_5n-J_{\rm L}^2)^{1/2} \:, \label{bh.2.13}
+\end{equation}
+which is also the logarithm of $C_6$ at small $g$ for the same $J_{\rm L}$. The step from the index to the number of states of the horizon still involves the fields outside the horizon. They can carry a part of the momentum and contribute to the index, but only to terms that are smaller than \eqref{bh.2.1} for large charges. As in four dimensions, one has to assume that no other solution with the same charges has a larger contribution.
+
+The index can change where the bound state can decay, and for the black hole of Appendix~\hyperref[cha:C]{C} this point needs care. The mass \eqref{C.5.4} is linear in the charges. If the system is separated into two parts with $N_1=N_1'+N_1''$, $N_5=N_5'+N_5''$ and $n=n'+n''$, then
+\begin{equation}
+	M(N_1,N_5,n)=M(N_1',N_5',n')+M(N_1'',N_5'',n'') \:. \label{bh.2.14}
+\end{equation}
+The branes are bound only marginally. In the potential \eqref{bh.2.3} the Higgs branch touches the Coulomb branch at $\chi=0$, and the parts can move apart from there without any cost in energy. The bound states then lie at the edge of a continuum, which is the situation excluded in the argument for the index.
+
+This happens only for special values of the moduli, to which \eqref{C.4.6} with $B_{MN}=0$ and a vanishing R--R scalar $\theta$ belongs. A constant field $B_{mn}$ on the torus adds constants to the D-terms, and the conditions for the lowest energy become $D^A+\zeta^A\mathds{1}=0$ and $D'^A+\zeta'^A\mathds{1}=0$. The identity $\operatorname{Tr}D^A+\operatorname{Tr}D'^A=0$ requires $\zeta^AN_1+\zeta'^AN_5=0$. For $\chi=0$ both traces vanish, so there is no solution with $\chi=0$ and no Coulomb branch. A part of the system with the charges $N_1'$ and $N_5'$ can satisfy the same equations only if
+\begin{equation}
+	\frac{N_1'}{N_5'}=\frac{N_1}{N_5} \:, \label{bh.2.15}
+\end{equation}
+which is impossible if $N_1$ and $N_5$ have no common divisor. The branes then have a higher energy in two parts than in one and cannot separate. A closed string can still carry away part of the momentum without any cost in energy. Such a pair breaks more than 12 supercharges with $J_{\rm R}=\pm\frac12$, so it does not contribute to $C_6$. In the space of all moduli the values where the branes can separate form a surface of codimension four or more, and some of the BPS states are absent on it.\footnote{N. Seiberg and E. Witten, JHEP 04 (1999) 017. L. Eberhardt and K. Ferreira, arXiv:1810.08621.} Such a surface does not divide the space into regions, and any two points outside it are connected by a path that avoids it. The index has to be calculated at such points. There it does not depend on $B$ or $\theta$, just as the area of the horizon does not depend on the values of the scalars far away.
+
+Both lines of \eqref{bh.2.11} are the leading terms for large charges. For K3 in place of the torus the next term is known on both sides. Each D5-brane that is wrapped on K3 carries the D1-charge $-1$, so the total D1-charge is $Q_1=N_1-N_5$. In the range $Q_1N_5\gg n\gg1$ the higher-derivative terms of the effective action and the exact index both give the entropy $2\pi(Q_1N_5n)^{1/2}(1+3/2n)$.\footnote{A. Castro and S. Murthy, arXiv:0807.0237. For $n\gg Q_1N_5$ the corrections have a different form. On the torus the corresponding higher-derivative term is absent (arXiv:1009.3226).}
+
+In four dimensions the same comparison needs four charges. A symmetric choice is four stacks of D3-branes on $T^6$, along the directions $(x^4,x^5,x^6)$, $(x^4,x^7,x^8)$, $(x^5,x^7,x^9)$ and $(x^6,x^8,x^9)$. Any two stacks share one direction, so they have $\#{\rm ND}=4$, and for suitable orientations all four together leave four supercharges unbroken. For D3-branes the dilaton in \eqref{C.4.2} is constant for all values of the charges. Each direction of $T^6$ is along two stacks and transverse to the other two, so its radius is constant as well if the four functions $H_i=1+r_i/r$ are equal. The metric is then the extremal Reissner--Nordstr\"om metric \eqref{bh.1.16}. With the masses $M_i=N_i\tau_3V_i$ of the four stacks one finds $r_i=4G_{\rm N}M_i$ and
+\begin{equation}
+	S=\frac{\pi\,(r_1r_2r_3r_4)^{1/2}}{G_{\rm N}}=2\pi\,(N_1N_2N_3N_4)^{1/2} \:. \label{bh.2.16}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The volume $V_6$ of $T^6$ in the metric \eqref{C.4.2} contains the product of the six factors $\lvert G_{MM}\rvert^{1/2}$. Each $H_i$ occurs in it with the power $3\cdot(-\frac14)+3\cdot\frac14=0$, so the volume is constant. The four-dimensional dilaton is then constant too, and the string metric is the Einstein metric,
+		\begin{equation*}
+			\dif s^2=-(H_1H_2H_3H_4)^{-1/2}\,\dif t^2+(H_1H_2H_3H_4)^{1/2}\,\dif\bm x^2 \:.
+		\end{equation*}
+
+		Far away $-G_{tt}\simeq1-\sum_ir_i/2r$, and this is $1-2G_{\rm N}M/r$ with $M=\sum_iM_i$, so each stack has $r_i=4G_{\rm N}M_i$.
+
+		The area of the horizon is $4\pi(r_1r_2r_3r_4)^{1/2}$. The volume $V_i$ is the product of the three lengths along the stack $i$. Each direction of $T^6$ belongs to two stacks, so $V_1V_2V_3V_4=V_6^2$, and
+		\begin{equation*}
+			S=16\pi G_{\rm N}(M_1M_2M_3M_4)^{1/2}\eqs{1}\frac{2\kappa^2}{V_6}\,\tau_3^2V_6\,(N_1N_2N_3N_4)^{1/2}\eqs{2}2\pi\,(N_1N_2N_3N_4)^{1/2} \:.
+		\end{equation*}
+		At (1) we used $\kappa^2=8\pi G_{\rm N}V_6$ and $M_i=N_i\tau_3V_i$, and at (2) $\kappa^2\tau_3^2=\pi$, from \eqref{13.3.22} and \eqref{13.3.23}.
+	\end{proof}
+\end{tcolorbox}
+
+Dualities turn one of the four charges into momentum and the other three into branes that share one circle. The open strings on these branes form a gas with $c=6N_1N_2N_3$, which gives the same number of states.\footnote{J. M. Maldacena and A. Strominger, Phys. Rev. Lett. 77 (1996) 428; C. V. Johnson, R. R. Khuri and R. C. Myers, Phys. Lett. B378 (1996) 78.} In four dimensions the argument that leads to \eqref{bh.1.21} applies as it stands, because a supersymmetric horizon has $J=0$.
+
+All states counted so far have the lowest energy that their charges allow. With the same charges the energy is higher if some quanta move in the opposite direction. For $\bar n$ units of momentum in this direction and $n+\bar n$ in the other, the total momentum is still $n/R$, and the mass at small coupling is
+\begin{equation}
+	M=\frac{N_1R}{g\alpha'}+\frac{N_5RV}{g\alpha'^3}+\frac{n+2\bar n}R \:. \label{bh.2.17}
+\end{equation}
+These states are not supersymmetric. Two open strings with the momenta $k/N_1N_5R$ and $-k/N_1N_5R$ can meet on the branes and join to a closed string, which carries the energy $2k/N_1N_5R$ and no momentum along the circle. Nothing holds this closed string on the branes, and it leaves the system. At large coupling the same charges with a mass above the extremal value belong to a black hole with a Hawking temperature $T_{\rm H}>0$, and the emission of closed strings from the branes corresponds to its Hawking radiation.
+
+\section{Radiation from Branes} \label{sec:bh.3}
+
+A state with $\bar n\neq0$ contains quanta that move in both directions along the circle. We write $n_{\rm L}=n+\bar n$ and $n_{\rm R}=\bar n$ for the units of momentum in the two directions. At low energy the quanta interact weakly, and those of each direction form a gas with the central charge $6N_1N_5$. The entropies \eqref{bh.2.10} of the two gases add, and by \eqref{bh.2.8} each gas has a temperature of its own,
+\begin{equation}
+	S=2\pi\,(N_1N_5)^{1/2}\bigl(n_{\rm L}^{1/2}+n_{\rm R}^{1/2}\bigr) \:, \qquad T_{\rm L,R}=\frac1{\pi R}\Bigl(\frac{n_{\rm L,R}}{N_1N_5}\Bigr)^{1/2} \:. \label{bh.3.1}
+\end{equation}
+The temperature $T_{\rm H}$ of the whole system is defined by $\dif M=T_{\rm H}\,\dif S$ at fixed charges. A pair of quanta with opposite momenta raises both $n_{\rm L}$ and $n_{\rm R}$ by one and the mass by $2/R$, so
+\begin{equation}
+	\frac1{T_{\rm H}}=\Bigl(\frac{\partial S}{\partial M}\Bigr)_n=\frac R2\Bigl(\frac{\partial S}{\partial n_{\rm L}}+\frac{\partial S}{\partial n_{\rm R}}\Bigr)=\frac12\Bigl(\frac1{T_{\rm L}}+\frac1{T_{\rm R}}\Bigr) \:. \label{bh.3.2}
+\end{equation}
+For $\bar n\to0$ the right-moving gas becomes cold, and $T_{\rm H}\simeq2\,T_{\rm R}\to0$. The left-moving gas stays hot in this limit. It cannot give away its energy, because the charge $n$ is conserved.
+
+The states with $\bar n\neq0$ belong to long multiplets, whose contributions to the index \eqref{bh.2.12} cancel, so neither their masses nor their number are protected when $g$ increases. The black hole with the same charges and the same mass can still be compared with them, and the entropy, the temperature and the radiation turn out to agree.
+
+The metric with $\bar n\neq0$ contains the boosted black hole of \eqref{C.4.4} before the limit is taken. With its term in $r_0^2/r^2$ in place of $K(\dif t-\dif x^5)^2$, the metric \eqref{C.4.6} becomes
+\begin{align}
+	\dif s^2&=(H_1H_5)^{-1/2}\Bigl[-\dif t^2+(\dif x^5)^2+\frac{r_0^2}{r^2}\bigl(\cosh\gamma\,\dif t-\sinh\gamma\,\dif x^5\bigr)^2\Bigr] \notag\\
+	&\qquad+(H_1H_5)^{1/2}\Bigl(\frac{\dif r^2}f+r^2\,\dif\Omega_3^2\Bigr)+\Bigl(\frac{H_1}{H_5}\Bigr)^{1/2}\sum_{m=6}^9(\dif x^m)^2 \:, \qquad f=1-\frac{r_0^2}{r^2} \:, \label{bh.3.3}
+\end{align}
+with the dilaton and the R--R field \eqref{C.4.7}. We assume that the energy above the extremal state is small compared with the masses of the branes and that the momentum is not too large,
+\begin{equation*}
+	r_0 \:,\: r_{\rm P}\ll r_1 \:,\: r_5 \:, \qquad\qquad r_{\rm P}=r_0\sinh\gamma \:.
+\end{equation*}
+In this range \eqref{bh.3.3} solves the field equations up to corrections of the relative order $r_0^2/r_1^2$ and $r_0^2/r_5^2$. In the exact solution $r_1^2$ and $r_5^2$ are replaced by constants $h_i$ with $h_i(h_i+r_0^2)=r_i^4$, as in \eqref{C.3.6}. The reduction to five dimensions gives, as in \eqref{C.5.2},
+\begin{equation}
+	\dif s_5^2=-\lambda^{-2/3}f\,\dif t^2+\lambda^{1/3}\Bigl(\frac{\dif r^2}f+r^2\,\dif\Omega_3^2\Bigr) \:, \qquad \lambda=\Bigl(1+\frac{r_1^2}{r^2}\Bigr)\Bigl(1+\frac{r_5^2}{r^2}\Bigr)\Bigl(1+\frac{r_{\rm P}^2}{r^2}\Bigr) \:. \label{bh.3.4}
+\end{equation}
+The field far away contains the mass and the momentum. If the mass is written in the form \eqref{bh.2.17}, the numbers of quanta in the two directions are
+\begin{equation}
+	n_{\rm L}=\frac{\pi R\,r_0^2}{16G_5}\,\me^{2\gamma} \:, \qquad n_{\rm R}=\frac{\pi R\,r_0^2}{16G_5}\,\me^{-2\gamma} \:. \label{bh.3.5}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		By \eqref{C.4.5} and \eqref{C.5.3} a wave with $n$ units of momentum has $r_{\rm P}^2=4G_5n/\pi R$. The component $G_{t5}$ contains $r_0^2\sinh\gamma\cosh\gamma$ in place of $r_{\rm P}^2$, so
+		\begin{equation*}
+			n_{\rm L}-n_{\rm R}=n=\frac{\pi R}{4G_5}\,r_0^2\sinh\gamma\cosh\gamma=\frac{\pi R\,r_0^2}{16G_5}\bigl(\me^{2\gamma}-\me^{-2\gamma}\bigr) \:.
+		\end{equation*}
+		The mass follows from $G_{tt}$ to the order $r^{-2}$. There the correction $h_i\simeq r_i^2-\frac12r_0^2$ has to be kept, because it is of the same order as the contribution of $f$:
+		\begin{equation*}
+			-G_{tt}\simeq1-\frac2{3r^2}\Bigl(h_1+h_5+r_0^2\sinh^2\gamma+\frac32\,r_0^2\Bigr)=1-\frac2{3r^2}\Bigl(r_1^2+r_5^2+\frac12\,r_0^2\cosh2\gamma\Bigr) \:.
+		\end{equation*}
+		As in \eqref{C.5.4} the mass is $\pi/4G_5$ times the last bracket. The first two terms are the masses of the branes, and the third is the energy of the quanta,
+		\begin{equation*}
+			\frac{n_{\rm L}+n_{\rm R}}R=\frac{\pi r_0^2}{8G_5}\cosh2\gamma=\frac{\pi r_0^2}{16G_5}\bigl(\me^{2\gamma}+\me^{-2\gamma}\bigr) \:.
+		\end{equation*}
+		The two equations together give
+		\begin{equation*}
+			n_{\rm L}=\frac{\pi R\,r_0^2}{16G_5}\,\me^{2\gamma} \:, \qquad n_{\rm R}=\frac{\pi R\,r_0^2}{16G_5}\,\me^{-2\gamma} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+The horizon is at $r=r_0$. In the extremal limit the length $r_{\rm P}$ determined its area, and now this role is played by $r_0\cosh\gamma$:
+\begin{equation}
+	A_{\rm h}=2\pi^2\,r_1r_5r_0\cosh\gamma \:, \qquad\qquad T_{\rm H}=\frac{r_0}{2\pi\,r_1r_5\cosh\gamma} \:. \label{bh.3.6}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		At $r=r_0\ll r_1,r_5$ the function $\lambda$ has the value
+		\begin{equation*}
+			\lambda_0=\frac{r_1^2r_5^2}{r_0^4}\bigl(1+\sinh^2\gamma\bigr)=\frac{r_1^2r_5^2}{r_0^4}\cosh^2\gamma \:.
+		\end{equation*}
+		The three-sphere has the radius $\lambda_0^{1/6}r_0$ and the area $A_{\rm h}=2\pi^2r_0^3\lambda_0^{1/2}=2\pi^2r_1r_5r_0\cosh\gamma$.
+
+		Close to the horizon $f\simeq2(r-r_0)/r_0$. We introduce the proper distance $\rho$ from the horizon,
+		\begin{equation*}
+			\rho^2=2\lambda_0^{1/3}r_0(r-r_0) \quad\Longrightarrow\quad \lambda_0^{1/3}\,\frac{\dif r^2}f=\dif\rho^2 \:, \qquad \lambda_0^{-2/3}f=\frac{\rho^2}{\lambda_0r_0^2} \:.
+		\end{equation*}
+		With $t=-\mi\tau$ the metric of $\tau$ and $\rho$ is $\dif\rho^2+\rho^2\,\dif\tau^2/\lambda_0r_0^2$. This is a plane without a conical singularity if $\tau$ has the period $2\pi r_0\lambda_0^{1/2}=1/T_{\rm H}$, so
+		\begin{equation*}
+			T_{\rm H}=\frac1{2\pi r_0\lambda_0^{1/2}}=\frac{r_0}{2\pi\,r_1r_5\cosh\gamma} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+To compare with the branes, we use $r_1^2r_5^2=4G_5RN_1N_5/\pi$, which follows from \eqref{C.4.3} and \eqref{C.5.3}. The entropy of the black hole is
+\begin{equation}
+	\frac{A_{\rm h}}{4G_5}=\frac{\pi^2r_1r_5}{4G_5}\bigl(r_0\,\me^\gamma+r_0\,\me^{-\gamma}\bigr)=2\pi\,(N_1N_5)^{1/2}\bigl(n_{\rm L}^{1/2}+n_{\rm R}^{1/2}\bigr) \:, \label{bh.3.7}
+\end{equation}
+which is \eqref{bh.3.1}.\footnote{C. G. Callan and J. M. Maldacena, Nucl. Phys. B472 (1996) 591; G. T. Horowitz and A. Strominger, Phys. Rev. Lett. 77 (1996) 2368.} The area of the horizon is a sum of two terms, one for each gas. The temperatures of the gases are
+\begin{equation}
+	T_{\rm L,R}=\frac{r_0\,\me^{\pm\gamma}}{2\pi\,r_1r_5} \quad\Longrightarrow\quad \frac1{T_{\rm L}}+\frac1{T_{\rm R}}=\frac{4\pi\,r_1r_5\cosh\gamma}{r_0}=\frac2{T_{\rm H}} \:, \label{bh.3.8}
+\end{equation}
+so the relation \eqref{bh.3.2}, which came from adding a pair of quanta on the branes, also holds for the Hawking temperature. By \eqref{bh.3.8} the condition $r_0,r_{\rm P}\ll r_1,r_5$ is a condition on the temperatures, $T_{\rm L,R}\ll1/r_1,1/r_5$. The typical quanta on the branes have wavelengths much longer than $r_1$ and $r_5$, the size of the region in which the metric differs from that of flat space.
+
+\subsection*{Emission from the Branes}
+
+An object with $T_{\rm H}>0$ radiates. On the branes the radiation comes from the process described at the end of section~\ref{sec:bh.2} (figure~\ref{fig:bh.3a}). A closed string of energy $\omega$ without momentum along the circle is created by two quanta with the momenta $\pm\omega/2$. The rate therefore contains the number of quanta in each gas,
+\begin{equation*}
+	N_{\rm L,R}(k)=\frac1{\me^{k/T_{\rm L,R}}-1} \:, \qquad k=\frac\omega2 \:.
+\end{equation*}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.86\textwidth]{figure/fig_bh_3_a.pdf}
+	\caption{Emission of a closed string of energy $\omega$, schematically. Left: two waves on the branes with the momenta $\pm\omega/2$ along the circle $x^5$ join to a closed string. Right: the same closed string leaves the region close to the horizon of the black hole.}
+	\label{fig:bh.3a}
+\end{figure}
+
+The coupling is simplest for $N_5=1$. The quanta are then waves of the D-string that oscillate within the D5-brane, along $x^6,\dots,x^9$. As the closed string we take a graviton polarized along the torus, the component $G_{67}$. For an observer in five dimensions it is a scalar field, $G_{67}=\sqrt2\,\kappa_5\,\varphi$ with $\kappa_5^2=8\pi G_5$. The tension $\tau_1$ of the D-string is absorbed in the normalization of $X^m$, and to second order in the waves the action of the D-string is
+\begin{equation}
+	S=-\int\dif^2\xi\,\Bigl(\frac12\,\partial_aX^m\partial^aX^m+\sqrt2\,\kappa_5\,\varphi\,\partial_aX^6\partial^aX^7\Bigr) \:. \label{bh.3.9}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The action \eqref{13.3.14} of a D-string along $x^0$ and $x^5$, with the displacements $X^m(\xi)$, is
+		\begin{align*}
+			S&=-\tau_1\int\dif^2\xi\,\bigl[-\det(\eta_{ab}+G_{mn}\,\partial_aX^m\partial_bX^n)\bigr]^{1/2}\\
+			&=-\tau_1\int\dif^2\xi\,\Bigl(1+\frac12\,G_{mn}\,\partial_aX^m\partial^aX^n+\cdots\Bigr)\\
+			&\eqs{1}-\int\dif^2\xi\,\Bigl(\frac12\,\partial_aX^m\partial^aX^m+G_{67}\,\partial_aX^6\partial^aX^7\Bigr) \:.
+		\end{align*}
+		At (1) we inserted $G_{mn}=\delta_{mn}$ except for $G_{67}=G_{76}$, replaced $X^m$ by $\tau_1^{-1/2}X^m$ and dropped the constant.
+
+		The normalization of $G_{67}$ follows from its kinetic term in \eqref{8.4.2}, in which two assignments of the indices contribute,
+		\begin{equation*}
+			-\frac1{2\kappa_5^2}\cdot\frac14\,G^{mn}G^{pq}\,\partial_\mu G_{mp}\,\partial^\mu G_{nq}\simeq-\frac1{4\kappa_5^2}\,\partial_\mu G_{67}\,\partial^\mu G_{67}=-\frac12\,\partial_\mu\varphi\,\partial^\mu\varphi \:, \qquad G_{67}=\sqrt2\,\kappa_5\,\varphi \:.
+		\end{equation*}
+		The coupling is therefore
+		\begin{equation*}
+			-\int\dif^2\xi\,G_{67}\,\partial_aX^6\partial^aX^7=-\int\dif^2\xi\,\sqrt2\,\kappa_5\,\varphi\,\partial_aX^6\partial^aX^7 \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+For any $N_1$ and $N_5$ the quanta move on the long string, whose length is $2\pi RN_1N_5$, and we use the same coupling there. Fermions couple to a slowly varying $G_{67}$ only in combination with $\partial_aX^m$, so a pair of fermions does not contribute at this order. The number of quanta of $\varphi$ that are emitted per unit time with momenta in $\dif^4k$ is\footnote{S. R. Das and S. D. Mathur, Nucl. Phys. B478 (1996) 561.}
+\begin{equation}
+	\Gamma=\pi^3r_1^2r_5^2\,\omega\,N_{\rm L}\!\left(\frac\omega2\right)N_{\rm R}\!\left(\frac\omega2\right)\frac{\dif^4k}{(2\pi)^4} \:. \label{bh.3.10}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We put the waves on a string of length $\mathcal L$ and $\varphi$ into a volume $\mathcal V$. Each quantum contributes $(2k\mathcal L)^{-1/2}$ or $(2\omega\mathcal V)^{-1/2}$ to the amplitude. For momenta $p=(k,k)$ and $q=(k,-k)$ with $k=\omega/2$ we have $\lvert p\cdot q\rvert=2k^2=\omega^2/2$, so the matrix element of the interaction in \eqref{bh.3.9} is
+		\begin{equation*}
+			\lvert\mathcal M\rvert^2=\frac{2\kappa_5^2\,(p\cdot q)^2\,\mathcal L^2}{(2k\mathcal L)^2\,2\omega\mathcal V}=\frac{\kappa_5^2\,\omega}{4\mathcal V} \:.
+		\end{equation*}
+		The quantum with $k>0$ can be $X^6$ and the other one $X^7$, or the reverse. The rate is
+		\begin{align*}
+			\Gamma&=2\sum_{k>0}2\pi\delta(2k-\omega)\,\lvert\mathcal M\rvert^2\,N_{\rm L}(k)N_{\rm R}(k)\,\frac{\mathcal V\,\dif^4k}{(2\pi)^4}\\
+			&\eqs{1}\frac{\kappa_5^2\mathcal L\,\omega}4\,N_{\rm L}\!\left(\frac\omega2\right)N_{\rm R}\!\left(\frac\omega2\right)\frac{\dif^4k}{(2\pi)^4}\eqs{2}\pi^3r_1^2r_5^2\,\omega\,N_{\rm L}\!\left(\frac\omega2\right)N_{\rm R}\!\left(\frac\omega2\right)\frac{\dif^4k}{(2\pi)^4} \:.
+		\end{align*}
+		At (1) the sum over $k=2\pi j/\mathcal L$ is $\mathcal L\int\dif k/2\pi$, and $\int\dif k\,\delta(2k-\omega)=\frac12$. At (2) we inserted $\kappa_5^2=8\pi G_5$, $\mathcal L=2\pi RN_1N_5$ and $4G_5RN_1N_5=\pi r_1^2r_5^2$.
+	\end{proof}
+\end{tcolorbox}
+
+Close to the extremal state $n_{\rm R}\ll n_{\rm L}$. There are many left-moving quanta and few right-moving ones, with $T_{\rm H}\simeq2T_{\rm R}\ll T_{\rm L}$. For energies $\omega\ll T_{\rm L}$ the numbers of quanta in the two gases become
+\begin{equation*}
+	N_{\rm L}\!\left(\frac\omega2\right)\simeq\frac{2T_{\rm L}}\omega \:, \qquad N_{\rm R}\!\left(\frac\omega2\right)=\frac1{\me^{\omega/2T_{\rm R}}-1}\simeq\frac1{\me^{\omega/T_{\rm H}}-1} \:.
+\end{equation*}
+By \eqref{bh.3.8} the prefactor is $\pi^3r_1^2r_5^2\cdot2T_{\rm L}=\pi^2r_1r_5r_0\,\me^\gamma\simeq A_{\rm h}$, and the rate is
+\begin{equation}
+	\Gamma=\frac{A_{\rm h}}{\me^{\omega/T_{\rm H}}-1}\,\frac{\dif^4k}{(2\pi)^4} \:. \label{bh.3.11}
+\end{equation}
+The branes radiate with a thermal spectrum of the temperature $T_{\rm H}$, and the coefficient is the area of the horizon of the black hole. The rare right-moving quanta determine the spectrum. At low energy the hot gas has $N_{\rm L}\propto1/\omega$ quanta in each state, and this cancels the factor $\omega$ in \eqref{bh.3.10}.
+
+\subsection*{Absorption by the Black Hole}
+
+The rate of the black hole follows from a condition of equilibrium. In a thermal bath of the temperature $T_{\rm H}$ it emits as many quanta in each range of momenta as it absorbs. The bath contains $(\me^{\omega/T_{\rm H}}-1)^{-1}\dif^4k/(2\pi)^4$ quanta per unit volume, which move with the speed of light, so
+\begin{equation}
+	\Gamma=\frac{\sigma(\omega)}{\me^{\omega/T_{\rm H}}-1}\,\frac{\dif^4k}{(2\pi)^4} \label{bh.3.12}
+\end{equation}
+with the absorption cross-section $\sigma(\omega)$. This is Hawking's result. The horizon alone would emit a thermal spectrum, and $\sigma(\omega)$ takes into account that the curved space around it reflects a part of every wave.
+
+For $\sigma$ we need the wave equation in the metric \eqref{bh.3.4}. A change of the metric of the torus at fixed volume couples neither to the dilaton nor to the R--R field, and $\varphi$ is a massless scalar. For $\varphi=\varphi(r)\,\me^{-\mi\omega t}$ and with $(-G)^{1/2}\propto\lambda^{1/3}r^3$ its equation is
+\begin{equation}
+	\frac f{r^3}\,\frac{\dif}{\dif r}\Bigl(r^3f\,\frac{\dif\varphi}{\dif r}\Bigr)+\omega^2\lambda\,\varphi=0 \quad\Longleftrightarrow\quad \frac{\dif^2\varphi}{\dif z^2}+\omega^2r^6\lambda\,\varphi=0 \:, \qquad z=\frac1{2r_0^2}\ln\Bigl(1-\frac{r_0^2}{r^2}\Bigr) \:. \label{bh.3.13}
+\end{equation}
+In the variable $z$, with $\dif z=\dif r/r^3f$, this is a one-dimensional wave equation between the horizon at $z=-\infty$ and flat space at $z=0$. The function $r^6\lambda$ is finite at the horizon and has the value $(A_{\rm h}/2\pi^2)^2$ there. For $\omega\ll T_{\rm L}$ the solution gives
+\begin{equation}
+	\sigma=A_{\rm h} \:. \label{bh.3.14}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For $r\gg r_1,r_5$ space is flat. Of a plane wave $\me^{\mi\omega x}$ only the part without angular momentum reaches small $r$. It is the average over the directions in the four dimensions $x^1,\dots,x^4$,
+		\begin{equation*}
+			\varphi=\bigl\langle\me^{\mi\omega r\cos\theta}\bigr\rangle_{S^3}=\frac{2J_1(\omega r)}{\omega r}\to1 \:, \qquad \omega r\ll1 \:.
+		\end{equation*}
+		At the horizon the wave can only fall in, so with $r^6\lambda=(A_{\rm h}/2\pi^2)^2$
+		\begin{equation*}
+			\varphi=\varphi_{\rm h}\exp\Bigl[-\mi\omega\Bigl(t+\frac{A_{\rm h}}{2\pi^2}\,z\Bigr)\Bigr] \:.
+		\end{equation*}
+		By \eqref{bh.3.4} $r^6\lambda$ is of the order of this value up to $r^2=2r_0^2\cosh^2\gamma$. There $\lvert z\rvert\sim1/r_0^2\cosh^2\gamma$, and the phase $\omega A_{\rm h}\lvert z\rvert/2\pi^2\sim\omega\,r_1r_5/r_0\cosh\gamma\lesssim\omega/T_{\rm L}$ is small. From here to $r\ll1/\omega$ the second term of \eqref{bh.3.13} changes $\varphi$ only by the relative order $(\omega/T_{\rm L})^2$, $\omega^2r_{1,5}^2$ and $\omega^2r^2$. Continuity of $\varphi$ gives $\lvert\varphi_{\rm h}\rvert=1$.
+
+		The inward flux through a sphere does not depend on $r$, by \eqref{bh.3.13}, and we evaluate it at the horizon,
+		\begin{equation*}
+			-2\pi^2r^3f\,\operatorname{Im}\Bigl(\varphi^*\,\frac{\dif\varphi}{\dif r}\Bigr)=-2\pi^2\,\operatorname{Im}\Bigl(\varphi^*\,\frac{\dif\varphi}{\dif z}\Bigr)=2\pi^2\,\omega\,\frac{A_{\rm h}}{2\pi^2}\,\lvert\varphi_{\rm h}\rvert^2=\omega A_{\rm h} \:.
+		\end{equation*}
+		The plane wave has the flux $\omega$ per unit area. The cross-section is the ratio, $\sigma=\omega A_{\rm h}/\omega=A_{\rm h}$.
+	\end{proof}
+\end{tcolorbox}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.74\textwidth]{figure/fig_bh_3_b.pdf}
+	\caption{Upper part: the radius of the three-sphere in the metric \eqref{bh.3.3}. Lower part: solution of the wave equation \eqref{bh.3.13} for $r_0\to0$, $r_{\rm P}=r_1/10$ and $\omega=1/250\,r_1$. Between the two regions in which the wave oscillates, $\varphi$ is constant.}
+	\label{fig:bh.3b}
+\end{figure}
+
+Figure~\ref{fig:bh.3b} depicts such a solution. A long wave has the same amplitude in the whole region around the black hole, and the horizon absorbs whatever reaches it. The same argument applies to every spherically symmetric black hole in any number of dimensions. At low energies its cross-section for a massless scalar that couples only to the metric is the area of the horizon.\footnote{S. R. Das, G. W. Gibbons and S. D. Mathur, Phys. Rev. Lett. 78 (1997) 417.} With \eqref{bh.3.14} the Hawking rate \eqref{bh.3.12} is the rate \eqref{bh.3.11} of the branes, including the coefficient.
+
+The agreement is not limited to $\omega\ll T_{\rm L}$. The branes absorb a closed string by the reverse process, in which it decays into two open strings. In a gas of bosons this decay is enhanced by $(1+N_{\rm L})(1+N_{\rm R})$, and the emission that the incoming wave stimulates has to be subtracted. With all $N_{\rm L,R}$ at the energy $\omega/2$,
+\begin{align}
+	\sigma(\omega)&=\pi^3r_1^2r_5^2\,\omega\,\bigl[(1+N_{\rm L})(1+N_{\rm R})-N_{\rm L}N_{\rm R}\bigr] \notag\\
+	&=\pi^3r_1^2r_5^2\,\omega\,\bigl(1+N_{\rm L}+N_{\rm R}\bigr)\;\xrightarrow{\;\omega\to0\;}\;2\pi^3r_1^2r_5^2\,(T_{\rm L}+T_{\rm R})=A_{\rm h} \:. \label{bh.3.15}
+\end{align}
+From \eqref{bh.3.2} we have $(1+N_{\rm L})(1+N_{\rm R})=\me^{\omega/T_{\rm H}}N_{\rm L}N_{\rm R}$, so \eqref{bh.3.10} has the form \eqref{bh.3.12} with this $\sigma$ for every $\omega$. Maldacena and Strominger solved the wave equation \eqref{bh.3.13} for all $\omega\ll1/r_1,1/r_5$ and any ratio $T_{\rm R}/T_{\rm L}$ and found the function \eqref{bh.3.15}.\footnote{J. M. Maldacena and A. Strominger, Phys. Rev. D55 (1997) 861.} Figure~\ref{fig:bh.3c} compares it with a numerical solution. For the black hole the dependence of $\sigma$ on $\omega$ comes from the metric between the horizon and flat space, and for the branes from the numbers of quanta in the two gases.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.58\textwidth]{figure/fig_bh_3_c.pdf}
+	\caption{The absorption cross-section for three ratios $T_{\rm R}/T_{\rm L}$ and $r_0=r_1/1000$, $r_1=r_5$. The points are numerical solutions of the wave equation \eqref{bh.3.13} in the metric of the black hole, and the curves are the cross-section \eqref{bh.3.15} of the branes.}
+	\label{fig:bh.3c}
+\end{figure}
+
+\subsection*{Radiation and Unitarity}
+
+In Hawking's calculation the radiation is produced in pairs at the horizon, and one member of each pair falls into the black hole. The radiation that escapes is in a mixed state. This alone is no contradiction, because the radiation can be correlated with the $\me^S$ states of the extremal black hole that remains. But the black hole can be excited again and again, and in Hawking's calculation the entropy of the radiation grows each time. If the whole system is in a pure state, this entropy cannot exceed the entropy $S$ of the black hole. Once it does, a pure initial state has become a mixed one, which no unitary evolution allows.\footnote{D. N. Page, Phys. Rev. Lett. 71 (1993) 3743; \notesFlat, sec.~7.1.}
+
+On the branes the emission is an ordinary quantum process. The system has about $\me^S$ states with the given charges and energy, and the amplitudes for open strings that join to closed strings belong to a unitary S-matrix. The factors $N_{\rm L}N_{\rm R}$ enter only when we average over all states with the same $n_{\rm L}$ and $n_{\rm R}$. In a single state the number of quanta with one value of $k$ can be far from the average. The momenta on the long string are very close to each other, however, and in nearly every state the number of quanta in a small interval of $k$, which contains many of them, is close to the average. The radiation from such a state then looks thermal, as the light of a glowing piece of coal does. If the initial state is pure, the final state of all the radiation and the branes is pure too, and the information about the initial state is contained in the correlations of the emitted quanta with each other and with the branes that remain.
+
+This does not yet explain where Hawking's argument fails. The rate \eqref{bh.3.10} was derived for $gN\ll1$, where there is no horizon. For $gN\gg1$ the metric gives the same average rate, but an average rate does not distinguish a pure state from a mixed one. If the states of the branes remain the states of the system when $g$ increases, the black hole evolves unitarily as well, and the argument must break down although the curvature at the horizon is small. The comparison does not show at which step this happens, or where in the metric the information is.
+
+\subsection*{One System in Two Descriptions}
+
+The entropy and the radiation agree although the two calculations are valid at different values of $gN$ and no index connects them. Both concern low energies, $\omega,T_{\rm L,R}\ll1/r_1,1/r_5$. At these energies a wave without angular momentum from far away is absorbed only with the small probability $\sigma\omega^3/4\pi$. In the same way a wave from the region close to the horizon is almost always reflected before it reaches flat space. The region close to the horizon is therefore nearly a closed system, and so are the open strings on the branes. Each of the two is weakly coupled to the same closed strings in flat space.
+
+For $r\ll r_1,r_5$ we can neglect the constant 1 in $H_1$ and $H_5$. With $\ell^2=r_1r_5$, $u=x^5-t$, $v=x^5+t$ and the temperatures \eqref{bh.3.8}, the metric \eqref{bh.3.3} becomes
+\begin{equation}
+	\dif s^2=\frac{r^2}{\ell^2}\,\dif u\,\dif v+\pi^2\ell^2\,(T_{\rm L}\,\dif u-T_{\rm R}\,\dif v)^2+\frac{\ell^2\,\dif r^2}{r^2-r_0^2}+\ell^2\,\dif\Omega_3^2+\frac{r_1}{r_5}\sum_{m=6}^9(\dif x^m)^2 \:. \label{bh.3.16}
+\end{equation}
+The sphere and the torus are constant. For $T_{\rm L}=T_{\rm R}=0$ the first three terms with $r=\ell^2/y$ are $\ell^2(\dif u\,\dif v+\dif y^2)/y^2$, the metric of $\mathrm{AdS}_3$. The space is thus $\mathrm{AdS}_3\times S^3\times T^4$, and this remains true locally for any temperatures, because for $T_{\rm L},T_{\rm R}\neq0$ and $r>r_0$ the first three terms can be written as
+\begin{gather}
+	\dif s_3^2=\frac{\ell^2}{y^2}\bigl(\dif w_{\rm L}\,\dif w_{\rm R}+\dif y^2\bigr) \:, \label{bh.3.17}\\
+	w_{\rm L}=f^{1/2}\,\me^{2\pi T_{\rm L}u} \:, \qquad w_{\rm R}=f^{1/2}\,\me^{2\pi T_{\rm R}v} \:, \qquad y=\frac{r_0}r\,\me^{\pi(T_{\rm L}u+T_{\rm R}v)} \:. \notag
+\end{gather}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $r=r_0\cosh\eta$ we have $f^{1/2}=\tanh\eta$. We write $a=2\pi T_{\rm L}\,\dif u$ and $b=2\pi T_{\rm R}\,\dif v$. The differentials are
+		\begin{equation*}
+			\frac{\dif w_{\rm L}}{w_{\rm L}}=\frac{\dif\eta}{\sinh\eta\cosh\eta}+a \:, \qquad \frac{\dif w_{\rm R}}{w_{\rm R}}=\frac{\dif\eta}{\sinh\eta\cosh\eta}+b \:, \qquad \frac{\dif y}y=-\tanh\eta\,\dif\eta+\frac{a+b}2 \:.
+		\end{equation*}
+		Since $w_{\rm L}w_{\rm R}/y^2=\sinh^2\eta$,
+		\begin{align*}
+			\frac{\dif w_{\rm L}\,\dif w_{\rm R}+\dif y^2}{y^2}&\eqs{1}\dif\eta^2+\sinh^2\eta\,ab+\frac{(a+b)^2}4=\dif\eta^2+\cosh^2\eta\,ab+\frac{(a-b)^2}4\\
+			&\eqs{2}\frac{\dif r^2}{r^2-r_0^2}+\frac{r^2}{\ell^4}\,\dif u\,\dif v+\pi^2(T_{\rm L}\,\dif u-T_{\rm R}\,\dif v)^2 \:.
+		\end{align*}
+		At (1) the terms $\pm\tanh\eta\,(a+b)\,\dif\eta$ cancel. At (2) we used $4\pi^2T_{\rm L}T_{\rm R}=r_0^2/\ell^4$. The factor $\ell^2$ gives the first three terms of \eqref{bh.3.16}, so
+		\begin{equation*}
+			\dif s_3^2=\frac{\ell^2}{y^2}\bigl(\dif w_{\rm L}\,\dif w_{\rm R}+\dif y^2\bigr) \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+For $T_{\rm R}=0$ the same holds with
+\begin{equation*}
+	w_{\rm L}=\me^{2\pi T_{\rm L}u} \:, \qquad w_{\rm R}=v-\frac{\pi T_{\rm L}\ell^4}{r^2} \:, \qquad y=(2\pi T_{\rm L})^{1/2}\,\frac{\ell^2}r\,\me^{\pi T_{\rm L}u} \:.
+\end{equation*}
+The curvature does not depend on $T_{\rm L}$ and $T_{\rm R}$, and a black hole with $r_0\neq0$ differs from $\mathrm{AdS}_3$ only by the period $2\pi R$ of $x^5$.\footnote{M. Ba\~nados, C. Teitelboim and J. Zanelli, Phys. Rev. Lett. 69 (1992) 1849; M. Ba\~nados, M. Henneaux, C. Teitelboim and J. Zanelli, Phys. Rev. D48 (1993) 1506.} For $r\gg r_0$ the new coordinates are $w_{\rm L}=\me^{2\pi T_{\rm L}u}$ and $w_{\rm R}=\me^{2\pi T_{\rm R}v}$. The coordinates of an inertial and of an accelerated observer are related by the same exponential function. This exponential is periodic under $u\to u+\mi/T_{\rm L}$ and $v\to v+\mi/T_{\rm R}$, so the vacuum of the coordinates $w_{\rm L},w_{\rm R}$ is a thermal state for the time $t$. The waves that depend on $u$ have the temperature $T_{\rm L}$ and those that depend on $v$ the temperature $T_{\rm R}$. The two gases on the branes are the two directions of motion in $\mathrm{AdS}_3$.
+
+A change of the coordinates $u\to w_{\rm L}(u)$, $v\to w_{\rm R}(v)$ is a conformal transformation in two dimensions. In a conformal field theory with the central charge $c$ the energy density that it produces from the vacuum is given by the Schwarzian derivative in \eqref{2.4.26}. For the left-moving waves
+\begin{equation}
+	\frac{n_{\rm L}}{2\pi R^2}=-\frac c{24\pi}\{w_{\rm L},u\}=\frac{\pi c}{12}\,T_{\rm L}^2 \:, \qquad\qquad \frac{n_{\rm L}}{2\pi R^2}=\frac{\pi\ell}{8G_3}\,T_{\rm L}^2 \:. \label{bh.3.18}
+\end{equation}
+The second expression is the energy \eqref{bh.3.5} of the black hole, written with $T_{\rm L}$ and with Newton's constant $G_3=G_5R/\pi\ell^3$ of the three-dimensional theory. The two agree if
+\begin{equation}
+	c=\frac{3\ell}{2G_3}=6N_1N_5 \:. \label{bh.3.19}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Newton's constant in ten dimensions is $G_{10}=\kappa^2/8\pi=8\pi^6g^2\alpha'^4$ for the coupling $g$ far away. By \eqref{C.5.7} the coupling close to the horizon is $g\,r_1/r_5$, and the torus has the volume $(2\pi)^4V\,r_1^2/r_5^2$. The sphere $S^3$ of radius $\ell$ has the volume $2\pi^2\ell^3$, and with \eqref{8.1.12} for all seven directions
+		\begin{equation*}
+			\frac1{G_3}=\frac{(2\pi)^4V\,(r_1^2/r_5^2)\cdot2\pi^2\ell^3}{8\pi^6g^2\alpha'^4\,(r_1^2/r_5^2)}=\frac{4V\ell^3}{g^2\alpha'^4} \:.
+		\end{equation*}
+		With $\ell^4=r_1^2r_5^2$ and the lengths \eqref{C.4.3}
+		\begin{equation*}
+			c=\frac{3\ell}{2G_3}=\frac{6V}{g^2\alpha'^4}\,r_1^2r_5^2=\frac{6V}{g^2\alpha'^4}\cdot\frac{gN_1\alpha'^3}V\cdot gN_5\alpha'=6N_1N_5 \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+Brown and Henneaux had found $c=3\ell/2G_3$ in 1986 from the symmetries of $\mathrm{AdS}_3$, for Einstein's action with a negative cosmological constant and any matter that falls off fast enough.\footnote{J. D. Brown and M. Henneaux, Commun. Math. Phys. 104 (1986) 207; \notesFlat, sec.~T2.6. The entropy was derived from it by A. Strominger, JHEP 02 (1998) 009.} For $n_{\rm L},n_{\rm R}\gg c$ the formula after \eqref{7.2.30} then gives the entropy,
+\begin{equation}
+	S=2\pi\Bigl(\frac{c\,n_{\rm L}}6\Bigr)^{1/2}+2\pi\Bigl(\frac{c\,n_{\rm R}}6\Bigr)^{1/2}=2\pi\,(N_1N_5)^{1/2}\bigl(n_{\rm L}^{1/2}+n_{\rm R}^{1/2}\bigr)=\frac{A_{\rm h}}{4G_5} \:. \label{bh.3.20}
+\end{equation}
+Strings and branes do not appear in this derivation, only $\ell$ and $G_3$. For smaller $n_{\rm L}$ or $n_{\rm R}$ the central charge alone is not sufficient, and the long strings of section~\ref{sec:bh.2} are needed. The open strings on the branes give the same central charge \eqref{bh.2.5}, now as a number of fields. For large charges this explains the agreement away from the extremal state. The energies of the individual states are not protected, but the entropy of a conformal field theory at high energy depends only on $c$, and supersymmetry fixes $c$ for all $g$.
+
+The rate of emission has a similar explanation. The field $\varphi$ couples to the operator $\partial_aX^6\partial^aX^7$, a sum of two products of a left-moving and a right-moving field of weight 1. At finite temperature the two-point function of such a field follows from the map $w_{\rm L}(u)$, and its Fourier component of energy $\omega/2$ is
+\begin{equation}
+	\int_{-\infty}^\infty\dif u\,\me^{-\mi\omega u/2}\,\biggl[\frac{\pi T_{\rm L}}{\sinh\pi T_{\rm L}(u-\mi0)}\biggr]^2=-\pi\omega\,N_{\rm L}\!\left(\frac\omega2\right) \:. \label{bh.3.21}
+\end{equation}
+Conformal symmetry alone thus produces the factor $\omega N_{\rm L}$ and, for the right-moving field, $\omega N_{\rm R}$, at any value of the coupling. One factor $\omega$ is canceled by the normalization $(2\omega\mathcal V)^{-1/2}$ of the wave $\varphi$, and the result is the $\omega N_{\rm L}N_{\rm R}$ of \eqref{bh.3.10}. What remains is the normalization of the operator. It is the metric on the space of the moduli, to which $\varphi$ belongs, and supersymmetry protects it as well.\footnote{O. Aharony, S. S. Gubser, J. M. Maldacena, H. Ooguri and Y. Oz, Phys. Rept. 323 (2000) 183, section 5.}
+
+These results suggest that the conformal field theory of the branes at low energy and string theory in the region close to the horizon, $\mathrm{AdS}_3\times S^3\times T^4$, are the same system.\footnote{J. M. Maldacena, Adv. Theor. Math. Phys. 2 (1998) 231.} For small $gN$ it is described by open strings that interact weakly, and for large $gN$ by a metric with small curvature. The identity of the two is a conjecture, because an entropy and a rate are only two of its many properties.
+
+The entropy of a horizon also limits the number of states in a region of space. Consider a system at rest with the entropy $S$ that fits inside a sphere of the area $A$. Its energy is smaller than that of a black hole with a horizon of the area $A$, because otherwise it would have collapsed. When matter falls onto it from outside until such a black hole has formed, the entropy at the end is $A/4G_{\rm N}$. Since the total entropy cannot decrease,
+\begin{equation}
+	S\le\frac A{4G_{\rm N}} \:. \label{bh.3.22}
+\end{equation}
+The argument does not apply to a region that collapses or expands with the universe, where a bound of this kind is conjectured for light-like surfaces instead.\footnote{R. Bousso, JHEP 07 (1999) 004.} The entropy of a field theory without gravity grows with the volume. A theory with gravity has far fewer states, only as many as a theory in one dimension less, and this is called the holographic principle.\footnote{G. 't Hooft, gr-qc/9310026; L. Susskind, J. Math. Phys. 36 (1995) 6377.} For the region close to the D1-D5 system such a theory is known, a field theory on the circle $x^5$ with $c=6N_1N_5$.
+
+In the D1-D5 system the size of the torus and the dilaton vary with $r$, and the theory on the branes can be solved only for special values of the moduli. A single kind of brane avoids both complications. By \eqref{C.4.2} the dilaton of $N$ coincident D$p$-branes is constant only for $p=3$, and the theory on D3-branes at low energy is the $\mathcal N=4$ super-Yang--Mills theory in four dimensions, whose coupling $g_{\rm YM}^2=4\pi g$ (see \eqref{14.1.10}) does not depend on the energy. The horizon of the extremal D3-branes has no area (section~\hyperref[sec:bh.1]{15.1}), and thus they have no entropy that could be compared with a number of states. In return both sides have a simple definition, the gauge theory by its action and the region close to the horizon by the metric \eqref{13.8.16} with a constant dilaton.

@@ -8,53 +8,83 @@
 
 \section{\texorpdfstring{Old covariant quantization}{Old covariant quantization}} \label{sec:4.1}
 
-In the conformal gauge, the worldsheet fields consist of $X^{\mu}$ and the Faddeev-Popov ghost fields $b_{a b}$ and $c^{a}$. The Hilbert space is larger than the actual physical spectrum of the string: $D$ sets of $\alpha^{\mu}$ oscillators include unphysical oscillations of the coordinate system, and ghost oscillators are also present.
-As is general in covariant gauges, there are negative-norm states originating from timelike oscillators (due to the commutator being proportional to the spacetime metric $\eta_{\mu \nu}$) and from the ghost fields.
+In Chapter \ref{cha:1} we found the spectrum in light-cone gauge. There the constraints are solved before quantization, so only the $D-2$ transverse oscillators remain and every state has positive norm. The price is that Lorentz invariance is hidden. For the calculation of amplitudes we want a description in which all $X^{\mu}$ appear in the same way, and electrodynamics shows what this costs. In a covariant gauge all components of $A_{\mu}$ are quantized, including the timelike one, and the physical photon states have to be selected afterwards.
 
-The actual physical space is smaller. How do we identify this smaller space? Consider the amplitude of an initial state $\lvert i\rangle$ propagating on an infinite cylinder to a final state $\lvert f\rangle$. Suppose we initially fix the metric to the form $g_{a b}(\sigma)$ using local symmetries.
-Now consider a different gauge where the metric is $g_{a b}(\sigma)+\delta g_{a b}(\sigma)$. Physical amplitudes should not depend on this choice.
-Of course, for a change in the metric, we know how the path integral changes. From the definition of $T^{a b}$ in \eqref{3.4.4}:
+In the conformal gauge, the worldsheet fields are $X^{\mu}$ and the Faddeev-Popov ghost fields $b_{a b}$ and $c^{a}$. The Hilbert space is larger than the physical spectrum of the string, because the $D$ sets of $\alpha^{\mu}$ oscillators include unphysical oscillations of the coordinate system, and ghost oscillators are present as well. As is general in covariant gauges, there are states of negative norm. They come from the ghost fields and from the timelike oscillators, whose commutator is proportional to the spacetime metric $\eta^{\mu\nu}$,
+\begin{equation*}
+	[\alpha_{1}^{0},\alpha_{-1}^{0}]=\eta^{00}=-1\qquad\Rightarrow\qquad
+	\langle 0;k|\alpha_{1}^{0}\alpha_{-1}^{0}|0;k^{\prime}\rangle=-\langle 0;k|0;k^{\prime}\rangle \:.
+\end{equation*}
+A negative norm would mean a negative probability, so these states must not appear in physical processes.
+
+The actual physical space is smaller, and the gauge symmetry determines it. Consider the amplitude for an initial state $\lvert i\rangle$ to propagate on an infinite cylinder to a final state $\lvert f\rangle$. Suppose we use the local symmetries to fix the metric to the form $g_{a b}(\sigma)$. In a different gauge the metric is $g_{a b}(\sigma)+\delta g_{a b}(\sigma)$, and physical amplitudes should not depend on this choice. We know how the path integral changes with the metric. From the definition of $T^{a b}$ in \eqref{3.4.4},
 \begin{equation}
 	\delta\langle f | i\rangle=-\frac{1}{4 \pi} \int \dif^{2} \sigma\: g(\sigma)^{1 / 2} \delta g_{a b}(\sigma) \langle f |T^{a b}(\sigma)| i\rangle \:. \label{4.1.1}
 \end{equation}
-To make this zero for an arbitrary variation of the metric, we require for any physical states $|\psi\rangle$ and $\lvert\psi^{\prime}\rangle$:
+This has to be zero for an arbitrary variation of the metric, so for any physical states $|\psi\rangle$ and $\lvert\psi^{\prime}\rangle$ we require
 \begin{equation}\label{4.1.2}
 	\langle\psi|T^{a b}(\sigma)| \psi^{\prime}\rangle=0 \:.
 \end{equation}
 
-Consider another way to look at it. The original equations of motion obtained from the variation of $g_{a b}$ are $T^{a b}=0$. After fixing the gauge, this does not hold as an operator equation: since we do not vary $g_{a b}$ in the gauge-fixed theory, an equation is missing.
-Condition \eqref{4.1.2} indicates that the missing equations of motion must hold for any matrix element between physical states. When we transform the gauge, the variation of the Faddeev–Popov determinant must be taken into account. Thus, the energy-momentum tensor in the matrix elements is the sum of the $X^\mu$ contribution and the ghost contribution:
+There is another way to look at this condition. The original equations of motion obtained from the variation of $g_{a b}$ are $T^{a b}=0$. In the gauge-fixed theory we do not vary $g_{a b}$, so this equation is missing, and it does not hold as an operator equation. The same happens in electrodynamics in the gauge $A_{0}=0$, where the equation of motion of $A_{0}$, Gauss's law $\nabla\cdot\mathbf{E}=\rho$, is missing and has to be imposed on the states. Condition \eqref{4.1.2} says that the missing equations of motion must hold for any matrix element between physical states. When we change the gauge, the Faddeev-Popov determinant changes too. The energy-momentum tensor in the matrix elements is therefore the sum of the $X^\mu$ contribution and the ghost contribution:
 \begin{equation}
 	T_{a b}=T_{a b}^{X}+T_{a b}^{\mathrm{g}} \:. \label{4.1.3}
 \end{equation}
-$X^\mu$ can be replaced by a more general CFT (which we refer to as the \emph{matter} CFT). In this case:
+$X^\mu$ can be replaced by a more general CFT, which we refer to as the \emph{matter} CFT. In this case
 \begin{equation}
 	T_{a b}=T_{a b}^{\mathrm{m}}+T_{a b}^{\mathrm{g}} \:. \label{4.1.4}
 \end{equation}
 
-In the remainder of this section, we will impose condition \eqref{4.1.2} in a simple but somewhat ad hoc manner, known as \emph{old covariant quantization} (OCQ), which is sufficient for many purposes.
-In the next section, we will adopt a more systematic approach: BRST quantization. The two are in fact equivalent, as will be proven in Section \ref{sec:4.4}.
+In the remainder of this section, we impose condition \eqref{4.1.2} in a simple but somewhat ad hoc manner, known as \emph{old covariant quantization} (OCQ), which is sufficient for many purposes. In the next section, we adopt a more systematic approach, BRST quantization. The two are in fact equivalent, as will be shown in Section \ref{sec:4.4}.
 
-In this ad hoc method, we simply ignore the ghost fields and attempt to constrain the matter Hilbert space such that the missing equations of motion $T_{a b}^{\mathrm{m}}=0$ hold for matrix elements. In terms of Laurent coefficients, this is $L_{n}^{\mathrm{m}}=0$, and for closed strings, $\tilde{L}_{n}^{\mathrm{m}}=0$. One might first attempt to require physical states to satisfy $L_{n}^{\mathrm{m}}|\psi\rangle=0$ for all $n$, but this is too strong; acting with $L_{m}^{\mathrm{m}}$ on this equation and forming the commutator leads to inconsistencies due to the central charge in the Virasoro algebra.
-However, it is sufficient that the Virasoro lowering operators and the zero operator annihilate physical states:
+The photon shows how such a condition works. In the Gupta--Bleuler quantization of electrodynamics, the Lorenz condition $\partial^{\mu}A_{\mu}=0$ cannot hold as an operator equation, because it contradicts the canonical commutators of $A_{\mu}$. It is imposed only for the positive-frequency part $A_{\mu}^{(+)}$, which contains the annihilation operators. The part with the creation operators is its adjoint and acts on the state to the left, so all matrix elements are zero:
+\begin{equation*}
+	\partial^{\mu}A_{\mu}^{(+)}|\psi\rangle=0\qquad\Rightarrow\qquad
+	\langle\psi|\,\partial^{\mu}A_{\mu}\,|\psi^{\prime}\rangle=0 \:.
+\end{equation*}
+For a state of one photon with momentum $k$ and polarization $e_{\mu}$ this is the transversality condition $k\cdot e=0$.
+
+For the string, we simply ignore the ghost fields and restrict the matter Hilbert space such that the missing equations of motion $T_{a b}^{\mathrm{m}}=0$ hold for matrix elements. In terms of Laurent coefficients, this is $L_{n}^{\mathrm{m}}=0$, and for closed strings also $\tilde{L}_{n}^{\mathrm{m}}=0$. One might first attempt to require $L_{n}^{\mathrm{m}}|\psi\rangle=0$ for all $n$, but this is too strong, because of the central charge in the Virasoro algebra \eqref{2.6.19}. It would imply
+\begin{equation*}
+	0=[L_{n}^{\mathrm{m}},L_{-n}^{\mathrm{m}}]\,|\psi\rangle
+	=\Bigl(2nL_{0}^{\mathrm{m}}+\frac{c^{\mathrm{m}}}{12}(n^{3}-n)\Bigr)|\psi\rangle
+	=\frac{c^{\mathrm{m}}}{12}(n^{3}-n)\,|\psi\rangle \:,
+\end{equation*}
+and for $n\geq2$ no state other than zero satisfies this. As for the photon, it is sufficient that the lowering operators and, up to a constant, the zero operator $L_{0}^{\mathrm{m}}$ annihilate physical states:
 \begin{equation}\label{4.1.5}
 	(L_{n}^{\mathrm{m}}+A \delta_{n, 0})|\psi\rangle=0 \quad \text { for } n \geq 0 \:.
 \end{equation}
-Then, for $n<0$, we have:
+Then, for $n<0$, we have
 \begin{equation}
 	\langle\psi |L_{n}^{\mathrm{m}} | \psi^{\prime}\rangle= \langle L_{-n}^{\mathrm{m}} \psi \vert \psi^{\prime}\rangle=0 \:. \label{4.1.6}
 \end{equation}
-We used:
+We used
 \begin{equation}\label{4.1.7}
 	L_{n}^{\mathrm{m} \dagger}=L_{-n}^{\mathrm{m}}
 \end{equation}
-which stems from the Hermiticity of the energy-momentum tensor. Equation \eqref{4.1.5} is consistent with the Virasoro algebra. When $n=0$, we introduce a possible ordering constant as usual. States satisfying \eqref{4.1.5} are called physical. In the terminology of \eqref{2.9.8}, physical states are highest weight states with weight $-A$. Equation \eqref{4.1.5} is analogous to the Gupta-Bleuler quantization in quantum electrodynamics.
+which follows from the Hermiticity of the energy-momentum tensor. Equation \eqref{4.1.5} is consistent with the Virasoro algebra, because for $m,n\geq0$ and $m\neq n$ the commutator $[L_{m}^{\mathrm{m}},L_{n}^{\mathrm{m}}]=(m-n)L_{m+n}^{\mathrm{m}}$ contains only operators with $m+n>0$, and no central term.
 
-Using the adjoint \eqref{4.1.7}, one can see that states of the form:
+When $n=0$, we introduce a possible ordering constant $A$ as usual. Only $L_{0}^{\mathrm{m}}$ contains products $\alpha_{-n}\cdot\alpha_{n}$ of operators that do not commute, so only here does the order matter, and a different order changes $L_{0}^{\mathrm{m}}$ by a constant. In this section we leave $A$ open and let the spectrum decide. States satisfying \eqref{4.1.5} are called physical. In the terminology of \eqref{2.9.8}, physical states are highest weight states with weight $-A$. Equation \eqref{4.1.5} is analogous to the Gupta--Bleuler quantization in quantum electrodynamics, with $L_{n}^{\mathrm{m}}$, $n>0$, in the place of $\partial^{\mu}A_{\mu}^{(+)}$.
+
+The photon also shows that this condition is not the whole answer. For $k^{2}=0$ the polarization $e_{\mu}=k_{\mu}$ satisfies $k\cdot e=0$. The norm of this state and its product with any allowed state of polarization $e_{\mu}$ are
+\begin{equation*}
+	\langle k;k|k;k^{\prime}\rangle\propto k\cdot k=0 \:,\qquad
+	\langle e;k|k;k^{\prime}\rangle\propto e^{*}\!\cdot k=0 \:,
+\end{equation*}
+where the first entry is the polarization. No measurement can detect such a state, and adding it to an allowed state changes no inner product. In terms of the polarization this is $e_{\mu}\to e_{\mu}+\gamma k_{\mu}$, which is the gauge transformation $A_{\mu}\to A_{\mu}+\partial_{\mu}\lambda$ for a plane wave. The shift stays inside the plane $k\cdot e=0$, because this plane contains $k$ itself, as Figure~\ref{fig:4.1a} shows. Each photon state is therefore a whole line of polarizations in the right panel. In the Hilbert space, a gauge transformation is therefore the addition of a state of zero norm that is orthogonal to all physical states.
+
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.88\textwidth]{figure/fig_4_1a.pdf}
+		\caption{Polarizations of a photon with $k^\mu\propto(1,1,0)$, for three spacetime dimensions. Left: the plane $k\cdot e=0$ touches the light cone $e\cdot e=0$ along $k$. Right: the same plane, with the direction of $k$ drawn upwards. The polarizations on one dashed line differ by $\gamma k$ and describe the same photon state.}\label{fig:4.1a}
+	\end{center}
+\end{figure}
+
+For the string, such states are created by the raising operators $L_{-n}^{\mathrm{m}}$. Using the adjoint \eqref{4.1.7}, one can see that states of the form
 \begin{equation}\label{4.1.8}
 	|\chi\rangle=\sum_{n=1}^{\infty} L_{-n}^{\mathrm{m}}|\chi_{n}\rangle
 \end{equation}
-are orthogonal to all physical states, for any choice of the $|\chi_{n}\rangle$. Such states are called spurious. A state that is both physical and spurious is called null. If $|\psi\rangle$ is physical and $|\chi\rangle$ is null, then $|\psi\rangle+|\chi\rangle$ is also physical, and the inner product of any physical state with it is the same as its inner product with $|\psi\rangle$. Thus, these two states are physically indistinguishable, and we have the equivalence relation:
+are orthogonal to all physical states, for any choice of the $|\chi_{n}\rangle$: in $\langle\psi|L_{-n}^{\mathrm{m}}|\chi_{n}\rangle$ the operator acts to the left as $L_{n}^{\mathrm{m}}$ and gives zero. Such states are called spurious. A state that is both physical and spurious is called null. It is orthogonal to all physical states, and since it is one of them, its own norm is zero. If $|\psi\rangle$ is physical and $|\chi\rangle$ is null, then $|\psi\rangle+|\chi\rangle$ is also physical, and its inner product with any physical state is the same as that of $|\psi\rangle$. These two states are physically indistinguishable, and we have the equivalence relation
 \begin{equation}
 	|\psi\rangle \cong  |\psi\rangle+|\chi\rangle \:. \label{4.1.9}
 \end{equation}
@@ -63,7 +93,7 @@ The true physical states are then the set of equivalence classes:
 	\mathscr{H}_{\mathrm{OCQ}}=\frac{\mathscr{H}_{\text {phys }}}{\mathscr{H}_{\text {null }}} \:. \label{4.1.10}
 \end{equation}
 
-Let us see how this works for the first two levels of the open string in flat spacetime without assuming $D=26$. The only relevant terms are:
+Let us see how this works for the first two levels of the open string in flat spacetime, without assuming $D=26$. The only relevant terms are
 \begin{subequations} \label{4.1.11}
 	\begin{align}
 		L_{0}^{\mathrm{m}}&=\alpha^{\prime} p^{2}+\alpha_{-1} \cdot \alpha_{1}+\cdots \:, \label{4.1.11a} \\
@@ -71,19 +101,21 @@ Let us see how this works for the first two levels of the open string in flat sp
 	\end{align}
 \end{subequations}
 \begin{tcolorbox}
-	\begin{proof} For the open string, according to \eqref{2.7.25}:
+	\begin{proof}
+		For the open string, \eqref{2.7.25} gives
 		\[
-		\alpha_{0}^{\mu}=(2 \alpha^{\prime})^{1 / 2} p^{\mu} \:,\quad 
-		\alpha^{\prime} P^{2}=\frac{\alpha^{\prime}}{2 \alpha^{\prime}} \alpha_{0} \cdot \alpha_{0}=\frac{1}{2} \alpha_{0} \cdot \alpha_{0} \:, \quad 
-		(2 \alpha^{\prime})^{1 / 2} p \cdot \alpha_{\pm 1}=\alpha_{0} \cdot \alpha_{\pm 1}
+		\alpha_{0}^{\mu}=(2 \alpha^{\prime})^{1 / 2} p^{\mu} \:,\quad
+		\alpha^{\prime} p^{2}=\frac{\alpha^{\prime}}{2 \alpha^{\prime}} \alpha_{0} \cdot \alpha_{0}=\frac{1}{2} \alpha_{0} \cdot \alpha_{0} \:, \quad
+		(2 \alpha^{\prime})^{1 / 2} p \cdot \alpha_{\pm 1}=\alpha_{0} \cdot \alpha_{\pm 1} \:,
 		\]
+		so \eqref{4.1.11} contains the terms of $L_{m}^{\mathrm{m}}=\frac{1}{2}\sum_{n}\alpha_{m-n}\cdot\alpha_{n}$ with $\alpha_{0}$ and $\alpha_{\pm1}$. The dots stand for products that give zero on the states used below.
 	\end{proof}
 \end{tcolorbox}
 
-At the lowest mass level, the only state is $\lvert 0 ; k \rangle $. At this level, the only non-trivial condition is $(L_{0}^{\mathrm{m}}+A)|\psi\rangle=0$, yielding $m^{2}=A / \alpha^{\prime}$. No null states exist at this level, since the Virasoro generators in the spurious state \eqref{4.1.8} all contain raising operators. So there is one equivalence class, corresponding to a scalar particle.
+At the lowest mass level, the only state is $\lvert 0 ; k \rangle $. The only non-trivial condition is $(L_{0}^{\mathrm{m}}+A)|\psi\rangle=0$, which gives $m^{2}=A / \alpha^{\prime}$. No null states exist at this level, since the Virasoro generators in the spurious state \eqref{4.1.8} all contain raising operators. So there is one equivalence class, corresponding to a scalar particle.
 \begin{tcolorbox}
 	\begin{remark}
-		Proof for $m^{2}=A / \alpha^{\prime} $: Since $L_{0}^{m}|\psi\rangle=\alpha^{\prime} p^{2} \lvert \psi\rangle=-\alpha^{\prime} m^{2}|\psi\rangle$, it follows that $\alpha^{\prime} m^{2}=A$.
+		On the ground state only the first term of \eqref{4.1.11a} contributes, and $p^{2}=-m^{2}$. So $L_{0}^{\mathrm{m}}|\psi\rangle=\alpha^{\prime} p^{2} \lvert \psi\rangle=-\alpha^{\prime} m^{2}|\psi\rangle$, and the condition gives $\alpha^{\prime} m^{2}=A$.
 	\end{remark}
 \end{tcolorbox}
 
@@ -91,89 +123,143 @@ At the next level, there are $D$ states:
 \begin{equation}
 	|e ; k\rangle=e \cdot \alpha_{-1}|0 ; k\rangle \:. \label{4.1.12}
 \end{equation}
-The norm is:
+The norm is
 \begin{align}
 	\langle e ; k \vert e ; k^{\prime}\rangle &= \langle 0 ; k |e^{*} \cdot \alpha_{1}\, e \cdot \alpha_{-1}| 0 ; k^{\prime}\rangle \nonumber \\
 	&=\langle 0 ; k\vert (e^{*} \cdot e+e^{*} \cdot \alpha_{-1} e \cdot \alpha_{1})| 0 ; k^{\prime}\rangle  \nonumber \\
 	&=e^{\mu *} e_{\mu}(2 \pi)^{D} \delta^{D}(k-k^{\prime}) \:.  \label{4.1.13}
 \end{align}
-We used:
+We used
 \begin{equation}
 	\alpha_{n}^{\mu \dagger}=\alpha_{-n}^{\mu} \:, \label{4.1.14}
 \end{equation}
-stemming from the Hermiticity of $X^\mu$, and:
+which follows from the Hermiticity of $X^\mu$, and
 \begin{equation}
 	\langle 0 ; k \vert 0 ; k^{\prime}\rangle=(2 \pi)^{D} \delta^{D}(k-k^{\prime}) \:, \label{4.1.15}
 \end{equation}
-which arises from momentum conservation. Timelike excitations result in one negative-norm state.
+which follows from momentum conservation. The timelike excitation is the one state of negative norm:
 \begin{align}
 	\alpha_{-1}^{0}\ket{0;k}=e_{\mu}\alpha^{\mu}_{-1}\ket{0;k} \tag{with $e_{\mu}=(1,0,0,\ldots,0)$}
 \end{align}
-The $L_{0}^{\mathrm{m}}$ condition gives:
+The $L_{0}^{\mathrm{m}}$ condition gives
 \begin{equation}
 	m^{2}=\frac{1+A}{\alpha^{\prime}} \:. \label{4.1.16}
 \end{equation}
 \begin{tcolorbox}
 	\begin{proof}
+		We act with \eqref{4.1.11a} on the state \eqref{4.1.12}, where $p^{2}=-m^{2}$:
 		\begin{align*}
-			L_{0}^{m}|e; k\rangle&=\alpha^{\prime} p^{2}|e ; k\rangle+\alpha_{-1} \cdot \alpha_{1} e \cdot \alpha_{-1}|0 ; k\rangle \\
-			&=-\alpha^{\prime} m^{2} |e; k\rangle+\alpha_{-1}^{\mu} e^{\nu}(\eta_{\mu \nu}+\alpha_{-1\nu}\alpha_{1, \mu})|0 ; k\rangle \\
+			L_{0}^{\mathrm{m}}|e; k\rangle&=\alpha^{\prime} p^{2}|e ; k\rangle+\alpha_{-1} \cdot \alpha_{1} e \cdot \alpha_{-1}|0 ; k\rangle \\
+			&=-\alpha^{\prime} m^{2} |e; k\rangle+\alpha_{-1}^{\mu} e^{\nu}(\eta_{\mu \nu}+\alpha_{-1\nu}\alpha_{1 \mu})|0 ; k\rangle \\
 			&=-\alpha^{\prime} m^{2} |e; k\rangle+e \cdot \alpha_{-1} |0; k\rangle \\
-			&=(1-\alpha^{\prime} m^{2})|e; k\rangle
+			&=(1-\alpha^{\prime} m^{2})|e; k\rangle \:.
 		\end{align*}
-		Therefore $A=\alpha^{\prime} m^{2}-1$.
+		The condition \eqref{4.1.5} with $n=0$ is therefore $1-\alpha^{\prime} m^{2}+A=0$.
 	\end{proof}
 \end{tcolorbox}
 \noindent
-The other non-trivial physical state condition is:
+The other non-trivial physical state condition is
 \begin{align}
 	L_{1}^{\mathrm{m}}|e ; k\rangle &\propto p \cdot \alpha_{1} \, e \cdot \alpha_{-1}|0 ; k\rangle= k_{\mu}\alpha^{\mu}_{1}e_{\nu}\alpha^{\nu}_{-1}\ket{0 ; k}\nonumber\\
 	&= k_{\mu}e_{\nu}(\alpha^{\mu}_{1}\alpha^{\nu}_{-1})\ket{0 ; k}=k_{\mu}e_{\nu}(\alpha^{\mu}_{-1}\alpha^{\nu}_{1}+\eta^{\mu \nu})\ket{0 ; k}\nonumber\\
 	&=e \cdot k|0 ; k\rangle=0 \label{4.1.17}
 \end{align}
-thus we require $k \cdot e=0$. For the timelike polarization $k \cdot e=k^0$, which is non-zero when $m^2\geq0$, that is for $A\geq-1$. The timelike state is then not in the physical spectrum. At this level, there are spurious states that exist:
+so we require $k \cdot e=0$. This is the transversality condition of the photon, and it now follows from the Virasoro operator $L_{1}^{\mathrm{m}}$. For the timelike polarization $k \cdot e=k^0$, which is non-zero when $m^2\geq0$, that is for $A\geq-1$. The timelike state is then not in the physical spectrum. At this level there is also a spurious state,
 \begin{equation}
 	L_{-1}^{\mathrm{m}}|0 ; k\rangle=(2 \alpha^{\prime})^{1 / 2} k \cdot \alpha_{-1}|0 ; k\rangle \:. \label{4.1.18}
 \end{equation}
-\begin{tcolorbox}[breakable]
-	\begin{remark}
-		\textbf{Conventions.} For the open string $\alpha_0^\mu=(2\alpha^{\prime})^{1/2}p^\mu$, and $L_m^{\mathrm{m}}=\frac12\sum_n\alpha_{m-n}\cdot\alpha_n$, where the ordering matters only for $m=0$.
 
-		\textit{The state is spurious.} In $L_{-1}^{\mathrm{m}}$ the products $\alpha_{-1-n}\cdot\alpha_n$ with $n\geq1$ or $n\leq-2$ contain a lowering operator, which commutes with the other factor and annihilates $|0;k\rangle$. The terms $n=0$ and $n=-1$ remain:
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For the open string $\alpha_0^\mu=(2\alpha^{\prime})^{1/2}p^\mu$, and $L_m^{\mathrm{m}}=\frac12\sum_n\alpha_{m-n}\cdot\alpha_n$, where the ordering matters only for $m=0$. In $L_{-1}^{\mathrm{m}}$ the products $\alpha_{-1-n}\cdot\alpha_n$ with $n\geq1$ or $n\leq-2$ contain a lowering operator, which commutes with the other factor and annihilates $|0;k\rangle$. The terms $n=0$ and $n=-1$ remain:
 		\begin{align*}
 			L_{-1}^{\mathrm{m}}|0;k\rangle &= \tfrac12\bigl(\alpha_{-1}\cdot\alpha_0+\alpha_0\cdot\alpha_{-1}\bigr)|0;k\rangle
 			\eqs{1} (2\alpha^{\prime})^{1/2}\,k\cdot\alpha_{-1}|0;k\rangle ,\\
 			\langle\psi|L_{-1}^{\mathrm{m}}|0;k\rangle &\eqs{2} \langle L_1^{\mathrm{m}}\psi|0;k\rangle \eqs{3} 0 .
 		\end{align*}
 		At (1), $\alpha_0$ commutes with $\alpha_{-1}$ and has the eigenvalue $(2\alpha^{\prime})^{1/2}k$, which is \eqref{4.1.18}. At (2) we used \eqref{4.1.7}, and at (3) the condition \eqref{4.1.5} with $n=1$ for a physical state $|\psi\rangle$.
-
-		\textit{When it is also physical.} The state lies at the first level, so $L_m^{\mathrm{m}}$ with $m\geq2$, which would lower it below the ground state, gives zero. For $m=1$,
-		\begin{align*}
-			L_1^{\mathrm{m}}L_{-1}^{\mathrm{m}}|0;k\rangle &\eqs{4} \alpha_0\cdot\alpha_1\,(2\alpha^{\prime})^{1/2}k\cdot\alpha_{-1}|0;k\rangle
-			\eqs{5} 2\alpha^{\prime}k^2|0;k\rangle \eqs{6} 2L_0^{\mathrm{m}}|0;k\rangle .
-		\end{align*}
-		At (4), only the term $\alpha_0\cdot\alpha_1$ of $L_1^{\mathrm{m}}$ acts on the first level. At (5), $[\alpha_1^\mu,\alpha_{-1}^\nu]=\eta^{\mu\nu}$. At (6), $L_0^{\mathrm{m}}|0;k\rangle=\alpha^{\prime}k^2|0;k\rangle$, in agreement with $[L_1^{\mathrm{m}},L_{-1}^{\mathrm{m}}]=2L_0^{\mathrm{m}}$. The spurious state is therefore physical only when $k^2=0$, and by \eqref{4.1.16} this requires $A=-1$.
-	\end{remark}
+	\end{proof}
 \end{tcolorbox}
-That is, $e^{\mu} \propto k^{\mu}$ is spurious. One can classify this into three cases: 
+
+That is, $e^{\mu} \propto k^{\mu}$ is spurious, the polarization that is a pure gauge transformation for the photon. Whether it is also physical depends on $k\cdot k=-m^{2}$, and hence on $A$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The state \eqref{4.1.18} lies at the first level, so $L_m^{\mathrm{m}}$ with $m\geq2$, which would lower it below the ground state, gives zero. For $m=1$,
+		\begin{align*}
+			L_1^{\mathrm{m}}L_{-1}^{\mathrm{m}}|0;k\rangle &\eqs{1} \alpha_0\cdot\alpha_1\,(2\alpha^{\prime})^{1/2}k\cdot\alpha_{-1}|0;k\rangle
+			\eqs{2} 2\alpha^{\prime}k^2|0;k\rangle \eqs{3} 2L_0^{\mathrm{m}}|0;k\rangle .
+		\end{align*}
+		At (1), only the term $\alpha_0\cdot\alpha_1$ of $L_1^{\mathrm{m}}$ acts on the first level. At (2), $[\alpha_1^\mu,\alpha_{-1}^\nu]=\eta^{\mu\nu}$. At (3), $L_0^{\mathrm{m}}|0;k\rangle=\alpha^{\prime}k^2|0;k\rangle$, in agreement with $[L_1^{\mathrm{m}},L_{-1}^{\mathrm{m}}]=2L_0^{\mathrm{m}}$. The spurious state is therefore physical only when $k^2=0$, and by \eqref{4.1.16} this requires $A=-1$.
+	\end{proof}
+\end{tcolorbox}
+\noindent In Figure~\ref{fig:4.1b} the line $k\cdot e=0$ lies outside the light cone for $m^2>0$, on it for $m^2=0$, where it contains $k$, and inside it for $m^2<0$. There are three cases:
 \begin{enumerate}
-	\item If $A>-1$, the mass squared is positive. Returning to the rest frame ($\mathbf{k}=0, k^{0} \neq 0$), the physical state condition ($e \cdot k=0 \Rightarrow e^{0}=0$) removes the negative-norm timelike polarization. Since $k\cdot k\neq0$, the spurious state \eqref{4.1.18} is not physical, so there are no null states and the spectrum consists of $D-1$ positive-norm states of a massive vector particle.
-	\item If $A=-1$, the mass squared is 0. $k \cdot k=0$, so spurious states are physical and null. Thus:
+	\item If $A>-1$, then $m^{2}>0$. In the rest frame ($\mathbf{k}=0, k^{0} \neq 0$), the physical state condition ($e \cdot k=0 \Rightarrow e^{0}=0$) removes the negative-norm timelike polarization. Since $k\cdot k\neq0$, the spurious state \eqref{4.1.18} is not physical, so there are no null states, and the spectrum consists of the $D-1$ positive-norm states of a massive vector particle.
+	\item If $A=-1$, then $m^{2}=0$. Now $k \cdot k=0$, so the spurious state is physical and null. Thus
 	\begin{equation}
 		k \cdot e=0, \quad e_{\mu} \cong e_{\mu}+\gamma k_{\mu} \:. \label{4.1.19}
 	\end{equation}
-	This describes $D-2$ positive-norm states of a massless vector particle.
-	\item If $A<-1$, the mass squared is negative. The momentum is spacelike ($\mathbf{k} \neq 0, k^{0} = 0$), so the physical state condition removes one positive-norm spacelike polarization. Spurious states are not physical, leaving a vector tachyon with $D-2$ positive-norm states and one negative-norm state.
+	This describes the $D-2$ positive-norm states of a massless vector particle. The condition removes one of the $D$ polarizations and the equivalence removes another.
+	\item If $A<-1$, the vector is tachyonic, $m^{2}<0$. The momentum is spacelike, and in the frame with $\mathbf{k} \neq 0, k^{0} = 0$ the physical state condition removes one positive-norm spacelike polarization. The spurious state is not physical, which leaves a vector tachyon with $D-2$ positive-norm states and one negative-norm state.
 \end{enumerate}
-Case (3) is unacceptable. Case (2) is identical to light-cone quantization. Case (1) differs from the light-cone spectrum as it has different masses and an extra state at the first level, though without obvious inconsistencies. The difficulty is that no way is known to give such a theory consistent interactions. Case (2) is the one of interest in string theory, and the more general approach of the next section leads to it.
+Case (3) is unacceptable. Case (2) is identical to light-cone quantization. Equation \eqref{4.1.19} contains the Lorenz condition and the gauge invariance of electrodynamics, and both have come from the conformal symmetry of the worldsheet. Case (1) differs from the light-cone spectrum, as it has different masses and an extra state at the first level, though without obvious inconsistencies. The difficulty is that no way is known to give such a theory consistent interactions. Case (2) is the one of interest in string theory, and the more general approach of the next section leads to it.
 
-The result for the next level is quite interesting: it depends on the constant $A$ and the spacetime dimension $D$. Restricting $A=-1$ from the discovery at the first excited level, it coincides with the light-cone spectrum only if $D=26$. If $D<26$, the OCQ spectrum has positive-norm states but more than the light-cone quantization; for $D>26$, there are negative-norm states. When $A=-1$ and $D=26$, OCQ is identical to light-cone quantization at all levels:
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.9\textwidth]{figure/fig_4_1b.pdf}
+		\caption{The three cases in the plane of $k$ and the time direction. The blue line contains the polarizations with $k\cdot e=0$, and in the shaded region $e\cdot e<0$. The $D-2$ directions perpendicular to the drawing satisfy $k\cdot e=0$ in every case and are included in the numbers of states. For $m^2=0$ the blue line itself is pure gauge.}\label{fig:4.1b}
+	\end{center}
+\end{figure}
+
+The result for the next level is quite interesting, because it depends on the constant $A$ and also on the spacetime dimension $D$. The dimension enters through the central charge $c^{\mathrm{m}}=D$. It does not appear in $[L_{1}^{\mathrm{m}},L_{-1}^{\mathrm{m}}]=2L_{0}^{\mathrm{m}}$ at the first level, but it does in $[L_{2}^{\mathrm{m}},L_{-2}^{\mathrm{m}}]=4L_{0}^{\mathrm{m}}+\frac{1}{2}D$ at the second. With $A=-1$, as found at the first excited level, the spectrum coincides with that of light-cone quantization only if $D=26$. If $D<26$, all states of the OCQ spectrum have positive norm, but there are more of them than in light-cone quantization. For $D>26$, there are negative-norm states. In each case the difference is a single state $|s\rangle$, which is a scalar in the rest frame and has
+\begin{equation*}
+	\langle s|s\rangle\propto\frac{2(26-D)}{D-1} \:.
+\end{equation*}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For $A=-1$ the second level has $m^{2}=1/\alpha^{\prime}$, and its general state is
+		\begin{equation*}
+			|E,e;k\rangle=\bigl(E_{\mu\nu}\,\alpha_{-1}^{\mu}\alpha_{-1}^{\nu}+e_{\mu}\,\alpha_{-2}^{\mu}\bigr)|0;k\rangle \:,\qquad E_{\mu\nu}=E_{\nu\mu} \:.
+		\end{equation*}
+
+		Here $L_{1}^{\mathrm{m}}=\alpha_{0}\cdot\alpha_{1}+\alpha_{-1}\cdot\alpha_{2}+\dots$ and $L_{2}^{\mathrm{m}}=\alpha_{0}\cdot\alpha_{2}+\frac{1}{2}\alpha_{1}\cdot\alpha_{1}+\dots$ act, and $\alpha_{0}^{\mu}=(2\alpha^{\prime})^{1/2}k^{\mu}$. The conditions \eqref{4.1.5} with $n=1,2$ are
+		\begin{equation*}
+			(2\alpha^{\prime})^{1/2}k^{\mu}E_{\mu\nu}+e_{\nu}=0 \:,\qquad
+			2(2\alpha^{\prime})^{1/2}k\cdot e+E^{\mu}{}_{\mu}=0 \:.
+		\end{equation*}
+		In the rest frame $(2\alpha^{\prime})^{1/2}k^{\mu}=(\sqrt{2},0,\dots,0)$, so $e_{\nu}=-\sqrt{2}\,E_{0\nu}$, and the second condition becomes $E_{ii}=5E_{00}$.
+
+		The rotation group $SO(D-1)$ of the rest frame separates the solutions:
+		\begin{itemize}
+			\item The traceless part of $E_{ij}$ has $\frac{1}{2}D(D-1)-1$ states of positive norm. This is also the number in light-cone quantization, $\frac{1}{2}(D-2)(D-1)+(D-2)$.
+			\item The vector $E_{0i}$ has $D-1$ states. They are the null states $L_{-1}^{\mathrm{m}}\,\zeta\cdot\alpha_{-1}|0;k\rangle$ with $\zeta\cdot k=0$.
+			\item The scalar has $E_{00}=1$, $E_{ij}=\frac{5}{D-1}\delta_{ij}$ and $e_{0}=-\sqrt{2}$.
+		\end{itemize}
+		The norm of the scalar is, up to the momentum $\delta$-function,
+		\begin{equation*}
+			\langle s|s\rangle=2E_{\mu\nu}E^{\mu\nu}+2e_{\mu}e^{\mu}=2\Bigl(1+\frac{25}{D-1}\Bigr)-4=\frac{2(26-D)}{D-1} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent For $D=26$ its norm is zero. It is then a null state and drops out of the spectrum.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		A null state has to be spurious as well. We try $L_{-2}^{\mathrm{m}}+\gamma L_{-1}^{\mathrm{m}}L_{-1}^{\mathrm{m}}$ on $|0;k\rangle$, where $L_{0}^{\mathrm{m}}|0;k\rangle=-|0;k\rangle$ at this mass. With the algebra \eqref{2.6.19},
+		\begin{align*}
+			L_{1}^{\mathrm{m}}\bigl(L_{-2}^{\mathrm{m}}+\gamma L_{-1}^{\mathrm{m}}L_{-1}^{\mathrm{m}}\bigr)|0;k\rangle&=(3-2\gamma)\,L_{-1}^{\mathrm{m}}|0;k\rangle \:,\\
+			L_{2}^{\mathrm{m}}\bigl(L_{-2}^{\mathrm{m}}+\gamma L_{-1}^{\mathrm{m}}L_{-1}^{\mathrm{m}}\bigr)|0;k\rangle&=\Bigl(\frac{D}{2}-4-6\gamma\Bigr)|0;k\rangle \:.
+		\end{align*}
+		The first requires $\gamma=\frac{3}{2}$, and the second is then $\frac{1}{2}(D-26)=0$. For $D=26$ this state is $|s\rangle$, up to normalization.
+	\end{proof}
+\end{tcolorbox}
+\noindent When $A=-1$ and $D=26$, OCQ is identical to light-cone quantization at all levels,
 \begin{equation}
 	\mathscr{H}_{\mathrm{OCQ}}=\mathscr{H}_{\text {light-cone }} \:, \label{4.1.20}
 \end{equation}
-which will be proven in Section \ref{sec:4.4}. Only in this case are consistent interactions known.
+as will be shown in Section \ref{sec:4.4}. Only in this case are consistent interactions known.
 
-Generalization to closed strings is straightforward. There are two sets of oscillators and two sets of Virasoro algebras, so at each level, the spectrum is the product of a pair of open string spectra, except for the normalization of $p^{2}$ in $L_{0}^{\mathrm{m}}$. Thus, the first two levels are:
+The generalization to closed strings is straightforward. There are two sets of oscillators and two Virasoro algebras, so at each level the spectrum is the product of a pair of open string spectra, except for the normalization of $p^{2}$ in $L_{0}^{\mathrm{m}}$, which is $\frac{1}{4}\alpha^{\prime}p^{2}$ in \eqref{2.7.7}. Thus, the first two levels are
 \begin{subequations} \label{4.1.21}
 	\begin{align}
 		&|0 ; k\rangle, \quad m^{2}=-\frac{4}{\alpha^{\prime}} \:; \label{4.1.21a}\\
@@ -181,52 +267,57 @@ Generalization to closed strings is straightforward. There are two sets of oscil
 		e_{\mu \nu} \cong &\: e_{\mu \nu}+a_{\mu} k_{\nu}+k_{\mu} b_{\nu}\:,\quad  a \cdot k=b \cdot k=0 \:.\label{4.1.21c}
 	\end{align}
 \end{subequations}
-The relevant values are $A=-1$ and $D=26$. As in light-cone quantization, there are $(D-2)^{2}$ massless states forming a traceless symmetric tensor, an antisymmetric tensor, and a scalar.
+The relevant values are $A=-1$ and $D=26$. As in light-cone quantization, there are $(D-2)^{2}$ massless states forming a traceless symmetric tensor, an antisymmetric tensor, and a scalar. The null states are again the gauge transformations of the massless fields. The symmetric part of \eqref{4.1.21c} is a change of coordinates of the metric perturbation, $\delta\chi_{\mu\nu}=\partial_{\mu}\xi_{\nu}+\partial_{\nu}\xi_{\mu}$, and the antisymmetric part is the transformation \eqref{3.7.7} of $B_{\mu\nu}$.
 
 \subsection*{Mnemonic}
-For more general string theories, there is a mnemonic to obtain the zero-point constant. As derived in the following sections, the $L_0^{\mathrm{m}}$ condition can be understood as:
+For more general string theories, there is a mnemonic to obtain the zero-point constant $A$. It also shows where the constant comes from. The matter operator has no ordering constant of its own, since $L_{0}^{\mathrm{m}}|0;0\rangle=0$ in \eqref{2.7.8}, so the value $A=-1$ must be due to the ghosts that we have ignored. As derived in the following sections, the $L_0^{\mathrm{m}}$ condition can be understood as
 \begin{equation}\label{4.1.22}
 	(L_{0}^{\mathrm{m}}+L_{0}^{\mathrm{g}})|\psi, \downarrow\rangle=0 \:. 
 \end{equation}
-That is, ghost contributions are introduced, where ghosts are in the ground state $\lvert\downarrow\rangle$ which has $L_{0}^{\mathrm{g}}=-1$. The $L_{0}$ generator and the Hamiltonian differ by an offset \eqref{2.6.10} proportional to the central charge, but since the total central charge in string theory is 0, we can write this condition as:
+The ghosts are included here in their ground state $\lvert\downarrow\rangle$, which has $L_{0}^{\mathrm{g}}=-1$. The $L_{0}$ generator and the Hamiltonian differ by an offset \eqref{2.6.10} proportional to the central charge. The total central charge in string theory is 0, so we can write this condition as
 \begin{equation}
 	(H^{\mathrm{m}}+H^{\mathrm{g}})|\psi, \downarrow\rangle=0 \:. \label{4.1.23}
 \end{equation}
-Now, apply the mnemonic given at the end of Chapter \ref{cha:2} for zero-point energy. Specifically, ghosts always cancel $\mu=0,1$ oscillators because they have the same periodicity but opposite statistics. Thus, the rule is: $A$ is given by the zero-point energy of the transverse oscillators. This is the same rule as in light-cone coordinates, which here gives $A=24\bigl(-\frac{1}{24}\bigr)=-1$.
 
-Incidentally, for counting physical states (not their precise form), one can always ignore the ghosts and $\mu=0,1$ oscillators and count transverse excitations as in the light-cone gauge.
+Now we can apply the mnemonic for the zero-point energy at the end of Chapter \ref{cha:2}. The ghosts always cancel the $\mu=0,1$ oscillators, because they have the same periodicity but opposite statistics:
+\begin{equation*}
+	\underbrace{26\Bigl(-\frac{1}{24}\Bigr)}_{X^{\mu}}+\underbrace{2\Bigl(+\frac{1}{24}\Bigr)}_{b,\,c}=24\Bigl(-\frac{1}{24}\Bigr)=-1 \:.
+\end{equation*}
+Thus, the rule is that $A$ is given by the zero-point energy of the transverse oscillators. This is the same rule as in light-cone coordinates, which here gives $A=24\bigl(-\frac{1}{24}\bigr)=-1$. Incidentally, for counting physical states (not their precise form), one can always ignore the ghosts and the $\mu=0,1$ oscillators and count transverse excitations as in the light-cone gauge.
 
-Condition \eqref{4.1.22} requires the matter state to have weight 1. Since physical states require matter states to be highest weight states, the vertex operators must be weight 1 or $(1,1)$ tensors. This matches the condition $A=-1$ from another perspective: that integrated vertex operators must be conformally invariant, as found in Section \ref{sec:3.6}.
+Condition \eqref{4.1.22} requires the matter state to have weight 1. Since physical matter states must also be highest weight states, their vertex operators must be tensors of weight 1 for the open string and $(1,1)$ for the closed string. This explains the condition $A=-1$ from another perspective: integrated vertex operators must be conformally invariant, as found in Section \ref{sec:3.6}. The measure $\dif^{2}z$ has weight $(-1,-1)$, and only an operator of weight $(1,1)$ compensates for it.
 
 \section{\texorpdfstring{BRST quantization}{BRST quantization}} \label{sec:4.2}
 
-We now turn to a more systematic study of the spectrum. Condition \eqref{4.1.2} is insufficient to guarantee gauge invariance. It implies invariance under an arbitrary fixed choice of $g_{ab}$, but this is not the most general gauge. In the light-cone gauge, we impose conditions on both $X^\mu$ and $g_{ab}$. To investigate the most general variations in gauge conditions, we must allow $\delta g_{ab}$ to be an \emph{operator}, that is, let it depend on the fields in the path integral.
+We now turn to a more systematic study of the spectrum. Condition \eqref{4.1.2} is not sufficient to guarantee gauge invariance. It implies invariance under an arbitrary fixed choice of $g_{ab}$, but this is not the most general gauge. In the light-cone gauge, we impose conditions on both $X^\mu$ and $g_{ab}$. To investigate the most general variations of the gauge condition, we must allow $\delta g_{ab}$ to be an \emph{operator}, that is, let it depend on the fields in the path integral.
 
-To derive the complete invariance condition, it is useful to take a more general and abstract view. Consider a path integral with local symmetries, where the path integral fields are denoted $\phi_{i}$; in our case, these are $X^{\mu}(\sigma)$ and $g_{a b}(\sigma)$. We use a compact notation where $i$ also represents the coordinate $\sigma$. Gauge invariance is $\epsilon^{\alpha} \delta_{\alpha}$, where $\alpha$ also includes coordinates. Since we can always decompose a complex parameter into real and imaginary parts, we assume the gauge parameter $\epsilon^{\alpha}$ is real. The gauge transformations satisfy the algebra:
+To derive the complete invariance condition, it is useful to take a more general and abstract view. Consider a path integral with a local symmetry. We write $\phi_{i}$ for the fields, which in our case are $X^{\mu}(\sigma)$ and $g_{a b}(\sigma)$. In this compact notation $i$ also represents the coordinate $\sigma$, and a gauge transformation is $\epsilon^{\alpha} \delta_{\alpha}$, where $\alpha$ also includes the coordinate. A sum over a repeated index therefore contains an integral over $\sigma$. Since we can always decompose a complex parameter into real and imaginary parts, we take the gauge parameters $\epsilon^{\alpha}$ to be real. The gauge transformations satisfy the algebra
 \begin{equation}\label{4.2.1}
 	[\delta_{\alpha}, \delta_{\beta}]=f^{\gamma}{}_{\alpha \beta} \delta_{\gamma} \:. 
 \end{equation}
 
-Now fix the gauge with the condition:
+Now we fix the gauge with the condition
 \begin{equation}
 	F^{A}(\phi)=0  \label{4.2.2}
 \end{equation}
-where $A$ again includes coordinates. Following the Faddeev-Popov procedure in Section \ref{sec:3.3}, the path integral becomes:
+where $A$ again includes the coordinate. Following the Faddeev-Popov procedure of Section \ref{sec:3.3}, the path integral becomes
 \begin{equation}
 	\int \frac{[\dif \phi_{i}]}{V_{\text {gauge }}} \exp (-S_{1}) \rightarrow \int [\dif \phi_{i}\, \dif B_{A} \,\dif b_{A}\, \dif c^{\alpha}] \:
 	\exp (-S_{1}-S_{2}-S_{3}) \:, \label{4.2.3}
 \end{equation}
-where $S_1$ is the original gauge-invariant action, $S_2$ is the gauge-fixing action:
+where $S_1$ is the original gauge-invariant action, $S_2$ is the gauge-fixing action
 \begin{equation}
 	S_{2}=-\mi B_{A} F^{A}(\phi) \:, \label{4.2.4}
 \end{equation}
-and $S_3$ is the Faddeev-Popov action:
+and $S_3$ is the Faddeev-Popov action
 \begin{equation}
 	S_{3}=b_{A} c^{\alpha} \delta_{\alpha} F^{A}(\phi) \:. \label{4.2.5}
 \end{equation}
-We introduced field $B_A$ to generate the integral representation of the gauge fixing $\delta(F^{A})$.
+The field $B_A$ gives the integral representation of the gauge-fixing $\delta(F^{A})$, and the ghosts give the Faddeev-Popov determinant $\det(\delta_{\alpha}F^{A})$.
 
-Two things are noteworthy regarding this action. First, it is invariant under the Becchi–Rouet–Stora–Tyutin (BRST) transformation:
+The gauge-fixed action depends on the choice of $F^{A}$, and physical amplitudes must not. After gauge fixing, the local symmetry that guaranteed this is no longer visible. However, a global symmetry remains, in which the ghost $c^{\alpha}$ takes the place of the gauge parameter. Its use is that the change of the action under $F^{A}\to F^{A}+\delta F^{A}$ is itself a variation under this symmetry. The matrix element of such a variation is zero between states that are invariant. Independence of the gauge choice thus becomes a condition on the states, and this condition determines the physical spectrum.
+
+The gauge-fixed action has two properties from which this follows. First, it is invariant under the Becchi--Rouet--Stora--Tyutin (BRST) transformation
 \begin{subequations}\label{4.2.6}
 	\begin{align}
 		\delta_{\mathrm{B}} \phi_{i}&=-\mi \epsilon c^{\alpha} \delta_{\alpha} \phi_{i} \:, \label{4.2.6a} \\
@@ -236,7 +327,7 @@ Two things are noteworthy regarding this action. First, it is invariant under th
 	\end{align}
 \end{subequations}
 \begin{tcolorbox}[breakable]
-	\begin{remark}
+	\begin{proof}
 		The action $S_1$ depends only on $\phi_i$, and \eqref{4.2.6a} is a gauge transformation of $\phi_i$, so $\delta_{\mathrm{B}}S_1=0$. The terms $S_2$ and $S_3$ both involve the gauge variation $c^\alpha\delta_\alpha F^A$ of the gauge condition along the ghost. This combination does not change under the BRST transformation:
 		\begin{align*}
 			\delta_{\mathrm{B}}\bigl(c^\alpha\delta_\alpha F^A\bigr)
@@ -253,99 +344,141 @@ Two things are noteworthy regarding this action. First, it is invariant under th
 			\delta_{\mathrm{B}}S_2 &= -\mi B_A\bigl(-\mi\epsilon c^\alpha\delta_\alpha F^A\bigr) = -\epsilon B_A c^\alpha\delta_\alpha F^A .
 		\end{align*}
 		The two cancel, so $\delta_{\mathrm{B}}(S_1+S_2+S_3)=0$.
-	\end{remark}
+	\end{proof}
 \end{tcolorbox}
-This transformation mixes commuting and anticommuting quantities, requiring $\epsilon$ to be anticommuting. Ghost number is conserved, with $c^{\alpha}$ having ghost number 1, $b_{A}$ and $\epsilon$ having ghost number $-1$, and other fields having 0. Since the action of $\delta_{\mathrm{B}}$ on $\phi_{i}$ is exactly a gauge transformation with parameter $\mi \epsilon c^{\alpha}$, the original action $S_{1}$ is itself invariant. The variation of $S_{2}$ cancels the variation of $b_{A}$ in $S_{3}$, while the variations of $\delta_{\alpha} F^{A}$ and $c^{\alpha}$ in $S_{3}$ cancel.
-The second key property is:
+\noindent This transformation mixes commuting and anticommuting quantities, so $\epsilon$ must be anticommuting. Since the action of $\delta_{\mathrm{B}}$ on $\phi_{i}$ is exactly a gauge transformation with parameter $\mi \epsilon c^{\alpha}$,\footnote{With the sign in \eqref{4.2.6a} the parameter is $-\mi\epsilon c^{\alpha}$. The invariance of $S_{1}$ holds for either sign.} the original action $S_{1}$ is itself invariant. The variation of $S_{2}$ cancels the variation of $b_{A}$ in $S_{3}$, while the variations of $\delta_{\alpha} F^{A}$ and $c^{\alpha}$ in $S_{3}$ cancel. The transformation of $c^{\alpha}$ is needed for this last step, and it contains the structure constants because it compensates for the commutator of two gauge transformations.
+
+There is also a conserved ghost number. It is 1 for $c^{\alpha}$, $-1$ for $b_{A}$ and $\epsilon$, and 0 for the other fields. It belongs to the symmetry $c^{\alpha}\to\me^{\mi\theta}c^{\alpha}$, $b_{A}\to\me^{-\mi\theta}b_{A}$ of $S_{3}$, as the electric charge belongs to a phase rotation. All terms in \eqref{4.2.6} respect it if $\epsilon$ is counted with $-1$. The charge $Q_{\mathrm{B}}$ that generates the transformation, without $\epsilon$, therefore has ghost number 1. It takes a state of ghost number $g$ to one of ghost number $g+1$, so the condition on the states can be studied for each ghost number separately.
+
+The second key property is
 \begin{equation}
 	\delta_{\mathrm{B}}(b_{A} F^{A})=\mi \epsilon(S_{2}+S_{3}) \:. \label{4.2.7}
 \end{equation}
 \begin{tcolorbox}
 	\begin{proof}
+		With \eqref{4.2.6a} for $F^A(\phi)$ and \eqref{4.2.6c} for $b_A$, and $b_A\epsilon=-\epsilon b_A$,
 		\begin{align}
 			\delta_B(b_A F^A) &= (\delta_B b_A)F^A + b_A(\delta_B F^A) = \epsilon B_A F^A + b_A(-i\epsilon c^\alpha \delta_\alpha F^A)\notag\\
-			&= i\epsilon(-iB_A F_A + b_A c^\alpha \delta_\alpha F^A) = i\epsilon(S_2 + S_3)
+			&= i\epsilon(-iB_A F^A + b_A c^\alpha \delta_\alpha F^A) = i\epsilon(S_2 + S_3)
 		\end{align}
 	\end{proof}
 \end{tcolorbox}
-Now consider a small change in the gauge-fixing condition $\delta F$. The change in the gauge-fixing and ghost actions yields:
+\noindent Now consider a small change $\delta F$ of the gauge-fixing condition. The gauge-fixing and ghost actions are linear in $F^{A}$, so they change by \eqref{4.2.7} with $\delta F^{A}$ in place of $F^{A}$, and
 \begin{align}
 	\epsilon \delta\langle f \vert i\rangle &
 	= - \epsilon\int [d\Phi] e^{-S} \delta S=-\epsilon\int [d\Phi] e^{-S}\, \delta(S_{2}+S_{3}) =\mi \langle f |\delta_{\mathrm{B}}(b_{A} \delta F^{A})| i \rangle \nonumber  \\
 	&=-\epsilon\langle f |\{Q_{\mathrm{B}}, b_{A} \delta F^{A}\} | i \rangle \:, \label{4.2.8}
 \end{align}
-where we used \eqref{2.6.15} and  expressed the BRST variation as the anticommutator with the corresponding conserved charge $Q_B$. For this to be zero for any $\delta F$, physical states must satisfy:
+where we used \eqref{2.6.15} and expressed the BRST variation as the anticommutator with the corresponding conserved charge $Q_{\mathrm{B}}$. For this to be zero for any $\delta F$, physical states must satisfy
 \begin{equation}
 	\langle\psi |\{Q_{\mathrm{B}}, b_{A} \delta F^{A} \}| \psi^{\prime}\rangle=0 \:. \label{4.2.9}
 \end{equation}
-To hold for arbitrary $\delta F$, we must have:
+In one term of the anticommutator $Q_{\mathrm{B}}$ stands next to $\langle\psi|$ and in the other next to $|\psi^{\prime}\rangle$, so for arbitrary $\delta F$ we must have
 \begin{equation}
 	Q_{\mathrm{B}}|\psi\rangle=Q_{\mathrm{B}}|\psi^{\prime}\rangle=0 \:. \label{4.2.10}
 \end{equation}
-This is the important condition: physical states must be BRST invariant. We assumed $Q_{\mathrm{B}}^{\dagger}=Q_{\mathrm{B}}$. There are several ways to see this must be the case. One is that if $Q_{\mathrm{B}}^{\dagger}$ were different, there would have to be other symmetries, but no such candidates exist. A better argument is that $c^{\alpha}$ and $b_{A}$ are like anticommuting versions of the gauge parameter $\epsilon^{\alpha}$ and the Lagrange multiplier $B_{A}$, and thus inherit their reality properties.
+This is the important condition: physical states must be BRST invariant.
 
-On the other hand, for any constant matrix $M_{AB}$, we can add a term to the action proportional to:
+We assumed $Q_{\mathrm{B}}^{\dagger}=Q_{\mathrm{B}}$. There are several ways to see that this must be the case. One is that if $Q_{\mathrm{B}}^{\dagger}$ were different, there would have to be another symmetry, and no candidate exists. A better argument is that $c^{\alpha}$ and $b_{A}$ are like anticommuting versions of the gauge parameter $\epsilon^{\alpha}$ and the Lagrange multiplier $B_{A}$, and inherit their reality properties.
+
+The argument covers more than changes of $F^{A}$, because any BRST variation can be added to the action. For any constant matrix $M^{AB}$, we can add a term proportional to
 \begin{equation}
 	\epsilon^{-1} \delta_{\mathrm{B}}(b_{A} B_{B} M^{A B})=-B_{A} B_{B} M^{A B} \label{4.2.11}
 \end{equation}
-By the above discussion, the amplitudes between physical states remain unaffected. Integrating over $B_{A}$ now produces a Gaussian instead of a $\delta$-function: these are Gaussian averaged gauges, which include the covariant $\alpha$-gauges of gauge theory.
+and by the above discussion the amplitudes between physical states remain unaffected.\footnote{From \eqref{4.2.6c}, $\epsilon^{-1}\delta_{\mathrm{B}}(b_{A}B_{B}M^{AB})=+B_{A}B_{B}M^{AB}$. The sign makes no difference here, because $M^{AB}$ is arbitrary.} Integrating over $B_{A}$ now produces a Gaussian instead of a $\delta$-function,
+\begin{equation*}
+	\int\dif B\:\exp\Bigl(\mi BF-\frac{\xi}{2}B^{2}\Bigr)\propto\exp\Bigl(-\frac{F^{2}}{2\xi}\Bigr) \:.
+\end{equation*}
+For $F=\partial^{\mu}A_{\mu}$ this is the gauge-fixing term $(\partial^{\mu}A_{\mu})^{2}/2\xi$ known from electrodynamics. These are the Gaussian averaged gauges, which include the covariant $\alpha$-gauges of gauge theory.
 
-There is one more key idea. For the BRST charge to remain conserved while moving through the space of gauge choices, it must commute with the change in the Hamiltonian:
+There is one more key idea. The BRST charge must remain conserved while we move through the space of gauge choices, so it must commute with the change in the Hamiltonian:
 \begin{align}
 	0 &=[Q_{\mathrm{B}},\{Q_{\mathrm{B}}, b_{A} \delta F^{A}\}]  	\nonumber\\
 	&=Q_{\mathrm{B}}^{2} b_{A} \delta F^{A}-Q_{\mathrm{B}} b_{A} \delta F^{A} Q_{\mathrm{B}}+Q_{\mathrm{B}} b_{A} \delta F^{A} Q_{\mathrm{B}}-b_{A} \delta F^{A} Q_{\mathrm{B}}^{2}  \nonumber \\
 	&=[Q_{\mathrm{B}}^{2}, b_{A} \delta F^{A}] \:.
 	\label{4.2.12}
 \end{align}
-For this to be zero for general gauge changes, we need:
+For this to be zero for general gauge changes, we need
 \begin{equation}
 	Q_{\mathrm{B}}^{2}=0 \:. \label{4.2.13}
 \end{equation}
-That is, the BRST transformation is nilpotent. Since $Q_B^2$ has ghost number 2, the possibility of it being a constant is excluded. One can verify that all fields are invariant under two BRST transformations \eqref{4.2.6}. Specifically:
+That is, the BRST transformation is nilpotent. An operator that commutes with every $b_{A}\delta F^{A}$ could also be a constant, but $Q_{\mathrm{B}}^2$ has ghost number 2, so this possibility is excluded. One can verify that all fields are invariant under two BRST transformations \eqref{4.2.6}. For $B_{A}$ and $b_{A}$ this is immediate, since $\delta_{\mathrm{B}}(\delta_{\mathrm{B}}^{\prime}b_{A})=\epsilon^{\prime}\delta_{\mathrm{B}}B_{A}=0$. For $\phi_{i}$ the variations of $c^{\alpha}$ and of $\delta_{\alpha}\phi_{i}$ in $c^{\alpha}\delta_{\alpha}\phi_{i}$ cancel, as they do for $c^{\alpha}\delta_{\alpha}F^{A}$ in $S_{3}$. For the ghost,
 \begin{equation}
 	\delta_{\mathrm{B}}(\delta_{\mathrm{B}}^{\prime} c^{\alpha})=-\frac{1}{2} \epsilon \epsilon^{\prime} f^{\alpha}{}_{\beta \gamma} f^{\gamma}{}_{\delta \epsilon} c^{\beta} c^{\delta} c^{\epsilon}=0 \:. \label{4.2.14}
 \end{equation}
-The product of ghosts is antisymmetric in $\beta, \delta, \epsilon$, and thus the product of structure constants is zero due to the Jacobi identity.
+The product of ghosts is antisymmetric in $\beta, \delta, \epsilon$, and the corresponding antisymmetrized product of structure constants is zero by the Jacobi identity.
+\begin{tcolorbox}
+	\begin{proof}
+		We vary $\delta_{\mathrm{B}}^{\prime}c^{\alpha}=\frac{\mi}{2}\epsilon^{\prime}f^{\alpha}{}_{\beta\gamma}c^{\beta}c^{\gamma}$ with \eqref{4.2.6d}. The upper and lower index $\epsilon$ is summed, and the factors $\epsilon,\epsilon^{\prime}$ without index are the parameters.
+		\begin{align*}
+			\delta_{\mathrm{B}}(\delta_{\mathrm{B}}^{\prime}c^{\alpha})
+			&\eqs{1}\mi\epsilon^{\prime}f^{\alpha}{}_{\beta\gamma}\,c^{\beta}\,\delta_{\mathrm{B}}c^{\gamma}
+			=\mi\epsilon^{\prime}f^{\alpha}{}_{\beta\gamma}\,c^{\beta}\,\frac{\mi}{2}\epsilon f^{\gamma}{}_{\delta\epsilon}c^{\delta}c^{\epsilon}\\
+			&\eqs{2}\frac{1}{2}\epsilon^{\prime}\epsilon\,f^{\alpha}{}_{\beta\gamma}f^{\gamma}{}_{\delta\epsilon}\,c^{\beta}c^{\delta}c^{\epsilon}
+			=-\frac{1}{2}\epsilon\epsilon^{\prime}\,f^{\alpha}{}_{\beta\gamma}f^{\gamma}{}_{\delta\epsilon}\,c^{\beta}c^{\delta}c^{\epsilon} \:.
+		\end{align*}
+		At (1), the variations of $c^{\beta}$ and of $c^{\gamma}$ contribute equally, because $f^{\alpha}{}_{\beta\gamma}$ is antisymmetric and the ghosts anticommute. At (2), $c^{\beta}\epsilon=-\epsilon c^{\beta}$. The product $c^{\beta}c^{\delta}c^{\epsilon}$ does not change under cyclic permutations, so only the sum
+		\begin{equation*}
+			f^{\alpha}{}_{\beta\gamma}f^{\gamma}{}_{\delta\epsilon}+f^{\alpha}{}_{\delta\gamma}f^{\gamma}{}_{\epsilon\beta}+f^{\alpha}{}_{\epsilon\gamma}f^{\gamma}{}_{\beta\delta}=0
+		\end{equation*}
+		contributes. This is the Jacobi identity of the algebra \eqref{4.2.1}.
+	\end{proof}
+\end{tcolorbox}
 
-We should mention that we made two simplifying assumptions for the gauge algebra \eqref{4.2.1}. First, the structure constants $f^{\alpha}{ }_{\beta \gamma}$ are constants, independent of the fields; second, the algebra has no additional terms proportional to the equations of motion on the right side. More generally, both assumptions are violated. In these cases, the BRST system described does not yield nilpotent transformations, and we would need the Batalin–Vilkovisky (BV) system. The BV system has various applications in string theory, but we will not require it.
+We should mention that we made two simplifying assumptions about the gauge algebra \eqref{4.2.1}. First, the structure constants $f^{\alpha}{ }_{\beta \gamma}$ are constants, independent of the fields. Second, the algebra has no additional terms proportional to the equations of motion on the right side. More generally, both assumptions are violated. In these cases, the BRST system described here does not give nilpotent transformations, and we would need the Batalin--Vilkovisky (BV) formalism. It has various applications in string theory, but we will not require it.
 
-The nilpotency of $Q_B$ has an important consequence. States of the form:
+The nilpotency of $Q_{\mathrm{B}}$ has an important consequence. States of the form
 \begin{equation}\label{4.2.15}
 	Q_{\mathrm{B}}|\chi\rangle \:,
 \end{equation}
-where $\chi$ is arbitrary, will be annihilated by $Q_{\mathrm{B}}$ and are thus physical. However, such a state is orthogonal to all physical states, including itself: if $Q_{\mathrm{B}}|\psi\rangle=0$, then:
+where $\chi$ is arbitrary, are annihilated by $Q_{\mathrm{B}}$ and are thus physical. However, such a state is orthogonal to all physical states, including itself. If $Q_{\mathrm{B}}|\psi\rangle=0$, then
 \begin{equation}
 	\langle\psi| (Q_{\mathrm{B}}|\chi\rangle)= (\langle\psi| Q_{\mathrm{B}})|\chi\rangle=0 \:. \label{4.2.16}
 \end{equation}
-Thus, all physical amplitudes containing such null states are zero. Two physical states differing only by a null state:
+Thus, all physical amplitudes containing such null states are zero. Two physical states that differ by a null state,
 \begin{equation}
 	\lvert \psi^{\prime} \rangle=|\psi\rangle+Q_{\mathrm{B}}|\chi\rangle \label{4.2.17}
 \end{equation}
-have identical inner products with all physical states. So, as in OCQ, we identify the true physical space with the set of equivalence classes, where states differing by a null state are equivalent. This is a natural construction for a nilpotent operator, called the \emph{cohomology} of $Q_{\mathrm{B}}$. Other examples of nilpotent operators include the exterior derivative in differential geometry and the boundary operator in topology. In cohomology, the term \emph{closed} refers to states annihilated by $Q_{\mathrm{B}}$, and \emph{exact} refers to states of the form \eqref{4.2.15}. Thus, our procedure is:
+have identical inner products with all physical states. So, as in OCQ, we identify the true physical space with the set of equivalence classes, where states differing by a null state are equivalent. The single operator $Q_{\mathrm{B}}$ now plays both roles of the Virasoro operators: $Q_{\mathrm{B}}|\psi\rangle=0$ replaces the conditions \eqref{4.1.5}, and $Q_{\mathrm{B}}|\chi\rangle$ replaces the null states among \eqref{4.1.8}.
+
+This is a natural construction for a nilpotent operator, called the \emph{cohomology} of $Q_{\mathrm{B}}$. Other examples of nilpotent operators are the exterior derivative in differential geometry and the boundary operator in topology. For the exterior derivative, $\dif^{2}=0$ is the reason why $A\to A+\dif\lambda$ does not change the field strength $F=\dif A$. In cohomology, the term \emph{closed} refers to states annihilated by $Q_{\mathrm{B}}$, and \emph{exact} refers to states of the form \eqref{4.2.15}. In Figure~\ref{fig:4.2a} the exact states lie inside the closed ones because $Q_{\mathrm{B}}^2=0$, and two closed states count as the same if their difference is in the red region. Thus, our procedure is
 \begin{equation}
 	\mathscr{H}_{\mathrm{BRST}}=\frac{\mathscr{H}_{\text {closed }}}{\mathscr{H}_{\text {exact }}} \:.\label{4.2.18}
 \end{equation}
-We will clearly see in the remainder of this chapter that this space in string theory has the expected form. Clearly, the invariance condition removes one set of unphysical $X^\mu$ and ghost oscillators, while the equivalence relation removes another set.
+We will see in the remainder of this chapter that this space has the expected form in string theory. The invariance condition removes one set of unphysical $X^\mu$ oscillators and one set of ghost oscillators, and the equivalence relation removes the other set of each. Of the $D$ sets of $\alpha^{\mu}$ and the two sets of $b$ and $c$, there remain
+\begin{equation*}
+	(D+2)-2-2=D-2 \:,
+\end{equation*}
+the number of transverse oscillators in light-cone gauge.
+
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.83\textwidth]{figure/fig_4_2a.pdf}
+		\caption{Schematic drawing of the states with ghost numbers $g-1$, $g$ and $g+1$. In each space the blue region together with the red one contains the closed states, and the red region the exact ones. The operator $Q_{\mathrm{B}}$ takes a whole space onto the red region of the next, and closed states to zero.}\label{fig:4.2a}
+	\end{center}
+\end{figure}
 
 \subsection*{Point particle example}
 
-Now let us examine the example of a point particle. Expanding the compact notation, the local symmetry is coordinate reparameterization $\delta \tau(\tau)$, so the index $\alpha$ becomes $\tau$. A basis for infinitesimal transformations is $\delta_{\tau_{1}} \tau(\tau)=\delta(\tau-\tau_{1})$. Their action on the fields is:
+The simplest example is the point particle. It has a single gauge symmetry, the reparameterization of $\tau$, and one pair of ghosts without oscillators, and we already know the answer. The physical states are the momentum eigenstates on the mass shell, $k^{2}+m^{2}=0$, and the BRST condition has to reproduce them.
+
+We expand the compact notation. The local symmetry is the coordinate reparameterization $\delta \tau(\tau)$, so the index $\alpha$ becomes $\tau$. A basis for the infinitesimal transformations is $\delta_{\tau_{1}} \tau(\tau)=\delta(\tau-\tau_{1})$, which moves only the point $\tau_{1}$ of the worldline. Its action on the coordinates $X^{\mu}$ and the tetrad $e$ is
 \begin{equation}
 	\delta_{\tau_{1}} X^{\mu}(\tau)=-\delta(\tau-\tau_{1}) \partial_{\tau} X^{\mu}(\tau), \qquad 
 	\delta_{\tau_{1}} e(\tau)=-\partial_{\tau}[\delta(\tau-\tau_{1}) e(\tau)] \:. \label{4.2.19}
 \end{equation}
-Applying a second transformation and forming the commutator, we have:
+Applying a second transformation and forming the commutator, we have
 \begin{align}
 	&[\delta_{\tau_{1}}, \delta_{\tau_{2}}] X^{\mu}(\tau) \nonumber  \\
 	&\qquad\quad =-\Bigl[\delta(\tau-\tau_{1}) \partial_{\tau} \delta(\tau-\tau_{2})-\delta(\tau-\tau_{2}) \partial_{\tau} \delta(\tau-\tau_{1})\Bigr] \partial_{\tau} X^{\mu}(\tau) \nonumber  \\
 	&\qquad\quad  \equiv \int \dif \tau_{3}\: f^{\tau_{3}}{}_{\tau_{1} \tau_{2}} \delta_{\tau_{3}} X^{\mu}(\tau) \:. \label{4.2.20}
 \end{align}
-From the commutator, we have determined the structure constants:
+From the commutator, we read off the structure constants:
 \begin{equation}
 	f^{\tau_{3}}{}_{\tau_{1} \tau_{2}}=\delta(\tau_{3}-\tau_{1}) \partial_{\tau_{3}} \delta(\tau_{3}-\tau_{2})
 	-\delta(\tau_{3}-\tau_{2}) \partial_{\tau_{3}} \delta(\tau_{3}-\tau_{1}) \:. \label{4.2.21}
 \end{equation}
-The BRST transformation is then:
+The BRST transformation is then
 \begin{subequations}
 	\begin{align}
 		\delta_{\mathrm{B}} X^{\mu}&=\mi \epsilon c \dot{X}^{\mu} \:, \label{4.2.22a} \\
@@ -355,16 +488,34 @@ The BRST transformation is then:
 		\delta_{\mathrm{B}} c&=\mi \epsilon c \dot{c} \:. \label{4.2.22e} 
 	\end{align}
 \end{subequations}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We insert \eqref{4.2.19} and \eqref{4.2.21} into \eqref{4.2.6}, where a repeated index now stands for an integral over $\tau_{1}$:
+		\begin{align*}
+			\delta_{\mathrm{B}}X^{\mu}(\tau)&=-\mi\epsilon\int\dif\tau_{1}\,c(\tau_{1})\,\delta_{\tau_{1}}X^{\mu}(\tau)
+			=\mi\epsilon\int\dif\tau_{1}\,c(\tau_{1})\,\delta(\tau-\tau_{1})\,\dot X^{\mu}(\tau)=\mi\epsilon c\dot X^{\mu} \:,\\
+			\delta_{\mathrm{B}}e(\tau)&=\mi\epsilon\int\dif\tau_{1}\,c(\tau_{1})\,\partial_{\tau}\bigl[\delta(\tau-\tau_{1})e(\tau)\bigr]
+			\eqs{1}\mi\epsilon\,\partial_{\tau}(ce) \:,\\
+			\delta_{\mathrm{B}}c(\tau)&=\frac{\mi}{2}\epsilon\int\dif\tau_{1}\,\dif\tau_{2}\,f^{\tau}{}_{\tau_{1}\tau_{2}}\,c(\tau_{1})c(\tau_{2})
+			\eqs{2}\frac{\mi}{2}\epsilon\,(c\dot c-\dot c c)\eqs{3}\mi\epsilon c\dot c \:.
+		\end{align*}
+		At (1), $\partial_{\tau}$ does not act on $c(\tau_{1})$ and can be taken out of the integral. At (2), the first term of \eqref{4.2.21} sets $\tau_{1}=\tau$ and gives $c(\tau)\,\partial_{\tau}c(\tau)$, and the second sets $\tau_{2}=\tau$. At (3), $\dot c c=-c\dot c$.
+	\end{proof}
+\end{tcolorbox}
 
-Gauge $e(\tau)=1$ is similar to the unit gauge of the string, using a single coordinate degree of freedom to fix the single component of the tetrad, so $F(\tau)=1-e(\tau)$. The gauge-fixed action is:
+The gauge $e(\tau)=1$ is similar to the unit gauge of the string. It uses the single coordinate freedom to fix the single component of the tetrad, so $F(\tau)=1-e(\tau)$. The ghost action \eqref{4.2.5} is then
+\begin{equation*}
+	S_{3}=\int\dif\tau\: b\,\partial_{\tau}(ce)=-\int\dif\tau\: e\dot b c \:,
+\end{equation*}
+and the gauge-fixed action is
 \begin{equation}
 	S=\int \dif \tau\: \biggl(\frac{1}{2} e^{-1} \dot{X}^{\mu} \dot{X}_{\mu}+\frac{1}{2} e m^{2}+\mi B(e-1)-e \dot{b} c\biggr) \label{4.2.23}
 \end{equation}
-We find it convenient to integrate out $B$, thus fixing $e=1$. This leaves the fields $X^{\mu}, b$ and $c$, with the action:
+It is convenient to integrate out $B$, which fixes $e=1$. This leaves the fields $X^{\mu}, b$ and $c$, with the action
 \begin{equation}
 	S=\int \dif \tau\:\biggl(\frac{1}{2} \dot{X}^{\mu} \dot{X}_{\mu}+\frac{1}{2} m^{2}-\dot{b} c\biggr)  \label{4.2.24}
 \end{equation}
-and the BRST transformation:
+and the BRST transformation
 \begin{subequations}\label{4.2.25}
 	\begin{align}
 		\delta_{\mathrm{B}} X^{\mu}&=\mi \epsilon c \dot{X}^{\mu} \:, \label{4.2.25a} \\
@@ -372,17 +523,63 @@ and the BRST transformation:
 		\delta_{\mathrm{B}} c&=\mi \epsilon c \dot{c} \:. \label{4.2.25c}
 	\end{align}
 \end{subequations}
-Since $B$ no longer appears, we used the equation of motion from $e$ to replace $B$ in the transformation rule for $b$. One can verify that the new transformations \eqref{4.2.25} are a symmetry of the action and are nilpotent. This always works when the fields $B_{A}$ are integrated out, though $\delta_{\mathrm{B}} \delta_{\mathrm{B}}^{\prime} b$ is then no longer identically zero but proportional to the equations of motion. This is satisfactory: $Q_{\mathrm{B}}^{2}=0$ holds as an operator equation, which is exactly what we need. The canonical commutators are:
+Since $B$ no longer appears, we used the equation of motion of $e$ to replace $B$ in the transformation rule for $b$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		At $e=1$, the variation of \eqref{4.2.23} with respect to $e$ gives
+		\begin{equation*}
+			-\frac{1}{2}\dot X^{\mu}\dot X_{\mu}+\frac{1}{2}m^{2}+\mi B-\dot b c=0
+			\quad\Rightarrow\quad
+			\delta_{\mathrm{B}}b=\epsilon B=\mi\epsilon\Bigl(-\frac{1}{2}\dot X^{\mu}\dot X_{\mu}+\frac{1}{2}m^{2}-\dot b c\Bigr) \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent One can verify that the new transformations \eqref{4.2.25} are a symmetry of the action and are nilpotent.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The Lagrangian in \eqref{4.2.24} changes by a total derivative. With \eqref{4.2.25},
+		\begin{align*}
+			\dot X_{\mu}\,\partial_{\tau}(\delta_{\mathrm{B}}X^{\mu})&=\mi\epsilon\bigl(\dot c\,\dot X^{\mu}\dot X_{\mu}+c\,\dot X^{\mu}\ddot X_{\mu}\bigr) \:,\\
+			-\partial_{\tau}(\delta_{\mathrm{B}}b)\,c-\dot b\,\delta_{\mathrm{B}}c&=\mi\epsilon\bigl(c\,\dot X^{\mu}\ddot X_{\mu}+\dot b\dot c c+\dot b c\dot c\bigr)=\mi\epsilon\,c\,\dot X^{\mu}\ddot X_{\mu} \:,
+		\end{align*}
+		and the sum is $\mi\epsilon\,\partial_{\tau}(c\,\dot X^{\mu}\dot X_{\mu})$. We used $c^{2}=0$ and $\dot c c=-c\dot c$.
+	\end{proof}
+\end{tcolorbox}
+\noindent This always works when the fields $B_{A}$ are integrated out, though $\delta_{\mathrm{B}} \delta_{\mathrm{B}}^{\prime} b$ is then no longer identically zero but proportional to the equations of motion. This is satisfactory, because $Q_{\mathrm{B}}^{2}=0$ holds as an operator equation, which is exactly what we need.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The rules for $X^{\mu}$ and $c$ are those of \eqref{4.2.6}, so they remain nilpotent. For $b$,
+		\begin{equation*}
+			\delta_{\mathrm{B}}(\delta_{\mathrm{B}}^{\prime}b)
+			=\mi\epsilon^{\prime}\Bigl(-\dot X_{\mu}\,\partial_{\tau}(\delta_{\mathrm{B}}X^{\mu})-\partial_{\tau}(\delta_{\mathrm{B}}b)\,c-\dot b\,\delta_{\mathrm{B}}c\Bigr)
+			=-\epsilon\epsilon^{\prime}\,\dot c\,\dot X^{\mu}\dot X_{\mu} \:,
+		\end{equation*}
+		where the two lines of the previous box were inserted. This is zero by the equation of motion $\dot c=0$, which follows from varying $b$ in \eqref{4.2.24}.
+	\end{proof}
+\end{tcolorbox}
+\noindent The canonical commutators are
 \begin{equation}
 	[p^{\mu}, X^{\nu}]=-\mi \eta^{\mu \nu}, \qquad\{b, c\}=1 \:, \label{4.2.26}
 \end{equation}
-where $p^{\mu}=\mi \dot{X}^{\mu}$, where the $\mi$ comes from the Euclidean signature of the worldline. The Hamiltonian is $H=\frac{1}{2}\left(p^{2}+m^{2}\right)$, and the Noether procedure yields the BRST operator:
+with $p^{\mu}=\mi \dot{X}^{\mu}$, where the $\mi$ comes from the Euclidean signature of the worldline. The Hamiltonian is $H=\frac{1}{2}\left(p^{2}+m^{2}\right)$, and the Noether procedure yields the BRST operator
 \begin{equation}
 	Q_{\mathrm{B}}=c H \:. \label{4.2.27}
 \end{equation}
-The structure here is similar to what we seek for the string: the constraint (missing equation of motion) is $H=0$, and the BRST operator is $c$ times this operator.
+\begin{tcolorbox}
+	\begin{proof}
+		By \eqref{2.6.15} a field changes by $\mi\epsilon$ times its commutator with $Q_{\mathrm{B}}=cH$, or its anticommutator for $b$ and $c$. From \eqref{4.2.26},
+		\begin{align*}
+			[Q_{\mathrm{B}},X^{\mu}]&=c\,\tfrac{1}{2}[p^{2},X^{\mu}]=-\mi c\,p^{\mu}=c\dot X^{\mu} \:,\\
+			\{Q_{\mathrm{B}},b\}&=\{c,b\}H=\tfrac{1}{2}(p^{2}+m^{2})=-\tfrac{1}{2}\dot X^{\mu}\dot X_{\mu}+\tfrac{1}{2}m^{2} \:,\\
+			\{Q_{\mathrm{B}},c\}&=0 \:.
+		\end{align*}
+		This is \eqref{4.2.25} with the equations of motion $\dot b=\dot c=0$ of \eqref{4.2.24}, which hold for operators.
+	\end{proof}
+\end{tcolorbox}
+\noindent The structure here is similar to what we will find for the string. The constraint, which is the missing equation of motion, is $H=0$, and the BRST operator is $c$ times this constraint.
 
-The ghosts generate a system of two states, so a complete basis for the states is $|k, \downarrow\rangle,|k, \uparrow\rangle$, where:
+The ghosts generate a system of two states, as $b_{0}$ and $c_{0}$ do in \eqref{2.7.18}, because $b^{2}=c^{2}=0$ and $\{b,c\}=1$ allow only an empty and an occupied state. A complete basis is therefore $|k, \downarrow\rangle,|k, \uparrow\rangle$, where
 \begin{subequations} \label{4.2.28}
 	\begin{align}
 		&p^{\mu}|k, \downarrow\rangle=k^{\mu}|k, \downarrow\rangle\:, \quad p^{\mu}|k, \uparrow\rangle=k^{\mu}|k, \uparrow\rangle \:, \label{4.2.28a}\\
@@ -390,34 +587,44 @@ The ghosts generate a system of two states, so a complete basis for the states i
 		&c|k, \downarrow\rangle=|k, \uparrow\rangle \:, \quad c|k, \uparrow\rangle=0 \:. \label{4.2.28c}
 	\end{align}
 \end{subequations}
-The action of the BRST operator on them is:
+The state $|k,\uparrow\rangle$ has a ghost number larger by one, because $c$ creates it from $|k,\downarrow\rangle$. The action of the BRST operator on them is
 \begin{equation}
 	Q_{\mathrm{B}}|k, \downarrow\rangle=\frac{1}{2}(k^{2}+m^{2})|k, \uparrow\rangle, \quad Q_{\mathrm{B}}|k, \uparrow\rangle=0 \:. \label{4.2.29}
 \end{equation}
-The resulting closed states are:
+The resulting closed states are
 \begin{subequations} \label{4.2.30}
 	\begin{align}
 		&|k, \downarrow\rangle \:, \quad k^{2}+m^{2}=0  \:, \label{4.2.30a} \\
 		&|k, \uparrow\rangle \:, \quad \text {all } k^{\mu} \:, \label{4.2.30b}
 	\end{align}
 \end{subequations}
-and exact states are:
+and the exact states are
 \begin{equation}
 	|k, \uparrow\rangle, \quad k^{2}+m^{2} \neq 0 \:. \label{4.2.31}
 \end{equation}
-The non-exact closed states are:
+The closed states that are not exact are
 \begin{equation}
 	|k, \downarrow\rangle\:,\:\: k^{2}+m^{2}=0 \: ; \quad|k, \uparrow\rangle\:,\:\: k^{2}+m^{2}=0 \:. \label{4.2.32}
 \end{equation}
-Thus, physical states must satisfy the mass-shell condition, but we have two copies of the expected spectrum. In fact, only states satisfying the extra condition:
+For $k^{2}+m^{2}\neq0$, the two states form a pair, in which $Q_{\mathrm{B}}$ takes one to the other. The first is not closed and the second is exact, so neither contributes to the physical space. On the mass shell $Q_{\mathrm{B}}$ annihilates both, and both remain.
+
+Thus, physical states must satisfy the mass-shell condition, which for a wavefunction $\phi(k)$ of $|k,\downarrow\rangle$ is the Klein--Gordon equation $(k^{2}+m^{2})\phi(k)=0$, but we have two copies of the expected spectrum. In fact, only states satisfying the extra condition
 \begin{equation}
 	b|\psi\rangle=0  \label{4.2.33}
 \end{equation}
-(the state $|k, \downarrow\rangle$) appear in physical amplitudes. The origin of this extra condition is kinematical. For $k^{2}+m^{2} \neq 0$, states $|k, \uparrow\rangle$ are exact—they are orthogonal to all physical states, and the amplitudes are identically zero. Amplitudes can only be proportional to $\delta(k^{2}+m^{2})$. But amplitudes in field theory and string theory, while having poles and cuts, do not have $\delta$-functions (except in $D=2$ dimensions, where kinematics is special). So they must be zero.
+appear in physical amplitudes. Of the two copies, which differ in ghost number, it selects the lower one, the state $|k, \downarrow\rangle$. Together with BRST invariance it contains the constraint itself, since
+\begin{equation*}
+	b|\psi\rangle=Q_{\mathrm{B}}|\psi\rangle=0\qquad\Rightarrow\qquad H|\psi\rangle=\{Q_{\mathrm{B}},b\}|\psi\rangle=0 \:.
+\end{equation*}
+For the string the corresponding condition is $b_{0}|\psi\rangle=0$. This is why the ghost state in \eqref{4.1.22} was $\lvert\downarrow\rangle$.
+
+The origin of the extra condition is kinematical. For $k^{2}+m^{2} \neq 0$, the states $|k, \uparrow\rangle$ are exact, so they are orthogonal to all physical states, and their amplitudes are identically zero. An amplitude with $|k,\uparrow\rangle$ can therefore only be proportional to $\delta(k^{2}+m^{2})$. But amplitudes in field theory and string theory, while having poles and cuts, do not have such $\delta$-functions (except in $D=2$ dimensions, where the kinematics is special). So these amplitudes must be zero.
 
 \section{\texorpdfstring{BRST quantization of the string}{BRST quantization of the string}} \label{sec:4.3}
 
-In string theory, the BRST transformations are:
+The point particle has a single constraint, $H=0$, and its BRST operator is the ghost times the constraint, $Q_{\mathrm{B}}=cH$. The string has a constraint at every point of the worldsheet, $T_{ab}=0$, which in modes is one constraint for each Virasoro generator. We therefore expect $Q_{\mathrm{B}}$ to contain the products $c_{n}L_{-n}$, and a further term because the $L_{n}$, unlike a single $H$, do not commute with each other. Two questions then have to be answered. The first is whether $Q_{\mathrm{B}}^{2}=0$ holds in the quantum theory, and this will require $D=26$. The second is which states form the cohomology.
+
+In string theory, the BRST transformations are
 \begin{subequations}\label{4.3.1}
 	\begin{align}
 		\delta_{\mathrm{B}} X^{\mu} &= \mi \epsilon(c \partial+\tilde{c} \bar{\partial}) X^{\mu} \:, \label{4.3.1a} \\
@@ -426,18 +633,36 @@ In string theory, the BRST transformations are:
 		\delta_{\mathrm{B}} c &= \mi \epsilon c \partial c \:, \qquad \quad \:\:\:\:\delta_{\mathrm{B}} \tilde{c}=\mi \epsilon \tilde{c} \bar{\partial} \tilde{c} \:. \label{4.3.1c}
 	\end{align}
 \end{subequations}
-One can derive these from the point particle example. To the sum of the Polyakov and ghost actions, add the gauge-fixing term:
+They follow in the same way as for the point particle. To the sum of the Polyakov and ghost actions, we add the gauge-fixing term
 \begin{equation}
 	\frac{\mi}{4 \pi} \int \dif^{2} \sigma \: g^{1 / 2} B^{a b}(\delta_{a b}-g_{a b}) \:. \label{4.3.2}
 \end{equation}
-After integrating over $B_{ab}$ and replacing $B_{ab}$ in the transformations with the equations of motion for $g_{ab}$, the transformation $\delta_{\mathrm{B}} b_{a b}=\epsilon B_{a b}$ becomes \eqref{4.3.1}. The Weyl ghost is just a Lagrange multiplier making $b_{ab}$ traceless. One can verify these transformations are nilpotent up to the equations of motion. The similarity between the BRST transformations \eqref{4.3.1} and the particle case \eqref{4.2.25} is obvious. Replacing $X^{\mu}$ with a more general matter CFT, matter field transformations become conformal transformations with $v(z)=c(z)$, and in the $b$ transformation, $T^{\mathrm{m}}$ replaces $T^{X}$.
+After integrating over $B_{ab}$, which sets $g_{ab}=\delta_{ab}$, we use the equation of motion of $g_{ab}$ to replace $B_{ab}$ in the transformation $\delta_{\mathrm{B}} b_{a b}=\epsilon B_{a b}$, and this gives \eqref{4.3.1b}. The equation of motion of the metric is the constraint, so $b$ transforms into the total energy-momentum tensor. The Weyl ghost is just a Lagrange multiplier that makes $b_{ab}$ traceless. One can verify that these transformations are nilpotent up to the equations of motion.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The gauge condition $F_{ab}=\delta_{ab}-g_{ab}$ in \eqref{4.2.4}, with the normalization $\frac{1}{4\pi}$, gives the term
+		\begin{equation*}
+			S_{2}=-\frac{\mi}{4\pi}\int\dif^{2}\sigma\:g^{1/2}B^{ab}(\delta_{ab}-g_{ab}) \:.
+		\end{equation*}
+		We vary $g_{ab}$ and then set $g_{ab}=\delta_{ab}$. By \eqref{3.4.5} the matter and ghost actions contribute $\frac{1}{4\pi}T^{ab}$, where $T^{ab}$ is the sum of both parts:
+		\begin{equation*}
+			0=4\pi\,\frac{\delta}{\delta g_{ab}}\bigl(S_{X}+S_{\mathrm{g}}+S_{2}\bigr)=T^{ab}+\mi B^{ab}
+			\quad\Rightarrow\quad
+			B_{ab}=\mi T_{ab} \:,\qquad \delta_{\mathrm{B}}b_{ab}=\epsilon B_{ab}=\mi\epsilon T_{ab} \:.
+		\end{equation*}
+		The components $zz$ and $\bar z\bar z$ are \eqref{4.3.1b}.
 
-The Noether theorem gives the BRST current:
+		In \eqref{4.3.2} the gauge condition has the opposite sign, $F_{ab}=g_{ab}-\delta_{ab}$, and $B_{ab}=-\mi T_{ab}$. The ghost action \eqref{4.2.5} then changes its sign too, and takes the form \eqref{3.3.21} for the field $-b_{ab}$. This field again transforms into $\mi\epsilon T_{ab}$.
+	\end{proof}
+\end{tcolorbox}
+The similarity between the BRST transformations \eqref{4.3.1} and the particle case \eqref{4.2.25} is clear. In both, $X^{\mu}$ moves along the worldsheet or worldline by an amount given by the ghost, and $b$ transforms into the constraint. We can also replace $X^{\mu}$ with a more general matter CFT. The matter fields then undergo a conformal transformation with $v(z)=c(z)$, and $T^{\mathrm{m}}$ replaces $T^{X}$ in the transformation of $b$.
+
+The Noether theorem gives the BRST current
 \begin{align}
 	j_{\mathrm{B}} &=c T^{\mathrm{m}}+\frac{1}{2}: \mathrel{c T^{\mathrm{g}}}:+\frac{3}{2} \partial^{2} c \nonumber \\
 	&=c T^{\mathrm{m}}+: \mathrel {b c \partial c}:+\frac{3}{2} \partial^{2} c \label{4.3.3}
 \end{align}
-and similarly $\tilde{\jmath}_B$. The last term in the current is a total derivative and does not contribute to the BRST charge; it is added manually to make the BRST current a tensor. The OPE of the current with the ghost fields and a general matter tensor field is:
+and similarly $\tilde{\jmath}_{\mathrm{B}}$. The first term is the ghost times the matter constraint, as in $cH$. The second is the additional term expected from the algebra of the constraints. The last term is a total derivative and does not contribute to the BRST charge. It is added by hand to make the BRST current a tensor. The current is to the BRST transformation what $T(z)$ is to the conformal transformations. Its OPE with a field gives the transformation of this field, and its OPE with itself decides whether $Q_{\mathrm{B}}^{2}=0$. With the ghost fields and a general matter tensor field, the OPEs are
 \begin{subequations} \label{4.3.4}
 	\begin{align}
 		j_{\mathrm{B}}(z) b(0) &\sim \frac{3}{z^{3}}+\frac{1}{z^{2}} j^{\mathrm{g}}(0)+\frac{1}{z} T^{\mathrm{m}+\mathrm{g}}(0)\:, \label{4.3.4a} \\
@@ -446,26 +671,39 @@ and similarly $\tilde{\jmath}_B$. The last term in the current is a total deriva
 	\end{align}
 \end{subequations}
 The simple poles reflect the BRST transformations of these fields.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In the first OPE the contraction is $c(z)b(0)\sim1/z$, so
+		\begin{align*}
+			j_{\mathrm{B}}(z)\,b(0)
+			&\eqs{1}\frac{T^{\mathrm{m}}(z)}{z}-\frac{:\!bc\!:(z)}{z^{2}}-\frac{:\!b\,\partial c\!:(z)}{z}+\frac{3}{z^{3}}\\
+			&\eqs{2}\frac{3}{z^{3}}-\frac{:\!bc\!:(0)}{z^{2}}+\frac{1}{z}\Bigl[T^{\mathrm{m}}-:\!(\partial b)c\!:-2:\!b\,\partial c\!:\Bigr](0)\\
+			&\eqs{3}\frac{3}{z^{3}}+\frac{j^{\mathrm{g}}(0)}{z^{2}}+\frac{T^{\mathrm{m}}(0)+T^{\mathrm{g}}(0)}{z} \:.
+		\end{align*}
+		At (1), the second term contracts $\partial c$ in $:\!bc\,\partial c\!:$, with $\partial(1/z)=-1/z^{2}$. The third contracts $c$, which first has to be moved past $\partial c$ and changes sign. The last is $\frac{3}{2}\partial^{2}(1/z)$. At (2), we expanded $:\!bc\!:(z)=:\!bc\!:(0)+z\,\partial(:\!bc\!:)(0)+\dots$ At (3), $j^{\mathrm{g}}=-:\!bc\!:$, and \eqref{2.5.11a} with $\lambda=2$ is $T^{\mathrm{g}}=-:\!(\partial b)c\!:-2:\!b\,\partial c\!:$. The matter and ghost parts of the constraint thus come from different terms of the current.
+	\end{proof}
+\end{tcolorbox}
 
-The BRST operator is:
+The BRST operator is
 \begin{equation}
 	Q_{\mathrm{B}}=\frac{1}{2 \pi i} \oint (\dif z\: j_{\mathrm{B}}- \dif \bar{z} \: \tilde{\jmath}_{\mathrm{B}}) \:. \label{4.3.5}
 \end{equation}
-Via standard contour discussion, the OPE implies:
+By the usual contour argument, the OPE implies
 \begin{equation}
 	\{Q_{\mathrm{B}}, b_{m}\}=L_{m}^{\mathrm{m}}+L_{m}^{\mathrm{g}} \:. \label{4.3.6}
 \end{equation}
 \begin{tcolorbox}
-	\begin{proof} Using \eqref{2.6.15}
+	\begin{proof}
+		From \eqref{2.6.15}, with an anticommutator because both operators are anticommuting,
 		\begin{align}
 			\{Q, b(z)\} &= \operatorname{Res}_{z_1 \to z}\, j(z_1)\, b(z)
 		\end{align}
-		
-		Extracting the mode 
+
+		The modes of $b$ are
 		\[
 		b_m = \oint \frac{dz}{2\pi i}\, z^{m+1} b(z)
 		\]
-		we find
+		so we find
 		\begin{align}
 			\{Q, b_m\}
 			&= \oint \frac{dz}{2\pi i}\, z^{m+1}
@@ -474,30 +712,74 @@ Via standard contour discussion, the OPE implies:
 			&= \oint \frac{dz}{2\pi i}\, z^{m+1} (T^m + T^g)(z)
 			= L_m^m + L_m^g
 		\end{align}
+		Only the simple pole has a residue.
 	\end{proof}
 \end{tcolorbox}
-In terms of ghost field modes:
+By this relation, the total Virasoro generators, which are the constraints, are themselves BRST variations. Between two invariant states they are therefore zero,
+\begin{equation*}
+	\langle\psi|(L_{m}^{\mathrm{m}}+L_{m}^{\mathrm{g}})|\psi^{\prime}\rangle=\langle\psi|\bigl(Q_{\mathrm{B}}b_{m}+b_{m}Q_{\mathrm{B}}\bigr)|\psi^{\prime}\rangle=0 \:,
+\end{equation*}
+which is the condition \eqref{4.1.2} we started from, now for all $m$ at once.
+
+In terms of the modes of the ghost fields,
 \begin{align}
 	Q_{\mathrm{B}}&= \sum_{n=-\infty}^{\infty} (c_{n} L_{-n}^{\mathrm{m}}+\tilde{c}_{n} \tilde{L}_{-n}^{\mathrm{m}})  \nonumber \\
 	&\quad  +\sum_{m, n=-\infty}^{\infty} \frac{(m-n)}{2} \typecolon (c_{m} c_{n} b_{-m-n}+\tilde{c}_{m} \tilde{c}_{n} \tilde{b}_{-m-n})\typecolon+\: a^{\mathrm{B}} (c_{0}+\tilde{c}_{0}) \:. \label{4.3.7}
 \end{align}
-The ordering constant is $a^{\mathrm{B}}=a^{\mathrm{g}}=-1$, from the anticommutator:
+In the cubic term, operators that do not anticommute stand next to each other when $c_{m}$ and $b_{-m}$ appear together. A different order changes this term by a number times $c_{0}$, and this is where the constant $a^{\mathrm{B}}$ comes from.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $b(z)=\sum_{m}b_{m}z^{-m-2}$ and $c(z)=\sum_{m}c_{m}z^{1-m}$, the charge of $:\!bc\,\partial c\!:$ is
+		\begin{align*}
+			\oint\frac{\dif z}{2\pi\mi}:\!bc\,\partial c\!:
+			&=\sum_{m,n=-\infty}^{\infty}(1-n)\,b_{-m-n}c_{m}c_{n}
+			\eqs{1}\sum_{m,n=-\infty}^{\infty}\frac{m-n}{2}\,b_{-m-n}c_{m}c_{n} \:,
+		\end{align*}
+		up to the order of the operators. At (1), $c_{m}c_{n}=-c_{n}c_{m}$, so only the part of $1-n$ that is antisymmetric in $m$ and $n$ contributes. Moving $b_{-m-n}$ past two anticommuting operators gives
+		\begin{equation*}
+			\sum_{m,n=-\infty}^{\infty}\frac{m-n}{2}\,c_{m}c_{n}b_{-m-n} \:,
+		\end{equation*}
+		which is the cubic term in \eqref{4.3.7}.
+	\end{proof}
+\end{tcolorbox}
+\noindent Its value is $a^{\mathrm{B}}=a^{\mathrm{g}}=-1$, from the anticommutator
 \begin{equation}
 	\left\{Q_{\mathrm{B}}, b_{0}\right\}=L_{0}^{\mathrm{m}}+L_{0}^{\mathrm{g}} \:. \label{4.3.8}
 \end{equation}
-	
-	When $c^{\mathrm{m}} \neq 26$, anomalies exist in the gauge symmetry, so we expect glitches in the BRST formalism. The BRST current remains conserved: all terms in the current \eqref{4.3.3} are analytic for any value of the central charge. However, it is no longer \emph{nilpotent}:
-	\begin{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The operator $b_{0}$ anticommutes with every mode except $c_{0}$, so from \eqref{4.3.7}
+		\begin{equation*}
+			\{Q_{\mathrm{B}},b_{0}\}=L_{0}^{\mathrm{m}}+\sum_{n=1}^{\infty}n\,(b_{-n}c_{n}+c_{-n}b_{n})+a^{\mathrm{B}} \:.
+		\end{equation*}
+		By \eqref{4.3.8} this has to be $L_{0}^{\mathrm{m}}+L_{0}^{\mathrm{g}}$, and \eqref{2.7.21} with $\lambda=2$ gives $L_{0}^{\mathrm{g}}=\sum_{n=1}^{\infty}n(b_{-n}c_{n}+c_{-n}b_{n})-1$, so $a^{\mathrm{B}}=a^{\mathrm{g}}=-1$. In \eqref{2.7.20} the $-1$ was fixed by $[L_{1}^{\mathrm{g}},L_{-1}^{\mathrm{g}}]=2L_{0}^{\mathrm{g}}$, so the Virasoro algebra does not allow another constant.
+	\end{proof}
+\end{tcolorbox}
+
+
+When $c^{\mathrm{m}} \neq 26$, there is an anomaly in the gauge symmetry, so we expect the BRST formalism to break down somewhere. The BRST current remains conserved, because all terms in \eqref{4.3.3} are analytic for any value of the central charge. However, the charge is no longer \emph{nilpotent}:
+\begin{equation}
 2Q_B^2=\{Q_{\mathrm{B}}, Q_{\mathrm{B}}\}=0 \text { only if } c^{\mathrm{m}}=26 \:. \label{4.3.9}
 \end{equation}
-The shortest derivation of this result uses the Jacobi identity. More directly, it stems from the OPE:
+The shortest derivation of this result uses the Jacobi identity. We write $L_{m}=\{Q_{\mathrm{B}},b_{m}\}$ for the total generators. If $Q_{\mathrm{B}}^{2}=0$, then $[Q_{\mathrm{B}},L_{m}]=[Q_{\mathrm{B}}^{2},b_{m}]=0$, and with $[L_{m},b_{n}]=(m-n)b_{m+n}$ from \eqref{2.6.24},
+\begin{equation*}
+	[L_{m},L_{n}]=[L_{m},\{Q_{\mathrm{B}},b_{n}\}]=\{Q_{\mathrm{B}},[L_{m},b_{n}]\}=(m-n)\{Q_{\mathrm{B}},b_{m+n}\}=(m-n)L_{m+n} \:.
+\end{equation*}
+There is no central term. The total central charge must therefore be zero, and since the ghosts contribute $-26$,
+\begin{equation*}
+	c^{\mathrm{m}}+c^{\mathrm{g}}=c^{\mathrm{m}}-26=0 \:.
+\end{equation*}
+This is the condition we found from the Weyl anomaly in Section \ref{sec:3.4}. There a nonzero total central charge made the path integral depend on the choice of metric. Here $Q_{\mathrm{B}}^{2}\neq0$, and by \eqref{4.2.12} the charge is then not conserved when the gauge condition is changed.
+
+More directly, the result follows from the OPE
 \begin{equation}
 j_{\mathrm{B}}(z) j_{\mathrm{B}}(0) \sim-\frac{c^{\mathrm{m}}-18}{2 z^{3}} c \partial c(0)-\frac{c^{\mathrm{m}}-18}{4 z^{2}} c \partial^{2} c(0)-\frac{c^{\mathrm{m}}-26}{12 z} c \partial^{3} c(0) \:. \label{4.3.10}
 \end{equation}
-This requires some calculation; watch for signs from anticommutators. The simple pole implies $\{Q_{\mathrm{B}}, Q_{\mathrm{B}}\}=0$ when $c^{\mathrm{m}}=26$. 
+This requires some calculation, with care for the signs from anticommutators. Only the simple pole contributes to the anticommutator of two charges. It is absent when $c^{\mathrm{m}}=26$, and then $\{Q_{\mathrm{B}}, Q_{\mathrm{B}}\}=0$.
 
 \begin{tcolorbox}[breakable]
-	\begin{remark}
+	\begin{proof}
 		The holomorphic current $j_{\mathrm{B}}$ and the antiholomorphic $\tilde{\jmath}_{\mathrm{B}}$ have no singular terms with each other, so we compute the holomorphic part of $\{Q_{\mathrm{B}},Q_{\mathrm{B}}\}$. The antiholomorphic part has the same form with $\tilde c_m$. From \eqref{4.3.10},
 		\begin{align*}
 			\{Q_{\mathrm{B}},Q_{\mathrm{B}}\}
@@ -510,43 +792,57 @@ This requires some calculation; watch for signs from anticommutators. The simple
 		At (1), \eqref{2.6.14} holds with the anticommutator because $j_{\mathrm{B}}$ is anticommuting. At (2), the cubic and quadratic poles have no residue. At (3), $c(z)=\sum_mc_mz^{1-m}$, so $\partial^3c=-\sum_m(m^3-m)c_mz^{-m-2}$. At (4), only $n=-m$ has a simple pole. At (5), the terms $m=0,\pm1$ are zero, and $m$ and $-m$ give the same contribution because $c_mc_{-m}=-c_{-m}c_m$.
 
 		The operators $c_{-m}c_m$ with $m\geq2$ are independent, so the sum is zero only when $c^{\mathrm{m}}=26$, which is \eqref{4.3.9}. The factor $m^3-m$ is that of the central term in the Virasoro algebra \eqref{2.6.19}: the part $\sum_nc_nL_{-n}^{\mathrm{m}}$ of $Q_{\mathrm{B}}$ contributes $\frac{1}{12}c^{\mathrm{m}}\sum_m(m^3-m)c_{-m}c_m$, and the ghosts contribute the $-26$.
-	\end{remark}
+	\end{proof}
 \end{tcolorbox}
-Note also from the OPE:
+We note one more OPE,
 \begin{equation}
 T(z) j_{\mathrm{B}}(0) \sim \frac{c^{\mathrm{m}}-26}{2 z^{4}} c(0)+\frac{1}{z^{2}} j_{\mathrm{B}}(0)+\frac{1}{z} \partial j_{\mathrm{B}}(0)
 \end{equation}
-which implies $j_{\mathrm{B}}$ is a tensor only when $c^{\mathrm{m}}=26$.
+which implies that $j_{\mathrm{B}}$ is a tensor only when $c^{\mathrm{m}}=26$. It is then a field of weight 1, whose contour integral \eqref{4.3.5} does not depend on the choice of the conformal coordinate.
 
-Let us point out some important features. The missing equation of motion says that $T_{ab}$ vanishes. $T_{ab}$ generates the conformal transformations, the part of the local symmetry group that the gauge choice does not fix. This is a general result. When gauge conditions completely fix the symmetry, the missing equations of motion are proven trivial by gauge invariance. When they leave a residual symmetry group unfixed, the missing equations of motion instead require its generators to be zero. They must be zero in the sense of matrix elements \eqref{4.1.2}, or more generally, in the BRST sense. We write $G_{I}$ for the generators of the residual symmetry group and call them \emph{constraints}. For the string, these are $L_{m}$ and $\tilde{L}_{m}$. They form the algebra:
+The form of $Q_{\mathrm{B}}$ is not special to the string. The missing equation of motion says that $T_{ab}$ vanishes, and $T_{ab}$ generates the conformal transformations, the part of the local symmetry group that the gauge choice does not fix. This is a general result. When gauge conditions fix the symmetry completely, the missing equations of motion hold trivially by gauge invariance. When a residual symmetry group is left unfixed, the missing equations of motion instead require its generators to be zero. They must be zero in the sense of matrix elements \eqref{4.1.2}, or more generally in the BRST sense. We write $G_{I}$ for the generators of the residual symmetry group and call them \emph{constraints}. For the string, these are $L_{m}$ and $\tilde{L}_{m}$. They form the algebra
 \begin{equation}\label{4.3.12}
 [G_{I}, G_{J}]=\mi g^{K}{}_{I J} G_{K} \:. 
 \end{equation}
-Associated with each generator is a pair of ghosts, $b_{I}$ and $c^{I}$, where:
+Associated with each generator is a pair of ghosts, $b_{I}$ and $c^{I}$, where
 \begin{equation}\label{4.3.13}
 \{c^{I}, b_{J} \}=\delta^{I}{}_{J}\:, \quad \{c^{I}, c^{J}\}=\{b_{I}, b_{J}\}=0 \:.
 \end{equation}
-The general form of the BRST operator, as exemplified by the string case \eqref{4.3.7}, is:
+The general form of the BRST operator, as exemplified by the string case \eqref{4.3.7}, is
 \begin{equation}\label{4.3.14}
 \begin{aligned}
 	Q_{\mathrm{B}} &=c^{I} G_{I}^{\mathrm{m}}-\frac{i}{2} g^{K}{ }_{I J} c^{I} c^{J} b_{K} \\
 	&=c^{I}\biggl(G_{I}^{\mathrm{m}}+\frac{1}{2} G_{I}^{\mathrm{g}}\biggr) \:,
 \end{aligned}
 \end{equation}
-where $G_{I}^{\mathrm{m}}$ is the matter part of $G_{I}$ and:
+where $G_{I}^{\mathrm{m}}$ is the matter part of $G_{I}$ and
 \begin{equation}
 G_{I}^{\mathrm{g}}=-\mi g^{K}{}_{I J} c^{J} b_{K} \label{4.3.15}
 \end{equation}
-is the ghost part. $G_{I}^{\mathrm{m}}$ and $G_{I}^{\mathrm{g}}$ satisfy the same algebra as $G_{I}$, \eqref{4.3.12}. Using commutators \eqref{4.3.12} and \eqref{4.3.13}, one finds:
+is the ghost part. $G_{I}^{\mathrm{m}}$ and $G_{I}^{\mathrm{g}}$ satisfy the same algebra \eqref{4.3.12} as $G_{I}$. For the point particle there is a single $G=H$ with $g^{K}{}_{IJ}=0$, and \eqref{4.3.14} is $Q_{\mathrm{B}}=cH$. For the string $G_{m}=L_{m}$, $c^{m}=c_{-m}$ and $\mi g^{k}{}_{mn}=(m-n)\,\delta^{k}{}_{m+n}$, and the second term of \eqref{4.3.14} is the cubic term of \eqref{4.3.7}. Using the commutators \eqref{4.3.12} and \eqref{4.3.13}, one finds
 \begin{equation}
 Q_{\mathrm{B}}^{2}=\frac{1}{2} \{Q_{\mathrm{B}}, Q_{\mathrm{B}}\}=-\frac{1}{2} g^{K}{}_{I J} g^{M}{}_{K L} c^{I} c^{J} c^{L} b_{M}=0 \:. \label{4.3.16}
 \end{equation}
-The last equality stems from the Jacobi identity for $GGG$, which requires $g^{K}{}_{I J} g^{M}{}_{K L}$ to be zero when antisymmetrized in $IJL$. We ignored the central charge terms; they must be verified manually.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We write $Q_{\mathrm{B}}=Q_{(1)}+Q_{(3)}$ with $Q_{(1)}=c^{I}G_{I}^{\mathrm{m}}$ and $Q_{(3)}=-\frac{\mi}{2}g^{K}{}_{IJ}c^{I}c^{J}b_{K}$. The three parts of $Q_{\mathrm{B}}^{2}$ are
+		\begin{align*}
+			Q_{(1)}^{2}&\eqs{1}\frac{1}{2}c^{I}c^{J}[G_{I}^{\mathrm{m}},G_{J}^{\mathrm{m}}]=\frac{\mi}{2}g^{K}{}_{IJ}c^{I}c^{J}G_{K}^{\mathrm{m}} \:,\\
+			\{Q_{(1)},Q_{(3)}\}&\eqs{2}-\frac{\mi}{2}g^{K}{}_{IJ}c^{I}c^{J}\{c^{L},b_{K}\}G_{L}^{\mathrm{m}}=-\frac{\mi}{2}g^{K}{}_{IJ}c^{I}c^{J}G_{K}^{\mathrm{m}} \:,\\
+			Q_{(3)}^{2}&\eqs{3}-\frac{1}{4}g^{K}{}_{IJ}\,g^{M}{}_{LN}\,c^{I}c^{J}\bigl(\delta^{L}{}_{K}c^{N}-\delta^{N}{}_{K}c^{L}\bigr)b_{M}
+			\eqs{4}-\frac{1}{2}g^{K}{}_{IJ}\,g^{M}{}_{KL}\,c^{I}c^{J}c^{L}b_{M} \:.
+		\end{align*}
+		At (1), $c^{I}c^{J}$ is antisymmetric, so only the commutator contributes. At (2), $c^{L}$ anticommutes with $c^{I}$ and $c^{J}$. At (3), we moved $b_{K}$ to the right past $c^{L}c^{N}$. The part in which $b_{K}$ is not contracted contains $b_{K}b_{M}$ and cancels, because it is antisymmetric under the exchange of the two factors $Q_{(3)}$. At (4), both terms are equal, since $g^{M}{}_{LN}$ is antisymmetric in $L$ and $N$.
 
-Again, the constraint algebra is the worldsheet symmetry algebra, required to be zero in physical matrix elements. When we generalize the bosonic string in Volume II, the simplest way is to do so directly in terms of the constraint algebra and determine the BRST charge in the form of \eqref{4.3.14}.
+		The first two lines cancel, and the last is \eqref{4.3.16}. The ghost term in $Q_{\mathrm{B}}$ is therefore there to cancel the commutator of the matter constraints.
+	\end{proof}
+\end{tcolorbox}
+\noindent The last equality in \eqref{4.3.16} follows from the Jacobi identity for $GGG$, which requires $g^{K}{}_{I J} g^{M}{}_{K L}$ to be zero when antisymmetrized in $IJL$. We ignored the central charge terms, and these must be checked by hand. For the string they gave the condition \eqref{4.3.9}.
+
+The constraint algebra is thus the worldsheet symmetry algebra that has to be zero in physical matrix elements. When we generalize the bosonic string in Chapter~\ref{cha:10}, it is simplest to do so directly in terms of the constraint algebra, and to obtain the BRST charge from the form \eqref{4.3.14}.
 
 \subsection*{String BRST cohomology}
-Let us now examine the BRST cohomology of the string at the lowest levels. Define the inner product by specifying:
+We now examine the BRST cohomology of the string at the lowest levels. To find norms, we need an inner product in which $Q_{\mathrm{B}}$ is Hermitian, since only then are exact states orthogonal to closed ones, as in \eqref{4.2.16}. We define it by specifying
 \begin{subequations}\label{4.3.17}
 \begin{align}
 	(\alpha_{m}^{\mu})^{\dagger}&=\alpha_{-m}^{\mu}\:, \quad (\tilde{\alpha}_{m}^{\mu})^{\dagger}=\tilde{\alpha}_{-m}^{\mu} \:, \label{4.3.17a} \\
@@ -554,109 +850,141 @@ Let us now examine the BRST cohomology of the string at the lowest levels. Defin
 	(c_{m})^{\dagger}&=c_{-m}\:, \quad  (\tilde{c}_{m})^{\dagger}=\tilde{c}_{-m} \:. \label{4.3.17c} 
 \end{align}
 \end{subequations}
-Specifically, Hermiticity of the BRST charge requires ghost fields to be Hermitian. Hermiticity of the ghost zero modes forces the inner product of ground states to be of the form:
+In particular, Hermiticity of the BRST charge requires the ghost fields to be Hermitian. Hermiticity of the ghost zero modes forces the inner products of the ground states to have the form
 \begin{subequations} \label{4.3.18}
 \begin{align}
 	\text{open string:} &\quad \langle 0 ; k |c_{0} | 0 ; k^{\prime}\rangle=(2 \pi)^{26} \delta^{26}(k-k^{\prime}) \:, \label{4.3.18a} \\
 	\text{closed string:} &\quad \langle 0 ; k |\tilde{c}_{0} c_{0}| 0 ; k^{\prime}\rangle=\mi(2 \pi)^{26} \delta^{26}(k-k^{\prime}) \:. \label{4.3.18b}
 \end{align}
 \end{subequations}
-Here $|0 ; k\rangle$ represents the matter ground state times the ghost ground state $\lvert\downarrow\rangle$ with momentum $k$. Inserting $c_{0}$ and $\tilde{c}_{0}$ is necessary for a non-zero result. For instance, $\langle 0 ; k \vert 0 ; k^{\prime}\rangle=\langle 0 ; k |(c_{0} b_{0}+b_{0} c_{0})| 0 ; k^{\prime}\rangle=0$; the last equality holds because $b_{0}$ annihilates both bras and kets. The factor $\mi$ in the ghost zero-mode inner product is due to Hermiticity. The inner products of general states are then obtained using commutation relations and the adjoints \eqref{4.3.17}, as in earlier calculations \eqref{4.1.13}.
+Here $|0 ; k\rangle$ is the matter ground state with momentum $k$ times the ghost ground state $\lvert\downarrow\rangle$. The insertion of $c_{0}$ and $\tilde{c}_{0}$ is necessary for a non-zero result. For instance, $\langle 0 ; k \vert 0 ; k^{\prime}\rangle=\langle 0 ; k |(c_{0} b_{0}+b_{0} c_{0})| 0 ; k^{\prime}\rangle=0$, where the last equality holds because $b_{0}$ annihilates both bras and kets. The factor $\mi$ for the closed string is needed for Hermiticity, because $(\tilde c_{0}c_{0})^{\dagger}=c_{0}\tilde c_{0}=-\tilde c_{0}c_{0}$ is anti-Hermitian. The inner products of general states then follow from the commutation relations and the adjoints \eqref{4.3.17}, as in the earlier calculation \eqref{4.1.13}.
 
-We will focus on the open string; the closed string discussion is entirely analogous but twice as long. As in the point-particle case \eqref{4.2.33}, we assert (to be shown later) that physical states must satisfy the extra condition:
+We will focus on the open string. The discussion for the closed string is entirely analogous but twice as long. As in the point-particle case \eqref{4.2.33}, we assert (to be shown later) that physical states must satisfy the extra condition
 \begin{equation}
 b_{0}|\psi\rangle=0  \:. \label{4.3.19}
 \end{equation}
-This also implies:
+The zero modes $b_{0}$ and $c_{0}$ again give two copies of the spectrum, and the condition selects the one built on $\lvert\downarrow\rangle$. It also implies
 \begin{equation}
 L_{0}|\psi\rangle= \{Q_{\mathrm{B}}, b_{0} \}|\psi\rangle=0 \:, \label{4.3.20}
 \end{equation}
-since both $Q_{\mathrm{B}}$ and $b_{0}$ annihilate $|\psi\rangle$. Operator $L_{0}$ is:
+since both $Q_{\mathrm{B}}$ and $b_{0}$ annihilate $|\psi\rangle$. The total $L_{0}$ takes the place of the particle Hamiltonian $H=\frac{1}{2}(p^{2}+m^{2})$, but its mass depends on the oscillators. It is
 \begin{equation}
 L_{0}=\alpha^{\prime}(p^{\mu} p_{\mu}+m^{2}) \:, \label{4.3.21}
 \end{equation}
-where:
+where
 \begin{equation}
 \alpha^{\prime} m^{2}=\sum_{n=1}^{\infty} n\Biggl(N_{b n}+N_{c n}+\sum_{\mu=0}^{25} N_{\mu n}\Biggr)-1 \:. \label{4.3.22}
 \end{equation}
-Thus, the $L_{0}$ condition \eqref{4.3.20} determines the string mass. BRST invariance and condition \eqref{4.3.19} imply each string state is on-shell. Let $\hat{\mathscr{H}}$ be the space of states satisfying \eqref{4.3.19} and \eqref{4.3.20}. From the anticommutator $\{Q_{\mathrm{B}}, b_{0}\}=L_{0}$ and $[Q_{\mathrm{B}}, L_{0}]=0$, it follows that $Q_{\mathrm{B}}$ acts on $\hat{\mathscr{H}}$ within itself. The inner product \eqref{4.3.18a} is not quite well-defined in $\hat{\mathscr{H}}$: ghost zero modes give 0, and due to momentum constraints on-shell, $\delta^{26}(k-k^{\prime})$ contains a factor $\delta(0)$. So we use a reduced inner product $\langle \,\Vert \,\rangle$ in $\hat{\mathscr{H}}$, ignoring the zero modes of $X^{0}$ and of the ghosts. This is the inner product related to the probability interpretation. One can verify that $Q_{\mathrm{B}}$ remains Hermitian under this reduced inner product in $\hat{\mathscr{H}}$. Note the on-shell condition determines $k^{0}$ from spatial momentum $\mathbf{k}$ (considering the incoming case, $k^{0}>0$), and we used covariant normalization for the states.
+The $b$ and $c$ oscillators contribute to the mass like those of $X^{\mu}$, and the $-1$ is the ordering constant $a^{\mathrm{B}}$. The $L_{0}$ condition \eqref{4.3.20} thus determines the mass of the string. BRST invariance and the condition \eqref{4.3.19} together imply that each string state is on-shell.
 
-Let us now work out the first levels of the string in $D=26$ flat spacetime. At the lowest level, $N=0$:
+Let $\hat{\mathscr{H}}$ be the space of states satisfying \eqref{4.3.19} and \eqref{4.3.20}. From $\{Q_{\mathrm{B}}, b_{0}\}=L_{0}$ and $[Q_{\mathrm{B}}, L_{0}]=0$, it follows that $Q_{\mathrm{B}}$ takes $\hat{\mathscr{H}}$ into itself. The inner product \eqref{4.3.18a} is not quite well-defined in $\hat{\mathscr{H}}$. The ghost zero modes give 0, and because both momenta are on-shell, $\delta^{26}(k-k^{\prime})$ contains a factor $\delta(0)$. So we use a reduced inner product $\langle \,\Vert \,\rangle$ in $\hat{\mathscr{H}}$, in which the zero modes of $X^{0}$ and of the ghosts are ignored. This is the inner product related to the probability interpretation. One can verify that $Q_{\mathrm{B}}$ is still Hermitian under the reduced inner product. The on-shell condition determines $k^{0}$ from the spatial momentum $\mathbf{k}$ (we consider the incoming case, $k^{0}>0$), and we use covariant normalization for the states.
+
+Let us now work out the first levels of the string in $D=26$ flat spacetime. At each level there are finitely many oscillator states. We act on them with $Q_{\mathrm{B}}$, find the closed ones, and remove the exact ones. At the lowest level, $N=0$, there is the state
 \begin{equation}
 |0 ; \mathbf{k}\rangle \:, \qquad-k^{2}=-\frac{1}{\alpha^{\prime}} \:. \label{4.3.23}
 \end{equation}
-This state is invariant:
+This state is invariant,
 \begin{equation}
 Q_{\mathrm{B}}|0 ; \mathbf{k}\rangle=0 \:, \label{4.3.24}
 \end{equation}
-because every term in $Q_{\mathrm{B}}$ contains a lowering operator or $L_{0}$. This also shows no exact states exist at this level, so each invariant state corresponds to a cohomology class. These are exactly the tachyon states. The on-shell condition is the same as found in Section \ref{sec:1.3} for light-cone quantization and in Section \ref{sec:3.6} for open string vertex operators. Obtained heuristically in Chapter \ref{cha:1}, it is here determined by the $Q_{\mathrm{B}}$ ordering constant, derived from the requirement of nilpotency.
+because every term in $Q_{\mathrm{B}}$ contains a lowering operator or $L_{0}$. Explicitly, only the terms with $c_{0}$ remain,
+\begin{equation*}
+	Q_{\mathrm{B}}|0;\mathbf{k}\rangle=c_{0}\,(L_{0}^{\mathrm{m}}-1)|0;\mathbf{k}\rangle=(\alpha^{\prime}k^{2}-1)\,c_{0}|0;\mathbf{k}\rangle=0 \:.
+\end{equation*}This also shows that no exact states exist at this level, so each invariant state corresponds to a cohomology class. These are exactly the tachyon states. The on-shell condition is the same as in Section \ref{sec:1.3} for light-cone quantization and in Section \ref{sec:3.6} for the open string vertex operators. In Chapter \ref{cha:1} the constant was obtained heuristically. Here it is the ordering constant of $Q_{\mathrm{B}}$, which is fixed by the requirement of nilpotency.
 
-At the next level, $N=1$, there are $26+2$ states:
+At the next level, $N=1$, there are $26+2$ states,
 \begin{equation}
 |\psi_{1}\rangle= (e \cdot \alpha_{-1}+\beta b_{-1}+\gamma c_{-1})|0 ; \mathbf{k}\rangle\:, \qquad -k^{2}=0 \:, \label{4.3.25}
 \end{equation}
-depending on a 26-vector $e_{\mu}$ and two constants $\beta$ and $\gamma$. The norm is:
+depending on a 26-vector $e_{\mu}$ and two constants $\beta$ and $\gamma$. The level is massless, and we expect the photon with its 24 transverse polarizations. Four of the 28 states must therefore drop out. The norm is
 \begin{align}
 \langle\psi_{1} \Vert \psi_{1}\rangle &= \langle 0 ; \mathbf{k} \Vert (e^{*} \cdot \alpha_{1}+\beta^{*} b_{1}+\gamma^{*} c_{1})
 (e \cdot \alpha_{-1}+\beta b_{-1}+\gamma c_{-1}) \vert 0 ; \mathbf{k}^{\prime}\rangle  \nonumber \\
 &=(e^{*} \cdot e+\beta^{*} \gamma+\gamma^{*} \beta) \langle 0 ; \mathbf{k} \Vert 0 ; \mathbf{k}^{\prime}\rangle \:. \label{4.3.26}
 \end{align}
-In an orthogonal basis, there are 26 positive-norm states and 2 negative-norm states. The BRST condition is:
+In an orthogonal basis, there are 26 positive-norm states and 2 negative-norm states. The negative ones are the timelike polarization and the ghost combination $\beta=-\gamma$. The BRST condition is
 \begin{align}
 0=Q_{\mathrm{B}}|\psi_{1}\rangle &= (2 \alpha^{\prime})^{1 / 2} (c_{-1} k \cdot \alpha_{1}+c_{1} k \cdot \alpha_{-1})|\psi_{1}\rangle \nonumber  \\
 &=(2 \alpha^{\prime})^{1 / 2}(k \cdot e c_{-1}+\beta k \cdot \alpha_{-1})|0 ; \mathbf{k}\rangle  \:. \label{4.3.27}
 \end{align}
-where we used $c_1b_{-1}\ket{0; \mathbf{k}}=\ket{0; \mathbf{k}}$. Terms proportional to $c_{0}$ sum to zero due to the on-shell condition and are ignored. An invariant state thus satisfies $k \cdot e=\beta=0$. This leaves 26 linearly independent states, with 24 positive-norm and 2 zero-norm. The two zero-norm invariant states are created by $c_{-1}$ and $k \cdot \alpha_{-1}$ and are orthogonal to all physical states including themselves. A general $|\chi\rangle$ is the same as \eqref{4.3.25} with constants $e_{\mu}^{\prime}, \beta^{\prime}, \gamma^{\prime}$, so a general BRST exact state at this level is:
+where we used $c_1b_{-1}\ket{0; \mathbf{k}}=\ket{0; \mathbf{k}}$. The two terms are $c_{-1}L_{1}^{\mathrm{m}}$ and $c_{1}L_{-1}^{\mathrm{m}}$, with $L_{\pm1}^{\mathrm{m}}$ from \eqref{4.1.11b}. Terms proportional to $c_{0}$ sum to zero due to the on-shell condition and are omitted. An invariant state thus satisfies $k \cdot e=\beta=0$. This leaves 26 linearly independent states, 24 with positive norm and 2 with zero norm. The two zero-norm invariant states are created by $c_{-1}$ and $k \cdot \alpha_{-1}$, and they are orthogonal to all physical states including themselves.
+
+By \eqref{4.2.16}, this is how exact states behave, and we now check that these two are exact. A general $|\chi\rangle$ has the form \eqref{4.3.25} with constants $e_{\mu}^{\prime}, \beta^{\prime}, \gamma^{\prime}$, so a general BRST exact state at this level is
 \begin{equation}
 Q_{\mathrm{B}}|\chi\rangle= (2 \alpha^{\prime})^{1 / 2} (k \cdot e^{\prime} c_{-1}+\beta^{\prime} k \cdot \alpha_{-1})|0 ; \mathbf{k}\rangle \:. \label{4.3.28}
 \end{equation}
-Thus, the ghost state $c_{-1}|0 ; \mathbf{k}\rangle$ is BRST exact, and the polarization is transverse with the equivalence relation $e_{\mu} \cong e_{\mu}+(2 \alpha^{\prime})^{1 / 2} \beta^{\prime} k_{\mu}$. This leaves the 24 positive-norm states expected for a massless vector particle, identical to light-cone quantization and OCQ with $A=-1$.
+Thus, the ghost state $c_{-1}|0 ; \mathbf{k}\rangle$ is BRST exact, and the polarization is transverse with the equivalence relation $e_{\mu} \cong e_{\mu}+(2 \alpha^{\prime})^{1 / 2} \beta^{\prime} k_{\mu}$. This leaves the 24 positive-norm states expected for a massless vector particle, identical to light-cone quantization and to OCQ with $A=-1$.
 
-This pattern is general: there are two additional positive-norm and two negative-norm oscillator families compared to light-cone quantization. Physical state conditions eliminate two, leaving two combinations with zero inner product. Those null oscillators are BRST exact and removed by equivalence relations.
+For the photon field $A_{\mu}\propto e_{\mu}\me^{\mi k\cdot x}$, the results at this level are
+\begin{align*}
+	k^{2}=0 \qquad&\Rightarrow\qquad \partial^{2}A_{\mu}=0 \:,\\
+	k\cdot e=0 \qquad&\Rightarrow\qquad \partial^{\mu}A_{\mu}=0 \:,\\
+	e_{\mu}\cong e_{\mu}+(2\alpha^{\prime})^{1/2}\beta^{\prime}k_{\mu} \qquad&\Rightarrow\qquad A_{\mu}\cong A_{\mu}+\partial_{\mu}\lambda \:,
+\end{align*}
+where $\partial^{2}\lambda=0$. These are Maxwell's equations in Lorenz gauge with the gauge transformations that this gauge still allows. The state $b_{-1}|0;\mathbf{k}\rangle$ corresponds to the gauge parameter $\lambda$, because $Q_{\mathrm{B}}$ takes it to the pure gauge polarization $e_{\mu}\propto k_{\mu}$.
 
-Side note: states $b_{-1}|0 ; \mathbf{k}\rangle$ and $c_{-1}|0 ; \mathbf{k}\rangle$ are regarded as the two Faddeev-Popov ghosts in the BRST quantization of massless vector fields in field theory. The worldsheet BRST operator acts on these states in the same way the corresponding spacetime BRST operator acts in gauge field theory. Acting on the entire string Hilbert space, the open string BRST operator is some infinite-dimensional generalization of spacetime gauge theory BRST invariance, while the closed string BRST operator is a generalization of spacetime general coordinate BRST invariance in the free limit.
+The four states that dropped out form two pairs. In Figure~\ref{fig:4.3a} an arrow of $Q_{\mathrm{B}}$ joins the two states of each pair, and no arrow begins or ends at the other $24$. For a vector $q^{\mu}$ with $q\cdot k=1$, \eqref{4.3.27} gives
+\begin{align*}
+	b_{-1}|0;\mathbf{k}\rangle\quad&\xrightarrow{\;Q_{\mathrm{B}}\;}\quad(2\alpha^{\prime})^{1/2}\,k\cdot\alpha_{-1}|0;\mathbf{k}\rangle \:,\\
+	q\cdot\alpha_{-1}|0;\mathbf{k}\rangle\quad&\xrightarrow{\;Q_{\mathrm{B}}\;}\quad(2\alpha^{\prime})^{1/2}\,c_{-1}|0;\mathbf{k}\rangle \:.
+\end{align*}
+In each pair the first state is not closed and the second is exact, as for the two states of the point particle off the mass shell. The count is
+\begin{equation*}
+	26+2=\underbrace{2}_{\text{not closed}}+\underbrace{2}_{\text{exact}}+\underbrace{24}_{\text{cohomology}} \:.
+\end{equation*}
 
-Generalization to closed strings is direct. We focus on the space $\hat{\mathscr{H}}$ of states satisfying:\footnote{Weinberg has pointed out that the simple argument at the end of Section \ref{sec:4.2} gives only the weaker condition $(b_{0}+\tilde{b}_{0})|\psi\rangle=0$. The detailed form of the string amplitudes in Chapter \ref{cha:9} will show that there is a projection onto states satisfying both conditions.}
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.85\textwidth]{figure/fig_4_3a.pdf}
+		\caption{The 28 states of the open string at $N=1$, one point for each, arranged by ghost number, where $|0;\mathbf{k}\rangle$ has $-\frac12$. The open circles are not closed and the red points are exact. The $24$ blue points are the transverse polarizations, with $k\cdot e=q\cdot e=0$. The constant $(2\alpha^{\prime})^{1/2}$ is left out at the arrows.}\label{fig:4.3a}
+	\end{center}
+\end{figure}
+
+This pattern is general. Compared to light-cone quantization there are four additional families of oscillators, two of positive and two of negative norm. The physical state conditions eliminate two, leaving two combinations with zero inner product. Those null oscillators are BRST exact and are removed by the equivalence relation.
+
+The states $b_{-1}|0 ; \mathbf{k}\rangle$ and $c_{-1}|0 ; \mathbf{k}\rangle$ can be regarded as the two Faddeev-Popov ghosts that appear in the BRST quantization of a massless vector field in field theory. The worldsheet BRST operator acts on these states in the same way as the corresponding spacetime BRST operator acts in gauge field theory. Acting on the entire string Hilbert space, the open string BRST operator is then an infinite-dimensional generalization of the spacetime gauge theory BRST invariance, while the closed string BRST operator is a generalization of the spacetime general coordinate BRST invariance, in the free limit.
+
+The generalization to closed strings is direct. We focus on the space $\hat{\mathscr{H}}$ of states satisfying\footnote{Weinberg has pointed out that the simple argument at the end of Section \ref{sec:4.2} gives only the weaker condition $(b_{0}+\tilde{b}_{0})|\psi\rangle=0$. The detailed form of the string amplitudes in Chapter \ref{cha:9} will show that there is a projection onto states satisfying both conditions.}
 \begin{equation}
 b_{0}|\psi\rangle=\tilde{b}_{0}|\psi\rangle=0 \:. \label{4.3.29}
 \end{equation}
-This also implies:
+This also implies
 \begin{equation}
 L_{0}|\psi\rangle=\tilde{L}_{0}|\psi\rangle=0 \:. \label{4.3.30}
 \end{equation}
-In closed strings:
+In closed strings,
 \begin{equation}
 L_{0}=\frac{\alpha^{\prime}}{4} (p^{2}+m^{2}) \:, \qquad \tilde{L}_{0}=\frac{\alpha^{\prime}}{4}(p^{2}+\tilde{m}^{2}) \:, \label{4.3.31}
 \end{equation}
-where:
+where
 \begin{subequations} \label{4.3.32}
 \begin{align} 
 	\frac{\alpha^{\prime}}{4} m^{2}&=\sum_{n=1}^{\infty} n\Biggl(N_{b n}+N_{c n}+\sum_{\mu=0}^{25} N_{\mu n}\Biggr)-1 \:, \label{4.3.32a}\\
 	\frac{\alpha^{\prime}}{4} \tilde{m}^{2}&=\sum_{n=1}^{\infty} n\Biggl(\tilde{N}_{b n}+\tilde{N}_{c n}+\sum_{\mu=0}^{25} \tilde{N}_{\mu n}\Biggr)-1 \:. \label{4.3.32b}
 \end{align}
 \end{subequations}
-Repeating the exercise, at $m^{2}=-4 / \alpha^{\prime}$ we find the tachyon, and at $m^{2}=0$, the graviton, dilaton, and antisymmetric tensor $24 \times 24$ states.
+Repeating the exercise, we find the tachyon at $m^{2}=-4 / \alpha^{\prime}$, and the $24 \times 24$ states of the graviton, dilaton, and antisymmetric tensor at $m^{2}=0$. The left- and right-moving oscillators each lose their four families, so the states are $\alpha_{-1}^{i}\tilde\alpha_{-1}^{j}|0;\mathbf{k}\rangle$ with two transverse indices.
 
 \section{\texorpdfstring{The no-ghost theorem}{The no-ghost theorem}} \label{sec:4.4}
 
-In this section, we prove that the BRST cohomology of the string has a positive-definite inner product and is isomorphic to the light-cone and OCQ spectra, so that we identify the BRST cohomology with the physical Hilbert space. When we study string amplitudes, we will also need to verify that the amplitudes are well-defined on the cohomology (i.e., equivalent states have identical amplitudes) and that the $S$-matrix is unitary within the physical state space.
+At level 1, four of the 28 states dropped out of the cohomology and 24 states of positive norm remained. Quantum mechanics needs the same at every level, because a state of negative norm would have a negative probability. The BRST cohomology of the string does have a positive-definite inner product, and it is isomorphic to the light-cone and OCQ spectra. Once this is shown, we can identify the BRST cohomology with the physical Hilbert space. When we study string amplitudes, we will also need to verify that the amplitudes are well-defined on the cohomology (that is, equivalent states have identical amplitudes) and that the $S$-matrix is unitary within the physical state space.
 
-We operate within the general framework described at the end of Chapter \ref{cha:3}: the worldsheet theory consists of $d$ free fields $X^{\mu}$ (including $\mu=0$), a compact unitary CFT $K$ with central charge $26-d$, and ghosts. Virasoro generators are the sum:
+We work within the general framework described at the end of Chapter \ref{cha:3}. The worldsheet theory consists of $d$ free fields $X^{\mu}$ (including $\mu=0$), a compact unitary CFT $K$ with central charge $26-d$, and the ghosts. For $d=26$ there is no $K$, and this is the string in flat spacetime. For $d=4$, $K$ describes the 22 dimensions that we do not observe. The Virasoro generators are the sum
 \begin{equation}
 L_{m}=L_{m}^{X}+L_{m}^{K}+L_{m}^{\mathrm{g}} \:. \label{4.4.1}
 \end{equation}
-Compact means $L_{0}^{K}$ has a discrete spectrum. For example, if $K$ corresponds to strings on a compact manifold, the term $\alpha^{\prime} p^{2}$ in $L_{0}$ is replaced by $-\alpha^{\prime} \nabla^{2}$, which has a discrete spectrum on compact space. In both open and closed strings, general states are labeled:
+Compact means that $L_{0}^{K}$ has a discrete spectrum. For example, if $K$ corresponds to strings on a compact manifold, the term $\alpha^{\prime} p^{2}$ in $L_{0}$ is replaced by $-\alpha^{\prime} \nabla^{2}$, which has a discrete spectrum on a compact space. In open and closed strings, general states are labeled
 \begin{equation}
 |N, I ; k\rangle\:, \qquad|N, \tilde{N}, I ; k\rangle \:, \label{4.4.2}
 \end{equation}
-where $N$ (and $\tilde{N}$) refer to $d$-dimensional and ghost oscillators, $k$ is the $d$-dimensional momentum, and $I$ labels states of the compact CFT with given boundary conditions. Impose $b_{0}$ conditions \eqref{4.3.19} or \eqref{4.3.29}, respectively implying the on-shell conditions for the open string:
+where $N$ (and $\tilde{N}$) refer to the $d$-dimensional and ghost oscillators, $k$ is the $d$-dimensional momentum, and $I$ labels the states of the compact CFT with the given boundary conditions. We impose the $b_{0}$ conditions \eqref{4.3.19} or \eqref{4.3.29}, which imply the on-shell conditions. For the open string these are
 \begin{subequations} \label{4.4.3}
 \begin{align}
 	-\sum_{\mu=0}^{d-1} k_{\mu} k^{\mu}&=m^{2}  \:, \label{4.4.3a} \\
 	\alpha^{\prime} m^{2}&=\sum_{n=1}^{\infty} n\Biggl(N_{b n}+N_{c n}+\sum_{\mu=0}^{d-1} N_{\mu n}\Biggr)+L_{0}^{K}-1 \:, \label{4.4.3b}
 \end{align}
 \end{subequations}
-and the closed string:
+and for the closed string
 \begin{subequations} \label{4.4.4}
 \begin{align}
 	-\sum_{\mu=0}^{d-1} k_{\mu} k^{\mu}&=m^{2}=\tilde{m}^{2} \:, \label{4.4.4a}\\
@@ -664,124 +992,239 @@ and the closed string:
 	\frac{\alpha^{\prime}}{4} \tilde{m}^{2}&=\sum_{n=1}^{\infty} n\Biggl(\tilde{N}_{b n}+\tilde{N}_{c n}+\sum_{\mu=0}^{d-1} \tilde{N}_{\mu n}\Biggr)+\tilde{L}_{0}^{K}-1 \:. \label{4.4.4c}
 \end{align}
 \end{subequations}
-The contributions of $d \leq \mu \leq 25$ oscillators are replaced by the eigenvalues of $L_{0}^{K}$ or $\tilde{L}_{0}^{K}$. The only information used regarding the compact CFT is its conformal invariance at the appropriate central charge (so a nilpotent BRST operator exists) and its positive-definite inner product. The basis $I$ can be taken as orthonormal, so the reduced inner products are:
+The contributions of the $d \leq \mu \leq 25$ oscillators are replaced by the eigenvalues of $L_{0}^{K}$ or $\tilde{L}_{0}^{K}$. The only information we use about the compact CFT is its conformal invariance with the appropriate central charge (so that a nilpotent BRST operator exists) and its positive-definite inner product. The basis $I$ can be taken as orthonormal, so the reduced inner products are
 \begin{equation}
 \langle 0, I ; \mathbf{k} \Vert 0, I^{\prime} ; \mathbf{k}^{\prime}\rangle= \langle 0,0, I ; \mathbf{k} \Vert 0,0, I^{\prime} ; \mathbf{k}^{\prime}\rangle=2 k^{0}(2 \pi)^{d-1} \delta^{d-1} (\mathbf{k}-\mathbf{k}^{\prime}) \delta_{I, I^{\prime}} \:. \label{4.4.5}
 \end{equation}
 
-What do we expect for the physical Hilbert space? Define the transverse Hilbert space $\mathscr{H}^{\perp}$ as the states in $\hat{\mathscr{H}}$ with no longitudinal ($X^{0}, X^{1}, b,c$) excitations. Since these oscillators are the source of indefinite inner products, $\mathscr{H}^{\perp}$ has a positive-definite inner product. Light-cone gauge fixing directly eliminates longitudinal oscillators—the light-cone Hilbert space is isomorphic to $\mathscr{H}^{\perp}$, as seen in the flat spacetime case in Chapter \ref{cha:1}. We will prove that in general, BRST cohomology is isomorphic to $\mathscr{H}^{\perp}$, meaning it has the same number of states at each mass level and a positive inner product: the no-ghost theorem.
+What do we expect for the physical Hilbert space? We define the transverse Hilbert space $\mathscr{H}^{\perp}$ as the states in $\hat{\mathscr{H}}$ with no longitudinal ($X^{0}, X^{1}, b,c$) excitations. Since these oscillators are the source of the indefinite inner products, $\mathscr{H}^{\perp}$ has a positive-definite inner product. Light-cone gauge fixing eliminates the longitudinal oscillators directly, so the light-cone Hilbert space is isomorphic to $\mathscr{H}^{\perp}$, as we saw for flat spacetime in Chapter \ref{cha:1}. We will show that in general the BRST cohomology is isomorphic to $\mathscr{H}^{\perp}$, meaning that it has the same number of states at each mass level and a positive inner product. This is the no-ghost theorem.
+
+The reason is the pairing we saw at level 1, and a single pair of oscillators already shows it. We take one bosonic and one fermionic oscillator, $[a,a^{\dagger}]=1$ and $\{f,f^{\dagger}\}=1$, and
+\begin{equation*}
+	Q=f^{\dagger}a \:,\qquad R=a^{\dagger}f \:,\qquad Q^{2}=0 \:,\qquad \{Q,R\}=a^{\dagger}a+f^{\dagger}f \:.
+\end{equation*}
+The anticommutator is the total number $n$ of excitations. Because of this, a closed state with $n\neq0$ is always exact,
+\begin{equation*}
+	Q|\phi\rangle=0\qquad\Rightarrow\qquad
+	|\phi\rangle=\frac{1}{n}\bigl(QR+RQ\bigr)|\phi\rangle=Q\Bigl(\frac{1}{n}R|\phi\rangle\Bigr) \:,
+\end{equation*}
+and only the state $n=0$ without excitations remains in the cohomology. This is a familiar fact of calculus. With $a^{\dagger}=x$, $a=\partial/\partial x$ and $f^{\dagger}=\dif x$, the operator $Q=\dif x\,\partial/\partial x$ is the exterior derivative on polynomials in $x$. Every $x^{n-1}\dif x$ is the derivative of $x^{n}/n$, and only the constant is closed without being exact. The same holds for $Q=a^{\dagger}f$, which goes in the other direction.
+
+The string has two such pairs for each $m>0$. At level 1 they were $(q\cdot\alpha_{-1},c_{-1})$ and $(b_{-1},k\cdot\alpha_{-1})$. In general, these are the four longitudinal families of oscillators, and of the $D+2$ families in flat spacetime the $D-2$ transverse ones remain. The full $Q_{\mathrm{B}}$ is more complicated than the $Q$ of a pair, because it also contains terms cubic in the oscillators. The work is therefore to separate from $Q_{\mathrm{B}}$ a part $Q_{1}$ of the simple form and to show that the other terms do not change the cohomology.
 
 \subsection*{Proof}
-The proof has two parts. First, discover the cohomology of the simplified BRST operator $Q_{1}$, which is a quadratic form in oscillators; second, prove that the total $Q_{\mathrm{B}}$ cohomology is identical to the $Q_{1}$ cohomology. Define light-cone oscillators:
+There are two parts. First we find the cohomology of the simplified BRST operator $Q_{1}$, which is quadratic in the oscillators. Then we show that the cohomology of the full $Q_{\mathrm{B}}$ is identical to that of $Q_{1}$. The two longitudinal bosonic families are $\alpha^{0}$ and $\alpha^{1}$, and we need the combinations that pair with $b$ and $c$. We define the light-cone oscillators
 \begin{equation}
 \alpha_{m}^{\pm}=2^{-1 / 2} (\alpha_{m}^{0} \pm \alpha_{m}^{1}) \:, \label{4.4.6}
 \end{equation}
-which satisfy:
+which satisfy
 \begin{equation}
 [\alpha_{m}^{+}, \alpha_{n}^{-}]=-m \delta_{m,-n} \:, \qquad [\alpha_{m}^{+}, \alpha_{n}^{+}]=[\alpha_{m}^{-}, \alpha_{n}^{-}]=0 \:. \label{4.4.7}
 \end{equation}
-We will extensively use the quantum number:
+An $\alpha^{+}$ lowering operator thus removes a $-$ excitation, and the other way around. We will make extensive use of the quantum number
 \begin{equation}
 N^{\mathrm{lc}}=\sum_{m=-\infty \atop m \neq 0}^{\infty} \frac{1}{m} \typecolon \alpha_{-m}^{+} \alpha_{m}^{-}\typecolon \:. \label{4.4.8}
 \end{equation}
-$N^{\mathrm{lc}}$ is the number of $-$ excitations minus the number of $+$ excitations; since the center-of-mass part is omitted, it is not a Lorentz generator. We select a coordinate system where the momentum component $k^{+}$ is non-zero. Now decompose the BRST generator using $N^{\mathrm{lc}}$:
+$N^{\mathrm{lc}}$ is the number of $-$ excitations minus the number of $+$ excitations. Since the center-of-mass part is omitted, it is not a Lorentz generator. We choose a coordinate system in which the momentum component $k^{+}$ is non-zero. Now we decompose the BRST generator using $N^{\mathrm{lc}}$,
 \begin{equation}
 Q_{\mathrm{B}}=Q_{1}+Q_{0}+Q_{-1} \:, \label{4.4.9}
 \end{equation}
-where $Q_{j}$ acting on a state changes $N^{\mathrm{lc}}$ by $j$ units:
+where $Q_{j}$ changes the $N^{\mathrm{lc}}$ of a state by $j$ units,
 \begin{equation}
 [N^{\mathrm{lc}}, Q_{j}]=j Q_{j} \:. \label{4.4.10}
 \end{equation}
-Additionally, each $Q_{j}$ acting on a state increases the ghost number $N^{\mathrm{g}}$ by 1:
+In addition, each $Q_{j}$ increases the ghost number $N^{\mathrm{g}}$ of a state by 1,
 \begin{equation}
 [N^{\mathrm{g}}, Q_{j}]=Q_{j} \:. \label{4.4.11}
 \end{equation}
-Expanding $Q_{\mathrm{B}}^{2}=0$ yields:
+Expanding $Q_{\mathrm{B}}^{2}=0$ yields
 \begin{equation}
 \Bigl(Q_{1}^{2}\Bigr)+ \Bigl(\{Q_{1}, Q_{0}\}\Bigr)+\Bigl(\{Q_{1}, Q_{-1}\}+Q_{0}^{2}\Bigr)+\Bigl(\{Q_{0}, Q_{-1}\}\Bigr)+\Bigl(Q_{-1}^{2}\Bigr)=0 \:. 
 \label{4.4.12}
 \end{equation}
-Each group in parentheses has a different $N^{\mathrm{lc}}$, so each must be zero separately. Specifically, $Q_{1}$ itself is nilpotent and has a cohomology. Explicitly:
+Each group in parentheses changes $N^{\mathrm{lc}}$ by a different amount, so each must be zero separately. In particular, $Q_{1}$ itself is nilpotent and has a cohomology. Explicitly,
 \begin{equation}
 Q_{1}=-(2 \alpha^{\prime})^{1 / 2} k^{+} \sum_{m=-\infty \atop m \neq 0}^{\infty} \alpha_{-m}^{-} c_{m} \:. \label{4.4.13}
 \end{equation}
-For $m<0$, it annihilates a $+$ mode and creates a $c$; for $m>0$, it creates a $-$ mode and annihilates a $b$. One can find the cohomology by investigating the action of $Q_{1}$ on an occupation number basis. This is left as an exercise; here we use a standard strategy useful for the generalization of $Q_{\mathrm{B}}$. Define:
+For $m<0$, it annihilates a $+$ mode and creates a $c$. For $m>0$, it creates a $-$ mode and annihilates a $b$. These are the two pairs, with $(\alpha_{-m}^{+},c_{-m})$ and $(b_{-m},\alpha_{-m}^{-})$ for each $m>0$. In Figure~\ref{fig:4.4a} the operator $Q_1$ joins the two oscillators of each pair, and the $D-2$ transverse ones stay alone.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		From \eqref{4.4.6}, $A\cdot B=-A^{+}B^{-}-A^{-}B^{+}+\sum_{i}A^{i}B^{i}$, so
+		\begin{equation*}
+			L_{-n}^{X}=\frac{1}{2}\sum_{l=-\infty}^{\infty}\typecolon\Bigl(-\alpha_{-n-l}^{+}\alpha_{l}^{-}-\alpha_{-n-l}^{-}\alpha_{l}^{+}+\sum_{i=2}^{d-1}\alpha_{-n-l}^{i}\alpha_{l}^{i}\Bigr)\typecolon \:.
+		\end{equation*}
+		An oscillator $\alpha^{-}$ raises $N^{\mathrm{lc}}$ by 1, whether it creates a $-$ excitation or annihilates a $+$ excitation, and $\alpha^{+}$ lowers it by 1. A product $\alpha^{+}\alpha^{-}$ of two oscillators does not change it. Neither do the transverse oscillators, $K$ and the ghosts. What remains are the products with one zero mode $\alpha_{0}^{\pm}=(2\alpha^{\prime})^{1/2}k^{\pm}$, which is a number and not an oscillator. For $n\neq0$ they are the terms $l=0$ and $l=-n$,
+		\begin{align*}
+			c_{n}L_{-n}^{X}&=-(2\alpha^{\prime})^{1/2}\bigl(k^{+}\alpha_{-n}^{-}+k^{-}\alpha_{-n}^{+}\bigr)c_{n}+\dots \:,\\
+			Q_{1}&=-(2\alpha^{\prime})^{1/2}k^{+}\sum_{m\neq0}\alpha_{-m}^{-}c_{m} \:,\qquad
+			Q_{-1}=-(2\alpha^{\prime})^{1/2}k^{-}\sum_{m\neq0}\alpha_{-m}^{+}c_{m} \:.
+		\end{align*}
+		All other terms, among them the cubic ghost term, are in $Q_{0}$. No term changes $N^{\mathrm{lc}}$ by more than one unit, which is \eqref{4.4.9}.
+	\end{proof}
+\end{tcolorbox}
+The factors of the momentum show the physical meaning of this split. The operator $Q_{1}$ is proportional to $k^{+}$, $Q_{-1}$ is proportional to $k^{-}$, and $Q_{0}$ depends only on the transverse momentum and on the product $k^{+}k^{-}$. Under a boost of the momentum along $X^{1}$,
+\begin{equation*}
+	k^{+}\to\lambda k^{+} \:,\quad k^{-}\to\lambda^{-1}k^{-} \:,\qquad
+	Q_{\mathrm{B}}\to\lambda\,Q_{1}+Q_{0}+\lambda^{-1}Q_{-1} \:,
+\end{equation*}
+and for $\lambda\gg1$ the first term is the largest. For a string that moves almost at the speed of light, $Q_{\mathrm{B}}$ is therefore approximately $\lambda Q_{1}$, which has the same cohomology as $Q_{1}$. The spectrum cannot depend on the frame, so we expect $Q_{1}$ to have the full answer.
+
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.57\textwidth]{figure/fig_4_4a.pdf}
+		\caption{The raising oscillators for one $m>0$, placed by the amounts $\Delta N^{\mathrm{g}}$ and $\Delta N^{\mathrm{lc}}$ by which they change the ghost number and $N^{\mathrm{lc}}$. Up to a factor, $Q_1$ replaces an oscillator by the one at the end of its arrow, and $R$, defined in \eqref{4.4.14}, goes back. The transverse oscillators are in the middle.}\label{fig:4.4a}
+	\end{center}
+\end{figure}
+
+One can find the cohomology by examining the action of $Q_{1}$ on an occupation number basis. This is left as an exercise. Here we use a standard strategy that can be generalized to $Q_{\mathrm{B}}$. It is the one we used for a single pair, where the operator $R$ undid the action of $Q$ and $\{Q,R\}$ counted the excitations. We define
 \begin{equation}
 R=\frac{1}{(2 \alpha^{\prime})^{1 / 2} k^{+}} \sum_{m=-\infty \atop m \neq 0}^{\infty} \alpha_{-m}^{+} b_{m} \label{4.4.14}
 \end{equation}
-and:
+and
 \begin{align}
 S \equiv \{Q_{1}, R \} &=\sum_{m=1}^{\infty}\bigl(m b_{-m} c_{m}+m c_{-m} b_{m}-\alpha_{-m}^{+} \alpha_{m}^{-}-\alpha_{-m}^{-} \alpha_{m}^{+}\bigr)  \nonumber \\
 &=\sum_{m=1}^{\infty} m(N_{b m}+N_{c m}+N_{m}^{+}+N_{m}^{-}) \:. \label{4.4.15}
 \end{align}
-Note that both $Q_{1}$ and $R$ annihilate the ground state, which determines the normal-ordering constant. Note also that $Q_{1}$ commutes with $S$. We can then compute the cohomology in each eigenspace of $S$, and the total cohomology is the union of the results. If $|\psi\rangle$ is a $Q_{1}$ invariant satisfying $S|\psi\rangle=s|\psi\rangle$, then for non-zero $s$:
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The factors $(2\alpha^{\prime})^{1/2}k^{+}$ of $Q_{1}$ and $R$ cancel. Bosonic and ghost modes commute, so
+		\begin{align*}
+			\{Q_{1},R\}&=-\sum_{m,n\neq0}\bigl\{\alpha_{-m}^{-}c_{m},\,\alpha_{-n}^{+}b_{n}\bigr\}
+			\eqs{1}-\sum_{m,n\neq0}\Bigl(\alpha_{-m}^{-}\alpha_{-n}^{+}\{c_{m},b_{n}\}+[\alpha_{-n}^{+},\alpha_{-m}^{-}]\,b_{n}c_{m}\Bigr)\\
+			&\eqs{2}\sum_{m\neq0}\bigl(m\,b_{-m}c_{m}-\alpha_{-m}^{-}\alpha_{m}^{+}\bigr)\\
+			&\eqs{3}\sum_{m=1}^{\infty}\bigl(m\,b_{-m}c_{m}+m\,c_{-m}b_{m}-\alpha_{-m}^{+}\alpha_{m}^{-}-\alpha_{-m}^{-}\alpha_{m}^{+}\bigr) \:.
+		\end{align*}
+		At (1), we added and subtracted $\alpha_{-m}^{-}\alpha_{-n}^{+}b_{n}c_{m}$. At (2), $\{c_{m},b_{n}\}=\delta_{m,-n}$ and $[\alpha_{-n}^{+},\alpha_{-m}^{-}]=n\,\delta_{m,-n}$. At (3), we wrote the terms with negative $m$ with lowering operators on the right. For each mode the ghosts give the constant $-m$ and the bosons $+m$, and the two cancel.
+
+		By \eqref{4.4.7}, the numbers of $+$ and $-$ excitations in the mode $m$ are $N_{m}^{\pm}=-\frac{1}{m}\alpha_{-m}^{\pm}\alpha_{m}^{\mp}$, and $N_{bm}=b_{-m}c_{m}$, $N_{cm}=c_{-m}b_{m}$. This is the second line of \eqref{4.4.15}.
+	\end{proof}
+\end{tcolorbox}
+\noindent Both $Q_{1}$ and $R$ annihilate the ground state, which determines the normal-ordering constant. Moreover, $Q_{1}$ commutes with $S$. We can therefore compute the cohomology in each eigenspace of $S$, and the total cohomology is the union of the results. If $|\psi\rangle$ is a $Q_{1}$ invariant state with $S|\psi\rangle=s|\psi\rangle$, then for non-zero $s$
 \begin{equation}
 |\psi\rangle=\frac{1}{s}\{Q_{1}, R\}|\psi\rangle=\frac{1}{s} Q_{1} R|\psi\rangle \:, \label{4.4.16}
 \end{equation}
-so $|\psi\rangle$ is actually $Q_{1}$-exact. Thus, $Q_{1}$ cohomology is non-zero only for $s=0$. By the definition of $S$ \eqref{4.4.15}, states with $s=0$ have no longitudinal excitations—the $s=0$ space is exactly $\mathscr{H}^{\perp}$. Operator $Q_{1}$ annihilates all states in $\mathscr{H}^{\perp}$, so they are all $Q_{1}$-closed, and there are no $Q_{1}$ exact states in this space. Thus, the cohomology is $\mathscr{H}^{\perp}$ itself. We have thus proven the no-ghost theorem for $Q_{1}$. Next, we prove it for $Q_{\mathrm{B}}$.
+so $|\psi\rangle$ is actually $Q_{1}$-exact. The cohomology of $Q_{1}$ is thus non-zero only for $s=0$. By the definition \eqref{4.4.15} of $S$, states with $s=0$ have no longitudinal excitations, so the $s=0$ space is exactly $\mathscr{H}^{\perp}$. The operator $Q_{1}$ annihilates all states in $\mathscr{H}^{\perp}$, so they are all $Q_{1}$-closed. There are also no $Q_{1}$-exact states in this space, because an exact state has zero norm by \eqref{4.2.16} and the inner product of $\mathscr{H}^{\perp}$ is positive. The cohomology is therefore $\mathscr{H}^{\perp}$ itself, which is the no-ghost theorem for $Q_{1}$. What is still missing is the same result for $Q_{\mathrm{B}}$.
 
-The proof consists of two steps: first, prove the cohomology comes only from $s=0$ states (the kernel of $S$); second, prove $s=0$ states are $Q_{1}$-invariant. It is useful to prove the second step abstractly, utilizing the property that all $s=0$ states have the same ghost number, which in this case is $-\frac{1}{2}$. Suppose $S|\psi\rangle=0$. Since $S$ and $Q_{1}$ commute:
+The argument for $Q_{1}$ had two steps. The cohomology comes only from the $s=0$ states (the kernel of $S$), and the $s=0$ states are $Q_{1}$-invariant. We saw the second step directly from the form of $Q_{1}$, and for $Q_{\mathrm{B}}$ this will not be possible. It is useful to derive it more abstractly, from the property that all $s=0$ states have the same ghost number, in this case $-\frac{1}{2}$, the ghost number of $\lvert\downarrow\rangle$ in \eqref{2.7.24}. For a state with $S|\psi\rangle=0$, since $S$ and $Q_{1}$ commute,
 \begin{equation}
 0=Q_{1} S|\psi\rangle=S Q_{1}|\psi\rangle \:. \label{4.4.17}
 \end{equation}
-The ghost number of $|\psi\rangle$ is $-\frac{1}{2}$, so the ghost number of $Q_{1}|\psi\rangle$ is $+\frac{1}{2}$. Since $S$ is invertible for this ghost number, we must have $Q_{1}|\psi\rangle=0$, which is what we aimed to prove.
+The ghost number of $|\psi\rangle$ is $-\frac{1}{2}$, so the ghost number of $Q_{1}|\psi\rangle$ is $+\frac{1}{2}$. There is no state with $s=0$ and this ghost number, so $S$ is invertible there and we must have $Q_{1}|\psi\rangle=0$.
 
-Remaining is to prove the $Q_{\mathrm{B}}$ cohomology is identical to the $Q_{1}$ cohomology. The idea is to replace $S$ with the operator:
+It remains to show that the cohomology of $Q_{\mathrm{B}}$ is identical to that of $Q_{1}$. The idea is to replace $S$ with the operator
 \begin{equation}
 S+U \equiv\{Q_{\mathrm{B}}, R\} \:. \label{4.4.18}
 \end{equation}
-Now, $U=\{Q_{0}+Q_{-1}, R\}$ decreases $N^{\mathrm{lc}}$ by one or two units. In terms of $N^{\mathrm{lc}}$, $S$ is diagonal and $U$ is lower triangular. By the general properties of lower triangular matrices, the kernel of $S+U$ cannot be larger than the kernel of its diagonal part $S$. In fact, they are isomorphic: if $|\psi_{0}\rangle$ is annihilated by $S$, then:
+If the two steps still work with $S+U$, the cohomology of $Q_{\mathrm{B}}$ is the kernel of $S+U$, and we only have to compare two kernels:
+\begin{equation*}
+	\mathscr{H}_{\mathrm{BRST}}
+	\underbrace{\;\cong\;}_{\eqref{4.4.16},\,\eqref{4.4.17}}\ker(S+U)
+	\underbrace{\;\cong\;}_{\eqref{4.4.19}}\ker S
+	=\mathscr{H}^{\perp} \:.
+\end{equation*}
+We begin with the second relation.
+
+The operator $R$ contains $\alpha^{+}$ and lowers $N^{\mathrm{lc}}$ by one unit. Therefore $U=\{Q_{0}+Q_{-1}, R\}$ lowers $N^{\mathrm{lc}}$ by one or two units, while $S=\{Q_{1},R\}$ does not change it. In terms of $N^{\mathrm{lc}}$, $S$ is diagonal and $U$ is lower triangular. For states with $N^{\mathrm{lc}}=1,0,-1$, for example,
+\begin{equation*}
+	S+U=\begin{pmatrix} S&0&0\\ U&S&0\\ U&U&S \end{pmatrix} ,\qquad
+	(S+U)\begin{pmatrix}\psi_{1}\\ \psi_{0}\\ \psi_{-1}\end{pmatrix}
+	=\begin{pmatrix}S\psi_{1}\\ S\psi_{0}+U\psi_{1}\\ S\psi_{-1}+U\psi_{0}+U\psi_{1}\end{pmatrix} .
+\end{equation*}
+In a state annihilated by $S+U$, the component with the largest $N^{\mathrm{lc}}$ is not reached by $U$, so $S$ alone annihilates it. This component belongs to $\mathscr{H}^{\perp}$ and has $N^{\mathrm{lc}}=0$. The equations below it then determine the other components, because $S$ is invertible for $N^{\mathrm{lc}}<0$. By this general property of lower triangular matrices, the kernel of $S+U$ cannot be larger than the kernel of its diagonal part $S$. In fact, they are isomorphic. If $|\psi_{0}\rangle$ is annihilated by $S$, then
 \begin{equation}
 |\psi\rangle=(1-S^{-1} U+S^{-1} U S^{-1} U-\cdots) |\psi_{0}\rangle \label{4.4.19}
 \end{equation}
-is annihilated by $S+U$. The factor $S^{-1}$ is reasonable as it always acts on $N^{\mathrm{lc}}<0$ states, where $S$ is invertible. For the same reason, $S+U$ is invertible except when the ghost number is $-\frac{1}{2}$. Equations \eqref{4.4.16} and \eqref{4.4.17} now apply to $Q_{\mathrm{B}}$, with $S+U$ replacing $S$. They imply the $Q_{\mathrm{B}}$ cohomology is isomorphic to the kernel of $S+U$, which in turn is isomorphic to the kernel of $S$, and thus to the $Q_{1}$ cohomology, as we set out to prove.
+is annihilated by $S+U$. The factor $S^{-1}$ makes sense because it always acts on states with $N^{\mathrm{lc}}<0$, where $S$ is invertible. The series ends after a finite number of terms, since at a given mass level $N^{\mathrm{lc}}$ has a lowest value.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Applying $S+U$ to the series \eqref{4.4.19}, the term $S(S^{-1}U)^{j+1}$ cancels $U(S^{-1}U)^{j}$, and $S|\psi_{0}\rangle=0$ remains, so $(S+U)|\psi\rangle=0$.
+	\end{proof}
+\end{tcolorbox}
+\noindent For the same reason, $S+U$ is invertible except when the ghost number is $-\frac{1}{2}$.
 
-We must still verify the inner product is positive-definite. All terms after the first on the right side of \eqref{4.4.19} have a strictly negative $N^{\mathrm{lc}}$. By commutation relations, this inner product is non-zero only between states whose $N^{\mathrm{lc}}$ values sum to zero. Then for two states in the kernel of $S+U$ \eqref{4.4.19}:
+Equations \eqref{4.4.16} and \eqref{4.4.17} now apply to $Q_{\mathrm{B}}$, with $S+U$ replacing $S$. They imply that the $Q_{\mathrm{B}}$ cohomology is isomorphic to the kernel of $S+U$. This in turn is isomorphic to the kernel of $S$, and thus to the $Q_{1}$ cohomology, as we set out to show.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Since $Q_{\mathrm{B}}^{2}=0$, the operator $S+U=\{Q_{\mathrm{B}},R\}$ commutes with $Q_{\mathrm{B}}$. For $(S+U)|\psi\rangle=0$ the ghost number is $-\frac{1}{2}$, and
+		\begin{equation*}
+			(S+U)\,Q_{\mathrm{B}}|\psi\rangle=Q_{\mathrm{B}}(S+U)|\psi\rangle=0
+			\quad\Rightarrow\quad Q_{\mathrm{B}}|\psi\rangle=0 \:,
+		\end{equation*}
+		because $S+U$ is invertible at the ghost number $+\frac{1}{2}$. All states in the kernel are therefore closed. By \eqref{4.4.20} below they have positive norm, so none of them is exact.
+
+		In the other direction, every state is the sum of a state in the kernel and a state on which $S+U$ is invertible. The reason is that the vectors annihilated by a power of $S+U$ are as many as those annihilated by $S$, for a triangular matrix with diagonal part $S$, and they are already all annihilated by $S+U$ itself. For a closed state of the second kind,
+		\begin{equation*}
+			|\psi\rangle=(S+U)^{-1}\{Q_{\mathrm{B}},R\}|\psi\rangle=Q_{\mathrm{B}}\,(S+U)^{-1}R|\psi\rangle \:,
+		\end{equation*}
+		so it is exact. Each cohomology class then contains exactly one state of the kernel.
+	\end{proof}
+\end{tcolorbox}
+
+
+We must still verify that the inner product is positive-definite. All terms after the first on the right side of \eqref{4.4.19} have strictly negative $N^{\mathrm{lc}}$. By the commutation relations \eqref{4.4.7}, the inner product is non-zero only between states whose $N^{\mathrm{lc}}$ values sum to zero. A state with a $-$ excitation has a non-zero product only with one that has a $+$ excitation in the same mode. Then for two states \eqref{4.4.19} in the kernel of $S+U$
 \begin{equation}
 \langle\psi \Vert \psi^{\prime}\rangle=\langle\psi_{0} \Vert \psi_{0}^{\prime}\rangle \:. \label{4.4.20}
 \end{equation}
-The positive-definiteness of the inner product in the $S$ kernel thus implies positive-definiteness in the $S+U$ kernel. The proof for closed strings is identical, with the addition of tilde operators for $Q_{\mathrm{B}}, N^{\mathrm{lc}}, R$, etc.
+The inner product is positive-definite in the kernel of $S$, and therefore also in the kernel of $S+U$. For closed strings the argument is identical, with the tilde operators added to $Q_{\mathrm{B}}, N^{\mathrm{lc}}, R$, etc.
+
+Physically, the theorem says that the covariant and the light-cone quantization describe the same string, and each shows a property that is hidden in the other. In light-cone gauge every state has positive norm. In the covariant description Lorentz invariance is manifest. The spectrum therefore has both. At level 2 in flat spacetime, for example, the 24 states $\alpha_{-2}^{i}|0;\mathbf{k}\rangle$ and the $\frac{1}{2}\cdot24\cdot25=300$ states $\alpha_{-1}^{i}\alpha_{-1}^{j}|0;\mathbf{k}\rangle$ must combine into a representation of the rotation group $SO(25)$ of a massive particle at rest. Their number is that of a traceless symmetric tensor,
+\begin{equation*}
+	24+300=324=\frac{25\cdot26}{2}-1 \:.
+\end{equation*}
 
 \subsection*{BRST-OCQ equivalence}
-We now prove the equivalence:
+Old covariant quantization did not use ghosts at all. It imposed the conditions \eqref{4.1.5} on the matter states and left the constant $A$ open. We now show that it nevertheless gives the same states as BRST quantization. This justifies the simpler method, and it shows that each physical state can be written without ghost excitations. The equivalence is
 \begin{equation}
 \mathscr{H}_{\mathrm{OCQ}}=\mathscr{H}_{\mathrm{BRST}}=\mathscr{H}_{\text {light-cone}} \:. \label{4.4.21}
 \end{equation}
-For a state $\lvert\psi\rangle$ in the matter Hilbert space, adding the ghost theory gives the state:
+For a state $\lvert\psi\rangle$ in the matter Hilbert space, adding the ghost theory gives the state
 \begin{equation}
 |\psi, \downarrow\rangle \:.\label{4.4.22}
 \end{equation}
-The ghost vacuum $\lvert\downarrow\rangle$ remains annihilated by all ghost lowering operators, i.e., $b_{n}$ for $n\geq 0$ and $c_{n}$ for $n>0$. Acting with $Q_{\mathrm{B}}$:
+The ghost vacuum $\lvert\downarrow\rangle$ is annihilated by all ghost lowering operators, that is, by $b_{n}$ for $n\geq 0$ and $c_{n}$ for $n>0$. Acting with $Q_{\mathrm{B}}$, we find
 \begin{equation}
 Q_{\mathrm{B}}|\psi, \downarrow\rangle=\sum_{n=0}^{\infty} c_{-n}(L_{n}^{\mathrm{m}}-\delta_{n, 0})|\psi, \downarrow\rangle=0 \:. \label{4.4.23}
 \end{equation}
-All terms in $Q_{\mathrm{B}}$ containing ghost lowering operators are discarded, and the constant in the $n=0$ term is known from the $Q_{\mathrm{B}}$ mode expansion \eqref{4.3.7}. Thus, OCQ physical states map to BRST-closed states. The ordering constant $A=-1$ stems from the $L_{0}$ eigenvalue of the ghost vacuum.
+All terms in $Q_{\mathrm{B}}$ that contain ghost lowering operators drop out, and the constant in the $n=0$ term is known from the mode expansion \eqref{4.3.7} of $Q_{\mathrm{B}}$. The states $c_{-n}\lvert\downarrow\rangle$ with different $n$ are independent, so each coefficient $(L_{n}^{\mathrm{m}}-\delta_{n,0})|\psi\rangle$ is zero separately. These are the conditions \eqref{4.1.5} with $A=-1$. Thus, OCQ physical states map to BRST-closed states. The ordering constant $A=-1$ comes from the $L_{0}$ eigenvalue of the ghost vacuum.
 
-To establish equivalence \eqref{4.4.21}, we must prove more. First, we must show a well-defined mapping of equivalence classes: if $\psi$ and $\psi^{\prime}$ are equivalent OCQ physical states, they map to the same BRST class:
+To establish the equivalence \eqref{4.4.21}, we must show more, because on both sides the physical states are equivalence classes. First, the mapping of equivalence classes must be well-defined. If $\psi$ and $\psi^{\prime}$ are equivalent OCQ physical states, they must map to the same BRST class, so
 \begin{equation}
 |\psi, \downarrow\rangle- |\psi^{\prime}, \downarrow\rangle \label{4.4.24}
 \end{equation}
-must be BRST-exact. By \eqref{4.4.23}, this state is BRST-closed. Furthermore, since $|\psi^{\prime}\rangle-|\psi\rangle$ is an OCQ null state, the norm of state \eqref{4.4.24} is zero. From the BRST no-ghost theorem, the inner product of the cohomology is positive-definite, so a closed state with zero norm is BRST-exact, which is what we aimed to prove.
+must be BRST-exact. By \eqref{4.4.23}, this state is BRST-closed. Furthermore, since $|\psi^{\prime}\rangle-|\psi\rangle$ is an OCQ null state, the norm of the state \eqref{4.4.24} is zero. By the no-ghost theorem, the inner product of the BRST cohomology is positive-definite, so a closed state with zero norm is BRST-exact.
 
-To conclude that we have an isomorphism, we must show the mapping is one-to-one and onto. One-to-one means that OCQ physical states $\psi$ and $\psi^{\prime}$ mapping to the same BRST class must be in the same OCQ class—if:
+To conclude that we have an isomorphism, we must show that the mapping is one-to-one and onto. One-to-one means that OCQ physical states $\psi$ and $\psi^{\prime}$ that map to the same BRST class must be in the same OCQ class. That is, if
 \begin{equation}
 |\psi, \downarrow\rangle- |\psi^{\prime}, \downarrow \rangle=Q_{\mathrm{B}}|\chi\rangle \:, \label{4.4.25}
 \end{equation}
-then $|\psi\rangle-|\psi^{\prime}\rangle$ must be a null state. To see this, expand:
+then $|\psi\rangle-|\psi^{\prime}\rangle$ must be a null state. To see this, we expand
 \begin{equation}
 |\chi\rangle=\sum_{n=1}^{\infty} b_{-n}|\chi_{n}, \downarrow\rangle+\cdots \:;\label{4.4.26}
 \end{equation}
-$|\chi\rangle$ has ghost number $-\frac{3}{2}$, so the ellipsis represents at least one $c$ excitation and two $b$ excitations. Substitute this into \eqref{4.4.25} and keep only terms on both sides with the ghost ground state. This gives:
+Since $|\chi\rangle$ has ghost number $-\frac{3}{2}$, the ellipsis stands for terms with at least one $c$ excitation and two $b$ excitations. We substitute this into \eqref{4.4.25} and keep only the terms on both sides with the ghost ground state. This gives
 \begin{align}
 |\psi, \downarrow\rangle- |\psi^{\prime}, \downarrow\rangle &=\sum_{m, n=1}^{\infty} c_{m} L_{-m}^{\mathrm{m}} b_{-n}|\chi_{n}, \downarrow\rangle \nonumber \\
 &=\sum_{n=1}^{\infty} L_{-n}^{\mathrm{m}}|\chi_{n}, \downarrow\rangle \:. \label{4.4.27}
 \end{align}
-Terms with ghost excitations must be zero separately and have been omitted. Thus, $|\psi\rangle-|\psi^{\prime}\rangle=\sum_{n=1}^{\infty} L_{-n}^{\mathrm{m}}|\chi_{n}\rangle$ is an OCQ null state, making the mapping one-to-one.
+Terms with ghost excitations must be zero separately and have been omitted. Thus, $|\psi\rangle-|\psi^{\prime}\rangle=\sum_{n=1}^{\infty} L_{-n}^{\mathrm{m}}|\chi_{n}\rangle$ is a spurious state \eqref{4.1.8}, and since it is also physical, it is an OCQ null state. The mapping is therefore one-to-one. The gauge transformations of the two descriptions are thus the same, $Q_{\mathrm{B}}b_{-n}|\chi_{n},\downarrow\rangle=L_{-n}^{\mathrm{m}}|\chi_{n},\downarrow\rangle+\dots$, as at level 1.
 
-Finally, we must show the mapping is onto: every $Q_{\mathrm{B}}$ equivalence class contains at least one state of the form \eqref{4.4.22}. In fact, the specific representation \eqref{4.4.19}, states annihilated by $S+U$, is of this form. To see this, consider the quantum number $N^{\prime}=2 N^{-}+N_{b}+N_{c}$, including the total number of $-$, $b$ and $c$ excitations. Operator $R$ has $N^{\prime}=-1$: terms with $m>0$ in $R$ decrease $N_{c}$ by one unit, terms with $m<0$ decrease $N^{-}$ by one unit and increase $N_{b}$ by one unit. Checking $Q_{0}+Q_{-1}$, one finds various terms with $N^{\prime}=1$ but nothing larger. So $U=\{R, Q_{0}+Q_{-1}\}$ cannot increase $N^{\prime}$. Examining state \eqref{4.4.19} and noting that $S$ and $|\psi_{0}\rangle$ have $N^{\prime}=0$, all terms on the right have $N^{\prime} \leq 0$. By definition, $N^{\prime}$ is non-negative, so $N^{\prime}|\psi\rangle=0$ must hold. This implies no excitations of $-$, $b$, or $c$, so the state is of form \eqref{4.4.22}. Thus, equivalence \eqref{4.4.21} is proven.
+Finally, we must show that the mapping is onto, so that every $Q_{\mathrm{B}}$ equivalence class contains at least one state of the form \eqref{4.4.22}. In fact, the representatives \eqref{4.4.19}, the states annihilated by $S+U$, are of this form. To see this, consider the quantum number $N^{\prime}=2 N^{-}+N_{b}+N_{c}$, where $N^{-}$, $N_{b}$ and $N_{c}$ are the total numbers of $-$, $b$ and $c$ excitations. A state with $N^{\prime}=0$ contains no ghost excitations, so we need to show that the operators in \eqref{4.4.19} do not raise $N^{\prime}$. The operator $R$ has $N^{\prime}=-1$: its terms with $m>0$ decrease $N_{c}$ by one unit, and those with $m<0$ decrease $N^{-}$ by one unit and increase $N_{b}$ by one unit. Checking $Q_{0}+Q_{-1}$, one finds various terms with $N^{\prime}=1$ but nothing larger. So $U=\{R, Q_{0}+Q_{-1}\}$ cannot increase $N^{\prime}$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		A mode of $c$ changes $N^{\prime}$ by $+1$ if it creates a $c$ excitation and by $-1$ if it annihilates a $b$ excitation, and a mode of $b$ in the same way. A mode of $\alpha^{-}$ changes it by $+2$ if it is a raising operator and by 0 if it annihilates a $+$ excitation. A mode of $\alpha^{+}$ changes it by 0 or by $-2$.
 
-The full power of the BRST method is needed to understand the general structure of string amplitudes. However, for many practical purposes, handling states of the form $|\psi,\downarrow\rangle$ is a major simplification, so knowing every BRST class contains at least one state without ghost mode excitations is useful; we call these OCQ-type states.
+		\textit{Terms $c_{n}L_{-n}$ without $\alpha^{\pm}$, and $Q_{-1}$.} The transverse oscillators and $K$ do not contribute, so the change is that of $c_{n}$, $\pm1$. In $Q_{-1}$ there is in addition an $\alpha^{+}$, which cannot increase it.
 
-OCQ physical state condition \eqref{4.1.5} requires physical states to be highest weight states with $L_{0}=1$. The corresponding vertex operators are tensor fields $\mathscr{V}^{\mathrm{m}}$ of weight 1 constructed from matter fields. Introducing ghost state $\lvert\downarrow\rangle$, the complete vertex operator is $c \mathscr{V}^{\mathrm{m}}$. For closed strings, the complete vertex operator is $\tilde{c} c \mathscr{V}^{\mathrm{m}}$, where $\mathscr{V}^{\mathrm{m}}$ is a $(1,1)$ type tensor. The matter part of the vertex operator is identical to that found in the Polyakov system in Section \ref{sec:3.6}, and the ghost part has a simple interpretation, which we will meet in the next chapter.
+		\textit{Terms $c_{n}\alpha_{j}^{+}\alpha_{l}^{-}$ with $n+j+l=0$.} An increase by more than 1 would need $l<0$, which gives $+2$. Then $n$ and $j$ cannot both be negative or zero. For $n>0$ the ghost gives $-1$, and for $j>0$ the $\alpha^{+}$ gives $-2$, so the sum is at most $+1$.
 
-Equation \eqref{4.4.19} defines an OCQ physical state in each cohomology class. For the specific case of flat spacetime, this state can be constructed more explicitly using Del Giudice-Di Vecchia-Fubini (DDF) operators. To explain these, further development of vertex operator techniques is required, so this is deferred to Chapter \ref{cha:8}.
+		\textit{Terms $c_{m}c_{n}b_{-m-n}$ without zero modes.} The three mode numbers add up to zero, so at least one of the three operators is a lowering operator. The sum is at most $1+1-1=1$. The terms with $b_{0}$ or $c_{0}$ are zero in $\hat{\mathscr{H}}$ or add up to $c_{0}L_{0}=0$.
+	\end{proof}
+\end{tcolorbox}
+\noindent We now examine the state \eqref{4.4.19}. Since $S$ and $|\psi_{0}\rangle$ have $N^{\prime}=0$, all terms on the right have $N^{\prime} \leq 0$. By definition $N^{\prime}$ is non-negative, so $N^{\prime}|\psi\rangle=0$. The state then has no $-$, $b$, or $c$ excitations and is of the form \eqref{4.4.22}. This establishes the equivalence \eqref{4.4.21}.
+
+The full power of the BRST method is needed to understand the general structure of string amplitudes. However, for many practical purposes it is a great simplification to work with states of the form $|\psi,\downarrow\rangle$, so it is useful to know that every BRST class contains at least one state without ghost excitations. We call these OCQ-type states.
+
+The OCQ physical state condition \eqref{4.1.5} requires physical states to be highest weight states with $L_{0}=1$. The corresponding vertex operators are tensor fields $\mathscr{V}^{\mathrm{m}}$ of weight 1 constructed from the matter fields. Including the ghost state $\lvert\downarrow\rangle$, which by Section \ref{sec:2.8} corresponds to the operator $c$, the complete vertex operator is $c \mathscr{V}^{\mathrm{m}}$. The weight of $c$ is $-1$, so the total weight is $0$, in agreement with $L_{0}=0$ in \eqref{4.3.20}. For closed strings, the complete vertex operator is $\tilde{c} c \mathscr{V}^{\mathrm{m}}$, where $\mathscr{V}^{\mathrm{m}}$ is a $(1,1)$ tensor. The matter part of the vertex operator is identical to that found in the Polyakov formalism in Section \ref{sec:3.6}. The ghost part has a simple interpretation, which we will meet in the next chapter.
+
+Equation \eqref{4.4.19} defines an OCQ physical state in each cohomology class. For the special case of flat spacetime, this state can be constructed more explicitly with the Del Giudice-Di Vecchia-Fubini (DDF) operators. These require further development of vertex operator techniques, so we defer them to Chapter \ref{cha:8}.

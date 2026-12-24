@@ -4,134 +4,181 @@
 %\setcounter{chapter}{6}
 
 \chapter{\texorpdfstring{One-loop Amplitudes}{7 One-loop Amplitudes}} \label{cha:7} 
-After discussing several relevant surfaces, we will focus on the torus—considering first CFT on the torus and then scattering amplitudes. 
-Subsequently, we generalize to open and unoriented string theories. 
-The most important topic is understanding how short-distance ultraviolet divergences are forbidden. 
+The surfaces with positive Euler number gave the tree-level amplitudes. By the counting of Section~\ref{sec:3.5}, an amplitude of $n$ closed strings is of order $g_{\rm c}^{\,n-\chi}$, so the first quantum correction comes from the surfaces with $\chi=0$. In field theory, a loop contains an integral over its proper length $l$, and the ultraviolet divergences come from $l\to0$. What becomes of this region when a string runs in the loop?
+
+After discussing the relevant surfaces, we concentrate on the torus, first on CFT on the torus and then on scattering amplitudes. We then generalize to the open and unoriented string theories. The most important point is to understand how the ultraviolet divergences from short distances are avoided.
 
 \section{\texorpdfstring{Riemann Surfaces}{7.1 Riemann Surfaces}} \label{sec:7.1} 
 
-There are four types of Riemann surfaces with zero Euler number. 
+There are four Riemann surfaces with Euler number zero. With $\chi=2-2g-b-c$ from \eqref{3.5.6}, they are
+\begin{equation*}
+	\renewcommand{\arraystretch}{1.35}
+	\begin{array}{lcccc}
+		& (g,b,c) & \text{string in the loop} & \text{path integral} & \mu=\kappa\\ \hline
+		\text{torus } T^2 & (1,0,0) & \text{closed} & \operatorname{Tr}_{\rm c}\bigl[\me^{2\pi\mi\tau_1P-2\pi\tau_2H}\bigr] & 2\\
+		\text{cylinder } C_2 & (0,2,0) & \text{open} & \operatorname{Tr}_{\rm o}\bigl[\me^{-2\pi tH}\bigr] & 1\\
+		\text{Klein bottle } K_2 & (0,0,2) & \text{closed} & \operatorname{Tr}_{\rm c}\bigl[\Omega\,\me^{-2\pi tH}\bigr] & 1\\
+		\text{M\"obius strip } M_2 & (0,1,1) & \text{open} & \operatorname{Tr}_{\rm o}\bigl[\Omega\,\me^{-2\pi tH}\bigr] & 1
+	\end{array}
+\end{equation*}
+A string that runs around a loop returns to its initial state, so the path integral is a trace. The parity operator $\Omega$ of Section~\ref{sec:1.4} reverses the direction of the string before its worldsheet is closed. In an unoriented theory only the states with $\Omega=+1$ run in the loop. The projection operator $\frac12(1+\Omega)$ in the trace then gives two surfaces, one with $\Omega$ and one without.
+
+By \eqref{5.2.9}, the number $\mu$ of moduli is equal to the number $\kappa$ of CKVs. All four surfaces are flat, so each of them is a region of the $w$ plane with some edges glued, as shown in Figure~\ref{fig:7.1a}.
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.9\textwidth]{figure/fig_7_1a.pdf}\\
+		\caption{The four surfaces with $\chi=0$ as regions of the $w$ plane (shaded). Edges with the same arrows are glued, and the red edges are boundaries. The dashed lines complete the torus, and the letters F mark identified points.}\label{fig:7.1a}
+	\end{center}
+\end{figure}
 
 \subsection*{Torus} 
 
-The torus $T^{2}$ discussed in section \ref{sec:5.1} is the unique oriented closed surface with zero Euler number. 
-We describe it as a complex plane with the metric $\dif s^{2}=\dif w \dif \bar{w}$ and the equivalence relations 
+The torus $T^{2}$ of Section~\ref{sec:5.1} is the only oriented closed surface with Euler number zero. We describe it as the complex plane with the metric $\dif s^{2}=\dif w \dif \bar{w}$ and the identifications
 \begin{equation}
 	w \cong w+2 \pi \cong w+2 \pi \tau \:. \label{7.1.1} 
 \end{equation}
-There are two moduli, the real and imaginary parts of $\tau=\tau_{1}+\mi \tau_{2}$, and two CKVs: translations. 
-In terms of real coordinates $w=\sigma^{1}+i \sigma^{2}$, we have 
+There are two moduli, the real and the imaginary part of $\tau=\tau_{1}+\mi \tau_{2}$, and two CKVs, the translations. In terms of the real coordinates $w=\sigma^{1}+i \sigma^{2}$, the identifications are
 \begin{equation}
 	(\sigma^{1}, \sigma^{2}) \cong (\sigma^{1}+2 \pi, \sigma^{2}) \cong (\sigma^{1}+2 \pi \tau_{1}, \sigma^{2}+2 \pi \tau_{2}) \:, \label{7.1.2} 
 \end{equation}
-which allows us to view the torus as a cylinder with base circumference $2 \pi$ and height $2 \pi \tau_{2}$, but with the ends rotated by $2 \pi \tau_{1}$ and then glued together. 
+so we can view the torus as a cylinder of circumference $2 \pi$ and height $2 \pi \tau_{2}$ whose ends are rotated against each other by the angle $2 \pi \tau_{1}$ and then glued together.
 
-In coordinates $z=\exp (-\mi w)$, the equivalence $w \cong w+2 \pi$ is automatic, while $w \cong w+2 \pi \tau$ becomes 
+In the coordinate $z=\exp (-\mi w)$, the identification $w \cong w+2 \pi$ is automatic, while $w \cong w+2 \pi \tau$ becomes
 \begin{equation}
 	z \cong z \exp (-2 \pi \mi \tau) \:. \label{7.1.3} 
 \end{equation}
-The fundamental region is the annulus 
+A fundamental region is the annulus
 \begin{equation}
 	1 \leq|z| \leq \exp (2 \pi \tau_{2}) \:. \label{7.1.4} 
 \end{equation}
-The torus is obtained by rotating the outer circle by $2 \pi \tau_{1}$ and then gluing it to the inner circle. 
-Unless otherwise stated, we will use $w$ coordinates. 
+The torus is obtained by rotating the outer circle by $2 \pi \tau_{1}$ and then gluing it to the inner circle. In radial quantization the two circles are the string at the beginning and at the end of its loop. Unless we say otherwise, we use the coordinate $w$.
 
 \subsection*{Cylinder (Annulus)} 
 
-The cylinder $C_{2}$ is defined by 
+The cylinder $C_{2}$ is defined by
 \begin{equation}
 	0 \leq \operatorname{Re} w \leq \pi, \quad w \cong w+2 \pi \mi t \:. \label{7.1.5} 
 \end{equation}
-This is a strip of width $\pi$ and length $2 \pi t$, with the ends of the strip glued together. 
-There is only one modulus $t$ in the range $0 < t < \infty$. 
-Unlike the torus, there is no modular group; the long cylinder limit $t \rightarrow 0$ is quite different from the long strip limit $t \rightarrow \infty$. 
-There is only one CKV: translation parallel to the boundary. \\ 
+It is a strip of width $\pi$ and length $2 \pi t$ whose ends are glued together, the worldsheet of an open string that runs around a loop of Euclidean time $2\pi t$. There is a single modulus $t$, with the range $0 < t < \infty$.
 
-The cylinder can be obtained from a torus with $\tau=\mi t$ via the following involution equivalence 
+Unlike the torus, the cylinder has no modular group, and the limit $t \rightarrow 0$ of a long cylinder is quite different from the limit $t \rightarrow \infty$ of a long strip. For the torus, $S$ exchanges two closed strings. For the cylinder, the exchange of the two directions turns an open string into a closed one. If we take $\sigma^1$ as the time, the string is a circle of length $2\pi t$, which appears at the boundary $\sigma^1=0$, propagates and disappears at $\sigma^1=\pi$. With the usual length $2\pi$ of the closed string, the two descriptions of Figure~\ref{Fig3.6} give
+\begin{equation*}
+	\begin{array}{ll}
+		t\to\infty: & \text{an open string propagates for the long time }2\pi t\:,\\
+		t\to0: & \text{a closed string propagates for the long time }\pi/t\:.
+	\end{array}
+\end{equation*}
+The ultraviolet region of the open string is thus a region of long distances for the closed string, which explains the divergences in Section~\ref{sec:7.4}.
+
+The cylinder has only one CKV, the translation parallel to the boundary, because a translation in the other direction would move the boundaries. It can be obtained from the torus with $\tau=\mi t$ by identifying points under the involution
 \begin{equation}
 	w^{\prime}=-\bar{w} \:, \label{7.1.6} 
 \end{equation}
-which is a reflection about the imaginary axis. 
-The lines $\sigma^{1}=0, \pi$ are fixed by this reflection and thus become boundaries. 
-The other coordinate has periodic equivalence 
+which is a reflection about the imaginary axis. The lines $\sigma^{1}=0, \pi$ are fixed by this reflection, the second one because $-\pi\cong\pi$, and thus become boundaries. The other coordinate has the periodic identification
 \begin{equation}
 	(\sigma^{1}, 0) \cong(\sigma^{1}, 2 \pi t) \:. \label{7.1.7} 
 \end{equation}
 
 \subsection*{Klein Bottle} 
 
-The Klein bottle $K_{2}$ can be viewed as the complex plane with the equivalences 
+The Klein bottle $K_{2}$ can be viewed as the complex plane with the identifications
 \begin{equation}
 	w \cong w+2 \pi \cong-\bar{w}+2 \pi \mi t \label{7.1.8} 
 \end{equation}
-or 
+or
 \begin{equation}
 	(\sigma^{1}, \sigma^{2}) \cong (\sigma^{1}+2 \pi, \sigma^{2}) \cong (-\sigma^{1}, \sigma^{2}+2 \pi t) \:. \label{7.1.9} 
 \end{equation}
-This is a cylinder of circumference $2 \pi$ and height $2 \pi t$, but with the ends glued via a parity transformation $\Omega$. 
-The single modulus $t$ spans $0 < t < \infty$, and there is no modular group. 
-Translation in the $\sigma^{2}$ direction is the unique CKV. 
+This is a cylinder of circumference $2 \pi$ and height $2 \pi t$ whose ends are glued after a parity transformation $\Omega$. The single modulus $t$ has the range $0 < t < \infty$, and there is no modular group. The translation in the $\sigma^{2}$ direction is the only CKV, because a translation in the $\sigma^1$ direction does not commute with $\sigma^1\to-\sigma^1$.
 
-The Klein bottle can be obtained from a torus with $\tau=2 \mi t$, subject to the equivalence 
+The Klein bottle can be obtained from the torus with $\tau=2 \mi t$ by the identification
 \begin{equation}
 	w^{\prime}=-\bar{w}+2 \pi \mi t \:. \label{7.1.10} 
 \end{equation}
-The Klein bottle can also be viewed as a sphere with two crosscaps, a description we use in Section \ref{sec:7.4}. 
+The closed string returns reversed after the time $2\pi t$, and only after $4\pi t$ is it back in its original position,
+\begin{equation*}
+	w\;\to\;-\bar w+2\pi\mi t\;\to\;w+4\pi\mi t \:,
+\end{equation*}
+which is why the torus is twice as long as the Klein bottle. The Klein bottle can also be viewed as a sphere with two crosscaps, a description that we use in Section~\ref{sec:7.4}.
 
 \subsection*{M\"{o}bius Strip} 
 
-The M\"{o}bius strip $M_{2}$ is obtained by joining the ends of a strip with a twist by $\Omega$ 
+The M\"{o}bius strip $M_{2}$ is obtained by joining the ends of a strip with a twist by $\Omega$,
 \begin{equation}
 	0 \leq \operatorname{Re} w \leq \pi, \qquad w \cong-\bar{w}+\pi+2 \pi \mi t \:. \label{7.1.11} 
 \end{equation}
-The modulus $t$ spans $0 < t < \infty$, and the CKV is translation in $\sigma^{2}$. 
-It can be obtained from a torus with $\tau=2 \mi t$ through two involution equivalences 
+Since $\sigma^1\to\pi-\sigma^1$, the open string returns with its two ends exchanged. The two edges of the strip therefore form a single boundary of length $4\pi t$. The modulus $t$ has the range $0 < t < \infty$, and the CKV is the translation in the $\sigma^{2}$ direction. The M\"{o}bius strip can be obtained from the torus with $\tau=2 \mi t$ by two involutions,
 \begin{equation}
 	w^{\prime}=-\bar{w} \qquad \text {and} \qquad w^{\prime}=w+\pi(2 \mi t+1) \:. \label{7.1.12} 
 \end{equation}
-The M\"{o}bius strip can be viewed as a disk with one crosscap, again as described in Section \ref{sec:7.4}. 
+The first makes boundaries at $\sigma^1=0,\pi$, as for the cylinder. The two together give \eqref{7.1.11}. The M\"{o}bius strip can also be viewed as a disk with one crosscap, again as described in Section~\ref{sec:7.4}.
 
 \section{\texorpdfstring{CFT on the Torus}{7.2 CFT on the Torus}} \label{sec:7.2} 
 
+As at tree level, the integrand of an amplitude has one factor from the scalars and one from the ghosts, but both are now functions of $\tau$. These functions are restricted, because the fields are periodic in both directions and $\tau$, $\tau+1$ and $-1/\tau$ describe the same torus.
+
 \subsection*{Scalar Correlators} 
-As in the case of the sphere, we start from the Green function \eqref{6.2.7}, which satisfies 
+As for the sphere, we start from the Green's function \eqref{6.2.7}, which now satisfies
 \begin{equation}
 	\frac{2}{\alpha^{\prime}} \bar{\partial} \partial G^{\prime}(w, \bar{w} ; w^{\prime}, \bar{w}^{\prime})
 	=-2 \pi \delta^{2}(w-w^{\prime})+\frac{1}{4 \pi \tau_{2}} \:. \label{7.2.1} 
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{remark}
-		In \eqref{6.2.8}, we now have $g^{-1/2}=1$ and $ \delta^{2}(\sigma_{1}-\sigma_{2})=2 \delta^{2}(w-w^{\prime})$, therefore from \eqref{6.2.5}
+		In \eqref{6.2.8} we have on the flat torus $g^{-1/2}=1$ and $ \delta^{2}(\sigma_{1}-\sigma_{2})=2 \delta^{2}(w-w^{\prime})$, and from \eqref{6.2.5}
 		\[
-		\int \dif^{2} z\sqrt{g}\: x_{0}^{2}=1 \quad \Rightarrow \quad (2 \pi)^{2} \tau_{2} x_{0}^{2}=1 \quad \Rightarrow \quad 
-		x_{0}^{2}=\frac{1}{(2 \pi)^{2} \tau_{2}}
+		\int \dif^{2} \sigma\, g^{1/2}\: \mathsf{X}_{0}^{2}=1 \quad \Rightarrow \quad (2 \pi)^{2} \tau_{2} \mathsf{X}_{0}^{2}=1 \quad \Rightarrow \quad 
+		\mathsf{X}_{0}^{2}=\frac{1}{(2 \pi)^{2} \tau_{2}} \:.
 		\]
 		Then \eqref{6.2.8} becomes
 		\[
 		\frac{1}{2 \pi \alpha^{\prime}} \nabla^{2} G^{\prime} =-2 \delta^{2}(w-w^{\prime})+\frac{1}{4 \pi^{2} \tau_{2}} \:,
 		\]
-		and using $\nabla^{2}=4\bar{\partial} \partial$, we obtain \eqref{7.2.1}.
+		and with $\nabla^{2}=4\bar{\partial} \partial$ we obtain \eqref{7.2.1}.
 	\end{remark}
 \end{tcolorbox}
-\noindent The Green function is periodic in both directions of the torus. After removing the source and background charge terms, it should be the sum of a holomorphic and an anti-holomorphic function. These properties relate it to theta functions, whose properties are given at the end of this section. 
-We conjecture 
+As in Section~\ref{sec:6.2}, $G^\prime$ is the potential of a charge at $w^\prime$ and a uniform background of the opposite charge. The Green's function is periodic in both directions of the torus. Apart from the source and the background charge, it should be the sum of a holomorphic and an anti-holomorphic function. These properties relate it to the theta functions, which are discussed at the end of this section.
+
+The method of images shows how the theta function comes about. In the $w$ plane, a charge on the torus is a lattice of charges at the points $w^\prime+2\pi(m+n\tau)$. With $\nu=(w-w^\prime)/2\pi$, the sum of their potentials is, up to a constant, $\ln|f(\nu)|^2$ with
+\begin{equation*}
+	f(\nu)=\underbrace{\sin\pi\nu}_{n=0}\;\prod_{n=1}^{\infty}\bigl(1-\me^{2\pi\mi\nu}q^n\bigr)\bigl(1-\me^{-2\pi\mi\nu}q^n\bigr) \:.
+\end{equation*}
+This holomorphic function has a simple zero at each charge and no other zeros. Up to a factor that depends only on $\tau$, it is the theta function $\vartheta_1(\nu|\tau)$ in the product form \eqref{7.2.38d}. We therefore try
 \begin{equation}
 	G^{\prime}(w, \bar{w} ; w^{\prime}, \bar{w}^{\prime}) \sim-\frac{\alpha^{\prime}}{2}
 	\ln \left|\vartheta_{1}\biggl(\frac{w-w^{\prime}}{2 \pi} \Big\vert \tau\biggr)\right|^{2} \:. \label{7.2.2} 
 \end{equation}
-As the variable of $\vartheta_{1}$ approaches zero, it goes to zero linearly, providing the correct behavior for $w \rightarrow w^{\prime} $. Elsewhere, the logarithm is the sum of a holomorphic and an anti-holomorphic function, so $\bar{\partial} \partial$ annihilates it. 
-However, due to the quasi-periodicity \eqref{7.2.32b}, it is not perfectly bi-periodic—it changes under $w \rightarrow w+2 \pi \tau$ by $-\alpha^{\prime}[\operatorname{Im}(w-w^{\prime})+\pi \tau_{2}]$. 
-Additionally, the background charge is missing. Both points can be easily corrected: 
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		A row of image charges with fixed $n$ gives the potential, up to a constant,
+\begin{equation*}
+	\sum_{m=-\infty}^{\infty}\ln|\nu-n\tau-m|^2\;\to\;\ln|2\sin\pi(\nu-n\tau)|^2 \:,
+\end{equation*}
+because the sine has a simple zero at every integer. The rows $n$ and $-n$ combine to $\ln|(1-\me^{2\pi\mi\nu}q^n)(1-\me^{-2\pi\mi\nu}q^n)|^2$ with $q=\me^{2\pi\mi\tau}$, again up to a constant, and this decreases rapidly for large $n$. This converges, and all rows together give $\ln|f(\nu)|^2$.
+	\end{proof}
+\end{tcolorbox}
+\noindent The function $\vartheta_{1}$ goes to zero linearly when its argument goes to zero, which gives the correct behavior for $w \rightarrow w^{\prime} $. Elsewhere, the logarithm is the sum of a holomorphic and an anti-holomorphic function, so $\bar{\partial} \partial$ annihilates it.
+
+However, $\vartheta_1$ is only quasi-periodic, see \eqref{7.2.32b}, and under $w \rightarrow w+2 \pi \tau$ the expression \eqref{7.2.2} changes by $-\alpha^{\prime}[\operatorname{Im}(w-w^{\prime})+\pi \tau_{2}]$. This is Gauss's law. The charge sends out the flux $2\pi\alpha^\prime$, but for a periodic potential the fluxes through opposite edges cancel. The background charge, which would absorb the flux, is still missing. Both points are easily corrected:
 \begin{equation}
 	G^{\prime}(w, \bar{w} ; w^{\prime}, \bar{w}^{\prime} ) = -\frac{\alpha^{\prime}}{2} 
 	\ln \left|\vartheta_{1}\biggl(\frac{w-w^{\prime}}{2 \pi} \Big\vert \tau\biggr)\right|^{2}+
 	\alpha^{\prime} \frac{[\operatorname{Im}(w-w^{\prime})]^{2}}{4 \pi \tau_{2}}+k(\tau, \bar{\tau}) \:. \label{7.2.3} 
 \end{equation}
-The function $k(\tau, \bar{\tau})$ is determined by orthogonality to $\mathsf{X}_{0}$, but as with the sphere, it is dropped due to spacetime momentum conservation. 
+The second term is the potential of the background,
+\begin{equation*}
+	\frac{2}{\alpha^\prime}\bar\partial\partial\;\alpha^\prime\frac{[\operatorname{Im}(w-w^{\prime})]^{2}}{4\pi\tau_2}=\frac{1}{4\pi\tau_2} \:,
+\end{equation*}
+and under $w\to w+2\pi\tau$ it changes by $+\alpha^{\prime}[\operatorname{Im}(w-w^{\prime})+\pi \tau_{2}]$. Figure~\ref{fig:7.2a} shows the potential without and with this term. The function $k(\tau, \bar{\tau})$ is determined by the orthogonality to $\mathsf{X}_{0}$, which gives $k=\alpha^\prime\ln|\eta(\tau)|$ with \eqref{7.2.10}. As for the sphere, it drops out of the amplitudes because of momentum conservation in spacetime.
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.85\textwidth]{figure/fig_7_2a.pdf}\\
+		\caption{Equipotential lines of a charge on the torus (shaded) with $\tau=0.3+0.9\,\mi$ and its images. (a) Without the background charge the potential is periodic only in the horizontal direction. (b) With the background charge it is periodic in both.}\label{fig:7.2a}
+	\end{center}
+\end{figure}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-The torus is defined by the identifications $w \sim w + 2\pi$ and $w \sim w + 2\pi\tau$. We introduce the dimensionless coordinate $z = (w-w')/2\pi = x + iy$, which satisfies:
+The torus is defined by the identifications $w \sim w + 2\pi$ and $w \sim w + 2\pi\tau$. We introduce the dimensionless coordinate $z = (w-w')/2\pi = x + iy$, which satisfies
 \begin{center}
 	\begin{minipage}{0.5\textwidth}
 		\centering
@@ -184,67 +231,90 @@ The torus is defined by the identifications $w \sim w + 2\pi$ and $w \sim w + 2\
 	\end{minipage}
 \end{center}
 
-The original equation in the $w$-coordinate is:
+In the coordinate $w$ the equation \eqref{7.2.1} is
 \begin{equation}
 	\frac{2}{\alpha'} \bar{\partial}_w \partial_w G'(w,w') = -2\pi \delta^{(2)}(w-w') + \frac{1}{4\pi\tau_2}.
 \end{equation}
-Under the coordinate transformation, we get $\bar{\partial}_w \partial_w = \frac{1}{4\pi^2} \bar{\partial}_z \partial_z$ and $\delta^{(2)}(w-w') = \frac{1}{4\pi^2} \delta^{(2)}(z)$, using which we obtain:
+With $\bar{\partial}_w \partial_w = \frac{1}{4\pi^2} \bar{\partial}_z \partial_z$ and $\delta^{(2)}(w-w') = \frac{1}{4\pi^2} \delta^{(2)}(z)$ we obtain
 \begin{equation}
 	\frac{2}{\alpha'} \bar{\partial}_z \partial_z G'(z) = -2\pi \delta^{(2)}(z) + \frac{\pi}{\tau_2}.
 \end{equation}
-The Laplacian is given by $\nabla_z^2 = 4 \bar{\partial}_z \partial_z$, through which the equation becomes:
+The Laplacian is $\nabla_z^2 = 4 \bar{\partial}_z \partial_z$, so the equation becomes
 \begin{equation}
 	\nabla_z^2 G'(z) = 2\alpha' \left[ -2\pi \delta^{(2)}(z) + \frac{\pi}{\tau_2} \right].\label{green:torus}
 \end{equation}
-The eigenfunctions of $\nabla_z^2$ on the torus are plane waves $\Psi_{\vec{k}}(z) = \frac{1}{\sqrt{N}} e^{i\vec{k} \cdot \vec{z}}$, where the normalization constant $N$ is determined by the orthonormality condition:
+The eigenfunctions of $\nabla_z^2$ on the torus are plane waves $\Psi_{\vec{k}}(z) = N e^{i\vec{k} \cdot \vec{z}}$, where the constant $N$ is determined by the normalization
 \begin{equation}
 	\int_{T^2} |\Psi_{\vec{k}}(z)|^2 d^2z = 1 \implies |N|^2 \int_{0}^{\tau_2} \int_{0}^{1} 2 \, dx \, dy = 1.
 \end{equation}
-Evaluating the integral gives $2\tau_2 |N|^2 = 1$, hence:
+Here $V_z=2\tau_2$ is the volume of the torus in the measure $d^2z=2\,dx\,dy$, so
 \begin{equation}
 	N = \frac{1}{\sqrt{2\tau_2}}.
 \end{equation}
-
-The periodicities $z \sim z+1$ and $z \sim z+\tau$ restrict the momenta $\vec{k} = (k_x, k_y)$ to:
+The periodicities $z \sim z+1$ and $z \sim z+\tau$ restrict the momenta $\vec{k} = (k_x, k_y)$ to
 \begin{equation}
 	k_x = 2\pi n, \quad k_y = \frac{2\pi(m - n\tau_1)}{\tau_2}, \quad n, m \in \mathbb{Z}.
 \end{equation}
-The eigenvalues of the Laplacian are given by:
+The eigenvalues of the Laplacian are
 \begin{equation}
 	-|\vec{k}|^2 = -\left[ (2\pi n)^2 + \frac{4\pi^2(m - n\tau_1)^2}{\tau_2^2} \right] = -\frac{4\pi^2 |m - n\tau|^2}{\tau_2^2}.
 \end{equation}
-Having determined the eigenvalues, we expand $G'(z)$ and the source terms in the eigenfunction basis. The zero-mode of the source term vanishes:
+We now expand $G'(z)$ and the source in these functions. The zero mode of the source vanishes:
 \begin{equation}
 	\int_{T^2} \left[ -2\pi \delta^{(2)}(z) + \frac{\pi}{\tau_2} \right]d^2z = -2\pi + \frac{\pi}{\tau_2}(2\tau_2) = 0.
 \end{equation}
-Therefore, we expand $G'(z) = \sum_{\vec{k} \neq 0} c_{n,m} e^{i\vec{k} \cdot \vec{z}}$ and $\delta^{(2)}(z)=\frac{1}{V_z}\sum_{\vec{k}=0}^{\infty}e^{i\vec{k}\cdot\vec{z}}$, and substitute into the differential equation \eqref{green:torus}:
+The background charge cancels the charge at $z=0$, so a solution exists. We insert $G'(z) = \sum_{\vec{k} \neq 0} c_{n,m} e^{i\vec{k} \cdot \vec{z}}$ and $\delta^{(2)}(z)=\frac{1}{V_z}\sum_{\vec{k}}e^{i\vec{k}\cdot\vec{z}}$ into \eqref{green:torus}:
 \begin{equation}
-	\sum_{\vec{k} \neq 0} -|\vec{k}|^2 c_{n,m} e^{i\vec{k} \cdot \vec{z}} = 2\alpha' \left( -\frac{2\pi}{N} \sum_{\vec{k} \neq 0} e^{i\vec{k} \cdot \vec{z}} \right).
+	\sum_{\vec{k} \neq 0} -|\vec{k}|^2 c_{n,m} e^{i\vec{k} \cdot \vec{z}} = 2\alpha' \left( -\frac{2\pi}{V_z} \sum_{\vec{k} \neq 0} e^{i\vec{k} \cdot \vec{z}} \right).
 \end{equation}
-Solving for the coefficients $c_{n,m}$:
+The coefficients are
 \begin{equation}
-	c_{n,m} = \frac{4\pi \alpha'}{N |\vec{k}|^2} = \frac{4\pi \alpha'}{(2\tau_2) \left( \frac{4\pi^2 |m - n\tau|^2}{\tau_2^2} \right)} = \frac{\alpha' \tau_2}{2\pi |m - n\tau|^2}.
+	c_{n,m} = \frac{4\pi \alpha'}{V_z |\vec{k}|^2} = \frac{4\pi \alpha'}{(2\tau_2) \left( \frac{4\pi^2 |m - n\tau|^2}{\tau_2^2} \right)} = \frac{\alpha' \tau_2}{2\pi |m - n\tau|^2}.
 \end{equation}
-Hence, the Green's function in the spectral representation is:
+The Green's function is
 \begin{equation}
 	G'(z) = \frac{\alpha' \tau_2}{2\pi} \sum_{(n,m) \neq (0,0)} \frac{1}{|m - n\tau|^2} \exp \left[ 2\pi i \left( nx + \frac{m - n\tau_1}{\tau_2}y \right) \right].
 \end{equation}
-The lattice sum can be evaluated using standard identities, yielding
+It remains to calculate the lattice sum. We do the sum over $m$ first, with $u=y/\tau_2$ and $0\leq u<1$.
+
+\emph{Terms with $n=0$.} These depend only on $y$. The sum is the Fourier series of a quadratic function,
+\begin{equation*}
+	\sum_{m\neq0}\frac{\me^{2\pi\mi mu}}{m^2}=2\pi^2\Bigl(u^2-u+\frac16\Bigr) \:.
+\end{equation*}
+
+\emph{Terms with $n\neq0$.} We use $\sum_mf(m)=\sum_p\int\dif m\,f(m)\,\me^{2\pi\mi pm}$, which holds because the sum over $p$ is the Fourier series of $\sum_{m^\prime}\delta(m-m^\prime)$. Each integral over $m$ is given by the residue at one of the poles $m=n\tau$ and $m=n\bar\tau$. For $n>0$ and with $\zeta=\me^{2\pi\mi z}$,
+\begin{equation*}
+	\sum_{m=-\infty}^{\infty}\frac{\me^{2\pi\mi[nx+(m-n\tau_1)u]}}{|m-n\tau|^2}=\frac{\pi}{n\tau_2}\biggl[\,\sum_{p=0}^{\infty}(\zeta q^p)^n+\sum_{p=1}^{\infty}\overline{(\zeta^{-1}q^p)^n}\,\biggr] \:,
+\end{equation*}
+and $-n$ gives the complex conjugate. With $\sum_{n=1}^{\infty}X^n/n=-\ln(1-X)$, the sum over all $n\neq0$ is
+\begin{equation*}
+	-\frac{\pi}{\tau_2}\ln\Bigl|(1-\zeta)\prod_{p=1}^{\infty}(1-\zeta q^p)(1-\zeta^{-1}q^p)\Bigr|^2 \:.
+\end{equation*}
+
+\emph{Both together.} From \eqref{7.2.38d} and \eqref{7.2.43}, with $|2\sin\pi z|=\me^{\pi y}|1-\zeta|$,
+\begin{equation*}
+	\ln\left|\frac{\vartheta_1(z|\tau)}{\eta(\tau)}\right|^2=-\frac{\pi\tau_2}{3}+2\pi y+\ln\Bigl|(1-\zeta)\prod_{p=1}^{\infty}(1-\zeta q^p)(1-\zeta^{-1}q^p)\Bigr|^2 \:.
+\end{equation*}
+The first two terms agree with the constant and the linear term of the $n=0$ part, and only its quadratic term remains:
+\begin{equation*}
+	\sum_{(n,m) \neq (0,0)}\frac{\me^{2\pi\mi[nx+(m-n\tau_1)y/\tau_2]}}{|m-n\tau|^2}=-\frac{\pi}{\tau_2}\ln\left|\frac{\vartheta_1(z|\tau)}{\eta(\tau)}\right|^2+\frac{2\pi^2y^2}{\tau_2^2} \:.
+\end{equation*}
+By \eqref{7.2.43}, $\vartheta_1^\prime(0|\tau)=2\pi\,\eta(\tau)^3$, so we can also write the sum with $\vartheta_1^\prime(0|\tau)$ and a function $k$ of $\tau$ alone:
 \begin{equation}
 \sum_{(n,m) \neq (0,0)} \frac{1}{|m - n\tau|^2} \exp \left[ 2\pi i \left( nx + \frac{m - n\tau_1}{\tau_2}y \right) \right] = -\frac{\pi}{\tau_2} \ln \left| \frac{\vartheta_1(z, \tau)}{\vartheta'_1(0|\tau)} \right|^2 + \frac{2\pi^2 y^2}{\tau_2^2} + k(\tau,\bar\tau).
 \end{equation}
-Upon substituting $z = \frac{w-w'}{2\pi}$ back into the equation, we obtain
+With $z = \frac{w-w'}{2\pi}$, and with the factor $\alpha^\prime\tau_2/2\pi$ included in $k$, we obtain
 \begin{align}
 G'(w,w')&=-\frac{\alpha'}{2}\ln\left|\frac{\vartheta_1\!\left(\frac{w-w'}{2\pi}\Big|\tau\right)}{\vartheta_1'(0|\tau)}\right|^2+ \frac{\alpha'}{4\pi\tau_2}\,[\Im(w-w')]^2+ k(\tau,\bar\tau).
 \end{align}
-The constant $k(\tau,\bar\tau)$ is fixed by the orthogonality condition to the zero mode,
+The function $k(\tau,\bar\tau)$ is fixed by the orthogonality to the zero mode:
 \begin{equation}
 	\int_{T^2} d^2 w\, G'(w,w') = 0.
 \end{equation}
-QED.
+The expansion satisfies this, because the term $n=m=0$ is absent. In \eqref{7.2.3}, where $\vartheta_1$ stands without a denominator, this gives $k=\alpha^\prime\ln|\eta(\tau)|$. Of the two terms in \eqref{7.2.3}, the modes with $n\neq0$ give the logarithm and the images, and the modes with $n=0$, which are constant along the string, give the potential of the background.
 \end{proof}
 \end{tcolorbox}
-Parallel to the previous result \eqref{6.2.13}, the expectation value of vertex operators is 
+In parallel to \eqref{6.2.13}, the expectation value of vertex operators is
 \begin{align}
 	& \left\langle\prod_{i=1}^{n}: \mathrel{\me^{\mi k_{i} \cdot X(z_{i}, \bar{z}_{i})}}:\right\rangle \bigg._{\!\!T^{2}} 
 	=\mi C_{T^{2}}^{X}(\tau)(2 \pi)^{d} \delta^{d}({\textstyle \sum_{i} k_{i}}) \nonumber \\
@@ -252,205 +322,362 @@ Parallel to the previous result \eqref{6.2.13}, the expectation value of vertex 
 	\vartheta_{1}\biggl(\frac{w_{i j}}{2 \pi} \Big\vert \tau\biggr) \exp 
 	\biggl[-\frac{(\operatorname{Im} w_{i j})^{2}}{4 \pi \tau_{2}}\biggr]\right|^{\alpha^{\prime} k_{i} \cdot k_{j}} \:. \label{7.2.4} 
 \end{align}
-The factor $2 \pi / \partial_{\nu} \vartheta_{1}$ arises from renormalization of self-contractions. 
+The factor $2 \pi / \partial_{\nu} \vartheta_{1}$ comes from the renormalization of the self-contractions. With this factor, the expression between the bars approaches $w_{ij}$ for $w_{ij}\to0$, so the vertex operators at short distance have the same singularity as on the sphere, \eqref{6.2.17}.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		On the flat torus $d^2(\sigma,\sigma^\prime)=|w-w^\prime|^2$ at short distance, and $\vartheta_1(\nu|\tau)\approx\nu\,\partial_\nu\vartheta_1(0|\tau)$. The definition \eqref{6.2.15} and \eqref{7.2.3} without $k$ give
+		\begin{equation*}
+			G^\prime_{\rm r}(\sigma,\sigma)=\lim_{w\to w^\prime}\Bigl[G^\prime+\frac{\alpha^\prime}{2}\ln|w-w^\prime|^2\Bigr]=-\alpha^\prime\ln\Bigl|\frac{\partial_\nu\vartheta_1(0|\tau)}{2\pi}\Bigr| \:.
+		\end{equation*}
+		The sum over $i$ in \eqref{6.2.13} is turned into a sum over pairs by momentum conservation,
+		\begin{equation*}
+			0=\Bigl(\sum_ik_i\Bigr)^2=\sum_ik_i^2+2\sum_{i<j}k_i\cdot k_j \:,
+		\end{equation*}
+		so that
+		\begin{equation*}
+			\exp\Bigl[-\frac12\sum_ik_i^2\,G^\prime_{\rm r}(\sigma_i,\sigma_i)\Bigr]=\exp\Bigl[\,\sum_{i<j}k_i\cdot k_j\,G^\prime_{\rm r}(\sigma,\sigma)\Bigr]=\prod_{i<j}\Bigl|\frac{2\pi}{\partial_\nu\vartheta_1(0|\tau)}\Bigr|^{\alpha^\prime k_i\cdot k_j} \:.
+		\end{equation*}
+		A constant $k$ in $G^\prime$ drops out for the same reason, because it contributes $\exp\bigl[-\frac12k(\sum_ik_i)^2\bigr]=1$ to the product of both factors in \eqref{6.2.13}.
+	\end{proof}
+\end{tcolorbox}
 
 \subsection*{Scalar Partition Function} 
-The total normalization for the sphere was absorbed into the string coupling constant, but we cannot do the same for the torus because it has a non-trivial $\tau$ dependence. 
-In fact, we will see significant physics from amplitudes without vertex operators. 
-Consider the path integral without vertex operators $\langle 1\rangle_{T^{2}(\tau)} \equiv Z(\tau) $. 
-We can view the torus with modulus $\tau$ as a field theory on a circle evolving for Euclidean time $2 \pi \tau_{2}$, translated in the $\sigma^{1}$ direction by $2 \pi \tau_{1}$, and then identifying the ends. 
-In the language of operators, this gives the trace 
+The total normalization of the sphere could be absorbed into the string coupling constant. For the torus this is not possible, because the normalization depends on $\tau$. In fact, we will find interesting physics already in the amplitude without vertex operators. We therefore consider the path integral without vertex operators, $\langle 1\rangle_{T^{2}(\tau)} \equiv Z(\tau) $.
+
+The torus with modulus $\tau$ is a field theory on a circle that evolves for the Euclidean time $2 \pi \tau_{2}$, is translated in the $\sigma^{1}$ direction by $2 \pi \tau_{1}$, and then has its ends identified. In operator language, this is the trace
 \begin{align}
 	Z(\tau) &=\operatorname{Tr}\Bigl[\exp (2 \pi \mi \tau_{1} P-2 \pi \tau_{2} H)\Bigr] \nonumber \\
 	&=(q \bar{q})^{-d / 24} \operatorname{Tr}\Bigl(q^{L_{0}} \bar{q}^{\tilde{L}_{0}}\Bigr) \:. \label{7.2.5} 
 \end{align}
-Here $q=\exp (2 \pi \mi \tau)$. The momentum $P=L_{0}-\tilde{L}_{0}$ generates translations in $\sigma^{1}$, while the Hamiltonian $H=L_{0}+\tilde{L}_{0}-\frac{1}{24}(c+\tilde{c})$ generates translations in $\sigma^{2}$, as in \eqref{2.6.10}. 
-As in statistical mechanics, this trace weighted by the exponential of the Hamiltonian and other conserved quantities is called the partition function. 
+Here $q=\exp (2 \pi \mi \tau)$. The momentum $P=L_{0}-\tilde{L}_{0}$ generates translations in $\sigma^{1}$, and the Hamiltonian $H=L_{0}+\tilde{L}_{0}-\frac{1}{24}(c+\tilde{c})$ generates translations in $\sigma^{2}$, as in \eqref{2.6.10}. A trace weighted by the exponential of the Hamiltonian and of other conserved quantities is called a partition function, as in statistical mechanics.
 
-This trace can be split into a sum over occupation numbers $N_{\mu n}$ and $\tilde{N}_{\mu n}$ and an integral over momentum $k^{\mu}$. The Virasoro generators split into a sum in the same way. 
-$Z(\tau)$ becomes 
+For a single oscillator of frequency $n$, the trace is the sum in Planck's formula, with $2\pi\tau_2$ in the place of $1/T$:
+\begin{equation*}
+	\sum_{N=0}^{\infty}\me^{-2\pi\tau_2\,n(N+\frac12)}=\frac{\me^{-\pi\tau_2n}}{1-\me^{-2\pi\tau_2n}} \:.
+\end{equation*}
+A scalar field on a circle has a left- and a right-moving oscillator for each $n=1,2,\dots$, and a center of mass that moves freely. The translation by $2\pi\tau_1$ adds the phases $\me^{\pm2\pi\mi\tau_1n}$, so that $\me^{-2\pi\tau_2n}$ becomes $q^n$ for the left-moving and $\bar q^{\,n}$ for the right-moving oscillator. The trace is therefore a sum over occupation numbers $N_{\mu n}$ and $\tilde{N}_{\mu n}$ and an integral over the momentum $k^{\mu}$. The Virasoro generators $L_0$ and $\tilde L_0$ are sums of the same contributions, so $Z(\tau)$ becomes a product,
 \begin{equation}
 	V_{d}(q \bar{q})^{-d / 24} \int \frac{\dif^{d} k}{(2 \pi)^{d}} \exp(-\pi \tau_{2} \alpha^{\prime} k^{2}) 
 	\prod_{\mu, n} \sum_{N_{\mu n}, \tilde{N}_{\mu n}=0}^{\infty} q^{n N_{\mu n}} \bar{q}^{n \tilde{N}_{\mu n}} \:. \label{7.2.6} 
 \end{equation}
-The spacetime volume factor $V_{d}$ comes from the continuous normalization of momentum, where $\sum_{k}$ becomes $V_{d}(2 \pi)^{-d} \int \dif^{d} k$. 
-The sum is a geometric series 
+The volume factor $V_{d}$ of spacetime comes from the continuum normalization of the momentum, in which $\sum_{k}$ becomes $V_{d}(2 \pi)^{-d} \int \dif^{d} k$. The sums are geometric series,
 \begin{equation}
 	\sum_{N=0}^{\infty} q^{n N}=(1-q^{n})^{-1} \:, \label{7.2.7} 
 \end{equation}
-yielding 
+and the result is
 \begin{equation}
 	Z(\tau)=\mi V_{d} Z_{X}(\tau)^{d} \:, \label{7.2.8} 
 \end{equation}
-where 
+where
 \begin{equation}
 	Z_{X}(\tau)= (4 \pi^{2} \alpha^{\prime} \tau_{2})^{-1 / 2}|\eta(\tau)|^{-2} \:. \label{7.2.9} 
 \end{equation}
-Here 
+Here
 \begin{equation}
 	\eta(\tau)=q^{1 / 24} \prod_{n=1}^{\infty}(1-q^{n}) \label{7.2.10} 
 \end{equation}
-is the Dedekind eta function, discussed at the end of this section. The factor of $\mi$ comes from the rotation $k^{0} \rightarrow \mi k^{d}$ needed to define the divergent integral. Also, the earlier $C_{T^{2}}^{X}(\tau)$ is $Z_{X}(\tau)^{d}$. 
+is the Dedekind eta function, discussed at the end of this section. The factor of $\mi$ comes from the rotation $k^{0} \rightarrow \mi k^{d}$ that is needed to define the divergent integral. The factor $C_{T^{2}}^{X}(\tau)$ in \eqref{7.2.4} is $Z_{X}(\tau)^{d}$.
 
-\eqref{7.2.8} is clearly invariant under $\tau \rightarrow \tau+1$. 
-The invariance of $Z_{X}$ under $\tau \rightarrow-1 / \tau$ is given by \eqref{7.2.44}, $\eta(-1 / \tau)=(-\mi \tau)^{1 / 2} \eta(\tau)$. 
-This generates the entire modular group. Similarly, expectation values with vertex operators are modular covariant, once the Weyl transformations of the operators are taken into account. 
+The two factors of \eqref{7.2.9} are the two parts of the motion of the string,
+\begin{equation*}
+	Z_X(\tau)=\underbrace{\int_{-\infty}^{\infty}\frac{\dif k}{2\pi}\,\me^{-\pi\tau_2\alpha^\prime k^2}}_{\text{center of mass}}\;\underbrace{\biggl|\,q^{-1/24}\prod_{n=1}^{\infty}\frac{1}{1-q^n}\biggr|^2}_{\text{oscillators}} \:.
+\end{equation*}
+The zero-point energies add up to $\frac12\sum_nn=-\frac1{24}$ by \eqref{1.3.32}. The factor $\tau_2^{-1/2}$ is that of a free particle that returns to its starting point.
 
-We evaluated the path integral by turning it into an operator expression. As on the sphere, there are two other methods. The first is the direct path integral, which after a Fourier transformation in $\sigma^{1}$ becomes a product of harmonic oscillator path integrals.
+The partition function \eqref{7.2.8} is clearly invariant under $\tau \rightarrow \tau+1$. The invariance of $Z_{X}$ under $\tau \rightarrow-1 / \tau$ follows from \eqref{7.2.44}, $\eta(-1 / \tau)=(-\mi \tau)^{1 / 2} \eta(\tau)$, and $\operatorname{Im}(-1/\tau)=\tau_2/|\tau|^2$,
+\begin{equation*}
+	\tau_2^{-1/2}\,|\eta(\tau)|^{-2}\;\to\;|\tau|\,\tau_2^{-1/2}\cdot|\tau|^{-1}|\eta(\tau)|^{-2} \:.
+\end{equation*}
+Neither the center of mass nor the oscillators are invariant alone. These two transformations generate the entire modular group. In the same way, the expectation values with vertex operators are modular covariant, once the Weyl transformations of the operators are taken into account.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Under $\tau\to-1/\tau$ and $w\to w/\tau$, \eqref{7.2.40d} and the change of $\tau_2$ give the expression between the bars in \eqref{7.2.4} a factor $|\tau|^{-1}$. With $\sum_{i<j}k_i\cdot k_j=-\frac12\sum_ik_i^2$, the product changes by
+\begin{equation*}
+	\prod_{i<j}|\tau|^{-\alpha^\prime k_i\cdot k_j}=\prod_i|\tau|^{\alpha^\prime k_i^2/2}=\prod_i|\tau|^{h_i+\tilde h_i} \:,\qquad h_i=\tilde h_i=\frac{\alpha^\prime k_i^2}{4} \:,
+\end{equation*}
+which is the transformation of tensor operators of these weights under the rescaling of $w$.
+	\end{proof}
+\end{tcolorbox}
 
-The second method uses holomorphicity and is less direct. We include it because it is used at higher genus and for more complicated CFTs. The idea is to obtain a differential equation for $Z(\tau)$ with respect to $\tau$. 
-Consider a torus with modulus $\tau$ and make a small change to the metric $\delta g_{w w}=\epsilon^{*}$. 
-The new metric is 
+We evaluated the path integral by turning it into an operator expression. As for the sphere, there are two other methods. The first is the direct path integral, which after a Fourier transformation in $\sigma^{1}$ becomes a product of harmonic oscillator path integrals. The second method uses holomorphicity and is less direct. We include it because it is used at higher genus and for more complicated CFTs. The idea is to obtain a differential equation for $Z(\tau)$ with respect to $\tau$. As $-\partial\ln Z/\partial(1/T)$ in statistical mechanics is the average energy, $\partial_\tau\ln Z$ is here given by the energy-momentum tensor, which follows from the Green's function.
+
+We consider a torus with modulus $\tau$ and make a small change of the metric $\delta g_{w w}=\epsilon^{*}$. The new metric is
 \begin{align}
 	\dif s^{2} &= \dif w \dif \bar{w}+\epsilon^{*} \dif w^{2}+\epsilon \dif \bar{w}^{2}  \nonumber \\
 	&=(1+\epsilon^{*}+\epsilon) \dif[w+\epsilon(\bar{w}-w)]\, \dif[\bar{w}+\epsilon^{*}(w-\bar{w})]+O(\epsilon^{2}) \:. \label{7.2.11} 
 \end{align}
-That is, this metric is Weyl equivalent to $\dif w^{\prime} \dif \bar{w}^{\prime}$, where $w^{\prime}=w+\epsilon(\bar{w}-w)$. It has periodicity 
+That is, this metric is Weyl equivalent to $\dif w^{\prime} \dif \bar{w}^{\prime}$, where $w^{\prime}=w+\epsilon(\bar{w}-w)$ has the periodicity
 \begin{equation}
 	w^{\prime} \cong w^{\prime}+2 \pi \cong w^{\prime}+2 \pi(\tau-2 \mi \tau_{2} \epsilon) \:. \label{7.2.12} 
 \end{equation}
-The change in the metric is thus equivalent to a change in the modulus 
+The change of the metric is thus equivalent to a change of the modulus
 \begin{equation}
 	\delta \tau=-2 \mi \tau_{2} \epsilon \:. \label{7.2.13} 
 \end{equation}
-
-After changing the metric, the change in the path integral is 
+Under the change of the metric, the path integral changes by
 \begin{align}
 	\delta Z(\tau) &= -\frac{1}{2 \pi} \int \dif^{2} w \: \Bigl[\delta g_{\bar{w} \bar{w}} 
 	\bigl\langle T_{w w}(w)\bigr\rangle+\delta g_{w w}\bigl\langle T_{\bar{w} \bar{w}}(\bar{w})\bigr\rangle\Bigr] \nonumber \\
 	&=-2 \pi \mi\Bigl[\delta \tau \bigl\langle T_{w w}(0)\bigr\rangle - \delta \bar{\tau}\bigl\langle T_{\bar{w} \bar{w}}(0)\bigr\rangle\Bigr] \:. \label{7.2.14} 
 \end{align}
-In the second line, we used translation invariance to perform the integration. All expectation values are on the torus with modulus $\tau$. To find the expectation value of the energy-momentum tensor, we use the OPE 
+In the second line, we used translation invariance to carry out the integration. All expectation values are on the torus with modulus $\tau$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		By the definition \eqref{4.1.1} of the energy-momentum tensor,
+		\begin{equation*}
+			\delta Z=-\frac{1}{4\pi}\int\dif^2\sigma\,g^{1/2}\,\delta g_{ab}\,\langle T^{ab}\rangle \:.
+		\end{equation*}
+		In the coordinate $w$ we have $g_{w\bar w}=\frac12$ and $g^{w\bar w}=2$, so $T^{ww}=4\,T_{\bar w\bar w}$ and $T^{\bar w\bar w}=4\,T_{ww}$. With $\dif^2\sigma\,g^{1/2}=\frac12\dif^2w$ the prefactor becomes $-\frac{1}{4\pi}\cdot4\cdot\frac12=-\frac{1}{2\pi}$, which is the first line of \eqref{7.2.14}. The expectation values are constant, and $\int\dif^2w=2(2\pi)^2\tau_2$. With $\delta g_{\bar w\bar w}=\epsilon=\mi\,\delta\tau/2\tau_2$ from \eqref{7.2.13}, the coefficient of $\langle T_{ww}\rangle$ is
+		\begin{equation*}
+			-\frac{1}{2\pi}\cdot8\pi^2\tau_2\cdot\frac{\mi\,\delta\tau}{2\tau_2}=-2\pi\mi\,\delta\tau \:,
+		\end{equation*}
+		and the coefficient of $\langle T_{\bar w\bar w}\rangle$ is its complex conjugate. The trace \eqref{7.2.5} gives the same relation, because by \eqref{2.6.7} the constant mode of $T_{ww}$ is $-(L_0-\frac{d}{24})$ and $\partial_\tau q^{L_0-d/24}=2\pi\mi\,(L_0-\frac{d}{24})\,q^{L_0-d/24}$.
+	\end{proof}
+\end{tcolorbox}
+To find the expectation value of the energy-momentum tensor, we use the OPE
 \begin{equation}
 	\partial_{w} X^{\mu}(w) \partial_{w} X_{\mu}(0)=-\frac{\alpha^{\prime} d}{2 w^{2}}-\alpha^{\prime} T_{w w}(0)+O(w) \:. \label{7.2.15} 
 \end{equation}
-Now, 
+The left side is given by the Green's function,
 \begin{align}
 	Z(\tau)^{-1}\langle\partial_{w} X^{\mu}(w) \partial_{w} X_{\mu}(0)\rangle 
 	&= d\, \partial_{w} \partial_{w^{\prime}} G^{\prime}(w, \bar{w} ; w^{\prime}, \bar{w}^{\prime})|_{w^{\prime}=0} \nonumber \\
 	&=\frac{\alpha^{\prime} d}{2} \frac{\vartheta_{1} \partial_{w}^{2} \vartheta_{1}-\partial_{w} \vartheta_{1} \partial_{w} \vartheta_{1}}{\vartheta_{1}^{2}}+\frac{\alpha^{\prime} d}{8 \pi \tau_{2}} \:, \label{7.2.16} 
 \end{align}
-where all variables of the theta functions are $(w / 2 \pi, \tau)$. 
-It indeed has a double pole at $w=0 $. Carefully expanding the numerator and denominator to order $w^{2}$, which is simpler because $\vartheta_{1}$ is odd, the $w^{0}$ term in \eqref{7.2.16} is 
+where the arguments of all theta functions are $(w / 2 \pi, \tau)$. This has a double pole at $w=0 $, as it should. We expand the numerator and the denominator to order $w^{2}$, which is simple because $\vartheta_{1}$ is odd,
+\begin{equation*}
+	\vartheta_1=w\,\partial_w\vartheta_1(0)+\frac{w^3}{6}\,\partial_w^3\vartheta_1(0)+\dots \quad\Rightarrow\quad
+	\frac{\vartheta_{1} \partial_{w}^{2} \vartheta_{1}-(\partial_{w} \vartheta_{1})^2}{\vartheta_{1}^{2}}=-\frac{1}{w^2}+\frac{1}{3}\frac{\partial_w^3\vartheta_1(0)}{\partial_w\vartheta_1(0)}+O(w^2) \:.
+\end{equation*}
+The $w^{0}$ term in \eqref{7.2.16} is
 \begin{equation}
 	\frac{\alpha^{\prime} d}{6} \frac{\partial_{w}^{3} \vartheta_{1}}{\partial_{w} \vartheta_{1}}+\frac{\alpha^{\prime} d}{8 \pi \tau_{2}} \:. \label{7.2.17} 
 \end{equation}
-Then the OPE \eqref{7.2.15} gives 
+Then the OPE \eqref{7.2.15} gives
 \begin{equation}
 	\langle T_{w w}(0)\rangle=\left(-\frac{d}{6} \frac{\partial_{w}^{3} \vartheta_{1}(0 \vert \tau)}{\partial_{w} \vartheta_{1}(0 \vert\tau)}-\frac{d}{8 \pi \tau_{2}}\right) Z(\tau) \:, \label{7.2.18} 
 \end{equation}
-and the variation \eqref{7.2.14} gives the differential equation 
+and the variation \eqref{7.2.14} gives the differential equation
 \begin{equation}
 	\partial_{\tau} \ln Z(\tau)=\frac{\pi \mi d}{3} \frac{\partial_{w}^{3} \vartheta_{1}(0 \vert \tau)}{\partial_{w} \vartheta_{1}(0 \vert \tau)}+\frac{\mi d}{4 \tau_{2}} \:. \label{7.2.19} 
 \end{equation}
-To go further, we use a relation satisfied by the theta functions, which follows term by term from their infinite sum: 
+To go further, we use a relation for the theta functions that follows term by term from their infinite sum,
 \begin{equation}
 	\partial_{w}^{2} \vartheta_{1}\biggl(\frac{w}{2 \pi} \Big\vert \tau\biggr) = 
 	\frac{\mi}{\pi} \partial_{\tau} \vartheta_{1}\biggl(\frac{w}{2 \pi} \Big\vert \tau \biggr) \:. \label{7.2.20} 
 \end{equation}
-With it, \eqref{7.2.19} becomes 
+For $\tau=\mi\tau_2$ this is the equation of heat conduction on a circle, with $\tau_2$ as the time. With it, the differential equation \eqref{7.2.19} becomes
 \begin{equation}
 	\partial_{\tau} \ln Z(\tau)=-\frac{d}{3} \partial_{\tau} \ln \partial_{w} \vartheta_{1}(0 \vert \tau)+\frac{\mi d}{4 \tau_{2}} \:. \label{7.2.21} 
 \end{equation}
-Together with the conjugate equation, this determines $Z(\tau)$ up to a numerical coefficient as 
+Together with the conjugate equation, this determines $Z(\tau)$ up to a numerical coefficient as
 \begin{equation}
 	Z(\tau)=|\partial_{w} \vartheta_{1}(0 \vert \tau)|^{-2 d / 3} \tau_{2}^{-d / 2} \:, \label{7.2.22} 
 \end{equation}
-The numerical coefficient is determined by other methods. Using \eqref{7.2.43}, we can see it matches \eqref{7.2.8}. 
+where the numerical coefficient has to be determined by other methods. By \eqref{7.2.43}, $\partial_w\vartheta_1(0|\tau)=\eta(\tau)^3$, so the first factor is $|\eta(\tau)|^{-2d}$ and the result agrees with \eqref{7.2.8}. The factor $\tau_2^{-d/2}$ comes here from the background charge.
 
 \subsection*{$bc$ CFT} 
 
-For the ghost CFT, the partition function is also determined by the trace of states. 
-On both the left and right sides, there are two sets of creation operators $b_{-n}$ and $c_{-n}$, but they are anticommutative. Thus, occupation numbers can only be 0 or 1. 
-Therefore, an oscillator of mode $n$ contributes $(1+q^{n})$. Additionally, there are four ground states, which give 
+For the ghost CFT, the partition function is again determined by a trace over states. On the left and on the right there are two sets of creation operators, $b_{-n}$ and $c_{-n}$. They anticommute, so the occupation numbers are only 0 or 1, and an oscillator of mode $n$ contributes $(1+q^{n})$. In addition, the zero modes $b_0,c_0,\tilde b_0,\tilde c_0$ produce four ground states with $L_0=\tilde L_0=-1$. This gives
 \begin{align}
 	\operatorname{Tr}\Bigl[\exp (2 \pi \mi \tau_{1} P-2 \pi \tau_{2} H)\Bigr] &= 
 	(q \bar{q})^{13 / 12} \operatorname{Tr}\Bigl(q^{L_{0}} \bar{q}^{\tilde{L}_{0}}\Bigr) \nonumber \\
 	&=4(q \bar{q})^{1 / 12} \prod_{n=1}^{\infty}|1+q^{n}|^{4} \:. \label{7.2.23} 
 \end{align}
 
-However, for anticommutative fields, this trace corresponds to a path integral with anti-periodic boundaries in the time direction. To calculate the Faddeev-Popov determinant, the ghost fields must have the same periodicity as the original coordinate transformation, which is periodic. 
-Therefore, we need 
+For anticommuting fields, however, this trace corresponds to a path integral with antiperiodic boundary conditions in the time direction. If $(-1)^F$ is inserted into the trace, the boundary conditions are periodic.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We take an anticommuting field $\psi$ around the time direction, whose length is $2\pi\tau_2$. With $\psi(\sigma^2)=\me^{\sigma^2H}\psi(0)\,\me^{-\sigma^2H}$ and another such field $\chi$, a cyclic permutation gives
+\begin{equation*}
+	\operatorname{Tr}\bigl[\me^{-2\pi\tau_2H}\,\psi(2\pi\tau_2)\,\chi(0)\bigr]=\operatorname{Tr}\bigl[\psi(0)\,\me^{-2\pi\tau_2H}\,\chi(0)\bigr]=\operatorname{Tr}\bigl[\me^{-2\pi\tau_2H}\,\chi(0)\,\psi(0)\bigr] \:.
+\end{equation*}
+In the last form the two fields have changed their order, which costs a minus sign for the time-ordered product, so $\psi(2\pi\tau_2)=-\psi(0)$. The operator $(-1)^F$ anticommutes with $\psi$. If it is inserted, the permutation gives a second minus sign and the field is periodic.
+	\end{proof}
+\end{tcolorbox}
+\noindent To calculate the Faddeev-Popov determinant, the ghosts must have the same periodicity as the coordinate transformations from which they arise, and these are periodic. Therefore, we need
 \begin{align}
 	Z(\tau) &=\operatorname{Tr}\Bigl[(-1)^{F} \exp (2 \pi \mi \tau_{1} P-2 \pi \tau_{2} H)\Bigr] \nonumber \\
 	&=0 \:, \label{7.2.24} 
 \end{align}
-where $(-1)^{F}$ anticommutes with all ghost fields. 
-The trace is zero because the ghost numbers of $\lvert \downarrow \downarrow\rangle$ and $\lvert\uparrow \uparrow\rangle$ are opposite to those of $\lvert \uparrow \downarrow\rangle$ and $\lvert\downarrow \uparrow\rangle$ modulo 2. 
-From the path integral viewpoint, $Z(\tau)$ is zero due to ghost zero modes arising from the moduli and CKVs. 
-They must be saturated by suitable insertions. The simplest non-zero amplitude is 
+where $(-1)^{F}$ anticommutes with all ghost fields. The trace is zero because the ghost numbers of $\lvert \downarrow \downarrow\rangle$ and $\lvert\uparrow \uparrow\rangle$ differ by one modulo 2 from those of $\lvert \uparrow \downarrow\rangle$ and $\lvert\downarrow \uparrow\rangle$, so the four ground states contribute $(1-1)^2=0$.
+
+From the viewpoint of the path integral, $Z(\tau)$ is zero because of the ghost zero modes, which come from the moduli and the CKVs, as we saw in Section~\ref{sec:5.3}. They must be saturated by suitable insertions. The simplest non-zero amplitude is
 \begin{equation}
 	\Bigl\langle c(w_{1}) b(w_{2}) \tilde{c}(\bar{w}_{3}) \tilde{b}(\bar{w}_{4})\Bigr\rangle \:. \label{7.2.25} 
 \end{equation}
-In the operator calculation, we write each field in its mode expansion. Only the $n=0$ terms contribute, since the expectation values of the others vanish as above. 
-Then \eqref{7.2.25} becomes 
+In the operator calculation, we write each field in its mode expansion. Only the $n=0$ terms contribute, since the expectation values of the others vanish as above. The amplitude \eqref{7.2.25} then becomes
 \begin{equation}
 	\operatorname{Tr}\Bigl[(-1)^{F} c_{0} b_{0} \tilde{c}_{0} \tilde{b}_{0} \exp (2 \pi \mi \tau_{1} P-2 \pi \tau_{2} H)\Bigr] \:. \label{7.2.26} 
 \end{equation}
-The operator $c_{0} b_{0} \tilde{c}_{0} \tilde{b}_{0}$ projects onto the ground state $\lvert\uparrow \uparrow\rangle$, so the result is 
+By \eqref{2.7.18}, $c_0b_0\lvert\uparrow\rangle=\lvert\uparrow\rangle$ and $c_0b_0\lvert\downarrow\rangle=0$. The operator $c_{0} b_{0} \tilde{c}_{0} \tilde{b}_{0}$ therefore projects onto the ground state $\lvert\uparrow \uparrow\rangle$, and the result is
 \begin{equation}
 	(q \bar{q})^{1 / 12} \prod_{n=1}^{\infty}|1-q^{n}|^{4}=|\eta(\tau)|^{4} \:. \label{7.2.27} 
 \end{equation}
-Note the sign change in the infinite product comes from $(-1)^{F}$ in the trace. Since the CKVs and quadratic differentials on the torus are constant, \eqref{7.2.27} is independent of the position of the ghost fields. As before, we do not keep track of the overall sign and take it to be positive. 
+The sign in the infinite product has changed because of the $(-1)^{F}$ in the trace. Since the CKVs and the quadratic differentials on the torus are constant, the result \eqref{7.2.27} does not depend on the positions of the ghost fields. As before, we do not keep track of the overall sign and take it to be positive.
+
+The 26 scalars of the bosonic string and the ghosts together give
+\begin{equation*}
+	Z_X(\tau)^{26}\,|\eta(\tau)|^4=(4\pi^2\alpha^\prime\tau_2)^{-13}\,|\eta(\tau)|^{-48} \:.
+\end{equation*}
+The ghosts cancel two of the 26 sets of oscillators, and the 24 transverse oscillators of the light-cone gauge remain.
 
 \subsection*{General CFT} 
-For a general CFT % 
+For a general CFT, the partition function is % 
 \begin{equation}
 	Z(\tau)=\sum_{i} q^{h_{i}-c / 24} \bar{q}^{\tilde{h}_{i}-\tilde{c} / 24}(-1)^{F_{i}} \:, \label{7.2.28} % 
 \end{equation}
-where $i$ runs over all states of the CFT, and $F_{i}$ is the worldsheet fermion number. Invariance under $\tau \rightarrow \tau+1$ requires $h_{i}-\tilde{h}_{i}-\frac{1}{24}(c-\tilde{c})$ to be an integer. % 
-Considering the identity operator, this requires $c-\tilde{c}$ to be a multiple of 24. For general operators, this then requires integer spin % 
+where $i$ runs over all states of the CFT, and $F_{i}$ is the worldsheet fermion number. Modular invariance now becomes a condition on the spectrum. The transformation $\tau\to\tau+1$ rotates the string by a full turn before its ends in time are glued, and a state of spin $h_i-\tilde h_i$ receives the phase $\exp\{2\pi\mi[h_i-\tilde h_i-\frac{1}{24}(c-\tilde c)]\}$. Invariance therefore requires $h_{i}-\tilde{h}_{i}-\frac{1}{24}(c-\tilde{c})$ to be an integer. % 
+For the identity operator, this means that $c-\tilde{c}$ is a multiple of 24. For general operators, it then requires integer spin, % 
 \begin{equation}
 	h_{i}-\tilde{h}_{i} \in \mathds{Z} \:. \label{7.2.29} % 
 \end{equation}
-Incidentally, CFTs where $c-\tilde{c}$ is not a multiple of 24 must also be interesting. They cannot be modular invariant alone, but with suitable projections, they can be integrated into a modular invariant theory. % 
+Incidentally, CFTs in which $c-\tilde{c}$ is not a multiple of 24 are also of interest. They cannot be modular invariant by themselves, but with suitable projections they can be combined into a modular invariant theory, as happens for the fermions of the superstring in Section~\hyperref[sec:10.7]{10.7}. % 
 
-Invariance under $\tau \rightarrow-1 / \tau$ imposes further restrictions on the spectrum. We give one general consequence here, a relation between the states of large $h$ and those of lowest $h$. 
-Consider the partition function with $\tau=\mi \ell$, and let $\ell \rightarrow 0 $; the convergence factor $q=\exp (-2 \pi \ell)$ approaches 1. 
-Thus, the partition function is determined by the density of states at high weight. 
-Using modular invariance, this equals the partition function with $\tau=\mi / \ell $, where the latter's $q=\exp (-2 \pi / \ell)$ approaches 0. 
-Thus, the lowest weight state dominates the sum, which is the identity state with $L_{0}=\tilde{L}_{0}=0$, yielding 
+Invariance under $\tau \rightarrow-1 / \tau$ restricts the spectrum further. We give one general consequence, a relation between the states of large $h$ and those of lowest $h$. At high temperature the many states of high energy dominate. The exchange of the two directions turns the short time into a long one, in which only the ground state survives.
+
+For $\tau=\mi \ell$ and $\ell \rightarrow 0 $, the convergence factor $q=\exp (-2 \pi \ell)$ approaches 1, and the partition function is determined by the density of states at high weight. By modular invariance, it is equal to the partition function with $\tau=\mi / \ell $, and there $q=\exp (-2 \pi / \ell)$ approaches 0. The state of lowest weight dominates the sum. This is the identity state with $L_{0}=\tilde{L}_{0}=0$, which gives
 \begin{equation}
 	Z(\mi \ell) \stackrel{\ell \rightarrow 0}{\approx} \exp \left[\frac{\pi(c+\tilde{c})}{12 \ell}\right] \:. \label{7.2.30} 
 \end{equation}
 The density of states at high weight is thus determined by the central charge. This generalizes the result for free bosons, where $c=\tilde{c}=d$ counts the number of free bosons.\footnote{The result \eqref{7.2.30} holds for compact unitary CFTs. Nonunitary theories usually have operators of negative weight, and their contribution is then larger than that of the identity. In the linear dilaton theory, the central charge depends on $V^{\mu}$ but the density of states does not. The exception arises there because $X^{\mu}$ is noncompact and translation invariance is absent.} 
 
+If $\me^{S}$ is the number of states with weights near $(h,\tilde h)$, the entropy that follows from \eqref{7.2.30} is
+\begin{equation*}
+	S\approx2\pi\sqrt{\frac{ch}{6}}+2\pi\sqrt{\frac{\tilde c\tilde h}{6}} \:.
+\end{equation*}
+This is the entropy of radiation in one dimension, and $c$ counts the massless fields. For the 24 transverse oscillators of the string, one side has $\me^{4\pi\sqrt h}$ states, which is the origin of the limiting temperature in Section~\hyperref[sec:9.8]{9.8}.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		If there are $\me^{S(E)}$ states with $h+\tilde h$ near $E$, then
+\begin{equation*}
+	Z(\mi\ell)\approx\int\dif E\:\me^{S(E)-2\pi\ell E} \:,
+\end{equation*}
+and for small $\ell$ the integral comes from the maximum of the exponent, which must be $\pi(c+\tilde c)/12\ell$ by \eqref{7.2.30}. The entropy is therefore the minimum of $2\pi\ell E+\pi(c+\tilde c)/12\ell$ as a function of $\ell$,
+\begin{equation*}
+	\ell^2=\frac{c+\tilde c}{24E}\quad\Rightarrow\quad S(E)\approx2\pi\sqrt{\frac{(c+\tilde c)E}{6}} \:.
+\end{equation*}
+For the two sides separately, we replace $\tau$ and $\bar\tau$ by $\mi\ell$ and $-\mi\tilde\ell$ with different $\ell$ and $\tilde\ell$. The two parts of the exponent are then independent, and each of them has its own minimum,
+\begin{equation*}
+	2\pi\ell h+\frac{\pi c}{12\ell}\geq2\pi\sqrt{\frac{ch}{6}}\:,\qquad2\pi\tilde\ell\tilde h+\frac{\pi\tilde c}{12\tilde\ell}\geq2\pi\sqrt{\frac{\tilde c\tilde h}{6}} \:.
+\end{equation*}
+Powers of $E$ in front of the exponential are not determined in this approximation.
+	\end{proof}
+\end{tcolorbox}
+
 \subsection*{Theta Functions} 
-The fundamental theta function is 
+The theta function appeared above as a product over images. It is also a sum over charges. If the lowest state of charge $n$ has the weight $\frac12n^2$, the partition function contains $\sum_nq^{n^2/2}z^n$, where $z$ keeps track of the charge. This occurs for the momentum of a string on a circle in Section~\hyperref[sec:8.2]{8.2} and for the fermions of the superstring in Section~\hyperref[sec:10.7]{10.7}.
+
+The basic theta function is
 \begin{equation}
 	\vartheta(\nu, \tau)=\sum_{n=-\infty}^{\infty} \exp (\pi \mi n^{2} \tau+2 \pi \mi n \nu) \:. \label{7.2.31} 
 \end{equation}
-It has periodicities 
+It has the periodicities
 \begin{subequations}  \label{7.2.32}
 	\begin{align}
 		\vartheta(\nu+1, \tau) &= \vartheta(\nu, \tau) \:, \label{7.2.32a}  \\
 		\vartheta(\nu+\tau, \tau) &= \exp (-\pi \mi \tau-2 \pi \mi \nu) \vartheta(\nu, \tau) \:, \label{7.2.32b} 
 	\end{align}
 \end{subequations}
-which determine it up to normalization. Under modular transformations 
+which determine it up to normalization. A holomorphic function that is periodic in both directions is constant, so an exponential factor in one direction is the least that a non-trivial function needs.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		By \eqref{7.2.32a}, a holomorphic function with these periodicities is a Fourier series $\sum_nc_n\me^{2\pi\mi n\nu}$. We insert it into \eqref{7.2.32b} and compare the coefficients of $\me^{2\pi\mi n\nu}$:
+		\begin{equation*}
+			c_n\,\me^{2\pi\mi n\tau}=\me^{-\pi\mi\tau}c_{n+1}\quad\Rightarrow\quad c_{n+1}=\me^{\pi\mi(2n+1)\tau}c_n\quad\Rightarrow\quad c_n=c_0\,\me^{\pi\mi n^2\tau} \:.
+		\end{equation*}
+		The function is therefore $c_0$ times the sum \eqref{7.2.31}, $c_0\,\vartheta(\nu,\tau)$.
+	\end{proof}
+\end{tcolorbox}
+\noindent Under modular transformations
 \begin{subequations} \label{7.2.33}
 	\begin{align}
 		\vartheta(\nu, \tau+1) &= \vartheta(\nu + 1/2, \tau) \:, \label{7.2.33a} \\
 		\vartheta(\nu/\tau, -1/\tau) &=(-\mi \tau)^{1 / 2} \exp (\pi \mi \nu^{2} / \tau) \vartheta(\nu, \tau) \:. \label{7.2.33b} 
 	\end{align}
 \end{subequations}
-Aside from the periodicity \eqref{7.2.32}, the theta function has only one zero at $\nu=\frac{1}{2}(1+\tau)$. It can also be written as an infinite product 
+The first relation holds because $\me^{\pi\mi n^2}=\me^{\pi\mi n}$. The second one follows from Poisson resummation, which writes a sum over integers as a sum of Fourier integrals,
+\begin{equation*}
+	\sum_{n=-\infty}^{\infty}f(n)=\sum_{m=-\infty}^{\infty}\int_{-\infty}^{\infty}\dif x\:f(x)\,\me^{2\pi\mi mx} \:.
+\end{equation*}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The function $\sum_n\delta(x-n)$ has period 1, and all its Fourier coefficients are equal to 1,
+		\begin{equation*}
+			\sum_{n=-\infty}^{\infty}\delta(x-n)=\sum_{m=-\infty}^{\infty}\me^{2\pi\mi mx} \:.
+		\end{equation*}
+		Multiplication by $f(x)$ and integration over $x$ give the resummation formula. We use it for $f(x)=\exp(\pi\mi\tau x^2+2\pi\mi\nu x)$:
+		\begin{align*}
+			\vartheta(\nu,\tau)&\eqs{1}\sum_{m=-\infty}^{\infty}\int_{-\infty}^{\infty}\dif x\:\exp\bigl[\pi\mi\tau x^2+2\pi\mi(\nu+m)x\bigr]\\
+			&\eqs{2}(-\mi\tau)^{-1/2}\sum_{m=-\infty}^{\infty}\exp\Bigl[-\frac{\pi\mi(\nu+m)^2}{\tau}\Bigr]\\
+			&\eqs{3}(-\mi\tau)^{-1/2}\,\me^{-\pi\mi\nu^2/\tau}\sum_{m=-\infty}^{\infty}\exp\Bigl[\pi\mi m^2\Bigl(-\frac1\tau\Bigr)+2\pi\mi m\,\frac{\nu}{\tau}\Bigr] \:.
+		\end{align*}
+		At (1), the resummation formula was used for the sum \eqref{7.2.31}. At (2), we completed the square, and the Gaussian integral converges because $\operatorname{Im}\tau>0$. At (3), the square was expanded and $m$ was replaced by $-m$. The last sum is $\vartheta(\nu/\tau,-1/\tau)$, which gives \eqref{7.2.33b}. For a string on a circle, $n$ is the momentum and $m$ the number of times that the string winds around the circle on its way through the Euclidean time.
+	\end{proof}
+\end{tcolorbox}
+Up to the periodicities \eqref{7.2.32}, the theta function has only one zero, at $\nu=\frac{1}{2}(1+\tau)$.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The integral of $\dif\ln\vartheta/2\pi\mi$ around the parallelogram with the corners $0,1,1+\tau,\tau$ counts the zeros inside. The contributions of the two sides that differ by $\nu\to\nu+1$ cancel. Those of the lower and the upper edge do not, because of the factor in \eqref{7.2.32b}:
+		\begin{equation*}
+			\frac{1}{2\pi\mi}\int_0^1\dif\nu\:\partial_\nu\bigl[\ln\vartheta(\nu,\tau)-\ln\vartheta(\nu+\tau,\tau)\bigr]=\frac{1}{2\pi\mi}\int_0^1\dif\nu\:2\pi\mi=1 \:.
+		\end{equation*}
+
+		At $\nu=\frac12(1+\tau)$ the sum \eqref{7.2.31} becomes $\sum_n(-1)^n\exp[\pi\mi n(n+1)\tau]$. The terms $n$ and $-n-1$ have the same exponent and opposite signs, so they cancel in pairs.
+	\end{proof}
+\end{tcolorbox}
+
+The theta function can also be written as an infinite product,
 \begin{equation}
 	\vartheta(\nu, \tau)=\prod_{m=1}^{\infty}(1-q^{m})(1+z q^{m-1 / 2})(1+z^{-1} q^{m-1 / 2}) \:, \label{7.2.34} 
 \end{equation}
-where 
+where
 \begin{equation}
 	q=\exp (2 \pi \mi \tau), \quad z=\exp (2 \pi \mi\nu) \:. \label{7.2.35} 
 \end{equation}
+The product shows the zeros. Its physical meaning appears if we write it as
+\begin{equation*}
+	\underbrace{\prod_{m=1}^{\infty}\bigl(1+zq^{m-1/2}\bigr)\bigl(1+z^{-1}q^{m-1/2}\bigr)}_{\text{fermions}}
+	=\underbrace{\sum_{n=-\infty}^{\infty}q^{n^2/2}z^n}_{\text{charge of the boson}}\;\underbrace{\prod_{m=1}^{\infty}\frac{1}{1-q^m}}_{\text{oscillators of the boson}} \:.
+\end{equation*}
+On the left, a particle of charge $+1$ and an antiparticle of charge $-1$ can each occupy the energy $m-\frac12$ once. The right side counts the same states by their total charge and by the excitations above the lowest state of this charge, as in Figure~\ref{fig:7.2b}, and it is the partition function of a boson. The equality of the two spectra is the bosonization of Section~\hyperref[sec:10.3]{10.3}.
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.78\textwidth]{figure/fig_7_2b.pdf}\\
+		\caption{States of a complex fermion with the energy levels $\pm\frac12,\pm\frac32,\dots$, where filled levels are blue. (a) The ground state. (b) The lowest state of charge 3. (c) An excited state, with two particles raised by two levels and by one level.}\label{fig:7.2b}
+	\end{center}
+\end{figure}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		\emph{Counting by levels.} An antiparticle of energy $m-\frac12$ is an empty level at $-(m-\frac12)$. Every particle and antiparticle state is empty or occupied, so with the charge $Q$ and the energy $E$ of a state
+		\begin{equation*}
+			\sum_{\text{states}}z^Qq^E=\prod_{m=1}^{\infty}\bigl(1+zq^{m-1/2}\bigr)\bigl(1+z^{-1}q^{m-1/2}\bigr) \:.
+		\end{equation*}
 
-We often need the asymptotic behavior of theta functions as $q \rightarrow 0$ or $q \rightarrow 1$. $q \rightarrow 0$ can be read immediately from the product or sum. The behavior at $q \rightarrow 1$ is less obvious, because infinitely many terms contribute, but it can be obtained from the modular transformation $\tau \rightarrow-1 / \tau$, which relates the two limits via $q \rightarrow \exp \left(4 \pi^{2} / \ln q\right)$. 
-It is often useful to define theta functions with characteristics 
+		\emph{Counting by charge.} In the lowest state of charge $Q>0$, the first $Q$ positive levels are filled, and its energy is
+		\begin{equation*}
+			\sum_{j=1}^{Q}\Bigl(j-\frac12\Bigr)=\frac{Q^2}{2} \:.
+		\end{equation*}
+		For $Q<0$ the first $|Q|$ negative levels are empty, with the same result. Every other state of this charge is obtained in exactly one way. We raise the highest particle by $n_1$ levels, the next one by $n_2$ levels, and so on, where $n_1\geq n_2\geq\dots\geq0$ because the particles keep their order. The additional energy is $N=n_1+n_2+\dots$, and the number of states is the number of ways to write $N$ as a sum of positive integers. This is also the number of states at level $N$ of oscillators $\alpha_{-1},\alpha_{-2},\dots$, which is the coefficient of $q^N$ in $\prod_m(1-q^m)^{-1}$. Hence
+		\begin{equation*}
+			\sum_{\text{states}}z^Qq^E=\sum_{Q=-\infty}^{\infty}z^Qq^{Q^2/2}\;\prod_{m=1}^{\infty}\frac{1}{1-q^m} \:.
+		\end{equation*}
+		If we set the two results equal and multiply by $\prod_m(1-q^m)$, we obtain \eqref{7.2.34}, which is known as Jacobi's triple product.
+	\end{proof}
+\end{tcolorbox}
+
+We often need the asymptotic behavior of the theta functions for $q \rightarrow 0$ or $q \rightarrow 1$. The behavior for $q \rightarrow 0$ can be read off from the product or the sum. For $q \rightarrow 1$ it is less obvious, because infinitely many terms contribute, but it follows from the modular transformation $\tau \rightarrow-1 / \tau$, which relates the two limits by $q \rightarrow \exp \left(4 \pi^{2} / \ln q\right)$. For example, for $\tau=\mi t$ with $t\to0$,
+\begin{equation*}
+	\vartheta(0,\mi t)=t^{-1/2}\,\vartheta(0,\mi/t)=t^{-1/2}\bigl(1+2\me^{-\pi/t}+\dots\bigr) \:.
+\end{equation*}
+It is often useful to define theta functions with characteristics,
 \begin{align}
 	\vartheta\bigl[\!\begin{smallmatrix} a\\b\end{smallmatrix}\!\bigr]
 	(\nu, \tau) &=\exp \Bigl[\pi \mi a^{2} \tau+2 \pi \mi a(\nu+b)\Bigr] \vartheta(\nu+a \tau+b, \tau)  \nonumber \\
 	&=\sum_{n=-\infty}^{\infty} \exp \Bigl[\pi \mi(n+a)^{2} \tau+2 \pi \mi(n+a)(\nu+b)\Bigr] \:. \label{7.2.36} 
 \end{align}
-Other common notations are 
+The characteristic $a$ shifts the charges, $n\to n+a$, and $b$ gives each state a phase that depends on its charge. For the fermion of Figure~\ref{fig:7.2b}, the levels are half-integers for $a=0$ (antiperiodic along the string) and integers for $a=\frac12$ (periodic). The value $b=\frac12$ inserts $(-1)^F$ into the trace and does the same for the time direction. Other common notations are
 \begin{subequations} \label{7.2.37}
 	\begin{align}
 		\vartheta_{00}(\nu, \tau)&=\vartheta_{3}(\nu \vert \tau)= 
@@ -467,7 +694,7 @@ Other common notations are
 		=-\mi \sum_{n=-\infty}^{\infty}(-1)^{n} q^{(n-1 / 2)^{2} / 2} z^{n-1 / 2} \:. \label{7.2.37d} 
 	\end{align}
 \end{subequations}
-Product representations: 
+Their product representations are
 \begin{subequations} \label{7.2.38}
 	\begin{align}
 		\vartheta_{00}(\nu, \tau) &= \prod_{m=1}^{\infty}(1-q^{m})(1+z q^{m-1/2})(1+z^{-1} q^{m-1/2}) \:, \label{7.2.38a} \\ 
@@ -475,10 +702,29 @@ Product representations:
 		\vartheta_{10}(\nu, \tau) &= 2 \exp (\pi \mi \tau / 4) \cos \pi \nu 
 		\prod_{m=1}^{\infty}(1-q^{m})(1+z q^{m})(1+z^{-1} q^{m}) \:, \label{7.2.38c} \\
 		\vartheta_{11}(\nu, \tau) &= -2 \exp (\pi \mi \tau / 4) \sin \pi \nu 
-		\prod_{m=1}^{\infty}(1-q^{m})(1-z q^{m})(1-z^{-1} q^{m})  \:. \label{7.2.38d} 
-	\end{align}	
+		\prod_{m=1}^{\infty}(1-q^{m})(1-z q^{m})(1-z^{-1} q^{m})  \:. \label{7.2.38d}
+	\end{align}
 \end{subequations}
-Modular transformations 
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For $\vartheta_{10}$, the shift $\nu\to\nu+\frac12\tau$ in \eqref{7.2.36} means $z\to zq^{1/2}$ in \eqref{7.2.34}. The factor $1+z^{-1}$ that arises for $m=1$ combines with the prefactor to $\me^{\pi\mi\nu}(1+z^{-1})=2\cos\pi\nu$, and
+		\begin{equation*}
+			\vartheta_{10}(\nu,\tau)=2\,\me^{\pi\mi\tau/4}\cos\pi\nu\prod_{m=1}^{\infty}(1-q^m)(1+zq^m)(1+z^{-1}q^m)\:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The sums and products show the zeros and the behavior for small $q$:
+\begin{equation*}
+	\renewcommand{\arraystretch}{1.3}
+	\begin{array}{lccl}
+		& \text{zero, modulo }1\text{ and }\tau & \nu\to-\nu & \text{small }q\\ \hline
+		\vartheta_{00} & \frac12(1+\tau) & \text{even} & \vartheta_{00}(0,\tau)=1+2q^{1/2}+\dots\\
+		\vartheta_{01} & \frac12\tau & \text{even} & \vartheta_{01}(0,\tau)=1-2q^{1/2}+\dots\\
+		\vartheta_{10} & \frac12 & \text{even} & \vartheta_{10}(0,\tau)=2q^{1/8}(1+q+\dots)\\
+		\vartheta_{11} & 0 & \text{odd} & \vartheta_{11}(\nu,\tau)=-2q^{1/8}\sin\pi\nu\,(1+\dots)
+	\end{array}
+\end{equation*}
+The modular transformations are
 \begin{subequations} \label{7.2.39}
 	\begin{align}
 		\vartheta_{00}(\nu, \tau+1) &= \vartheta_{01}(\nu, \tau)  \:, \label{7.2.39a} \\
@@ -487,101 +733,166 @@ Modular transformations
 		\vartheta_{11}(\nu, \tau+1) &= \exp (\pi \mi / 4) \vartheta_{11}(\nu, \tau) \:, \label{7.2.39d}
 	\end{align}
 \end{subequations}
-and 
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In the sums for $\vartheta_{10}$ and $\vartheta_{11}$, each term contains $\exp[\pi\mi(n-\frac12)^2\tau]$. Since $(n-\frac12)^2=n(n-1)+\frac14$ and $n(n-1)$ is even, every term gets the same phase $\me^{\pi\mi/4}$, so $\vartheta_{10}(\nu,\tau+1)=\me^{\pi\mi/4}\,\vartheta_{10}(\nu,\tau)$ and $\vartheta_{11}(\nu,\tau+1)=\me^{\pi\mi/4}\,\vartheta_{11}(\nu,\tau)$.
+	\end{proof}
+\end{tcolorbox}
+\noindent and
 \begin{subequations} \label{7.2.40}
 	\begin{align}
 		\vartheta_{00}(\nu/\tau,-1 / \tau) &= (-\mi \tau)^{1/2} \exp(\pi \mi \nu^{2}/\tau) \vartheta_{00}(\nu, \tau) \:, \label{7.2.40a} \\
 		\vartheta_{01}(\nu/\tau,-1 / \tau) &= (-\mi \tau)^{1/2} \exp(\pi \mi \nu^{2}/\tau) \vartheta_{10}(\nu, \tau) \:, \label{7.2.40b} \\
 		\vartheta_{10}(\nu/\tau,-1 / \tau) &= (-\mi \tau)^{1/2} \exp(\pi \mi \nu^{2}/\tau) \vartheta_{01}(\nu, \tau) \:, \label{7.2.40c} \\
-		\vartheta_{11}(\nu/\tau,-1 / \tau) &=-\mi(-\mi \tau)^{1/2} \exp(\pi \mi \nu^{2}/\tau) \vartheta_{11}(\nu, \tau) \:. \label{7.2.40d} 
+		\vartheta_{11}(\nu/\tau,-1 / \tau) &=-\mi(-\mi \tau)^{1/2} \exp(\pi \mi \nu^{2}/\tau) \vartheta_{11}(\nu, \tau) \:. \label{7.2.40d}
 	\end{align}
 \end{subequations}
-We will encounter these functions more frequently in superstrings. 
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		From \eqref{7.2.36}, $\vartheta_{01}(\nu,\tau)=\vartheta(\nu+\frac12,\tau)$. Then
+		\begin{align*}
+			\vartheta_{01}\Bigl(\frac\nu\tau,-\frac1\tau\Bigr)=\vartheta\Bigl(\frac{\nu+\tau/2}{\tau},-\frac1\tau\Bigr)
+			&\eqs{1}(-\mi\tau)^{1/2}\exp\Bigl[\frac{\pi\mi(\nu+\tau/2)^2}{\tau}\Bigr]\,\vartheta\Bigl(\nu+\frac\tau2,\tau\Bigr)\\
+			&\eqs{2}(-\mi\tau)^{1/2}\,\me^{\pi\mi\nu^2/\tau}\;\underbrace{\me^{\pi\mi\tau/4+\pi\mi\nu}\,\vartheta\Bigl(\nu+\frac\tau2,\tau\Bigr)}_{\vartheta_{10}(\nu,\tau)} \:.
+		\end{align*}
+		At (1), \eqref{7.2.33b} was used with $\nu+\frac12\tau$ in the place of $\nu$. At (2), the square was expanded. This is \eqref{7.2.40b}.
 
-Theta functions satisfy Jacobi's ``abstruse identity'', which is a special case of the Riemann quartic identity 
+		In \eqref{7.2.40d} we have $a=b=\frac12$. The argument is $\frac{1}{\tau}(\nu-\frac12+\frac\tau2)$, and the same steps lead to $\vartheta(\nu-\frac12+\frac\tau2,\tau)=\vartheta(\nu+\frac12+\frac\tau2,\tau)$. The exponents without this function are
+		\begin{equation*}
+			\underbrace{-\frac{\pi\mi}{4\tau}+\pi\mi\Bigl(\frac\nu\tau+\frac12\Bigr)}_{\text{from }\eqref{7.2.36}\text{ at }-1/\tau}+\underbrace{\frac{\pi\mi}{\tau}\Bigl(\nu-\frac12+\frac\tau2\Bigr)^2}_{\text{from }\eqref{7.2.33b}}
+			=\frac{\pi\mi\nu^2}{\tau}+\underbrace{\frac{\pi\mi\tau}{4}+\pi\mi\Bigl(\nu+\frac12\Bigr)}_{\text{from }\eqref{7.2.36}\text{ at }\tau}-\frac{\pi\mi}{2} \:,
+		\end{equation*}
+		and $\me^{-\pi\mi/2}=-\mi$ is the additional factor in \eqref{7.2.40d}. The other formulas follow in the same way.
+	\end{proof}
+\end{tcolorbox}
+\noindent The transformation $\tau\to-1/\tau$ exchanges the periodicities along the string and in time, so $\vartheta_{01}\leftrightarrow\vartheta_{10}$. We will meet these functions more often in the superstring, in particular in the partition functions of Section~\hyperref[sec:10.7]{10.7} and in the interaction of D-branes in Section~\hyperref[sec:13.4]{13.4}.
+
+
+Theta functions satisfy Jacobi's ``abstruse identity'', a special case of the Riemann quartic identity,
 \begin{equation}
 	\vartheta_{00}^{4}(0, \tau)-\vartheta_{01}^{4}(0, \tau)-\vartheta_{10}^{4}(0, \tau)=0 \:. \label{7.2.41}
 \end{equation}
-Also note 
+In the superstring, the first two terms count the spacetime bosons and the third one the spacetime fermions. Their numbers are thus equal at every mass level, as supersymmetry requires.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The Riemann identity for four arguments $\nu_a$ is
+		\begin{equation*}
+			\frac12\Bigl[\prod_{a=1}^4\vartheta_{00}(\nu_a,\tau)-\prod_{a=1}^4\vartheta_{01}(\nu_a,\tau)-\prod_{a=1}^4\vartheta_{10}(\nu_a,\tau)+\prod_{a=1}^4\vartheta_{11}(\nu_a,\tau)\Bigr]=\prod_{a=1}^4\vartheta_{11}(\nu_a^\prime,\tau) \:,
+		\end{equation*}
+		where $\nu^\prime=M\nu$ with
+		\begin{equation*}
+			M=\frac12\begin{bmatrix}1&1&1&1\\1&1&-1&-1\\1&-1&1&-1\\1&-1&-1&1\end{bmatrix}\:,\qquad M=M^{T}\:,\quad M^2=1 \:.
+		\end{equation*}
+
+		\emph{Left side.} A product of four sums is a sum over vectors $l=(l_1,l_2,l_3,l_4)$, in which every term contains $q^{l\cdot l/2}\me^{2\pi\mi\,l\cdot\nu}$. In the first two products all $l_a$ are integers, in the last two all are half-integers. With $s=l_1+l_2+l_3+l_4$, which is an integer in both cases, the second and the fourth product have the additional factor $(-1)^s$. The left side is therefore
+		\begin{equation*}
+			\sum_{l_a\in\mathds{Z},\;s\text{ odd}}q^{l\cdot l/2}\me^{2\pi\mi\,l\cdot\nu}-\sum_{l_a\in\mathds{Z}+\frac12,\;s\text{ odd}}q^{l\cdot l/2}\me^{2\pi\mi\,l\cdot\nu} \:.
+		\end{equation*}
+
+		\emph{Right side.} This is the sum of $(-1)^sq^{l\cdot l/2}\me^{2\pi\mi\,l\cdot\nu^\prime}$ over half-integers $l_a$. With $l^\prime=Ml$, we have $l\cdot\nu^\prime=l^\prime\cdot\nu$ and $l^\prime\cdot l^\prime=l\cdot l$. The components of $l^\prime$ are $l_1^\prime=\frac12s$ and three others that differ from it by integers, for example $l_2^\prime=l_1^\prime-l_3-l_4$. Their sum is $2l_1$, which is odd. For even $s$ all $l^\prime_a$ are thus integers, with the sign $(-1)^s=+1$, and for odd $s$ they are half-integers, with the sign $-1$. Because $M^2=1$, every vector on the left side is reached exactly once, so the two sides are equal.
+
+		For $\nu_a=0$, the terms with $\vartheta_{11}(0,\tau)=0$ drop out and \eqref{7.2.41} remains. The shortest vectors are the 8 vectors $(\pm1,0,0,0),\dots$ and the 8 vectors $(\pm\frac12,\pm\frac12,\pm\frac12,\pm\frac12)$ with odd $s$. They are the weights of the vector and of a spinor representation of $SO(8)$ (appendix~\hyperref[cha:B]{B}), to which the massless bosons and fermions of the superstring belong.
+	\end{proof}
+\end{tcolorbox}
+We also note that
 \begin{equation}
 	\vartheta_{11}(0, \tau)=0 \:. \label{7.2.42} 
 \end{equation}
-Finally, the Dedekind eta function is 
+Finally, the Dedekind eta function is
 \begin{equation}
 	\eta(\tau)=q^{1 / 24} \prod_{m=1}^{\infty}(1-q^{m})=\left[\frac{\partial_{\nu} \vartheta_{11}(0, \tau)}{-2 \pi}\right]^{1/3} \:. \label{7.2.43} 
 \end{equation}
-Modular transformations 
+The second form follows from \eqref{7.2.38d}, which gives $\vartheta_{11}(\nu,\tau)=-2\pi\nu\,q^{1/8}\prod_m(1-q^m)^3+O(\nu^3)=-2\pi\nu\,\eta(\tau)^3+O(\nu^3)$. The modular transformations are
 \begin{subequations} \label{7.2.44}
 	\begin{align}
 		\eta(\tau+1) &=\exp (\mi \pi / 12) \eta(\tau)  \:, \label{7.2.44a} \\
 		\eta(-1 / \tau) &=(-\mi \tau)^{1 / 2} \eta(\tau) \:. \label{7.2.44b} 
 	\end{align}
 \end{subequations}
+The first is the phase of $q^{1/24}$, and the second follows from \eqref{7.2.40d}.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We differentiate \eqref{7.2.40d} with respect to $\nu$ at $\nu=0$ and insert \eqref{7.2.43}:
+\begin{equation*}
+	\frac1\tau\,\eta(-1/\tau)^3=-\mi\,(-\mi\tau)^{1/2}\,\eta(\tau)^3\quad\Rightarrow\quad\eta(-1/\tau)^3=(-\mi\tau)^{3/2}\,\eta(\tau)^3 \:.
+\end{equation*}
+The cube root is unique because $\eta(-1/\tau)=\eta(\tau)$ at $\tau=\mi$.
+	\end{proof}
+\end{tcolorbox}
+\noindent For $\tau=\mi t$, the two limits of $\eta$ are
+\begin{equation*}
+	\eta(\mi t)\approx\me^{-\pi t/12}\quad\text{for }t\to\infty\:,\qquad\eta(\mi t)=t^{-1/2}\,\eta(\mi/t)\approx t^{-1/2}\,\me^{-\pi/12t}\quad\text{for }t\to0 \:.
+\end{equation*}
+The second one is the growth in \eqref{7.2.30}.
 
 \section{\texorpdfstring{Torus Amplitudes}{7.3 Torus Amplitudes}} \label{sec:7.3} 
-We now apply the general result \eqref{5.3.9} to the torus: expressing string scattering amplitudes as integrals with ghost and vertex operator insertions. Two CKVs require one vertex operator to be fixed, so 
+We now apply the general result \eqref{5.3.9}, which gives the string amplitude as an integral with ghost and vertex operator insertions, to the torus. A particle in a loop leads to a divergent integral, because the loop can be arbitrarily short. We want to know what happens to this region when the particle is replaced by a closed string. The torus has two CKVs, which fix the position of one vertex operator, so
 \begin{align}
 	&S_{T^{2}}(1 ; 2 ; \ldots ; n)  \nonumber \\
 	&\quad=\frac{1}{2} \int_{F_{0}} \dif \tau \dif \bar{\tau} \:
 	\biggl\langle B \tilde{B} \tilde{c} c \mathscr{V}_{1}(w_{1}, \bar{w}_{1}) 
 	\prod_{i=2}^{n} \int \dif w_{i} \dif \bar{w}_{i} \: \mathscr{V}_{i}(w_{i}, \bar{w}_{i})\biggr\rangle_{T^{2}} \:. \label{7.3.1} 
 \end{align}
-The fundamental region $F_{0}$ is the same as discussed in section \ref{sec:5.1}, and the $\frac{1}{2}$ comes from $w \rightarrow-w$. As with complex field variables, $\dif \tau \dif \bar{\tau}=2 \dif \tau_{1} \dif \tau_{2}$, where $\tau=\tau_{1}+\mi \tau_{2}$. 
-The ghost insertion for $\dif \tau$ is 
+The fundamental region $F_{0}$ was found in Section~\ref{sec:5.1}. The factor $\frac{1}{2}$ comes from $w \rightarrow-w$, or $w\to2w_1-w$ if the first vertex operator is to stay in its place, which remains a symmetry of the torus. As usual for complex variables, $\dif \tau \dif \bar{\tau}=2 \dif \tau_{1} \dif \tau_{2}$, where $\tau=\tau_{1}+\mi \tau_{2}$. The ghost insertion for $\dif \tau$ is
 \begin{align}
 	B=\frac{1}{4 \pi}(b, \partial_{\tau} g) &=\frac{1}{2 \pi} \int \dif^{2} w \: b_{w w}(w) \partial_{\tau} g_{\bar{w} \bar{w}} \nonumber \\
 	&=\frac{\mi}{4 \pi \tau_{2}} \int \dif^{2} w \: b_{w w}(w) \nonumber \\
 	& \rightarrow 2 \pi \mi b_{w w}(0) \:. \label{7.3.2} 
 \end{align}
-We used \eqref{7.2.13} for the $\tau$-derivative of the metric. In the last line, we used the fact that the ghost path integral \eqref{7.2.27} is position-independent to carry out the $w$ integration. Recall that $\dif^{2} w=2 \dif \sigma^{1} \dif \sigma^{2}$ and $g_{w \bar{w}}=\frac{1}{2}$. 
+We have used \eqref{7.2.13} for the $\tau$-derivative of the metric, $\partial_\tau g_{\bar w\bar w}=\mi/2\tau_2$. The ghost path integral \eqref{7.2.27} does not depend on the position, so in the last line the integral over $w$ only gives the area, $\int\dif^2w=8\pi^2\tau_2$. Recall that $\dif^{2} w=2 \dif \sigma^{1} \dif \sigma^{2}$ and $g_{w \bar{w}}=\frac{1}{2}$.
 
-The CKG is composed of translations of the torus. Since this group has a finite volume, we do not need to fix it; we can rewrite the amplitude to integrate over all vertex operators and then divide by the volume of the CKG. CKVs are constant, so the expectation value in \eqref{7.3.1} is independent of the position of $c$: we can move $c$ away from $w_{1}$ and place them at some fixed location. For vertex operators, translation invariance implies the amplitude is invariant under $w_{i} \rightarrow w_{i}+w$. 
-Average over this translation: 
+The CKG consists of the translations of the torus. This group has a finite volume, so there is no need to fix it. We can integrate over the positions of all vertex operators instead and divide by the volume of the CKG. The CKVs are constant, so the expectation value in \eqref{7.3.1} does not depend on the positions of the $c$ ghosts, and we can move them away from $w_{1}$ to some fixed position. For the vertex operators, translation invariance means that the amplitude does not change under $w_{i} \rightarrow w_{i}+w$. We average over these translations with
 \begin{equation}
 	\int \frac{\dif w \dif \bar{w}}{2(2 \pi)^{2} \tau_{2}} \:, \label{7.3.3} 
 \end{equation}
-where the denominator is the area of the torus, which is the volume of the CKG. 
-Using \eqref{7.3.2} and \eqref{7.3.3}, the amplitude becomes 
+where the denominator is the area of the torus, which is the volume of the CKG. With \eqref{7.3.2} and \eqref{7.3.3}, the amplitude becomes
 \begin{align}
 	&S_{T^{2}}(1 ; 2 ; \ldots ; n) \nonumber \\
 	&\quad=\int_{F_{0}} \frac{\dif \tau \dif \bar{\tau}}{4 \tau_{2}} 
 	\biggl\langle b(0) \tilde{b}(0) \tilde{c}(0) c(0) \prod_{i=1}^{n} \int \dif w_{i} \dif \bar{w}_{i}\: 
 	\mathscr{V}_{i}(w_{i}, \bar{w}_{i})\biggr\rangle_{T^{2}} \:. \label{7.3.4} 
 \end{align}
-Now all vertex operators have equal status. 
+Now all vertex operators are on an equal footing.
 \begin{tcolorbox}
 	\begin{remark}
-		The factor $(4\tau_{2})^{-1}$ in \eqref{7.3.4} comes from $1/2$ in \eqref{7.3.1}, $(2\pi)^{-2}$ in \eqref{7.3.2}, and $(2(2\pi )^2 \tau _2 )^{-1}$ in \eqref{7.3.3}.
+		The factor $(4\tau_{2})^{-1}$ in \eqref{7.3.4} is the product of $\frac12$ in \eqref{7.3.1}, $|2\pi\mi|^{2}=(2\pi)^2$ from \eqref{7.3.2} and its conjugate, and $[2(2\pi )^2 \tau _2 ]^{-1}$ in \eqref{7.3.3}.
 	\end{remark}
 \end{tcolorbox}
 
-Without the intermediate step of fixing vertex operators, \eqref{7.3.4} can also be derived directly; even without vertex operators, it holds: 
+The form \eqref{7.3.4} can also be derived directly, without first fixing a vertex operator, and it holds even when there are no vertex operators:
 \begin{equation}
 	Z_{T^{2}}=\int_{F_{0}} \frac{\dif \tau \dif \bar{\tau}}{4 \tau_{2}} \:
 	\Bigl\langle b(0) \tilde{b}(0) \tilde{c}(0) c(0)\Bigr\rangle_{T^{2}} \:. \label{7.3.5} 
 \end{equation}
-This vacuum amplitude is quite interesting and will be our main goal of study. It not only reveals that the UV behavior of string theory differs from field theory, but also has significant physical meaning itself. 
+This vacuum amplitude will be our main subject. It shows the essential difference between the ultraviolet behavior of string theory and of field theory, and it has a physical meaning of its own, the energy density of the vacuum.
 
-For 26 flat spacetime dimensions, the path integrals of matter and ghost fields in \eqref{7.3.5} were calculated in the previous section, yielding 
+For 26 flat spacetime dimensions, the matter and ghost path integrals in \eqref{7.3.5} were calculated in the previous section, and the result is
 \begin{equation}
 	Z_{T^{2}}=\mi V_{26} \int_{F_{0}} \frac{\dif \tau \dif \bar{\tau}}{4 \tau_{2}} \: 
-	(4 \pi^{2} \alpha^{\prime} \tau_{2})^{-13}|\eta(\tau)|^{-48} \:. \label{7.3.6} 
+	(4 \pi^{2} \alpha^{\prime} \tau_{2})^{-13}|\eta(\tau)|^{-48} \:. \label{7.3.6}
 \end{equation}
-This amplitude has an important property: modular invariance. According to \eqref{7.2.44}, $\tau_{2}|\eta(\tau)|^{4}$ is modular invariant, and it is easy to verify that 
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		By \eqref{7.2.9}, $[Z_{X}(\tau)]^{26}=(4 \pi^{2} \alpha^{\prime} \tau_{2})^{-13}|\eta(\tau)|^{-52}$, and by \eqref{7.2.27}, $\langle c b \tilde{c} \tilde{b}\rangle=|\eta(\tau)|^{4}$. The product $(4\pi^2\alpha^\prime\tau_2)^{-13}|\eta(\tau)|^{-48}$ is the integrand of \eqref{7.3.6}.
+	\end{proof}
+\end{tcolorbox}
+\noindent This amplitude has an important property, modular invariance. The integral must not depend on the choice of the fundamental region, because $\tau$, $\tau+1$ and $-1/\tau$ describe the same torus. By \eqref{7.2.44}, the product $\tau_{2}|\eta(\tau)|^{4}$ is modular invariant, and it is easy to verify that
 \begin{equation}
 	\frac{\dif \tau \dif \bar{\tau}}{\tau_{2}^{2}} \label{7.3.7} 
 \end{equation}
-is also modular invariant. Note that the exponent $-48$ comes from 24 sets of left-moving and 24 sets of right-moving oscillators. Ghost contributions cancel two sets of oscillators, leaving only the transverse mode contributions. By including the expectation value \eqref{7.2.4} of the vertex operators and integrating over their positions, we get the $n$-tachyon amplitude. 
-\begin{tcolorbox}
-	\begin{itemize}
-		\item 
-		According to \eqref{7.2.9}, $[Z_{X}(\tau)]^{26}=(4 \pi^{2} \alpha^{\prime} \tau_{2})^{-13}|\eta(\tau)|^{-52}$, and according to \eqref{7.2.27}, $\langle c b \tilde{c} \tilde{b}\rangle=|\eta(\tau)|^{4}$. Multiplying them gives \eqref{7.3.6}. 
-		\item Regarding modular invariance, the invariance under $\tau\to\tau+1$ is trivial. Under $\tau\to -1/\tau$, we have $\tau_{2}\to \tau_{2}/|\tau|^{2}$ and $\dif \tau \to (-\tau^{-2})\dif\tau$, which gives the modular invariance of \eqref{7.3.7}. 
-	\end{itemize}
+is modular invariant as well.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The measure \eqref{7.3.7} does not change under $\tau\to\tau+1$. Under $\tau\to -1/\tau$, we have $\tau_{2}\to \tau_{2}/|\tau|^{2}$ and $\dif \tau \to \tau^{-2}\dif\tau$, and the powers of $|\tau|$ cancel:
+		\begin{equation*}
+			\frac{\dif\tau\dif\bar\tau}{\tau_2^2}\;\to\;\frac{|\tau|^{-4}\,\dif\tau\dif\bar\tau}{|\tau|^{-4}\,\tau_2^2}=\frac{\dif\tau\dif\bar\tau}{\tau_2^2}\:.
+		\end{equation*}
+	\end{proof}
 \end{tcolorbox}
+\noindent The integrand is made of these two, $\tau_2^{-1}\cdot\tau_2^{-13}|\eta|^{-48}=\tau_2^{-2}\,(\tau_2|\eta|^4)^{-12}$. The exponent $-48$ comes from the 24 left-moving and 24 right-moving sets of oscillators. The ghosts cancel two sets, and only the transverse oscillators are left. The amplitude of $n$ tachyons follows if we include the expectation value \eqref{7.2.4} of the vertex operators and integrate over their positions.
 
-For a general CFT, the path integral on the torus is expressed by the trace in \eqref{7.2.28}. 
-As long as there are $d \geq 2$ non-compact flat dimensions, the ghost fields still cancel two sets of bosonic operators, and the vacuum amplitude is 
+
+For a general CFT, the path integral on the torus is the trace \eqref{7.2.28}. As long as there are $d \geq 2$ non-compact flat dimensions, the ghosts still cancel two sets of bosonic oscillators, and the vacuum amplitude is
 \begin{subequations} \label{7.3.8}
 	\begin{align}
 		Z_{T^{2}} &=V_{d} \int_{F_{0}} \frac{\dif \tau \dif \bar{\tau}}{4 \tau_{2}} \int \frac{\dif^{d} k}{(2 \pi)^{d}}\: 
@@ -590,155 +901,215 @@ As long as there are $d \geq 2$ non-compact flat dimensions, the ghost fields st
 		\sum_{i \in \mathscr{H}^{\perp}} q^{h_{i}-1} \bar{q}^{\tilde{h}_{i}-1}  \label{7.3.8b}
 	\end{align}		
 \end{subequations}
-Here $\mathscr{H}^{\perp}$ is the closed string Hilbert space excluding ghosts, $\mu=0,1$ oscillators, and non-compact momentum. 
-To understand the physics of these amplitudes, it is useful to compare them with the corresponding quantities in field theory, summing over all paths with circle topology. This is given by 
+Here $\mathscr{H}^{\perp}$ is the closed string Hilbert space without the ghosts, the $\mu=0,1$ oscillators, and the non-compact momenta. It still contains the oscillators of the other $d-2$ flat directions. The power $\tau_2^{-d/2}$ is what the momentum integral leaves of the motion of the center of mass in all $d$ directions.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The matter consists of $d$ free scalars and a CFT with $c=\tilde c=26-d$, so by \eqref{7.2.9}, \eqref{7.2.27} and \eqref{7.2.28} the integrand of \eqref{7.3.5} is
+		\begin{equation*}
+			\mi V_d\,(4\pi^2\alpha^\prime\tau_2)^{-d/2}\;\underbrace{|\eta(\tau)|^{-2d}}_{d\text{ scalars}}\;\underbrace{|\eta(\tau)|^{4}}_{\text{ghosts}}\;\underbrace{\sum_{j\,\in\,\text{CFT}}q^{h_j-(26-d)/24}\,\bar q^{\,\tilde h_j-(26-d)/24}}_{\text{CFT}} \:.
+		\end{equation*}
+		The remaining $d-2$ sets of oscillators are also a sum over states. With their levels $N$ and $\tilde N$,
+		\begin{equation*}
+			|\eta(\tau)|^{-2(d-2)}=(q\bar q)^{-(d-2)/24}\prod_{n=1}^{\infty}|1-q^n|^{-2(d-2)}=\sum_{d-2\text{ oscillators}}q^{N-(d-2)/24}\,\bar q^{\,\tilde N-(d-2)/24} \:.
+		\end{equation*}
+		A state $i$ of $\mathscr{H}^\perp$ consists of a state of these oscillators and a state $j$ of the CFT, and it has the weight $h_i=N+h_j$. The constants add up to
+		\begin{equation*}
+			\frac{d-2}{24}+\frac{26-d}{24}=1 \:,
+		\end{equation*}
+		which gives $q^{h_i-1}\bar q^{\,\tilde h_i-1}$ and the integrand of \eqref{7.3.8b},
+		\begin{equation*}
+			\mi V_d\,(4\pi^2\alpha^\prime\tau_2)^{-d/2}\sum_{i\,\in\,\mathscr{H}^\perp}q^{h_i-1}\,\bar q^{\,\tilde h_i-1} \:.
+		\end{equation*}
+		 For $d=26$ there is no further CFT, and the sum over $\mathscr{H}^\perp$ is $|\eta(\tau)|^{-48}$, as in \eqref{7.3.6}.
+	\end{proof}
+\end{tcolorbox}
+
+Each state of the string is a particle with a definite mass, so the amplitude should be related to the loops of all these particles. To understand its physics, we therefore compare it with the corresponding quantity in field theory, the sum over all particle paths with the topology of a circle,
 \begin{align}
 	Z_{S_{1}}(m^{2}) &=V_{d} \int \frac{\dif^{d} k}{(2 \pi)^{d}} \int_{0}^{\infty} \frac{\dif l}{2 l}  \: 
 	\exp [-(k^{2}+m^{2}) l / 2] \nonumber \\
 	&=\mi V_{d} \int_{0}^{\infty} \frac{\dif l}{2 l}(2 \pi l)^{-d / 2} \: \exp (-m^{2} l / 2)   \label{7.3.9} 
 \end{align}
-This can be derived through gauge-fixed point-particle path integrals. The result is intuitive: $l$ is the modulus of the circle, $\frac{1}{2}(k^{2}+m^{2})$ is the Hamiltonian of the worldline, and $2 l$ removes redundant counting from translations and reversing worldline coordinates. 
+This can be derived by gauge-fixing the path integral of the point particle, as described in Section~\ref{sec:5.1}. The result is intuitive. The modulus $l$ is the length of the circle, $\frac{1}{2}(k^{2}+m^{2})$ is the Hamiltonian of the worldline, and the factor $2 l$ in the denominator removes the overcounting from translations and from the reversal of the worldline coordinate. On a closed path, each of its points can be the starting point, and the path can be followed in both directions. The factor $1/l$ can also be seen from the derivative
+\begin{equation*}
+	-\frac{\partial}{\partial m^2}\,Z_{S_1}(m^2)=\frac12\,V_d\int\frac{\dif^dk}{(2\pi)^d}\,\frac{1}{k^2+m^2} \:,
+\end{equation*}
+which is the propagator from a point back to the same point, for all $V_d$ points of spacetime. Here one point of the loop is marked, and the factor $1/l$ is gone.
 
-We now take the point-particle result, which holds for a particle of given $m^{2}$, and sum over the string spectrum. As stated in Chapter \ref{cha:4}, the physical spectrum corresponds one-to-one with $\mathscr{H}^{\perp}$, where the relationship between mass and transverse weight is 
+We now take this point-particle result, which holds for a given $m^{2}$, and sum it over the string spectrum. As shown in Chapter~\ref{cha:4}, the physical states correspond one-to-one to the states of $\mathscr{H}^{\perp}$, where the mass is related to the transverse weights by
 \begin{equation}
 	m^{2}=\frac{2}{\alpha^{\prime}}(h+\tilde{h}-2) \label{7.3.10} 
 \end{equation}
-subject to the constraint $h=\tilde{h}$. 
-This constraint can be written in integral form 
+with the constraint $h=\tilde{h}$. It is useful to write this constraint as an integral,
 \begin{equation}
 	\delta_{h, \tilde{h}}=\int_{-\pi}^{\pi} \frac{\dif \theta}{2 \pi} \exp \Bigl[\mi(h-\tilde{h}) \theta\Bigr] \:. \label{7.3.11} 
 \end{equation}
-In the above, we assume $h-\tilde{h}$ is an integer. This is true in 26 flat dimensions; as discussed in the previous section, it is necessary in general for modular invariance. 
-Then 
+This assumes that $h-\tilde{h}$ is an integer, which is true in 26 flat dimensions. As we saw in the previous section, it is necessary in general for modular invariance. Then
 \begin{align}
-	\sum_{i \in \mathscr{H} \perp} Z_{S_{1}}(m_{i}^{2}) &= \mi V_{d} \int_{0}^{\infty} \frac{\dif l}{2 l} 
+	\sum_{i \in \mathscr{H}^{\perp}} Z_{S_{1}}(m_{i}^{2}) &= \mi V_{d} \int_{0}^{\infty} \frac{\dif l}{2 l} 
 	\int_{-\pi}^{\pi} \frac{\dif \theta}{2 \pi} \: (2 \pi l)^{-d / 2} \nonumber \\
 	&\qquad \qquad  \times \sum_{i \in \mathscr{H}^{\perp}} \exp \Bigl[-(h_{i}+\tilde{h}_{i}-2) l / \alpha^{\prime}
 	+\mi(h_{i}-\tilde{h}_{i}) \theta\Bigr]  \nonumber \\
 	&=\mi V_{d} \int_{R} \frac{\dif \tau \dif \bar{\tau}}{4 \tau_{2}}\: (4 \pi^{2} \alpha^{\prime} \tau_{2})^{-d / 2} 
-	\sum_{i \in \mathscr{H} \perp} q^{h_{i}-1} \bar{q}^{\tilde{h}_{i}-1} \:, \label{7.3.12} 
+	\sum_{i \in \mathscr{H}^{\perp}} q^{h_{i}-1} \bar{q}^{\tilde{h}_{i}-1} \:, \label{7.3.12} 
 \end{align}
-where $\theta+\mi l / \alpha^{\prime}=2 \pi \tau$. 
-Integration region $R$: 
+where $\theta+\mi l / \alpha^{\prime}=2 \pi \tau$. The two variables of the sum over particles have thus become the two moduli of a torus,
+\begin{equation*}
+	\tau_1=\frac{\theta}{2\pi}\:,\qquad\tau_2=\frac{l}{2\pi\alpha^\prime}\:,\qquad
+	\frac{\dif l}{2l}\,\frac{\dif\theta}{2\pi}=\frac{\dif\tau_1\dif\tau_2}{2\tau_2}=\frac{\dif\tau\dif\bar\tau}{4\tau_2} \:.
+\end{equation*}
+The Schwinger time $l$ is the length of the torus, and $\theta$ is the angle by which the string is rotated before the loop is closed. The region of integration $R$ is
 \begin{equation}
 	R: \quad \tau_{2}>0, \quad |\tau_{1}|<\frac{1}{2} \:. \label{7.3.13} 
 \end{equation}
 
-We now interpret this result. A single point-particle amplitude \eqref{7.3.9} diverges as $l \rightarrow 0$. This is the standard UV divergence of quantum field theory (note that $l$ has units of spacetime length squared). Summing over the string spectrum as in \eqref{7.3.12} only worsens the situation, as all string contributions have the same sign. However, comparing \eqref{7.3.12} with the actual string amplitude \eqref{7.3.8}, they are very similar with one significant difference. 
-The integrands are identical, but the integration regions differ. In string theory, it is the fundamental domain 
+We now interpret this result. The amplitude \eqref{7.3.9} of a single point particle diverges as $l \rightarrow 0$. This is the usual UV divergence of quantum field theory, since $l$ has units of spacetime length squared. The sum \eqref{7.3.12} over the string spectrum only makes the situation worse, because all states of the string contribute with the same sign. However, when we compare it with the actual string amplitude \eqref{7.3.8}, there is great similarity and one remarkable difference. The integrands are identical, but the regions of integration are not. In string theory, it is the fundamental region
 \begin{equation}
 	F_{0}: \quad|\tau|>1, \quad |\tau_{1}|<\frac{1}{2}, \quad \tau_{2}>0 \label{7.3.14} 
 \end{equation}
-In field theory, it is the larger region $R$. In the string amplitude, the UV divergent region is absent. We can also see this from the momentum integral \eqref{7.3.8a}. In $F_{0}$, $\tau_{2}$ is bounded below, so after the rotation of the $k^{0}$ contour this is a convergent Gaussian integral. 
+and in field theory it is the larger region $R$. The region of the UV divergence, $\tau_2\to0$, is absent from the string amplitude.
 
-Another possible divergence comes from the limit $\tau_{2} \rightarrow \infty$, when the torus becomes very long. 
-In this region, the string amplitude in 26 dimensions has the expansion 
+Figure~\ref{fig:7.3a} shows the reason. The sum over particles treats $l$ and $\theta$ as independent and does not know that $\tau$ and $-1/\tau$ describe the same worldsheet. The strip $R$ consists of infinitely many copies of $F_0$, which are mapped to $F_0$ by modular transformations. The integrand is modular invariant, so every copy gives the same contribution as $F_0$, and the sum over particles counts each torus infinitely many times. The copies accumulate at $\tau_2\to0$. For $\tau=\mi\tau_2$, for example, a short loop with the time $2\pi\tau_2$, in which very heavy strings contribute, is the same torus as a long loop with the time $2\pi/\tau_2$, in which only the lightest strings contribute.
+
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.85\textwidth]{figure/fig_7_3a.pdf}\\
+		\caption{Regions of integration (shaded) for the one-loop vacuum amplitude. (a) The strip $R$ of the sum over particles, where $\tau_2=l/2\pi\alpha^\prime$. It extends to $l=0$. (b) The fundamental region $F_0$ of the string. The other cells are copies of $F_0$ under modular transformations. Only the larger ones are drawn, and infinitely many smaller ones follow towards $\tau_2=0$.}\label{fig:7.3a}
+	\end{center}
+\end{figure}
+
+We can also see this from the momentum integral \eqref{7.3.8a}. In $F_{0}$, $\tau_{2}$ is bounded below, so after the rotation of the $k^{0}$ contour this is a convergent Gaussian integral. The lowest points of $F_0$ are the corners $\tau=\pm\frac12+\frac{\sqrt3}{2}\mi$, so
+\begin{equation*}
+	\tau_2\geq\frac{\sqrt3}{2}\:,\qquad l\geq\sqrt3\,\pi\alpha^\prime\approx5.4\,\alpha^\prime\:,\qquad\me^{-\pi\tau_2\alpha^\prime k^2}\leq\me^{-2.7\,\alpha^\prime k^2} \:,
+\end{equation*}
+and Euclidean momenta far above $\alpha^{\prime\,-1/2}$ do not contribute. The propagator that connects two parts of a string diagram contains the same kind of factor, $\me^{-\alpha^\prime\ell_0(k^2+m^2)/2}$ with the length $\ell_0$ of the shortest tube (Section~\ref{sec:9.5}).
+
+Another possible divergence comes from the limit $\tau_{2} \rightarrow \infty$, when the torus becomes very long. In this region, the string amplitude in 26 flat dimensions has the expansion
 \begin{equation}
 	\mi V_{26} \int^{\infty} \frac{\dif \tau_{2}}{2 \tau_{2}} \:(4 \pi^{2} \alpha^{\prime} \tau_{2})^{-13}
 	\Bigl[\exp (4 \pi \tau_{2})+24^{2}+\cdots\Bigr] \:, \label{7.3.15} 
 \end{equation}
-The asymptotic behavior is controlled by the lightest string states. The first term in the series diverges, and from the field theory perspective, the explanation is obvious: the series is arranged in order of increasing mass squared. 
-The first term comes from the tachyon, and the divergence arises from the positive exponent in the path sum \eqref{7.3.9}. This is a product of a theory containing tachyons and does not affect more realistic theories. Incidentally, this path sum can be defined by analytic continuation of positive mass squared, but problems remain—the continued energy density is complex. This signifies instability, where the tachyon field rolls down its inverted potential. For general CFT, \eqref{7.3.12} becomes 
+The asymptotic behavior is controlled by the lightest string states. For $\tau_2>1$ the integral over $\tau_1$ runs from $-\frac12$ to $\frac12$ and leaves only the terms of $|\eta|^{-48}$ with $h=\tilde h$. With $\eta(\tau)^{-24}=q^{-1}+24+324\,q+3200\,q^2+\dots$, they are
+\begin{equation*}
+	\int_{-1/2}^{1/2}\dif\tau_1\,|\eta(\tau)|^{-48}=\underbrace{\me^{4\pi\tau_2}}_{m^2=-4/\alpha^\prime}+\underbrace{24^2}_{m^2=0}+\underbrace{324^2\,\me^{-4\pi\tau_2}}_{m^2=4/\alpha^\prime}+\underbrace{3200^2\,\me^{-8\pi\tau_2}}_{m^2=8/\alpha^\prime}+\dots \:,
+\end{equation*}
+where the coefficients count the states. The $24^2=576$ massless states are 299 polarizations of the graviton, 276 of the antisymmetric tensor, and the dilaton. The heavy states hardly matter, although their number grows rapidly. At $\tau_2=1$ the four terms are $2.9\times10^5$, $576$, $0.37$ and $1.2\times10^{-4}$.
+
+The first term in the series diverges, and field theory gives a clear explanation. The series is ordered by increasing mass squared. The first term comes from the tachyon, and it diverges because of the positive exponent in the path sum \eqref{7.3.9}. A particle with $m^2>0$ has the weight $\me^{-m^2l/2}$, which suppresses long loops, but for $m^2<0$ they are enhanced. This divergence is a consequence of having a tachyon in the theory and will not affect more realistic string theories. The path sum can be defined by analytic continuation from positive mass squared, but a problem remains, because the continued energy density is complex. This signals an instability, in which the tachyon field rolls down its inverted potential. For a general CFT, \eqref{7.3.12} becomes
 \begin{equation}
 	\mi V_{d} \int^{\infty} \frac{\dif \tau_{2}}{2 \tau_{2}} \: (4 \pi^{2} \alpha^{\prime} \tau_{2})^{-d / 2} 
 	\sum_{i} \exp (-\pi \alpha^{\prime} m_{i}^{2} \tau_{2}) \:. \label{7.3.16} 
 \end{equation}
-Since tachyons always appear in bosonic string theory, this is divergent; without tachyons, it would be convergent. 
+Since the tachyon is always present in bosonic string theory, this diverges. Without tachyons it would converge, because massless states contribute $\int^\infty\dif\tau_2\,\tau_2^{-1-d/2}$.
 
-The torus exemplifies a general principle that holds for all string amplitudes: there is no UV region in moduli space giving rise to high-energy divergences. All limits are controlled by the lightest string states, i.e., long-range physics. For the torus with vertex operators, the $\tau$ integral is still truncated as above. But more limits exist when vertex operators approach each other. The same general principle applies to them, which we will discuss further in Chapter \ref{cha:9}. 
+The torus is an example of a general principle that holds for all string amplitudes. There is no UV region of moduli space that could give rise to high-energy divergences. All limits are controlled by the lightest string states, that is, by long-distance physics. For the torus with vertex operators, the $\tau$ integral is still cut off as above, but there are more limits to consider when vertex operators approach each other. The same general principle applies to them, as we will discuss further in Chapter~\ref{cha:9}.
 
-By truncating the $l$ integral, we can attempt to remove UV divergences in field theory. 
-Similarly, one can try to make similar corrections to string theory. For example, replacing the usual fundamental domain $F_{0}$ with the region $|\tau_{1}| \leq \frac{1}{2}$, $\tau_{2}>1$, whose lower edge is straight. 
-However, in either case, this would destroy the consistency of the theory: non-physical negative-norm states will no longer decouple. We saw in the general discussion of section \ref{sec:5.4} that the coupling of BRST-null states is proportional to the total derivative on moduli space. 
-For the fundamental domain $F_{0}$, the boundaries I and $\mathrm{I}^{\prime}$, and II and $\mathrm{II}^{\prime}$ are equivalent, so boundary terms cancel. Modifying the integration region would introduce real boundaries, and surface terms on moduli space would no longer cancel. Thus, there would be non-zero amplitudes for null states and an inconsistent quantum theory. This is directly analogous to what happens in gravity if we try to make the theory finite by a brute-force cutoff on the short-distance physics: it is extremely difficult to do so without destroying local spacetime symmetry and making the theory inconsistent. 
-String theory provides a subtle way that softens short-distance behavior and eliminates divergences without losing spacetime gauge invariance. 
+In field theory, one might try to remove the UV divergence by cutting off the $l$ integral. One could make a similar change in string theory, for example by replacing the fundamental region $F_{0}$ with the region $|\tau_{1}| \leq \frac{1}{2}$, $\tau_{2}>1$, whose lower edge is straight. In either case, however, this would spoil the consistency of the theory, because unphysical states of negative norm would no longer decouple. We saw in the general discussion of Section~\ref{sec:5.4} that the coupling of a BRST-null state is proportional to a total derivative on moduli space. For $F_{0}$, the apparent boundaries I and $\mathrm{I}^{\prime}$, and II and $\mathrm{II}^{\prime}$, in Figure~\ref{Fig5.2} are identified, and the surface terms cancel. A change of the region of integration introduces real boundaries. The surface terms no longer cancel, so there are non-zero amplitudes for null states and the quantum theory is inconsistent. The same happens in gravity if we try to make the theory finite with a brute-force cutoff at short distances. It is extremely difficult to do this without spoiling the local spacetime symmetry and making the theory inconsistent. String theory manages in a subtle way to soften the short-distance behavior and to remove the divergences without losing spacetime gauge invariance.
 
 \subsection*{Physics of the Vacuum Amplitude} 
-Besides exemplifying the behavior of string amplitudes, the one-loop vacuum amplitude has an interesting physical interpretation. In point-particle theory, "vacuum" paths consist of any number $n$ of disconnected circles. Permutation symmetry introduces a factor $1/n!$, and summing over $n$ gives 
+Besides being a simple example of the behavior of string amplitudes, the one-loop vacuum amplitude has an interesting physical interpretation. In point-particle theory, ``vacuum'' paths consist of any number $n$ of disconnected circles. Exchanging two circles gives the same set of paths, so there is a factor $1/n!$ for the permutation symmetry, and the sum over $n$ gives
 \begin{equation}
 	\bm{Z}_{\mathrm{vac}}(m^{2})=\exp \Bigl[Z_{S_{1}}(m^{2})\Bigr] \:. \label{7.3.17} 
 \end{equation}
-Switching to canonical field theory, 
+In canonical field theory, this is the amplitude for the vacuum to remain the vacuum during the time $T$,
 \begin{align}
 	Z_{\mathrm{vac}}(m^{2}) &= \langle 0|\exp (-\mi H T)| 0\rangle \nonumber \\
 	&=\exp (-\mi \rho_{0} V_{d}) \:, \label{7.3.18} 
 \end{align}
-where $\rho_{0}$ is the vacuum energy density: 
+where $\rho_{0}$ is the vacuum energy density, and $V_d$ is the volume of space times $T$. A comparison of the two exponents gives
 \begin{equation}
 	\rho_{0}=\frac{\mi}{V_{d}} Z_{S_{1}}(m^{2}) \:. \label{7.3.19} 
 \end{equation}
 
-The $l$ integral in $Z_{S_{1}}(m^{2})$ diverges as $l \rightarrow 0 $. In renormalizable field theory, this is cancelled by counterterms or supersymmetry. 
-To get a rough idea of the physics, we cut off the integral at $l \geq \epsilon$ and then take $\epsilon \rightarrow 0$, but discard the divergent terms. Under this treatment, 
+The $l$ integral in $Z_{S_{1}}(m^{2})$ diverges as $l \rightarrow 0 $. In renormalizable field theory, this divergence is canceled by counterterms or by supersymmetry. To get a rough idea of the physics, we cut off the integral at $l \geq \epsilon$ and take $\epsilon \rightarrow 0$, but drop the divergent terms. With this prescription,
 \begin{equation}
 	\int_{0}^{\infty} \frac{\dif l}{2 l} \exp [-(k^{2}+m^{2}) l / 2] \rightarrow-\frac{1}{2} \ln(k^{2}+m^{2}) \label{7.3.20} 
 \end{equation}
 \begin{tcolorbox}
 	\begin{proof}
-		Use the incomplete gamma function integral:
+		With the incomplete gamma function and $x=k^2+m^2$,
 		\begin{equation}
-			\lim_{\epsilon\to0}\int_{\epsilon}^{\infty}\frac{dl}{2l}e^{-\frac{xl}{2}}=\lim_{\epsilon\to0}\frac{1}{2}\Gamma\left(0,\frac{\epsilon x}{2}\right)\approx \lim_{\epsilon\to0}\frac{-\gamma -\ln(\epsilon x)+\epsilon x}{2}
+			\lim_{\epsilon\to0}\int_{\epsilon}^{\infty}\frac{dl}{2l}e^{-\frac{xl}{2}}=\lim_{\epsilon\to0}\frac{1}{2}\Gamma\left(0,\frac{\epsilon x}{2}\right)\approx \lim_{\epsilon\to0}\frac{-\gamma -\ln(\epsilon x/2)+\epsilon x/2}{2} \:.
 		\end{equation}
+		The divergent part $-\frac12\ln\epsilon$ and the constants are the same for all $k$ and $m$, and $-\frac12\ln x=-\frac12\ln(k^2+m^2)$ remains.
 	\end{proof}
 \end{tcolorbox}
-and 
+\noindent and 
 \begin{equation}
 	\mi \int_{0}^{\infty} \frac{\dif l}{2 l} \int_{-\infty}^{\infty} \frac{\dif k^{0}}{2 \pi} \: 
 	\exp [-(k^{2}+m^{2})l/2] \rightarrow \frac{\omega_{\mathbf{k}}}{2} \:, \label{7.3.21} 
 \end{equation}
-where $\omega_{\mathbf{k}}^{2}=\mathbf{k} \cdot \mathbf{k}+m^{2}$. 
-Using \eqref{7.3.21}, the vacuum energy density becomes 
+where $\omega_{\mathbf{k}}^{2}=\mathbf{k} \cdot \mathbf{k}+m^{2}$. The divergent terms that are dropped do not depend on $\mathbf{k}$ or $m$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $k^2=-(k^0)^2+\mathbf{k}\cdot\mathbf{k}$ and the rotation $k^0\to\mi k^d$,
+		\begin{align*}
+			\mi\int_{\epsilon}^{\infty}\frac{\dif l}{2l}\int_{-\infty}^{\infty}\frac{\dif k^0}{2\pi}\,\me^{-(k^2+m^2)l/2}
+			&\eqs{1}-\int_{\epsilon}^{\infty}\frac{\dif l}{2l}\,(2\pi l)^{-1/2}\,\me^{-\omega_{\mathbf{k}}^2l/2}\\
+			&\eqs{2}-\frac{1}{(2\pi\epsilon)^{1/2}}+\frac{\omega_{\mathbf{k}}}{2}+O(\epsilon^{1/2}) \:.
+		\end{align*}
+		At (1), the second factor $\mi$ comes from the rotation. At (2), $\int_\epsilon^\infty\dif l\,l^{-3/2}\me^{-al}=2\epsilon^{-1/2}-2(\pi a)^{1/2}+O(\epsilon^{1/2})$ with $a=\frac12\omega_{\mathbf{k}}^2$. The integral itself is negative, and the positive zero-point energy is the part that remains when the first term is dropped.
+	\end{proof}
+\end{tcolorbox}
+\noindent With \eqref{7.3.21}, the vacuum energy density becomes
 \begin{equation}
 	\rho_{0}=\int \frac{\dif^{d-1} \mathbf{k}}{(2 \pi)^{d-1}} \: \frac{\omega_{\mathbf{k}}}{2} \:, \label{7.3.22} 
 \end{equation}
-which is exactly the sum of the zero-point energies of each mode of the field. We encountered a similar sum in section \ref{sec:1.3}, though that was on the worldsheet. 
+which is exactly the sum of the zero-point energies of all modes of the field. We met the same kind of sum in Section~\ref{sec:1.3}, but on the worldsheet. For a tachyon, $\omega_{\mathbf{k}}$ is imaginary when $\mathbf{k}\cdot\mathbf{k}<-m^2$. Then $\rho_0$ is complex, and $|\langle0|\me^{-\mi HT}|0\rangle|^2=\me^{2V_d\operatorname{Im}\rho_0}<1$, so the vacuum decays.
 
-Describing quantum field theory as a sum of particle paths may be less familiar than describing it as a sum over field histories, but they are equivalent. 
-Specifically, the free path integral of field theory can be found in modern field theory textbooks: 
+The description of a quantum field theory as a sum over particle paths is less familiar than the description as a sum over field histories, but the two are equivalent. In particular, the path integral of a free field can be found in most modern field theory textbooks. It is Gaussian and gives $\det(-\partial^2+m^2)^{-1/2}$, so
 \begin{align}
 	\ln \bm{Z}_{\mathrm{vac}}(m^{2}) &=-\frac{1}{2} \operatorname{Tr} \ln (-\partial^{2}+m^{2}) \nonumber \\
 	&=-\frac{V_{d}}{2} \int \frac{\dif^{d} k}{(2 \pi)^{d}} \ln (k^{2}+m^{2}) \:. \label{7.3.23} 
 \end{align}
-Using \eqref{7.3.20}, this is identical to the path sum result \eqref{7.3.9}. 
+With \eqref{7.3.20}, this is the same as the path sum \eqref{7.3.9}.
 
-In older quantum field theory books, vacuum amplitudes like \eqref{7.3.18} were usually considered irrelevant, because they give an overall phase that divides out of any expectation value. 
-If the scattering amplitudes are considered in a fixed background and gravity is ignored, this is correct. But vacuum energy density is significant in at least two cases. First, to compare the energy densities of different states to determine which is the vacuum ground state. For example, electroweak $S U(2) \times U(1)$ symmetry breaking is very likely determined in part by such quantum corrections to the vacuum energy density. This was the original motivation for the Coleman-Weinberg formula \eqref{7.3.23}. Extending to arbitrary spin, 
+In older books on quantum field theory, one often reads that vacuum amplitudes such as \eqref{7.3.18} are irrelevant, because they give an overall phase that divides out of any expectation value. This is true for scattering in a fixed background when gravity is ignored. There are, however, at least two cases in which the vacuum energy density is important. The first is the comparison of the energy densities of different states, which decides which of them is the true vacuum. For example, it is very likely that the breaking of the electroweak $S U(2) \times U(1)$ symmetry is determined in part by such quantum corrections to the vacuum energy density. This was the original motivation for the Coleman-Weinberg formula \eqref{7.3.23}. For particles of arbitrary spin, it becomes
 \begin{equation}
 	\rho_{0}=\frac{\mi}{V_{d}} \sum_{i}(-1)^{\mathbf{F}_{i}} Z_{S_{1}}(m_{i}^{2}) \:. \label{7.3.24} 
 \end{equation}
-The sum is taken over all physical particle states. Each polarization is counted separately, giving a factor $2 s_{i}+1$ for spin $s_{i}$ in 4 dimensions. Here $\mathbf{F}_{i}$ is the spacetime fermion number, defined mod 2, so fermions contribute with the opposite sign. 
+The sum runs over all physical particle states. Each polarization is counted separately, which gives a factor $2 s_{i}+1$ for spin $s_{i}$ in 4 dimensions. Here $\mathbf{F}_{i}$ is the spacetime fermion number, defined mod 2, so fermions contribute with the opposite sign.
 
-The second case is consideration of coupling with gravity. Vacuum energy provides the source term in the Einstein equations—the cosmological constant—and thus has observable effects. In fact, this cosmological constant is a major challenge. Because real spacetime is approximately flat and static, its value must be very small: 
+The second case is the coupling to gravity. The vacuum energy is a source in the Einstein equations, the cosmological constant, and so it has observable effects. In fact, it is a great challenge. Because spacetime is approximately flat and static, its value must be very small,
 \begin{equation}
 	|\rho_{0}| \lesssim 10^{-44} \mathrm{GeV}^{4} \:. \label{7.3.25} 
 \end{equation}
-If only the vacuum energy contribution of known particles is considered (roughly below the electroweak scale), the zero-point energy is already about 
+The expansion of the universe is now known to accelerate, and if this is due to the vacuum energy, the value is $\rho_0\approx2.5\times10^{-47}\,\mathrm{GeV}^4$. If we consider only the vacuum fluctuations of the known particles, up to roughly the electroweak scale, the zero-point energy is already of order
 \begin{equation}
 	m_{\mathrm{ew}}^{4} \approx 10^{8} \mathrm{GeV}^{4} \:, \label{7.3.26} 
 \end{equation}
-which is 52 orders of magnitude higher than reality. The potential energy of the Higgs field and QCD vacuum energy are also too large. Finding a mechanism that cancels the net cosmological constant with great precision has proven difficult. For example, in supersymmetric theories, the contributions of degenerate bosons and fermions in the sum \eqref{7.3.24} cancel. But supersymmetry has not yet been seen in nature, so it must be a broken symmetry. Then the cancellation is imperfect, again leaving at least $m_{\mathrm{ew}}^{4} $ as a remainder. The cosmological constant problem is one of the most persistent difficulties in the search for a unified theory containing gravity, 
-and for that reason it is probably also one of the best clues. 
+which is 52 orders of magnitude too large. This is the order of magnitude of \eqref{7.3.22} when the integral over $\mathbf{k}$ is cut off at $m_{\rm ew}$. The potential energy of the Higgs field and the QCD vacuum energy are also far too large. It has proven very difficult to find a mechanism that cancels the net cosmological constant with such accuracy. In a supersymmetric theory, for example, the contributions of degenerate bosons and fermions in the sum \eqref{7.3.24} cancel. But supersymmetry is not seen in nature, so it must be a broken symmetry. Then the cancellation is imperfect, and again at least $m_{\mathrm{ew}}^{4} $ remains. The cosmological constant problem is one of the most persistent difficulties in the search for a unified theory with gravity, 
+and for that reason it is probably also one of the best clues.
 
-What about the cosmological constant problem in string theory? At the string tree level, we have a consistent theory compatible with flat metrics, so the cosmological constant is zero. In fact, when we chose 26 dimensions, we adjusted it manually. From the spacetime action \eqref{3.7.20}, it is evident that otherwise, there would be a tree potential proportional to $D-26$. The one-loop vacuum energy density in bosonic string amplitudes is non-zero and must be on the scale of the string (ignoring tachyon divergence). In 4 dimensions, this corresponds to $10^{72} \mathrm{GeV}^{4}$, which is still too large. 
-In supersymmetric string theory, there will be some amount of cancellation, but in a realistic theory with broken supersymmetry, a remainder of at least $m_{\mathrm{ew}}^{4}$ can still be expected. 
+What about the cosmological constant problem in string theory? At string tree level, we have a consistent theory with a flat metric, so the cosmological constant is zero. In fact, we arranged this by hand when we chose 26 dimensions. The spacetime action \eqref{3.7.20} shows that otherwise there would be a tree-level potential proportional to $D-26$. The one-loop vacuum energy density of bosonic string theory is non-zero, and apart from the divergence of the tachyon it must be of the order of the string scale, $\rho_0\sim\alpha^{\prime\,-d/2}$ in \eqref{7.3.8b}, since the integral over $F_0$ contains no other scale. In 4 dimensions, this would correspond to $10^{72} \mathrm{GeV}^{4}$, which is again far too large. In a supersymmetric string theory there is some cancellation, but in a realistic theory with broken supersymmetry we again expect that at least $m_{\mathrm{ew}}^{4}$ remains.
 
-The cosmological constant problem tells us that there is still something about the vacuum we do not understand, both in field theory and in string theory. We will return to this problem several times. 
+The cosmological constant problem tells us that there is still something about the vacuum that we do not understand, in field theory and in string theory equally. We will return to this problem several times. 
 
 \section{\texorpdfstring{Open and Unoriented One-loop Amplitudes}{7.4 Open and Unoriented One-loop Amplitudes}} \label{sec:7.4} % 
 
+For the torus, the modular group removes the region of short loops from the integral. The cylinder, the Klein bottle and the M\"obius strip have no modular group, and their modulus $t$ runs down to zero. We therefore need another explanation for the divergence at $t\to0$. For each surface we first write the amplitude as a trace over the states in the loop, and then as a process in which a closed string travels from one end of the surface to the other.
+
 \subsection*{Cylinder} % 
-The results for the torus can be immediately extended to other surfaces with zero Euler number. % 
-For example, the vacuum amplitude from the cylinder in oriented theory is 
+The results for the torus can be immediately extended to the other surfaces with Euler number zero. % 
+For example, the vacuum amplitude from the cylinder in the oriented theory is
 \begin{align}
 	Z_{C_{2}} &=\int_{0}^{\infty} \frac{\dif t}{2 t} \operatorname{Tr}_{\mathrm{o}}^{\prime}[\exp(-2 \pi t L_{0})]
 	=\mi V_{d} \int_{0}^{\infty} \frac{\dif t}{2 t}\: (8 \pi^{2} \alpha^{\prime} t)^{-d / 2} 
 	\sum_{i \in \mathscr{H}_{\mathrm{o}}^{\perp}} \exp[-2 \pi t(h_{i}-1)] \nonumber \\
 	&\rightarrow \mi V_{26} n^{2} \int_{0}^{\infty} \frac{\dif t}{2 t}\,(8 \pi^{2} \alpha^{\prime} t)^{-13} \eta(\mi t)^{-24} \:. \label{7.4.1} 
 \end{align}
-This can be obtained either by writing the path integral in terms of ghost zero modes, as we did for the torus, or by guessing it, summing the point-particle result over the open string spectrum. In the first line, the trace is over the entire open string CFT, and the prime indicates ghost zero modes are dropped. In the last line, the trace is over 26 flat dimensions and $n$ Chan-Paton degrees of freedom. Introducing tachyon vertex operators is straightforward. 
+This can be obtained by writing the path integral measure in terms of the ghost zero modes, as we did for the torus. It can also be guessed, by summing the point-particle result \eqref{7.3.9} over the open string spectrum. With $l=4\pi\alpha^\prime t$ and $m_i^2=(h_i-1)/\alpha^\prime$,
+\begin{equation*}
+	\sum_{i\in\mathscr{H}_{\rm o}^\perp}Z_{S_1}(m_i^2)=\mi V_d\sum_{i\in\mathscr{H}_{\rm o}^\perp}\int_0^\infty\frac{\dif l}{2l}\,(2\pi l)^{-d/2}\,\me^{-m_i^2l/2}
+	=\mi V_d\sum_{i\in\mathscr{H}_{\rm o}^\perp}\int_0^\infty\frac{\dif t}{2t}\,(8\pi^2\alpha^\prime t)^{-d/2}\,\me^{-2\pi t(h_i-1)} \:.
+\end{equation*}
+For the closed string, this sum had a region of integration that was too large. For the open string it is correct, because no modular transformation relates different values of $t$. In the first line of \eqref{7.4.1}, the trace is over the entire open string CFT, and the prime means that the ghost zero modes are left out. In the last line, the trace has been carried out for 26 flat dimensions and $n$ Chan-Paton degrees of freedom, so that $n^2$ counts the possible labels of the two ends. Tachyon vertex operators can be included in a straightforward way.
 
-The $t \rightarrow \infty$ limit of the cylinder is very similar to the $\tau_{2} \rightarrow \infty$ limit of the torus. The cylinder looks like a long strip, and the leading order approximation is given by the lightest open string states. 
-As with closed strings, there are divergences, but only from the open string tachyon. 
+The $t \rightarrow \infty$ limit of the cylinder is very similar to the $\tau_{2} \rightarrow \infty$ limit of the torus. The cylinder looks like a long strip, and the leading behavior is given by the lightest open string states,
+\begin{equation*}
+	n^2\,\eta(\mi t)^{-24}=n^2\bigl[\underbrace{\me^{2\pi t}}_{\text{tachyon}}+\underbrace{24}_{\text{gauge bosons}}+\,324\,\me^{-2\pi t}+\dots\bigr] \:.
+\end{equation*}
+As for closed strings, there is a divergence, but only from the open string tachyon.
 
 \begin{figure}[!htbp]
 	\begin{center}
@@ -747,93 +1118,144 @@ As with closed strings, there are divergences, but only from the open string tac
 	\end{center}
 \end{figure}
 
-The $t \rightarrow 0$ limit is quite interesting. Unlike the torus, there is no modular group, to cut off the range of integration, so the UV divergence of field theory still seems to be present. 
-However, we will see that, like all divergences in string theory, this should actually be interpreted as a long-range effect. In the $t \rightarrow 0$ limit, this cylinder is very long, as shown in Figure \ref{Fig7.1}a. It looks like a closed string emerging from vacuum, propagating a certain distance, and then disappearing back into the vacuum. 
-To make it more obvious, using the modular transformation \eqref{7.2.44} 
+The $t \rightarrow 0$ limit is more interesting. Unlike for the torus, there is no modular group that cuts off the range of integration, so the UV divergence of field theory still seems to be present. However, we will see that, like all divergences in string theory, it should be interpreted as a long-distance effect. In the $t \rightarrow 0$ limit the cylinder is very long, as shown in Figure~\ref{Fig7.1}a. It looks like a closed string that appears from the vacuum, propagates a certain distance, and then disappears into the vacuum again. To make this explicit, we use the modular transformation \eqref{7.2.44},
 \begin{equation}
 	\eta(\mi t)=t^{-1 / 2} \eta(\mi / t) \label{7.4.2} 
 \end{equation}
-and changing the variable to $s=\pi / t$, the result is 
+and change the variable to $s=\pi / t$. All powers of $t$ combine into the measure $\dif s$,
+\begin{equation*}
+	\frac{\dif t}{2t}\;\underbrace{t^{-13}}_{26\text{ momenta}}\;\underbrace{\eta(\mi t)^{-24}}_{t^{12}\,\eta(\mi/t)^{-24}}=\frac{\dif t}{2t^2}\,\eta(\mi/t)^{-24}=-\frac{\dif s}{2\pi}\,\eta(\mi s/\pi)^{-24} \:,
+\end{equation*}
+and the result is
 \begin{equation}
 	Z_{C_{2}}=\mi \frac{V_{26} n^{2}}{2 \pi(8 \pi^{2} \alpha^{\prime})^{13}} \int_{0}^{\infty} \dif s\: \eta(\mi s / \pi)^{-24} \:. \label{7.4.3} 
 \end{equation}
-Rescaling the metric by $1 / t$, the cylinder has a closed string circumference $2 \pi$, and the cylinder length is $s$. Expanding 
+If we rescale the metric by $1 / t$, the cylinder has the usual closed string circumference $2 \pi$, and its length is $s$. The expansion
 \begin{align}
 	\eta(\mi s / \pi)^{-24} &=\exp (2 s) \prod_{n=1}^{\infty}[1-\exp (-2 n s)]^{-24} \nonumber \\
 	&=\exp (2 s)+24+O(\exp (-2 s)) \:, \label{7.4.4} 
 \end{align}
-this is exactly the expected asymptotic form for an expansion in the complete closed string basis. 
-In other words, if we consider $\sigma^{2}$ as worldsheet time and $\sigma^{1}$ as worldsheet distance, Figure \ref{Fig7.1}a is a very short open string loop. If we swap their roles, it is a very long closed string worldline, with both the beginning and end on the boundary circles. In Euclidean path integrals, both descriptions are usable and useful in different limits of moduli space. 
+has exactly the form that we expect for a sum over a complete set of closed string states. A closed string without momentum that propagates for the time $s$ has the factor $\me^{-s(L_0+\tilde L_0)}=\me^{-2s(N-1)}$, where $N=\tilde N$, which is $\me^{2s}$ for the tachyon and 1 for the massless states. In the torus amplitude \eqref{7.3.15} there were $24^2$ massless states, and here there are 24. A boundary turns left-moving waves into right-moving ones, so it only emits states in which both sides are excited in the same way. In other words, if we take $\sigma^{2}$ as worldsheet time and $\sigma^{1}$ as worldsheet space, Figure~\ref{Fig7.1}a is a very short open string loop. If we exchange their roles, it is a very long closed string worldline that begins and ends on the boundary circles. In the Euclidean path integral both descriptions can be used, and each is useful in a different limit of moduli space.
 
-The leading divergence in the vacuum amplitude comes from the closed string tachyon. 
-This is uninteresting and can be defined through analytic continuation, 
+The leading divergence of the vacuum amplitude comes from the closed string tachyon. This is uninteresting, and it can be defined by analytic continuation,
 \begin{equation}
 	\int_{0}^{\infty} \dif s\:  \exp (\beta s) \equiv-\frac{1}{\beta} \:. \label{7.4.5} 
 \end{equation}
-The second term comes from massless closed string states, which even with continuation give a divergence of the form $1 / 0$. To see the origin of this divergence, separate the process as in Figure \ref{Fig7.1}b. As we saw in section \ref{sec:6.6}, there is a non-zero amplitude for a closed string vertex operator on a disk. 
-The tadpole diagram corresponds to a closed string disappearing into or appearing from the vacuum. Between the two tadpoles is the closed string propagator. In momentum space, the massless propagator is proportional to $1 / k^{2}$. Here, momentum conservation requires the momentum of the closed string emerging from vacuum to be zero, so the propagator diverges. 
+The integral converges for $\beta<0$, where it is equal to $-1/\beta$. This function is analytic everywhere except at $\beta=0$, and \eqref{7.4.5} takes its value at $\beta>0$ as the definition of the integral. We proceeded in the same way for the tree-level amplitudes, whose integrals converge only for some values of the momenta. Here the exponent is $\beta=-\frac12\alpha^\prime(k^2+m^2)$, and the integral over the length of the tube is the propagator of a closed string,
+\begin{equation*}
+	\int_0^\infty\dif s\:\me^{-\alpha^\prime(k^2+m^2)s/2}=\frac{2}{\alpha^\prime(k^2+m^2)}\;\to\;
+	\begin{cases}
+		-\frac12 & \text{for the tachyon, }k=0\:,\;m^2=-4/\alpha^\prime\:,\\[2pt]
+		\,2/\alpha^\prime k^2 & \text{for the massless states.}
+	\end{cases}
+\end{equation*}
 
-The same type of divergence exists in quantum field theory. Consider a massless scalar field $\phi$ with a linear term for $\phi$ in the Lagrangian. Then there will be a vertex connected to only one propagator, and Figure \ref{Fig7.1}c exists. This divergence is due to the intermediate propagator being 
+The second term in \eqref{7.4.4} comes from the massless closed string states, and it gives a divergence of the form $1 / 0$ even with the continuation, because $k=0$ is the pole itself. To see the origin of this divergence, we separate the process as in Figure~\ref{Fig7.1}b. As we saw in Section~\ref{sec:6.6}, the disk with one closed string vertex operator has a non-zero amplitude. This tadpole corresponds to a closed string that appears from the vacuum or disappears into it. Between the two tadpoles is the closed string propagator. In momentum space, the massless propagator is proportional to $1 / k^{2}$. Momentum conservation requires that the closed string appears from the vacuum with zero momentum, so the propagator diverges.
+
+The same kind of divergence occurs in quantum field theory. We consider a massless scalar field $\phi$ with a term linear in $\phi$ in the Lagrangian. Then there is a vertex that is connected to only one propagator, and the graph in Figure~\ref{Fig7.1}c exists. It diverges because the intermediate propagator is
 \begin{equation}
 	\frac{1}{k^{2}}\bigg|_{k^{\mu}=0} \:. \label{7.4.6} 
 \end{equation}
-Since propagator poles correspond to long propagation distances in spacetime, this is a long-range (infrared) divergence. 
-UV and IR divergences in quantum field theory have very different origins. UV divergences usually signal theory failure, requiring new physics at some short scale. IR divergences usually mean the question asked is wrong, or the method of expansion is wrong. This is the case here too. In ordinary perturbation theory, we expand around $\phi(x)=0$ or some other constant field configuration. For the action
+Poles of propagators correspond to propagation over long distances in spacetime, so this is a long-distance (infrared) divergence.
+
+UV and IR divergences in quantum field theory have very different origins. A UV divergence usually means that the theory breaks down and that new physics is needed at some short distance. An IR divergence usually means that we have asked the wrong question or expanded in the wrong way. This is the case here. In ordinary perturbation theory, we expand around $\phi(x)=0$ or some other constant field configuration. For the action
 \begin{equation}
 	-\frac{1}{g^{2}} \int \dif^{d} x \: \left(\frac{1}{2} \partial_{\mu} \phi \partial^{\mu} \phi+g \Lambda \phi\right) \:, \label{7.4.7} 
 \end{equation}
-the equation of motion 
+the equation of motion
 \begin{equation}
 	\partial^{2} \phi=g \Lambda \label{7.4.8} 
 \end{equation}
-does not allow $\phi(x)=0$ as a solution. 
-We must expand around a solution of \eqref{7.4.8}; any such solution must be position-dependent. The corresponding amplitude has no divergence, even if the right side is a perturbation (we introduced a suitable factor $g$ to the disk), because it is a singular perturbation. Specifically, the corrected background breaks some Poincaré symmetries of the zero-order solution. 
+does not allow $\phi(x)=0$ as a solution. The tadpole acts like a constant charge density that fills all of space, and the field that it produces grows with the distance, for example $\phi=\frac12g\Lambda\,(x^1)^2$. We must expand around a solution of \eqref{7.4.8}, and any such solution depends on the position. The resulting amplitudes have no divergence. This is true even though the right side is a perturbation, with the factor $g$ that is appropriate for the disk, because it is a singular perturbation. In particular, the corrected background breaks some of the Poincaré symmetry of the zeroth-order solution.
 
-The situation in string theory is the same. The disk tadpole is the source 
+The situation in string theory is the same. The disk tadpole is a source
 \begin{equation}
 	-\Lambda \int \dif^{26} x\: (-G)^{1 / 2} \me^{-\tilde{\Phi}} \:, \label{7.4.9} 
 \end{equation}
-which is a source for the dilaton and metric. Expanding around a solution of the corrected field equations, in which the metric and dilaton are no longer constant, gives finite amplitudes. 
-The details are somewhat complex and will be further discussed in Chapter \ref{cha:9}. Incidentally, in superstring theory, if the tree-level background is invariant under supersymmetry, it usually has no loop corrections. 
+for both the dilaton and the metric. If we expand around a solution of the corrected field equations, in which the metric and the dilaton are no longer constant, the amplitudes are finite. The details are somewhat complicated and will be discussed further in Chapter~\ref{cha:9}. In supersymmetric string theories, the background usually receives no loop corrections if it is invariant under supersymmetry at tree level.
 
-The pole \eqref{7.4.6} is the same type of divergence we encountered in tree amplitudes, corresponding to resonances propagating over long spacetime distances. If we add open string vertex operators at each end of the cylinder so that it represents an open string one-loop amplitude, the momentum $k^{\mu}$ flowing from one boundary to another is generally non-zero. 
-Then the large $s$ limit \eqref{7.4.4} introduces the factor 
+The pole \eqref{7.4.6} is the same kind of divergence that we met in the tree-level amplitudes, a resonance that corresponds to propagation over long distances in spacetime. If we add open string vertex operators at each end of the cylinder, so that it represents a one-loop scattering amplitude of open strings, the momentum $k^{\mu}$ that flows from one boundary to the other is in general not zero. The large-$s$ limit \eqref{7.4.4} then contains the factor
 \begin{equation}
 	\exp (-\alpha^{\prime} k^{2} s / 2)\:, \label{7.4.10} 
 \end{equation}
-and the divergence becomes a momentum pole, representing an open string scattering into a closed string intermediate state. Thus, as claimed in Chapter \ref{cha:3}, open string theory must simultaneously incorporate closed strings. The mechanism for removing UV divergences is different in open and closed strings. In closed strings, it is an effective truncation on modular integrals; in open strings, the dangerous limit of moduli space is reinterpreted in terms of long spacetime distances. 
+and the divergence becomes a pole in the momentum, $2/\alpha^\prime k^2$. It represents the scattering of open strings into an intermediate closed string. The integral gives this pole only because no power of $s$ is left in \eqref{7.4.3}. The 26 momentum integrals and the 24 sets of oscillators are both needed for this. Thus, as claimed in Chapter~\ref{cha:3}, a theory of open strings must also contain closed strings. It is remarkable that the UV divergence is removed in different ways for closed and open strings. For closed strings, the integral over the moduli is effectively cut off. For open strings, the dangerous limit of moduli space is reinterpreted in terms of long distances in spacetime.
 
-In \eqref{7.4.1}, we associated the path integral on the cylinder with the open string spectrum by cutting the path integral with $\sigma^{2}$ as time. 
-It can also be obtained through closed strings, where $\sigma^{1}$ is time. Let $\sigma^{2}$ have period $2 \pi$ , with boundaries at $\sigma^{1}=0, s$. The closed string emerges in some state $|B\rangle$ at $\sigma^{1}=0$, and then disappears in the same way at $\sigma^{1}=s $. 
-Introducing a measure insertion, the path integral is proportional to 
+In \eqref{7.4.1}, we related the path integral on the cylinder to the open string spectrum by cutting it open with $\sigma^{2}$ as time. It can also be obtained from the closed string Hilbert space, with $\sigma^{1}$ as time. We give $\sigma^{2}$ the period $2 \pi$ and place the boundaries at $\sigma^{1}=0, s$. The closed string appears in some state $|B\rangle$ at $\sigma^{1}=0$ and disappears in the same way at $\sigma^{1}=s $. With the insertions for the measure, the path integral is proportional to
 \begin{equation}
 	\langle B|c_{0} b_{0} \exp [-s(L_{0}+\tilde{L}_{0})]| B\rangle \:. \label{7.4.11} 
 \end{equation}
-The fact that $\partial_{1} X^{\mu}, c^{1}$ and $b_{12}$ are zero on the boundary determines the state $|B\rangle$. 
-In Hamiltonian form, they must annihilate $|B\rangle$; in terms of Laurent coefficients, 
+There is one $b$ for the modulus $s$ and one $c$ for the CKV, the rotation of the cylinder. In a path integral, a boundary condition for the fields at a given time is a condition on the state at this time. The boundary state $|B\rangle$ is therefore determined by the condition that $\partial_{1} X^{\mu}$, $c^{1}$ and $b_{12}$ are zero on the boundary.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		No momentum of an open string flows out at its ends, so $\partial_1X^\mu=0$. The ghost $c^a$ is a coordinate transformation, and a transformation must not move the boundary, so $c^1=0$, while $c^2$ is free because points can be moved along the boundary. For the condition on $b_{ab}$, we vary $c^a$ in the ghost action $\frac{1}{2\pi}\int\dif^2\sigma\,b_{ab}\partial^ac^b$. At the boundary this leaves
+		\begin{equation*}
+			\frac{1}{2\pi}\oint\dif\sigma^2\,\bigl(b_{11}\,\delta c^1+b_{12}\,\delta c^2\bigr)=0 \:.
+		\end{equation*}
+		Since $\delta c^1=0$ and $\delta c^2$ is free, $b_{12}=0$, while $b_{11}$ is not restricted. The other choice for the scalars, $\partial_2X^\mu=0$, holds the ends of the open string in place. It describes the D-branes of Section~\ref{sec:8.7}.
+	\end{proof}
+\end{tcolorbox}
+\noindent In the Hamiltonian form, these operators must annihilate $|B\rangle$. In terms of the Laurent coefficients, this means
 \begin{equation}
 	(\alpha_{n}^{\mu}+\tilde{\alpha}_{-n}^{\mu})|B\rangle=(c_{n}+\tilde{c}_{-n})|B\rangle=(b_{n}-\tilde{b}_{-n})|B\rangle=0, \quad \text { all } n\:. \label{7.4.12} 
 \end{equation}
-This gives 
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $\sigma^1$ as time, the coordinate of radial quantization is $z=\me^{w}=\me^{\sigma^1+\mi\sigma^2}$, and the boundary $\sigma^1=0$ is the circle $z=\me^{\mi\sigma^2}$, where $\bar z=1/z$. There
+		\begin{align*}
+			\partial_1X^\mu&=z\,\partial X^\mu+\bar z\,\bar\partial X^\mu=-\mi\Bigl(\frac{\alpha^\prime}{2}\Bigr)^{1/2}\sum_{n=-\infty}^{\infty}(\alpha_n^\mu+\tilde\alpha_{-n}^\mu)\,\me^{-\mi n\sigma^2} \:,\\
+			c^1&=\frac12\Bigl[\frac{c(z)}{z}+\frac{\tilde c(\bar z)}{\bar z}\Bigr]=\frac12\sum_{n=-\infty}^{\infty}(c_n+\tilde c_{-n})\,\me^{-\mi n\sigma^2} \:,\\
+			b_{12}&=\mi\bigl[z^2b(z)-\bar z^2\tilde b(\bar z)\bigr]=\mi\sum_{n=-\infty}^{\infty}(b_n-\tilde b_{-n})\,\me^{-\mi n\sigma^2} \:.
+		\end{align*}
+		The powers of $z$ come from the transformation of tensors with the weights $1$, $-1$ and $2$. Each Fourier coefficient must annihilate $|B\rangle$, which is \eqref{7.4.12}.
+	\end{proof}
+\end{tcolorbox}
+\noindent The operator $\partial_1X^\mu$ is proportional to the momentum density of the closed string, because $\sigma^1$ is the time. A state with zero momentum density at every point of the string has a constant wave function, so the boundary emits a closed string at every position and in every shape with the same amplitude. In terms of oscillators, left- and right-moving excitations then appear in pairs. The conditions determine the state,
 \begin{equation}
 	|B\rangle \propto (c_{0}+\tilde{c}_{0}) \exp \biggl[-\sum_{n=1}^{\infty}(n^{-1} \alpha_{-n} \cdot \tilde{\alpha}_{-n}+b_{-n} \tilde{c}_{-n}+\tilde{b}_{-n} c_{-n})\biggr]|0 ; 0\rangle \:. \label{7.4.13} 
 \end{equation}
-Using this in \eqref{7.4.11} yields \eqref{7.4.3}, with the normalization of $|B\rangle$ yet to be determined. This representation is very useful for analyzing the $t \rightarrow 0$ limit and closed string poles. 
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For a pair of oscillators with $[a,a^\dagger]=[b,b^\dagger]=1$, the state $\me^{-a^\dagger b^\dagger}|0\rangle$ satisfies
+		\begin{equation*}
+			a\,\me^{-a^\dagger b^\dagger}|0\rangle=[a,\me^{-a^\dagger b^\dagger}]\,|0\rangle=-b^\dagger\,\me^{-a^\dagger b^\dagger}|0\rangle\quad\Rightarrow\quad(a+b^\dagger)\,\me^{-a^\dagger b^\dagger}|0\rangle=0 \:.
+		\end{equation*}
+		In \eqref{7.4.13} each $n>0$ has such pairs. We write $E$ for the exponent. With $[\alpha_n^\mu,\alpha_{-n}^\nu]=n\eta^{\mu\nu}$ and $\{b_n,c_{-n}\}=\{c_n,b_{-n}\}=1$,
+		\begin{equation*}
+			[\alpha_n^\mu,E]=-\tilde\alpha_{-n}^\mu\:,\qquad[c_n,E]=-\tilde c_{-n}\:,\qquad[b_n,E]=+\tilde b_{-n} \:,
+		\end{equation*}
+		and the same with the two sides exchanged. For $n=0$, $\alpha_0^\mu=\tilde\alpha_0^\mu\propto p^\mu$ requires zero momentum. The factor $c_0+\tilde c_0$ is annihilated by $c_0+\tilde c_0$, and also by $b_0-\tilde b_0$, because $b_0$ and $\tilde b_0$ annihilate $|0;0\rangle$ and $\{b_0-\tilde b_0,c_0+\tilde c_0\}=1-1=0$.
+	\end{proof}
+\end{tcolorbox}
+\noindent Using this in \eqref{7.4.11} gives \eqref{7.4.3}, except that the normalization of $|B\rangle$ is not determined. This representation is useful for analyzing the $t \rightarrow 0$ limit and the closed string poles.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In \eqref{7.4.11}, the excitation of a pair to the $k$-th level raises $L_0+\tilde L_0$ by $2nk$. The signs $(-1)^k$ of the two boundary states cancel, so each $\mu$ and each $n$ contribute
+		\begin{equation*}
+			\sum_{k=0}^{\infty}\me^{-2nsk}=\bigl(1-\me^{-2ns}\bigr)^{-1} \:.
+		\end{equation*}
+		The two ghost pairs $b_{-n}\tilde c_{-n}$ and $\tilde b_{-n}c_{-n}$ can only be empty or occupied. They contribute $1-2\me^{-2ns}+\me^{-4ns}=(1-\me^{-2ns})^2$, where the minus sign comes from the order of the anticommuting operators. The zero modes give $\langle0;0|(c_0+\tilde c_0)\,c_0b_0\,(c_0+\tilde c_0)|0;0\rangle=\langle0;0|\tilde c_0c_0|0;0\rangle$, which is not zero. The insertion $c_0b_0$ is necessary, because $(c_0+\tilde c_0)^2=0$. On $|0;0\rangle$ we have $L_0=\tilde L_0=-1$. Together,
+		\begin{equation*}
+			\me^{2s}\prod_{n=1}^{\infty}\bigl(1-\me^{-2ns}\bigr)^{-26+2}=\eta(\mi s/\pi)^{-24} \:.
+		\end{equation*}
+		This is the integrand of \eqref{7.4.3}. The factor $\mi V_{26}$ is the inner product of two states with zero momentum. If the constant in \eqref{7.4.13} is $\mathcal{N}_B$ and the amplitude is the integral of \eqref{7.4.11} over $s$, a comparison with \eqref{7.4.3} gives $\mathcal{N}_B^2=n^2/2\pi(8\pi^2\alpha^\prime)^{13}$.
+	\end{proof}
+\end{tcolorbox}
 
-By comparing string calculations with field theory, we can determine the disk tadpole $\Lambda$, but it will be more convenient to treat it as a special case of a more general result in the next chapter. 
+By comparing the string calculation with field theory, we can determine the disk tadpole $\Lambda$. It is more convenient to do this in the next chapter, as a special case of a more general result, the tension of a D-brane in Section~\ref{sec:8.7}.
 
 \subsection*{Klein Bottle} 
 
-The vacuum amplitude from the Klein bottle is 
+In an unoriented theory, a closed string can also return to its initial state with its direction reversed. The vacuum amplitude from the Klein bottle is
 \begin{align}
 	Z_{K_{2}} &=\int_{0}^{\infty} \frac{\dif t}{4 t}\: \operatorname{Tr}_{\mathrm{c}}^{\prime} 
 	\Bigl\{\Omega \exp [-2 \pi t (L_{0}+\tilde{L}_{0})]\Bigr\}  \nonumber \\
 	&=\mi V_{d} \int_{0}^{\infty} \frac{\dif t}{4 t} \:(4 \pi^{2} \alpha^{\prime} t)^{-d / 2} 
-	\sum_{i \in \mathscr{H}_{c}^{\perp}} \Omega_{i} \exp [-2 \pi t(h_{i}+\tilde{h}_{i}-2)] \:, \label{7.4.14} 
+	\sum_{i \in \mathscr{H}_{\mathrm{c}}^{\perp}} \Omega_{i} \exp [-2 \pi t(h_{i}+\tilde{h}_{i}-2)] \:, \label{7.4.14} 
 \end{align}
-where the notation of the cylinder \eqref{7.4.1} is adopted. 
-Compared with the torus of the oriented theory, this has an extra factor of $\frac{1}{2}$, coming from the projection operator $\frac{1}{2}(1+\Omega)$. For the same reason, the torus and cylinder amplitudes in unoriented theory both have an extra factor of $\frac{1}{2}$. This can also be seen as arising from the extra gauge invariance $w \rightarrow \bar{w}$. To calculate the trace in 26 flat dimensions, note that the only diagonal elements of $\Omega$ are those states where left-movers and right-movers are the same, and these states contribute $\Omega=+1 $. Thus, the trace is actually taken only on one side, which is the same as the open string spectrum, except that the weight is doubled because left and right contributions are identical. 
-The result is 
+in the notation of \eqref{7.4.1}. Compared with the torus of the oriented theory, there is an extra factor of $\frac{1}{2}$, which comes from the projection operator $\frac{1}{2}(1+\Omega)$. For the same reason, the torus and cylinder amplitudes in the unoriented theory both have an extra factor of $\frac{1}{2}$. We can also see it as a consequence of the additional gauge invariance $w \rightarrow \bar{w}$.
+
+To calculate the trace in 26 flat dimensions, we note that the only diagonal elements of $\Omega$ are those of states in which the left- and right-movers are in the same state, and these have $\Omega=+1 $. For example, the $24^2=576$ massless states consist of 300 symmetric ones with $\Omega=+1$ and 276 antisymmetric ones with $\Omega=-1$, and the difference is 24. The trace is thus effectively over one side only. This is the same as the open string spectrum, except that the weight is doubled, because the left- and right-movers contribute equally, $h_i+\tilde h_i-2=2(h_i-1)$. The result is
 \begin{equation}
 	Z_{K_{2}} \rightarrow \mi V_{26} \int_{0}^{\infty} \frac{\dif t}{4 t}\: (4 \pi^{2} \alpha^{\prime} t)^{-13} \eta(2 \mi t)^{-24} \:. \label{7.4.15} 
 \end{equation}
@@ -845,48 +1267,77 @@ The result is
 	\end{center}
 \end{figure}
 
-The modulus $t$ has the same range $0<t<\infty$ as for the cylinder, so the $t \rightarrow 0$ divergence is the same. 
-Similarly, the $1 / 0$ pole can have a long-range explanation in the form of a closed string pole. To see this, consider the regions 
+The modulus $t$ has the same range $0<t<\infty$ as for the cylinder, so the $t \rightarrow 0$ divergence is the same. Again, the $1 / 0$ pole has a long-distance interpretation as a closed string pole. To see this, we consider the regions
 \begin{subequations} \label{7.4.16}
 	\begin{align}
 		&0 \leq \sigma^{1} \leq 2 \pi, \qquad 0 \leq \sigma^{2} \leq 2 \pi t  \:, \label{7.4.16a} \\
 		&0 \leq \sigma^{1} \leq \pi, \qquad 0 \leq \sigma^{2} \leq 4 \pi t \:. \label{7.4.16b} 
 	\end{align}		
 \end{subequations}
-Both are fundamental regions for the equivalence relation 
+Both are fundamental regions for the identification
 \begin{equation}
 	w \cong w+2 \pi \cong-\bar{w}+2 \pi \mi t \label{7.4.17} 
 \end{equation}
-In \eqref{7.4.16a}, the left and right edges are periodically equivalent, while the top and bottom edges are equivalent after parity inversion, which explains the closed string loop with weight $\Omega $. For \eqref{7.4.16b}, the equivalence relation \eqref{7.4.17} simultaneously implies 
+The second region is obtained from the first by cutting it at $\sigma^1=\pi$ and moving the right half, as shown in Figure~\ref{fig:7.4a}(a). In \eqref{7.4.16a}, the left and right edges are periodically identified, while the upper and lower edges are identified after a parity reversal. This is a closed string loop weighted by $\Omega $. For \eqref{7.4.16b}, we note that the identifications \eqref{7.4.17} also imply
 \begin{equation}
 	w \cong w+4 \pi \mi t, \qquad w+\pi \cong-(\bar{w}+\pi)+2 \pi \mi t \:. \label{7.4.18} 
 \end{equation}
-It follows that the upper and lower edges of the region \eqref{7.4.16b} are periodically equivalent. The left edge is identified with itself after a translation by half its length together with a reflection through the edge. Similarly for the right edge: this is the definition of a crosscap. Thus we have the interpretation of Figure \ref{Fig7.2}a. Rescaling by $1 / 2 t$, the cylinder base length is $2 \pi$, height $s=\pi / 2 t$, and both ends are connected to crosscaps. 
-After modular transformation, the amplitude becomes 
+The upper and lower edges of the region \eqref{7.4.16b} are therefore periodically identified. The left edge is identified with itself after a translation by half its length and a reflection through the edge, and so is the right edge. This is the definition of a crosscap. We thus have the representation in Figure~\ref{Fig7.2}a, a cylinder with a crosscap at each end. 
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.9\textwidth]{figure/fig_7_4a.pdf}\\
+		\caption{Two fundamental regions of the same surface in the $w$ plane. The loop runs in the vertical direction on the left, and the closed string propagates in the horizontal direction on the right. (a) Klein bottle. The half B is moved by $w\to-\bar w+2\pi+2\pi\mi t$. (b) M\"obius strip. The half B is moved by $w\to-\bar w+\pi+2\pi\mi t$. Edges with the same arrows are glued. Boundaries are blue. The edges of the crosscaps are red, and each of them is glued to itself after half its length.}\label{fig:7.4a}
+	\end{center}
+\end{figure}
+
+If we rescale by $1 / 2 t$, the cylinder has the circumference $2 \pi$ and the length $s=\pi / 2 t$. After a modular transformation, the amplitude becomes
 \begin{equation}
 	Z_{K_{2}}=\mi \frac{2^{26} V_{26}}{4 \pi(8 \pi^{2} \alpha^{\prime})^{13}} \int_{0}^{\infty} \dif s\: \eta(\mi s / \pi)^{-24} \:. \label{7.4.19} 
 \end{equation}
-All discussions regarding divergences of the cylinder can be applied to the Klein bottle. The difference is that the tadpole diagrams come from the projective plane rather than the disk. 
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $u=2t=\pi/s$, we have $\frac{\dif t}{4t}=\frac{\dif u}{4u}=-\frac{\dif s}{4s}$, and $\eta(\mi u)=u^{-1/2}\eta(\mi/u)$ gives
+		\begin{equation*}
+			\frac{\dif t}{4t}\,(4\pi^2\alpha^\prime t)^{-13}\,\eta(2\mi t)^{-24}
+			=-\frac{2^{26}}{(8\pi^2\alpha^\prime)^{13}}\,\frac{\dif s}{4s}\,\underbrace{u^{-13}\,u^{12}}_{s/\pi}\,\eta\Bigl(\frac{\mi s}{\pi}\Bigr)^{-24} \:.
+		\end{equation*}
+		The minus sign is absorbed by the limits of the integral, since $t\to0$ is $s\to\infty$, and with $u^{-1}=s/\pi$
+		\begin{equation*}
+			Z_{K_2}=\mi\frac{2^{26}V_{26}}{4\pi(8\pi^2\alpha^\prime)^{13}}\int_0^\infty\dif s\:\eta(\mi s/\pi)^{-24} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+The whole discussion of the divergences of the cylinder applies to the Klein bottle. The only difference is that the tadpoles come from the projective plane instead of the disk.
 
 \subsection*{M\"{o}bius Strip} 
 
-For the M\"{o}bius strip, 
+For the M\"{o}bius strip, where an open string returns with its ends exchanged,
 \begin{equation}
 	Z_{M_{2}}=\mi V_{d} \int_{0}^{\infty} \frac{\dif t}{4 t} (8 \pi^{2} \alpha^{\prime} t)^{-d / 2} 
 	\sum_{i \in \mathscr{H}_{\mathrm{o}}^{\perp}} \Omega_{i} \exp [-2 \pi t(h_{i}-1)] \label{7.4.20} 
 \end{equation}
-It differs from the cylinder result only by $\Omega$ and the $\frac{1}{2}$ of the projection operator. 
-In 26 flat dimensions, the effect of the operator $\Omega$ in the trace is: there is an extra $-1$ on even mass levels, plus a proper count of Chan-Paton factors. Thus, the trace of oscillators is 
+This differs from the result for the cylinder only by $\Omega$ and the factor $\frac{1}{2}$ from the projection operator. In 26 flat dimensions, the operator $\Omega$ in the trace gives an extra $-1$ at the even mass levels, and the Chan-Paton factors have to be counted appropriately. The sign is $\Omega=(-1)^N$ from Section~\ref{sec:1.4}, where $\alpha^\prime m^2=N-1$ is even for odd $N$, so the massless level has the sign $-1$. The trace over the oscillators is therefore
 \begin{equation}
 	\exp (2 \pi t) \prod_{n=1}^{\infty}[1-(-1)^{n} \exp (-2 \pi n t)]^{-24}=\vartheta_{00}(0,2 \mi t)^{-12} \eta(2 \mi t)^{-12} \:. \label{7.4.21} 
 \end{equation}
-For $S O(n)$ theory, $\frac{1}{2} n(n+1)$ symmetric states have $\Omega=+1$, while $\frac{1}{2} n(n-1)$ antisymmetric states have $\Omega=-1$, giving a net contribution of $n$. For $S p(k)$ theory, it is the opposite, giving $-n$ (in our notation $n=2 k$ Chan-Paton states). 
-Then the amplitude is 
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $x=\me^{-2\pi t}$, the factors with even $n=2m$ and odd $n=2m-1$ are
+		\begin{equation*}
+			\prod_{n=1}^{\infty}\bigl[1-(-1)^nx^n\bigr]=\prod_{m=1}^{\infty}\bigl(1-x^{2m}\bigr)\bigl(1+x^{2m-1}\bigr) \:.
+		\end{equation*}
+		For the modulus $2\mi t$ we have $q=x^2$, and \eqref{7.2.38a} and \eqref{7.2.43} give
+		\begin{equation*}
+			\vartheta_{00}(0,2\mi t)\,\eta(2\mi t)=x^{1/12}\prod_{m=1}^{\infty}\bigl(1-x^{2m}\bigr)^2\bigl(1+x^{2m-1}\bigr)^2 \:.
+		\end{equation*}
+		The power $-12$ of this equation, with $x^{-1}=\me^{2\pi t}$, is \eqref{7.4.21}.
+	\end{proof}
+\end{tcolorbox}
+\noindent For the $S O(n)$ theory, the $\frac{1}{2} n(n+1)$ symmetric states have $\Omega=+1$ and the $\frac{1}{2} n(n-1)$ antisymmetric states have $\Omega=-1$, so the net contribution is $n$. For the $S p(k)$ theory it is the opposite, which gives $-n$ (in our notation $n=2 k$ Chan-Paton states). The amplitude is then
 \begin{equation}
 	Z_{M_{2}}=\pm \mi n V_{26} \int_{0}^{\infty} \frac{\dif t}{4 t} \: (8 \pi^{2} \alpha^{\prime} t)^{-13} 
 	\vartheta_{00}(0,2 \mi t)^{-12} \eta(2 \mi t)^{-12} \:. \label{7.4.22} 
 \end{equation}
-
 
 \begin{figure}[!htbp]
 	\begin{center}
@@ -895,16 +1346,78 @@ Then the amplitude is
 	\end{center}
 \end{figure}
 
-By the same construction as for the Klein bottle, the M\"{o}bius strip can also be represented as a cylinder with a boundary at one end and a crosscap at the other, as shown in Figure \ref{Fig7.3}a. The cylinder length is now $s=\pi / 4 t$. 
-Through modular transformation, the amplitude is 
+By the same construction as for the Klein bottle, the M\"{o}bius strip can be represented as a cylinder with a boundary at one end and a crosscap at the other, as shown in Figure~\ref{Fig7.3}a. We cut the strip at $\sigma^1=\frac\pi2$ and move the right half, as in Figure~\ref{fig:7.4a}(b). The new region has the width $\frac\pi2$ and the height $4\pi t$, so after the rescaling by $1/2t$ the length of the cylinder is $s=\pi / 4 t$. By a modular transformation, the amplitude becomes
 \begin{equation}
 	Z_{M_{2}}=\pm 2 \mi n \frac{2^{13} V_{26}}{4 \pi(8 \pi^{2} \alpha^{\prime})^{13}}
 	\int_{0}^{\infty} \dif s \: \vartheta_{00}(0,2 \mi s / \pi)^{-12} \eta(2 \mi s / \pi)^{-12} \:. \label{7.4.23} 
 \end{equation}
-As with the cylinder, this can also be written as an operator expression, with one boundary state in \eqref{7.4.11} replaced by a similar crosscap state $|C\rangle $. This is also a $t \rightarrow 0$ divergence; it corresponds to the process in Figure \ref{Fig7.3}a, with one end from the disk and the other from the projective plane. 
-In unoriented theory, the divergences of these three surfaces combine into % 
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		As for the Klein bottle, but now with $s=\pi/4t=\pi/2u$ and with $\vartheta_{00}(0,\mi u)=u^{-1/2}\vartheta_{00}(0,\mi/u)$ from \eqref{7.2.40a},
+		\begin{align*}
+			&\frac{\dif t}{4t}\,(8\pi^2\alpha^\prime t)^{-13}\,\vartheta_{00}(0,\mi u)^{-12}\,\eta(\mi u)^{-12}\\
+			&\qquad=-\frac{2^{13}}{(8\pi^2\alpha^\prime)^{13}}\,\frac{\dif s}{4s}\,\underbrace{u^{-13}\,u^{12}}_{2s/\pi}\,\vartheta_{00}(0,2\mi s/\pi)^{-12}\,\eta(2\mi s/\pi)^{-12} \:.
+		\end{align*}
+		The factor 2 relative to the Klein bottle comes from $u^{-1}=2s/\pi$. With the prefactor $\pm\mi nV_{26}$,
+		\begin{equation*}
+			Z_{M_2}=\pm2\mi n\frac{2^{13}V_{26}}{4\pi(8\pi^2\alpha^\prime)^{13}}\int_0^\infty\dif s\:\vartheta_{00}(0,2\mi s/\pi)^{-12}\,\eta(2\mi s/\pi)^{-12} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent As for the cylinder, this can also be written as an operator expression, in which one of the boundary states in \eqref{7.4.11} is replaced by a similar crosscap state $|C\rangle $. There is again a divergence for $t \rightarrow 0$. It corresponds to the process in Figure~\ref{Fig7.3}a, with one tadpole from the disk and one from the projective plane.
+
+The crosscap state differs from the boundary state only by signs. At a crosscap the string passes through each point twice, at $\sigma^2$ and at $\sigma^2+\pi$. The even modes satisfy the same condition as at a boundary, and the odd modes the opposite one, so
+\begin{equation*}
+	|C\rangle\propto(c_0+\tilde c_0)\exp\biggl[-\sum_{n=1}^{\infty}(-1)^n\bigl(n^{-1}\alpha_{-n}\cdot\tilde\alpha_{-n}+b_{-n}\tilde c_{-n}+\tilde b_{-n}c_{-n}\bigr)\biggr]|0;0\rangle \:.
+\end{equation*}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The crosscap identifies $z$ with $-1/\bar z$ (Section~\ref{sec:3.5}). With $z=\me^{\sigma^1+\mi\sigma^2}$ this is $(\sigma^1,\sigma^2)\cong(-\sigma^1,\sigma^2+\pi)$. At $\sigma^1=0$ this gives
+		\begin{equation*}
+			X^\mu(\sigma^2+\pi)=X^\mu(\sigma^2)\:,\qquad\partial_1X^\mu(\sigma^2+\pi)=-\partial_1X^\mu(\sigma^2) \:.
+		\end{equation*}
+		Since $\partial_1X^\mu\propto\sum_n(\alpha_n^\mu+\tilde\alpha_{-n}^\mu)\,\me^{-\mi n\sigma^2}$ and $\partial_2X^\mu\propto\sum_n(\alpha_n^\mu-\tilde\alpha_{-n}^\mu)\,\me^{-\mi n\sigma^2}$, the first combination must be zero for even $n$ and the second one for odd $n$. The ghosts $c^1$ and $b_{12}$ change sign as $\partial_1X^\mu$ does, so together
+		\begin{equation*}
+			\bigl[\alpha_n^\mu+(-1)^n\tilde\alpha_{-n}^\mu\bigr]|C\rangle=\bigl[c_n+(-1)^n\tilde c_{-n}\bigr]|C\rangle=\bigl[b_n-(-1)^n\tilde b_{-n}\bigr]|C\rangle=0 \:.
+		\end{equation*}
+		These are the conditions \eqref{7.4.12} with a sign $(-1)^n$, and their solution is \eqref{7.4.13} with this sign in the exponent,
+		\begin{equation*}
+			|C\rangle\propto(c_0+\tilde c_0)\exp\biggl[-\sum_{n=1}^{\infty}(-1)^n\bigl(n^{-1}\alpha_{-n}\cdot\tilde\alpha_{-n}+b_{-n}\tilde c_{-n}+\tilde b_{-n}c_{-n}\bigr)\biggr]|0;0\rangle \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The Klein bottle is the amplitude \eqref{7.4.11} between two such states, and the M\"obius strip the one between $|B\rangle$ and $|C\rangle$.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In the amplitude, $\me^{-2ns}$ now has a factor $(-1)^n$ for each crosscap:
+		\begin{align*}
+			\langle C|\dots|C\rangle&\;\to\;\me^{2s}\prod_{n=1}^{\infty}\bigl[1-\me^{-2ns}\bigr]^{-24}=\eta(\mi s/\pi)^{-24} \:,\\
+			\langle B|\dots|C\rangle&\;\to\;\me^{2s}\prod_{n=1}^{\infty}\bigl[1-(-1)^n\me^{-2ns}\bigr]^{-24}=\vartheta_{00}(0,2\mi s/\pi)^{-12}\,\eta(2\mi s/\pi)^{-12} \:.
+		\end{align*}
+		These are the integrands of \eqref{7.4.19} and \eqref{7.4.23}. The last step is \eqref{7.4.21} with $\pi t\to s$.
+	\end{proof}
+\end{tcolorbox}
+
+
+In the closed string channel, the three surfaces of the unoriented theory are thus the products of two kinds of sources, as shown in Figure~\ref{fig:7.4b}. Each end of the tube is a boundary, which contributes a factor $n$, or a crosscap, which contributes $2^{13}$. We expand the integrands in the levels $N$ of the closed string, where $c_N=1,24,324,3200,\dots$ are the coefficients of $\prod_n(1-x^n)^{-24}$. With the factor $\frac12$ in the cylinder,
+\begin{align*}
+	\tfrac12Z_{C_2}+Z_{K_2}+Z_{M_2}
+	&=\frac{\mi V_{26}}{4\pi(8\pi^2\alpha^\prime)^{13}}\int_0^\infty\dif s\sum_{N=0}^{\infty}c_N\,\me^{-2s(N-1)}\Bigl[\underbrace{\,n^2\,}_{C_2}+\underbrace{\,2^{26}\,}_{K_2}\underbrace{\,\pm\,2(-1)^N2^{13}n\,}_{M_2}\Bigr]\\
+	&=\frac{\mi V_{26}}{4\pi(8\pi^2\alpha^\prime)^{13}}\int_0^\infty\dif s\sum_{N=0}^{\infty}c_N\,\me^{-2s(N-1)}\bigl[2^{13}\pm(-1)^Nn\bigr]^2 \:,
+\end{align*}
+where the upper sign is for $SO(n)$. The sum has to be a square, because the same closed string is emitted at one end and absorbed at the other, and the amplitudes for the two are equal.
+
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.9\textwidth]{figure/fig_7_4b.pdf}\\
+		\caption{The cylinder, the M\"obius strip and the Klein bottle as the exchange of a closed string between boundary states $|B\rangle$ (blue) and crosscap states $|C\rangle$ (red). Below each surface is the coefficient of the closed string states of level $N$, with the upper sign for $SO(n)$. Together they are the square of the total source.}\label{fig:7.4b}
+	\end{center}
+\end{figure}
+
+For the massless states, $N=1$, the divergences of the three surfaces combine into % 
 \begin{equation}
 	\mi \frac{24 V_{26}}{4 \pi(8 \pi^{2} \alpha^{\prime})^{13}}(2^{13} \mp n)^{2} \int_{0}^{\infty} \dif s\:. \label{7.4.24} % 
 \end{equation}
 That is, the total tadpole is proportional to $2^{13} \mp n $. % 
-For the gauge group $SO(2^{13})=S O(8192)$, this is zero. The tadpole from the disk and the tadpole from the projective plane cancel each other. In bosonic string theory, this might not have special meaning, but in superstrings, there is indeed a similar cancellation for $SO(32)$. %
+For the gauge group $SO(2^{13})=S O(8192)$ this is zero, because the tadpoles from the disk and from the projective plane cancel each other. The sources of the dilaton and the metric then add up to zero. Flat spacetime with a constant dilaton remains a solution at this order, and the $1/0$ divergence is absent. The tachyon divergence remains, because its coefficient is $(2^{13}+n)^2$. In Section~\ref{sec:8.7}, the boundary source will be the tension of the D-branes on which the open strings end, and in Section~\ref{sec:8.8} the crosscap source will be the negative tension of an orientifold plane. In the bosonic string, the cancellation probably has no special significance, but there is a similar cancellation for $SO(32)$ in the superstring that does, which we discuss in Section~\hyperref[sec:10.8]{10.8}. %

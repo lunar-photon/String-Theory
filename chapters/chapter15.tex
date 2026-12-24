@@ -1,0 +1,1698 @@
+\setcounter{section}{0}
+\numberwithin{equation}{section}
+\numberwithin{figure}{section}
+\setcounter{chapter}{15}
+
+\chapter{\texorpdfstring{The AdS/CFT Correspondence}{16 The AdS/CFT Correspondence}} \label{cha:15}
+
+Chapter~\hyperref[cha:13]{13} ended with two descriptions of $N$ coincident D3-branes. For a small 't~Hooft coupling $\lambda=g_{\rm YM}^2N=4\pi gN$ the branes are surfaces in flat space, and the massless open strings on them are the fields of the $\mathcal N=4$ super-Yang--Mills theory, a gauge theory in four dimensions without gravity. For $1\ll\lambda\ll N$ the tension and the charge of the branes curve the ten-dimensional spacetime, and closed strings move in this background. The gauge theory also exists at large $\lambda$, where its perturbation series cannot be used, and it remained open what it becomes there. Maldacena's answer is that the gauge theory is the theory of the closed strings in the curved spacetime close to the branes, for any values of $\lambda$ and $N$. This spacetime is the product of an anti-de Sitter space and a five-sphere. Since the gauge theory is a conformal field theory, the equivalence is called the AdS/CFT correspondence.
+
+The correspondence is useful because its two sides are simple in opposite ranges of $\lambda$. The spacetime has the radius $L=\lambda^{1/4}\alpha'^{1/2}$, so for $\lambda\gg1$, where the gauge theory is strongly coupled, it is weakly curved, and for $N\gg\lambda$ the strings in it reduce to classical fields. A question about a strongly coupled quantum theory can then be answered by solving classical field equations. We first follow the argument that leads from the branes to the correspondence. We then determine which field in the curved spacetime belongs to which operator of the gauge theory and how correlation functions are calculated. With these rules we find the force between two charges at strong coupling, the entropy of the gauge theory at finite temperature, and the energies of excited strings.
+
+\section{The Correspondence} \label{sec:15.1}
+
+The first sign of a relation between the two theories is that their symmetries agree. At distances $r\ll L=\lambda^{1/4}\alpha'^{1/2}$ from the branes the metric is, by \eqref{13.8.16} and \eqref{13.8.17},
+\begin{equation}
+	\dif s^2=\frac{L^2}{z^2}\bigl(\eta_{\mu\nu}\dif x^\mu\dif x^\nu+\dif z^2\bigr)+L^2\,\dif\Omega_5^2 \:, \qquad z=\frac{L^2}{r} \:, \label{15.1.2}
+\end{equation}
+where $x^\mu$ are the time and the three directions along the branes. The first part is five-dimensional anti-de Sitter space, $\mathrm{AdS}_5$. Like a sphere, it can be written as a surface in a flat space with one more dimension, $-(X^{-1})^2-(X^0)^2+(X^1)^2+\dots+(X^4)^2=-L^2$. Its isometries are the rotations and boosts of this flat space, which form the group $\mathrm{SO}(4,2)$ (appendix~\hyperref[cha:A]{A}). This is the conformal group in four dimensions, the spacetime symmetry of the gauge theory, and the dilatation in it acts on \eqref{15.1.2} as
+\begin{equation}
+	x^\mu\to ax^\mu \:, \qquad z\to az \:. \label{15.1.20}
+\end{equation}
+The rotations $\mathrm{SO}(6)$ of the five-sphere are the R-symmetry $\mathrm{SU}(4)$, which rotates the six scalars of the gauge theory into each other. Both theories also have 32 supersymmetries, by \eqref{13.7.17} and \eqref{13.8.25}.
+
+Two theories with the same symmetries can be equivalent only if they also have the same kind of observables, and in this respect a theory with gravity seems to be different. The observables of a conformal field theory are correlation functions, which depend on points $x^\mu$ in four dimensions. In an asymptotically flat spacetime with gravity the observable is the S-matrix, for particles that come from infinity and escape to infinity. In AdS space, however, particles cannot escape. A clock at rest at $z$ measures the proper time $\dif\tau=(L/z)\,\dif x^0$, so a particle of mass $m$ at rest there has the energy $mL/z$ with respect to $x^0$. Since $mL/z\to\infty$ for $z\to0$, a massive particle that moves towards $z=0$ always falls back to larger $z$. Light does reach $z=0$. For a light ray along $z$ the metric gives $\dif x^0=\pm\dif z$, so the time that it needs is finite, although the proper distance is not,
+\begin{equation*}
+	x^0=\int_0^z\dif z'=z \:, \qquad\qquad \int_0^z\frac{L}{z'}\,\dif z'=\infty \:.
+\end{equation*}
+The place $z=0$ is called the \textbf{boundary} of AdS space. There $(z^2/L^2)\,\dif s^2\to\eta_{\mu\nu}\dif x^\mu\dif x^\nu$, the metric of a flat four-dimensional spacetime with the coordinates $x^\mu$.
+
+Since light reaches the boundary in a finite time, the boundary is in causal contact with the interior. Signals can enter through it at any moment, and the fields in the interior are determined only if their values at the boundary are prescribed as well. When no energy is allowed to pass, light is reflected at $z=0$, and the space encloses its content like a box (Figure~\ref{fig:15.ads}). The S-matrix is thereby replaced by another observable. A field is prescribed at the boundary as a function of $x^\mu$, and the response is measured at other points of the boundary. A correlation function of the gauge theory has the same form, with the source of an operator in place of the boundary value. A theory with gravity in $\mathrm{AdS}_5$ can thus have the symmetries and the observables of a conformal field theory in four dimensions.
+
+\subsection*{Two Descriptions of the Same Branes}
+
+These properties are common to all theories with gravity in $\mathrm{AdS}_5$, and they do not tell which of them belongs to which gauge theory. The D3-branes provide a definite pair. They were introduced as surfaces on which open strings end, and their tension $\tau_3$ and R--R charge $\mu_3$ were calculated from the exchange of closed strings between two such surfaces. The curved background has the same charge and the same tension. The flux of its five-form is that of the charge $N\mu_3$, which fixes the radius $L$ in \eqref{13.8.14}, and its mass per unit volume, measured far from the branes, is $N\tau_3$ by \eqref{13.8.15}. The surfaces in flat space and the curved background are therefore two descriptions of the same object, and a process that occurs in one of them must also occur in the other.
+
+The process that connects the branes with the space around them is shown in Figure~\ref{fig:15.1a}. Two open strings that move along the branes can join at both ends and form a closed string, which is not attached to the branes and leaves them. In the gauge theory two gauge bosons annihilate into a graviton or a dilaton. In the reverse process the branes absorb a closed string that comes from far away. The curved background contains no branes, and there the same process is the motion of a closed string from the region close to $r=0$ into the flat space far away. Without this process each description would consist of two independent systems, one close to the branes and one far from them. This is the case at low energy, where the process becomes improbable. The energy $E$ is measured with respect to the time $x^0$ of an observer far from the branes, where space is flat in both descriptions, and we take $E\to0$ with $g$ and $N$ held fixed.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.92\textwidth]{figure/fig_15_1a.pdf}
+	\caption{A closed string leaves the $N$ D3-branes, in the two descriptions. The distance from the branes grows to the right. Left: two open strings on the branes join at both ends and form a closed string. Right: the branes are replaced by the curved background that they produce. The region close to them is an infinitely long throat of constant radius $L$, and a closed string comes out of it.}
+	\label{fig:15.1a}
+\end{figure}
+
+In flat space, energies $E\ll\alpha'^{-1/2}$ are too small to produce excited strings. The massless strings that remain are the fields of the $\mathcal N=4$ theory on the branes, and the graviton, the dilaton and the other massless Type IIB fields, which move in all ten dimensions. Their action has the form
+\begin{equation}
+	S=S_{\rm branes}+S_{\rm closed}+S_{\rm int} \:. \label{15.1.1}
+\end{equation}
+The first term is the action of the gauge theory and the second is that of Type IIB supergravity in flat space, both with corrections of relative order $\alpha'E^2$ and higher from the excited strings. The third term couples the closed strings to the branes and causes their emission and absorption. The strength of this coupling is the gravitational coupling $\kappa\sim g\alpha'^2$ of \eqref{13.3.22}. Since the gravitational action $\frac{1}{2\kappa^2}\int\dif^{10}x\,(-G)^{1/2}R$ is dimensionless, $[\kappa]=\text{length}^4$, and the amplitude to absorb a closed string is of order $\kappa E^4$. The absorbed string can turn into gauge bosons of any of the $N^2$ kinds, and their probabilities add. The absorption probability is therefore of order
+\begin{equation}
+	P\sim N^2(\kappa E^4)^2\sim(gN\alpha'^2)^2E^8\sim(EL)^8 \:, \qquad L^4=4\pi gN\alpha'^2 \:. \label{15.A.13}
+\end{equation}
+The branes in flat space have no radius of their own, but the energy below which the absorption becomes improbable is $1/L$, where $L$ is the radius of the curved background.
+
+For $E\ll1/L$ the closed strings and the branes thus decouple. The interactions of the closed strings with each other also have the strength $\kappa E^4\to0$, so gravity becomes free in this limit. The gauge theory does not become free, because its coupling $g_{\rm YM}$ is dimensionless and, by \eqref{13.7.13}, does not run. The gauge bosons interact with the same strength at every energy. The first description therefore becomes a sum of two systems without interaction,
+\begin{equation}
+	\text{$\mathcal N=4$ super-Yang--Mills theory}\quad+\quad\text{free closed strings in flat space} \:. \label{15.1.3}
+\end{equation}
+
+In the second description more states survive at low energy, because the energy of an excitation now depends on its position. By \eqref{13.8.10a} and \eqref{13.8.11} the metric is
+\begin{equation*}
+	\dif s^2=H^{-1/2}\,\eta_{\mu\nu}\dif x^\mu\dif x^\nu+H^{1/2}\,\dif y^m\dif y^m \:, \qquad H=1+\frac{L^4}{r^4} \:,
+\end{equation*}
+where $y^m$ are the six transverse directions and $r^2=y^my^m$. For $r\gg L$ space is flat and contains the same massless closed strings as before, which become free as $\kappa E^4\to0$. For $r\ll L$ the metric is \eqref{15.1.2}. This region is infinitely long, since the proper distance to $r=0$ is $\int_0L\,\dif r/r=\infty$, and it is called the \textbf{throat}. A clock at rest at $r$ measures the proper time $\dif\tau=H^{-1/4}\dif x^0$, so an excitation with the proper energy $E_{\rm p}$ has the energy
+\begin{equation}
+	E=H^{-1/4}E_{\rm p}\;\longrightarrow\;\frac rL\,E_{\rm p} \qquad (r\ll L) \label{15.1.4}
+\end{equation}
+with respect to $x^0$, which is also the time of the gauge theory. As at a horizon, the redshift factor vanishes, $r/L=L/z\to0$ for $r\to0$. An excitation of any proper energy, even an excited string with $E_{\rm p}\sim\alpha'^{-1/2}$, therefore has an arbitrarily low energy $E$ if it is close enough to $r=0$. The low energy limit keeps all closed strings in the throat, together with their interactions, which take place at proper energies that are not small.
+
+It remains to see that the strings in the throat are separated from those in flat space. The throat opens into flat space at $r\sim L$. A massless string of energy $\omega\ll1/L$ has the wavelength $2\pi/\omega\gg L$ there, so it cannot propagate through this opening and has to tunnel. The solution of the wave equation in section~\hyperref[sec:15.D]{16.3} gives the tunnelling probability $P\sim(\omega L)^8$, in agreement with \eqref{15.A.13} for the branes in flat space. The probability is the same for a wave that comes out of the throat. Since $P\to0$ for $\omega L\to0$, nothing passes in either direction, and the second description also becomes a sum of two systems without interaction,
+\begin{equation}
+	\text{closed strings in the throat}\quad+\quad\text{free closed strings in flat space} \:. \label{15.1.9}
+\end{equation}
+
+The free closed strings in flat space are the same in \eqref{15.1.3} and \eqref{15.1.9}. Since both describe the same $N$ branes at low energy, the other two systems should be the same as well. This is Maldacena's conjecture,\footnote{J. Maldacena, Adv. Theor. Math. Phys. 2 (1998) 231.} the \textbf{AdS/CFT correspondence}:
+\begin{equation}
+	\begin{gathered}
+		\text{$\mathcal N=4$ super-Yang--Mills theory with gauge group $\mathrm{SU}(N)$}\\
+		=\\
+		\text{Type IIB string theory on $\mathrm{AdS}_5\times S^5$ with $N$ units of five-form flux,}\\
+		g_{\rm YM}^2=4\pi g\:,\qquad L^4=g_{\rm YM}^2N\,\alpha'^2 \:.
+	\end{gathered} \label{15.1.18}
+\end{equation}
+The equality means that both sides have the same states with the same energies, and that every observable of one can be calculated in the other. The gravitons in the throat, for example, must be states of the gauge bosons, scalars and fermions on the branes. A theory with gravity in ten dimensions is then equivalent to a theory without gravity in four, and the correspondence is therefore also called \textbf{holographic}. The number $N$ of branes is the flux through the five-sphere on one side and the size of the matrices on the other.\footnote{The gauge group of the branes is $\mathrm U(N)$. Its $\mathrm U(1)$ part is a free theory that describes the common motion of all branes. In the throat every field couples to gravity with the strength $\kappa^2/L^8=4\pi^5/N^2$, so at finite $N$ no free theory is found there, and the gauge group in \eqref{15.1.18} is $\mathrm{SU}(N)$: O. Aharony, S. S. Gubser, J. Maldacena, H. Ooguri and Y. Oz, Phys. Rept. 323 (2000) 183.} The argument makes the conjecture plausible but does not prove it. The gauge theory was obtained for small $\lambda$ and the curved background for $1\ll\lambda\ll N$, and their comparison assumes that both descriptions remain correct at values of $\lambda$ where we cannot calculate with them.
+
+\subsection*{\texorpdfstring{String Theory in $\mathrm{AdS}_5\times S^5$}{String Theory in AdS5 x S5}}
+
+The argument also leaves open where the throat ends. The metric is that of $\mathrm{AdS}_5\times S^5$ only for $r\ll L$, and the boundary $z=0$, at which the observables of AdS space are defined, is not a part of the background. It becomes a part of it when the same limit is taken in another way. So far we took $E\to0$ at fixed $\alpha'$, but $E$ has entered only in the combinations $\alpha'E^2$ and $EL=\lambda^{1/4}\alpha'^{1/2}E$. We can therefore take $\alpha'\to0$ instead, with $E$, $g$ and $N$ fixed. The processes in the gauge theory then keep their energies. In flat space the excited strings become infinitely heavy, $m\sim\alpha'^{-1/2}\to\infty$, and the massless ones decouple as before, since $\kappa\sim g\alpha'^2\to0$ and $P\sim(EL)^8\to0$ in \eqref{15.A.13}.
+
+In the throat the positions have to be rescaled in this limit, and the gauge theory determines how. When one brane is moved to a distance $r$ from the others, the strings stretched between them have the tension $1/2\pi\alpha'$ and the mass $m=r/2\pi\alpha'$. In the gauge theory this is the mass \eqref{13.7.9} of a gauge boson, which has to stay finite like all other energies. The limit $\alpha'\to0$ is therefore taken at
+\begin{equation}
+	U=\frac{r}{\alpha'}\ \ \text{fixed} \:, \qquad m=\frac{U}{2\pi} \:. \label{15.1.15}
+\end{equation}
+In terms of $U$ the function in the metric is $H=1+\lambda/\alpha'^2U^4\to\lambda/\alpha'^2U^4$ at every $U$, and the metric becomes
+\begin{equation}
+	\dif s^2=\alpha'\biggl[\frac{U^2}{\lambda^{1/2}}\,\eta_{\mu\nu}\dif x^\mu\dif x^\nu+\lambda^{1/2}\Bigl(\frac{\dif U^2}{U^2}+\dif\Omega_5^2\Bigr)\biggr] \:. \label{15.1.16}
+\end{equation}
+The throat has become the whole space $\mathrm{AdS}_5\times S^5$. The coordinate $z=L^2/r=\lambda^{1/2}/U$ also stays fixed and now takes all values down to $z=0$, so the boundary of AdS space is the place where the throat opened into flat space before the limit.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $r=\alpha'U$ and $L^4=\lambda\alpha'^2$,
+		\begin{equation*}
+			H=1+\frac{\lambda\alpha'^2}{\alpha'^4U^4}\;\longrightarrow\;\frac{\lambda}{\alpha'^2U^4} \:, \qquad H^{-1/2}\to\frac{\alpha'U^2}{\lambda^{1/2}} \:, \qquad H^{1/2}\to\frac{\lambda^{1/2}}{\alpha'U^2} \:.
+		\end{equation*}
+		We insert this in the metric with $\dif y^m\dif y^m=\dif r^2+r^2\dif\Omega_5^2$:
+		\begin{align*}
+			\dif s^2&=H^{-1/2}\,\eta_{\mu\nu}\dif x^\mu\dif x^\nu+H^{1/2}\bigl(\dif r^2+r^2\dif\Omega_5^2\bigr)\\
+			&\to\frac{\alpha'U^2}{\lambda^{1/2}}\,\eta_{\mu\nu}\dif x^\mu\dif x^\nu+\frac{\lambda^{1/2}}{\alpha'U^2}\,\alpha'^2\bigl(\dif U^2+U^2\dif\Omega_5^2\bigr)\\
+			&=\alpha'\biggl[\frac{U^2}{\lambda^{1/2}}\,\eta_{\mu\nu}\dif x^\mu\dif x^\nu+\lambda^{1/2}\Bigl(\frac{\dif U^2}{U^2}+\dif\Omega_5^2\Bigr)\biggr] \:.
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+
+The radius $L=\lambda^{1/4}\alpha'^{1/2}$ of the space \eqref{15.1.16} goes to zero, but in string units it stays finite, $L/\alpha'^{1/2}=\lambda^{1/4}$, and for this reason the excited strings in the throat do not disappear. The proper energy of such a string is $E_{\rm p}=k/\alpha'^{1/2}\to\infty$ with a number $k$. At fixed $U$, however, the string is at $r=\alpha'U\to0$, where the redshift is strong, and its energy in the gauge theory is finite,
+\begin{equation}
+	E=\frac rL\,E_{\rm p}=\underbrace{\frac{\alpha'^{1/2}U}{\lambda^{1/4}}}_{\text{redshift}}\,\frac{k}{\alpha'^{1/2}}=\frac{k\,U}{\lambda^{1/4}} \:. \label{15.1.17}
+\end{equation}
+The string theory in \eqref{15.1.18} is therefore the complete one with all its excited states, and not only its low energy theory, supergravity. The string length drops out of the world-sheet action of these strings, which contains only $\lambda^{1/2}=L^2/\alpha'$.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $z=\lambda^{1/2}/U$ the metric \eqref{15.1.16} is
+		\begin{equation*}
+			\dif s^2=\alpha'\lambda^{1/2}\,\hat G_{MN}\dif X^M\dif X^N \:, \qquad \hat G_{MN}\dif X^M\dif X^N=\frac{\eta_{\mu\nu}\dif x^\mu\dif x^\nu+\dif z^2}{z^2}+\dif\Omega_5^2 \:.
+		\end{equation*}
+		The Polyakov action of a string in this background, without the terms that contain the fermions and the five-form, is
+		\begin{align*}
+			S&=-\frac{1}{4\pi\alpha'}\int\dif\tau\,\dif\sigma\,(-\gamma)^{1/2}\gamma^{ab}\,G_{MN}\,\partial_aX^M\partial_bX^N\\
+			&=-\frac{\lambda^{1/2}}{4\pi}\int\dif\tau\,\dif\sigma\,(-\gamma)^{1/2}\gamma^{ab}\,\hat G_{MN}\,\partial_aX^M\partial_bX^N \:.
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+
+This string theory has two parameters, its coupling and the radius of the spacetime in string units, and both are given by the two parameters of the gauge theory,
+\begin{equation*}
+	g=\frac{\lambda}{4\pi N} \:, \qquad \frac{L}{\alpha'^{1/2}}=\lambda^{1/4} \:.
+\end{equation*}
+Each of them controls one kind of correction to the classical field equations of supergravity. The radius controls the corrections due to the size of the string. The excited strings have masses $m\sim\alpha'^{-1/2}=\lambda^{1/4}/L$, whereas the lowest energies of the massless fields in AdS space are $\omega\sim1/L$ by \eqref{15.A.11}. For $\lambda\gg1$ the excited strings are therefore heavy, and they change the field equations only by terms that are suppressed by powers of $\alpha'/L^2=\lambda^{-1/2}$. The coupling controls the quantum corrections. A string loop costs a factor $g^2=(\lambda/4\pi N)^2$, and the gravitational coupling in units of the radius is $\kappa^2/L^8=4\pi^5/N^2$ by \eqref{13.8.27}, so at fixed $\lambda$ these corrections are of relative order $1/N^2$.
+
+The gauge theory has an expansion in the same two parameters. Its perturbation series in $\lambda$ requires $\lambda\ll1$, where the radius of the spacetime is shorter than the string length and supergravity cannot be used. The powers of $1/N$ order its diagrams by their topology. In the expansion \eqref{13.7.21},
+\begin{equation*}
+	\ln Z=\sum_{h=0}^\infty N^{2-2h}f_h(\lambda) \:,
+\end{equation*}
+$h$ is the number of handles of the surface on which a diagram can be drawn without crossing lines, and a handle costs the factor $1/N^2$, as a string loop does. In section~\hyperref[sec:13.7]{13.7} this expansion suggested that the diagrams are the world-sheets of a closed string theory in some spacetime. According to the correspondence this is the Type IIB string on $\mathrm{AdS}_5\times S^5$.
+
+Both expansions simplify when $N$ is large, and weaker forms of the conjecture claim the equality only in this case. The three forms are
+\begin{equation}
+	\renewcommand{\arraystretch}{1.35}
+	\begin{array}{l|l|l}
+		\text{range} & \text{gauge theory} & \text{string theory on } \mathrm{AdS}_5\times S^5\\
+		\hline
+		N,\ \lambda\ \text{any} & \text{all diagrams} & \text{strings with coupling } \lambda/4\pi N\\
+		N\to\infty,\ \lambda\ \text{fixed} & \text{planar diagrams} & \text{strings without loops}\\
+		N\to\infty,\ \text{then}\ \lambda\to\infty & \text{planar diagrams},\ \lambda\to\infty & \text{classical supergravity}
+	\end{array} \label{15.1.19}
+\end{equation}
+The first line is the full conjecture. String theory is known to us only as an expansion in $g$, while the gauge theory is defined at any $N$, so in this form the conjecture can be read as a definition of string theory in this spacetime. In the second line the strings no longer split and join, but each of them still moves in a space whose radius can be comparable with the string length. In the third line $L\gg\alpha'^{1/2}$ as well, and only classical fields remain. The order of the limits is important here, since $g=\lambda/4\pi N\ll1$ has to hold while $\lambda$ grows, which requires $\lambda\ll N$. This last form is the one we will use most, because it turns a strongly coupled quantum theory into a classical calculation. For the same reason it is hard to test. Each side can be calculated where the other cannot, and a comparison is possible only for quantities that do not depend on $\lambda$, or that can be followed from small to large $\lambda$ by other means.
+
+The classical fields in the third line of \eqref{15.1.19} live in ten dimensions and the gauge theory in four, so the additional dimensions must have a meaning in the gauge theory. For the five-sphere it is the R-symmetry, since a field with angular momentum on the sphere and an operator with R-charge are both in a representation of $\mathrm{SO}(6)$. The coordinate $z$ has another meaning, which follows from the dilatation \eqref{15.1.20}. This isometry acts on the position of an excitation, on its extension $\delta x$ along the $x^\mu$, and on its energy in the gauge theory, which is an inverse length, as
+\begin{equation*}
+	z\to az \:, \qquad \delta x\to a\,\delta x \:, \qquad E\to\frac Ea \:.
+\end{equation*}
+The product $Ez$ is invariant, and therefore
+\begin{equation}
+	E\propto\frac1z=\frac{r}{L^2} \:, \qquad \text{for example} \qquad m=\frac{\lambda^{1/2}}{2\pi z} \label{15.1.21}
+\end{equation}
+for the stretched string of \eqref{15.1.15}. This is the redshift \eqref{15.1.4}, which in the coordinate $z$ is $E=(L/z)E_{\rm p}$. The symmetry fixes the power of $z$, while the number in front depends on the excitation. The fifth dimension is thus the energy scale of the gauge theory. High energies and short distances are found near the boundary, and low energies and long distances near the horizon $z=\infty$.
+
+A theory without a scale is the same at all energies, and correspondingly AdS space has the same geometry at all $z$. This property even determines the metric.\footnote{This view of the fifth dimension is developed in J. Zaanen, Y. Liu, Y.-W. Sun and K. Schalm, \textit{Holographic Duality in Condensed Matter Physics} (Cambridge University Press, 2015).} We add to the $x^\mu$ of the gauge theory one coordinate $z$, the length scale at which the theory is observed. A metric that is invariant under the translations and Lorentz transformations of $x^\mu$ and under \eqref{15.1.20} has the form
+\begin{equation*}
+	\dif s^2=f_1(z)\,\eta_{\mu\nu}\dif x^\mu\dif x^\nu+f_2(z)\,\dif z^2 \:, \qquad a^2f_i(az)=f_i(z) \quad\Longrightarrow\quad f_i(z)=\frac{c_i}{z^2} \:,
+\end{equation*}
+and with $x^\mu\to(c_2/c_1)^{1/2}x^\mu$ this is $\mathrm{AdS}_5$ with $L^2=c_2$. Only the radius is not fixed by the symmetry, and this is the quantity that the D3-branes determine, $L=\lambda^{1/4}\alpha'^{1/2}$.
+
+Since an excitation at any $z$ is a state of the gauge theory, with an extension of order $z$, the gauge theory is not located at the boundary. The boundary corresponds to the shortest distances, and this is why the sources are found there. A local operator $\mathcal O(x)$ acts at a point, and the excitation that it creates starts at $z=0$. A massless one then moves into the interior along $z=x^0$, while in the gauge theory it spreads over a region of the size $x^0$. The source of the operator is a function of $x^\mu$, and so is the boundary value of a field on $\mathrm{AdS}_5$ that excites the same states. Each field should thus belong to one operator. The simplest case is the dilaton, because $g_{\rm YM}^2=4\pi g$. Its value at the boundary determines the coupling of the gauge theory, and this shows to which operator it belongs.
+
+\section{Fields and Operators} \label{sec:15.C} \label{sec:15.2}
+
+The closed string coupling is $g=\me^\Phi$, so a constant shift of the dilaton changes the coupling of the gauge theory, and with it the Lagrangian \eqref{13.7.6}:
+\begin{align*}
+	\Phi\to\Phi+\tilde\Phi:\qquad g_{\rm D3}^2=2\pi g\;&\longrightarrow\;\me^{\tilde\Phi}g_{\rm D3}^2 \:,\\
+	\mathcal L=-\frac{1}{4g_{\rm D3}^2}\operatorname{Tr}(F_{\mu\nu}F^{\mu\nu})+\dots\;&\longrightarrow\;\me^{-\tilde\Phi}\mathcal L\simeq(1-\tilde\Phi)\,\mathcal L \:.
+\end{align*}
+If the value of the dilaton at the boundary depends on $x^\mu$, the coupling of the gauge theory does so as well. To first order, its action then contains the additional term
+\begin{equation}
+	S_{\rm int}=\int\dif^4x\,\tilde\Phi\,\mathcal O \:, \qquad \mathcal O=\frac{1}{4g_{\rm D3}^2}\operatorname{Tr}(F_{\mu\nu}F^{\mu\nu})+\dots \:, \label{15.1.10}
+\end{equation}
+where the dots contain the scalars and the fermions. In field theory such a prescribed function is a source, from which the correlation functions $\langle\mathcal O(x)\,\mathcal O(x')\cdots\rangle$ are obtained. The boundary value of the dilaton is thus the source of the operator $\mathcal O=-\mathcal L$.
+
+The boundary values of the other fields should have the same meaning. A field $\phi$ on $\mathrm{AdS}_5$ with the boundary value $\phi_0(x)$ then adds a term $\int\dif^4x\,\phi_0\,\mathcal O$ to the action of the gauge theory, with a different operator $\mathcal O$ for each field. This operator has to be gauge-invariant, because the strings in the throat do not end on branes and carry no index of $\mathrm{SU}(N)$. The simplest gauge-invariant operators are traces of products of matrices, as in \eqref{15.1.10}. The term must also be invariant under the symmetries that the two theories have in common, and for the dilatation this condition determines the dimension of $\mathcal O$.
+
+The mass of the field enters here, because it determines how the field behaves at the boundary. Only a massless scalar goes to a finite value there. By \eqref{15.A.10} a scalar of mass $m$ has the form
+\begin{equation}
+	\phi\;\longrightarrow\;\phi_0(x)\,z^{4-\Delta} \qquad (z\to0) \:, \qquad \Delta(\Delta-4)=m^2L^2 \:, \label{15.C.1}
+\end{equation}
+where $\Delta$ is the larger root, and the function that can be prescribed is the coefficient $\phi_0$. The dilatation $x^\mu\to ax^\mu$, $z\to az$ acts on the field and on its source as
+\begin{equation*}
+	\phi(x,z)\;\longrightarrow\;\phi\Bigl(\frac xa,\frac za\Bigr) \:, \qquad \phi_0(x)\;\longrightarrow\;a^{\Delta-4}\,\phi_0\Bigl(\frac xa\Bigr) \:.
+\end{equation*}
+The term $\int\dif^4x\,\phi_0\,\mathcal O$ is invariant if $\mathcal O(x)\to a^{-\Delta}\,\mathcal O(x/a)$, because then
+\begin{equation*}
+	\int\dif^4x\;a^{\Delta-4}\,\phi_0\Bigl(\frac xa\Bigr)\,a^{-\Delta}\,\mathcal O\Bigl(\frac xa\Bigr)=\int\dif^4x'\,\phi_0(x')\,\mathcal O(x') \:, \qquad x'=\frac xa \:.
+\end{equation*}
+This is the transformation of an operator of dimension $\Delta$. The mass of a field on $\mathrm{AdS}_5$ thus determines the dimension of its operator, and this dimension is the number that gave the lowest energy $\Delta/L$ of the field in \eqref{15.A.11}.
+
+For the dilaton $m=0$, which gives $\Delta=4$. The operator \eqref{15.1.10} indeed has this dimension. Its coefficient in the action is a change of the coupling, and the coupling is dimensionless and does not run, whatever its value. The mass was found in the curved background, which can be used for large $\lambda$, while the dimension follows from the gauge theory at any $\lambda$.
+
+The other massless fields on $\mathrm{AdS}_5$ belong to operators whose dimensions are fixed in a similar way, by symmetries of the gauge theory. The boundary value of the metric is the four-dimensional metric that takes the place of $\eta_{\mu\nu}$ in \eqref{15.1.2}, and the response of the gauge theory to a change of its metric is the stress tensor. Gauge fields arise from the components of the metric with one index on $\mathrm{AdS}_5$ and one on the sphere, as for the compact circle in section~\hyperref[sec:8.1]{\ref*{sec:8.1}}. There is one of them for each of the 15 rotations of the five-sphere. Its boundary value $A_\mu(x)$ adds a term $\int\dif^4x\,A_\mu J^\mu$ to the action. A gauge transformation $A_\mu\to A_\mu+\partial_\mu\chi$ does not change the string theory, even when $\chi$ is nonzero at the boundary, and this requires
+\begin{equation*}
+	0=\int\dif^4x\,\partial_\mu\chi\,J^\mu=-\int\dif^4x\,\chi\,\partial_\mu J^\mu \qquad\Longrightarrow\qquad \partial_\mu J^\mu=0 \:.
+\end{equation*}
+The operators $J^\mu$ are the 15 conserved currents of the R-symmetry. A global symmetry of the gauge theory is therefore a gauge symmetry on $\mathrm{AdS}_5$. In the same way the invariance under coordinate transformations on $\mathrm{AdS}_5$ gives the conservation of the stress tensor. The dimensions $\Delta=3$ of the conserved currents and $\Delta=4$ of the stress tensor hold at any coupling, since the charges and the energy are not renormalized.
+
+\subsection*{Fields on the Five-Sphere}
+
+The dilaton in \eqref{15.1.10} was assumed to be constant on the five-sphere. In general a field in ten dimensions also varies over the sphere, and it can be expanded in spherical harmonics, as a wave function in quantum mechanics is expanded in partial waves. The harmonics are constructed as in three dimensions, where those with $\ell=1$ and 2 are the components of $\hat x_i$ and $\hat x_i\hat x_j-\frac13\delta_{ij}$ for a unit vector $\hat x_i$. The five-sphere consists of the unit vectors $\hat y^m=y^m/r$ in the six directions transverse to the branes, and the harmonics of degree $k$ are
+\begin{equation}
+	Y=C_{m_1\cdots m_k}\,\hat y^{m_1}\cdots\hat y^{m_k} \:, \label{15.2.1}
+\end{equation}
+where the tensor $C$ is symmetric and its traces vanish. The rotations $\mathrm{SO}(6)$ transform these tensors into each other. For each $k$ they form one representation, which is denoted by its dimension. For $k=1$ it is the vector $\mathbf6$. For $k=2$ it is the symmetric traceless tensor with $\frac{6\cdot7}{2}-1=20$ components, the $\mathbf{20}$ (appendix~\hyperref[cha:B]{B}).
+
+The angular momentum on the sphere becomes a mass on $\mathrm{AdS}_5$. The polynomial $r^kY=C_{m_1\cdots m_k}y^{m_1}\cdots y^{m_k}$ solves the Laplace equation in the six flat directions, because the traces of $C$ vanish,
+\begin{equation*}
+	\partial_m\partial_m(r^kY)=k(k-1)\,C_{mmm_3\cdots m_k}\,y^{m_3}\cdots y^{m_k}=0 \:.
+\end{equation*}
+With $\nabla_S^2$ the Laplacian on a sphere of radius $L$, the same equation in spherical coordinates is
+\begin{equation}
+	0=\frac{1}{r^5}\frac{\dif}{\dif r}\Bigl(r^5\,\frac{\dif r^k}{\dif r}\Bigr)Y+\frac{r^k}{r^2}\,L^2\nabla_S^2Y
+	\qquad\Longrightarrow\qquad L^2\nabla_S^2\,Y=-k(k+4)\,Y \:. \label{15.2.2}
+\end{equation}
+In flat space this is the centrifugal term $k(k+4)/r^2$, the analog of $\ell(\ell+1)/r^2$ in three dimensions. In the throat the sphere has the same radius $L$ at every $r$, and the term is the constant $k(k+4)/L^2$. The wave equation $\nabla^2\tilde\Phi=0$ of the dilaton in ten dimensions therefore becomes the equation of a massive scalar on $\mathrm{AdS}_5$, with
+\begin{equation}
+	m^2L^2=k(k+4) \qquad\Longrightarrow\qquad \Delta=4+k \:. \label{15.2.4}
+\end{equation}
+The one field $\tilde\Phi$ is thus a tower of fields on $\mathrm{AdS}_5$, just as a field on a compact circle is a tower of fields with the masses $\lvert n\rvert/R$. Each of them needs an operator of dimension $4+k$ that transforms as the tensor $C$.
+
+These operators can be found from the coupling of the branes to the dilaton. The six scalars $A_m$ of the gauge theory are the transverse positions of the branes, $X^m=2\pi\alpha'A_m$, and the dilaton that acts on a brane is the one at its position. For a field with angular momentum $k$ near the branes in flat space this is
+\begin{equation*}
+	\tilde\Phi\;\propto\;C_{m_1\cdots m_k}\,y^{m_1}\cdots y^{m_k}\Big|_{y^m=X^m}=(2\pi\alpha')^k\,C_{m_1\cdots m_k}\,A_{m_1}\cdots A_{m_k} \:.
+\end{equation*}
+The operator \eqref{15.1.10} is therefore replaced by
+\begin{equation}
+	\mathcal O^\Phi_k=\frac{1}{4g_{\rm D3}^2}\,C_{m_1\cdots m_k}\operatorname{Str}\bigl(F_{\mu\nu}F^{\mu\nu}A_{m_1}\cdots A_{m_k}\bigr)+\dots \:, \qquad \Delta=4+k \:, \label{15.2.18}
+\end{equation}
+where $\operatorname{Str}$ is the trace averaged over all orders of the matrices. The dimension is that of the free theory, $\Delta[F_{\mu\nu}F^{\mu\nu}]+k\,\Delta[A_m]=4+k\cdot1$, and it agrees with \eqref{15.2.4} for every $k$. The angular momentum of the field on the sphere is the number of scalars in the operator.
+
+\subsection*{Protected Operators}
+
+For $k\geq1$ this agreement needs an explanation, because \eqref{15.2.4} holds at large $\lambda$ and the dimension in \eqref{15.2.18} was calculated at $\lambda=0$. Interactions change the dimension of an operator, as they change the energy of a state. An example is $\operatorname{Tr}(A_mA_m)$, for which perturbation theory gives\footnote{J. A. Minahan and K. Zarembo, JHEP 03 (2003) 013.}
+\begin{equation}
+	\Delta\bigl[\operatorname{Tr}(A_mA_m)\bigr]=2+\frac{3\lambda}{4\pi^2}+O(\lambda^2) \:. \label{15.2.17}
+\end{equation}
+The operators that can be compared are those whose dimension does not depend on $\lambda$. Supersymmetry provides them in the same way as it fixed the masses of the D-branes in section~\hyperref[sec:13.2]{\ref*{sec:13.2}}. A supercharge that annihilates a state relates its energy to its charge, and the charge cannot change continuously.
+
+The operators to which this applies contain only scalars,
+\begin{equation}
+	\mathcal O_k=C_{m_1\cdots m_k}\operatorname{Tr}\bigl(A_{m_1}\cdots A_{m_k}\bigr) \:, \qquad k=2,3,4,\dots \:, \label{15.2.12}
+\end{equation}
+with a symmetric and traceless $C$ as in \eqref{15.2.1}. The rotations relate all components of $C$ to each other, so it is enough to consider one of them,
+\begin{equation}
+	\operatorname{Tr}Z^k \:, \qquad Z=A_4+\mi A_5 \:. \label{15.2.13}
+\end{equation}
+Here $C_{m_1\cdots m_k}=v_{m_1}\cdots v_{m_k}$ with $v=(1,\mi,0,0,0,0)$, and it is traceless because $v_mv_m=1+\mi^2=0$. The charge is the angular momentum $J_2$ in the plane $(4,5)$, with $J_2=1$ for $Z$ and $J_2=k$ for $\operatorname{Tr}Z^k$. The angular momenta in the planes $(6,7)$ and $(8,9)$ are $J_3=J_4=0$. The energy is the dimension, because an operator of dimension $\Delta$ creates a state of energy $\Delta$ on a sphere of radius 1.
+
+The supercharges are spinors under these rotations. Each of the 16 has the values $s_2,s_3,s_4=\pm\frac12$ of the three angular momenta, and its anticommutator with its Hermitian conjugate contains the energy and the charges,
+\begin{equation}
+	\{Q_s^\dagger,Q_s\}=\Delta-2s_2J_2-2s_3J_3-2s_4J_4 \label{15.2.14}
+\end{equation}
+for a state without spin.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In radial quantization the time is $\ln\lvert x\rvert$, as in chapter~\hyperref[cha:2]{\ref*{cha:2}} for two dimensions, and the energy is the dimension. Hermitian conjugation reverses this time. It acts as the inversion $x^\mu\to x^\mu/x^2$ and exchanges translations with special conformal transformations. The 16 supercharges $Q$, which raise the dimension by $\frac12$, are thereby exchanged with the 16 charges $S$ of \eqref{13.7.17}, which lower it by $\frac12$, so $S=Q_s^\dagger$.
+
+		The anticommutator does not change the dimension or the angular momenta, and on a state without spin it can only have the form
+		\begin{equation*}
+			\{Q_s^\dagger,Q_s\}=\alpha\,\Delta+\beta\,(s_2J_2+s_3J_3+s_4J_4) \:.
+		\end{equation*}
+		The angular momenta occur in this combination because the product of the representations of $Q$ and $Q^\dagger$ contains the generators of $\mathrm{SO}(6)$ only once. The numbers $\alpha$ and $\beta$ are the same in every theory with this symmetry, so a free scalar $Z$ is enough to find them. It has $\Delta=J_2=1$, and it is annihilated by $Q_s$ with $s_2=+\frac12$ and by $Q_s^\dagger$, so $0=\alpha+\frac12\beta$. With $Q$ normalized to $\alpha=1$ we have $\beta=-2$ and
+		\begin{equation*}
+			\{Q_s^\dagger,Q_s\}=\Delta-2s_2J_2-2s_3J_3-2s_4J_4 \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent By \eqref{13.7.7} a supercharge transforms a scalar into a gaugino and into nothing else. A supercharge with $s_2=+\frac12$ would transform $Z$ into a gaugino with $J_2=1+\frac12=\frac32$, but the gauginos are spinors and have only $J_2=\pm\frac12$. The eight supercharges with $s_2=+\frac12$ therefore annihilate $Z$, and with it $\operatorname{Tr}Z^k$. The conjugates $Q_s^\dagger$ annihilate every operator that is made of scalars alone. On $\operatorname{Tr}Z^k$ the anticommutator \eqref{15.2.14} with $s_2=+\frac12$ then becomes
+\begin{equation}
+	0=\Delta-J_2 \qquad\Longrightarrow\qquad \Delta=J_2=k \:. \label{15.2.16}
+\end{equation}
+An angular momentum is an integer or half-integer, so $\Delta$ keeps this value at any $\lambda$. Operators of this kind are called \textbf{chiral primaries}, and their dimensions are said to be protected. All angular momenta of $\operatorname{Tr}(A_mA_m)$ are zero, so by \eqref{15.2.14} no supercharge can annihilate it, and nothing fixes its dimension.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The transformations \eqref{13.7.16} of the scalars under $S=Q_s^\dagger$ contain the parameter $\zeta(x)=x^\mu\Gamma_\mu\eta$, which is zero at $x=0$. Every operator at $x=0$ that is made of scalars alone is therefore annihilated by all $Q_s^\dagger$, and
+		\begin{equation*}
+			\bigl\lVert Q_s\lvert\mathcal O\rangle\bigr\rVert^2=\langle\mathcal O\rvert\{Q_s^\dagger,Q_s\}\lvert\mathcal O\rangle=\bigl(\Delta-2s_2J_2-2s_3J_3-2s_4J_4\bigr)\langle\mathcal O\vert\mathcal O\rangle\geq0 \:.
+		\end{equation*}
+		This is a lower bound on $\Delta$, which becomes an equality when $Q_s\lvert\mathcal O\rangle=0$.
+
+		For $\operatorname{Tr}Z^k$ and $s_2=+\frac12$ the classical transformations give $Q_s\lvert\mathcal O\rangle=0$. If $Q_s\lvert\mathcal O\rangle$ were nonzero for $\lambda\neq0$, additional states would have to be present at $\lambda=0$ with which $\mathcal O_k$ and its partners could combine to a larger multiplet. The classification of the multiplets shows that this is impossible for $\mathcal O_k$. We take this result from the literature.\footnote{F. A. Dolan and H. Osborn, Annals Phys. 307 (2003) 41; V. K. Dobrev and V. B. Petkova, Phys. Lett. B162 (1985) 127.} At every $\lambda$ therefore
+		\begin{equation*}
+			0=\Delta-J_2 \qquad\Longrightarrow\qquad \Delta=J_2=k \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+If the conjecture is correct, each $\mathcal O_k$ needs a field on $\mathrm{AdS}_5$ whose mass follows from $\Delta=k$,
+\begin{equation}
+	m^2L^2=k(k-4) \:, \label{15.2.9}
+\end{equation}
+and which varies over the sphere as a harmonic of degree $k$. This field is lighter than the dilaton with the same angular momentum. It is a deformation of the sphere itself, as one can see by moving the branes. Parallel D3-branes exert no force on each other, so they can be placed at rest at different positions $y_i$. The scalars of the gauge theory then have expectation values, the diagonal matrices with the entries $y_i^m/2\pi\alpha'$, and no source is present. In the curved background the branes contribute to the function $H$ like $N$ equal charges to a potential, and for $r\gg\lvert y_i\rvert$ it can be expanded in multipoles,
+\begin{equation}
+	H=\frac1N\sum_{i=1}^N\frac{L^4}{\lvert y-y_i\rvert^4}
+	=\frac{L^4}{r^4}\Bigl[1+\sum_{k\geq1}\frac{c_k}{r^k}\,\hat y^{m_1}\cdots\hat y^{m_k}\,\frac1N\sum_{i=1}^N\bigl(y_i^{m_1}\cdots y_i^{m_k}-\text{traces}\bigr)\Bigr] \label{15.2.11}
+\end{equation}
+with numbers $c_k=2^k(k+1)$. The radius of the sphere is $rH^{1/4}$. The term with $k$ is thus a deformation of the sphere by a harmonic of degree $k$, together with a change of the five-form, which also contains $H$.
+
+The dependence on $r$ gives the mass, and the coefficient gives the operator. To first order in the multipoles, and with $r=L^2/z$, the term with $k$ changes the radius of the sphere by
+\begin{equation*}
+	\frac{\delta(rH^{1/4})}{L}=\frac{c_k}{4}\,\Bigl(\frac{z}{L^2}\Bigr)^k\,\hat y^{m_1}\cdots\hat y^{m_k}\,\frac1N\sum_{i=1}^N\bigl(y_i^{m_1}\cdots y_i^{m_k}-\text{traces}\bigr) \:.
+\end{equation*}
+A scalar field without a source goes as $z^\Delta$ at small $z$ by \eqref{15.A.10}, so this field has $\Delta=k$ and the mass \eqref{15.2.9}. Since $\sum_iy_i^{m_1}\cdots y_i^{m_k}=(2\pi\alpha')^k\operatorname{Tr}(A_{m_1}\cdots A_{m_k})$, its coefficient is the expectation value of $\mathcal O_k$.\footnote{I. R. Klebanov and E. Witten, Nucl. Phys. B556 (1999) 89. For $k\geq4$ the squares of lower multipoles contribute at the same order in $z$. The comparison for all $k$ at large $N$ is in K. Skenderis and M. Taylor, JHEP 08 (2006) 001.}
+
+The fields and the operators both start at $k=2$. The term with $k=1$ in \eqref{15.2.11} is a displacement of all branes together, which can be removed by a shift of $y^m$, and $\operatorname{Tr}A_m=0$ for $\mathrm{SU}(N)$. For $k=2$ and 3 the mass \eqref{15.2.9} is tachyonic, $m^2<0$, but it lies in the range $m^2L^2\geq-4$ in which a field in AdS space is stable.\footnote{For $k=2$ the two roots coincide, $\Delta=4-\Delta=2$. The solutions at small $z$ are $z^2\ln z$ and $z^2$, and the source is the coefficient of the first.} The operators $\mathcal O_2$ and $\mathcal O_3$ have $\Delta<4$ and are relevant, so their effect grows towards low energy.
+
+The remaining supercharges take $\mathcal O_k$ to further operators, and since each of them raises the dimension by $\frac12$, the dimensions of these operators are fixed as well. By \eqref{13.7.7} a supercharge takes $A_m\to\lambda$, where $\lambda$ is the gaugino, and $\lambda\to F_{\mu\nu},\,D_\mu A_m$. Two supercharges can therefore replace a scalar by $F_{\mu\nu}$, and four of them take
+\begin{equation*}
+	\operatorname{Tr}\bigl(A^{k+2}\bigr)\;\longrightarrow\;\operatorname{Tr}\bigl(F_{\mu\nu}F^{\mu\nu}A^k\bigr)+\dots \:, \qquad \Delta=(k+2)+4\cdot\tfrac12=k+4 \:.
+\end{equation*}
+This is the operator \eqref{15.2.18} of the dilaton, and the agreement for every $k$ is explained. The other fields of the Type IIB theory are found in the same way. Their masses on the five-sphere were calculated by Kim, Romans and van Nieuwenhuizen,\footnote{H. J. Kim, L. J. Romans and P. van Nieuwenhuizen, Phys. Rev. D32 (1985) 389. For the arrangement in multiplets see M. G\"unaydin and N. Marcus, Class. Quant. Grav. 2 (1985) L11, and for the operators O. Aharony, S. S. Gubser, J. Maldacena, H. Ooguri and Y. Oz, Phys. Rept. 323 (2000) 183, section 3.2.} and Table~\ref{tab:15.2} lists some of them. In the last column the $\mathbf{10}$ is the symmetric part of $\mathbf{4}\times\mathbf{4}$, the $\mathbf{15}$ is the adjoint, and the $\mathbf{20}$ is the traceless symmetric tensor of $\mathrm{SO}(6)$ with two indices (appendix~\hyperref[cha:B]{B}).
+
+\begin{table}[htbp]
+	\caption{Some of the bosonic fields on $\mathrm{AdS}_5$ and the leading terms of their operators in the multiplet of $\mathcal O_k$, where $\lambda$ is the gaugino. The indices $\mu,\nu$ of the fields are those of $\mathrm{AdS}_5$, and $i,j$ are those of the sphere. The last column gives the representation of $\mathrm{SO}(6)$ for $k=2$, where these are all the bosons.}
+	\label{tab:15.2}
+	\centering
+	\small
+	\begin{tabular}[c]{llccc}
+		\hline\hline
+		$\vphantom{\Big[}$Field & Operator & $\Delta$ & $m^2L^2$ & $k=2$ \\
+		\hline
+		$\vphantom{\Big[}$scalar, $G_{ij}$ and $C_{ijkl}$ & $\operatorname{Tr}(A^k)$ & $k$ & $k(k-4)$ & $\mathbf{20}$ \\
+		complex scalar, $B_{ij}$ and $C_{ij}$ & $\operatorname{Tr}(\lambda\lambda A^{k-2})$ & $k+1$ & $(k+1)(k-3)$ & $\mathbf{10}$ \\
+		vector, $G_{\mu i}$ and $C_{\mu ijk}$ & $\operatorname{Tr}(A\,D_\mu A\,A^{k-2})$ & $k+1$ & $k(k-2)$ & $\mathbf{15}$ \\
+		complex two-form, $B_{\mu\nu}$ and $C_{\mu\nu}$ & $\operatorname{Tr}(F_{\mu\nu}A^{k-1})$ & $k+1$ & $(k-1)^2$ & $\mathbf{6}$ \\
+		complex scalar, $\Phi$ and $C_{\textit 0}$ & $\operatorname{Tr}(F_{\mu\nu}F^{\mu\nu}A^{k-2})$ & $k+2$ & $(k+2)(k-2)$ & $\mathbf{1}$ \\
+		$\vphantom{\Big[}$metric, $G_{\mu\nu}$ & $\operatorname{Tr}(D_\mu A\,D_\nu A\,A^{k-2})$ & $k+2$ & $(k+2)(k-2)$ & $\mathbf{1}$ \\
+		\hline\hline
+	\end{tabular}
+\end{table}
+
+All these fields fall into the multiplets of the $\mathcal O_k$, one for each $k\geq2$, and no field is left over. The multiplet with $k=2$ contains the massless fields with which we started, the metric, the 15 gauge fields and the dilaton. This is the first test of the conjecture. The masses follow from the curvature of the sphere and from the five-form, and the dimensions follow from counting fields in a free gauge theory. The two lists agree in the dimensions and in the representations of $\mathrm{SO}(6)$.
+
+The comparison also makes a prediction for the operators that are not protected. The gauge theory has many more single traces, such as $\operatorname{Tr}(A_mA_m)$ and the operators $\operatorname{Tr}(A_mD_{\mu_1}\cdots D_{\mu_s}A_m)$ with any spin $s$. The fields of supergravity have at most spin 2, and its scalars that are invariant under $\mathrm{SO}(6)$, with $\Delta=4$ and 8, already belong to $\mathcal O$ and to an operator with four powers of $F_{\mu\nu}$. In the string theory only the excited strings are left for them. A closed string at the excitation level $n$ has the mass $m^2=4n/\alpha'$, and if it is much smaller than $L$, it moves on $\mathrm{AdS}_5$ like a particle of this mass. For $mL\gg1$ the relation between mass and dimension gives
+\begin{equation}
+	\Delta\simeq mL=2\,n^{1/2}\,\lambda^{1/4} \:. \label{15.2.22}
+\end{equation}
+The dimension \eqref{15.2.17}, with $\Delta=2$ at $\lambda=0$, should thus go as $\Delta\propto\lambda^{1/4}\to\infty$ at large $\lambda$. This prediction for the strongly coupled gauge theory is due to Gubser, Klebanov and Polyakov.\footnote{S. S. Gubser, I. R. Klebanov and A. M. Polyakov, Phys. Lett. B428 (1998) 105.} It also shows what the gauge theory needs in order to be described by classical supergravity. At large $\lambda$ all single traces except the protected ones have large dimensions, and only a few light fields remain on $\mathrm{AdS}_5$.
+
+Products of traces, such as $\mathcal O_2\mathcal O_2$ at one point, are gauge-invariant operators too, although no field corresponds to them. Their meaning follows from the powers of $N$. An operator $\hat{\mathcal O}=N\operatorname{Tr}(\cdots)$ counts as one more vertex in the diagrams of section~\hyperref[sec:13.7]{\ref*{sec:13.7}}, so $\langle\hat{\mathcal O}_1\cdots\hat{\mathcal O}_n\rangle_{\rm connected}\sim N^2$ for any $n$, as for $\ln Z$ in \eqref{13.7.21}. The two-point functions of the operators $\mathcal O_i=\hat{\mathcal O}_i/N$ are then of order 1, and
+\begin{equation}
+	\langle\mathcal O_1\cdots\mathcal O_n\rangle_{\rm connected}\sim N^{-n}\,N^2=N^{2-n} \:. \label{15.2.19}
+\end{equation}
+For $N\to\infty$ only the two-point functions remain, as for free particles. A single trace then creates one particle on $\mathrm{AdS}_5$. The product of two traces creates two particles, whose energies add when they are free, so
+\begin{equation*}
+	\Delta[\mathcal O_1\mathcal O_2]=\Delta_1+\Delta_2+O(1/N^2) \:.
+\end{equation*}
+The correction is the energy of the gravitational interaction, whose strength is $\kappa^2/L^8=4\pi^5/N^2$. The interactions on $\mathrm{AdS}_5$ are therefore contained in the correlation functions of the gauge theory. The masses and dimensions do not determine them, and we need a rule by which they can be calculated.
+
+\section{Correlation Functions} \label{sec:15.D}
+
+In the gauge theory the correlation functions of an operator $\mathcal O$ follow from a generating function of the source $\phi_0(x)$,
+\begin{equation*}
+	\langle\mathcal O(x_1)\cdots\mathcal O(x_n)\rangle=\frac{\delta}{\delta\phi_0(x_1)}\cdots\frac{\delta}{\delta\phi_0(x_n)}\,\Bigl\langle\exp\int\dif^4x\,\phi_0\,\mathcal O\Bigr\rangle\Big|_{\phi_0=0} \:.
+\end{equation*}
+On $\mathrm{AdS}_5$ the source is the boundary value of a field, and the partition function of the string theory depends on it. If the two theories are equivalent, the two functions of $\phi_0$ are the same. This is the rule of Gubser, Klebanov and Polyakov, and of Witten,\footnote{The paper of Gubser, Klebanov and Polyakov is the one cited after \eqref{15.2.22}. The other is E. Witten, Adv. Theor. Math. Phys. 2 (1998) 253. The exponent has a plus sign because $\mi S_{\rm int}$ with \eqref{15.1.10} becomes $+\int\dif^4x\,\tilde\Phi\,\mathcal O$ in Euclidean signature.}
+\begin{equation}
+	\Bigl\langle\exp\int\dif^4x\,\phi_0(x)\,\mathcal O(x)\Bigr\rangle=Z_{\rm string}\bigl[\phi\to z^{4-\Delta}\phi_0(x)\ \text{for}\ z\to0\bigr] \:, \qquad \Delta(\Delta-4)=m^2L^2 \:, \label{15.1.22}
+\end{equation}
+where $Z_{\rm string}$ is normalized to 1 at $\phi_0=0$. It is written in Euclidean signature, in which the four $x^\mu$ are all spatial, and correlation functions in real time are obtained by continuation. The rule belongs to the conjecture, since it states what the equivalence means for correlation functions.
+
+The right side is known only when the string theory simplifies. For $N\to\infty$ and then $\lambda\to\infty$ it is a theory of classical fields, by the third line of \eqref{15.1.19}. The action of these fields is $S\propto L^8/\kappa^2=N^2/4\pi^5$, so for large $N$ the integral over the fields comes from the solution of the classical field equations with the prescribed boundary value. If $S[\phi_0]$ is the action of this solution, then $Z_{\rm string}=\me^{-S[\phi_0]}$ and
+\begin{equation}
+	\ln\Bigl\langle\exp\int\dif^4x\,\phi_0(x)\,\mathcal O(x)\Bigr\rangle=-S[\phi_0] \:. \label{15.C.2}
+\end{equation}
+The connected correlators of $\mathcal O$ are therefore $-\delta^nS/\delta\phi_0(x_1)\cdots\delta\phi_0(x_n)$ at $\phi_0=0$. In the gauge theory they are sums over all planar diagrams at strong coupling. Here a classical field equation has to be solved.
+
+The simplest correlator is the two-point function of the operator \eqref{15.1.10}, whose field is the dilaton. We write $\phi$ for $\tilde\Phi$. For a dilaton that is constant on the five-sphere the integral over the sphere gives its volume $\pi^3L^5$, and with $\kappa^2/L^8=4\pi^5/N^2$ the action becomes
+\begin{equation}
+	S=\frac{1}{4\kappa^2}\int\dif^{10}x\,G^{1/2}\,(\partial\phi)^2=\frac{N^2}{8\pi^2}\cdot\frac12\int\frac{\dif^4x\,\dif z}{z^3}\,\bigl[(\partial_z\phi)^2+(\partial_\mu\phi)^2\bigr] \:. \label{15.C.3}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In the Euclidean form of \eqref{15.1.2} we have $G^{1/2}=L^5/z^5$, $G^{zz}=z^2/L^2$ and $G^{\mu\nu}=(z^2/L^2)\,\delta^{\mu\nu}$ on $\mathrm{AdS}_5$. With the volume $\pi^3L^5$ of the sphere,
+		\begin{align*}
+			S&=\frac{\pi^3L^5}{4\kappa^2}\int\dif^4x\,\dif z\,\frac{L^5}{z^5}\cdot\frac{z^2}{L^2}\,\bigl[(\partial_z\phi)^2+(\partial_\mu\phi)^2\bigr]\\
+			&=\frac{\pi^3L^8}{2\kappa^2}\cdot\frac12\int\frac{\dif^4x\,\dif z}{z^3}\,\bigl[(\partial_z\phi)^2+(\partial_\mu\phi)^2\bigr]
+			=\frac{N^2}{8\pi^2}\cdot\frac12\int\frac{\dif^4x\,\dif z}{z^3}\,\bigl[(\partial_z\phi)^2+(\partial_\mu\phi)^2\bigr] \:,
+		\end{align*}
+		since $\pi^3L^8/2\kappa^2=\pi^3N^2/8\pi^5=N^2/8\pi^2$.
+	\end{proof}
+\end{tcolorbox}
+\noindent The field equation is linear, so it is enough to know the field whose boundary value is concentrated at one point $x'$, and to integrate over $x'$. Appendix~\hyperref[cha:A]{\ref*{cha:A}} contains a solution that belongs to one point of the boundary, the function $[z/(z^2+(x-x')^2)]^\Delta$. For the dilaton $\Delta=4$, and with the normalization
+\begin{equation}
+	K(x,z;x')=\frac{6}{\pi^2}\,\biggl[\frac{z}{z^2+(x-x')^2}\biggr]^4 \:, \qquad \int\dif^4x\,K=1 \:, \label{15.C.4}
+\end{equation}
+it is the solution that we need. At the boundary it is a delta function, since for $z\to0$ it goes as $K\propto z^4\to0$ at every $x\neq x'$, while $\int\dif^4x\,K=1$ at every $z$. The solution with the boundary value $\phi_0$ is $\phi(x,z)=\int\dif^4x'\,K(x,z;x')\,\phi_0(x')$.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $\lvert x-x'\rvert=zu$ and the area $2\pi^2$ of the unit three-sphere, for any $\Delta>2$,
+		\begin{equation*}
+			\int\dif^4x\,\biggl[\frac{z}{z^2+(x-x')^2}\biggr]^\Delta=2\pi^2z^{4-\Delta}\int_0^\infty\frac{u^3\,\dif u}{(1+u^2)^\Delta}=\pi^2\,\frac{\Gamma(\Delta-2)}{\Gamma(\Delta)}\,z^{4-\Delta} \:.
+		\end{equation*}
+		The power $z^{4-\Delta}$ is the one with which a field of mass $m$ approaches its source in \eqref{15.C.1}. For $\Delta=4$ the integral is $\pi^2/6$, and
+		\begin{equation*}
+			\int\dif^4x\,K=\frac{6}{\pi^2}\cdot\frac{\pi^2}{6}=1 \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+The action of this solution comes from the boundary alone. By the field equation $\partial_z(z^{-3}\partial_z\phi)+z^{-3}\partial_\mu\partial_\mu\phi=0$ the integrand in \eqref{15.C.3} is a total derivative,
+\begin{equation*}
+	\frac{1}{z^3}\bigl[(\partial_z\phi)^2+(\partial_\mu\phi)^2\bigr]=\partial_z\Bigl(\frac{1}{z^3}\,\phi\,\partial_z\phi\Bigr)+\partial_\mu\Bigl(\frac{1}{z^3}\,\phi\,\partial_\mu\phi\Bigr) \:,
+\end{equation*}
+and only the lower end of the integral over $z$ contributes,
+\begin{equation}
+	S=-\frac{N^2}{8\pi^2}\cdot\frac12\int\dif^4x\,\frac{1}{z^3}\,\phi\,\partial_z\phi\,\Big|_{z\to0} \:. \label{15.C.5}
+\end{equation}
+Close to the boundary $\phi\to\phi_0(x)$ at the point $x$, and by \eqref{15.C.4} the sources at the other points $x'$ contribute
+\begin{equation*}
+	z^4A(x) \:, \qquad A(x)=\frac{6}{\pi^2}\int\dif^4x'\,\frac{\phi_0(x')}{((x-x')^2)^4} \:.
+\end{equation*}
+Their part of the action is therefore
+\begin{align*}
+	-S&=\frac{N^2}{8\pi^2}\cdot\frac12\int\dif^4x\,\frac{1}{z^3}\,\phi_0\,\partial_z(z^4A)=\frac{N^2}{8\pi^2}\cdot\frac12\int\dif^4x\;4\,\phi_0(x)\,A(x)\\
+	&=\frac12\int\dif^4x\,\dif^4x'\;\phi_0(x)\,\phi_0(x')\;\frac{N^2}{8\pi^2}\cdot\frac{24}{\pi^2}\,\frac{1}{((x-x')^2)^4} \:,
+\end{align*}
+and by \eqref{15.C.2} the two-point function is
+\begin{equation}
+	\langle\mathcal O(x)\,\mathcal O(0)\rangle=-\frac{\delta^2S}{\delta\phi_0(x)\,\delta\phi_0(0)}=\frac{c_{\mathcal O}}{(x^2)^4} \:, \qquad
+	c_{\mathcal O}=\frac{N^2}{8\pi^2}\cdot\frac{24}{\pi^2}=\frac{3N^2}{\pi^4} \:. \label{15.1.23}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For $\phi_0=\phi_1+\phi_2$, where $\phi_1(x)$ and $\phi_2(x)$ are nonzero in different regions, we need the part of $S$ that contains both. When the two sources overlap, there are further contributions from $x=x'$. They affect the correlator only at coinciding points, where the product of the operators has to be defined separately also in the gauge theory. Where $\phi_1\neq0$, the first field goes to $\phi_1$ at the boundary and the second to $z^4A_2$, with $A_2=\frac{6}{\pi^2}\int\dif^4x'\,\phi_2(x')/((x-x')^2)^4$, so
+		\begin{equation*}
+			\frac{1}{z^3}\,\phi\,\partial_z\phi\;\longrightarrow\;\frac{1}{z^3}\,\phi_1\,\partial_z(z^4A_2)=4\,\phi_1A_2 \:.
+		\end{equation*}
+		Where $\phi_2\neq0$, it goes to $4\,\phi_2A_1$ in the same way, and
+		\begin{equation*}
+			S_{12}=-\frac{N^2}{8\pi^2}\cdot\frac12\int\dif^4x\,\bigl(4\,\phi_1A_2+4\,\phi_2A_1\bigr)=-\frac{N^2}{8\pi^2}\cdot\frac{24}{\pi^2}\int\dif^4x\,\dif^4x'\,\frac{\phi_1(x)\,\phi_2(x')}{((x-x')^2)^4} \:.
+		\end{equation*}
+		The two-point function is therefore
+		\begin{equation*}
+			\langle\mathcal O(x)\,\mathcal O(x')\rangle=-\frac{\delta^2S_{12}}{\delta\phi_1(x)\,\delta\phi_2(x')}=\frac{N^2}{8\pi^2}\cdot\frac{24}{\pi^2}\,\frac{1}{((x-x')^2)^4}=\frac{3N^2}{\pi^4}\,\frac{1}{((x-x')^2)^4} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+The form $(x^2)^{-\Delta}=(x^2)^{-4}$ is required by the dilatation, so the calculation has determined only the number $c_{\mathcal O}\propto N^2$. In the gauge theory the factor $N^2$ counts the gauge bosons, and on $\mathrm{AdS}_5$ it is the inverse strength of gravity, $N^2=4\pi^5L^8/\kappa^2$. The number $c_{\mathcal O}$ does not contain $\lambda$, although it was obtained at strong coupling, and this will allow a comparison with the free theory.
+
+The same calculation shows what the second power of $z$ in \eqref{15.A.10} means. Its coefficient, for the dilaton at a point without a source, is the function $A(x)$ found above. In the gauge theory the source gives $\mathcal O$ the expectation value
+\begin{equation*}
+	\langle\mathcal O(x)\rangle=\int\dif^4x'\,\langle\mathcal O(x)\,\mathcal O(x')\rangle\,\phi_0(x')=\frac{N^2}{8\pi^2}\cdot4A(x) \:.
+\end{equation*}
+For a scalar of any mass, with a canonical kinetic term and $L=1$,
+\begin{equation}
+	\phi\;\longrightarrow\;\phi_0\,z^{4-\Delta}+\frac{\langle\mathcal O\rangle}{2\Delta-4}\,z^\Delta \qquad (z\to0) \:. \label{15.C.7}
+\end{equation}
+The first power is the source and the second is the response.\footnote{For $\Delta\neq4$ the field has to be prescribed at a small $z_{\rm c}$, and the limit $z_{\rm c}\to0$ is taken in the correlator. This gives the factor $2\Delta-4$: D. Z. Freedman, S. D. Mathur, A. Matusis and L. Rastelli, Nucl. Phys. B546 (1999) 96.} In real time there are also solutions without a source, the oscillations of the field in AdS space with the energies \eqref{15.A.11}. They describe excited states of the gauge theory in which $\langle\mathcal O\rangle$ is nonzero.
+
+Correlators of more operators contain the interactions on $\mathrm{AdS}_5$, which were the reason to look for the rule. In the three-point function the terms of the action that are cubic in the fields contribute. Three functions $K$ start at the points $x_1,x_2,x_3$ of the boundary and meet at a point of $\mathrm{AdS}_5$, over which one integrates (Figure~\ref{fig:15.w}). The whole action is proportional to $N^2$, so $\langle\mathcal O\mathcal O\mathcal O\rangle\sim N^2$, and for the operators $\mathcal O/N$ with two-point functions of order 1 the result is $N^2/N^3=1/N$, as \eqref{15.2.19} requires. For the operators $\mathcal O_k$ this calculation was done by Lee, Minwalla, Rangamani and Seiberg.\footnote{S. Lee, S. Minwalla, M. Rangamani and N. Seiberg, Adv. Theor. Math. Phys. 2 (1998) 697.} It gives the coefficient $\frac1N(k_1k_2k_3)^{1/2}\,\langle C_1C_2C_3\rangle$, where the bracket is a contraction of the three tensors $C$. This is also the result for the free scalars of the gauge theory.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.8\textwidth]{figure/fig_15_w.pdf}
+	\caption{Correlation functions on $\mathrm{AdS}_5$, with the boundary $z=0$ at the top. (a) The two-point function. A field with a source at $x_2$ is measured at $x_1$. (b) The three-point function at order $1/N$. Each line is a function $K$, and the point where they meet is integrated over $\mathrm{AdS}_5$.}
+	\label{fig:15.w}
+\end{figure}
+
+\subsection*{Absorption by the Branes}
+
+That the free theory and the classical fields give the same numbers is a strong indication that the rule \eqref{15.1.22} is correct. For the dilaton it can be tested without assuming the rule, because the two-point function determines a process that is defined in both descriptions of the branes. This is the absorption of a dilaton, which was estimated in \eqref{15.A.13}. We calculate it first in the curved background, including the flat space far from the branes.
+
+A dilaton wave of energy $\omega$ comes in at right angles to the branes. At low energy the part of the wave that does not depend on the angles of the five-sphere is absorbed most, since angular momentum keeps the other parts away from the branes, so the wave is $\tilde\Phi=\me^{-\mi\omega x^0}\phi(r)$. In the metric with $H=1+L^4/r^4$ the wave equation $\partial_M\bigl((-G)^{1/2}G^{MN}\partial_N\tilde\Phi\bigr)=0$ contains $(-G)^{1/2}G^{mn}=H^{1/2}H^{-1/2}\,\delta^{mn}=\delta^{mn}$ and $(-G)^{1/2}G^{00}=-H^{1/2}H^{1/2}=-H$, so
+\begin{equation}
+	\biggl[\frac{1}{r^5}\frac{\dif}{\dif r}\,r^5\,\frac{\dif}{\dif r}+k^2\biggr]\phi=0 \:, \qquad k^2=\omega^2\Bigl(1+\frac{L^4}{r^4}\Bigr) \:. \label{15.1.5}
+\end{equation}
+This is a wave in six flat dimensions with a wave number $k=H^{1/4}\cdot H^{1/4}\omega$ that depends on the position, through the proper energy $H^{1/4}\omega$ and the proper length $H^{1/4}\dif r$. The wave oscillates only where $kr\gtrsim1$. With $z=L^2/r$ we have
+\begin{equation*}
+	k^2r^2=\omega^2r^2+\omega^2z^2 \:,
+\end{equation*}
+so it can propagate far away, at $r\gg1/\omega$, and deep in the throat, at $z\gg1/\omega$. In between $k^2r^2\ll1$ if $\omega L\ll1$, for example $k^2r^2=2\omega^2L^2$ at $r=L$. The wave cannot propagate there and has to tunnel.
+
+The barrier becomes visible when \eqref{15.1.5} is written as a Schr\"odinger equation. We use $\rho=\ln(r/L)$, which measures the proper distance in the throat in units of $L$, and $\chi=r^2\phi$. Then
+\begin{equation}
+	-\frac{\dif^2\chi}{\dif\rho^2}+V\chi=0 \:, \qquad V=4-k^2r^2=4-2\omega^2L^2\cosh2\rho \:. \label{15.1.6}
+\end{equation}
+The potential is shown in Figure~\ref{fig:15.1}. It vanishes close to $r=2/\omega$ on one side and $z=2/\omega$ on the other, so the barrier has the width $\Delta\rho=2\ln(2/\omega L)$. In most of this interval $V\simeq4$, and the amplitude $\chi$ falls by $\me^{-2\Delta\rho}$ from one side to the other. The probability that the wave reaches the throat is then
+\begin{equation*}
+	P\sim\bigl(\me^{-2\Delta\rho}\bigr)^2=\me^{-8\ln(2/\omega L)}=\Bigl(\frac{\omega L}{2}\Bigr)^8 \:.
+\end{equation*}
+Because the width is a logarithm of the energy, the tunnelling probability is a power of $\omega$ and not an exponential.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.66\textwidth]{figure/fig_15_1.pdf}
+	\caption{The potential $V(\rho)$ of \eqref{15.1.6} for $\omega L=0.3$, with $\rho=\ln(r/L)$. The branes are to the left and flat space is to the right, as in Figure~\ref{fig:15.1a}. The wave can propagate where $V<0$. A wave that comes in from flat space is almost completely reflected by the barrier around $r=L$.}
+	\label{fig:15.1}
+\end{figure}
+
+This is the power that was found by counting on the branes in \eqref{15.A.13}, with the same length $L$. The number in front follows from the solutions of \eqref{15.1.6} on the two sides of the barrier. For $\omega L\ll1$ the result is
+\begin{equation}
+	P=\pi^2\Bigl(\frac{\omega L}{2}\Bigr)^8 \:. \label{15.1.7}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		On each side of the barrier one of the two terms of $k^2r^2$ can be dropped. In the region $L\ll r\ll1/\omega$ both solutions hold, and there we impose continuity of $\phi$ and its derivative.
+
+		In the throat, $r\ll1/\omega$, the potential is $V=4-u^2$ with $u=\omega z=\omega L\,\me^{-\rho}$, and \eqref{15.1.6} is Bessel's equation of order 2 in $u$. The incident wave comes only from outside, so the wave in the throat moves to larger $z$. With $\me^{-\mi\omega x^0}$ this is the Hankel function $\mathrm H_2^{(1)}(u)\propto u^{-1/2}\me^{\mi u}$. Since $\mathrm H_2^{(1)}(u)\to-4\mi/\pi u^2$ for $u\to0$, the solution with $\phi=\chi/r^2\to1$ for $\omega z\ll1$ is
+		\begin{equation*}
+			\chi=\frac{\mi\pi}{4}\,\omega^2L^4\,\mathrm H_2^{(1)}(\omega z)\;\longrightarrow\;r^2 \:.
+		\end{equation*}
+		Outside, $r\gg L$, the same equation holds in the variable $\omega r$. The solution with $\phi\to1$ for $\omega r\ll1$ is
+		\begin{equation*}
+			\chi=\frac{8}{\omega^2}\,\mathrm J_2(\omega r)=\frac{4}{\omega^2}\Bigl(\mathrm H_2^{(1)}(\omega r)+\mathrm H_2^{(2)}(\omega r)\Bigr) \:,
+		\end{equation*}
+		where $\mathrm H_2^{(2)}\propto\me^{-\mi\omega r}$ is the incoming wave.
+
+		The current $j=\operatorname{Im}(\chi^*\,\dif\chi/\dif\rho)$ does not depend on $\rho$, since $V$ is real. For both Hankel functions $\lvert\operatorname{Im}(\mathrm H_2^*\,u\,\dif\mathrm H_2/\dif u)\rvert=2/\pi$, so
+		\begin{equation*}
+			\lvert j_{\rm throat}\rvert=\Bigl(\frac\pi4\,\omega^2L^4\Bigr)^2\frac2\pi=\frac\pi8\,\omega^4L^8 \:, \qquad
+			\lvert j_{\rm in}\rvert=\Bigl(\frac{4}{\omega^2}\Bigr)^2\frac2\pi=\frac{32}{\pi\omega^4} \:,
+		\end{equation*}
+		and the probability is
+		\begin{equation*}
+			P=\frac{\lvert j_{\rm throat}\rvert}{\lvert j_{\rm in}\rvert}=\frac{\pi^2\omega^8L^8}{256}=\pi^2\Bigl(\frac{\omega L}{2}\Bigr)^8 \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent A comparison with a decay rate requires in addition the \textbf{absorption cross-section}
+\begin{equation*}
+	\sigma=\frac{\text{energy absorbed per unit time and unit volume of the branes}}{\text{energy flux of the incoming wave}}\sim\frac{1}{\omega^5}\,P \:.
+\end{equation*}
+The factor $1/\omega^5$ appears because the wave front extends over five transverse dimensions, and the part of it without angular momentum lies within a distance of order $1/\omega$ from the center. For $\omega L\ll1$ it is
+\begin{equation}
+	\sigma=\frac{32\pi^2}{\omega^5}\,P=\frac{\pi^4}{8}\,\omega^3L^8 \:. \label{15.1.8}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The incoming wave is a plane wave $\me^{\mi k_my^m}$ with $k_mk_m=\omega^2$. Its average over the directions of $y^m$ is
+		\begin{equation*}
+			\frac{\int_0^\pi\dif\theta\,\sin^4\theta\;\me^{\mi\omega r\cos\theta}}{\int_0^\pi\dif\theta\,\sin^4\theta}=\frac{8\,\mathrm J_2(\omega r)}{(\omega r)^2} \:,
+		\end{equation*}
+		which is the solution $\chi/r^2$ found for $r\gg L$ in the box after \eqref{15.1.7}, with the same constant. The flux $\operatorname{Im}(\phi^*\partial_m\phi)$ of the plane wave is $\omega$ per unit area. Through a sphere with the area $\pi^3r^5$ the incoming part carries $\pi^3r^5\operatorname{Im}(\phi^*\dif\phi/\dif r)=\pi^3j_{\rm in}$ with $\lvert j_{\rm in}\rvert=32/\pi\omega^4$. The fraction $P$ is absorbed, so
+		\begin{equation*}
+			\sigma=\frac{\pi^3\lvert j_{\rm in}\rvert}{\omega}\,P=\frac{32\pi^2}{\omega^5}\,P=\frac{32\pi^2}{\omega^5}\cdot\pi^2\Bigl(\frac{\omega L}{2}\Bigr)^8=\frac{\pi^4}{8}\,\omega^3L^8 \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+In the other description the branes are surfaces in flat space, and the dilaton couples to the fields on them by the term $S_{\rm int}$ of \eqref{15.1.10}. Now $\tilde\Phi$ is the value of the dilaton at the position of the branes. The momentum transverse to the branes is not conserved, since the branes break the translation invariance in these directions. For the gauge theory a quantum of the wave is therefore a particle of mass $\omega$ at rest. At small $\lambda$ it decays into two gauge bosons with the energy $\omega/2$ each. The dilaton with canonical normalization, $\varphi=\tilde\Phi/\sqrt2\kappa$, couples to them by a term of the form $\kappa\,\varphi\,F_{\mu\nu}F^{\mu\nu}$, and each field strength contains one derivative, so $\mathcal M\sim\kappa\,\omega^2$. With the sum over the $N^2$ kinds of gauge bosons\footnote{This is the number for the group $\mathrm U(N)$ of the branes. For $\mathrm{SU}(N)$ it is $N^2-1$, and the difference is of the relative order $1/N^2$ of a string loop.} this gives $\sigma\sim N^2\lvert\mathcal M\rvert^2/2\omega\sim N^2\kappa^2\omega^3$, and with the phase space
+\begin{equation}
+	\sigma=\frac{N^2\kappa^2\omega^3}{32\pi} \:. \label{15.1.11}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The dilaton action $-\frac{1}{4\kappa^2}\int(\partial\tilde\Phi)^2$ is canonical for the field $\varphi$ in $\tilde\Phi=\sqrt2\,\kappa\,\varphi$. For the gauge field we write $A_\mu=g_{\rm D3}A^a_\mu T^a$ with $\operatorname{Tr}(T^aT^b)=\delta^{ab}$ and $a=1,\dots,N^2$. Then $\frac{1}{4g_{\rm D3}^2}\operatorname{Tr}(F_{\mu\nu}F^{\mu\nu})=\frac14F^a_{\mu\nu}F^{a\mu\nu}$, and
+		\begin{equation*}
+			S_{\rm int}=\frac{\sqrt2\,\kappa}{4}\int\dif^4x\,\varphi\,F^a_{\mu\nu}F^{a\mu\nu} \:.
+		\end{equation*}
+		The scalars and fermions in \eqref{15.1.10} contribute only terms with at least three fields, after a redefinition of these fields, and such terms are suppressed at small $\lambda$.
+
+		The two gauge bosons have the momenta $p_1,p_2$ and the polarizations $e_1,e_2$ with $p_i\cdot e_j=0$. Each particle can come from either field strength, so $\lvert F_{\mu\nu}F^{\mu\nu}\rvert\to2\cdot2\,\lvert p_1\!\cdot\!p_2\rvert\,\lvert e_1\!\cdot\!e_2\rvert$. With $p_1\cdot p_2=-\omega^2/2$,
+		\begin{equation*}
+			\lvert\mathcal M\rvert=\frac{\sqrt2\,\kappa}{4}\cdot4\cdot\frac{\omega^2}{2}\,\lvert e_1\!\cdot\!e_2\rvert=\frac{\kappa\,\omega^2}{\sqrt2}\,\lvert e_1\!\cdot\!e_2\rvert \:, \qquad
+			\sum_{e_1,e_2}\lvert\mathcal M\rvert^2=\kappa^2\omega^4 \:,
+		\end{equation*}
+		since $\sum(e_1\cdot e_2)^2=2$ for the two polarizations of each particle.
+
+		The momenta are opposite, and each particle has $2E=\omega$, so the phase space is
+		\begin{equation*}
+			\int\frac{\dif^3p_1}{(2\pi)^3\,\omega}\,\frac{\dif^3p_2}{(2\pi)^3\,\omega}\,(2\pi)^4\,\delta^4(p_1+p_2-q)
+			=\frac{1}{(2\pi)^2\omega^2}\int_0^\infty4\pi p^2\,\dif p\;\delta(2p-\omega)=\frac{1}{8\pi} \:.
+		\end{equation*}
+
+		The dilaton is normalized to $2\omega$ particles per unit volume and moves at the speed of light, so its flux is $2\omega$. The two gauge bosons are identical, and
+		\begin{equation*}
+			\sigma=\underbrace{\frac{1}{2\omega}}_{1/\text{flux}}\cdot\underbrace{\frac{N^2}{2}}_{\text{pairs of bosons}}\cdot\underbrace{\frac{1}{8\pi}}_{\text{phase space}}\cdot\underbrace{\kappa^2\omega^4}_{\sum\lvert\mathcal M\rvert^2}=\frac{N^2\kappa^2\omega^3}{32\pi} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+The radius of the curved background is related to $\kappa$ by $\kappa^2=4\pi^5L^8/N^2$, and with this relation
+\begin{equation}
+	\frac{N^2\kappa^2\omega^3}{32\pi}=\frac{\pi^4}{8}\,\omega^3L^8 \:. \label{15.1.12}
+\end{equation}
+The decay rate in a gauge theory without gravity is thus equal to the rate of tunnelling into the throat of a curved spacetime that contains neither branes nor gauge bosons, including the numerical factor. This calculation is due to Klebanov.\footnote{I. R. Klebanov, Nucl. Phys. B496 (1997) 231. The same agreement holds for $C_{\textit 0}$ and for gravitons polarized along the branes: S. S. Gubser, I. R. Klebanov and A. A. Tseytlin, Nucl. Phys. B499 (1997) 217.} The two results hold in opposite ranges of the coupling, the decay rate for $\lambda\ll1$ and the tunnelling rate for $1\ll\lambda\ll N$, so the agreement requires an explanation.
+
+At any coupling the dilaton can turn into every state of the gauge theory with energy $\omega$ and zero momentum. At large $\lambda$ these are no longer two gauge bosons, but all of them are created by the operator $\mathcal O$. The sum over the final states is therefore the Fourier transform of the two-point function,
+\begin{equation}
+	\sigma=\frac{\kappa^2}{\omega}\int\dif^4x\,\me^{\mi\omega x^0}\,\langle\mathcal O(x)\,\mathcal O(0)\rangle \:. \label{15.1.13}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The coupling is $\tilde\Phi\,\mathcal O=\sqrt2\,\kappa\,\varphi\,\mathcal O$ and the flux is $2\omega$. For the states $\lvert f\rangle$ with momentum $p_f$, and $q$ the momentum of the dilaton with $q^0=\omega$,
+		\begin{align*}
+			\sigma&=\frac{2\kappa^2}{2\omega}\sum_f(2\pi)^4\delta^4(p_f-q)\,\lvert\langle f\rvert\mathcal O(0)\lvert0\rangle\rvert^2\\
+			&\eqs{1}\frac{\kappa^2}{\omega}\int\dif^4x\,\me^{\mi\omega x^0}\sum_f\langle0\rvert\mathcal O(x)\lvert f\rangle\langle f\rvert\mathcal O(0)\lvert0\rangle\\
+			&\eqs{2}\frac{\kappa^2}{\omega}\int\dif^4x\,\me^{\mi\omega x^0}\,\langle\mathcal O(x)\,\mathcal O(0)\rangle \:.
+		\end{align*}
+		At (1), $(2\pi)^4\delta^4(p_f-q)=\int\dif^4x\,\me^{\mi(p_f-q)\cdot x}$ with $-q\cdot x=\omega x^0$, and $\me^{\mi p_f\cdot x}\,\langle0\rvert\mathcal O(0)\lvert f\rangle=\langle0\rvert\mathcal O(x)\lvert f\rangle$. At (2), the states $\lvert f\rangle$ form a complete set.
+	\end{proof}
+\end{tcolorbox}
+\noindent The dilatation symmetry requires $\langle\mathcal O(x)\,\mathcal O(0)\rangle=c_{\mathcal O}/(x^2)^4$, and the integral gives
+\begin{equation}
+	\sigma=\frac{\pi^3}{96}\,\kappa^2\omega^3\,c_{\mathcal O} \:. \label{15.1.14}
+\end{equation}
+This holds for any $\lambda$, and the coupling can enter only through $c_{\mathcal O}$. At strong coupling the rule \eqref{15.1.22} gave $c_{\mathcal O}=3N^2/\pi^4$, by a calculation on $\mathrm{AdS}_5$ alone, and \eqref{15.1.14} becomes
+\begin{equation*}
+	\sigma=\frac{\pi^3}{96}\,\kappa^2\omega^3\cdot\frac{3N^2}{\pi^4}=\frac{N^2\kappa^2\omega^3}{32\pi} \:.
+\end{equation*}
+This is the cross-section of the curved background, in whose calculation the rule was not used. At small $\lambda$ the decay rate \eqref{15.1.11} gives the same value of $c_{\mathcal O}$ for free gauge bosons.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For the order $\mathcal O(x)\,\mathcal O(0)$ of the operators in \eqref{15.1.13} we have $x^2=-(x^0-\mi\epsilon)^2+\lvert\mathbf x\rvert^2=\lvert\mathbf x\rvert^2+u^2$ with $u=\epsilon+\mi x^0$. The integral over space is
+		\begin{equation*}
+			\int_0^\infty\frac{4\pi R^2\,\dif R}{(R^2+u^2)^4}=\frac{\pi^2}{8u^5} \:.
+		\end{equation*}
+		The remaining integrand has a pole of fifth order at $x^0=\mi\epsilon$, and closing the contour in the upper half plane gives
+		\begin{equation*}
+			\int\dif^4x\,\frac{\me^{\mi\omega x^0}}{(x^2)^4}=\frac{\pi^2}{8}\int\dif x^0\,\frac{\me^{\mi\omega x^0}}{(\epsilon+\mi x^0)^5}=\frac{\pi^2}{8}\cdot\frac{2\pi\omega^4}{4!}=\frac{\pi^3\omega^4}{96} \:.
+		\end{equation*}
+		With the factor $\kappa^2c_{\mathcal O}/\omega$ from \eqref{15.1.13},
+		\begin{equation*}
+			\sigma=\frac{\kappa^2c_{\mathcal O}}{\omega}\cdot\frac{\pi^3\omega^4}{96}=\frac{\pi^3}{96}\,\kappa^2\omega^3\,c_{\mathcal O} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+The cross-sections agree because $c_{\mathcal O}$ does not depend on $\lambda$. This is again a consequence of supersymmetry. The dilaton that is constant on the sphere is in the multiplet of $\mathcal O_2$ together with the metric and the gauge fields, so $\mathcal O$ is related to the stress tensor and to the R-currents, and their two-point functions have a common coefficient. By supersymmetry this coefficient also appears in the anomaly of the R-currents, to which only one-loop diagrams contribute, and it therefore keeps the value of the free theory.\footnote{S. S. Gubser and I. R. Klebanov, Phys. Lett. B413 (1997) 41. For $\mathcal O$ see section 1.3 of the review of Aharony et al.\ in Phys. Rept. 323 (2000) 183.} The agreement thus tests the radius of the background, the coupling of the closed strings to the branes and the rule for correlation functions. It does not test how a quantity changes with $\lambda$. Most quantities do depend on $\lambda$, and for them the classical fields on $\mathrm{AdS}_5$ predict what the gauge theory does at strong coupling.
+
+In the absorption the dilaton was not prescribed at the boundary $z=0$. It came from flat space and entered the throat at $r\sim L$, which is the finite value $z\sim L$. This made no difference, because at low energy the field hardly changes between the two places. For small $\omega z$ the solution in the throat is $\phi=1+\frac14\omega^2z^2+\dots$, so $\phi(z\sim L)=\phi(0)\,[1+O(\omega^2L^2)]$. In general a source can be prescribed at any $z_{\rm c}\ll1/\omega$. For $\omega\sim1/z_{\rm c}$ this is no longer possible, since by \eqref{15.C.7} the value of the field at $z_{\rm c}$,
+\begin{equation*}
+	\phi(z_{\rm c})=z_{\rm c}^{4-\Delta}\Bigl(\phi_0+\frac{z_{\rm c}^{2\Delta-4}}{2\Delta-4}\,\langle\mathcal O\rangle\Bigr) \:,
+\end{equation*}
+also contains the response. To prescribe it means to make the source depend on the expectation value of $\mathcal O$. At large $N$ this describes a gauge theory whose action has an additional term $\propto\int\dif^4x\,\mathcal O^2$, which changes it at distances of order $z_{\rm c}$ and below.\footnote{E. Witten, \textit{Multi-trace operators, boundary conditions, and AdS/CFT correspondence}, hep-th/0112258.} The coordinate $z$ is the length scale of the gauge theory, and a finite $z_{\rm c}$ acts as a cutoff at this length. A local operator is defined at arbitrarily short distances, and its source is therefore at $z=0$, which is also the only place that the dilatation \eqref{15.1.20} does not move.
+
+For the metric the limit $z_{\rm c}\to0$ has a further consequence. If the space ended at $z_{\rm c}$, the action of a metric $g_{\mu\nu}(x)$ in place of $\eta_{\mu\nu}$, integrated over the sphere and over $z>z_{\rm c}$, would contain the Einstein action in four dimensions with the coupling
+\begin{equation*}
+	\frac{1}{2\kappa_4^2}=\frac{\pi^3L^5}{2\kappa^2}\int_{z_{\rm c}}^\infty\dif z\,\underbrace{\frac{L^5}{z^5}}_{\text{volume}}\;\;\;\underbrace{\frac{z^2}{L^2}}_{\text{curvature of }g_{\mu\nu}} \qquad\Longrightarrow\qquad \kappa_4^2=\frac{8\pi^2z_{\rm c}^2}{N^2} \:.
+\end{equation*}
+Since $\kappa_4\to0$ for $z_{\rm c}\to0$, gravity in the four dimensions is not dynamical. The metric at the boundary can then be prescribed like any other source, as it must be for a gauge theory without gravity.
+
+The sources considered here act at points, and each of them belongs to a field on $\mathrm{AdS}_5$. The gauge theory also has sources of another kind. A heavy charge that is held at rest acts on the gauge fields along a whole line, and no field of supergravity belongs to it. On the branes such a charge is the end of a string, so in $\mathrm{AdS}_5$ it should be a string that ends at the boundary. The force between two charges depends on $\lambda$, so its value at strong coupling is a prediction that cannot be obtained from the free theory.
+
+\section{The Force between Two Charges} \label{sec:15.E} \label{sec:15.3}
+
+The force between two charges measures the strength of a gauge theory, but at large $\lambda$ it cannot be found from Feynman diagrams. At small $\lambda$ a single massless particle is exchanged, and the potential energy at the distance $R$ is $V\propto-\lambda/R$. At large $\lambda$ diagrams of all orders contribute. The force is defined only if the charges can be held at rest at a given distance. All fields of the $\mathcal N=4$ theory are massless, so this requires an additional particle that is too heavy to be moved by them.
+
+The branes provide such a particle. We place one more D3-brane parallel to the $N$ others, at a distance $r$ in the direction of a unit vector $n^m$ with $m=4,\dots,9$. A string that connects it with the $N$ branes has the mass $m_W=r/2\pi\alpha'=U/2\pi$ of \eqref{15.1.15}. In the gauge theory it is a gauge boson that has become massive because the branes are separated, as the W bosons do through the Higgs mechanism, or one of its superpartners. Only one end of the string lies on the $N$ branes, so the particle has a single index $i=1,\dots,N$, while the fields of the $\mathcal N=4$ theory have two. Like a quark, it is in the fundamental representation of the gauge group, and the string with the opposite orientation is its antiparticle. For $U\to\infty$ we have $m_W\to\infty$, and the particle becomes a charge that stays where it is placed.
+
+In the curved background there are no $N$ branes on which the string could end. It starts at the single brane, which is at the point $n^m$ of the five-sphere and at $z=\epsilon=\lambda^{1/2}/U$ in the throat, and it extends from there to the horizon. Its energy is nevertheless the mass that it has in flat space,
+\begin{equation}
+	\int_\epsilon^\infty\underbrace{\frac{1}{2\pi\alpha'}}_{\text{tension}}\cdot\underbrace{\frac Lz}_{\text{redshift}}\cdot\underbrace{\frac{L\,\dif z}{z}}_{\text{proper length}}=\frac{\lambda^{1/2}}{2\pi}\int_\epsilon^\infty\frac{\dif z}{z^2}=\frac{\lambda^{1/2}}{2\pi\epsilon}=\frac{U}{2\pi}=m_W \:, \label{15.3.5}
+\end{equation}
+where $L^2=\lambda^{1/2}\alpha'$. For $U\to\infty$ the single brane moves to the boundary, $\epsilon\to0$. A heavy charge of the gauge theory is therefore the end of a string that hangs from the boundary into AdS space.
+
+For the force we consider a charge and its antiparticle at the distance $R$ and measure their energy from that of two isolated charges, $V(R)=E-2m_W$. The form of $V$ is known before any calculation. The gauge theory has no scale, so $R$ is the only length, and for $N\to\infty$
+\begin{equation*}
+	V(R)=-\frac{c(\lambda)}{R} \:, \qquad c(\lambda)\propto\lambda\quad(\lambda\ll1) \:.
+\end{equation*}
+At large $\lambda$ the string determines $c(\lambda)$. In units of the radius $L$ its tension is $L^2/2\pi\alpha'=\lambda^{1/2}/2\pi$, so the energy and the action of any string in this space are of the form
+\begin{equation*}
+	E=\frac{\lambda^{1/2}}{2\pi}\times(\text{geometry}) \:, \qquad \frac S\hbar=\frac{\lambda^{1/2}}{2\pi}\times(\text{geometry}) \:.
+\end{equation*}
+For $\lambda\gg1$ the action is large compared with $\hbar$ and the string is a classical object, and for $N\to\infty$ it does not split, since its coupling is $\lambda/4\pi N\to0$. Thus $c(\lambda)\propto\lambda^{1/2}$, with a coefficient that follows from the shape in which the string has its lowest energy.
+
+Two straight strings, one from each charge to the horizon, would give $V=0$. A single string that connects the two charges can have a lower energy, because the redshift lowers the energy of a piece of string at larger $z$. A piece of extension $R$ along the $x^\mu$ at fixed $z$ has the energy
+\begin{equation*}
+	\frac{1}{2\pi\alpha'}\cdot\frac Lz\cdot\frac{LR}{z}=\frac{\lambda^{1/2}}{2\pi}\,\frac{R}{z^2} \:.
+\end{equation*}
+The connecting string therefore hangs into AdS space. To estimate how deep, we let it follow the two straight strings down to $z$ and connect them there. It then has the horizontal piece in addition and lacks the two pieces between $z$ and the horizon,
+\begin{equation*}
+	V\simeq\frac{\lambda^{1/2}}{2\pi}\Bigl(\frac{R}{z^2}-\frac2z\Bigr) \:, \qquad \frac{\dif V}{\dif z}=0 \quad\Longrightarrow\quad z=R \:, \qquad V=-\frac{\lambda^{1/2}}{2\pi R} \:.
+\end{equation*}
+At smaller $z$ the redshift is too weak for the horizontal piece, and at larger $z$ little is gained from the missing pieces. The string hangs as deep as the charges are apart, and since $V<0$ and $\dif V/\dif R>0$, the charges attract each other. That the depth grows with $R$ also follows from the isometry \eqref{15.1.20} of AdS space, which takes the string for one distance to the string for another,
+\begin{equation*}
+	x^\mu\to ax^\mu \:, \quad z\to az \qquad\Longrightarrow\qquad R\to aR \:, \quad V\to V/a \:.
+\end{equation*}
+
+The string of lowest energy has no sharp bends. We describe its shape by $z(x)$, where $x$ is the coordinate along the line that connects the charges, and minimize the energy
+\begin{equation}
+	E=\frac{\lambda^{1/2}}{2\pi}\int\dif x\,\frac{(1+z'^2)^{1/2}}{z^2} \:, \qquad z'=\frac{\dif z}{\dif x} \:. \label{15.3.9}
+\end{equation}
+Since the integrand does not contain $x$ explicitly, there is a first integral, as for a particle with a conserved energy,
+\begin{equation}
+	\frac{1}{z^2\,(1+z'^2)^{1/2}}=\frac{1}{z_0^2} \:, \label{15.3.10}
+\end{equation}
+where $z_0$ is the depth of the string halfway between the charges. For $z\to0$ this requires $z'\to\infty$, so the string leaves the boundary at a right angle (Figure~\ref{fig:15.3}).
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $\mathcal L=(1+z'^2)^{1/2}/z^2$ the conserved quantity is
+		\begin{equation*}
+			\mathcal L-z'\,\frac{\partial\mathcal L}{\partial z'}=\frac{(1+z'^2)^{1/2}}{z^2}-\frac{z'^2}{z^2(1+z'^2)^{1/2}}=\frac{1}{z^2(1+z'^2)^{1/2}} \:.
+		\end{equation*}
+		At the lowest point $z'=0$ and $z=z_0$, so its value is $1/z_0^2$ and
+		\begin{equation*}
+			\frac{1}{z^2\,(1+z'^2)^{1/2}}=\frac{1}{z_0^2} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The distance $R$ between the charges determines the depth,
+\begin{equation}
+	z_0=\frac{\Gamma(\frac14)^2}{(2\pi)^{3/2}}\,R\simeq0.83\,R \:, \label{15.3.11}
+\end{equation}
+compared with $z_0=R$ in the estimate.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $y=z/z_0$ the first integral \eqref{15.3.10} is
+		\begin{equation*}
+			1+z'^2=\frac{1}{y^4} \:, \qquad \lvert\dif x\rvert=\frac{y^2\,\dif z}{(1-y^4)^{1/2}} \:.
+		\end{equation*}
+		Each half of the string covers the distance $R/2$, so
+		\begin{equation*}
+			\frac{R}{2z_0}=\int_0^1\frac{y^2\,\dif y}{(1-y^4)^{1/2}}\eqs{1}\frac14\,\frac{\Gamma(\frac34)\,\Gamma(\frac12)}{\Gamma(\frac54)}\eqs{2}\frac{(2\pi)^{3/2}}{2\,\Gamma(\frac14)^2}\equiv K\simeq0.60 \:.
+		\end{equation*}
+		At (1), $y^4=t$ gives a beta function. At (2), $\Gamma(\frac54)=\frac14\Gamma(\frac14)$ and $\Gamma(\frac14)\Gamma(\frac34)=2^{1/2}\pi$. The depth is
+		\begin{equation*}
+			z_0=\frac{R}{2K}=\frac{\Gamma(\frac14)^2}{(2\pi)^{3/2}}\,R \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The energy of this string, measured from that of the two straight strings, is
+\begin{equation}
+	V(R)=-\frac{4\pi^2\lambda^{1/2}}{\Gamma(\frac14)^4\,R}\simeq-\frac{0.23\,\lambda^{1/2}}{R} \:, \label{15.3.12}
+\end{equation}
+compared with $V\simeq-0.16\,\lambda^{1/2}/R$ in the estimate. This result is due to Maldacena and to Rey and Yee.\footnote{J. Maldacena, Phys. Rev. Lett. 80 (1998) 4859; S.-J. Rey and J.-T. Yee, Eur. Phys. J. C22 (2001) 379.}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.72\textwidth]{figure/fig_15_3.pdf}
+	\caption{The string between a charge $q$ and its antiparticle $\bar q$ at a fixed time. The curve is the solution of \eqref{15.3.10}. The dashed lines are the two straight strings, whose energy is subtracted.}
+	\label{fig:15.3}
+\end{figure}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $y=z/z_0$ as in the box after \eqref{15.3.11}, a piece of the string has $(1+z'^2)^{1/2}\lvert\dif x\rvert=\dif z/(1-y^4)^{1/2}$. We use
+		\begin{equation*}
+			\frac{\dif}{\dif y}\Bigl[-\frac{(1-y^4)^{1/2}}{y}\Bigr]=\frac{1}{y^2(1-y^4)^{1/2}}+\frac{y^2}{(1-y^4)^{1/2}} \:,
+		\end{equation*}
+		where the last term has the integral $K=R/2z_0$. For a string that starts at $z=\epsilon$ and up to terms that vanish with $\epsilon$,
+		\begin{equation*}
+			\int\dif x\,\frac{(1+z'^2)^{1/2}}{z^2}=\frac{2}{z_0}\int_{\epsilon/z_0}^1\frac{\dif y}{y^2(1-y^4)^{1/2}}=\frac{2}{z_0}\Bigl(\frac{z_0}{\epsilon}-K\Bigr)=\frac2\epsilon-\frac{2K}{z_0} \:.
+		\end{equation*}
+		The two straight strings give $2/\epsilon$. With $z_0=R/2K$ and $K^2=2\pi^3/\Gamma(\frac14)^4$ the difference is
+		\begin{equation*}
+			V=\frac{\lambda^{1/2}}{2\pi}\Bigl(-\frac{2K}{z_0}\Bigr)=-\frac{2K^2\lambda^{1/2}}{\pi R}=-\frac{4\pi^2\lambda^{1/2}}{\Gamma(\frac14)^4\,R} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+The force is $\dif V/\dif R\propto1/R^2$, as in electrodynamics, and the charges are not confined. Confinement requires $V\propto R$, which occurs when most of the string stays at a fixed $z$ while the charges are separated. In AdS space no value of $z$ is preferred, and the string moves to larger $z$ as $R$ grows, where the redshift lowers its energy. The depth $z_0\propto R$ is an example of the relation \eqref{15.1.21} between $z$ and the energy scale, since a pair of size $R$ is sensitive to energies of order $1/R$. The dilatation symmetry alone explains this much. What the string adds is $c(\lambda)\propto\lambda^{1/2}$, and to judge this result we need the potential energy at small $\lambda$.
+
+\subsection*{The Coupling of a Heavy Charge}
+
+At small $\lambda$ the force comes from the exchange of the massless fields, so we have to know how these fields act on the charge. The gauge field changes the phase of the charge along its path, as in the Wilson line \eqref{8.6.2}. The scalars change its mass, because by \eqref{13.7.5} they are the positions $X^m=2\pi\alpha'A_m$ of the $N$ branes, and a displacement of these branes changes the length of the string to the distant brane,
+\begin{equation}
+	r\to r-n^mX^m \:, \qquad m_W\to m_W-\frac{n^mX^m}{2\pi\alpha'}=m_W-n^mA_m \:. \label{15.3.1}
+\end{equation}
+We write the path $C$ of the charge as $x^\mu(s)$, with $\dot x^\mu=\dif x^\mu/\dif s$ and the length $\ell=\oint_C\dif s\,\lvert\dot x\rvert$. A free particle contributes $\me^{-m_W\ell}$ to the Euclidean path integral. In the presence of the fields the contribution is $\me^{-m_W\ell}\,N\,W(C)$ with
+\begin{equation}
+	W(C)=\frac1N\operatorname{Tr}\,\mathrm P\exp\oint_C\dif s\,\bigl(-\mi A_\mu\dot x^\mu+\lvert\dot x\rvert\,n^mA_m\bigr) \:, \label{15.3.2}
+\end{equation}
+where $\mathrm P$ orders the matrices along $C$ and the trace is over the index $i$. This operator is a \textbf{Wilson loop} with an additional coupling to the scalars, and $\langle W\rangle=1$ without interactions.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The heavy W boson has the components $w_i=(A_9)_{i,N+1}$, with $n^m$ orthogonal to the 9-direction. $A_\mu$ and $A_m$ are the $N\times N$ matrices of the $N$ branes, and the single brane has $A_m=m_Wn_m$. The terms of the Lagrangian \eqref{13.7.6} that are quadratic in $w$ give, with $n_mn_m=1$,
+		\begin{equation*}
+			0=-D_\mu D^\mu w+(A_m-m_Wn_m)^2w=-D_\mu D^\mu w+(m_W-n^mA_m)^2w+O(m_W^0) \:.
+		\end{equation*}
+		For a particle at rest $w=\me^{-\mi m_Wx^0}\tilde w$, and the terms of order $m_W$ are
+		\begin{equation*}
+			0=-2\mi m_W\bigl(\partial_0+\mi A_0-\mi n^mA_m\bigr)\tilde w \quad\Longrightarrow\quad
+			\tilde w(x^0)=\mathrm P\exp\Bigl[\mi\int_0^{x^0}\dif t\,(-A_0+n^mA_m)\Bigr]\tilde w(0) \:.
+		\end{equation*}
+		On a curved path, by Lorentz invariance and up to terms of relative order $1/m_W$ from the acceleration, and then in Euclidean signature,
+		\begin{equation*}
+			\mi\,(-A_0\,\dif t+n^mA_m\,\dif t)\;\to\;\mi\,(-A_\mu\,\dif x^\mu+n^mA_m\,\dif\tau)\;\to\;-\mi A_\mu\dot x^\mu\,\dif s+\lvert\dot x\rvert\,n^mA_m\,\dif s \:.
+		\end{equation*}
+		For a closed path the sum over the index $i$ of the W boson gives
+		\begin{equation*}
+			N\,W(C)=\operatorname{Tr}\,\mathrm P\exp\oint_C\dif s\,\bigl(-\mi A_\mu\dot x^\mu+\lvert\dot x\rvert\,n^mA_m\bigr) \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+The Wilson loop contains the potential energy. For two charges at rest during a Euclidean time $T\gg R$ the path is a rectangle with the sides $T$ and $R$, and the state of lowest energy dominates the path integral,
+\begin{equation}
+	\langle W\rangle\;\to\;\me^{-V(R)\,T} \:. \label{15.3.8}
+\end{equation}
+At first order in $\lambda$ one gauge boson or one scalar is exchanged between two points $x(s)$ and $y(t)$ of $C$,
+\begin{equation}
+	\langle W\rangle=1+\frac{\lambda}{16\pi^2}\oint\dif s\oint\dif t\,\frac{\overbrace{\lvert\dot x\rvert\lvert\dot y\rvert}^{\text{scalars}}-\overbrace{\dot x\cdot\dot y}^{\text{gauge bosons}}}{(x-y)^2}+\dots \:. \label{15.3.13}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $A_\mu=g_{\rm D3}A^a_\mu T^a$, $A_m=g_{\rm D3}A^a_mT^a$ and $\operatorname{Tr}(T^aT^b)=\delta^{ab}$ the propagators in Feynman gauge are
+		\begin{equation*}
+			\langle A^a_\mu(x)A^b_\nu(y)\rangle=\frac{\delta^{ab}\delta_{\mu\nu}}{4\pi^2(x-y)^2} \:,\qquad
+			\langle A^a_m(x)A^b_n(y)\rangle=\frac{\delta^{ab}\delta_{mn}}{4\pi^2(x-y)^2} \:.
+		\end{equation*}
+		The second order of the exponential is
+		\begin{align*}
+			\langle W\rangle-1&=\frac12\,\frac{g_{\rm D3}^2}{N}\operatorname{Tr}(T^aT^a)\oint\dif s\oint\dif t\,\frac{\lvert\dot x\rvert\lvert\dot y\rvert+(-\mi)^2\,\dot x\cdot\dot y}{4\pi^2(x-y)^2}\\
+			&\eqs{1}\frac12\cdot\frac\lambda2\cdot\frac{1}{4\pi^2}\oint\dif s\oint\dif t\,\frac{\lvert\dot x\rvert\lvert\dot y\rvert-\dot x\cdot\dot y}{(x-y)^2}\\
+			&=\frac{\lambda}{16\pi^2}\oint\dif s\oint\dif t\,\frac{\lvert\dot x\rvert\lvert\dot y\rvert-\dot x\cdot\dot y}{(x-y)^2} \:.
+		\end{align*}
+		At (1), $T^aT^a=N\,\mathbf 1$ by \eqref{6.5.9} and $g_{\rm D3}^2N=\lambda/2$.
+	\end{proof}
+\end{tcolorbox}
+\noindent The antiparticle has the opposite charge but the same coupling to the scalars, since the displacement of the branes shortens its string by the same amount. In \eqref{15.3.13} it is described by the long side of the rectangle with the opposite direction, so
+\begin{equation*}
+	\lvert\dot x\rvert\lvert\dot y\rvert-\dot x\cdot\dot y=\begin{cases}2 & \text{charge and antiparticle} \:,\\ 0 & \text{one straight line} \:,\end{cases} \qquad (\lvert\dot x\rvert=\lvert\dot y\rvert=1) \:.
+\end{equation*}
+Between the charge and the antiparticle the exchange gives\footnote{This is the leading term in $\lambda$, and it follows from \eqref{15.3.13} for $R\ll T\ll R/\lambda$. For larger $T$ the ladder diagrams of all orders have to be summed, and the next term in $V$ is then of order $\lambda^2\ln(1/\lambda)$: J. K. Erickson, G. W. Semenoff, R. J. Szabo and K. Zarembo, Phys. Rev. D61 (2000) 105006.}
+\begin{equation}
+	V(R)=-\frac{\lambda}{4\pi R}=-\frac{\lambda}{8\pi R}\bigg|_{\text{gauge bosons}}-\frac{\lambda}{8\pi R}\bigg|_{\text{scalars}} \qquad(\lambda\ll1) \:. \label{15.3.14}
+\end{equation}
+The first part is the Coulomb energy of two opposite charges. The second would be the same for two equal charges, between which the forces due to gauge bosons and scalars cancel, as they do between parallel branes.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The two points in \eqref{15.3.13} lie on different lines, in two orders,
+		\begin{equation*}
+			-VT=\langle W\rangle-1=\frac{\lambda}{16\pi^2}\cdot2\,T\int_{-\infty}^\infty\frac{2\,\dif t}{t^2+R^2}=\frac{\lambda}{16\pi^2}\cdot2\,T\cdot\frac{2\pi}{R}=\frac{\lambda\,T}{4\pi R} \:.
+		\end{equation*}
+		In the numerator $2=1+1$, the first term is that of the scalars and the second that of the gauge bosons, so
+		\begin{equation*}
+			V(R)=-\frac{\lambda}{4\pi R}=-\frac{\lambda}{8\pi R}\bigg|_{\text{gauge bosons}}-\frac{\lambda}{8\pi R}\bigg|_{\text{scalars}} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+An isolated charge interacts with itself through the same exchange, and here the two contributions cancel. Its energy is thus $m_W$, without a correction from the fields that it produces. This agrees with the straight string in AdS space, whose energy \eqref{15.3.5} is also $m_W$, and supersymmetry extends it to every $\lambda$. The stretched string is a BPS state, whose mass is fixed by its charge, and therefore
+\begin{equation}
+	\langle W\rangle=1 \qquad\text{(straight line)} \:. \label{15.3.7}
+\end{equation}
+The operator \eqref{15.3.2} for a straight line is invariant under 8 of the 16 supercharges $Q$ and 8 of the 16 supercharges $S$, and without the scalars it would be invariant under none of them.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For $Q$ and $S$ together, with $\zeta(x)=\zeta+x^\mu\Gamma_\mu\eta$, \eqref{13.7.7} and \eqref{13.7.16} give the variation of the exponent in \eqref{15.3.2}. With $\lvert\dot x\rvert=1$ and the gaugino $\lambda$,
+		\begin{equation*}
+			\delta\bigl(-\mi A_\mu\dot x^\mu+n^mA_m\bigr)=-\mi\,\bar\zeta(x)\,\mathcal P\,\lambda \:,\qquad \mathcal P=-\mi\,\dot x^\mu\Gamma_\mu+n^m\Gamma_m \:, \qquad \mathcal P^2=-1+1=0 \:.
+		\end{equation*}
+		$\mathcal P$ gives zero on half of the spinor components, so $\bar\zeta(x)\mathcal P=0$ on the whole line leaves 8 components of $\zeta$ and 8 of $\eta$. Without the scalars $\mathcal P^2=-1$, and only $\zeta(x)=0$ remains.
+	\end{proof}
+\end{tcolorbox}
+
+No supercharge leaves a charge and its antiparticle both invariant, so nothing prevents their potential energy from depending on $\lambda$. The two limits are
+\begin{equation*}
+	c(\lambda)=\begin{cases}\lambda/4\pi & (\lambda\ll1) \:,\\ 0.23\,\lambda^{1/2} & (\lambda\gg1) \:.\end{cases}
+\end{equation*}
+The two expressions are equal at $\lambda\simeq8$, where neither of them holds, so this value only marks where the behavior changes. At strong coupling the force is weaker than the exchange of one particle would give,
+\begin{equation*}
+	\frac{\lambda/4\pi}{0.23\,\lambda^{1/2}}\simeq0.35\,\lambda^{1/2}=3.5 \qquad(\lambda=100) \:,
+\end{equation*}
+which Maldacena took as an indication that the charges are partly screened. In the string theory the power follows from the radius of the throat, $L^4\propto\lambda$, because the action of a string is an area, $S\propto L^2\propto\lambda^{1/2}$.
+
+The two results hold in opposite ranges of $\lambda$ and do not test each other.\footnote{For $N\to\infty$ the $\mathcal N=4$ theory is believed to be integrable, and this leads to equations for the potential energy at every $\lambda$. Their numerical solution goes over from \eqref{15.3.14} to \eqref{15.3.12}: N. Gromov and F. Levkovich-Maslyuk, JHEP 12 (2016) 122.} A test requires a path $C$ for which the gauge theory can be solved at every $\lambda$, and a way to calculate $\langle W(C)\rangle$ from strings when the charge is not at rest.
+
+\subsection*{The Circle}
+
+When the end of the string moves along the path $C$, the string sweeps out a world-sheet that ends on $C$. In the gauge theory $\langle W(C)\rangle$ is a sum over all configurations of the fields, and in the string theory it should be the path integral \eqref{3.2.1} over all world-sheets that end on $C$ at $z=0$. For $N\to\infty$ these have no handles. The Nambu--Goto action \eqref{1.2.9} of a world-sheet is, in Euclidean signature,
+\begin{equation}
+	S=\frac{L^2}{2\pi\alpha'}\,\mathcal A=\frac{\lambda^{1/2}}{2\pi}\,\mathcal A \:, \label{15.3.3}
+\end{equation}
+where $\mathcal A$ is the area in the metric $(\dif x^\mu\dif x^\mu+\dif z^2)/z^2$ of radius 1. For $\lambda\gg1$ the surface of smallest area dominates the integral, as the classical path dominates the path integral of a particle for small $\hbar$. It stays at the point $n^m$ of the five-sphere, since a motion on the sphere would only increase the area. The leading term is therefore $\ln\langle W(C)\rangle\propto\lambda^{1/2}$ for any path, and the dependence on $C$ is a problem of geometry.
+
+The infinite mass of the charge appears again in this area. Any extension along the $x^\mu$ costs a large area where $z$ is small, so the smallest surface leaves the boundary at a right angle and consists of straight strings close to $C$. If it is cut off at $z=\epsilon$,
+\begin{equation}
+	\mathcal A(\epsilon)=\ell\int_\epsilon\frac{\dif z}{z^2}+\dots=\frac{\ell}{\epsilon}+\text{finite} \:, \qquad \frac{\lambda^{1/2}}{2\pi}\,\frac\ell\epsilon=m_W\ell \:, \label{15.3.4}
+\end{equation}
+where $\ell$ is the length of $C$ in the metric of the gauge theory.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Let $X^\mu(s)$ be the path $C$ with its length $s$ as the parameter, so
+		\begin{equation*}
+			\dot X^2=1 \:, \qquad \dot X\cdot\ddot X=0 \:, \qquad \dot X\cdot\dddot X=-\ddot X^2 \:.
+		\end{equation*}
+		With $s$ and $z$ as world-sheet coordinates the field equation of $x^\mu(s,z)$ is, to lowest order in $z$,
+		\begin{equation*}
+			\partial_z(z^{-2}\,\partial_zx^\mu)+z^{-2}\,\partial_s^2x^\mu=0 \:.
+		\end{equation*}
+		For $x^\mu=X^\mu+\alpha^\mu z+\beta^\mu z^2+\dots$ the terms of order $z^{-3}$ and $z^{-2}$ are
+		\begin{equation*}
+			-2\alpha^\mu=0 \:, \qquad -2\beta^\mu+\ddot X^\mu=0 \qquad\Longrightarrow\qquad x^\mu=X^\mu+\tfrac12z^2\,\ddot X^\mu+\dots \:.
+		\end{equation*}
+		The first equation is the right angle at the boundary. The induced metric is
+		\begin{equation*}
+			h_{ss}=\frac{1-z^2\ddot X^2+\dots}{z^2} \:,\qquad h_{zz}=\frac{1+z^2\ddot X^2+\dots}{z^2} \:,\qquad h_{sz}=O(z) \:,
+		\end{equation*}
+		and the terms with $\ddot X^2$ cancel in the determinant. A term of order $z$ next to the 1 would give $\ln\epsilon$ in the area. It is absent because $\alpha^\mu=0$, so
+		\begin{equation*}
+			\mathcal A(\epsilon)=\int\dif s\int_\epsilon\dif z\,(h_{ss}h_{zz}-h_{sz}^2)^{1/2}=\int\dif s\int_\epsilon\frac{\dif z}{z^2}\,\bigl(1+O(z^3)\bigr)=\frac\ell\epsilon+\text{finite} \:.
+		\end{equation*}
+		With $m_W=\lambda^{1/2}/2\pi\epsilon$ from \eqref{15.3.5} the first term contributes $\frac{\lambda^{1/2}}{2\pi}\,\frac\ell\epsilon=m_W\ell$ to the action.
+	\end{proof}
+\end{tcolorbox}
+\noindent The operator \eqref{15.3.2} was defined without the factor $\me^{-m_W\ell}$, so it is described by the finite part,\footnote{The sign $\simeq$ means that only the term of order $\lambda^{1/2}$ is kept. The path has to be smooth, because at a corner the area has a further term proportional to $\ln\epsilon$. The subtraction also follows from a Legendre transformation of the action with respect to the position of the end of the string: N. Drukker, D. J. Gross and H. Ooguri, Phys. Rev. D60 (1999) 125006.}
+\begin{equation}
+	\ln\langle W(C)\rangle\simeq-\frac{\lambda^{1/2}}{2\pi}\lim_{\epsilon\to0}\Bigl(\mathcal A(\epsilon)-\frac{\ell}{\epsilon}\Bigr) \qquad(N\to\infty,\ \lambda\gg1) \:. \label{15.3.6}
+\end{equation}
+Like the rule \eqref{15.1.22} for local operators, this is a part of the correspondence. For the rectangle it gives $-VT$ with the potential energy \eqref{15.3.12}, and for the straight line it gives zero.
+
+The path for which the gauge theory can be solved is the circle. Its surface follows from that of the straight line, the half plane formed by the straight strings, because an inversion is a conformal transformation that takes a line at a distance $h$ from the origin to a circle. In $\mathrm{AdS}_5$ it extends to an isometry,
+\begin{equation}
+	x^\mu\to\frac{c^2x^\mu}{x^2}\quad(z=0) \:, \qquad (x^\mu,z)\to\frac{c^2\,(x^\mu,z)}{x^2+z^2}\quad(z>0) \:, \label{15.3.15}
+\end{equation}
+which takes the half plane to a hemisphere. With the origin at the center of the circle it is
+\begin{equation}
+	(x^1)^2+(x^2)^2+z^2=a^2 \:, \qquad a=\frac{c^2}{2h} \:. \label{15.3.16}
+\end{equation}
+A plane of constant $z$ cuts it in a circle of radius $\rho(z)=(a^2-z^2)^{1/2}$, for which $\rho\,(1+\rho'^2)^{1/2}=a$, and
+\begin{equation*}
+	\mathcal A(\epsilon)=\int_\epsilon^a\dif z\,\frac{2\pi\rho\,(1+\rho'^2)^{1/2}}{z^2}=2\pi a\int_\epsilon^a\frac{\dif z}{z^2}=\frac{2\pi a}{\epsilon}-2\pi \:.
+\end{equation*}
+With $\ell=2\pi a$ the finite part is $-2\pi$, and\footnote{D. Berenstein, R. Corrado, W. Fischler and J. Maldacena, Phys. Rev. D59 (1999) 105023, and the paper of Drukker, Gross and Ooguri.}
+\begin{equation}
+	\ln\langle W\rangle\simeq\lambda^{1/2} \qquad(N\to\infty,\ \lambda\gg1) \:. \label{15.3.17}
+\end{equation}
+The radius $a$ has dropped out, as it must in a theory without a scale.
+
+For the straight line the result was zero, although an isometry takes one surface to the other. The difference comes from the cutoff, which the isometry does not preserve. Both surfaces are hyperbolic planes of radius 1. On the hemisphere the curve $z=\epsilon$ is a circle, whose radius in this plane we call $u$, and on the half plane it is an open line of the coordinate length $T$,
+\begin{align*}
+	\text{hemisphere:}&\qquad \text{area}-\text{length}=2\pi(\cosh u-1)-2\pi\sinh u\;\to\;-2\pi \qquad(u\to\infty) \:,\\
+	\text{half plane:}&\qquad \text{area}-\text{length}=\frac T\epsilon-\frac T\epsilon=0 \:.
+\end{align*}
+The inversion takes the points at infinity on the line to one point of the circle, and there the image of the open line runs into the boundary, however small $\epsilon$ is. In the gauge theory the inversion changes the propagator by a total derivative, which contributes at the same point.\footnote{N. Drukker and D. J. Gross, J. Math. Phys. 42 (2001) 2896.}
+
+In the gauge theory the circle is simple because the exchange between two points does not depend on their positions. For two points at an angle $\theta$ from each other, with $s$ the angle along the circle,
+\begin{equation}
+	\frac{\lvert\dot x\rvert\lvert\dot y\rvert-\dot x\cdot\dot y}{(x-y)^2}=\frac{a^2(1-\cos\theta)}{2a^2(1-\cos\theta)}=\frac12 \:. \label{15.3.18}
+\end{equation}
+In higher orders there are diagrams in which every propagator goes directly from one point of the circle to another. Since each of these propagators is the same constant, only the matrix indices distinguish the diagrams, and one Hermitian $N\times N$ matrix $M$ with a Gaussian distribution takes the place of the fields on the circle,
+\begin{equation}
+	\langle W\rangle=\Bigl\langle\frac1N\operatorname{Tr}\me^M\Bigr\rangle \:, \qquad \langle M_{ij}M_{kl}\rangle=\frac{\lambda}{4N}\,\delta_{il}\delta_{jk} \:. \label{15.3.19}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For the exponent $\mathcal B(s)=-\mi A_\mu\dot x^\mu+\lvert\dot x\rvert n^mA_m$ of \eqref{15.3.2}, with \eqref{15.3.18} and $g_{\rm D3}^2=\lambda/2N$,
+		\begin{equation*}
+			\langle\mathcal B_{ij}(s)\,\mathcal B_{kl}(t)\rangle=\frac{g_{\rm D3}^2}{4\pi^2}\cdot\frac12\,\delta_{il}\delta_{jk}=\frac{\lambda}{16\pi^2N}\,\delta_{il}\delta_{jk} \:.
+		\end{equation*}
+		This does not depend on $s$ and $t$, so the order along the circle has no effect. With $M$ in the place of $\oint\dif s\,\mathcal B(s)$ and two integrals over $2\pi$,
+		\begin{equation*}
+			\langle W\rangle=\Bigl\langle\frac1N\operatorname{Tr}\me^M\Bigr\rangle \:, \qquad \langle M_{ij}M_{kl}\rangle=(2\pi)^2\,\frac{\lambda}{16\pi^2N}\,\delta_{il}\delta_{jk}=\frac{\lambda}{4N}\,\delta_{il}\delta_{jk} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent For $N\to\infty$ only the planar diagrams remain, and their sum is
+\begin{equation}
+	\langle W\rangle=\frac{2}{\lambda^{1/2}}\,\mathrm I_1(\lambda^{1/2})=1+\frac\lambda8+\frac{\lambda^2}{192}+\dots \:, \label{15.3.20}
+\end{equation}
+where $\mathrm I_1$ is the modified Bessel function. The remaining diagrams have interaction vertices. Erickson, Semenoff and Zarembo, who found \eqref{15.3.20}, showed that they cancel at order $\lambda^2$, and Pestun showed later that they do not contribute at any order.\footnote{J. K. Erickson, G. W. Semenoff and K. Zarembo, Nucl. Phys. B582 (2000) 155; V. Pestun, Commun. Math. Phys. 313 (2012) 71.} With this result, which we quote, \eqref{15.3.20} holds at every $\lambda$ for large $N$.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In $\langle\frac1N\operatorname{Tr}M^{2n}\rangle$ we place $2n$ points on a circle and join them in pairs. A diagram without crossings has $n+1$ closed index lines, and diagrams with crossings are suppressed by at least $1/N^2$, so
+		\begin{equation*}
+			\Bigl\langle\frac1N\operatorname{Tr}M^{2n}\Bigr\rangle=c_n\cdot\frac1N\Bigl(\frac{\lambda}{4N}\Bigr)^nN^{n+1}=c_n\Bigl(\frac\lambda4\Bigr)^n \:,
+		\end{equation*}
+		where $c_n$ is the number of diagrams without crossings. The line from the first point leaves $2k$ points on one side and $2(n-1-k)$ on the other, which are joined among themselves,
+		\begin{equation*}
+			c_n=\sum_{k=0}^{n-1}c_k\,c_{n-1-k} \:,\qquad c_0=1 \quad\Longrightarrow\quad c_n=\frac{(2n)!}{n!\,(n+1)!} \:.
+		\end{equation*}
+		The sum over $n$ is the power series of the Bessel function,
+		\begin{align*}
+			\langle W\rangle=\sum_{n=0}^\infty\frac{1}{(2n)!}\,c_n\Bigl(\frac\lambda4\Bigr)^n=\sum_{n=0}^\infty\frac{1}{n!\,(n+1)!}\Bigl(\frac\lambda4\Bigr)^n&=\frac{2}{\lambda^{1/2}}\,\mathrm I_1(\lambda^{1/2})\\
+			&=1+\frac\lambda8+\frac{\lambda^2}{192}+\dots \:.
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+
+The growth of $\langle W\rangle$ at large $\lambda$ can be read from the number of diagrams. A diagram with $n$ propagators uses $2n$ points of the circle, and there are $c_n\sim4^n$ planar ones, so up to powers of $\lambda$
+\begin{equation*}
+	\langle W\rangle\sim\sum_n\frac{4^n}{(2n)!}\Bigl(\frac\lambda4\Bigr)^n=\sum_n\frac{(\lambda^{1/2})^{2n}}{(2n)!}\sim\me^{\lambda^{1/2}} \:.
+\end{equation*}
+The root $\lambda^{1/2}$ arises because each propagator, of order $\lambda$, takes up two points on the path. The Bessel function gives
+\begin{equation}
+	\langle W\rangle\;\to\;\Bigl(\frac2\pi\Bigr)^{1/2}\lambda^{-3/4}\,\me^{\lambda^{1/2}} \:, \label{15.3.21}
+\end{equation}
+and the exponent is that of the hemisphere in \eqref{15.3.17}, with the same coefficient.\footnote{The factor $\lambda^{-3/4}$ belongs to the fluctuations of the world-sheet around the smallest surface. For $W$ without the $1/N$ it combines to $N\lambda^{-3/4}\propto g^{-1}(\lambda^{1/2}/2\pi)^{1/2}$, where $1/g$ is the power of the coupling that belongs to a disk, and the root of the tension comes from the functional determinants: S. Giombi and A. A. Tseytlin, JHEP 10 (2020) 130.} This tests the correspondence for a quantity that does depend on $\lambda$. The planar diagrams of a theory in four dimensions, summed to all orders, contain the area of a surface in five dimensions.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The numbers $c_n(\lambda/4)^n$ of the box after \eqref{15.3.20} are the moments of a distribution of the eigenvalues $u$ of $M$,
+		\begin{equation*}
+			\int_{-\lambda^{1/2}}^{\lambda^{1/2}}\dif u\,\frac{2}{\pi\lambda}(\lambda-u^2)^{1/2}\,u^{2n}=c_n\Bigl(\frac\lambda4\Bigr)^n \:, \qquad \langle W\rangle=\int_{-\lambda^{1/2}}^{\lambda^{1/2}}\dif u\,\frac{2}{\pi\lambda}(\lambda-u^2)^{1/2}\,\me^u \:.
+		\end{equation*}
+		For $\lambda\gg1$ the largest eigenvalue $u=\lambda^{1/2}$ dominates. With $u=\lambda^{1/2}-v$ and $v\ll\lambda^{1/2}$ we have $\lambda-u^2\simeq2\lambda^{1/2}v$, so
+		\begin{equation*}
+			\langle W\rangle\;\to\;\frac{2}{\pi\lambda}\,\me^{\lambda^{1/2}}\int_0^\infty\dif v\,(2\lambda^{1/2}v)^{1/2}\,\me^{-v}=\frac{2}{\pi\lambda}\,\me^{\lambda^{1/2}}\,(2\lambda^{1/2})^{1/2}\,\frac{\pi^{1/2}}{2}=\Bigl(\frac2\pi\Bigr)^{1/2}\lambda^{-3/4}\,\me^{\lambda^{1/2}} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+In all these calculations the strings moved in a given background. An object of energy $E$ in the interior changes the metric by the relative amount
+\begin{equation*}
+	\frac{\kappa^2}{L^8}\,EL=\frac{4\pi^5}{N^2}\,EL \:, \qquad EL\sim\lambda^{1/2}\quad\text{for one string} \:,
+\end{equation*}
+which is negligible for $N\to\infty$. This is different when the gauge theory is heated. At a finite temperature all $N^2$ kinds of gauge bosons are excited, so $EL\sim N^2$, and the change of the metric does not vanish at large $N$. The background $\mathrm{AdS}_5\times S^5$ then belongs only to the ground state, and the geometry of the thermal state has to be found.
+
+\section{Finite Temperature} \label{sec:15.F} \label{sec:15.4}
+
+The thermal properties of a strongly coupled gauge theory cannot be calculated from Feynman diagrams, but in the string theory they are contained in the geometry that belongs to the thermal state. We look for this geometry first. In the gauge theory all equilibrium properties at the temperature $T$ follow from the partition function
+\begin{equation}
+	Z=\operatorname{Tr}\,\me^{-\mathcal H/T}=\int\me^{-S_{\rm E}} \:, \qquad
+	\begin{aligned}
+		\text{bosons:}\ \ &A(\tau+1/T)=A(\tau) \:,\\
+		\text{fermions:}\ \ &\psi(\tau+1/T)=-\psi(\tau) \:,
+	\end{aligned} \label{15.4.1}
+\end{equation}
+where $\mathcal H$ is the Hamiltonian, $S_{\rm E}$ is the Euclidean action and $\tau=\mi x^0$ is the Euclidean time, as for the strings of section~\hyperref[sec:9.8]{\ref*{sec:9.8}}. Supersymmetry is broken, because a transformation $\delta A\sim\bar\zeta\psi$ with a constant $\zeta$ is not compatible with the two conditions. The properties of the hot gauge theory are therefore not protected and can depend on $\lambda$.
+
+The place where the geometry changes, and the size of the change, can be estimated from the energy of the gas. Its density is $N^2T^4$ up to a number, because there are $N^2$ matrix elements and $T$ is the only scale. The particles have energies of order $T$, which by \eqref{15.1.21} belong to $z\sim1/T$. The energy in a volume of the size $z^3$ then has the proper value $E_{\rm p}$ with
+\begin{equation*}
+	E_{\rm p}L=z\cdot N^2T^4z^3\Big|_{z\sim1/T}\sim N^2 \:, \qquad \frac{\kappa^2}{L^8}\,E_{\rm p}L\sim1 \:.
+\end{equation*}
+The change is thus of order 1 for $N\to\infty$. The geometry should still be $\mathrm{AdS}_5$ at $z\ll1/T$, where the energies are far above $T$, and differ from it at $z\sim1/T$. This also shows why it is not enough to make the time $\tau$ in the metric \eqref{15.1.2} periodic, which would solve the field equations as well. The proper length of the time circle would be $L/zT\to0$ for $z\to\infty$, and where it is shorter than $\alpha'^{1/2}$, strings that wind around it are light and the classical field equations fail.
+
+We therefore look for a solution of the field equations that has the same form at $z\to0$ but another interior. The thermal gas is at rest in one frame, so time and space can enter the metric with different functions. It is invariant under translations and rotations of $x^i$, $i=1,2,3$, and without R-charge also under $\mathrm{SO}(6)$. In the coordinate $r=L^2/z$ the general form is
+\begin{equation}
+	\dif s^2=\frac{r^2}{L^2}\bigl(-f(r)\,(\dif x^0)^2+\dif x^i\dif x^i\bigr)+\frac{L^2}{r^2}\,\frac{\dif r^2}{h(r)}+L^2\,\dif\Omega_5^2 \:, \qquad f,h\to1\quad(r\to\infty) \:. \label{15.4.3}
+\end{equation}
+The five-sphere keeps its radius and its $N$ units of flux. The stress of the five-form is then the same as in \eqref{13.8.19}, and the other five dimensions have to satisfy
+\begin{equation}
+	R_{ab}=-\frac{4}{L^2}\,G_{ab} \:, \label{15.4.2}
+\end{equation}
+which are Einstein's equations with a negative cosmological constant. They give $h=f$ and
+\begin{equation}
+	\frac{1}{r^3}\,\frac{\dif}{\dif r}\bigl(r^4f\bigr)=4 \quad\Longrightarrow\quad f=1-\frac{r_0^4}{r^4} \:. \label{15.4.5}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The metric \eqref{15.4.3} is diagonal and depends only on $r$. For a direction $M$ other than $r$,
+		\begin{equation*}
+			R^M{}_M=-\frac{1}{2(-G)^{1/2}}\,\partial_r\bigl((-G)^{1/2}G^{rr}\,\partial_r\ln\lvert G_{MM}\rvert\bigr)\qquad\text{(no sum)} \:.
+		\end{equation*}
+		In five dimensions $(-G)^{1/2}=(r/L)^3(f/h)^{1/2}$ and $G^{rr}=r^2h/L^2$.
+
+		We first compare the components $R^0{}_0$ and $R^r{}_r$. With $G_{00}=-\me^{2a}$, $G_{11}=\me^{2b}$, $G_{rr}=\me^{2c}$ and
+		\begin{equation*}
+			b'=\frac1r \:, \qquad a'=\frac1r+\frac{f'}{2f} \:, \qquad c'=-\frac1r-\frac{h'}{2h} \:,
+		\end{equation*}
+		the second derivatives of $a$ cancel in the difference
+		\begin{equation*}
+			0=R^0{}_0-R^r{}_r=3\,\me^{-2c}\bigl(b''+b'^2-b'(a'+c')\bigr)=\frac{3rh}{2L^2}\Bigl(\frac{h'}{h}-\frac{f'}{f}\Bigr) \:.
+		\end{equation*}
+		So $h/f$ is constant, and its value at $r\to\infty$ is 1. With $h=f$ and $\partial_r\ln G_{11}=2/r$,
+		\begin{equation*}
+			-\frac{4}{L^2}=R^1{}_1=-\frac{L^3}{2r^3}\,\partial_r\Bigl(\frac{r^3}{L^3}\cdot\frac{r^2f}{L^2}\cdot\frac2r\Bigr)=-\frac{1}{L^2r^3}\,\partial_r\bigl(r^4f\bigr) \:.
+		\end{equation*}
+		With the constant of integration $-r_0^4$ we find
+		\begin{equation*}
+			\partial_r\bigl(r^4f\bigr)=4r^3 \quad\Longrightarrow\quad r^4f=r^4-r_0^4 \quad\Longrightarrow\quad f=1-\frac{r_0^4}{r^4} \:.
+		\end{equation*}
+		The remaining components are then satisfied,
+		\begin{equation*}
+			R^r{}_r=R^0{}_0=-\frac{1}{L^2r^3}\,\partial_r\Bigl(r^4f+\frac{r^5}{2}f'\Bigr)=-\frac{1}{L^2r^3}\,\partial_r\bigl(r^4+r_0^4\bigr)=-\frac{4}{L^2} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The power $1/r^4$ is that of the Newtonian potential in the six directions transverse to the branes, and the constant of integration $r_0^4$ measures the energy that has been added to them. With the opposite sign of this constant the curvature would grow without bound towards $r=0$. With the sign in \eqref{15.4.5} there is a horizon at $r=r_0$, where $f=0$. Since it extends along $x^1,x^2,x^3$, the solution is called a \textbf{black brane}.\footnote{It is the region $r\ll L$ of a solution of Horowitz and Strominger, in which D3-branes with additional energy are surrounded by flat space, $\dif s^2=H^{-1/2}\bigl(-f\,(\dif x^0)^2+\dif x^i\dif x^i\bigr)+H^{1/2}\bigl(\dif r^2/f+r^2\,\dif\Omega_5^2\bigr)$ for $r_0\ll L$.} The throat is no longer infinitely long but ends at the horizon. The curvature is of order $1/L^2$ everywhere outside the horizon and for any $r_0$,
+\begin{equation*}
+	R_{abcd}R^{abcd}=\frac{1}{L^4}\Bigl(40+72\,\frac{r_0^8}{r^8}\Bigr)\leq\frac{112}{L^4} \qquad(r\geq r_0) \:,
+\end{equation*}
+so the classical fields can be used for $1\ll\lambda\ll N$ as before.
+
+The parameter $r_0$ follows from the temperature, because the Euclidean time circle has to close smoothly at the horizon. In terms of the proper distance from the horizon, $\rho=L\,(r/r_0-1)^{1/2}$ for small $\rho$, the metric with $\tau=\mi x^0$ is
+\begin{equation}
+	\dif s^2\simeq\dif\rho^2+\rho^2\Bigl(\frac{2r_0}{L^2}\,\dif\tau\Bigr)^2+\frac{r_0^2}{L^2}\,\dif x^i\dif x^i+L^2\,\dif\Omega_5^2 \:. \label{15.4.6}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $r=r_0(1+\rho^2/L^2)$ and small $\rho$,
+		\begin{align*}
+			f&=1-\Bigl(1+\frac{\rho^2}{L^2}\Bigr)^{-4}\simeq\frac{4\rho^2}{L^2} \:, \qquad
+			\frac{r^2}{L^2}\,f\simeq\rho^2\Bigl(\frac{2r_0}{L^2}\Bigr)^2 \:,\\
+			\frac{L^2}{r^2f}\,\dif r^2&\simeq\frac{L^2}{r_0^2}\cdot\frac{L^2}{4\rho^2}\cdot\Bigl(\frac{2r_0\rho\,\dif\rho}{L^2}\Bigr)^2=\dif\rho^2 \:.
+		\end{align*}
+		With $-(\dif x^0)^2=\dif\tau^2$ the metric \eqref{15.4.3} becomes
+		\begin{equation*}
+			\dif s^2\simeq\dif\rho^2+\rho^2\Bigl(\frac{2r_0}{L^2}\,\dif\tau\Bigr)^2+\frac{r_0^2}{L^2}\,\dif x^i\dif x^i+L^2\,\dif\Omega_5^2 \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The first two terms of \eqref{15.4.6} describe a plane in polar coordinates with the angle $2r_0\tau/L^2$. As for the horizon \eqref{bh.1.3} its curvature is zero at $\rho=0$ only for the period $2\pi$ of this angle. The period $1/T$ of $\tau$ is thus fixed,
+\begin{equation}
+	\frac{2r_0}{L^2}\cdot\frac1T=2\pi \quad\Longrightarrow\quad T=\frac{r_0}{\pi L^2} \:, \qquad z_0=\frac{L^2}{r_0}=\frac{1}{\pi T} \:. \label{15.4.7}
+\end{equation}
+The horizon lies at $z\sim1/T$, as expected from the energies in the gas, and $f=1-(z/z_0)^4$. The gauge theory at energies far above $T$ is not affected by the temperature, and the horizon replaces the part of $\mathrm{AdS}_5$ that belongs to energies below $T$.\footnote{This view of the horizon is developed in chapter 6 of the book of Zaanen, Liu, Sun and Schalm cited in section~\hyperref[sec:15.1]{\ref*{sec:15.1}}.} The geometry also respects the sign of the fermions in \eqref{15.4.1}. A loop around the time circle can be contracted at $\rho=0$, and the axes along $\rho$ and $\tau$ turn by $2\pi$ on the way around it. A spinor that is smooth at $\rho=0$ has constant components in Cartesian axes, so in the turning axes
+\begin{equation*}
+	\psi(\tau+1/T)=\me^{\pi\Gamma^{\hat\rho}\Gamma^{\hat\tau}}\,\psi(\tau)=-\psi(\tau) \:, \qquad (\Gamma^{\hat\rho}\Gamma^{\hat\tau})^2=-1 \:.
+\end{equation*}
+The sign cannot change continuously and is the same at the boundary. The black brane thus contributes to the thermal partition function, and it would not contribute to a trace with periodic fermions.
+
+\subsection*{The Entropy}
+
+The horizon carries the entropy of the hot gauge theory. Its form is known before the calculation, since $T$ is the only scale and there are $N^2$ matrix elements,
+\begin{equation*}
+	\frac{S}{V_3}=\sigma(\lambda)\,N^2T^3 \:,
+\end{equation*}
+where $V_3$ is the volume of the space. Only the number $\sigma(\lambda)$ has to be found. By \eqref{bh.1.7} the entropy is given by the area $A_{\rm h}$ of the horizon, with $\kappa^2=8\pi G_{\rm N}$ as in \eqref{3.7.26},
+\begin{equation}
+	S=\frac{A_{\rm h}}{4G_{\rm N}}=\frac{2\pi A_{\rm h}}{\kappa^2} \:. \label{15.4.8}
+\end{equation}
+The horizon of the black brane extends over the volume $V_3$ and the five-sphere,
+\begin{equation*}
+	A_{\rm h}=\Bigl(\frac{r_0}{L}\Bigr)^3V_3\cdot\pi^3L^5=\pi^6L^8\,T^3\,V_3 \:,
+\end{equation*}
+and with $\kappa^2/L^8=4\pi^5/N^2$ the result of Gubser, Klebanov and Peet follows,\footnote{S. S. Gubser, I. R. Klebanov and A. W. Peet, Phys. Rev. D54 (1996) 3915.}
+\begin{equation}
+	\frac{S}{V_3}=\frac{\pi^2}{2}\,N^2T^3 \qquad (N\to\infty,\ \lambda\gg1) \:. \label{15.4.9}
+\end{equation}
+
+The entropy, which for the black brane is an area, is for the gauge theory an ordinary extensive quantity, because the horizon extends over the whole space of the gauge theory. This agrees with the holographic principle, which followed from the bound \eqref{bh.3.22}. The number $N^2$ of matrix elements appears in the geometry as the inverse strength of gravity, $L^8/\kappa^2\propto N^2$, which does not contain $\lambda$. At strong coupling $\sigma$ is therefore a pure number. The power $T^3$ is due to the isometry \eqref{15.1.20}, which leaves the area of a horizon unchanged,
+\begin{equation*}
+	z_0\to az_0 \:, \quad T\to\frac Ta \:, \quad V_3\to a^3V_3 \:, \quad A_{\rm h}\to A_{\rm h} \qquad\Longrightarrow\qquad \frac{S}{V_3}\propto T^3 \:.
+\end{equation*}
+The free energy and the energy follow from $S=-\partial F/\partial T$ and $E=F+TS$,
+\begin{equation}
+	\frac{F}{V_3}=-\frac{\pi^2}{8}\,N^2T^4 \:, \qquad \frac{E}{V_3}=\frac{3\pi^2}{8}\,N^2T^4=-\frac{3F}{V_3} \:. \label{15.4.10}
+\end{equation}
+The pressure $-F/V_3$ is thus $E/3V_3$, as required by the vanishing trace of the stress tensor in a conformal theory. The space \eqref{15.1.2} with periodic time has no horizon and $F=0$ at order $N^2$, so the black brane dominates the partition function at every $T>0$.
+
+This result can be compared with $\lambda\ll1$, where the hot gauge theory is a gas of free massless particles. There are 8 bosonic and 8 fermionic states for each of the $N^2$ matrix elements, and with \eqref{9.8.14} for $d=4$ and $m=0$ the free energies of one state of each kind are
+\begin{align*}
+	\frac{F_{\rm B}}{V_3}&=T\int\frac{\dif^3k}{(2\pi)^3}\ln\bigl(1-\me^{-k/T}\bigr)=-\frac{T^4}{\pi^2}\sum_{n=1}^\infty\frac{1}{n^4}=-\frac{\pi^2}{90}\,T^4 \:,\\
+	\frac{F_{\rm F}}{V_3}&=-T\int\frac{\dif^3k}{(2\pi)^3}\ln\bigl(1+\me^{-k/T}\bigr)=-\frac{T^4}{\pi^2}\sum_{n=1}^\infty\frac{(-1)^{n+1}}{n^4}=\frac78\,\frac{F_{\rm B}}{V_3} \:.
+\end{align*}
+The entropy of the free gas is therefore
+\begin{equation}
+	\frac{S_{\rm free}}{V_3}=-8N^2\Bigl(1+\frac78\Bigr)\frac{\partial}{\partial T}\frac{F_{\rm B}}{V_3}=\frac{2\pi^2}{3}\,N^2T^3 \qquad\Longrightarrow\qquad S=\frac34\,S_{\rm free} \:. \label{15.4.11}
+\end{equation}
+The absorption cross-section of section~\hyperref[sec:15.D]{\ref*{sec:15.D}} was the same at small and at large $\lambda$, because supersymmetry protects the two-point function. The thermal state is not supersymmetric, and in four dimensions conformal symmetry does not determine its entropy from a single number $c$ as for the D1-D5 system in section~\ref{sec:bh.3}. The factor $\frac34$ is a prediction of the string theory. Even at very large $\lambda$ the interactions lower the entropy by only a quarter.
+
+At finite $\lambda$ the first corrections are known at both ends. We quote them for the ratio $s(\lambda)=S/S_{\rm free}$ at large $N$,\footnote{A. Fotopoulos and T. R. Taylor, Phys. Rev. D59 (1999) 061701, for the term with $\lambda$; M. A. V\'azquez-Mozo, Phys. Rev. D60 (1999) 106010, for the term with $\lambda^{3/2}$; S. S. Gubser, I. R. Klebanov and A. A. Tseytlin, Nucl. Phys. B534 (1998) 202, for large $\lambda$. The last paper uses $g_{\rm YM}^2=2\pi g$, so its $2g_{\rm YM}^2N$ is our $\lambda$.}
+\begin{equation}
+	s(\lambda)=\begin{cases}1-\dfrac{3}{2\pi^2}\,\lambda+\dfrac{3+\sqrt2}{\pi^3}\,\lambda^{3/2}+\dots & (\lambda\ll1) \:,\\[2.2ex] \dfrac34+\dfrac{45}{32}\,\zeta(3)\,\lambda^{-3/2}+\dots & (\lambda\gg1) \:.\end{cases} \label{15.4.12}
+\end{equation}
+The power $\lambda^{3/2}$ is due to static electric and scalar fields, which are screened in the hot gas over a distance of order $1/\lambda^{1/2}T$. At large $\lambda$ the corrections come from the massive strings. The first one to the Type IIB action at string tree level contains four Riemann tensors and is of order $(\alpha'/L^2)^3=\lambda^{-3/2}$. The leading corrections move $s$ down from 1 and up from $\frac34$, as for a function that decreases steadily from small to large $\lambda$. Neither expansion can be used at $\lambda\sim1$, so \eqref{15.4.12} does not decide this.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The screening gives masses to the static fields. A field of mass $m$ that does not depend on $\tau$ is a field in three dimensions with the free energy density
+		\begin{equation*}
+			\mathcal F(m)=\frac T2\int\frac{\dif^3k}{(2\pi)^3}\ln(k^2+m^2) \:, \qquad
+			\frac{\dif\mathcal F}{\dif m^2}=\frac{T}{4\pi^2}\int_0^\infty\dif k\,\Bigl(1-\frac{m^2}{k^2+m^2}\Bigr)\;\to\;-\frac{Tm}{8\pi} \:.
+		\end{equation*}
+		The dropped term gives $\mathcal F\propto m^2\propto\lambda$ and belongs to the first order in $\lambda$. The integral over $m^2$ is
+		\begin{equation*}
+			\mathcal F(m)=-\frac{Tm^3}{12\pi} \:.
+		\end{equation*}
+		In the hot gas $m^2=2\lambda T^2$ for the electric field and $m^2=\lambda T^2$ for each of the six scalars, two values that we take from the literature cited with \eqref{15.4.12}. The free gas has $F_{\rm free}/V_3=-\frac{\pi^2}{6}N^2T^4$ by \eqref{15.4.11}. The entropy has the same ratio as the free energy because both $F$ are $\propto T^4$. For $N^2$ matrix elements therefore
+		\begin{equation*}
+			\frac{\Delta F}{V_3}=-\frac{N^2T^4}{12\pi}\bigl(2^{3/2}+6\bigr)\lambda^{3/2} \:, \qquad
+			\Delta s=\frac{\Delta F}{F_{\rm free}}=\frac{6}{12\pi^3}\bigl(2^{3/2}+6\bigr)\lambda^{3/2}=\frac{3+\sqrt2}{\pi^3}\,\lambda^{3/2} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+The horizon determines more than the equilibrium properties, because in real time a wave can fall through it. We consider a wave $\phi=\me^{-\mi\omega x^0}\phi(r)$ of a massless field that a source at the boundary has produced. With $\dif r_*=L^2\,\dif r/r^2f$, for which radial light rays are $\dif x^0=\pm\dif r_*$, its equation is
+\begin{equation*}
+	\frac{1}{r^3}\,\frac{\dif}{\dif r_*}\Bigl(r^3\,\frac{\dif\phi}{\dif r_*}\Bigr)+\omega^2\phi=0 \:, \qquad \frac{\dif r}{\dif r_*}=\frac{r^2f}{L^2}\to0\quad(r\to r_0) \:.
+\end{equation*}
+Near the horizon $r$ hardly changes over a wavelength, and a mass or a momentum along $x^i$ would enter only with a factor $f\to0$. Every wave therefore has the same form there,
+\begin{equation}
+	\phi\propto\me^{-\mi\omega(x^0\pm r_*)} \:, \qquad r_*\simeq\frac{1}{4\pi T}\ln\Bigl(\frac{r}{r_0}-1\Bigr) \:. \label{15.4.21}
+\end{equation}
+The horizon is at $r_*\to-\infty$. The wave with the upper sign moves towards it and the one with the lower sign comes out of it.
+
+As in the absorption by the branes, only the wave that moves towards the horizon is present, and its energy does not return. For the gauge theory this is dissipation, in which the energy of a small disturbance goes into the thermal motion of the $N^2$ matrix elements. The response to a source that was switched on earlier is a retarded correlation function, and Son and Starinets proposed to calculate it from the rule \eqref{15.1.22} in real time with this condition at the horizon.\footnote{D. T. Son and A. O. Starinets, JHEP 09 (2002) 042. In real time the action also has a contribution from the horizon, which they drop by prescription. For the derivation see B. C. van Rees, arXiv:0902.4010, for a scalar field, and Y. Bu, T. Demircik and M. Lublinsky, arXiv:2012.08362, for a gauge field.} The field equations do not distinguish the two directions of time. The condition at the horizon does, and it corresponds to the choice of the retarded response. A disturbance can disappear completely only in a system with infinitely many degrees of freedom, and here they are provided by the infinite volume and by $N\to\infty$. The second of these is sufficient by itself, as the gauge theory in a finite volume shows.
+
+\subsection*{The Gauge Theory on a Sphere}
+
+On flat space a dilatation relates all temperatures $T>0$ to each other, so the entropy is $S\propto N^2$ at every $T>0$ and there can be no phase transition. When the space of the gauge theory is a three-sphere of radius $R_{\rm s}$, the physics can depend on $TR_{\rm s}$. For $TR_{\rm s}\gg1$ the typical wavelength $1/T$ in the gas is much shorter than $R_{\rm s}$, and the sphere is effectively flat. For $TR_{\rm s}\ll1$ the energy levels, whose distances are of order $1/R_{\rm s}$, are far apart compared with $T$, and little is excited. The scalars have no level at zero energy either, because conformal symmetry requires a coupling to the curvature of the sphere, which gives them a mass of order $1/R_{\rm s}$. In between the character of the thermal state has to change.
+
+In the string theory we need solutions of \eqref{15.4.2} whose boundary is a three-sphere times the time circle. One of them is $\mathrm{AdS}_5$ in the global coordinates \eqref{15.A.5}, and as for the black brane a term with a constant of integration can be added to it,
+\begin{align}
+	\dif s^2&=-V\,\frac{L^2}{R_{\rm s}^2}\,\dif t^2+\frac{\dif\varrho^2}{V}+\varrho^2\,\dif\Omega_3^2+L^2\,\dif\Omega_5^2 \:, \nonumber\\
+	V(\varrho)&=1+\frac{\varrho^2}{L^2}-\frac{\varrho_+^2}{\varrho^2}\Bigl(1+\frac{\varrho_+^2}{L^2}\Bigr) \:. \label{15.4.13}
+\end{align}
+For $\varrho\to\infty$ the metric becomes $(\varrho^2/R_{\rm s}^2)(-\dif t^2+R_{\rm s}^2\,\dif\Omega_3^2)$, so $t$ is the time of the gauge theory. For $\varrho_+>0$ there is a black hole in $\mathrm{AdS}_5$ with the horizon at $\varrho=\varrho_+$, where $V=0$. The additional term is its Newtonian potential $\propto1/\varrho^2$ in four spatial dimensions.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For a metric of the form \eqref{15.4.13} with an unknown function $V(\varrho)$ we have $(-G)^{1/2}\propto\varrho^3$ and $G^{\varrho\varrho}=V$. The formula for $R^M{}_M$ in the box after \eqref{15.4.5} and the curvature $2/\varrho^2$ of the three-sphere itself give for an angle $\theta$ of the sphere
+		\begin{equation*}
+			-\frac{4}{L^2}=R^\theta{}_\theta=\frac{2}{\varrho^2}-\frac{1}{\varrho^3}\,\partial_\varrho\bigl(\varrho^2V\bigr) \quad\Longrightarrow\quad \partial_\varrho\bigl(\varrho^2V\bigr)=2\varrho+\frac{4\varrho^3}{L^2} \:.
+		\end{equation*}
+		With the constant of integration $-c$,
+		\begin{equation*}
+			V=1+\frac{\varrho^2}{L^2}-\frac{c}{\varrho^2} \:, \qquad V(\varrho_+)=0 \quad\Longrightarrow\quad c=\varrho_+^2\Bigl(1+\frac{\varrho_+^2}{L^2}\Bigr) \:.
+		\end{equation*}
+		The remaining components are then satisfied,
+		\begin{equation*}
+			R^\varrho{}_\varrho=R^t{}_t=-\frac{1}{2\varrho^3}\,\partial_\varrho\bigl(\varrho^3V'\bigr)=-\frac{1}{2\varrho^3}\,\partial_\varrho\Bigl(\frac{2\varrho^4}{L^2}+2c\Bigr)=-\frac{4}{L^2} \:,
+		\end{equation*}
+		so the solution is
+		\begin{equation*}
+			V(\varrho)=1+\frac{\varrho^2}{L^2}-\frac{\varrho_+^2}{\varrho^2}\Bigl(1+\frac{\varrho_+^2}{L^2}\Bigr) \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent Smoothness of the Euclidean metric at the horizon determines the temperature as before,
+\begin{equation}
+	TR_{\rm s}=\frac{L}{4\pi}\,\frac{\dif V}{\dif\varrho}\bigg|_{\varrho_+}=\frac{1}{2\pi}\Bigl(\frac{2\varrho_+}{L}+\frac{L}{\varrho_+}\Bigr) \:, \qquad
+	T\to\begin{cases}L/2\pi R_{\rm s}\varrho_+ & (\varrho_+\ll L) \:,\\ \varrho_+/\pi LR_{\rm s} & (\varrho_+\gg L) \:.\end{cases} \label{15.4.14}
+\end{equation}
+A small black hole has the temperature of one in flat space, which falls with its size, and a large one has the temperature \eqref{15.4.7} of the black brane, which rises. Far from the center the radial coordinates are related by $r=L\varrho/R_{\rm s}$, so that $\varrho_+/\pi LR_{\rm s}=r_0/\pi L^2$. The minimum in between is $TR_{\rm s}=\sqrt2/\pi$ at $\varrho_+=L/\sqrt2$. Below this temperature there is no black hole, and above it there are two.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In terms of the proper distance $\rho$ from the horizon $V\simeq\frac14V'(\varrho_+)^2\rho^2$, so the Euclidean metric with $\dif t^2=-\dif\tau^2$ is
+		\begin{equation*}
+			\frac{\dif\varrho^2}{V}+V\,\frac{L^2}{R_{\rm s}^2}\,\dif\tau^2\simeq\dif\rho^2+\rho^2\Bigl(\frac{V'(\varrho_+)\,L}{2R_{\rm s}}\,\dif\tau\Bigr)^2 \:.
+		\end{equation*}
+		The angle in the bracket has the period $2\pi$ when $\tau$ has the period $1/T$, and with $V'(\varrho_+)=4\varrho_+/L^2+2/\varrho_+$
+		\begin{equation*}
+			TR_{\rm s}=\frac{L}{4\pi}\,V'(\varrho_+)=\frac{L}{4\pi}\Bigl(\frac{4\varrho_+}{L^2}+\frac{2}{\varrho_+}\Bigr)=\frac{1}{2\pi}\Bigl(\frac{2\varrho_+}{L}+\frac{L}{\varrho_+}\Bigr) \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+The two black holes respond in opposite ways to a small amount of energy. For $\varrho_+<L/\sqrt2$ the specific heat is negative, $\dif E/\dif T<0$. In contact with a heat bath such a black hole is not stable, because after absorbing a little energy it is colder than the bath and absorbs more.\footnote{At a fixed energy a black hole with $\varrho_+\ll L$ has another instability, found by R. Gregory and R. Laflamme, Phys. Rev. Lett. 70 (1993) 2837. Its horizon is spread over a five-sphere that is much larger than $\varrho_+$. Below $\varrho_+\simeq0.44\,L$ it is unstable, and it is expected to localize at a point of the five-sphere: V. E. Hubeny and M. Rangamani, JHEP 05 (2002) 027; \'O. J. C. Dias, J. E. Santos and B. Way, JHEP 04 (2015) 060 and Phys. Rev. Lett. 117 (2016) 151101. The phase transition below takes place at $\varrho_+=L$ and is not affected.} For $\varrho_+>L/\sqrt2$ the specific heat is positive, and the large black hole is stable against small changes.
+
+At any temperature there is also the solution with $\varrho_+=0$ and periodic time, called \textbf{thermal AdS}. It describes $\mathrm{AdS}_5$ with a thermal gas of closed strings. The energy of this gas is of order $N^0$ and does not change the geometry at large $N$. On flat space the corresponding solution was excluded because its time circle becomes arbitrarily short. Here the circle has the proper length $V^{1/2}L/R_{\rm s}T\geq L/R_{\rm s}T$, which is much longer than $\alpha'^{1/2}$ for $TR_{\rm s}\ll\lambda^{1/4}$, and the field equations can be used everywhere. The two kinds of solutions differ in the circle or sphere that can be contracted in the interior (Figure~\ref{fig:15.4a}).
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.86\textwidth]{figure/fig_15_4a.pdf}
+	\caption{The Euclidean time circle as a function of $\varrho$ (schematic). (a) Thermal AdS. The circle has a finite length at $\varrho=0$, where the three-sphere, not drawn, shrinks to a point. (b) The black hole. The circle shrinks to a point at $\varrho_+$. The world-sheet of a string that ends on the circle at the boundary covers the whole surface.}
+	\label{fig:15.4a}
+\end{figure}
+
+At a given temperature there are thus up to three solutions with the same boundary, and the partition function selects one of them. In the classical limit each contributes $\me^{-F/T}$ with its free energy $F=TI$, where $I$ is the Euclidean action. Since $I\propto1/\kappa^2\propto N^2$, the solution with the lowest free energy dominates completely for $N\to\infty$. For the black hole, measured from thermal AdS, the two limits are
+\begin{align*}
+	\varrho_+\gg L:&\qquad F\simeq-\frac{\pi^2}{8}\,N^2T^4\cdot2\pi^2R_{\rm s}^3<0 \:,\\
+	\varrho_+\ll L:&\qquad S\propto\varrho_+^3\propto T^{-3} \:, \quad E=\int T\,\dif S=\frac32\,TS \:, \quad F=E-TS=\frac12\,TS>0 \:.
+\end{align*}
+The large black hole is favored over thermal AdS and the small one is not. The sign has to change at $\varrho_+\sim L$, the only other length, and by \eqref{15.4.14} this means $T\sim1/R_{\rm s}$. The exact position follows from the five-dimensional action with the field equation \eqref{15.4.2},
+\begin{equation}
+	I=-\frac{1}{2\kappa_5^2}\int\dif^5x\,G^{1/2}\Bigl(R+\frac{12}{L^2}\Bigr)=\frac{4}{\kappa_5^2L^2}\int\dif^5x\,G^{1/2} \:, \qquad \frac{1}{\kappa_5^2}=\frac{\pi^3L^5}{\kappa^2}=\frac{N^2}{4\pi^2L^3} \:, \label{15.4.15}
+\end{equation}
+since every solution has $R=-20/L^2$. The volume is infinite, but its difference for two solutions with the same boundary is finite, and
+\begin{equation}
+	F_{\rm bh}-F_{\rm AdS}=\frac{N^2}{4R_{\rm s}}\,\frac{\varrho_+^2}{L^2}\Bigl(1-\frac{\varrho_+^2}{L^2}\Bigr) \:. \label{15.4.16}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We cut both spaces off at a large $\varrho_{\rm c}$, where their time circles must have the same proper length. If $\tau$ has the period $1/T$ in the black hole and $\beta'$ in thermal AdS, and $c=\varrho_+^2(1+\varrho_+^2/L^2)$,
+		\begin{equation*}
+			\beta'\Bigl(1+\frac{\varrho_{\rm c}^2}{L^2}\Bigr)^{1/2}=\frac1T\Bigl(1+\frac{\varrho_{\rm c}^2}{L^2}-\frac{c}{\varrho_{\rm c}^2}\Bigr)^{1/2}
+			\quad\Longrightarrow\quad \beta'=\frac1T\Bigl(1-\frac{cL^2}{2\varrho_{\rm c}^4}+\dots\Bigr) \:.
+		\end{equation*}
+		With $G^{1/2}\propto\varrho^3L/R_{\rm s}$ and the volume $2\pi^2$ of the unit three-sphere, the action \eqref{15.4.15} gives
+		\begin{align*}
+			I_{\rm bh}-I_{\rm AdS}&=\frac{4}{\kappa_5^2L^2}\cdot2\pi^2\,\frac{L}{R_{\rm s}}\biggl[\frac1T\int_{\varrho_+}^{\varrho_{\rm c}}\varrho^3\,\dif\varrho-\beta'\int_0^{\varrho_{\rm c}}\varrho^3\,\dif\varrho\biggr]\\
+			&\to\frac{8\pi^2}{\kappa_5^2LR_{\rm s}}\cdot\frac{1}{4T}\Bigl(\frac{cL^2}{2}-\varrho_+^4\Bigr)=\frac{\pi^2L^3}{\kappa_5^2R_{\rm s}T}\,\frac{\varrho_+^2}{L^2}\Bigl(1-\frac{\varrho_+^2}{L^2}\Bigr) \:.
+		\end{align*}
+		The boundary term with the extrinsic curvature does not contribute to the difference for $\varrho_{\rm c}\to\infty$. With $F=TI$ and $1/\kappa_5^2=N^2/4\pi^2L^3$,
+		\begin{equation*}
+			F_{\rm bh}-F_{\rm AdS}=\frac{\pi^2L^3}{R_{\rm s}}\cdot\frac{N^2}{4\pi^2L^3}\,\frac{\varrho_+^2}{L^2}\Bigl(1-\frac{\varrho_+^2}{L^2}\Bigr)=\frac{N^2}{4R_{\rm s}}\,\frac{\varrho_+^2}{L^2}\Bigl(1-\frac{\varrho_+^2}{L^2}\Bigr) \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The sign of \eqref{15.4.16} changes at $\varrho_+=L$, which by \eqref{15.4.14} is the temperature
+\begin{equation}
+	T_{\rm c}=\frac{3}{2\pi R_{\rm s}} \:. \label{15.4.17}
+\end{equation}
+Thermal AdS has the lowest free energy below $T_{\rm c}$ and the large black hole above it, as Figure~\ref{fig:15.4b} shows. This is the \textbf{Hawking--Page transition}. Hawking and Page found it for black holes in four-dimensional AdS space, and Witten explained its meaning for the gauge theory.\footnote{S. W. Hawking and D. N. Page, Commun. Math. Phys. 87 (1983) 577; E. Witten, Adv. Theor. Math. Phys. 2 (1998) 505.} The small black hole never has the lowest free energy. The large one with $L/\sqrt2<\varrho_+<L$ is stable against small changes but is not the state of lowest free energy, like an undercooled phase of ordinary matter.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.68\textwidth]{figure/fig_15_4b.pdf}
+	\caption{Free energy of the black holes relative to thermal AdS, from \eqref{15.4.14} and \eqref{15.4.16}. The solution with the lowest free energy is drawn as a solid line. The two branches of black holes meet at the lowest temperature $\sqrt2/\pi R_{\rm s}$, and the transition is at $T_{\rm c}=3/2\pi R_{\rm s}$. The horizontal axis starts at $TR_{\rm s}=0.42$.}
+	\label{fig:15.4b}
+\end{figure}
+
+The free energy also gives the entropy and the energy of the black hole,
+\begin{equation}
+	S=-\frac{\partial F_{\rm bh}}{\partial T}=\pi N^2\,\frac{\varrho_+^3}{L^3}=\frac{2\pi A_{\rm h}}{\kappa^2} \:, \qquad E-E_0=\frac{3N^2}{4R_{\rm s}}\,\frac{\varrho_+^2}{L^2}\Bigl(1+\frac{\varrho_+^2}{L^2}\Bigr) \:, \label{15.4.18}
+\end{equation}
+where $E_0$ is the energy of the ground state on the sphere, which is part of the free energy of both solutions.\footnote{For free fields the zero-point energies give $3(N^2-1)/16R_{\rm s}$, and the action \eqref{15.4.15} with the boundary terms that make it finite gives $3N^2/16R_{\rm s}$: V. Balasubramanian and P. Kraus, Commun. Math. Phys. 208 (1999) 413. A finite local counterterm, the integral of $R^2$, shifts $E_0$ by any multiple of $1/R_{\rm s}$.} The area law \eqref{15.4.8} is now derived from the action for these black holes.\footnote{The complete spacetime of the large black hole contains a second outside region with its own boundary. It has been proposed that it describes two copies of the gauge theory in the state $\lvert\Psi\rangle=Z^{-1/2}\sum_n\me^{-E_n/2T}\lvert n\rangle\lvert n\rangle^*$: J. Maldacena, JHEP 04 (2003) 021. The density matrix of one copy, $\operatorname{Tr}_2\lvert\Psi\rangle\langle\Psi\rvert=\me^{-\mathcal H/T}/Z$, is thermal, and $S$ measures the entanglement of the two copies.} At $T_{\rm c}$ the entropy jumps from order $N^0$ to $\pi N^2$, so the transition is of first order, with the latent heat $T_{\rm c}\,\pi N^2=3N^2/2R_{\rm s}$.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $u=\varrho_+/L$ the temperature \eqref{15.4.14} is $2\pi R_{\rm s}T=2u+1/u$ and the free energy \eqref{15.4.16} is $F_{\rm bh}-E_0=(N^2/4R_{\rm s})(u^2-u^4)$, so
+		\begin{equation*}
+			S=-\frac{\dif F_{\rm bh}/\dif u}{\dif T/\dif u}=\frac{N^2}{4R_{\rm s}}\,(4u^3-2u)\cdot\frac{2\pi R_{\rm s}\,u^2}{2u^2-1}=\pi N^2\,\frac{\varrho_+^3}{L^3} \:.
+		\end{equation*}
+		The horizon has the area $A_{\rm h}=2\pi^2\varrho_+^3\cdot\pi^3L^5$ in ten dimensions, and with \eqref{15.4.15}
+		\begin{equation*}
+			\frac{2\pi A_{\rm h}}{\kappa^2}=2\pi\cdot2\pi^2\varrho_+^3\cdot\frac{\pi^3L^5}{\kappa^2}=4\pi^3\varrho_+^3\cdot\frac{N^2}{4\pi^2L^3}=\pi N^2\,\frac{\varrho_+^3}{L^3}=S \:.
+		\end{equation*}
+		The energy is $E=F_{\rm bh}+TS$,
+		\begin{equation*}
+			E-E_0=\frac{N^2}{4R_{\rm s}}\,(u^2-u^4)+\frac{N^2}{2R_{\rm s}}\,(2u^4+u^2)=\frac{3N^2}{4R_{\rm s}}\,\frac{\varrho_+^2}{L^2}\Bigl(1+\frac{\varrho_+^2}{L^2}\Bigr) \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+A phase transition in a finite volume is unusual, because at finite $N$ the partition function on the sphere is a sum over discrete energies and depends smoothly on $T$. In ordinary matter a transition is sharp because the relative fluctuations vanish for an infinite volume. Here the limit $N\to\infty$ takes the place of the infinite volume, since by \eqref{13.7.21} the fluctuations of a gauge-invariant quantity $\mathcal O$ of leading order in $N$ are
+\begin{equation*}
+	\frac{\langle\mathcal O^2\rangle-\langle\mathcal O\rangle^2}{\langle\mathcal O\rangle^2}\sim\frac{1}{N^2}
+\end{equation*}
+within one phase. Close to $T_{\rm c}$ both solutions contribute,
+\begin{equation}
+	Z\simeq\me^{-F_{\rm AdS}/T}+\me^{-F_{\rm bh}/T} \:, \qquad \frac{F_{\rm bh}-F_{\rm AdS}}{T_{\rm c}}\simeq-\pi N^2\,\frac{T-T_{\rm c}}{T_{\rm c}} \:, \label{15.4.19}
+\end{equation}
+and the energy fluctuates between two values that differ by the latent heat. The two terms are comparable only for $\lvert T-T_{\rm c}\rvert/T_{\rm c}\lesssim1/N^2$. For $N\to\infty$ this range goes to zero and the transition is sharp.
+
+\subsection*{Confinement and Deconfinement}
+
+The two sides of the transition should be recognizable in the gauge theory itself, and the entropy shows how. The entropy of the black hole is of order $N^2$, as if the matrix elements were independent of each other. The entropy of thermal AdS is that of the closed strings in it and of order $N^0$. On the sphere Gauss's law requires every state to be invariant under $\mathrm{SU}(N)$. Such states are made with traces of products of the fields, and the number of traces with a given energy does not depend on $N$ when $N$ is large, so at low temperature the entropy is of order $N^0$. On flat space the same difference separates a gas of neutral bound states from a gas of free charges, and the two phases are therefore called \textbf{confined} and \textbf{deconfined}. In the confined phase on the sphere the charges are bound by Gauss's law alone and not by a force that grows with the distance. For $R_{\rm s}\to\infty$ at fixed $T$ only the deconfined phase remains.
+
+The transition is not restricted to large $\lambda$, because the traces can also be counted at $\lambda=0$. Their number grows exponentially with the energy, as the number of states of a string does in \eqref{9.8.12}, and for $N\to\infty$ their partition function diverges above a Hagedorn temperature. The free gauge theory has a transition of the same kind there, and the two temperatures are close to each other,\footnote{B. Sundborg, Nucl. Phys. B573 (2000) 349; O. Aharony, J. Marsano, S. Minwalla, K. Papadodimas and M. Van Raamsdonk, Adv. Theor. Math. Phys. 8 (2004) 603.}
+\begin{equation*}
+	T=\frac{1}{R_{\rm s}\ln(7+4\sqrt3)}=\frac{0.38}{R_{\rm s}}\quad(\lambda=0) \:, \qquad T_{\rm c}=\frac{3}{2\pi R_{\rm s}}=\frac{0.48}{R_{\rm s}}\quad(\lambda\gg1) \:.
+\end{equation*}
+At large $\lambda$ the excited strings have energies of order $\lambda^{1/4}/R_{\rm s}$, so their Hagedorn temperature is also of this order. The black hole appears long before it is reached.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		At $\lambda=0$ the states are traces of free fields on the sphere. With $y=\me^{-1/TR_{\rm s}}$ each energy level $E$ of one matrix element contributes $y^{ER_{\rm s}}$. The levels are, for $l=1,2,\dots$,
+		\begin{center}
+			\renewcommand{\arraystretch}{1.3}
+			\begin{tabular}{l|l|l}
+				& $ER_{\rm s}$ & number of states\\
+				\hline
+				each of six scalars, coupled to the curvature & $l$ & $l^2$\\
+				gauge field & $l+1$ & $2l(l+2)$\\
+				each of four fermions & $l+\frac12$ & $2l(l+1)$
+			\end{tabular}
+		\end{center}
+		and their sum is
+		\begin{align*}
+			x(y)&=\sum_{l=1}^\infty\bigl(6\,l^2y^l+2l(l+2)\,y^{l+1}+8l(l+1)\,y^{l+1/2}\bigr)=\frac{6y+12y^2-2y^3+16y^{3/2}}{(1-y)^3} \:.
+		\end{align*}
+		Each of the $q$ fields in a trace can be in any of these states, and the $q$ cyclic permutations do not change the trace, so the traces contribute about $\sum_qx^q/q$ to the partition function. This diverges at $x=1$. With $w=y^{1/2}+y^{-1/2}$ the condition $x=1$ is
+		\begin{equation*}
+			0=w^3-12w-16=(w-4)(w+2)^2 \quad\Longrightarrow\quad w=4 \:, \quad y^{1/2}=2-\sqrt3 \:,
+		\end{equation*}
+		and therefore
+		\begin{equation*}
+			\me^{1/TR_{\rm s}}=\frac1y=(2+\sqrt3)^2=7+4\sqrt3 \quad\Longrightarrow\quad T=\frac{1}{R_{\rm s}\ln(7+4\sqrt3)} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+The names of the two phases suggest a test with a heavy charge, whose free energy should be finite only in the deconfined phase. The world line of a charge at rest is the time circle, and the loop \eqref{15.3.2} around it is called the \textbf{Polyakov loop}. It gives the change $F_{\rm q}$ of the free energy without the mass $m_W$ of the charge, $N\langle W\rangle=\me^{-F_{\rm q}/T}$. On flat space the string that ends on the charge now extends from the boundary only to the horizon of the black brane. In the metric \eqref{15.4.3} $G_{\tau\tau}G_{rr}=1$, so a piece $\dif r$ has the energy $\dif r/2\pi\alpha'$, and compared with the ground state the part between $r=0$ and $r_0$ is missing,
+\begin{equation}
+	\ln\langle W\rangle\simeq\frac1T\int_0^{r_0}\frac{\dif r}{2\pi\alpha'}=\frac{L^2}{2\alpha'}=\frac{\lambda^{1/2}}{2} \:, \qquad F_{\rm q}\simeq-T\ln N-\frac{\lambda^{1/2}}{2}\,T \:, \label{15.4.20}
+\end{equation}
+where $r_0=\pi L^2T$. The term with $\ln N$ comes from the $N$ color states of the charge, and the interactions give the other one. The free energy is finite at every $T>0$, as it should be in a deconfined phase.
+
+On the sphere Gauss's law does not allow a single charge, and $\langle W\rangle=0$ in both phases. In the path integral this is the result of a symmetry. A gauge transformation may be periodic up to a phase,
+\begin{equation*}
+	\Omega(1/T)=\me^{2\pi\mi k/N}\,\Omega(0) \quad(k=0,\dots,N-1) \:, \qquad W\to\me^{2\pi\mi k/N}\,W \:,
+\end{equation*}
+because the phase cancels in the adjoint representation and all fields stay periodic or antiperiodic. In the deconfined phase on flat space $\langle W\rangle\neq0$, so this symmetry is spontaneously broken, and in a finite volume it cannot be broken. The two phases on the sphere differ for a charge and its antiparticle at different points of the sphere, for which the world-sheet has to end on two time circles. In the black hole each circle can be contracted, as in Figure~\ref{fig:15.4a}(b), and has its own world-sheet. In thermal AdS it cannot, and one world-sheet has to connect the two circles. Therefore\footnote{For $\langle W\rangle$ in the black hole one has to average over the integral of $B_{\textit 2}$ on the surface in Figure~\ref{fig:15.4a}(b), a constant phase that cancels in $\langle WW^\dagger\rangle$. This is explained in the paper of Witten on the transition.}
+\begin{equation*}
+	\langle WW^\dagger\rangle\sim\begin{cases}1 & \text{(black hole, deconfined)} \:,\\ 1/N^2 & \text{(thermal AdS, confined)} \:.\end{cases}
+\end{equation*}
+
+In the confined phase the traces of the gauge theory are thus the closed strings in $\mathrm{AdS}_5\times S^5$. For the massless strings the correspondence between the two is known in detail, but most of the traces belong to excited strings, for which we have only the estimate $\Delta\simeq2\,n^{1/2}\lambda^{1/4}$ of \eqref{15.2.22}. It does not tell which trace belongs to which oscillation, or how a string is built from the fields of the gauge theory. This requires the spectrum of the string in $\mathrm{AdS}_5\times S^5$, which in flat space was found in section~\hyperref[sec:1.3]{\ref*{sec:1.3}} by quantization in light-cone gauge.
+
+\section{Strings on a Plane Wave} \label{sec:15.G} \label{sec:15.5}
+
+The oscillations of a string in $\mathrm{AdS}_5\times S^5$ should be visible in the gauge theory, but the estimate $\Delta\simeq2\,n^{1/2}\lambda^{1/4}$ holds for $\lambda\gg1$, and no power $\lambda^{1/4}$ appears in perturbation theory.\footnote{For $\operatorname{Tr}(A_mA_m)$ the two limits have been connected numerically. If the $\mathcal N=4$ theory is integrable for $N\to\infty$, there are equations for the dimensions at every $\lambda$. Their solution starts at small $\lambda$ with \eqref{15.2.17}, and a fit at large $\lambda$ has the leading term $2.00\,\lambda^{1/4}$: N. Gromov, V. Kazakov and P. Vieira, Phys. Rev. Lett. 104 (2010) 211601.} A comparison becomes possible for strings that move fast, because time dilation reduces the energy of their oscillations. A string of mass $m$ that runs along a great circle of the five-sphere with a large angular momentum $J$ has, in units of $1/L$, the energy
+\begin{equation*}
+	\Delta=(J^2+m^2L^2)^{1/2}\simeq J+\frac{m^2L^2}{2J} \:, \qquad m^2=\frac{2}{\alpha'}\sum_n\lvert n\rvert N_n \:,
+\end{equation*}
+where $N_n$ is the number of excitations with mode number $n$, and the two signs of $n$ stand for the two directions along the string. With $L^2=\lambda^{1/2}\alpha'$ the energy of the oscillations is
+\begin{equation*}
+	\Delta-J\simeq\Bigl(\frac{\lambda}{J^2}\Bigr)^{1/2}\sum_n\lvert n\rvert N_n \:.
+\end{equation*}
+The coupling appears only in the combination $\lambda/J^2$, which for $J\gg\lambda^{1/2}$ is small although $\lambda$ is large.
+
+At small $\lambda/J^2$ the estimate itself fails, because it uses the masses of flat space. An oscillation whose energy is smaller than $1/L$ is sensitive to the curvature of $\mathrm{AdS}_5\times S^5$. For large $J$, however, the string stays close to a light ray that runs around the sphere, and only the geometry of this neighborhood is needed. To find it we use the global coordinates \eqref{15.A.5} for $\mathrm{AdS}_5$, with the time $t$ in units of $L$, so that its conjugate energy is the dimension $\Delta$. On $S^5$ we use the angle $\psi$ in the $(4,5)$ plane, whose conjugate angular momentum is the charge $J=J_2$ of the scalar $Z=A_4+\mi A_5$ in \eqref{15.2.13}. If $y$ is the distance of a point of the sphere from this plane, the metric is
+\begin{align}
+	\dif s^2={}&-(L^2+\varrho^2)\,\dif t^2+\frac{\dif\varrho^2}{1+\varrho^2/L^2}+\varrho^2\,\dif\Omega_3^2 \nonumber\\*
+	&+(L^2-y^2)\,\dif\psi^2+\frac{\dif y^2}{1-y^2/L^2}+y^2\,\dif\tilde\Omega_3^2 \:. \label{15.5.1}
+\end{align}
+The light ray is $\psi=t$ at $\varrho=y=0$. It stays at the center of $\mathrm{AdS}_5$ and runs along the great circle $y=0$ of the sphere (Figure~\ref{fig:15.5a}).
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.74\textwidth]{figure/fig_15_5a.pdf}
+	\caption{The null geodesic $\psi=t$. (a) In $\mathrm{AdS}_5$, drawn as a solid cylinder, it stays at the center $\varrho=0$. (b) On $S^5$ it runs around the great circle $y=0$. For $L\to\infty$ the shaded neighborhood becomes the plane wave.}
+	\label{fig:15.5a}
+\end{figure}
+
+A massless particle with a large $J$ is bound to this light ray. We use Cartesian coordinates $z^1,\dots,z^4$ for $\varrho$ and its three-sphere and $z^5,\dots,z^8$ for $y$ and its three-sphere, with the momenta $p_i$. Near $z^i=0$ the condition $G^{MN}p_Mp_N=0$ is
+\begin{equation*}
+	-\frac{\Delta^2}{L^2+\varrho^2}+\frac{J^2}{L^2-y^2}+p_ip_i\simeq0 \quad\Longrightarrow\quad \Delta-J\simeq\frac{p_ip_i}{2M}+\frac M2\,z^iz^i \:, \qquad M=\frac{J}{L^2} \:.
+\end{equation*}
+These are eight harmonic oscillators of mass $M$ and frequency 1. In $\mathrm{AdS}_5$ the potential is the gravitational one, and on the sphere it arises because the circles $y=\text{const}$ are shorter than the great circle, so the same angular momentum requires more energy. The zero-point energy of a scalar field gives $\Delta=J+8\cdot\frac12=J+4$, which is the dimension \eqref{15.2.4} for the dilaton with $k=J$. The ground state has the width
+\begin{equation*}
+	M^{-1/2}=\frac{L}{J^{1/2}}=\Bigl(\frac{\lambda}{J^2}\Bigr)^{1/4}\alpha'^{1/2} \:.
+\end{equation*}
+For $J\gg1$ this is much smaller than $L$. For $J\sim\lambda^{1/2}$ it is of the order of the string length, and the curvature of the background and the tension of the string are equally important.
+
+The geometry of the neighborhood is thus found in the limit $L\to\infty$ at fixed $z^i$. In this region $t-\psi\sim z^2/L^2$, so the coordinates that stay finite are
+\begin{equation}
+	x^+=\frac{t+\psi}{2\mu} \:, \qquad x^-=\frac{\mu L^2}{2}\,(t-\psi) \:, \label{15.5.2}
+\end{equation}
+where the mass $\mu$ gives $x^\pm$ the dimension of a length. The metric \eqref{15.5.1} becomes
+\begin{equation}
+	\dif s^2=-4\,\dif x^+\dif x^--\mu^2z^iz^i\,(\dif x^+)^2+\dif z^i\dif z^i \:, \qquad i=1,\dots,8 \:, \label{15.5.3}
+\end{equation}
+which is flat space for $\mu=0$, and the term with $\mu^2$ is the oscillator potential of the particle. This metric is a \textbf{plane wave}, a gravitational wave with the flat fronts $x^+=\text{const}$. A limit of this kind exists around a null geodesic of any spacetime and is called the \textbf{Penrose limit}.\footnote{The limit of $\mathrm{AdS}_5\times S^5$ is in M. Blau, J. Figueroa-O'Farrill, C. Hull and G. Papadopoulos, Class. Quant. Grav. 19 (2002) L87. The value of $\mu\neq0$ has no meaning by itself, since $x^+\to x^+/a$, $x^-\to a\,x^-$ takes $\mu$ to $\mu/a$.}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		From \eqref{15.5.2}, $\dif t+\dif\psi=2\mu\,\dif x^+$ and $\dif t-\dif\psi=2\,\dif x^-/\mu L^2$, so
+		\begin{align*}
+			-(L^2+\varrho^2)\,\dif t^2+(L^2-y^2)\,\dif\psi^2&=-L^2(\dif t-\dif\psi)(\dif t+\dif\psi)-\varrho^2\,\dif t^2-y^2\,\dif\psi^2\\
+			&=-4\,\dif x^+\dif x^--\mu^2(\varrho^2+y^2)(\dif x^+)^2+O(L^{-2}) \:.
+		\end{align*}
+		The other terms of \eqref{15.5.1} become the flat metric $\dif\varrho^2+\varrho^2\dif\Omega_3^2+\dif y^2+y^2\dif\tilde\Omega_3^2=\dif z^i\dif z^i$ with $\varrho^2+y^2=z^iz^i$, and for $L\to\infty$ the sum of the two is
+		\begin{equation*}
+			\dif s^2=-4\,\dif x^+\dif x^--\mu^2z^iz^i\,(\dif x^+)^2+\dif z^i\dif z^i \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The source of the curvature is the five-form. In the limit
+\begin{equation}
+	gF_{\textit 5}=4\mu\,\dif x^+\wedge\bigl(\dif z^1\dif z^2\dif z^3\dif z^4+\dif z^5\dif z^6\dif z^7\dif z^8\bigr) \:, \label{15.5.4}
+\end{equation}
+and of the continuous rotations only $\mathrm{SO}(4)\times\mathrm{SO}(4)$ of the four directions from $\mathrm{AdS}_5$ and the four from the sphere leave it invariant. The plane wave has 32 supersymmetries, as many as flat space and $\mathrm{AdS}_5\times S^5$, a result that we take from the literature.\footnote{M. Blau, J. Figueroa-O'Farrill, C. Hull and G. Papadopoulos, JHEP 01 (2002) 047.}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In $\mathrm{AdS}_5\times S^5$ the five-form consists of the volume forms of the two spaces with the coefficient $4/L$, which reproduces \eqref{13.8.19}. In the limit the directions transverse to the light ray become flat and
+		\begin{equation*}
+			\frac4L\cdot L\,\dif t\to4\mu\,\dif x^+ \:, \qquad \frac4L\cdot L\,\dif\psi\to4\mu\,\dif x^+ \:,
+		\end{equation*}
+		so the sum of the two terms is
+		\begin{equation*}
+			gF_{\textit 5}=4\mu\,\dif x^+\wedge\bigl(\dif z^1\dif z^2\dif z^3\dif z^4+\dif z^5\dif z^6\dif z^7\dif z^8\bigr) \:.
+		\end{equation*}
+		The two terms are dual to each other, and $\dif F_{\textit 5}=0$ because the components are constant. In the Einstein equation \eqref{13.8.6} both sides have only the component $++$, since $G^{++}=0$, and they are equal,
+		\begin{align*}
+			R_{++}&=-\frac12\,\partial_i\partial_iG_{++}=\frac{\mu^2}{2}\,\partial_i\partial_i\,z^jz^j=8\mu^2 \:,\\
+			\frac{g^2}{96}\,F_{+PQRS}F_+{}^{PQRS}&=\frac{1}{96}\cdot4!\,\bigl[(4\mu)^2+(4\mu)^2\bigr]=8\mu^2 \:.
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+
+The momenta along $x^\pm$ are the quantities to be compared with the gauge theory. For a state with the wave function $\me^{-\mi\Delta t+\mi J\psi}$ they are
+\begin{equation}
+	H=-p_+=\mi\,\frac{\partial}{\partial x^+}=\mu\,(\Delta-J) \:, \qquad 2p^+\equiv-p_-=\mi\,\frac{\partial}{\partial x^-}=\frac{\Delta+J}{\mu L^2}\simeq\frac{2J}{\mu L^2} \:. \label{15.5.9}
+\end{equation}
+A string with finite momenta on the plane wave therefore has $J\to\infty$ with $J/L^2$ and $\Delta-J$ fixed. The momentum $p^+$ is its angular momentum, and the energy $H$ is the part of its dimension that comes from the oscillations.
+
+\subsection*{The Spectrum of the String}
+
+It remains to quantize the string in this background. The gauge $X^+=\tau$, which turned the string in flat space into free fields, can be used here as well, because the metric \eqref{15.5.3} does not depend on $x^-$ and $p^+$ is conserved. In this gauge $p^+$ is distributed uniformly over the string of coordinate length $\ell$. A piece $\dif\sigma$ moves like a nonrelativistic particle of mass $p^+\dif\sigma/\ell$ that is bound to its neighbors by the tension, and like every particle on the plane wave it is in an oscillator potential,
+\begin{equation}
+	H=\underbrace{\frac{\ell}{4\pi\alpha'p^+}\int_0^\ell\dif\sigma\,\Bigl(2\pi\alpha'\,\Pi^i\Pi^i+\frac{1}{2\pi\alpha'}\,\partial_\sigma X^i\partial_\sigma X^i\Bigr)}_{\text{flat space, \eqref{1.3.19}}}+\frac{\mu^2p^+}{2\ell}\int_0^\ell\dif\sigma\,X^iX^i \:, \label{15.5.5}
+\end{equation}
+where $\Pi^i$ is the momentum density of $X^i$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We insert \eqref{15.5.3} in the Polyakov action in the gauge \eqref{1.3.8}, where $\gamma^{\tau\tau}=-\gamma_{\sigma\sigma}$, $\gamma^{\sigma\sigma}=1/\gamma_{\sigma\sigma}$ and $\partial_\tau X^+=1$. The terms with $\gamma_{\tau\sigma}$ are removed as in flat space and left out, so
+		\begin{equation*}
+			\mathsf L=-\frac{1}{4\pi\alpha'}\int_0^\ell\dif\sigma\,\Bigl[\gamma_{\sigma\sigma}\bigl(4\,\partial_\tau X^-+\mu^2X^iX^i-\partial_\tau X^i\partial_\tau X^i\bigr)+\frac{1}{\gamma_{\sigma\sigma}}\,\partial_\sigma X^i\partial_\sigma X^i\Bigr] \:.
+		\end{equation*}
+		The momenta are, as in \eqref{1.3.17} and \eqref{1.3.18},
+		\begin{equation*}
+			p_-=-\frac{\ell}{\pi\alpha'}\,\gamma_{\sigma\sigma}=-2p^+ \quad\Longrightarrow\quad \gamma_{\sigma\sigma}=\frac{2\pi\alpha'p^+}{\ell} \:, \qquad \Pi^i=\frac{\gamma_{\sigma\sigma}}{2\pi\alpha'}\,\partial_\tau X^i=\frac{p^+}{\ell}\,\partial_\tau X^i \:.
+		\end{equation*}
+		The terms with $\partial_\tau X^-$ cancel in the Hamiltonian,
+		\begin{align*}
+			H&=p_-\partial_\tau X^-+\int_0^\ell\dif\sigma\,\Pi^i\partial_\tau X^i-\mathsf L\\
+			&=\int_0^\ell\dif\sigma\,\Bigl[\frac{\ell}{2p^+}\,\Pi^i\Pi^i+\frac{\ell}{8\pi^2\alpha'^2p^+}\,\partial_\sigma X^i\partial_\sigma X^i+\frac{\mu^2p^+}{2\ell}\,X^iX^i\Bigr]\\
+			&=\frac{\ell}{4\pi\alpha'p^+}\int_0^\ell\dif\sigma\,\Bigl(2\pi\alpha'\,\Pi^i\Pi^i+\frac{1}{2\pi\alpha'}\,\partial_\sigma X^i\partial_\sigma X^i\Bigr)+\frac{\mu^2p^+}{2\ell}\int_0^\ell\dif\sigma\,X^iX^i \:.
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The new term is quadratic, so the $X^i$ are still free fields on the world-sheet, now with the mass $\mu$. For the modes $\exp(2\pi\mi n\sigma/\ell)$ of a closed string the field equation gives
+\begin{equation}
+	(\partial_\tau^2-c^2\partial_\sigma^2+\mu^2)X^i=0 \:, \quad c=\frac{\ell}{2\pi\alpha'p^+} \qquad\Longrightarrow\qquad \omega_n=\Bigl(\mu^2+\frac{n^2}{(\alpha'p^+)^2}\Bigr)^{1/2} \:. \label{15.5.6}
+\end{equation}
+In flat space $\omega_n=\lvert n\rvert/\alpha'p^+$, and the modes $n>0$ and $n<0$ are the waves that move in the two directions along the string. The mode $n=0$ was the free motion of the center of mass with the energy $p^ip^i/2p^+$. Now it is an oscillator with $\omega_0=\mu$, because the potential binds the string to the light ray as it binds a particle.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Hamilton's equations for \eqref{15.5.5} are
+		\begin{equation*}
+			\partial_\tau X^i=\frac{\ell}{p^+}\,\Pi^i \:, \qquad \partial_\tau\Pi^i=\frac{\ell}{4\pi^2\alpha'^2p^+}\,\partial_\sigma^2X^i-\frac{\mu^2p^+}{\ell}\,X^i \quad\Longrightarrow\quad (\partial_\tau^2-c^2\partial_\sigma^2+\mu^2)X^i=0 \:,
+		\end{equation*}
+		with $c=\ell/2\pi\alpha'p^+$. For $X^i\propto\exp(-\mi\omega_n\tau+2\pi\mi n\sigma/\ell)$ this is
+		\begin{equation*}
+			-\omega_n^2+c^2\Bigl(\frac{2\pi n}{\ell}\Bigr)^2+\mu^2=0 \quad\Longrightarrow\quad \omega_n=\Bigl(\mu^2+\frac{n^2}{(\alpha'p^+)^2}\Bigr)^{1/2} \:.
+		\end{equation*}
+		With $[a^i_n,a^{j\dagger}_m]=\delta^{ij}\delta_{nm}$ the expansion
+		\begin{equation*}
+			X^i=\sum_{n=-\infty}^\infty\frac{1}{(2p^+\omega_n)^{1/2}}\Bigl(a^i_n\,\me^{-\mi\omega_n\tau+2\pi\mi n\sigma/\ell}+a^{i\dagger}_n\,\me^{\mi\omega_n\tau-2\pi\mi n\sigma/\ell}\Bigr)
+		\end{equation*}
+		gives $[X^i(\sigma),\Pi^j(\sigma')]=\mi\,\delta^{ij}\delta(\sigma-\sigma')$. In $H$ the terms $a^i_na^i_{-n}$ have the coefficient $-\omega_n^2+c^2(2\pi n/\ell)^2+\mu^2=0$, and the others are
+		\begin{equation*}
+			H=\sum_{n=-\infty}^\infty\omega_n\bigl(a_n^{i\dagger}a_n^i+8\cdot\tfrac12\bigr) \:.
+		\end{equation*}
+		Translations of $\sigma$ are generated by $\int\dif\sigma\,\Pi^i\partial_\sigma X^i\propto\sum_nn\,a_n^{i\dagger}a_n^i$. A physical state does not change under them, so $\sum_nn\,a_n^{i\dagger}a_n^i=0$ on it.
+	\end{proof}
+\end{tcolorbox}
+
+The superstring also has world-sheet fermions. The five-form \eqref{15.5.4} gives them a mass, because its four transverse indices can be contracted with gamma matrices between two fermions with a spacetime spinor index, the ones that appeared at the end of section~\hyperref[sec:12.6]{\ref*{sec:12.6}}. Metsaev found the complete action and showed that it is quadratic in light-cone gauge.\footnote{R. R. Metsaev, Nucl. Phys. B625 (2002) 70. The spectrum is worked out in R. R. Metsaev and A. A. Tseytlin, Phys. Rev. D65 (2002) 126004.} We quote the equations of motion in our normalization,
+\begin{equation}
+	(\partial_\tau+c\,\partial_\sigma)\,\theta=\mu\,\Gamma^{1234}\,\tilde\theta \:, \quad (\partial_\tau-c\,\partial_\sigma)\,\tilde\theta=-\mu\,\Gamma^{1234}\,\theta \quad\Longrightarrow\quad (\partial_\tau^2-c^2\partial_\sigma^2+\mu^2)\,\theta=0 \:, \label{15.5.7}
+\end{equation}
+where $(\Gamma^{1234})^2=1$. In flat space $\theta$ and $\tilde\theta$ move in opposite directions along the string, and the five-form couples the two. The fermions thus have the mass and the frequencies $\omega_n$ of the bosons. Supersymmetry requires this equality and determines the mass without the action. Sixteen of the 32 supercharges commute with $H=\mu(\Delta-J)$ and take a boson with mode number $n$ to a fermion with the same $n$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The supercharges change $\Delta$ and $J$ by
+		\begin{equation*}
+			Q:\ (+\tfrac12,\pm\tfrac12) \:, \qquad S:\ (-\tfrac12,\pm\tfrac12) \qquad\Longrightarrow\qquad \Delta-J\ \text{changes by}\ 0,\,+1\ (Q)\ \text{and}\ 0,\,-1\ (S) \:,
+		\end{equation*}
+		with eight charges of each kind. The $8+8$ charges with $\pm1$ are the raising and lowering operators of the fermions with $n=0$, so these have the energy $\mu\cdot1=\omega_0$. The other 16 commute with $H$ and with translations of $\sigma$. In a free theory they are quadratic in the oscillators and take a boson to a fermion with the same $n$ and the same energy
+		\begin{equation*}
+			\omega_n=\Bigl(\mu^2+\frac{n^2}{(\alpha'p^+)^2}\Bigr)^{1/2} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent There are eight fermionic oscillators for each $n$, as many as bosonic ones, and the zero-point energies cancel for each $n$ separately,
+\begin{equation*}
+	8\cdot\tfrac12\,\omega_n-8\cdot\tfrac12\,\omega_n=0 \:,
+\end{equation*}
+and no infinite sum has to be regularized. With $N_n$ the number of excitations of all 16 kinds the spectrum is
+\begin{equation}
+	H=\sum_{n=-\infty}^{\infty}N_n\Bigl(\mu^2+\frac{n^2}{(\alpha'p^+)^2}\Bigr)^{1/2} \:, \qquad \sum_{n=-\infty}^{\infty}n\,N_n=0 \:, \label{15.5.8}
+\end{equation}
+where the second equation expresses the invariance under translations of $\sigma$, which in flat space is $N=\tilde N$. This is the complete spectrum of a free string on the plane wave, exact in $\alpha'$. For $\mu\to0$ the mode $n=0$ becomes the free motion with the momentum $p^i$, and the masses are those of flat space,
+\begin{equation*}
+	m^2=2p^+H-p^ip^i=\frac{2}{\alpha'}\sum_{n\neq0}\lvert n\rvert N_n=\frac{2}{\alpha'}\,(N+\tilde N) \:.
+\end{equation*}
+
+The states with $n=0$ only are strings that move as a whole and do not oscillate. The eight fermionic oscillators with $n=0$ give $2^8=256$ states, the number of massless states of the Type IIB string, and the eight bosonic ones describe the motion of these particles. These are the states of supergravity. The states with $n\neq0$, with at least two excitations by the second equation of \eqref{15.5.8}, are the oscillating strings that we want to find in the gauge theory. With \eqref{15.5.9} and $L^2=\lambda^{1/2}\alpha'$,
+\begin{equation}
+	\mu\alpha'p^+=\frac{J}{\lambda^{1/2}} \:, \qquad \lambda'\equiv\frac{\lambda}{J^2}=\frac{1}{(\mu\alpha'p^+)^2} \:, \label{15.5.10}
+\end{equation}
+and the spectrum becomes
+\begin{equation}
+	\Delta-J=\sum_{n=-\infty}^{\infty}N_n\Bigl(1+\frac{\lambda n^2}{J^2}\Bigr)^{1/2} \:. \label{15.5.11}
+\end{equation}
+For $\lambda'\gg1$ this is the estimate for a string in flat space. For $\lambda'\ll1$ the tension of the string is a small correction to the energy 1 that each excitation has in the curved background. Berenstein, Maldacena and Nastase, who found this result, noticed that its expansion in $\lambda'$ can be compared with perturbation theory.\footnote{D. Berenstein, J. Maldacena and H. Nastase, JHEP 04 (2002) 013.}
+
+\subsection*{The Trace as a String}
+
+The operators that correspond to these strings have a large charge $J$ and a finite $\Delta-J$. The strings in \eqref{15.5.11} are free, which for operators with so many fields is a stronger condition than $N\to\infty$. In the gauge theory a handle costs $1/N^2$, but a diagram with $J$ propagators can be drawn on a surface with a handle in very many ways. In the free two-point function the $J$ propagators can be divided into groups of neighbors that are attached to the second trace in the opposite order. On a torus this is possible without crossings for three or four groups, and there are as many ways as choices of the gaps between them,
+\begin{equation*}
+	\frac{\text{torus}}{\text{sphere}}=\frac{1}{N^2}\Bigl[\binom J3+\binom J4\Bigr]=\frac{1}{N^2}\binom{J+1}{4}\simeq\frac{J^4}{24N^2} \:.
+\end{equation*}
+For large $J$ the sum over surfaces is therefore\footnote{The sum over all surfaces is in C. Kristjansen, J. Plefka, G. W. Semenoff and M. Staudacher, Nucl. Phys. B643 (2002) 3, and in N. R. Constable et al., JHEP 07 (2002) 017.}
+\begin{equation}
+	\frac{\langle\operatorname{Tr}Z^J\operatorname{Tr}\bar Z^J\rangle}{\langle\operatorname{Tr}Z^J\operatorname{Tr}\bar Z^J\rangle_{\rm planar}}=1+\frac{1}{24}\,\frac{J^4}{N^2}+\cdots \:, \qquad \frac{J^2}{N}=4\pi g\,(\mu\alpha'p^+)^2=\frac{4\pi g}{\lambda'} \:. \label{15.5.12}
+\end{equation}
+The interactions of the strings are thus measured by $J^2/N$. They stay finite for $J\sim N^{1/2}$, which is also what the limit $L\to\infty$ requires at a fixed string coupling, since $J\propto L^2\propto(gN)^{1/2}$. We take $N\to\infty$ first. Then $J^2/N\to0$, only planar diagrams contribute, and one trace is one string.
+
+At $\lambda=0$ the dimensions of the fields add, $\Delta=\sum_{\rm fields}\Delta_{\rm field}$, so $\Delta-J$ can be read from the field content. The scalar $Z$ is the only field with $\Delta-J=0$, and the string without excitations is therefore
+\begin{equation*}
+	\lvert0\rangle\;\longleftrightarrow\;\operatorname{Tr}Z^J \:, \qquad \Delta-J=0 \:,
+\end{equation*}
+which by \eqref{15.2.16} holds for any $\lambda$. The excitations are a few other fields in this long trace, which are called \textbf{impurities}. The fields with $\Delta-J=1$ are the four scalars $\phi^1,\dots,\phi^4=A_6,\dots,A_9$, the four derivatives $D_\mu Z$, and the eight components of the gauginos with $J=\frac12$. These are eight bosons and eight fermions, as many as the excitations of the string with energy $\mu$, and the two factors of $\mathrm{SO}(4)\times\mathrm{SO}(4)$ rotate the $\phi^i$ and the $D_\mu Z$, as they rotate the directions $z^5,\dots,z^8$ and $z^1,\dots,z^4$ of the string.
+
+The oscillation is contained in the position of the impurity. In light-cone gauge $p^+\propto J$ is distributed uniformly over the string, and each $Z$ in the trace carries one unit of $J$. The trace is therefore a closed chain of $J$ equal pieces of the string, and the position along the chain is $\sigma$ (Figure~\ref{fig:15.5b}). An excitation with mode number $n$ is an impurity in a superposition of all positions $l$ with the phase $\me^{2\pi\mi nl/J}$, like an electron with a definite momentum on a lattice. For a single impurity the cyclic symmetry of the trace gives
+\begin{equation*}
+	\sum_{l=1}^{J}\me^{2\pi\mi nl/J}\,\operatorname{Tr}\bigl(Z^l\phi\,Z^{J-l}\bigr)=\operatorname{Tr}\bigl(\phi Z^J\bigr)\sum_{l=1}^J\me^{2\pi\mi nl/J}=0 \qquad (n\neq0\ \text{mod}\ J) \:.
+\end{equation*}
+This is the condition $\sum_nnN_n=0$ of the string, where it came from the free choice of the point $\sigma=0$. The simplest oscillating string has two impurities,
+\begin{equation}
+	a^{1\dagger}_na^{2\dagger}_{-n}\lvert0\rangle\;\longleftrightarrow\;\mathcal O_n=\sum_{l=0}^{J}\me^{2\pi\mi nl/J}\,\operatorname{Tr}\bigl(\phi^1Z^l\phi^2Z^{J-l}\bigr) \:. \label{15.5.13}
+\end{equation}
+For $n=0$ all positions have equal weight. Such operators follow from a trace of $Z$ alone, here $\operatorname{Tr}Z^{J+2}$, by rotations of $Z$ into $\phi^i$, by derivatives and by supersymmetry. They belong to the multiplets of section~\hyperref[sec:15.C]{\ref*{sec:15.C}}, and their dimensions are protected, as they have to be for states of supergravity. The operator \eqref{15.2.18} of the dilaton, for example, has $\Delta-J=4$ for the component with $J=k$, and on the string it is a state with four fermionic oscillators of $n=0$.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.86\textwidth]{figure/fig_15_5b.pdf}
+	\caption{(a) The operator $\operatorname{Tr}(\phi^1Z^l\phi^2Z^{J-l})$ as a closed chain, with $\phi=\phi^1$ and $\phi'=\phi^2$. (b) A planar diagram for its two-point function between $0$ and $x$. The quartic vertex at $y$ moves $\phi$ by one position.}
+	\label{fig:15.5b}
+\end{figure}
+
+\subsection*{The Motion of an Impurity}
+
+At $\lambda=0$ the operators \eqref{15.5.13} have $\Delta-J=2$ for every $n$. The energy of the string depends on $n$ through its tension, so in the gauge theory this dependence has to come from the interaction. As for an electron on a lattice, it requires that the impurity can move from one site to the next. The quartic interaction of the scalars has this effect. The terms of the potential \eqref{13.7.8} with $Z$ and one $\phi$ are
+\begin{equation*}
+	V=-\frac{1}{2g_{\rm D3}^2}\operatorname{Tr}\bigl([Z,\phi][\bar Z,\phi]\bigr)=-\frac{1}{2g_{\rm D3}^2}\operatorname{Tr}\bigl(2Z\phi\bar Z\phi-Z\phi\phi\bar Z-\phi Z\bar Z\phi\bigr) \:.
+\end{equation*}
+In a planar diagram a vertex acts only on neighbors in the chain. The first term exchanges $\phi$ with the $Z$ next to it, as in Figure~\ref{fig:15.5b}(b), and all other interactions at first order in $\lambda$ leave the order of the fields unchanged.
+
+An impurity with mode number $n$ acquires the phases $\me^{\pm2\pi\mi n/J}$ in the two possible steps, so the change of the dimension per impurity is
+\begin{equation*}
+	\gamma_n=c_0-c_1\bigl(\me^{2\pi\mi n/J}+\me^{-2\pi\mi n/J}\bigr)=c_0-2c_1\cos\frac{2\pi n}{J} \:,
+\end{equation*}
+the energy of an electron that can hop between neighboring sites. All diagrams with gauge bosons and with corrections to the propagators do not depend on $n$ and are contained in $c_0$. They do not have to be calculated, because the operator with $n=0$ is protected, $\gamma_0=0$, and therefore $c_0=2c_1$. The one remaining diagram is the exchange, which gives $c_1=\lambda/8\pi^2$, and
+\begin{equation}
+	\gamma_n=\frac{\lambda}{4\pi^2}\Bigl(1-\cos\frac{2\pi n}{J}\Bigr)=\frac{\lambda}{2\pi^2}\sin^2\frac{\pi n}{J}\;\simeq\;\frac{\lambda n^2}{2J^2} \qquad (n\ll J) \:. \label{15.5.14}
+\end{equation}
+A slowly varying phase changes little from one site to the next, and this is why $\lambda/J^2$ takes the place of $\lambda$ as the expansion parameter.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In the diagram of Figure~\ref{fig:15.5b}(b) the logarithm in the dependence on $x$ gives the change of the dimension. We calculate it in Euclidean space, with $\bar Z=A_4-\mi A_5$ and the weight $\me^{-S_{\rm E}}$. The Lagrangian \eqref{13.7.6} has the propagators
+		\begin{equation*}
+			\langle\phi_{ij}(x)\phi_{kl}(0)\rangle=\frac{g_{\rm D3}^2}{4\pi^2x^2}\,\delta_{il}\delta_{jk} \:, \qquad \langle Z_{ij}(x)\bar Z_{kl}(0)\rangle=\frac{2g_{\rm D3}^2}{4\pi^2x^2}\,\delta_{il}\delta_{jk} \:.
+		\end{equation*}
+		The vertex is $+(1/g_{\rm D3}^2)\int\dif^4y\,\operatorname{Tr}(Z\phi\bar Z\phi)$, with one planar contraction for each of the two directions in which $\phi$ can move. Without the vertex one propagator of $\phi$ and one of $Z$ connect $0$ with $x$. With it two propagators of each kind end at $y$, and there is one more closed index line. The ratio of the two diagrams is
+		\begin{align*}
+			\frac{N}{g_{\rm D3}^2}\,\frac{(g_{\rm D3}^2\cdot2g_{\rm D3}^2)^2}{g_{\rm D3}^2\cdot2g_{\rm D3}^2}\,\frac{(x^2)^2}{(4\pi^2)^2}\int\frac{\dif^4y}{y^4(x-y)^4}
+			&\eqs{1}\frac{\lambda}{16\pi^4}\,(x^2)^2\int\frac{\dif^4y}{y^4(x-y)^4}\\
+			&\eqs{2}\frac{\lambda}{4\pi^2}\,\ln\frac{\lvert x\rvert}{a}+\text{const} \:.
+		\end{align*}
+		At (1), $2g_{\rm D3}^2N=\lambda$. At (2), the integral is cut off at the distance $a$ from $y=0$ and $y=x$, and each of these two regions gives
+		\begin{equation*}
+			\frac{1}{(x^2)^2}\int_a^{\lvert x\rvert}\frac{2\pi^2\,\dif\lvert y\rvert}{\lvert y\rvert}=\frac{2\pi^2}{(x^2)^2}\ln\frac{\lvert x\rvert}{a} \:.
+		\end{equation*}
+		With $\Delta=\Delta_0+\gamma$ the two-point function is
+		\begin{equation*}
+			\frac{1}{\lvert x\rvert^{2\Delta}}=\frac{1}{\lvert x\rvert^{2\Delta_0}}\bigl(1-2\gamma\ln\lvert x\rvert+\dots\bigr) \quad\Longrightarrow\quad -2\gamma=\frac{\lambda}{4\pi^2} \:, \quad \gamma=-\frac{\lambda}{8\pi^2}=-c_1
+		\end{equation*}
+		for one of the two directions. With $c_0=2c_1$,
+		\begin{equation*}
+			\gamma_n=2c_1\Bigl(1-\cos\frac{2\pi n}{J}\Bigr)=\frac{\lambda}{4\pi^2}\Bigl(1-\cos\frac{2\pi n}{J}\Bigr)=\frac{\lambda}{2\pi^2}\sin^2\frac{\pi n}{J} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+The operator \eqref{15.5.13} contains two impurities, with the mode numbers $n$ and $-n$. To first order in $\lambda$ its dimension and the energy \eqref{15.5.11} of the string are
+\begin{align*}
+	\text{gauge theory:}&\qquad \Delta-J=2+2\gamma_n=2+\frac{\lambda n^2}{J^2} \:,\\
+	\text{string:}&\qquad \Delta-J=2\Bigl(1+\frac{\lambda n^2}{J^2}\Bigr)^{1/2}=2+\frac{\lambda n^2}{J^2}+O(\lambda'^2) \:.
+\end{align*}
+The two agree, including the coefficient. For the string the $n^2$ comes from the gradient energy $\partial_\sigma X^i\partial_\sigma X^i$, and for the gauge theory from the exchange of two matrices by a quartic vertex. The first is the continuum limit of the second, since $4\sin^2(\pi n/J)$ is the eigenvalue of $-\partial_\sigma^2$ on a lattice of $J$ sites. The 16 supercharges that commute with $\Delta-J$ take the $\phi^i$ to the gauginos and the $D_\mu Z$, so all 16 impurities have the same $\gamma_n$, as all 16 excitations of the string have the same $\omega_n$.
+
+Two points are still open in this comparison. The derivation treats each impurity separately, although the two can meet in the chain, and it leaves out the other fields of the gauge theory, which have $\Delta-J\geq2$ at $\lambda=0$ and have no counterpart in the spectrum of the string. When two impurities are neighbors, the vertex $\operatorname{Tr}[\phi^1,\phi^2]^2$ exchanges them with the same strength $c_1$, and the change of the dimension at finite $J$ is
+\begin{equation*}
+	\gamma=\frac{\lambda}{\pi^2}\sin^2\frac{\pi n}{J+1}=2\gamma_n\bigl(1+O(1/J)\bigr) \:.
+\end{equation*}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		On a chain of $J+2$ fields $Z$, $\phi^1$, $\phi^2$ the change of the dimension is an eigenvalue of
+		\begin{equation*}
+			\Gamma=\frac{\lambda}{8\pi^2}\sum_{j=1}^{J+2}\,(1-P_{j,j+1}) \:,
+		\end{equation*}
+		where $P_{j,j+1}$ exchanges the fields at $j$ and $j+1$. For the operator $\sum_lf_l\operatorname{Tr}(\phi^1Z^l\phi^2Z^{J-l})$ the distance $l$ can change by 1 at each of the two impurities, so
+		\begin{equation*}
+			(\Gamma f)_l=\frac{\lambda}{4\pi^2}\,(2f_l-f_{l+1}-f_{l-1}) \:.
+		\end{equation*}
+		For operators symmetric in $\phi^1$ and $\phi^2$ we have $f_l=f_{J-l}$. At $l=0$ only three links contain an impurity. One of them joins $\phi^1$ and $\phi^2$, whose exchange takes $f_0$ to $f_J=f_0$, and
+		\begin{equation*}
+			(\Gamma f)_0=\frac{\lambda}{4\pi^2}\,(f_0-f_1) \quad\Longrightarrow\quad f_{-1}=f_0 \:.
+		\end{equation*}
+		For the antisymmetric operators the same steps lead to $J+2$ in the place of $J+1$ below. With the mixing of $\operatorname{Tr}(\bar ZZ^{J+1})$ with $\operatorname{Tr}(\phi^iZ^l\phi^iZ^{J-l})$ the result has the same form with $J+3$.\footnote{N. Beisert, Nucl. Phys. B659 (2003) 79.} The functions with $f_{-1}=f_0$ and $f_l=f_{J-l}$ are
+		\begin{equation*}
+			f_l=\cos\frac{2\pi n(l+\frac12)}{J+1} \:, \qquad \gamma=\frac{\lambda}{2\pi^2}\Bigl(1-\cos\frac{2\pi n}{J+1}\Bigr)=\frac{\lambda}{\pi^2}\,\sin^2\frac{\pi n}{J+1} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent Among the other fields, $\bar Z$ has the same $\Delta-J=2$ as two impurities, and the interaction turns $\bar Z$ and a neighboring $Z$ into a pair $\phi^i\phi^i$. At one loop the operators of definite dimension that contain $\bar Z$ therefore belong to the family with two impurities, and for $n\ll J$ the part with $\bar Z$ vanishes for $J\to\infty$. For large $\lambda$ Berenstein, Maldacena and Nastase expect that the excitations from such fields become very heavy and decay into impurities with $\Delta-J=1$.
+
+The string result contains all orders in $\lambda/J^2$, and the root can also be found in the gauge theory. Santambrogio and Zanon used the field equations and superconformal symmetry for planar diagrams with impurities that are far apart in the trace, and obtained, up to terms of relative order $1/J$,\footnote{A. Santambrogio and D. Zanon, Phys. Lett. B545 (2002) 425.}
+\begin{equation}
+	1+\gamma_n=\Bigl(1+\frac{\lambda}{\pi^2}\sin^2\frac{\pi n}{J}\Bigr)^{1/2}\;\to\;\Bigl(1+\frac{\lambda n^2}{J^2}\Bigr)^{1/2} \qquad (J\to\infty) \:. \label{15.5.15}
+\end{equation}
+The two sides are nevertheless calculated in different limits. After $N\to\infty$, which comes first in both, they are
+\begin{align*}
+	\text{perturbation theory:}\quad&\text{expansion in $\lambda$ at fixed $J$, then}\ J\to\infty \:,\\
+	\text{string on the plane wave:}\quad&\lambda\to\infty\ \text{and}\ J\to\infty\ \text{together, with $\lambda/J^2$ fixed} \:.
+\end{align*}
+The results need not agree, because a term that vanishes in the first limit can diverge in the second, as $\lambda^2/J^2=\lambda'^2J^2$ would. In \eqref{15.5.15} each $\lambda$ comes at least with $1/J^2$, so such terms are absent, but they arise when two impurities meet and scatter. At third order in $\lambda$ their scattering acquires a phase that shifts their momenta, and at fourth order this changes the dimension of the operator \eqref{15.5.13} by\footnote{A. Rej, Lett. Math. Phys. 99 (2012) 85, reviews the failure of the scaling with $\lambda/J^2$ at this order. The coefficient follows from the leading term of the phase, which is quoted there.}
+\begin{equation*}
+	-\frac{\zeta(3)}{8\pi^2}\,\frac{\lambda^4n^6}{J^7}=-\frac{\zeta(3)}{8\pi^2}\,\lambda'^4n^6J\;\to\;\begin{cases}0 & (J\to\infty,\ \lambda\ \text{fixed}) \:,\\ -\infty & (J\to\infty,\ \lambda'\ \text{fixed}) \:.\end{cases}
+\end{equation*}
+The expansion in $\lambda$ can therefore be compared with the string on the plane wave only through third order, where the leading terms for large $J$ agree. The string needs the phase at large $\lambda$, where it has a different expansion and gives no divergent term.
+
+For operators with large $J$ the planar diagrams of section~\hyperref[sec:13.7]{\ref*{sec:13.7}} have thus become the world-sheets of a definite string. The trace is the closed string at one instant of time, and the fields $Z$ are its pieces. The planar diagrams that connect the trace at $0$ with the trace at $x$ cover a cylinder, on which the string propagates, and the vertices that exchange neighboring fields provide its tension. The string oscillates in the eight directions transverse to the light ray, four of which appear in the gauge theory as the scalars $\phi^i$ and four as the derivatives of $Z$.
+
+At smaller $J$ the string is sensitive to the curvature of $\mathrm{AdS}_5\times S^5$ beyond the plane wave. The corrections of order $1/J$ to its energies agree with the gauge theory at first and second order in $\lambda'$ but not at third order, again because of the scattering phase, which at large $\lambda$ contributes already at this order.\footnote{C. G. Callan et al., Nucl. Phys. B673 (2003) 3; G. Arutyunov, S. Frolov and M. Staudacher, JHEP 10 (2004) 016.} In the gauge theory Minahan and Zarembo found that for $N\to\infty$ and to first order in $\lambda$ the dimensions of all traces made of scalars, of any length, are the energies of an integrable spin chain. Beisert showed that the symmetry that leaves $\operatorname{Tr}Z^J$ invariant determines the root in \eqref{15.5.15}, up to a function of $\lambda$, and the scattering of two impurities, up to its phase. If the theory is integrable at every $\lambda$, as is believed, the planar spectrum can be found from there at any $\lambda$ and $J$.\footnote{J. A. Minahan and K. Zarembo, JHEP 03 (2003) 013; N. Beisert, Adv. Theor. Math. Phys. 12 (2008) 945. The methods are reviewed in N. Beisert et al., Lett. Math. Phys. 99 (2012) 3, and interacting strings on the plane wave, for which $J^2/N$ is not small, in D. Sadri and M. M. Sheikh-Jabbari, Rev. Mod. Phys. 76 (2004) 853.}
+
+The six scalars of the gauge theory and the five-sphere on which the string moves are there because the branes were placed in flat space, where a five-sphere surrounds them. The radius of the sphere is not free but fixed by the flux, $L^4=4\pi gN\alpha'^2$, and the field equation $R_{mn}=4G_{mn}/L^2$ on which this rests does not require a sphere. Other compact spaces satisfy it as well, or are held at a finite size by other fluxes, and with fewer symmetries they should belong to four-dimensional theories with fewer supersymmetries. It remains to find which compact spaces are possible, and which theories in four dimensions they lead to.
+

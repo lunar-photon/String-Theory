@@ -1,0 +1,565 @@
+\chapter{Black Hole Metrics from String Theory} \label{cha:C}
+
+The metric \eqref{13.8.10a} of the D3-branes contains the function $H=1+L^4/r^4$, and the metric of a black hole contains $1-r_{\rm s}/r$. In general relativity such functions are found by solving Einstein's equations for a given mass and charge. In string theory the mass and the charge are those of D-branes, and a D-brane has a definite amplitude for the emission of a closed string. Many closed strings in the same state form a classical field, as we saw in section~\hyperref[sec:3.7]{3.7}, so this amplitude already determines the metric far from the branes. The field equations, which are the condition that a string can move consistently in the background, then determine it at every distance.
+
+\section{The Field of a Brane} \label{sec:C.1}
+
+A string in the metric $G_{MN}(X)$ and the dilaton $\Phi(X)$ is described by the worldsheet action \eqref{3.7.2}. The two-dimensional theory defines a string only if its beta functions \eqref{3.7.14} vanish, in ten dimensions
+\begin{equation}
+	R_{MN}+2\nabla_M\nabla_N\Phi=0 \:, \qquad R+4\nabla^2\Phi-4\,\partial_M\Phi\,\partial^M\Phi=0 \:. \label{C.1.1}
+\end{equation}
+Here $G_{MN}$ is the metric that the string measures, the string metric. These equations hold in empty space. If there is a D-brane, the worldsheet can also have a boundary on it, and the simplest worldsheet of this kind is a disk. A disk with one closed string vertex operator has a finite and nonzero amplitude, as we found in section~\hyperref[sec:6.6]{6.6}. This is the amplitude for the brane to emit one closed string, drawn on the left of Figure~\ref{fig:C.1}.
+
+For a massless NS--NS string with the polarization $s_{MN}$ and a momentum $k$ transverse to the brane, the matter part of the vertex operator is $s_{MN}\psi^M\tilde\psi^N\me^{\mi k\cdot X}$. The brane reflects a right-moving wave into a left-moving one. The reflection leaves the components along the brane unchanged and reverses the transverse ones, because $X^m$ is fixed at the boundary. The vertex operator therefore has a nonzero expectation value on the upper half-plane,
+\begin{equation}
+	\bigl\langle\psi^M(z)\,\tilde\psi^N(\bar z)\bigr\rangle\propto\frac{S^{MN}}{z-\bar z} \:, \qquad
+	S_{MN}=\begin{pmatrix}\eta_{ab}&0\\0&-\delta_{mn}\end{pmatrix} \:, \label{C.1.2}
+\end{equation}
+where $a,b=0,\dots,p$ are the directions along the brane and $m,n=p+1,\dots,9$ the transverse ones. The amplitude is proportional to $s_{MN}S^{MN}$ for every $p$, and only its size remains to be found.
+
+The size follows from the tension. We write $G_{MN}=\eta_{MN}+h_{MN}$ and $\tilde\Phi=\Phi-\Phi_0$, with $\me^{\Phi_0}=g$. A vertex operator is a solution of the linear equations \eqref{3.7.13}, which reduce to $\partial^2h_{MN}=0$ if the coordinates are chosen so that
+\begin{equation}
+	\partial^Mh_{MN}-\tfrac12\,\partial_Nh^M{}_M+2\,\partial_N\tilde\Phi=0 \:. \label{C.1.3}
+\end{equation}
+A transverse polarization, $k^Mh_{MN}=0$, thus comes with the dilaton $\tilde\Phi=\frac14h^M{}_M$. For these fields the part of the action \eqref{13.3.14} that is linear in the fields is, for $N$ branes with the tension $\tau_p$,
+\begin{equation}
+	-N\tau_p\int\dif^{p+1}x\,\bigl(\tfrac12h^a{}_a-\tilde\Phi\bigr)=-\tfrac14N\tau_p\int\dif^{p+1}x\,S^{MN}h_{MN} \:, \qquad S^{MN}h_{MN}=h^a{}_a-h^m{}_m \:. \label{C.1.4}
+\end{equation}
+This is the disk amplitude including its normalization. The tension term, which measures only the volume of the brane, and the reflection of the worldsheet fields give the same matrix $S^{MN}$.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.86\textwidth]{figure/fig_C_1.pdf}
+	\caption{Emission of closed strings by a brane, as a schematic drawing. Left: a disk with its boundary (red) on the brane and one closed string far away, the field of order $x$ in \eqref{C.1.6}. Right: two boundaries, whose closed strings join at a distance from the brane, at order $x^2$.}
+	\label{fig:C.1}
+\end{figure}
+
+The emitted string propagates to the distance $r$, and with the propagator $1/k^2$ the field is the solution of
+\begin{equation}
+	\partial^2h_{MN}=\kappa^2N\tau_p\,S_{MN}\,\delta^{9-p}(y) \:. \label{C.1.5}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The action of the fields and of the branes at $y=0$ is
+		\begin{equation*}
+			\bm S=\frac1{2\kappa^2}\int\dif^{10}x\,(-G)^{1/2}\me^{-2\tilde\Phi}\bigl(R+4\,\partial_M\tilde\Phi\,\partial^M\tilde\Phi\bigr)-N\tau_p\int\dif^{p+1}x\,\me^{-\tilde\Phi}(-\det G_{ab})^{1/2} \:.
+		\end{equation*}
+		The variations with respect to $\tilde\Phi$ and $G^{MN}$ are, to first order in the fields and with $\delta$ for $\delta^{9-p}(y)$,
+		\begin{align*}
+			R+4\,\partial^2\tilde\Phi&=\kappa^2N\tau_p\,\delta \:,\\
+			R_{MN}+2\,\partial_M\partial_N\tilde\Phi-\tfrac12\eta_{MN}\bigl(R+4\,\partial^2\tilde\Phi\bigr)&=-\kappa^2N\tau_p\,\eta^\parallel_{MN}\,\delta \:.
+		\end{align*}
+		The matrix $\eta^\parallel_{MN}$ is $\eta_{ab}$ along the brane and zero elsewhere, so $\frac12\eta_{MN}-\eta^\parallel_{MN}=-\frac12S_{MN}$. We insert the first equation in the second,
+		\begin{equation*}
+			R_{MN}+2\,\partial_M\partial_N\tilde\Phi=\kappa^2N\tau_p\bigl(\tfrac12\eta_{MN}-\eta^\parallel_{MN}\bigr)\delta=-\tfrac12\,\kappa^2N\tau_p\,S_{MN}\,\delta \:.
+		\end{equation*}
+		With the condition \eqref{C.1.3} the left-hand side is $-\frac12\partial^2h_{MN}$, and therefore
+		\begin{equation*}
+			\partial^2h_{MN}=\kappa^2N\tau_p\,S_{MN}\,\delta^{9-p}(y) \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent For $p\le6$ the solution that vanishes far away is
+\begin{equation}
+	h_{MN}=-\tfrac12\,x\,S_{MN} \:, \qquad \tilde\Phi=\frac{3-p}4\,x \:, \qquad x=\frac{r_p^{7-p}}{r^{7-p}} \:, \label{C.1.6}
+\end{equation}
+with a length $r_p$ that is given by the tension,
+\begin{equation}
+	r_p^{7-p}=\frac{2\kappa^2N\tau_p}{(7-p)\,\Omega_{8-p}}=(4\pi)^{(5-p)/2}\,\Gamma\Bigl(\frac{7-p}2\Bigr)\,gN\,\alpha'^{(7-p)/2} \:. \label{C.1.7}
+\end{equation}
+Here $\Omega_{8-p}$ is the area of the unit sphere $S^{8-p}$ around the branes. The metric far from the branes is therefore
+\begin{equation}
+	\dif s^2\simeq\Bigl(1-\frac x2\Bigr)\eta_{ab}\dif x^a\dif x^b+\Bigl(1+\frac x2\Bigr)\dif y^m\dif y^m \:. \label{C.1.8}
+\end{equation}
+For $p=3$ the dilaton is constant and $r_3^4=4\pi gN\alpha'^2=L^4$, in agreement with \eqref{13.8.10a} and \eqref{13.8.14} to first order in $L^4/r^4$.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The flux of $\partial_rr^{p-7}$ through a sphere is $-(7-p)\,\Omega_{8-p}$, so $x=(r_p/r)^{7-p}$ satisfies
+		\begin{equation*}
+			\partial^2x=-(7-p)\,\Omega_{8-p}\,r_p^{7-p}\,\delta^{9-p}(y) \:.
+		\end{equation*}
+		With $h_{MN}=-\frac12xS_{MN}$ this is \eqref{C.1.5} if $(7-p)\,\Omega_{8-p}\,r_p^{7-p}=2\kappa^2N\tau_p$. We insert \eqref{13.3.22}, \eqref{13.3.23} and $\Omega_{8-p}=2\pi^{(9-p)/2}/\Gamma(\frac{9-p}2)$,
+		\begin{align*}
+			r_p^{7-p}&=\frac{2\kappa^2N\tau_p}{(7-p)\,\Omega_{8-p}}=\frac{(2\pi)^{7-p}\,\Gamma(\frac{9-p}2)}{(7-p)\,2\pi^{(9-p)/2}}\,gN\,\alpha'^{(7-p)/2}\\
+			&\eqs{1}\frac{(2\pi)^{7-p}}{4\pi^{(9-p)/2}}\,\Gamma\Bigl(\frac{7-p}2\Bigr)\,gN\,\alpha'^{(7-p)/2}=(4\pi)^{(5-p)/2}\,\Gamma\Bigl(\frac{7-p}2\Bigr)\,gN\,\alpha'^{(7-p)/2} \:.
+		\end{align*}
+		At (1), $\Gamma(\frac{9-p}2)=\frac{7-p}2\,\Gamma(\frac{7-p}2)$.
+
+		The dilaton follows from \eqref{C.1.3}. With $S^M{}_M=2p-8$ we have $h^M{}_M=(4-p)\,x$ and $\partial^Mh_{Mn}=\frac12\partial_nx$. The dilaton differs from $\frac14h^M{}_M$ because this field is not transverse, $\partial^Mh_{Mn}\neq0$, and
+		\begin{equation*}
+			2\,\partial_n\tilde\Phi=\tfrac12\,\partial_nh^M{}_M-\partial^Mh_{Mn}=\tfrac12(4-p)\,\partial_nx-\tfrac12\,\partial_nx \quad\Longrightarrow\quad \tilde\Phi=\frac{3-p}4\,x \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+Every further boundary on the branes costs one more factor $N\tau_p$, and the strings from two boundaries join with the coupling $\kappa$, as on the right of Figure~\ref{fig:C.1}. A diagram with $j$ boundaries therefore contributes at order $x^j\propto(gN)^j$. For $r\gg r_p$ the disk is sufficient, while at $r\sim r_p$ all these diagrams are of the same size and have to be added. We assume $gN\gg1$. Then $r_p$ is much longer than the string length by \eqref{C.1.7}, and the massive strings do not contribute at this distance. The diagrams contain no closed loop of strings, so their sum is a classical field, and the nonlinear terms of the field equations carry out the sum.\footnote{M. J. Duff, Phys. Rev. D7 (1973) 2317, verified this for the Schwarzschild metric to second order in Newton's constant. For D-branes the field at large distance was obtained from the disk by P. Di Vecchia, M. Frau, I. Pesando, S. Sciuto, A. Lerda and R. Russo, Nucl. Phys. B507 (1997) 259.} We can thus replace the diagrams by a differential equation whose solution has to agree with \eqref{C.1.6} far away.
+
+\section{Branes of Any Dimension} \label{sec:C.2}
+
+The charge of the branes is the source of the R--R potential $C_{\textit{p+1}}$. With its field strength the conditions \eqref{C.1.1} become the field equations of the actions \eqref{12.1.10} and \eqref{12.1.26},
+\begin{subequations} \label{C.2.1}
+	\begin{align}
+		R_{MN}+2\nabla_M\nabla_N\Phi&=\frac{\me^{2\Phi}}2\biggl(\frac{1}{(p+1)!}\,F_{MP_1\cdots P_{p+1}}F_N{}^{P_1\cdots P_{p+1}}-\frac12\,G_{MN}\lvert F_{p+2}\rvert^2\biggr) \:, \label{C.2.1a}\\
+		R+4\nabla^2\Phi-4\,\partial_M\Phi\,\partial^M\Phi&=0 \:, \qquad\qquad \partial_M\bigl[(-G)^{1/2}F^{MP_1\cdots P_{p+1}}\bigr]=0 \:. \label{C.2.1b}
+	\end{align}
+\end{subequations}
+The field strength appears quadratically in \eqref{C.2.1a}, so it did not contribute to the first-order metric.\footnote{For $p=3$ the field strength is self-dual and has the additional factor $\frac12$ of \eqref{12.1.26c}. The electric and the magnetic part then give equal contributions, and their sum is the right-hand side of \eqref{C.2.1a} with the electric part alone.} The branes are invariant under Lorentz transformations along $x^a$ and under rotations of the $y^m$, as in section~\hyperref[sec:13.8]{13.8}. The fields are therefore
+\begin{equation}
+	\dif s^2=\me^{2A}\,\eta_{ab}\dif x^a\dif x^b+\me^{2B}\,\dif y^m\dif y^m \:, \qquad \Phi \:, \qquad C_{01\cdots p}=C \:, \label{C.2.2}
+\end{equation}
+with four functions $A$, $B$, $\Phi$ and $C$ of $y^m$.
+
+Two of them are related by the form of the equations alone. The equation for $A$ is the component of \eqref{C.2.1a} along the branes, and the equation for $\tilde\Phi$ is its trace, combined with the dilaton equation in \eqref{C.2.1b}. Both contain the same differential operator and the same source,
+\begin{equation}
+	\mathcal D A=\mathscr E \:, \qquad \mathcal D\tilde\Phi=-(3-p)\,\mathscr E \:, \qquad \mathcal DX\equiv\nabla^2X-2\,\partial^M\Phi\,\partial_MX \:, \label{C.2.3}
+\end{equation}
+where $\mathscr E=-\frac14\me^{2\Phi}\lvert F_{p+2}\rvert^2\ge0$ is the energy density of the R--R field up to a constant and the factor $\me^{2\Phi}$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The curvature two-forms \eqref{13.8.7b} and \eqref{13.8.7c} hold for any number of dimensions. With $p$ other directions along the branes and $9-p$ transverse ones they give
+		\begin{equation*}
+			R_{ab}=-\eta_{ab}\,\me^{2A-2B}\Bigl(\partial_m\partial_mA+\partial_mA\,\partial_m\bigl[(p+1)A+(7-p)B\bigr]\Bigr)=-G_{ab}\,\nabla^2A \:.
+		\end{equation*}
+		The dilaton contributes $2\nabla_a\nabla_b\Phi=-2\,\Gamma^m_{ab}\,\partial_m\Phi=2\,G_{ab}\,\partial^M\Phi\,\partial_MA$, so the left-hand side of \eqref{C.2.1a} is $-G_{ab}\,\mathcal DA$. On the right-hand side only $F_{m01\cdots p}=\pm\partial_mC$ is not zero, and the first term in the bracket is $G_{ab}\lvert F_{p+2}\rvert^2$. The two sides are
+		\begin{equation*}
+			-G_{ab}\,\mathcal DA=\tfrac14\,\me^{2\Phi}\,G_{ab}\,\lvert F_{p+2}\rvert^2=-G_{ab}\,\mathscr E \quad\Longrightarrow\quad \mathcal DA=\mathscr E \:.
+		\end{equation*}
+		In the trace of \eqref{C.2.1a} the first term in the bracket gives $(p+2)\lvert F_{p+2}\rvert^2$ and the second one $-5\lvert F_{p+2}\rvert^2$,
+		\begin{equation*}
+			R+2\nabla^2\Phi=\tfrac12\,\me^{2\Phi}(p-3)\,\lvert F_{p+2}\rvert^2=2(3-p)\,\mathscr E \:.
+		\end{equation*}
+		We subtract this from the dilaton equation in \eqref{C.2.1b},
+		\begin{equation*}
+			2\nabla^2\Phi-4\,\partial_M\Phi\,\partial^M\Phi=2\,\mathcal D\tilde\Phi=-2(3-p)\,\mathscr E \quad\Longrightarrow\quad \mathcal D\tilde\Phi=-(3-p)\,\mathscr E \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The combination $\tilde\Phi+(3-p)A$ therefore has no source outside the branes. The branes themselves are not a source of it either, because $A\simeq-\frac14x$ and $\tilde\Phi\simeq\frac{3-p}4x$ in \eqref{C.1.6}. Since it vanishes far away, it is zero everywhere, and
+\begin{equation}
+	\tilde\Phi=-(3-p)\,A \:. \label{C.2.4}
+\end{equation}
+
+The potential $C$ follows from the absence of a force, with the argument of section~\hyperref[sec:13.8]{13.8} for any $p$. A probe brane parallel to the others has the potential energy $\mu_p\bigl(\me^{-\Phi+(p+1)A}-C\bigr)$ per unit volume. Supersymmetry requires that it does not depend on the position. With \eqref{C.2.4} and $C\to0$ far away,
+\begin{equation}
+	gC=\me^{(p+1)A-\tilde\Phi}-1=\me^{4A}-1 \label{C.2.5}
+\end{equation}
+for every $p$. Both the equation for $A$ and Gauss's law, the last equation in \eqref{C.2.1b}, then become
+\begin{equation}
+	\partial_m\partial_mA+(3-p)\,\partial_mA\,\partial_mA+(7-p)\,\partial_mA\,\partial_mB=0 \:. \label{C.2.6}
+\end{equation}
+With another ratio of tension and charge the two equations would contradict each other, as we saw for $p=3$.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The field strength has $\lvert F_{p+2}\rvert^2=-\me^{-2(p+1)A-2B}\,\partial_mC\,\partial_mC$, so $\mathcal DA=\mathscr E$ is, after multiplication by $\me^{2B}$,
+		\begin{equation*}
+			\partial_m\partial_mA+\partial_mA\,\partial_m\bigl[(p+1)A+(7-p)B-2\tilde\Phi\bigr]=\tfrac14g^2\,\me^{2\tilde\Phi-2(p+1)A}\,\partial_mC\,\partial_mC\eqs{1}4\,\partial_mA\,\partial_mA \:.
+		\end{equation*}
+		At (1) we inserted $\tilde\Phi=-(3-p)A$ and $g\,\partial_mC=4\,\me^{4A}\partial_mA$, and the exponentials cancel. The same $\tilde\Phi$ makes the square bracket $(7-p)(A+B)$, and
+		\begin{equation*}
+			\partial_m\partial_mA+(3-p)\,\partial_mA\,\partial_mA+(7-p)\,\partial_mA\,\partial_mB=0 \:.
+		\end{equation*}
+		In Gauss's law $(-G)^{1/2}=\me^{(p+1)A+(9-p)B}$, so
+		\begin{align*}
+			0&=\partial_m\bigl(\me^{-(p+1)A+(7-p)B}\,g\,\partial_mC\bigr)=4\,\partial_m\bigl(\me^{(3-p)A+(7-p)B}\,\partial_mA\bigr)\\
+			&=4\,\me^{(3-p)A+(7-p)B}\bigl[\partial_m\partial_mA+(3-p)\,\partial_mA\,\partial_mA+(7-p)\,\partial_mA\,\partial_mB\bigr] \:.
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+
+The transverse components of \eqref{C.2.1a} contain only the sum $u=A+B$,
+\begin{equation}
+	(7-p)\bigl(\partial_m\partial_nu-\partial_mu\,\partial_nu\bigr)+\delta_{mn}\bigl(\partial_k\partial_ku+(7-p)\,\partial_ku\,\partial_ku\bigr)=0 \:, \label{C.2.7}
+\end{equation}
+which is \eqref{13.8.8} for general $p$. For the same reason as there $u=0$, and so $B=-A$. The three terms in \eqref{C.2.6} now combine to $-\frac14\me^{4A}\,\partial_m\partial_m\me^{-4A}=0$. The function $H=\me^{-4A}$ is harmonic, and the four functions are
+\begin{subequations} \label{C.2.8}
+	\begin{align}
+		\dif s^2&=H^{-1/2}\,\eta_{ab}\dif x^a\dif x^b+H^{1/2}\,\dif y^m\dif y^m \:, \label{C.2.8a}\\*
+		\me^\Phi&=g\,H^{(3-p)/4} \:, \qquad C_{01\cdots p}=\frac1g\bigl(H^{-1}-1\bigr) \:, \qquad H=1+\frac{r_p^{7-p}}{r^{7-p}} \:. \label{C.2.8b}
+	\end{align}
+\end{subequations}
+The coefficient in $H$ is the one of \eqref{C.1.7}, since far from the branes $H^{\mp1/2}\simeq1\mp\frac12x$ has to agree with the field \eqref{C.1.8} emitted by the disk. The flux \eqref{13.3.12} through the sphere $S^{8-p}$ gives the same value, because $\kappa\tau_p=\kappa_{10}\mu_p$.
+
+Each part of \eqref{C.2.8} can be traced back to the string. The potential $x$ in $H=1+x$ is the propagator of a massless string in the $9-p$ transverse dimensions, with the tension as its coefficient. It receives no corrections of order $x^2$, although the field equations are not linear. The powers $H^{-1/2}$ along the branes and $H^{1/2}$ across them have opposite signs because the boundary of the worldsheet reflects the transverse fields with a minus sign. The power of the dilaton is the one for which neither the tension nor the R--R field is a source of $\tilde\Phi+(3-p)A$. In the Einstein metric $\me^{-\tilde\Phi/2}G_{MN}$ the two powers of $H$ are $-\frac{7-p}8$ and $\frac{p+1}8$, so both depend on $p$, and the string metric is the simpler one.
+
+As in \eqref{13.8.12}, any harmonic function $H(y)$ gives a solution, and stacks of branes at different positions remain at rest. For $p=3$ the fields \eqref{C.2.8} are those of the D3-branes. For other $p$ the dilaton is not constant, and the solution cannot be used down to $r=0$. The sphere has the radius $H^{1/4}r$, which for $r\ll r_p$ is $\propto r^{(p-3)/4}$. For $p>3$ it becomes shorter than the string length close to the branes. For $p<3$ the curvature becomes small there, but the coupling $\me^\Phi\propto r^{-(3-p)(7-p)/4}$ grows without bound, and closed string loops are important.
+
+\section{Branes with More Energy} \label{sec:C.3}
+
+The solution \eqref{C.2.8} has the smallest energy for its charge. When energy is added, the branes are at rest in one frame only, as in the hot gauge theory of section~\hyperref[sec:15.4]{\ref*{sec:15.4}}, and the metric can contain a different function for the time. The forces no longer cancel, and we cannot use a probe. The field equations have to be solved for
+\begin{equation}
+	\dif s^2=-\me^{2a}\,\dif t^2+\me^{2c}\,\dif x^i\dif x^i+G_{rr}\,\dif r^2+\mathcal R^2\,\dif\Omega_{8-p}^2 \:, \label{C.3.1}
+\end{equation}
+where $i=1,\dots,p$, and $a$, $c$, $G_{rr}$, $\mathcal R$ and $\Phi$ are functions of $r$.
+
+For each direction of the metric on which the fields do not depend, the left-hand side of \eqref{C.2.1a} is $-\mathcal D\ln\lvert G_{MM}\rvert^{1/2}$, and the sphere has its own curvature in addition. The equations are
+\begin{equation}
+	\mathcal Da=\mathcal Dc=\mathscr E \:, \qquad \mathcal D\tilde\Phi=-(3-p)\,\mathscr E \:, \qquad \mathcal D\ln\mathcal R=\frac{7-p}{\mathcal R^2}-\mathscr E \:. \label{C.3.2}
+\end{equation}
+The R--R field enters all of them through the same function $\mathscr E$, so there are three combinations in which it cancels,
+\begin{equation}
+	\mathcal D(a-c)=0 \:, \qquad \mathcal D\bigl(\tilde\Phi+(3-p)\,c\bigr)=0 \:, \qquad \mathcal D(\ln\mathcal R+c)=\frac{7-p}{\mathcal R^2} \:. \label{C.3.3}
+\end{equation}
+In the first we define $\me^{2(a-c)}=f$. If there is a horizon, $f$ vanishes there, so $\ln f$ is the solution of $\mathcal DX=0$ that diverges at the horizon and is zero far away. Every other radial solution that vanishes far away is a multiple of it. The dilaton and $\me^{2c}$ have to be finite and nonzero at the horizon, so $\tilde\Phi+(3-p)c$ is zero as before. With $H=\me^{-4c}$ this is again $\me^\Phi=gH^{(3-p)/4}$. For $p=0$ there is no direction $x^i$, and we define $c=-\tilde\Phi/3$. The third equation determines $\mathcal R$ and $f$, and the metric is
+\begin{equation}
+	\dif s^2=H^{-1/2}\bigl(-f\,\dif t^2+\dif x^i\dif x^i\bigr)+H^{1/2}\Bigl(\frac{\dif r^2}f+r^2\,\dif\Omega_{8-p}^2\Bigr) \:, \qquad f=1-\frac{r_0^{7-p}}{r^{7-p}} \:. \label{C.3.4}
+\end{equation}
+The function $f$ is that of a Schwarzschild black hole in the $9-p$ transverse dimensions and time. The constant of integration $r_0$ is the position of the horizon.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $(-G)^{1/2}\me^{-2\tilde\Phi}=\me^{a+pc-2\tilde\Phi}G_{rr}^{1/2}\mathcal R^{8-p}$ and the proper distance in units of $\mathcal R$ as the radial coordinate, $\dif\ell=G_{rr}^{1/2}\,\dif r/\mathcal R$, the operator $\mathcal D$ is
+		\begin{equation*}
+			\mathcal DX=\frac1{\Delta\,\mathcal R^2}\,\frac{\dif}{\dif\ell}\Bigl(\Delta\,\frac{\dif X}{\dif\ell}\Bigr) \:, \qquad \Delta=\me^{a+pc-2\tilde\Phi}\,\mathcal R^{\,n} \:, \qquad n=7-p \:.
+		\end{equation*}
+		In $\mathcal D\ln\Delta$ the coefficient of $\mathscr E$ is $1+p+2(3-p)-n=0$, so
+		\begin{equation*}
+			\frac{\dif}{\dif\ell}\Bigl(\Delta\,\frac{\dif\ln\Delta}{\dif\ell}\Bigr)=n^2\Delta \quad\Longrightarrow\quad \frac{\dif^2\Delta}{\dif\ell^2}=n^2\Delta \quad\Longrightarrow\quad \Delta\eqs{1}\tfrac12\,r_0^{\,n}\sinh n\ell \:.
+		\end{equation*}
+		At (1) we put the horizon, where $\me^a$ and therefore $\Delta$ vanish, at $\ell=0$, and called the constant $\frac12r_0^{\,n}$. The equation $\mathcal D\ln f=0$ is $\Delta\,\dif\ln f/\dif\ell=\text{constant}$, which gives a power of $\tanh(n\ell/2)$. At a smooth horizon $\me^a$ is proportional to the proper distance, and so to $\ell$. Therefore
+		\begin{equation*}
+			f=\tanh^2\frac{n\ell}2=1-\frac{r_0^{\,n}}{r^n} \:, \qquad\text{with}\quad r^n\equiv r_0^{\,n}\cosh^2\frac{n\ell}2 \:.
+		\end{equation*}
+		In this coordinate $\Delta=r^nf^{1/2}$ and $\dif r=rf^{1/2}\,\dif\ell$. With $\tilde\Phi=-(3-p)c$ the definition of $\Delta$ is $\Delta=f^{1/2}\bigl(\me^c\mathcal R\bigr)^n$. Therefore $\me^c\mathcal R=r$, or $\mathcal R=H^{1/4}r$, and $G_{rr}\,\dif r^2=\mathcal R^2\,\dif\ell^2=H^{1/2}\,\dif r^2/f$. With $\me^{2c}=H^{-1/2}$ and $\me^{2a}=f\,\me^{2c}$ the metric \eqref{C.3.1} is
+		\begin{equation*}
+			\dif s^2=H^{-1/2}\bigl(-f\,\dif t^2+\dif x^i\dif x^i\bigr)+H^{1/2}\Bigl(\frac{\dif r^2}f+r^2\,\dif\Omega_{8-p}^2\Bigr) \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+The charge now determines $H$. By Gauss's law the flux of $F_{p+2}$ through the sphere is the same at every radius and for every $r_0$. Its value is fixed by the number of branes, and we again express it by the length $r_p$ of \eqref{C.1.7}. The equation $\mathcal Dc=\mathscr E$ becomes, in the variable $v=r^{-(7-p)}$ with $f=1-r_0^{7-p}v$,
+\begin{equation}
+	\frac{\dif}{\dif v}\Bigl(f\,\frac{\dif\ln H}{\dif v}\Bigr)=-\frac{r_p^{2(7-p)}}{H^2} \:. \label{C.3.5}
+\end{equation}
+For $r_0=0$ the solution was $H=1+r_p^{7-p}v$. We therefore try $H=1+hv$ with another constant $h$, for which the left-hand side is $-h\,(h+r_0^{7-p})/H^2$. The equation is satisfied if
+\begin{equation}
+	h\,\bigl(h+r_0^{7-p}\bigr)=r_p^{2(7-p)} \:. \label{C.3.6}
+\end{equation}
+This $H$ is finite at the horizon and $H\to1$ far away, which fixes the two constants of integration. In terms of a parameter $\beta$ the result is
+\begin{equation}
+	H=1+\frac{r_0^{7-p}\sinh^2\beta}{r^{7-p}} \:, \qquad r_0^{7-p}\sinh\beta\cosh\beta=r_p^{7-p} \:, \qquad C_{01\cdots p}=\frac{\coth\beta}g\,\bigl(H^{-1}-1\bigr) \:. \label{C.3.7}
+\end{equation}
+The potential follows from the flux. It no longer cancels the energy of a probe, because $\coth\beta>1$ and because this energy now contains the factor $f^{1/2}$. The fields \eqref{C.3.4} and \eqref{C.3.7} with $\me^\Phi=gH^{(3-p)/4}$ were found by Horowitz and Strominger.\footnote{G. T. Horowitz and A. Strominger, Nucl. Phys. B360 (1991) 197.}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.72\textwidth]{figure/fig_C_2.pdf}
+	\caption{The redshift factor of D3-branes with the same charge. Blue: the solution \eqref{C.2.8a} of smallest energy. Red: branes with more energy, with the horizon at $r_0=0.8\,r_3$ and $1.2\,r_3$. Dashed: the first order \eqref{C.1.8}, given by the disk alone.}
+	\label{fig:C.2}
+\end{figure}
+
+Figure~\ref{fig:C.2} shows $-G_{00}=f/H^{1/2}$ for $p=3$. For fixed charge, the limit $r_0\to0$ requires $\beta\to\infty$, and $r_0^{7-p}\sinh^2\beta\to r_p^{7-p}$ leads back to \eqref{C.2.8}. In the opposite limit $r_0\gg r_p$ we have $H\simeq1$, and the metric is that of a Schwarzschild black hole times $p$ flat directions. The charge is then too small to matter.
+
+The mass is found far away, from the coefficients $c_t$ and $c_x$ of $-r^{-(7-p)}$ in the components $-G_{00}$ and $G_{ii}$ of the Einstein metric. The linear equation \eqref{13.8.14a}, with an arbitrary pressure along the branes in place of $-M/V_3$, gives
+\begin{equation*}
+	\frac M{V_p}=\frac{\Omega_{8-p}}{2\kappa^2}\bigl[(8-p)\,c_t+p\,c_x\bigr] \:, \qquad c_x=\frac{7-p}8\,r_0^{7-p}\sinh^2\beta \:, \qquad c_t=c_x+r_0^{7-p} \:.
+\end{equation*}
+The mass per unit volume is therefore
+\begin{equation}
+	\frac M{V_p}=\frac{\Omega_{8-p}}{2\kappa^2}\,r_0^{7-p}\bigl[(8-p)+(7-p)\sinh^2\beta\bigr]\simeq N\tau_p+\frac{(9-p)\,\Omega_{8-p}}{4\kappa^2}\,r_0^{7-p} \:, \label{C.3.8}
+\end{equation}
+where the last expression holds for $r_0\ll r_p$. The first term is the tension \eqref{C.1.7} of the $N$ branes, so $r_0^{7-p}$ measures the energy above the minimum. Near the horizon $f\simeq(7-p)(r-r_0)/r_0$, and with the period of the Euclidean time as in \eqref{15.4.7} we find
+\begin{equation}
+	T=\frac{f'(r_0)}{4\pi H(r_0)^{1/2}}=\frac{7-p}{4\pi r_0\cosh\beta} \:, \qquad \frac S{V_p}=\frac{2\pi}{\kappa^2}\,\Omega_{8-p}\,r_0^{8-p}\cosh\beta \:. \label{C.3.9}
+\end{equation}
+The entropy is $2\pi/\kappa^2$ times the area of the horizon in the Einstein metric. These quantities obey $\dif M=T\,\dif S$ when $r_0$ and $\beta$ change at fixed $N$, as the first law requires. For $p=3$ and $r_0\ll L$ we have $\cosh\beta\simeq L^2/r_0^2$ and $T=r_0/\pi L^2$, the temperature \eqref{15.4.7} of the black brane in $\mathrm{AdS}_5$.
+
+\section{Several Kinds of Branes} \label{sec:C.4}
+
+A single stack has no horizon of finite area when $r_0=0$. To obtain one we combine branes of different dimension, and we first ask when two kinds can be at rest next to each other. A D$p'$-brane in the field \eqref{C.2.8} of D$p$-branes, with $j$ spatial directions common to both, has the potential energy per unit volume
+\begin{equation}
+	\tau_{p'}\,g\,\me^{-\Phi}(-\det G_{ab})^{1/2}=\tau_{p'}\,H^{(p-3)/4}\,H^{-(1+j)/4}\,H^{(p'-j)/4}=\tau_{p'}\,H^{(\#{\rm ND}-4)/4} \:, \label{C.4.1}
+\end{equation}
+because $\#{\rm ND}=(p-j)+(p'-j)$. For $p'\neq p$ a brane without a gauge field on it does not couple to $C_{\textit{p+1}}$. There is no force for $\#{\rm ND}=4$, which is one of the numbers $0,4,8$ for which the open strings between the branes are supersymmetric (section~\hyperref[sec:13.4]{13.4}). For $\#{\rm ND}=8$ the R--R flux through the second brane is a source of its gauge field, so \eqref{C.4.1} is not the whole force. For parallel branes of the same kind $\#{\rm ND}=0$, and the potential $H^{-1}$ is canceled by $C$.
+
+The same number decides whether the solutions can be combined. The operator $\mathcal D$ acts on the logarithms of the metric components, and the sources $\mathscr E_i$ of different charges are added. If each metric component is a product of powers of the functions $H_i$, the logarithm is a sum, and the equations separate into one for each $H_i$, provided that $\mathscr E_i$ depends on the other functions only through the factor $G^{rr}$ that $\mathcal D$ contains as well. At fixed charge the additional factor is $H_j^{(\#{\rm ND}-4)/2}$, which is absent for $\#{\rm ND}=4$. The fields of several kinds of branes are then
+\begin{equation}
+	\lvert G_{MM}\rvert=\prod_iH_i^{-\epsilon_i(M)/2} \:, \qquad \me^\Phi=g\prod_iH_i^{(3-p_i)/4} \:, \label{C.4.2}
+\end{equation}
+where $\epsilon_i(M)=1$ if $x^M$ is along the branes of the kind $i$, and $-1$ if it is transverse to them. This holds if $\#{\rm ND}=4$ for each pair and if all $H_i$ depend only on the directions transverse to all branes.\footnote{G. Papadopoulos and P. K. Townsend, Phys. Lett. B380 (1996) 273; A. A. Tseytlin, Nucl. Phys. B475 (1996) 149. If one of the functions depends on the position along another brane, the equations no longer separate.}
+
+The case we need consists of $N_1$ D1-branes along $x^5$ and $N_5$ D5-branes along $x^5,\dots,x^9$, which have $\#{\rm ND}=4$. The direction $x^5$ is a circle of radius $R$, and $x^6,\dots,x^9$ form a torus of volume $(2\pi)^4V$. The D1-branes are points on the torus. At distances larger than its size only their average density $N_1/(2\pi)^4V$ is seen, so $H_1$ and $H_5$ are both functions of $r$ in the four dimensions $x^1,\dots,x^4$. The transverse space of the D1-branes is then effectively four-dimensional as well, and \eqref{C.1.7} becomes
+\begin{equation}
+	H_1=1+\frac{r_1^2}{r^2} \:, \qquad H_5=1+\frac{r_5^2}{r^2} \:, \qquad r_1^2=\frac{2\kappa^2N_1\tau_1}{(2\pi)^4V\cdot4\pi^2}=\frac{gN_1\alpha'^3}V \:, \qquad r_5^2=gN_5\alpha' \:. \label{C.4.3}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $r^2=x^ix^i$ and $i=1,\dots,4$ the fields \eqref{C.4.2} are
+		\begin{align*}
+			\dif s^2&=(H_1H_5)^{-1/2}\bigl[-\dif t^2+(\dif x^5)^2\bigr]+(H_1H_5)^{1/2}\,\dif x^i\dif x^i+\Bigl(\frac{H_1}{H_5}\Bigr)^{1/2}\sum_{m=6}^9(\dif x^m)^2 \:,\\
+			\me^{\tilde\Phi}&=H_1^{1/2}\,H_5^{-1/2} \:.
+		\end{align*}
+		The factors of $H_1$ and $H_5$ cancel in $(-G)^{1/2}\me^{-2\tilde\Phi}G^{rr}\propto r^3$, so
+		\begin{equation*}
+			\mathcal DX=\frac1{(H_1H_5)^{1/2}}\,\frac1{r^3}\,\frac{\dif}{\dif r}\Bigl(r^3\,\frac{\dif X}{\dif r}\Bigr) \:.
+		\end{equation*}
+		The D1-branes have the electric potential $gC_{05}=H_1^{-1}-1$, and
+		\begin{equation*}
+			\mathscr E_1=\frac14\,\me^{2\tilde\Phi}\,\frac{H_1H_5}{(H_1H_5)^{1/2}}\,\Bigl(\frac{\dif H_1^{-1}}{\dif r}\Bigr)^2=\frac1{4(H_1H_5)^{1/2}}\Bigl(\frac{H_1'}{H_1}\Bigr)^2 \:.
+		\end{equation*}
+		For the D5-branes $\mathscr E_5$ is the same expression with $H_5'/H_5$. The prefactor is that of $\mathcal D$ in both. The direction $x^5$ is along both kinds of branes and $x^6$ along the D5-branes only, so \eqref{C.2.1a} gives for the two
+		\begin{equation*}
+			-\tfrac14\,\mathcal D\ln(H_1H_5)=\mathscr E_1+\mathscr E_5 \:, \qquad \tfrac14\,\mathcal D\ln\frac{H_1}{H_5}=-\mathscr E_1+\mathscr E_5 \:.
+		\end{equation*}
+		Their sum and difference are $\mathcal D\ln H_i=-4\mathscr E_i$ for $i=1,5$, and therefore
+		\begin{equation*}
+			\frac1{r^3}\Bigl(r^3\,\frac{H_i'}{H_i}\Bigr)'=-\Bigl(\frac{H_i'}{H_i}\Bigr)^2 \quad\Longrightarrow\quad \bigl(r^3H_i'\bigr)'=0 \quad\Longrightarrow\quad H_i=1+\frac{r_i^2}{r^2} \:,
+		\end{equation*}
+		where $H_i\to1$ for $r\to\infty$.
+	\end{proof}
+\end{tcolorbox}
+
+With two functions the horizon at $r=0$ still has no area. A third charge is available without another kind of brane, because the strings on the branes can carry momentum along $x^5$. We find its field from a black hole without charge. A Schwarzschild black hole in the five dimensions $t,x^1,\dots,x^4$, extended along a line $z$, has the metric
+\begin{equation*}
+	\dif s^2=-\Bigl(1-\frac{r_0^2}{r^2}\Bigr)\dif t^2+\dif z^2+\Bigl(1-\frac{r_0^2}{r^2}\Bigr)^{-1}\dif r^2+r^2\,\dif\Omega_3^2 \:,
+\end{equation*}
+the case $p=5$, $\beta=0$ of \eqref{C.3.4}, where $z$ is one of the directions $x^i$. A boost along $z$, $t\to t\cosh\gamma-z\sinh\gamma$ and $z\to z\cosh\gamma-t\sinh\gamma$, leaves $-\dif t^2+\dif z^2$ unchanged and gives a black hole that moves with the momentum $\propto r_0^2\sinh\gamma\cosh\gamma$,
+\begin{equation}
+	-\dif t^2+\dif z^2+\frac{r_0^2}{r^2}\bigl(\cosh\gamma\,\dif t-\sinh\gamma\,\dif z\bigr)^2 \:\longrightarrow\: -\dif t^2+\dif z^2+K\,(\dif t-\dif z)^2 \:, \qquad K=\frac{r_{\rm P}^2}{r^2} \:. \label{C.4.4}
+\end{equation}
+The arrow is the limit $r_0\to0$, $\gamma\to\infty$ with $r_0\sinh\gamma=r_{\rm P}$ fixed, in which the rest mass goes to zero and only a wave with the speed of light remains. On a circle of radius $R$ its momentum is $n/R$ with an integer $n$. The energy per unit volume is the same number, and the linear Einstein equation $\partial^2h_{00}=-2\kappa^2T_{00}$ gives
+\begin{equation}
+	r_{\rm P}^2=\frac{2\kappa^2}{4\pi^2}\,\frac{n/R}{2\pi R\,(2\pi)^4V}=\frac{g^2n\,\alpha'^4}{R^2V} \:. \label{C.4.5}
+\end{equation}
+It contains $g^2$ where $r_1^2$ and $r_5^2$ contain $g$, because the energy of the momentum does not depend on the coupling and the mass of a D-brane is $\propto1/g$. Boosts and dualities also provide a second way to the solutions of section~\ref{sec:C.3}. T-duality along $z$ turns momentum into the winding of strings, and S-duality and further T-dualities turn the strings into D$p$-branes with $p\geq1$, whose charge parameter $\beta$ is the boost $\gamma$. For D0-branes the boost is along the eleventh dimension of section~\hyperref[sec:14.2]{14.2}.
+
+The wave can be put on the branes. In the metric of the D1-D5 system we replace $-\dif t^2+(\dif x^5)^2$ by \eqref{C.4.4} with $z=x^5$. The determinant of this block does not change, so the operator $\mathcal D$ and the sources of $H_1$ and $H_5$ stay the same, and $K$ has to satisfy the Laplace equation. The ten-dimensional string metric of $N_1$ D1-branes, $N_5$ D5-branes and $n$ units of momentum is
+\begin{align}
+	\dif s^2&=(H_1H_5)^{-1/2}\bigl[-\dif t^2+(\dif x^5)^2+K(\dif t-\dif x^5)^2\bigr] \notag\\
+	&\qquad+(H_1H_5)^{1/2}\bigl(\dif r^2+r^2\,\dif\Omega_3^2\bigr)+\Bigl(\frac{H_1}{H_5}\Bigr)^{1/2}\sum_{m=6}^9(\dif x^m)^2 \:, \label{C.4.6}
+\end{align}
+with the dilaton and the R--R field strength
+\begin{equation}
+	\me^\Phi=g\Bigl(\frac{H_1}{H_5}\Bigr)^{1/2} \:, \qquad F_{i05}=\frac1g\,\partial_iH_1^{-1} \:, \qquad F_{ijk}=\frac1g\,\epsilon_{ijkl}\,\partial_lH_5 \:. \label{C.4.7}
+\end{equation}
+The last expression is the magnetic field of the D5-branes. Its flux through $S^3$ is $4\pi^2r_5^2/g=2\kappa_{10}^2N_5\mu_5$, as \eqref{13.3.12} requires. The fields \eqref{C.4.6} and \eqref{C.4.7} satisfy all components of the ten-dimensional field equations \eqref{C.2.1}, for any three harmonic functions $H_1$, $H_5$ and $K$ of $x^1,\dots,x^4$.
+
+\section{A Black Hole in Five Dimensions} \label{sec:C.5}
+
+An observer who cannot resolve the circle and the torus sees a point at $r=0$ in the five dimensions $t,x^1,\dots,x^4$. The metric for this observer is found by the reduction of section~\hyperref[sec:8.1]{8.1}, applied to $x^5$ and to the four directions of the torus. The off-diagonal component $G_{t5}$ becomes a gauge field. Its charge is the momentum $n$, while the charges $N_1$ and $N_5$ belong to gauge fields that come from the R--R field. The dilaton in five dimensions contains the volume of the compact space,
+\begin{equation}
+	\me^{-2\Phi_5}=\me^{-2\tilde\Phi}\,(G_{55})^{1/2}\,\frac{H_1}{H_5}=(G_{55})^{1/2} \:, \qquad G_{55}=\frac{1+K}{(H_1H_5)^{1/2}} \:, \label{C.5.1}
+\end{equation}
+and $\me^{-4\Phi_5/3}$ times the five-dimensional string metric is the Einstein metric, by \eqref{3.7.22} and \eqref{3.7.24} with $D=5$. The result is
+\begin{equation}
+	\dif s_5^2=-\lambda^{-2/3}\,\dif t^2+\lambda^{1/3}\bigl(\dif r^2+r^2\,\dif\Omega_3^2\bigr) \:, \qquad \lambda=\Bigl(1+\frac{r_1^2}{r^2}\Bigr)\Bigl(1+\frac{r_5^2}{r^2}\Bigr)\Bigl(1+\frac{r_{\rm P}^2}{r^2}\Bigr) \:. \label{C.5.2}
+\end{equation}
+The three charges enter this metric in the same way, although in ten dimensions they belong to strings, five-dimensional objects and waves. The dualities exchange them, and the five-dimensional Einstein metric does not change under dualities. For $r_1=r_5=r_{\rm P}$ the circle, the torus and the dilaton are constant, and \eqref{C.5.2} is $-H^{-2}\dif t^2+H\,\dif x^i\dif x^i$, the extremal Reissner--Nordstr\"om metric in five dimensions. Each charge supplies one of the three factors $H^{-2/3}$ in $H^{-2}$.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In the form \eqref{8.1.2} the block of $t$ and $x^5$ in the metric \eqref{C.4.6} is $G_{55}(\dif x^5+A_t\dif t)^2+G^{(5)}_{tt}\dif t^2$ with
+		\begin{align*}
+			A_t&=\frac{G_{t5}}{G_{55}}=-\frac K{1+K} \:,\\
+			G^{(5)}_{tt}&=G_{tt}-\frac{G_{t5}^2}{G_{55}}=\frac1{(H_1H_5)^{1/2}}\Bigl(-1+K-\frac{K^2}{1+K}\Bigr)=-\frac1{(H_1H_5)^{1/2}(1+K)} \:.
+		\end{align*}
+		Since $A_t\simeq-r_{\rm P}^2/r^2$ far away, it is the Coulomb potential of the momentum. By \eqref{C.5.1} the factor $\me^{-4\Phi_5/3}$ is $(G_{55})^{1/3}=(1+K)^{1/3}(H_1H_5)^{-1/6}$. The two components become
+		\begin{align*}
+			(1+K)^{1/3}(H_1H_5)^{-1/6}\,G^{(5)}_{tt}&=-\bigl[H_1H_5(1+K)\bigr]^{-2/3} \:,\\
+			(1+K)^{1/3}(H_1H_5)^{-1/6}\,(H_1H_5)^{1/2}&=\bigl[H_1H_5(1+K)\bigr]^{1/3} \:.
+		\end{align*}
+		With $\lambda=H_1H_5(1+K)$ the Einstein metric is therefore
+		\begin{equation*}
+			\dif s_5^2=-\lambda^{-2/3}\,\dif t^2+\lambda^{1/3}\bigl(\dif r^2+r^2\,\dif\Omega_3^2\bigr) \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+Newton's constant in five dimensions follows from \eqref{13.3.22} and \eqref{8.1.12} with the volume $2\pi R\,(2\pi)^4V$,
+\begin{equation}
+	G_5=\frac{\pi g^2\alpha'^4}{4VR} \:. \label{C.5.3}
+\end{equation}
+Far away $-G_{tt}\simeq1-\frac23(r_1^2+r_5^2+r_{\rm P}^2)/r^2$. The Newtonian potential of a mass $M$ in five dimensions is $-G_{tt}=1-8G_5M/3\pi r^2$, and with \eqref{C.4.3}, \eqref{C.4.5} and \eqref{C.5.3} the mass is
+\begin{equation}
+	M=\frac{\pi}{4G_5}\bigl(r_1^2+r_5^2+r_{\rm P}^2\bigr)=\frac{N_1R}{g\alpha'}+\frac{N_5RV}{g\alpha'^3}+\frac nR \:. \label{C.5.4}
+\end{equation}
+These are the masses of the D1-branes, of the D5-branes and of the momentum, without any binding energy, because the three constituents exert no force on each other.
+
+The horizon is at $r=0$, where each factor in $\lambda$ grows like $r^{-2}$. The sphere $S^3$ has the radius $\lambda^{1/6}r\to(r_1r_5r_{\rm P})^{1/3}$, and with the unit area $2\pi^2$ the area of the horizon is
+\begin{equation}
+	A_{\rm h}=2\pi^2\,\lim_{r\to0}\,r^3\lambda^{1/2}=2\pi^2\,r_1r_5r_{\rm P} \:. \label{C.5.5}
+\end{equation}
+If one of the three charges is zero, $r^3\lambda^{1/2}\propto r$ and the area vanishes. The solution with all three charges has the temperature $T=0$. We understand it as the limit $T\to0$ at fixed charges, in which the area stays finite. The entropy \eqref{15.4.8} is
+\begin{equation}
+	S=\frac{A_{\rm h}}{4G_5}=\frac{2\pi^2VR}{\pi g^2\alpha'^4}\Bigl(\frac{gN_1\alpha'^3}V\cdot gN_5\alpha'\cdot\frac{g^2n\alpha'^4}{R^2V}\Bigr)^{1/2}=2\pi\,(N_1N_5n)^{1/2} \:. \label{C.5.6}
+\end{equation}
+The coupling $g$, the radius $R$ and the volume $V$ have canceled, and the entropy depends only on the three integers.\footnote{A. Strominger and C. Vafa, Phys. Lett. B379 (1996) 99, for a related black hole; C. G. Callan and J. M. Maldacena, Nucl. Phys. B472 (1996) 591.}
+
+The scalars stay finite at the horizon as well. There
+\begin{equation}
+	\me^\Phi\to g\,\frac{r_1}{r_5}=g\Bigl(\frac{N_1\alpha'^2}{N_5V}\Bigr)^{1/2} \:, \qquad R\,(G_{55})^{1/2}\to\frac{R\,r_{\rm P}}{(r_1r_5)^{1/2}} \:, \qquad V\,\frac{H_1}{H_5}\to\frac{N_1}{N_5}\,\alpha'^2 \:, \label{C.5.7}
+\end{equation}
+for the string coupling, the radius of the circle and the volume of the torus in units of $(2\pi)^4$, all in the string metric. The volume at the horizon does not depend on its value $V$ far away. Figure~\ref{fig:C.3} shows the three functions for one choice of the charges. The D1-branes and the D5-branes drive the volume in opposite directions. One kind alone would drive it to infinity or to zero, and with both kinds it stops at the value \eqref{C.5.7}. The circle is contracted by the tension of the branes and expanded by the momentum, and it has a finite radius for the same reason.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.72\textwidth]{figure/fig_C_3.pdf}
+	\caption{The radius of the circle (black) and of the torus (blue) in units of their values far away, and the string coupling in units of $g$ (red), for $r_1=2\,r_5$ and $r_{\rm P}=4\,r_5$. For $r\to0$ they approach the values \eqref{C.5.7}.}
+	\label{fig:C.3}
+\end{figure}
+
+The solution can be used where the two expansions of string theory are good. The field equations \eqref{C.2.1} are the first order in $\alpha'$, and the next terms contain more powers of the curvature. Near $r=0$ the string metric \eqref{C.4.6} has a three-sphere of the constant radius $(r_1r_5)^{1/2}$, and $t,x^5,r$ form a space of constant negative curvature with the same radius. Loops of closed strings are suppressed by $\me^{2\Phi}$, which is largest or smallest at the horizon. The conditions are therefore
+\begin{equation}
+	\frac{r_1r_5}{\alpha'}=g\,\Bigl(\frac{N_1N_5\alpha'^2}V\Bigr)^{1/2}\gg1 \:, \qquad g\ll1 \:, \qquad g\,\Bigl(\frac{N_1\alpha'^2}{N_5V}\Bigr)^{1/2}\ll1 \:. \label{C.5.8}
+\end{equation}
+For $V\sim\alpha'^2$ and $N_1\sim N_5\sim N$ they are $gN\gg1$ and $g\ll1$, as for the D3-branes, so the charges have to be large. The circle at the horizon also has to be longer than the string length, which by \eqref{C.5.7} is the case for sufficiently large $n$.
+
+Two more assumptions entered. The D1-branes were spread evenly over the torus and the momentum evenly along the circle. For the D1-branes this can be justified. At a small distance $\varepsilon$ from $r=0$ they still have a uniform field at $r\gg\varepsilon$, because the parts of the field that vary over the torus decrease faster with $r$, and in the limit $\varepsilon\to0$ the field is uniform everywhere.\footnote{S. Surya and D. Marolf, Phys. Rev. D58 (1998) 124013.} For the momentum it is an assumption, since a wave whose amplitude varies along the circle is also a solution. The absence of a force between the constituents rests on supersymmetry. It was needed to choose the ansatz, whereas the fields \eqref{C.4.6} and \eqref{C.4.7} solve the field equations independently of this argument.
+
+\section{The Supersymmetry of the D3-Brane} \label{sec:C.6}
+
+The solution \eqref{C.2.8} rests on the assumption that parallel branes exert no force on each other. We justified it by the 16 supersymmetries \eqref{13.2.5} that the boundary condition of the open string leaves unbroken. If this is consistent, the field of the branes must be invariant under the same 16 supersymmetries. For the D3-branes we can test it with the supergravity equations alone, which do not refer to the worldsheet.
+
+An isometry is a vector field for which the variation of the metric vanishes, and a supersymmetry of a background is a spinor field $\epsilon(x)$ for which the variation of all fields vanishes. The variations of the bosonic fields contain a fermion in each term, so in a classical background they are zero. The conditions come from the fermions. In the Type IIB theory these are two gravitinos and two dilatinos, which are combined into one complex gravitino $\psi_M$ and one complex dilatino. The variation of the dilatino contains only $\partial_M\Phi$, $\partial_MC_{\textit 0}$ and the three-form field strengths, which are all zero for D3-branes. What remains is the variation of the gravitino,\footnote{J. H. Schwarz, Nucl. Phys. B226 (1983) 269. The factor $g$ belongs to the normalization of $F_{\textit 5}$ in \eqref{13.8.6}.}
+\begin{equation}
+	\delta\psi_M=\nabla_M\epsilon+\frac{\mi g}{16}\,{\not\!F}_{\textit 5}\,\Gamma_M\epsilon=0 \:, \qquad {\not\!F}_{\textit 5}=\frac1{5!}\,F_{N_1\cdots N_5}\Gamma^{N_1\cdots N_5} \:, \qquad \Gamma_{11}\epsilon=\epsilon \:. \label{C.6.1}
+\end{equation}
+A solution $\epsilon$ is called a Killing spinor. The complex spinor with $\Gamma_{11}\epsilon=\epsilon$ has 16 complex components, the 32 supersymmetries of the Type IIB theory. In flat space without a field all constant spinors are solutions. In the background of the branes both terms in \eqref{C.6.1} depend on the position, and they have to cancel each other, as gravity and the R--R field do in the force on a probe.
+
+With $p=3$ and the magnetic part required by $*F_{\textit 5}=F_{\textit 5}$, the background is
+\begin{subequations} \label{C.6.2}
+	\begin{align}
+		\dif s^2&=\me^{2A}\,\eta_{ab}\dif x^a\dif x^b+\me^{2B}\,\dif y^m\dif y^m \:, \qquad \me^{-4A}=\me^{4B}=H \:, \qquad \me^\Phi=g \:, \label{C.6.2a}\\
+		gF_{\textit 5}&=(1+*)\,\dif(H^{-1})\wedge\dif x^0\wedge\dif x^1\wedge\dif x^2\wedge\dif x^3 \:, \label{C.6.2b}
+	\end{align}
+\end{subequations}
+the solution \eqref{13.8.10}. We calculate the two terms in \eqref{C.6.1} one after the other.
+
+\subsection*{The Two Terms}
+
+A spinor is defined with respect to a local inertial frame. We take the frame $e^{\hat a}=\me^A\dif x^a$ and $e^{\hat m}=\me^B\dif y^m$, where indices with a hat belong to the frame and $\Gamma^{\hat M}$ are the constant Dirac matrices of flat space. From point to point the frame is rotated and boosted, and $\nabla_M\epsilon=\partial_M\epsilon+\frac14\,\omega_{M\hat A\hat B}\Gamma^{\hat A}\Gamma^{\hat B}\epsilon$ contains this change through the connection \eqref{13.8.7a},
+\begin{equation}
+	\omega^{\hat a}{}_{\hat m}=\me^{-B}\,\partial_mA\,e^{\hat a} \:, \qquad \omega^{\hat m}{}_{\hat n}=\me^{-B}\bigl(\partial_nB\,e^{\hat m}-\partial_mB\,e^{\hat n}\bigr) \:, \qquad \omega^{\hat a}{}_{\hat b}=0 \:. \label{C.6.3}
+\end{equation}
+\noindent The first component is a boost or a rotation of the directions along the branes with the direction $y^m$, because the redshift factor $\me^A$ depends on $y^m$. For spinors it means
+\begin{subequations} \label{C.6.4}
+	\begin{align}
+		\nabla_a\epsilon&=\partial_a\epsilon-\frac18\,H^{-3/2}\,\partial_mH\,\Gamma_{\hat a}\Gamma^{\hat m}\epsilon \:, \label{C.6.4a}\\
+		\nabla_m\epsilon&=\partial_m\epsilon+\frac1{8H}\bigl(\partial_nH\,\Gamma^{\hat m}\Gamma^{\hat n}-\partial_mH\bigr)\epsilon \:. \label{C.6.4b}
+	\end{align}
+\end{subequations}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In \eqref{C.6.3} the coefficients of $\dif x^a$ and $\dif y^k$, with both frame indices lowered, are
+		\begin{equation*}
+			\omega_{a\,\hat a\hat m}=\eta_{aa}\,\me^{A-B}\,\partial_mA\quad(\text{no sum over }a) \:, \qquad
+			\omega_{k\,\hat m\hat n}=\delta_{km}\,\partial_nB-\delta_{kn}\,\partial_mB \:.
+		\end{equation*}
+		Each pair of different indices appears twice in $\omega_{M\hat A\hat B}\Gamma^{\hat A}\Gamma^{\hat B}$, so
+		\begin{align*}
+			\tfrac14\,\omega_{a\hat A\hat B}\Gamma^{\hat A}\Gamma^{\hat B}&=\tfrac12\,\me^{A-B}\,\partial_mA\;\eta_{aa}\Gamma^{\hat a}\Gamma^{\hat m}\eqs{1}-\frac18\,H^{-3/2}\,\partial_mH\,\Gamma_{\hat a}\Gamma^{\hat m} \:,\\
+			\tfrac14\,\omega_{k\hat m\hat n}\Gamma^{\hat m}\Gamma^{\hat n}&=\tfrac14\bigl(\partial_nB\,\Gamma^{\hat k}\Gamma^{\hat n}-\partial_nB\,\Gamma^{\hat n}\Gamma^{\hat k}\bigr)
+			\eqs{2}\tfrac12\bigl(\partial_nB\,\Gamma^{\hat k}\Gamma^{\hat n}-\partial_kB\bigr)\\
+			&\eqs{1}\frac1{8H}\bigl(\partial_nH\,\Gamma^{\hat k}\Gamma^{\hat n}-\partial_kH\bigr) \:.
+		\end{align*}
+		At (1), $\me^{A-B}=H^{-1/2}$ and $\partial_mB=-\partial_mA=\frac1{4H}\,\partial_mH$. At (2), $\Gamma^{\hat n}\Gamma^{\hat k}=2\delta^{nk}-\Gamma^{\hat k}\Gamma^{\hat n}$. With the derivatives $\partial_a\epsilon$ and $\partial_k\epsilon$ these are
+		\begin{equation*}
+			\nabla_a\epsilon=\partial_a\epsilon-\frac18\,H^{-3/2}\,\partial_mH\,\Gamma_{\hat a}\Gamma^{\hat m}\epsilon \:, \qquad
+			\nabla_k\epsilon=\partial_k\epsilon+\frac1{8H}\bigl(\partial_nH\,\Gamma^{\hat k}\Gamma^{\hat n}-\partial_kH\bigr)\epsilon \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+The second term in \eqref{C.6.1} contains the electric and the magnetic part of $F_{\textit 5}$. The self-duality of the field and the chirality of $\epsilon$ belong together. On a spinor of positive chirality the two parts contribute equally, and on one of negative chirality they cancel,
+\begin{equation}
+	{\not\!F}_{\textit 5}={\not\!F}_{\rm el}\,(1-\Gamma_{11}) \:, \qquad {\not\!F}_{\textit 5}\,\Gamma_M\epsilon={\not\!F}_{\rm el}\,\Gamma_M(1+\Gamma_{11})\epsilon=2\,{\not\!F}_{\rm el}\,\Gamma_M\epsilon \:. \label{C.6.5}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We take five different frame indices $A_1,\dots,A_5$ and call the other five $B_1,\dots,B_5$. In $\Gamma_{11}=\Gamma^{\hat0}\cdots\Gamma^{\hat9}$ the ten matrices anticommute, so they can be put into the order $A_1\cdots A_5B_1\cdots B_5$ with the sign $\epsilon_{A_1\cdots B_5}$, where $\epsilon_{\hat0\cdots\hat9}=1$:
+		\begin{align*}
+			\Gamma^{A_1\cdots A_5}\,\Gamma_{11}&=\epsilon_{A_1\cdots B_5}\,\Gamma^{A_1\cdots A_5}\,\Gamma^{A_1\cdots A_5}\,\Gamma^{B_1\cdots B_5}
+			\eqs{1}\epsilon_{A_1\cdots B_5}\,\eta^{A_1A_1}\cdots\eta^{A_5A_5}\,\Gamma^{B_1\cdots B_5}\\
+			&\eqs{2}-\epsilon_{A_1\cdots B_5}\,\Gamma_{B_1\cdots B_5}\eqs{2}\epsilon^{A_1\cdots B_5}\,\Gamma_{B_1\cdots B_5} \:.
+		\end{align*}
+		At (1), we reversed the second product with $5\cdot4/2=10$ exchanges and used $(\Gamma^A)^2=\eta^{AA}$. At (2), the product of all ten $\eta^{AA}$ is $-1$. Now we insert the magnetic part $F_{\rm mag}=*F_{\rm el}$,
+		\begin{align*}
+			{\not\!F}_{\rm mag}&=\frac1{5!}\,\frac1{5!}\,\epsilon_{A_1\cdots A_5B_1\cdots B_5}\,F_{\rm el}^{B_1\cdots B_5}\,\Gamma^{A_1\cdots A_5}\\
+			&\eqs{3}-\frac1{5!}\,F_{\rm el}^{B_1\cdots B_5}\,\frac1{5!}\,\epsilon_{B_1\cdots B_5A_1\cdots A_5}\,\Gamma^{A_1\cdots A_5}
+			=-\frac1{5!}\,F_{\rm el}^{B_1\cdots B_5}\,\Gamma_{B_1\cdots B_5}\,\Gamma_{11}=-{\not\!F}_{\rm el}\,\Gamma_{11} \:.
+		\end{align*}
+		At (3), the exchange of two blocks of five indices gives $(-1)^{25}=-1$. With $\Gamma_{11}\Gamma_M=-\Gamma_M\Gamma_{11}$ the sum of the two parts is
+		\begin{equation*}
+			{\not\!F}_{\textit 5}={\not\!F}_{\rm el}+{\not\!F}_{\rm mag}={\not\!F}_{\rm el}\,(1-\Gamma_{11}) \:, \qquad
+			{\not\!F}_{\textit 5}\,\Gamma_M\epsilon={\not\!F}_{\rm el}\,\Gamma_M(1+\Gamma_{11})\epsilon=2\,{\not\!F}_{\rm el}\,\Gamma_M\epsilon \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The electric part has the frame components $gF_{\hat m\hat0\hat1\hat2\hat3}=\me^{-4A-B}\,\partial_mH^{-1}=-H^{-5/4}\,\partial_mH$, and
+\begin{equation}
+	g\,{\not\!F}_{\rm el}=-H^{-5/4}\,\partial_mH\,\Gamma^{\hat0\hat1\hat2\hat3}\,\Gamma^{\hat m} \:. \label{C.6.6}
+\end{equation}
+The index $\hat m$ passes four others without a sign, and the $5!$ orderings of the indices cancel the factor $1/5!$ in \eqref{C.6.1}.
+
+\subsection*{The Killing Spinors}
+
+Both terms contain $\partial_mH\,\Gamma^{\hat m}$, and the second one also the four matrices along the branes. With the matrix $P$ of \eqref{13.8.21},
+\begin{equation}
+	P=\mi\,\Gamma^{\hat0\hat1\hat2\hat3} \:, \qquad P^2=1 \:, \label{C.6.7}
+\end{equation}
+\eqref{C.6.1} becomes, for any $\epsilon$ with $\Gamma_{11}\epsilon=\epsilon$,
+\begin{subequations} \label{C.6.8}
+	\begin{align}
+		\delta\psi_a&=\partial_a\epsilon-\frac18\,H^{-3/2}\,\partial_mH\,\Gamma_{\hat a}\Gamma^{\hat m}\,(1+P)\,\epsilon=0 \:, \label{C.6.8a}\\
+		\delta\psi_m&=\partial_m\epsilon+\frac1{8H}\bigl[\partial_nH\,\Gamma^{\hat m}\Gamma^{\hat n}\,(1+P)-\partial_mH\,(1+2P)\bigr]\epsilon=0 \:. \label{C.6.8b}
+	\end{align}
+\end{subequations}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With \eqref{C.6.5} and \eqref{C.6.6} the second term of $\delta\psi_M$ is
+		\begin{equation*}
+			\frac{\mi g}8\,{\not\!F}_{\rm el}\,\Gamma_M\epsilon=-\frac18\,H^{-5/4}\,\partial_nH\,P\,\Gamma^{\hat n}\,\Gamma_M\epsilon \:.
+		\end{equation*}
+		$P$ is a product of four matrices. It commutes with $\Gamma^{\hat n}$, which is not among them, and anticommutes with $\Gamma_{\hat a}$, which is. For the directions along the branes $\Gamma_a=\me^A\,\Gamma_{\hat a}=H^{-1/4}\,\Gamma_{\hat a}$, and
+		\begin{equation*}
+			-\frac18\,H^{-3/2}\,\partial_nH\,P\,\Gamma^{\hat n}\Gamma_{\hat a}\,\epsilon=-\frac18\,H^{-3/2}\,\partial_nH\,\Gamma_{\hat a}\Gamma^{\hat n}\,P\,\epsilon \:.
+		\end{equation*}
+		For the transverse ones $\Gamma_m=H^{1/4}\,\Gamma_{\hat m}$, and
+		\begin{equation*}
+			-\frac1{8H}\,\partial_nH\,P\,\Gamma^{\hat n}\Gamma^{\hat m}\,\epsilon=\frac1{8H}\bigl(\partial_nH\,\Gamma^{\hat m}\Gamma^{\hat n}-2\,\partial_mH\bigr)P\,\epsilon \:.
+		\end{equation*}
+		We add the covariant derivatives \eqref{C.6.4}:
+		\begin{align*}
+			\delta\psi_a&=\partial_a\epsilon-\frac18\,H^{-3/2}\,\partial_mH\,\Gamma_{\hat a}\Gamma^{\hat m}\,(1+P)\,\epsilon \:,\\
+			\delta\psi_m&=\partial_m\epsilon+\frac1{8H}\bigl[\partial_nH\,\Gamma^{\hat m}\Gamma^{\hat n}\,(1+P)-\partial_mH\,(1+2P)\bigr]\epsilon \:. \qedhere
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+\noindent In both equations the terms that mix the directions contain the factor $1+P$. This is the cancellation between gravity and the R--R field, and it takes place for $P\epsilon=-\epsilon$. The translations along the branes are symmetries, so we look for a spinor that does not depend on $x^a$. Then \eqref{C.6.8a} requires $P\epsilon=-\epsilon$, because $(\partial_mH\,\Gamma^{\hat m})^2=\partial_mH\,\partial_mH$ is not zero. The other equation is $\partial_m\epsilon=-\frac18\,\partial_m(\ln H)\,\epsilon$, with the solution
+\begin{equation}
+	\epsilon=H^{-1/8}\,\epsilon_0 \:, \qquad \Gamma_{11}\epsilon_0=\epsilon_0 \:, \qquad \mi\,\Gamma^{\hat0\hat1\hat2\hat3}\,\epsilon_0=-\epsilon_0 \:, \label{C.6.9}
+\end{equation}
+where $\epsilon_0$ is constant.\footnote{M. J. Duff and J. X. Lu, Phys. Lett. B273 (1991) 409.} The function is $H^{-1/8}=\me^{A/2}$, the square root of the redshift factor. Two supersymmetries give a translation, and the product of two spinors \eqref{C.6.9} is $\propto\me^A$, as the frame component of a constant vector $\partial_t$ must be.
+
+The last condition in \eqref{C.6.9} halves the number of components. $P$ commutes with $\Gamma_{11}$, and on the 16 components with $\Gamma_{11}=1$ its trace is zero, because a product of different Dirac matrices has no trace:
+\begin{equation*}
+	\operatorname{tr}\bigl[\tfrac12(1+\Gamma_{11})P\bigr]=\tfrac{\mi}2\operatorname{tr}\Gamma^{\hat0\hat1\hat2\hat3}+\tfrac{\mi}2\operatorname{tr}\bigl(\Gamma_{11}\Gamma^{\hat0\hat1\hat2\hat3}\bigr)=0 \:.
+\end{equation*}
+The eigenvalues $+1$ and $-1$ of $P$ therefore occur 8 times each. The spinor $\epsilon_0$ has 8 complex or 16 real components, and half of the 32 supersymmetries are unbroken. We did not use the form of $H$. Several stacks of D3-branes at rest, with the function \eqref{13.8.12}, have the same 16 supersymmetries, as the absence of a force requires. Close to a single stack $H\to L^4/r^4$, and \eqref{C.6.8} has 16 more solutions \eqref{13.8.24}, which depend on $x^a$ and have $P\epsilon\neq-\epsilon$.
+
+\subsection*{Comparison with the Worldsheet}
+
+On the worldsheet the unbroken supersymmetries are $Q+\beta_\perp\tilde Q$. A general supersymmetry has a real parameter $\epsilon_{\rm L}$ for the charges $Q$ of the left-movers and $\epsilon_{\rm R}$ for the charges $\tilde Q$ of the right-movers, and it is unbroken if
+\begin{equation}
+	\epsilon_{\rm L}^{\rm T}Q+\epsilon_{\rm R}^{\rm T}\tilde Q=\epsilon_{\rm L}^{\rm T}\bigl(Q+\beta_\perp\tilde Q\bigr) \quad\Longleftrightarrow\quad \epsilon_{\rm L}=\beta_\perp\epsilon_{\rm R} \:. \label{C.6.10}
+\end{equation}
+The step from the first to the second form uses that $\beta_\perp$ is orthogonal. In supergravity the two parameters are the real and the imaginary part of $\epsilon=\epsilon_{\rm L}+\mi\epsilon_{\rm R}$, and for the D3-brane \eqref{C.6.10} is the same condition as $P\epsilon=-\epsilon$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In a Majorana basis $\Gamma^{\hat0\hat1\hat2\hat3}$ is real, and $P\epsilon=-\epsilon$ is $\Gamma^{\hat0\hat1\hat2\hat3}\epsilon=\mi\epsilon$. Its real and imaginary parts are
+		\begin{equation*}
+			\Gamma^{\hat0\hat1\hat2\hat3}\epsilon_{\rm L}=-\epsilon_{\rm R} \:, \qquad \Gamma^{\hat0\hat1\hat2\hat3}\epsilon_{\rm R}=\epsilon_{\rm L} \:.
+		\end{equation*}
+		Each follows from the other because $(\Gamma^{\hat0\hat1\hat2\hat3})^2=-1$. On the worldsheet side, with $\beta_m=\Gamma^m\Gamma_{11}$,
+		\begin{align*}
+			\beta_\perp=\beta_4\beta_5\cdots\beta_9\eqs{1}(-1)^3\,\Gamma^4\Gamma^5\cdots\Gamma^9\eqs{2}\Gamma^{\hat0\hat1\hat2\hat3}\,\Gamma_{11} \:.
+		\end{align*}
+		At (1), each of the three pairs is $\beta_m\beta_n=-\Gamma^m\Gamma^n$. At (2), $\Gamma^{\hat0\hat1\hat2\hat3}\,\Gamma_{11}=(\Gamma^{\hat0\hat1\hat2\hat3})^2\,\Gamma^4\cdots\Gamma^9$. Since $\Gamma_{11}\epsilon_{\rm R}=\epsilon_{\rm R}$,
+		\begin{equation*}
+			\beta_\perp\epsilon_{\rm R}=\Gamma^{\hat0\hat1\hat2\hat3}\,\epsilon_{\rm R}=\epsilon_{\rm L} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent For anti-D3-branes $F_{\textit 5}\to-F_{\textit 5}$ and $P\to-P$ in \eqref{C.6.8}, which is the other sign of $\beta_\perp$. The boundary condition of an open string and the classical field that many D3-branes produce thus select the same 16 supersymmetries.

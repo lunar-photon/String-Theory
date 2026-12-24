@@ -7,21 +7,21 @@
 \chapter{\texorpdfstring{A first look at strings}{1 A first look at strings}} \label{cha:1} 
 
 \section{\texorpdfstring{Why strings?}{Why strings?}} \label{sec:1.1}
-String theory is an ambitious attempt to provide a unified "Theory of Everything," incorporating all fundamental forces of nature—gravity, electromagnetism, and the nuclear forces—into a single quantum mechanical framework. The primary motivation for this shift from standard physics lies in the inherent limitations of Quantum Field Theory (QFT) when applied to gravity.
+String theory is an attempt at a unified theory of all fundamental interactions, sometimes called a ``Theory of Everything'': it describes gravity, electromagnetism and the nuclear forces within a single quantum mechanical framework. The main reason to go beyond ordinary quantum field theory (QFT) is gravity. A quantum theory of the gravitational field, built in the same way as those of the other interactions, loses its predictive power at very high energy. The reason is that point particles can interact at arbitrarily short distances.
 
 The Standard Model describes the electromagnetic, weak and strong interactions as an $SU(3)\times SU(2)\times U(1)$ gauge theory. Spin-1 gauge bosons carry these interactions, the quarks and leptons form three generations of five multiplets each, and the spin-0 Higgs boson is needed for symmetry breaking. Gravity is described by general relativity and is mediated by the spin-2 graviton. The two theories together describe almost all the physics tested so far, down to distances of about $10^{-16}$ cm, but they cannot be complete:
 \begin{enumerate}
 	\item The Standard Model is arbitrary. Its gauge group and multiplets are not explained, and roughly twenty parameters are put in by hand.
 	\item Gravity combined with quantum theory is nonrenormalizable, which signals new physics at very high energy.
 	\item General relativity has singularities, where it breaks down already at the classical level.
-	\item The theory is unnatural, because some parameters of the Lagrangian are much smaller than expected.
+	\item The theory is unnatural, because some parameters of the Lagrangian are much smaller than expected. For the Higgs boson, for example, the quantum corrections are $\delta m_H^2\sim\Lambda^2$, where $\Lambda$ is the highest energy at which the theory is valid.
 \end{enumerate}
 
-Three ideas deal with some of these problems. \emph{Grand unification} combines the three gauge interactions into one and the five multiplets of a generation into two or one. It predicts the weak mixing angle, and possibly the ratio of the bottom and tau masses. \emph{Extra dimensions} that are small and highly curved are possible because the geometry of spacetime is dynamical in general relativity. One field in higher dimensions gives many fields in four dimensions, so gauge interactions and gravity can have a common origin (the Kaluza--Klein mechanism), and a fermion multiplet can appear in several copies, the generations. \emph{Supersymmetry} relates fields of different spin and statistics, and it helps with the divergences and with naturalness. Each idea is compatible with the tests of the Standard Model, but alone or combined they have not given a theory that is much simpler or less arbitrary.
+Three ideas deal with some of these problems. \emph{Grand unification} combines the three gauge interactions into one and the five multiplets of a generation into two or one. It predicts the weak mixing angle, and possibly the ratio of the bottom and tau masses. \emph{Extra dimensions} that are small and highly curved are possible because the geometry of spacetime is dynamical in general relativity. One field in higher dimensions gives many fields in four dimensions. The metric component $G_{\mu5}$ with one index along a small fifth dimension, for example, is a vector field in four dimensions. Gauge interactions and gravity can therefore have a common origin (the Kaluza--Klein mechanism), and a fermion multiplet can appear in several copies, the generations. \emph{Supersymmetry} relates fields of different spin and statistics. It helps with the divergences and with naturalness, because bosons and fermions contribute to loop diagrams with opposite signs. Each idea is compatible with the tests of the Standard Model, but alone or combined they have not given a theory that is much simpler or less arbitrary.
 
-In QFT, elementary particles are treated as zero-dimensional points. This assumption leads to severe ultraviolet (UV) divergences because interactions occur at a single point in spacetime, resulting in mathematical singularities. While theories like the Standard Model can be "renormalized" to manage these infinities, point-particle gravity is famously non-renormalizable. At the Planck scale ($10^{-33}$ cm), the point-particle description of gravitational interactions simply breaks down.
+In QFT, elementary particles are points, and they interact at single points of spacetime. Loop integrals therefore receive contributions from arbitrarily short distances, that is, from arbitrarily high momenta. This leads to severe ultraviolet (UV) divergences. In the Standard Model they can be removed by renormalization, which absorbs them into a finite number of masses and couplings that are measured. Gravity with point particles is non-renormalizable, and at the Planck scale ($10^{-33}$ cm) this description of the gravitational interaction breaks down.
 
-Dimensional analysis shows how this happens. Consider two particles that propagate with characteristic energy $E$. The exchange of one graviton is proportional to Newton's constant $G_{\mathrm{N}}$. Its size relative to the amplitude without exchange can depend only on the dimensionless combination $G_{\mathrm{N}}E^2\hbar^{-1}c^{-5}$. In units with $\hbar=c=1$, we define the Planck mass
+Dimensional analysis shows how this happens. Consider two particles that propagate with characteristic energy $E$. The strength of their electromagnetic interaction is a pure number, the fine-structure constant. Gravity instead couples to the energy itself, so its strength grows with $E$. The exchange of one graviton is $\propto G_{\mathrm{N}}$, Newton's constant. Its size relative to the amplitude without exchange can depend only on the dimensionless combination $G_{\mathrm{N}}E^2\hbar^{-1}c^{-5}$. In units with $\hbar=c=1$, we define the Planck mass
 \begin{equation}
 	M_{\mathrm{P}}=G_{\mathrm{N}}^{-1/2}=1.22\times 10^{19}\,\mathrm{GeV}
 \end{equation}
@@ -29,35 +29,51 @@ and the Planck length
 \begin{equation}
 	M_{\mathrm{P}}^{-1}=1.6\times 10^{-33}\,\mathrm{cm}\:.
 \end{equation}
-The one-graviton correction is then of relative order $(E/M_{\mathrm{P}})^2$. This is an irrelevant interaction: it is negligible at the energies of particle physics, it grows with energy, and for $E>M_{\mathrm{P}}$ perturbation theory breaks down. When two gravitons are exchanged, we also sum over the energy $E^\prime$ of the intermediate states, and the relative size is
+The one-graviton correction is then of relative order $(E/M_{\mathrm{P}})^2$, which is about $10^{-32}$ at $E=1$ TeV. This is an irrelevant interaction: it is negligible at the energies of particle physics, it grows with energy, and for $E>M_{\mathrm{P}}$ perturbation theory breaks down.
+
+When two gravitons are exchanged, we also sum over the energy $E^\prime$ of the intermediate states. Since $[G_{\rm N}^2]=\text{energy}^{-4}$, four powers of energy must compensate it, and at large $E^\prime$ two of them come from the sum. The relative size is
 \begin{equation}
 	G_{\mathrm{N}}^2E^2\int \dif E^\prime\, E^\prime=\frac{E^2}{M_{\mathrm{P}}^4}\int \dif E^\prime\, E^\prime\:.
 \end{equation}
-The integral diverges at large $E^\prime$. In position space, the divergence comes from the region where all the graviton vertices coincide. It becomes worse with each additional graviton, which is why the theory is nonrenormalizable.
+The integral diverges at large $E^\prime$. In position space, the divergence comes from the region where all the graviton vertices coincide. It becomes worse with each additional graviton, because each brings another $G_{\rm N}E^{\prime2}$. New kinds of divergences then appear at higher orders, and each has to be absorbed by a new term in the action, such as $R^2$ with the curvature $R$, whose coefficient must be measured. This is why the theory is nonrenormalizable. The additional terms are suppressed by powers of $E/M_{\rm P}$ at low energy, but at $E\sim M_{\rm P}$ all of them are equally important, and the theory has no predictive power.
 
-There are two possible ways out. The first is that the divergence comes only from the expansion in powers of the interaction and is absent in the exact theory. In the language of the renormalization group, gravity would have a nontrivial UV fixed point, and whether it has one is not known. The second is that the theory changes above some energy, so that the interaction is smeared out in spacetime. There are reasons to concentrate on the second. The Fermi theory of the weak interaction has the same kind of divergence, and there the contact interaction turned out to be the exchange of a gauge boson. A more complete theory is also needed to explain the patterns of the Standard Model, and the same new physics may solve both problems.
+There are two possible ways out. The first is that the divergence comes only from the expansion in powers of the interaction and is absent in the exact theory. In the language of the renormalization group, gravity would have a nontrivial UV fixed point, where the dimensionless coupling $G_{\rm N}E^2$ stops growing and approaches a constant at high energy. Whether it has one is not known. The second is that the theory changes above some energy, so that the interaction is smeared out in spacetime. If the vertices are spread over a length $l$, intermediate states of wavelength much shorter than $l$ average out, and the integral over $E^\prime$ is cut off at $E^\prime\sim1/l$. The two-graviton correction is then finite, of order $E^2/(M_{\rm P}^4l^2)$.
 
-It is difficult to smear out an interaction in a consistent way. Because of Lorentz invariance, an interaction that is spread in space is also spread in time, and causality or unitarity is then lost. In gravity, Lorentz invariance is part of a local symmetry, general coordinate invariance, which makes the problem harder.
+There are reasons to concentrate on the second possibility. The Fermi theory of the weak interaction has the same kind of divergence, and there the contact interaction turned out to be the exchange of a gauge boson. For the Fermi constant $[G_{\rm F}]=\text{energy}^{-2}$ as well, and the theory would break down near $G_{\rm F}^{-1/2}\simeq300$ GeV. Already at $M_W\simeq80$ GeV, however, the point at which the four fermions meet is resolved into two vertices joined by the propagator $\propto1/(p^2+M_W^2)$ of a $W$ boson, which falls at large momentum $p$. A more complete theory is also needed to explain the patterns of the Standard Model, and the same new physics may solve both problems.
 
+It is difficult to smear out an interaction in a consistent way. Because of Lorentz invariance, an interaction that is spread in space is also spread in time, since simultaneous events at different points are not simultaneous for a moving observer, and causality or unitarity is then lost. In gravity, Lorentz invariance is part of a local symmetry, general coordinate invariance, which makes the problem harder.
 
-String theory solves this problem by replacing point-like particles with one-dimensional loops and strands of string. This extension "smears out" interactions in spacetime. From a worldsheet perspective, what appears as a sharp, singular vertex in point-particle diagrams becomes a smooth, continuous topology in string theory. This smoothing effectively removes the UV divergences that plague point-particle gravity. It is the only way known so far to spread out the gravitational interaction and keep the theory consistent. Membranes and objects of higher dimension would also reduce the divergences in spacetime, but their larger number of internal degrees of freedom produces new ones. For one-dimensional objects both kinds of divergence are under control.
+String theory solves this problem by replacing point particles with one-dimensional objects, open strands and closed loops of string. A string can oscillate, and in the quantum theory each state of oscillation has a definite mass and spin. At distances much longer than its size the string appears as a point particle with this mass and spin, so one kind of string describes many kinds of particles.
 
-Furthermore, string theory is a uniquely constrained theory. It does not just allow for gravity; it necessitates it. The spectrum of string excitations naturally includes a massless spin-2 particle, which is identified as the graviton. Thus, general relativity emerges as a necessary low-energy consequence of the theory rather than an added assumption. A consistent relativistic quantum theory of one-dimensional objects has the following properties:
+The extension of the strings smears out the interactions in spacetime. As a string moves, it sweeps out a surface, the worldsheet, in the same way as a particle traces out its worldline. A sharp vertex, at which the worldlines of point particles meet, is replaced by a smooth surface. When a closed string splits into two, the surface is a tube that divides into two tubes. Observers in relative motion cut it differently into slices of equal time, and they disagree about the point at which the string splits. In Figure~\ref{fig:1.1a} each observer finds the splitting where a slice touches the inner edge of the tube, and this happens at a different point for each of them. No point of the surface is therefore distinguished, and the interaction is spread out without breaking Lorentz invariance. This removes the UV divergences of gravity with point particles.
+
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.86\textwidth]{figure/fig_1_1a.pdf}
+		\caption{Schematic drawing of a splitting, with time upwards. Left: three worldlines meet at a point, and the slices of equal time of two observers go through the same point. Right: a closed string splits into two. The observer with time $x^0$ sees the string split at the black point, and the observer with time $x'^0$ at the red one.}\label{fig:1.1a}
+	\end{center}
+\end{figure}
+
+It is the only way known so far to spread out the gravitational interaction and keep the theory consistent. Membranes and objects of higher dimension would also reduce the divergences in spacetime, but their larger number of internal degrees of freedom produces new ones. For one-dimensional objects both kinds of divergence are under control.
+
+String theory is also strongly constrained. Gravity is not added to it but is required by it, because the spectrum of a string contains a massless spin-2 particle, which is identified as the graviton. A massless spin-2 particle can interact consistently only if it couples to the total energy and momentum of all fields, and at low energy its interactions are then those of general relativity. General relativity is thus a necessary low-energy consequence of the theory rather than an additional assumption. A consistent relativistic quantum theory of one-dimensional objects has the following properties:
 \begin{enumerate}
 	\item Gravity. Every consistent string theory has a massless spin-2 state, whose interactions reduce to general relativity at low energy.
 	\item It is a consistent quantum theory of gravity, at least in perturbation theory.
 	\item Grand unification. The gauge groups are large enough to contain that of the Standard Model, and some of the simplest string theories have the gauge groups and fermion representations of grand unification.
 	\item Extra dimensions. The number of spacetime dimensions is fixed. It is ten for the weakly coupled superstring. The field equations have solutions with four large flat dimensions and six small curved ones, in which the four-dimensional physics resembles the Standard Model.
 	\item Supersymmetry. Consistent string theories need spacetime supersymmetry, either manifest or spontaneously broken.
-	\item Chiral gauge couplings. The gauge interactions in nature violate parity, which is a problem for some other unifying ideas. String theory allows such couplings.
-	\item There are no free parameters.
+	\item Chiral gauge couplings. The gauge interactions in nature violate parity, which is a problem for some other unifying ideas. Only the left-handed fermions, for example, couple to the $W$ bosons. String theory allows such couplings.
+	\item There are no free parameters. The length of the strings only sets the unit of length, and the strength of their interaction is the value of a field of the theory, the dilaton (Section~\ref{sec:3.7}).
 	\item Uniqueness. There is not even a discrete choice, such as that of the gauge group and representations in field theory.
 \end{enumerate}
 String theory also has many connections with mathematics and with supersymmetric quantum field theory, and it has begun to explain the quantum mechanics of black holes.
 
-A decisive experimental test still seems far away. The theory is unique, but it has an enormous number of classical solutions, even among those with four large flat dimensions. Each of them is a possible vacuum with its own four-dimensional physics. Quantum effects greatly reduce the number of stable solutions, but their dynamics is not fully understood. For a long time, string theory was also defined only as a perturbation expansion for a few weakly interacting strings. The constraints from supersymmetry have since made it possible to map out much of the space of vacua. The different weakly coupled string theories are limits of a single theory, and another limit of it has eleven spacetime dimensions. The theory also contains other extended objects, the D-branes, which have led to a new understanding of the quantum mechanics of black holes. 
+A decisive experimental test still seems far away. The theory is unique, but it has an enormous number of classical solutions, even among those with four large flat dimensions. Each of them is a possible vacuum with its own four-dimensional physics, because the shape and size of the small dimensions determine which particles exist in four dimensions and how they interact. Quantum effects greatly reduce the number of stable solutions, but their dynamics is not fully understood.
 
-While the theory requires higher dimensions (e.g., $D=26$ for the bosonic string) to maintain Lorentz invariance, it remains our most promising route toward a complete and consistent unification of the physical laws.
+For a long time, string theory was also defined only as a perturbation expansion for a few weakly interacting strings. The constraints from supersymmetry have since made it possible to map out much of the space of vacua. The different weakly coupled string theories are limits of a single theory, and another limit of it has eleven spacetime dimensions. The theory also contains other extended objects, the D-branes, which have led to a new understanding of the quantum mechanics of black holes.
+
+The theory needs more than four dimensions to maintain Lorentz invariance in the quantum theory. For the bosonic string the number is $D=26$, as we find in Section~\ref{sec:1.3}, and for the superstring it is the ten mentioned above. It nevertheless remains our most promising route toward a complete and consistent unification of the physical laws.
 
 \subsection*{Outline}
 Chapters \ref{cha:1} to \ref{cha:9} treat the bosonic string. It is not a realistic theory: it has no fermions and, as far as is known, no stable ground state. We study it first for the same reason that a course on quantum field theory starts with scalar fields. It shows the dynamics and the techniques that are special to strings, without the complications of fermions and supersymmetry.
@@ -65,87 +81,95 @@ Chapters \ref{cha:1} to \ref{cha:9} treat the bosonic string. It is not a realis
 The rest of this chapter presents the action principle and a quick, heuristic quantization in light-cone gauge, which shows the main features of the spectrum. Chapter \ref{cha:2} introduces conformal field theory on the worldsheet. Chapters \ref{cha:3} and \ref{cha:4} carry out the covariant quantization, starting from the Polyakov path integral. Chapters \ref{cha:5} to \ref{cha:7} treat interactions, first in general and then at tree level and one loop. Chapter \ref{cha:8} makes some dimensions periodic, which leads to enhanced gauge symmetries, $T$-duality and D-branes. Chapter \ref{cha:9} treats higher order amplitudes, with the argument that perturbation theory is finite and unitary, and several advanced topics. Chapters \ref{cha:10} to \ref{cha:12} develop the type I, type II and heterotic superstrings and their interactions, and Chapter \ref{cha:13} the dynamics of D-branes.
 
 \section{\texorpdfstring{Action principles}{Action principles}} \label{sec:1.2}
-The string moves in $D$-dimensional flat spacetime with metric $\eta_{\mu\nu}=\operatorname{diag}(-,+,+,\cdots,+)$. 
+The string moves in $D$-dimensional flat spacetime with metric $\eta_{\mu\nu}=\operatorname{diag}(-,+,+,\cdots,+)$. To find its motion we need an action, and two requirements restrict it. It must be Poincaré-invariant, and it must not depend on the coordinates that we choose to label the points of the string. The same two requirements determine the action of a point particle.
 
-First, let us review the classical mechanics of a zero-dimensional object. 
-For a relativistic point particle, we can describe it using $D-1$ positions as functions of time $\textbf{X}(X^0)$. However, this hides the covariance of the theory. 
-Therefore, it is better to introduce a parameter $\tau$ along the particle's worldline and describe the motion in spacetime with $D$ functions $X^\mu(\tau)$. The parameterization is arbitrary: different parameterizations of the same path are physically equivalent. That is, for any monotonic function $\tau^\prime(\tau)$, the two paths are identical: 
+First, let us review the classical mechanics of this zero-dimensional object. The motion of a relativistic point particle can be described by $D-1$ positions as functions of time, $\textbf{X}(X^0)$. However, this hides the covariance of the theory, because Lorentz transformations mix the positions with the time. It is better to introduce a parameter $\tau$ along the particle's worldline and to describe the motion in spacetime with $D$ functions $X^\mu(\tau)$. The parameterization is arbitrary: different parameterizations of the same path are physically equivalent. That is, for any monotonic function $\tau^\prime(\tau)$, the two paths are identical:
 \begin{equation}
 	X^{\prime\mu}(\tau^\prime(\tau))=X^\mu(\tau)
 \end{equation}
-Physical quantities cannot depend on this choice. We have traded a less symmetric description for one that is more symmetric but redundant, which is often useful.
-The simplest Poincaré-invariant action (which does not depend on the parameterization) is proportional to the proper time along the worldline: 
+Physical quantities cannot depend on this choice. We have traded a less symmetric description for one that is more symmetric but redundant, which is often useful. The redundancy is one function of $\tau$ and removes the function that was added. The choice $\tau=X^0$, for example, leads back to the $D-1$ functions $\textbf{X}(X^0)$.
+
+The action must have the same value for all inertial observers and may depend only on the path itself. The proper time, which a clock moving with the particle shows, has both properties. The simplest Poincaré-invariant action that does not depend on the parameterization is therefore proportional to the proper time along the worldline:
 \begin{equation}
 	S_{\mathrm{pp}}=-m \int \dif\tau\:(-\dot{X}^\mu \dot{X}_\mu)^{1/2}
 \end{equation}
-where $\dot{X}^\mu=\frac{\partial X^\mu}{\partial \tau}$. 
-The variation of the action (after integration by parts) is: 
+where $\dot{X}^\mu=\frac{\partial X^\mu}{\partial \tau}$. Under $\tau\to\tau^\prime(\tau)$ we have $\dif\tau^\prime\,(-\partial_{\tau^\prime}X^\mu\partial_{\tau^\prime}X_\mu)^{1/2}=\dif\tau\,(-\partial_\tau X^\mu\partial_\tau X_\mu)^{1/2}$. Other invariants, such as those built from the acceleration, contain more derivatives. The variation of the action is
 \begin{equation}
 	\delta S_{\mathrm{pp}}=+m \int \dif\tau\: \tfrac{1}{2}(-\dot{X}^\nu \dot{X}_\nu)^{-1/2}\, 2\dot{X}_\mu \delta\dot{X}^\mu=m \int \dif\tau\: u_\mu \delta \dot{X}^\mu \nonumber\:,
 \end{equation}
-so 
+so after an integration by parts
 \begin{equation}
 	\delta S_{\mathrm{pp}}=-m \int \dif\tau\: \dot{u}_\mu \delta X^\mu
 \end{equation}
-where 
+where
 \begin{equation}
 	u^\mu=\dot{X}^\mu (-\dot{X}^\nu \dot{X}_\nu)^{-1/2}
 \end{equation}
-is the normalized $D$-velocity. 
-Thus, the equation of motion $\dot{u}^\mu=0$ describes free motion. The normalization constant $m$ is the particle mass, as the nonrelativistic limit shows. 
+is the $D$-velocity, normalized to $u^\mu u_\mu=-1$. Thus, the equation of motion $\dot{u}^\mu=0$ describes free motion, a straight line in spacetime.
 
-By introducing an auxiliary field on the worldline, an independent worldline metric $\gamma_{\tau\tau}(\tau)$, this action can be transformed into another form. It is convenient to use the einbein $\eta(\tau)=(-\gamma_{\tau\tau}(\tau))^{1/2}$. This is defined to be positive-definite. We use the General Relativity term "tetrad" in any dimension (even though its root means "4"). Then: 
+The normalization constant $m$ is the particle mass, as the nonrelativistic limit shows. With $\tau=X^0$ and the velocity $\textbf{v}=\dif\textbf{X}/\dif X^0$, the action becomes
+\begin{equation*}
+	S_{\mathrm{pp}}=-m\int\dif X^0\:(1-\textbf{v}^2)^{1/2}\approx\int\dif X^0\:\bigl(\tfrac{1}{2}m\textbf{v}^2-m\bigr) \:,
+\end{equation*}
+the kinetic energy minus the constant rest energy.
+
+The square root in $S_{\rm pp}$ causes two difficulties. The action vanishes for $m=0$, and derivatives under a square root are hard to handle in the quantum theory. By introducing an auxiliary field on the worldline, an independent worldline metric $\gamma_{\tau\tau}(\tau)$, we can bring the action to a form without the root. It is convenient to use the einbein $\eta(\tau)=(-\gamma_{\tau\tau}(\tau))^{1/2}$, which is defined to be positive, so that $\eta\,\dif\tau$ is the length of the interval $\dif\tau$ in this metric. The general relativity term ``tetrad'' is also used for it, as in any number of dimensions, even though its root means ``four''. Then:
 \begin{equation}
 	S^\prime _{\mathrm{pp}}=\frac{1}{2}\int \dif\tau\: \Bigl(\eta^{-1}\dot{X}^\mu \dot{X}_\mu-\eta m^2\Bigr) \label{action-reparameter}
 \end{equation}
-This action has the same symmetries as $S_{\mathrm{pp}}$, namely Poincaré invariance and reparameterization invariance. 
+In terms of the metric this is
+\begin{equation*}
+	S^\prime_{\mathrm{pp}}=-\frac{1}{2}\int\dif\tau\:(-\gamma_{\tau\tau})^{1/2}\bigl(\gamma^{\tau\tau}\dot X^\mu\dot X_\mu+m^2\bigr) \:,
+\end{equation*}
+the action of $D$ scalar fields $X^\mu(\tau)$ that are coupled to a metric in one dimension, with $m^2$ in the place of a cosmological constant.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		The standard action for a free relativistic massive point particle is proportional to the invariant proper time along its worldline. The Lagrangian is given by:
+		The Lagrangian of $S_{\rm pp}$ is
 		\begin{align*}
 			L &= -m\sqrt{-\dot{x}^2} = -m\sqrt{-\dot{x}^\mu \dot{x}_\mu}
 		\end{align*}
-		where $\dot{x}^\mu = \frac{dx^\mu}{d\tau}$ is the four-velocity with respect to an arbitrary worldline parameter $\tau$, and we adopt the mostly-plus metric signature $(-, +, +, +)$.
-		
-		To transition to the Hamiltonian formalism, we must perform a Legendre transformation. We first compute the canonical momenta conjugate to the coordinates $x^\mu$:
+		where $\dot{x}^\mu = \frac{dx^\mu}{d\tau}$ is the velocity with respect to an arbitrary worldline parameter $\tau$, and the metric signature is $(-, +, +, +)$.
+
+		The Hamiltonian formulation requires a Legendre transformation. The canonical momenta conjugate to the coordinates $x^\mu$ are
 		\begin{align*}
 			p_\mu &= \frac{\partial L}{\partial \dot{x}^\mu} = \frac{m\dot{x}_\mu}{\sqrt{-\dot{x}^2}} \implies p^2 = p^\mu p_\mu = \frac{m^2 \dot{x}_\mu \dot{x}^\mu}{-\dot{x}^2} = -m^2
 		\end{align*}
-		
-		In a standard, non-constrained system, the next step is to invert this relation to express the velocities $\dot{x}^\mu$ as functions of the coordinates and momenta. However, this Legendre transformation is \textbf{non-invertible}. Mathematically, this non-invertibility manifests because the Hessian matrix of the Lagrangian with respect to the velocities is singular:
+
+		Normally the next step is to invert this relation and to express the velocities $\dot{x}^\mu$ by the momenta. This is not possible here. The momenta are invariant under $\dot x^\mu\to a\,\dot x^\mu$ with $a>0$, the effect of a change of the parameter $\tau$, so the matrix of second derivatives of the Lagrangian is singular:
 		\begin{align*}
 			\det \left( \frac{\partial^2 L}{\partial \dot{x}^\mu \partial \dot{x}^\nu} \right) &= 0
 		\end{align*}
-		
-		Instead of an invertible relationship, squaring the canonical momentum yields an algebraic identity relating the momenta themselves, giving the momentum constraint $p^\mu p_\mu + m^2 = 0$. In Dirac's theory of constrained Hamiltonian systems, this is known as a \textbf{primary constraint}. 
-		
-		Next, we calculate the canonical Hamiltonian, $H_c$:
+
+		Instead, the square of the momentum gives a relation among the momenta themselves, $p^\mu p_\mu + m^2 = 0$. In Dirac's theory of constrained Hamiltonian systems, this is known as a \textbf{primary constraint}.
+
+		The canonical Hamiltonian $H_c$ follows from
 		\begin{align*}
 			\dot{x}^\mu p_\mu &= \dot{x}^\mu \left( \frac{m\dot{x}_\mu}{\sqrt{-\dot{x}^2}} \right) = -m\sqrt{-\dot{x}^2} = L \implies H_c = 0
 		\end{align*}
-		The canonical Hamiltonian vanishes identically ($H_c = 0$), which is a universal feature of fully reparametrization-invariant theories. 
-		
-		Because the Legendre transformation is non-invertible and the canonical Hamiltonian vanishes, we must incorporate the primary constraint into our Lagrangian formalism via a Lagrange multiplier, $\eta$, to restore dynamics:
+		It vanishes for every motion, $H_c = 0$, as in other theories in which all dynamical variables are scalars under reparametrizations of $\tau$.
+
+		The whole dynamics is therefore contained in the constraint. We impose it with a Lagrange multiplier $\eta(\tau)$ and write the Lagrangian as
 		\begin{align*}
 			L &= \dot{x}^\mu p_\mu - \frac{\eta}{2}(p^2 + m^2) - H_c \quad (\text{where } H_c=0)
 		\end{align*}
-		
-		From the equation of motion (EoM) for $p_\mu$:
+
+		The equation of motion for $p_\mu$ is
 		\begin{align*}
 			\left( \frac{\partial L}{\partial p_\mu} \right) - \frac{d}{d\tau}\left( \frac{\partial L}{\partial \dot{p}_\mu} \right) = 0 &\implies \dot{x}^\mu - \eta p^\mu = 0 \\
 			&\implies p^\mu = \frac{1}{\eta}\dot{x}^\mu
 		\end{align*}
-		
-		We can now cleanly eliminate $p^\mu$ from the action to get the second-order form:
+
+		We use it to eliminate $p^\mu$ from the Lagrangian:
 		\begin{align*}
 			L &= \dot{x}^\mu\left(\frac{\dot{x}_\mu}{\eta}\right) - \frac{\eta}{2}\left( \left(\frac{\dot{x}}{\eta}\right)^2 + m^2 \right) \\
 			&= \frac{\dot{x}^2}{\eta} - \frac{\dot{x}^2}{2\eta} - \frac{\eta}{2}m^2 \\
 			&= \frac{1}{2}\left(\frac{\dot{x}^2}{\eta} - \eta m^2\right)
 		\end{align*}
-		This final expression is the Polyakov action (or einbein action) for the point particle. By introducing the Lagrange multiplier $\eta(\tau)$ to manage the non-invertible Legendre transformation, we have arrived at an equivalent formulation that avoids the troublesome square root and seamlessly accommodates massless particles $(m=0)$.
+		This is the integrand of $S^\prime_{\rm pp}$, which is also called the Polyakov or einbein action of the point particle. The einbein is the Lagrange multiplier of the constraint $p^2+m^2=0$. The action is equivalent to $S_{\rm pp}$, has no square root, and also describes massless particles $(m=0)$.
 	\end{proof}
 \end{tcolorbox}
-For the latter, the transformation of $\eta(\tau)$ is: 
+
+The action $S^\prime_{\rm pp}$ has the same symmetries as $S_{\mathrm{pp}}$, namely Poincaré invariance and reparameterization invariance. Under a reparameterization, $\eta(\tau)$ transforms as
 \begin{equation}
 	\eta^\prime(\tau^\prime)\dif\tau^\prime=\eta(\tau)\dif\tau\:
 \end{equation}
@@ -158,35 +182,46 @@ For the latter, the transformation of $\eta(\tau)$ is:
 			&=\frac{1}{2}\int \dif\tau^\prime\: \Bigl(\eta^{\prime -1}\frac{\partial X^\mu}{\partial \tau^\prime} \frac{\partial X_\mu}{\partial \tau^\prime}- \eta^\prime m^2\Bigr) \nonumber
 		\end{align*}
 	\end{proof}
-\end{tcolorbox} 
+\end{tcolorbox}
 
-Varying with respect to the einbein $\eta(\tau)$ yields the equation of motion: 
+Varying with respect to the einbein $\eta(\tau)$ yields the equation of motion:
 \begin{align}
 	&\delta S_{\mathrm{pp}}^\prime =\frac{1}{2}\int \dif\tau\:\Bigl(-\eta^{-2}\dot{X}^\mu\dot{X}_\mu-m^2\Bigr)\delta\eta \nonumber \\
 	&\Longrightarrow \eta^2=-\dot{X}^\mu\dot{X}_\mu/m^2 \label{1.2.7}
 \end{align}
-Using this to eliminate $\eta$ from (\ref{action-reparameter}), $S_{\mathrm{pp}}^\prime$ becomes $S_{\mathrm{pp}}$. 
-$S_{\mathrm{pp}}^\prime$ can handle massless particles, whereas $S_{\mathrm{pp}}$ cannot. 
-Although $S_{\mathrm{pp}}^\prime$ and $S_{\mathrm{pp}}$ are classically equivalent, $S_{\mathrm{pp}}$ is difficult to path-integrate due to its complicated form. Conversely, $S_{\mathrm{pp}}^\prime$ is a quadratic in derivatives, making the path integral quite easy to compute. One can infer that any attempt to define a quantum theory for $S_{\mathrm{pp}}$ will lead to results equivalent to the path integral of $S_{\mathrm{pp}}^\prime$. We take the latter as the starting point for the quantum theory. 
+The action contains no derivative of $\eta$, so this equation is algebraic. It expresses $\eta$ by the velocities at the same $\tau$, and the new field adds no motion of its own. Using this to eliminate $\eta$ from (\ref{action-reparameter}), $S_{\mathrm{pp}}^\prime$ becomes $S_{\mathrm{pp}}$, since each of the two terms gives $-\tfrac{1}{2}m(-\dot X^\mu\dot X_\mu)^{1/2}$. In terms of the momentum $p_\mu=\partial L/\partial\dot X^\mu=\eta^{-1}\dot X_\mu$, \eqref{1.2.7} is the relation $p^\mu p_\mu=-m^2$ between energy and momentum. The equation of motion of the worldline metric is thus a constraint on the motion of the particle, and we will find the same for the string.
 
-A one-dimensional object sweeps out a two-dimensional worldsheet, described by two parameters, denoted $X^\mu(\tau, \sigma)$. We still insist that the action depends only on the embedding in spacetime, not on the parameterization. We will see that a consistent relativistic quantum theory requires this. The simplest action is the Nambu-Goto action, which is proportional to the area of the worldsheet. 
-Introduce the induced metric $h_{ab}$, where $a,b$ range over $(\tau, \sigma)$: 
+$S_{\mathrm{pp}}^\prime$ can handle massless particles, whereas $S_{\mathrm{pp}}$ cannot. For $m=0$ the equation of $\eta$ is $\dot X^\mu\dot X_\mu=0$, motion at the speed of light. Although $S_{\mathrm{pp}}^\prime$ and $S_{\mathrm{pp}}$ are classically equivalent, $S_{\mathrm{pp}}$ is difficult to use in a path integral, because its derivatives are inside the square root. $S_{\mathrm{pp}}^\prime$ is quadratic in derivatives, which makes the path integral quite easy to compute. Presumably, any attempt to define a quantum theory for $S_{\mathrm{pp}}$ will lead to results equivalent to the path integral of $S_{\mathrm{pp}}^\prime$. We take the latter as the starting point for the quantum theory.
+
+A one-dimensional object sweeps out a two-dimensional worldsheet, described by functions $X^\mu(\tau, \sigma)$ of two parameters. At fixed $\tau$, the parameter $\sigma$ labels the points along the string, and $\tau$ labels the stages of its motion. Figure~\ref{fig:1.2a} shows how a grid of constant $\tau$ and $\sigma$ is drawn on the worldsheet by these functions. We still insist that the action depends only on the embedding in spacetime, not on the parameterization. We will see that a consistent relativistic quantum theory requires this. The area of the worldsheet is for a surface what the proper time is for a worldline. The simplest action is therefore the Nambu-Goto action, which is proportional to this area. To express it in terms of $X^\mu$, we introduce the induced metric $h_{ab}$, where $a,b$ range over $(\tau, \sigma)$:
 \begin{equation}
 	h_{ab}\equiv\pdv{X^{\mu}}{x^a}\pdv{X^{\nu}}{x^b}\eta_{\mu\nu}=\partial_a X^\mu\partial_b X_\mu
 \end{equation}
-Then the Nambu-Goto action is: 
+It gives the spacetime distance between neighboring points of the worldsheet, $\dif s^2=h_{ab}\,\dif x^a\dif x^b$ with $x^a=(\tau,\sigma)$. A small parallelogram with the sides $\partial_\tau X^\mu\dif\tau$ and $\partial_\sigma X^\mu\dif\sigma$ has the area $(-\det h_{ab})^{1/2}\dif\tau\dif\sigma$, where the sign is due to the timelike direction. The Nambu-Goto action is
 \begin{subequations} \label{1.2.9} % 
 	\begin{align}
 		S_{\mathrm{NG}}&=\int_M \dif\tau \dif\sigma\: \mathscr{L}_{NG} \\
 		\mathscr{L}_{\mathrm{NG}}&=-\frac{1}{2\pi\alpha^\prime}(-\det h_{ab})^{1/2}
 	\end{align} 
 \end{subequations}
-where $M$ represents the worldsheet, and $\alpha^\prime$ has dimensions of $L^2$, representing the Regge slope. The relationship between the string tension $T$ and the Regge slope is: 
+where $M$ represents the worldsheet. The constant $\alpha^\prime$ has the dimension $[\alpha^\prime]=\text{length}^2$, because the action is dimensionless for $\hbar=1$, and $\alpha^{\prime1/2}$ sets the size of a typical string. It is called the Regge slope, a name that comes from the relation between the spin and the mass of string states in Section~\ref{sec:1.3}. The relationship between the string tension $T$ and the Regge slope is:
 \begin{equation}
 	T=\frac{1}{2\pi\alpha^\prime}
 \end{equation}
-Now consider the symmetries of this action. 
-Transformations of $X^\mu(\tau, \sigma)$ that satisfy $S_{\mathrm{NG}}(X^\prime)=S_{\mathrm{NG}}(X)$ include: 
+The tension is the energy per unit length. For a string at rest, stretched over a length $\ell$ along $X^1$, with $\tau=X^0$ and $\sigma=X^1$, the induced metric is $h_{ab}=\operatorname{diag}(-1,1)$ and
+\begin{equation*}
+	S_{\rm NG}=-T\ell\int\dif X^0 \:.
+\end{equation*}
+For a system at rest $S=-E\int\dif X^0$, so the energy is $E=T\ell$. It takes the place of the mass $m$ in $S_{\rm pp}$, and the action has no other parameter.
+
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.9\textwidth]{figure/fig_1_2a.pdf}
+		\caption{Left: the worldline of a particle, with marks at equal steps of $\tau$ and the tangent vector $\dot X^\mu$. Middle and right: the functions $X^\mu(\tau,\sigma)$ take the strip $0\leq\sigma\leq\ell$ to the worldsheet of an open string. The blue lines have constant $\tau$ and show the string at successive stages, and on the gray lines $\sigma$ is constant. The red cell of the strip becomes a parallelogram with the sides $\partial_\tau X^\mu\dif\tau$ and $\partial_\sigma X^\mu\dif\sigma$.}\label{fig:1.2a}
+	\end{center}
+\end{figure}
+
+Now consider the symmetries of this action. The transformations of $X^\mu(\tau, \sigma)$ that satisfy $S_{\mathrm{NG}}(X^\prime)=S_{\mathrm{NG}}(X)$ include:
 \begin{enumerate}
 	\item Isometry group of flat spacetime ($D$-dimensional Poincaré group): 
 	\begin{equation}
@@ -198,44 +233,47 @@ Transformations of $X^\mu(\tau, \sigma)$ that satisfy $S_{\mathrm{NG}}(X^\prime)
 		\label{diffeomorphism}
 	\end{equation} 
 \end{enumerate}
+The first is a global symmetry of spacetime, with constant parameters $\Lambda^\mu{}_\nu$ and $a^\mu$. The second is local, with two arbitrary functions $\tau^\prime(\tau,\sigma)$ and $\sigma^\prime(\tau,\sigma)$, and is a redundancy of the description.
 \begin{tcolorbox}[breakable]
 	\begin{remark}
-		The worldsheet coordinates do not have any inherent physical meaning, just like the worldline parameter in Special Relativity.
+		The worldsheet coordinates have no physical meaning of their own, just like the worldline parameter in special relativity.
 	\end{remark}
 \end{tcolorbox}
-The NG action is analogous to $S_{\mathrm{pp}}$. Similarly, we introduce an independent worldsheet metric $\gamma_{ab}(\tau, \sigma)$. Henceforth, the "metric" refers to $\gamma_{ab}$ (unless the induced metric is specified), and indices are raised and lowered with it. 
-Let $\gamma_{ab}$ have Lorentz signature $(-,+)$. The action is: 
+
+The NG action is analogous to $S_{\mathrm{pp}}$, with the derivatives again under a square root. Similarly, we introduce an independent worldsheet metric $\gamma_{ab}(\tau, \sigma)$. Henceforth, the ``metric'' refers to $\gamma_{ab}$ (unless the induced metric is specified), and indices are raised and lowered with it. Let $\gamma_{ab}$ have Lorentz signature $(-,+)$. The action is:
 \begin{equation}
 	S_{\mathrm{P}}[X,\gamma]=-\frac{1}{4\pi\alpha^\prime}\int_M \dif\tau\dif\sigma\: (-\gamma)^{1/2}\gamma^{ab}\partial_a X^\mu\partial_b X_\mu 
 	\label{1.2.13}
 \end{equation}
-where $\gamma=\det\gamma_{ab}$. This is the Brink-Di Vecchia-Howe-Deser-Zumino action, or the Polyakov action. Brink, Di Vecchia and Howe, and Deser and Zumino, found it while constructing a generalization with local worldsheet supersymmetry. 
-Polyakov emphasized its advantages, especially for path-integral quantization. 
+where $\gamma=\det\gamma_{ab}$. As in $S^\prime_{\rm pp}$, scalar fields are coupled to a metric, and the action is quadratic in their derivatives. The term with $m^2$ has no counterpart, because it would violate the third symmetry below.
 
-Equivalence with $S_{\mathrm{NG}}$: Variation with respect to the metric: 
+This is the Brink-Di Vecchia-Howe-Deser-Zumino action, or the Polyakov action. Brink, Di Vecchia and Howe, and Deser and Zumino, found it while constructing a generalization with local worldsheet supersymmetry. Polyakov emphasized its advantages, especially for path-integral quantization.
+
+To see the equivalence with $S_{\mathrm{NG}}$, we eliminate the metric by its equation of motion, as we did with $\eta$. The variation with respect to the metric is
 \begin{align}
 	\delta_\gamma S_{\mathrm{P}}[X,\gamma] &= -\frac{1}{4\pi\alpha^\prime}\int_M \dif\tau\dif\sigma\: \Bigl[\delta\gamma^{ab}(-\gamma)^{1/2}h_{ab}-\tfrac{1}{2}(-\gamma)^{-1/2}(-\gamma \gamma_{ab}\delta\gamma^{ab})h_{cd}\gamma^{cd}\Bigr] \nonumber \\
 	&= -\frac{1}{4\pi\alpha^\prime}\int_M \dif\tau\dif\sigma\: (-\gamma)^{1/2}\delta\gamma^{ab}\Bigl(h_{ab}-\tfrac{1}{2}\gamma_{ab}\gamma^{cd}h_{cd}\Bigr)
 \end{align}
-where we used: 
+where we used the variation of a determinant, which follows from $\ln\lvert\gamma\rvert=\operatorname{tr}\ln\lvert\gamma_{ab}\rvert$:
 \begin{equation}
 	\delta\gamma=\gamma \gamma^{ab}\delta\gamma_{ab}=-\gamma \gamma_{ab}\delta\gamma^{ab}
 \end{equation}
-$\delta_\gamma S_{\mathrm{P}}[X,\gamma]=0$ implies: 
+The condition $\delta_\gamma S_{\mathrm{P}}[X,\gamma]=0$ implies:
 \begin{equation}
 	h_{ab}=\tfrac{1}{2}\gamma_{ab}\gamma^{cd}h_{cd}
 \end{equation}
-Dividing both sides by $(-h)^{1/2}$: 
+The scalar $\gamma^{cd}h_{cd}$ on the right is still unknown. It drops out if we compare the determinants of the two sides. Since these are $2\times2$ matrices, $h=\det h_{ab}$ satisfies $(-h)^{1/2}=\frac12\gamma^{cd}h_{cd}(-\gamma)^{1/2}$. Dividing both sides by $(-h)^{1/2}$:
 \begin{equation}
 	h_{ab}(-h)^{-1/2}=\frac{\frac{1}{2}\gamma_{ab}\gamma^{cd}h_{cd}}{\sqrt{-\gamma}\frac{1}{2}\gamma^{cd}h_{cd}}=\gamma_{ab}(-\gamma)^{-1/2} \label{metric-identity}
 \end{equation}
-Thus $\gamma_{ab}$ is proportional to $h_{ab}$. 
-Using $h_{ab}\gamma^{ab}(-\gamma)^{1/2}=(-h)^{1/2}\gamma_{ab}\gamma^{ab}$ derived from (\ref{metric-identity}), we eliminate $\gamma_{ab}$ from $S_{\mathrm{P}}$: 
+Thus $\gamma_{ab}\propto h_{ab}$. Using $h_{ab}\gamma^{ab}(-\gamma)^{1/2}=(-h)^{1/2}\gamma_{ab}\gamma^{ab}$ derived from (\ref{metric-identity}), where $\gamma_{ab}\gamma^{ab}=2$ in two dimensions, we eliminate $\gamma_{ab}$ from $S_{\mathrm{P}}$:
 \begin{equation}
 	S_{\mathrm{P}}[X,\gamma] \rightarrow -\frac{1}{4\pi\alpha^\prime}\int_M \dif\tau\dif\sigma\: (-\gamma)^{1/2}h_{ab}\gamma^{ab}
 	=-\frac{1}{2\pi\alpha^\prime}\int_M \dif\tau\dif\sigma\: (-h)^{1/2}=S_{\mathrm{NG}}[X]
 \end{equation}
-This equivalence uses the equation of motion of $\gamma_{ab}$, so it holds on-shell. The two actions describe the same classical physics, although they differ off-shell. $S_{\mathrm{P}}$ has the following symmetries: 
+This equivalence uses the equation of motion of $\gamma_{ab}$, so it holds on-shell. The two actions describe the same classical physics, although they differ off-shell, that is, for a metric that does not satisfy (\ref{metric-identity}).
+
+$S_{\mathrm{P}}$ has the following symmetries:
 \begin{enumerate}
 	\item $D$-dimensional Poincaré invariance: 
 	\begin{align}
@@ -249,7 +287,7 @@ This equivalence uses the equation of motion of $\gamma_{ab}$, so it holds on-sh
 	\end{align} 
 	\begin{tcolorbox}[breakable]
 		\begin{remark}
-		Diffeomorphism invariance is associated with first-class constraints, reflecting gauge redundancy in the theory. Upon gauge fixing, this redundancy is handled via the Faddeev–Popov procedure, which introduces ghost fields. These unphysical degrees of freedom are removed from the physical spectrum by imposing appropriate conditions. Alternatively, one may adopt a covariant formalism such as BRST quantization, which we review in Chapter \ref{cha:4}.
+		Diffeomorphism invariance is a gauge redundancy, and in the Hamiltonian formulation it appears as first-class constraints. In the path integral, equivalent configurations must be counted only once. The Faddeev--Popov procedure of Chapter~\ref{cha:3} achieves this by fixing the gauge, and it introduces additional fields, the ghosts. The unphysical states are then removed from the spectrum by imposing appropriate conditions. A covariant way to do this is BRST quantization, which we review in Chapter~\ref{cha:4}.
 		\end{remark}
 	\end{tcolorbox}
 	\item Two-dimensional Weyl invariance: 
@@ -258,25 +296,27 @@ This equivalence uses the equation of motion of $\gamma_{ab}$, so it holds on-sh
 		\gamma^\prime_{ab}(\tau,\sigma)&=\mathrm{exp}[2\omega(\tau,\sigma)]\gamma_{ab}(\tau,\sigma)
 	\end{align}
 \end{enumerate}
+A Weyl transformation changes the lengths near each point of the worldsheet, $\dif s\to\me^{\omega}\dif s$, but not the angles. It is not a change of coordinates, since only the metric changes and the $X^\mu$ do not. The action $S_{\rm P}$ is invariant because $(-\gamma)^{1/2}\to\me^{2\omega}(-\gamma)^{1/2}$ and $\gamma^{ab}\to\me^{-2\omega}\gamma^{ab}$. This happens only in two dimensions. For an object with $p$ spatial dimensions $(-\gamma)^{1/2}\to\me^{(p+1)\omega}(-\gamma)^{1/2}$, so among extended objects the symmetry is special to strings, with $p=1$.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		This is additional redundancy in our description that becomes helpful for removing UV divergence in the context of closed strings. The Weyl invariance of the Polyakov action can be shown as:
+		Weyl invariance is an additional redundancy of our description, and it becomes helpful for removing the UV divergences of closed strings. The invariance of the Polyakov action follows from
 		\begin{align}
 			S^\prime_{\mathrm{P}} &= -\frac{1}{4\pi\alpha^\prime}\int_M \dif\tau\dif\sigma\: (-\gamma^\prime)^{1/2}\gamma^{\prime ab}\partial_a X^{\prime \mu}\partial_b X^\prime _\mu \nonumber \\
 			&= -\frac{1}{4\pi\alpha^\prime}\int_M \dif\tau\dif\sigma\: \mathrm{e}^{2\omega}(-\gamma)^{1/2}\mathrm{e}^{-2\omega}\gamma^{ab}h_{ab} \nonumber \\
 			&= S_{\mathrm{P}} \nonumber
 		\end{align}
 	\end{proof}
-\end{tcolorbox} 
-\noindent
-Weyl invariance, the local scaling of the worldsheet metric, has no counterpart in the NG formulation. Its appearance can be understood through the equation of motion (\ref{metric-identity}) relating the Polyakov and NG actions. Eq. (\ref{metric-identity}) fixes $\gamma_{ab}$ only up to a local rescaling. Thus, Weyl-equivalent metrics correspond to the same embedding in spacetime. This is an additional redundancy in the Polyakov formulation. 
-The variation of the action with respect to the metric gives the energy-momentum tensor: 
+\end{tcolorbox}
+
+Weyl invariance, the local scaling of the worldsheet metric, has no counterpart in the NG formulation. Its appearance can be understood through the equation of motion (\ref{metric-identity}) relating the Polyakov and NG actions. Eq.~(\ref{metric-identity}) fixes $\gamma_{ab}$ only up to a local rescaling. Thus, Weyl-equivalent metrics correspond to the same embedding in spacetime. This is an additional redundancy in the Polyakov formulation. The coordinate and Weyl transformations together contain three arbitrary functions, as many as the symmetric matrix $\gamma_{ab}$ has components. The metric can therefore be given any convenient form in a region of the worldsheet, and it contains no physical degrees of freedom.
+
+The variation of the action with respect to the metric gives the energy-momentum tensor:
 \begin{equation}
 	T^{ab}(\tau,\sigma)=-4\pi(-\gamma)^{-1/2}\frac{\delta}{\delta\gamma_{ab}}S_{\mathrm{P}}=-\frac{1}{\alpha^\prime}\bigl(\partial^a X^\mu \partial^b X_\mu-\tfrac{1}{2}\gamma^{ab}\partial_c X^\mu \partial^c X_\mu\bigr)
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		Using $\gamma_{ab}\delta \gamma^{ab}=-\gamma^{ab}\delta\gamma_{ab}$, we have:
+		Using $\delta\gamma^{ab}=-\gamma^{ac}\gamma^{bd}\delta\gamma_{cd}$ and its trace $\gamma_{ab}\delta \gamma^{ab}=-\gamma^{ab}\delta\gamma_{ab}$, we have in the variation of $S_{\rm P}$ found above
 		\begin{align*}
 			\delta \gamma^{ab}h_{ab}-\tfrac{1}{2}\delta \gamma^{ab}\gamma_{ab}\gamma^{cd}h_{cd} \nonumber
 			&=-\gamma^{ac}\delta\gamma_{ab}\gamma^{bd}h_{cd}+\tfrac{1}{2}\gamma^{ab}\delta\gamma_{ab}\gamma^{cd}h_{cd} \nonumber\\
@@ -285,32 +325,34 @@ The variation of the action with respect to the metric gives the energy-momentum
 			\frac{\delta}{\delta\gamma_{ab}}S_{\mathrm{P}}=-\frac{1}{4\pi\alpha^\prime}(-\gamma)^{1/2}(-h^{ab}+\tfrac{1}{2}\gamma^{ab}\gamma^{cd}h_{cd})
 		\end{align*}
 	\end{proof}
-\end{tcolorbox} 
+\end{tcolorbox}
 
-The energy-momentum tensor is conserved ($\nabla_a T^{ab}=0$), which is a consequence of diff invariance. Its normalization contains a factor $-2\pi$ relative to the usual definition in field theory, which is the standard convention in string theory. 
-Weyl invariance implies: 
+As a consequence of diff invariance, the energy-momentum tensor is conserved ($\nabla_a T^{ab}=0$) when $X^\mu$ satisfies its equation of motion. Its normalization contains a factor $-2\pi$ relative to the usual definition in field theory, which is the standard convention in string theory. Weyl invariance implies:
 \begin{equation}
 	\gamma_{ab}\frac{\delta}{\delta\gamma_{ab}}S_{\mathrm{P}}=0 \Rightarrow {T_a} ^a=0
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		$\delta S \sim \int \delta\gamma_{ab} T^{ab}$, and for a Weyl transformation $\delta\gamma_{ab}=2\omega \gamma_{ab}$, so $T^{ab}\gamma_{ab}=0$.
+		The variation of the action has the form $\delta S \sim \int \delta\gamma_{ab} T^{ab}$. For a Weyl transformation $\delta\gamma_{ab}=2\omega \gamma_{ab}$ with arbitrary $\omega$, so $T^{ab}\gamma_{ab}=0$.
 	\end{proof}
-\end{tcolorbox} 
+\end{tcolorbox}
+\noindent The trace vanishes for any $X^\mu$ and $\gamma_{ab}$, without use of the equations of motion. In the quantum theory this is no longer guaranteed, and in Section~\ref{sec:3.4} the condition ${T_a}^a=0$ determines the number $D$ of spacetime dimensions.
 
-The $S_{\mathrm{NG}}$ and $S_{\mathrm{P}}$ actions define 2D field theories on the string worldsheet. In string theory, we see that amplitudes for spacetime processes are given by matrix elements of the 2D quantum field theory on the worldsheet. 
-Although the physical world is 4D spacetime, most mechanisms used in string perturbation theory are 2D. Eq. (\ref{diffeomorphism}) defines $X^\mu(\tau, \sigma)$ as scalar fields, with $\mu$ acting as an internal index. From a 2D perspective, the Polyakov action describes massless Klein-Gordon scalars $X^\mu$ covariantly coupled to $\gamma_{ab}$. From this point of view, Poincaré invariance is an internal symmetry: it acts on the fields at fixed $\tau,\sigma$. 
+The $S_{\mathrm{NG}}$ and $S_{\mathrm{P}}$ actions define 2D field theories on the string worldsheet. We will see that amplitudes for spacetime processes are given by matrix elements of the 2D quantum field theory on the worldsheet. Although the physical world is a 4D spacetime, most methods of string perturbation theory are therefore two-dimensional.
 
-Variation with respect to $\gamma_{ab}$ gives the equation of motion: 
+Eq.~(\ref{diffeomorphism}) is the transformation law of scalar fields, so on the worldsheet the $X^\mu(\tau, \sigma)$ are $D$ scalar fields, with $\mu$ acting as an internal index. From a 2D perspective, the Polyakov action describes massless Klein-Gordon scalars $X^\mu$ covariantly coupled to $\gamma_{ab}$. From this point of view, Poincaré invariance is an internal symmetry: it acts on the fields at fixed $\tau,\sigma$.
+
+Variation with respect to $\gamma_{ab}$ gives the equation of motion:
 \begin{equation}\label{vanish:Tab}
 	T_{ab}=0
 \end{equation}
-Using integration by parts, the variation with respect to $X^\mu$ gives: 
+This is the analog of Einstein's equation, without a curvature term because the action contains none. Like $p^\mu p_\mu=-m^2$ for the particle, it is a constraint on the motion of the string. Using integration by parts, the variation with respect to $X^\mu$ gives:
 \begin{gather}
 	0=(-\gamma)^{1/2}\gamma^{ab}(2\partial_a X^\mu\delta\partial_b X_\mu)
 	=-2\partial_b[(-\gamma)^{1/2}\gamma^{ab}\partial_a X^\mu]\delta X_\mu \nonumber \\
 	\Longrightarrow\partial_a[(-\gamma)^{1/2}\gamma^{ab}\partial_b X^\mu]=(-\gamma)^{1/2}\nabla^2 X^\mu=0
 \end{gather}
+This is the wave equation on the worldsheet. For a flat metric $\gamma_{ab}$ it is $(-\partial_\tau^2+\partial_\sigma^2)X^\mu=0$, and disturbances travel along the string in both directions.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
 		\begin{align}
@@ -318,57 +360,55 @@ Using integration by parts, the variation with respect to $X^\mu$ gives:
 			&=(-\gamma)^{1/2}[\partial_a (\gamma^{ab}\partial_b X^\mu )+(-\gamma)^{-1/2}\partial_a(-\gamma)^{1/2}\gamma^{ab}\partial_b X^\mu ] \nonumber \\
 			&=(-\gamma)^{1/2}[\nabla_a (\gamma^{ab}\partial_b X^\mu )]=(-\gamma)^{1/2}\nabla_a \gamma^{ab}\nabla_b X^\mu =(-\gamma)^{1/2}\nabla^2 X^\mu \nonumber
 		\end{align} 
-		where we used $\nabla_a=\partial_a+(\frac{1}{\sqrt{-\gamma}}\partial_a\sqrt{-\gamma})$.
-		Note that $X^\mu$ is a scalar, so $\partial_b\rightarrow \nabla_b$.
-	\end{proof} 
-\end{tcolorbox} 
+		where we used $\nabla_a=\partial_a+(\frac{1}{\sqrt{-\gamma}}\partial_a\sqrt{-\gamma})$ for the divergence of a vector. Since $X^\mu$ is a scalar, $\partial_b X^\mu=\nabla_b X^\mu$.
+	\end{proof}
+\end{tcolorbox}
 
-For a worldsheet with boundaries, there are also surface terms in the variation of the action. 
-Specifically, let the coordinate region be: 
+For a worldsheet with boundaries, the integration by parts also leaves surface terms in the variation of the action. Specifically, let the coordinate region be:
 \begin{equation}
 	-\infty<\tau<\infty, \quad 0 \leq \sigma \leq \ell
 \end{equation}
-We take $\tau$ as the time and $\sigma$ as the space variable, so this is a single string propagating without sources. Then: 
+We take $\tau$ as the time and $\sigma$ as the space variable, so this is a single string propagating without sources. Then:
 \begin{align}
 	\delta S_{\mathrm{P}}&=\frac{1}{2 \pi \alpha^{\prime}} \int_{-\infty}^{\infty} \dif\tau \int_{0}^{\ell} \dif\sigma\:(-\gamma)^{1 / 2} \delta X^{\mu} \nabla^{2} X_{\mu} \nonumber  \\
 	&\qquad -\frac{1}{2 \pi \alpha^{\prime}} \int_{-\infty}^{\infty} \dif \tau\: (-\gamma)^{1 / 2} \delta X^{\mu}
 	\partial^{\sigma} X_{\mu}\Big\rvert_{\sigma=0}^{\sigma=\ell}
 \end{align}
-The boundary term vanishes if: 
+The variations at the ends of the string are independent of those in the interior, so the second line must vanish separately. The boundary term vanishes if:
 \begin{enumerate}
-	\item \begin{equation}
+	\item The derivative of $X^\mu$ along the string vanishes at both ends:
+	\begin{equation}
 		\partial^{\sigma} X^{\mu}(\tau, 0)=\partial^{\sigma} X^{\mu}(\tau, \ell)=0 \label{Neumann-bound}
 	\end{equation}
-	This is the Neumann boundary condition. 
-	A more covariant form is: 
+	This is the Neumann boundary condition. A more covariant form is:
 	\begin{equation}
 		n^{a} \partial_{a} X_{\mu}=0 \quad \text { on } \partial M
 	\end{equation}
-	where $n^a$ is normal to the boundary $\partial M$. Ends of open strings move freely in spacetime with the constraint that at the endpoints, each allowed mode sits at an extremum (peak or trough) for that mode.
+	where $n^a$ is normal to the boundary $\partial M$. The ends of the open string move freely in spacetime. The momentum that flows along the string is $\propto\partial^\sigma X^\mu$, so with this condition no momentum leaves the string at its ends. Each mode of oscillation has an extremum (a peak or a trough) at the endpoints, as in Figure~\ref{fig:neumann}.
 	\begin{tcolorbox}
 		\begin{remark}
-			This boundary condition is invariant under Poincare transformation. It can be shown as:
+			This boundary condition is invariant under Poincaré transformations:
 			\begin{align*}
-				\partial_{a}X_{\mu}'=\partial_{a} (\Lambda^{\mu}_{\nu}X_{\mu}+b_{\nu})= \Lambda^{\mu}_{\nu}\underbrace{\partial_{a}X_{\mu}}_{=0}=0
+				n^a\partial_{a}X^{\prime\mu}=n^a\partial_{a} (\Lambda^{\mu}{}_{\nu}X^{\nu}+b^{\mu})= \Lambda^{\mu}{}_{\nu}\underbrace{n^a\partial_{a}X^{\nu}}_{=0}=0
 			\end{align*}
 		\end{remark}
-	\end{tcolorbox} 
-	\item   
+	\end{tcolorbox}
+	\item The two ends of the string coincide:
 	\begin{subequations}
 		\begin{align}
 			X^{\mu}(\tau, \ell)&=X^{\mu}(\tau, 0), \quad \partial^{\sigma} X^{\mu}(\tau, \ell)=\partial^{\sigma} X^{\mu}(\tau, 0)\\
 			\gamma_{a b}(\tau, \ell)&=\gamma_{a b}(\tau, 0)
 		\end{align}
 	\end{subequations}
-	This field is periodic, has no boundary, and forms a closed string. 
-	\item  The last possible boundary condition fixes the endpoints:
+	The fields are then periodic. The worldsheet has no boundary, and the string is closed.
+	\item  The last possible boundary condition fixes the endpoints (Figure~\ref{fig:dirichlet}):
 	\begin{subequations}
 		\begin{align}
 			X^{\mu}(\tau, \ell) &= X^{\mu}_{\ell}, \qquad
 			X^{\mu}(\tau, 0) = X^{\mu}_{0}.
 		\end{align}
 	\end{subequations}
-	Such boundary conditions generically break spacetime Poincar\'e invariance, since they single out preferred locations in spacetime. A more consistent formulation is obtained by allowing the string endpoints to lie on dynamical hypersurfaces, known as D-branes. In this case, one introduces boundary interactions—most notably the coupling to a gauge field—which modify the boundary variation of the action. The combined system of open strings and D-branes then leads to consistent mixed (Neumann and Dirichlet) boundary conditions, rather than purely fixed endpoints. We will explore these ideas in detail in Chapter~\ref{cha:8}.
+	Such boundary conditions generically break spacetime Poincar\'e invariance, since they single out preferred locations in spacetime. Momentum can now flow out of the string at a fixed end, and something in spacetime must absorb it. A more consistent formulation is obtained by allowing the string endpoints to lie on dynamical hypersurfaces, known as D-branes. In this case, one introduces boundary interactions, most notably the coupling to a gauge field, which modify the boundary variation of the action. The combined system of open strings and D-branes then leads to consistent mixed (Neumann and Dirichlet) boundary conditions, rather than purely fixed endpoints. We will explore these ideas in detail in Chapter~\ref{cha:8}.
 \end{enumerate} 
 \begin{figure*}
 	\centering
@@ -387,21 +427,23 @@ The boundary term vanishes if:
 		\label{fig:neumann}
 	\end{minipage}
 \end{figure*}
-The first two conditions are the only possibilities consistent with $D$-dimensional Poincaré invariance and the equations of motion. The NG and Polyakov actions are perhaps the simplest actions with the given symmetries. But simplicity is not the correct criterion; symmetry is key. For physical and technical reasons, we must usually take the most general local action that is consistent with all the symmetries. 
+The first two conditions are the only possibilities consistent with $D$-dimensional Poincaré invariance and the equations of motion. They contain no constant vector, so they keep their form under Lorentz transformations and translations. The constants $X^\mu_0$ and $X^\mu_\ell$ of the third do not.
 
-Now we generalize the Polyakov action, requiring that the symmetries are preserved and that the action is a polynomial in derivatives. Without the second requirement there are more possibilities, such as invariants built from the curvature of $h_{ab}$. They are expected for electric and magnetic flux tubes, whose thickness provides a cutoff for the path integral. For infinitely thin strings it is hard to make sense of the quantum theory with such terms. 
-Global Weyl invariance, i.e., $\omega(\tau, \sigma)=C$ (where $C$ is a constant), requires that $\gamma^{ab}$ appears one more time than $\gamma_{ab}$ to cancel the variation of $(-\gamma)^{1/2}$. Additional upper indices can only contract with derivatives, so each term must have two derivatives. 
-Coordinate invariance and Poincaré invariance then allow one more term besides $S_{\mathrm{P}}$: 
+The NG and Polyakov actions are perhaps the simplest actions with the given symmetries. But simplicity is not the correct criterion; symmetry is key. Quantum corrections in general produce every term that the symmetries allow, so a term cannot be left out only because the action is simpler without it. For physical and technical reasons, we must usually take the most general local action that is consistent with all the symmetries.
+
+Now we generalize the Polyakov action, requiring that the symmetries are preserved and that the action is a polynomial in derivatives. Without the second requirement there are more possibilities, such as invariants built from the curvature of $h_{ab}$. They are expected for electric and magnetic flux tubes, whose thickness provides a cutoff for the path integral. For infinitely thin strings it is hard to make sense of the quantum theory with such terms.
+
+Global Weyl invariance, i.e., $\omega(\tau, \sigma)=C$ (where $C$ is a constant), requires that $\gamma^{ab}$ appears one more time than $\gamma_{ab}$ to cancel the variation of $(-\gamma)^{1/2}$. Additional upper indices can only contract with derivatives, so each term must have two derivatives. This excludes the analog of the mass term in $S^\prime_{\rm pp}$, the cosmological constant $\int\dif\tau\dif\sigma\,(-\gamma)^{1/2}$, which has no derivatives, and also $R^2$, which has four. If the two derivatives act on the $X^\mu$, Poincaré invariance allows only $\partial_aX^\mu\partial_bX_\mu$, since invariance under $X^\mu\to X^\mu+a^\mu$ requires derivatives and a Lorentz transformation requires that $\mu$ is contracted. If they act on the metric, coordinate invariance allows only the curvature scalar. Coordinate invariance and Poincaré invariance thus allow one more term besides $S_{\mathrm{P}}$:
 \begin{equation}
 	\chi=\frac{1}{4 \pi} \int_{M} \dif \tau \dif \sigma\:(-\gamma)^{1 / 2} R \label{Poincar\'{e}-x}
 \end{equation}
-where $R$ is the Ricci scalar. 
-Under a local Weyl scaling: 
+where $R$ is the Ricci scalar of $\gamma_{ab}$. Under a local Weyl scaling:
 \begin{equation}
 	\left(-\gamma^{\prime}\right)^{1 / 2} R^{\prime}=(-\gamma)^{1 / 2}\left(R-2 \nabla^{2} \omega\right)\label{Ricci-Weyl}
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
+		In two dimensions, the Ricci scalar of the metric $\me^{2\omega}g_{ab}$ is
 		\begin{align*}
 			R^\prime &= e^{-2\omega} R - 2 e^{-3\omega} g^{\rho\sigma} \nabla_{\rho} \partial_{\sigma} e^{\omega} + 2 e^{-4\omega} g^{\rho\sigma} (\partial_{\rho} e^{\omega})(\partial_{\sigma} e^{\omega}) \\
 			\intertext{Using the chain rule for the scalar $e^{\omega}$, we have $\partial_{\sigma} e^{\omega} = e^{\omega} \partial_{\sigma} \omega$ and $\nabla_{\rho} \partial_{\sigma} e^{\omega} = e^{\omega} (\partial_{\rho} \omega \partial_{\sigma} \omega + \nabla_{\rho} \partial_{\sigma} \omega)$. Substituting these:}
@@ -410,23 +452,26 @@ Under a local Weyl scaling:
 			&= e^{-2\omega} (R - 2 \square \omega)
 		\end{align*}
 	\end{proof}
-\end{tcolorbox} 
-\noindent In (\ref{Ricci-Weyl}), the variation is a total derivative because for any $v^a$, we have $(-\gamma)^{1/2}\nabla_a v^a=\partial_a[(-\gamma)^{1/2}v^a]$. Thus (\ref{Poincar\'{e}-x}) is invariant for a worldsheet without boundaries. With boundaries, there is an extra surface term. 
+\end{tcolorbox}
+\noindent In (\ref{Ricci-Weyl}), the variation is a total derivative because for any $v^a$, we have $(-\gamma)^{1/2}\nabla_a v^a=\partial_a[(-\gamma)^{1/2}v^a]$. Thus (\ref{Poincar\'{e}-x}) is invariant for a worldsheet without boundaries. With boundaries, an additional surface term is needed.
 
-We can include $\chi$ in the action: 
+We can include $\chi$ in the action:
 \begin{equation}
 	\begin{aligned}
 		S_{\mathrm{P}}^{\prime} &=S_{\mathrm{P}}-\lambda \chi \\
 		&=-\int_{M} \dif \tau \dif \sigma\:(-\gamma)^{1 / 2}\left(\frac{1}{4 \pi \alpha^{\prime}} \gamma^{a b} \partial_{a} X^{\mu} \partial_{b} X_{\mu}+\frac{\lambda}{4 \pi} R\right)
 	\end{aligned}
 \end{equation}
-This is the most general (diff $\times$ Weyl)-invariant and Poincaré-invariant action with these fields and symmetries. The discussion so far is classical. Possible quantum anomalies are considered in Chapter \ref{cha:3}. 
-$S_{\mathrm{P}}^\prime$ looks like the Hilbert action $\int (-\gamma)^{1/2}R$ for the (gravitational) metric minimally coupled to $D$ massless scalar fields. However, in 2D, the Hilbert action depends only on the topology of the worldsheet; it does not give dynamics to the metric. Its variation is proportional to $R_{ab}-\frac{1}{2}\gamma_{ab}R$. In 2D, the symmetries of the curvature tensor imply $R_{ab}=\frac{1}{2}\gamma_{ab}R$. The variation is therefore zero: the Hilbert action is invariant under any continuous change of the metric. It still has global effects, as we will see in Chapter \ref{cha:3}. 
+This is the most general (diff $\times$ Weyl)-invariant and Poincaré-invariant action with these fields and symmetries. The discussion so far is classical. Possible quantum anomalies are considered in Chapter \ref{cha:3}.
+
+$S_{\mathrm{P}}^\prime$ looks like the Hilbert action $\int (-\gamma)^{1/2}R$ for the (gravitational) metric minimally coupled to $D$ massless scalar fields. However, in 2D, the Hilbert action depends only on the topology of the worldsheet; it does not give dynamics to the metric. Its variation is $\propto R_{ab}-\frac{1}{2}\gamma_{ab}R$. In 2D this tensor vanishes, because the curvature tensor has only one independent component, which is determined by $R$. The symmetries of the curvature tensor imply $R_{ab}=\frac{1}{2}\gamma_{ab}R$. The variation is therefore zero: the Hilbert action is invariant under any continuous change of the metric.
+
+It still has global effects, as we will see in Chapter \ref{cha:3}. There $\chi$ is the Euler number, which counts the holes and boundaries of the worldsheet. Each splitting or joining of strings changes it, so $\lambda$ determines the strength of the string interaction.
 \begin{tcolorbox}
 	\begin{remark}
 		In 2D, we have $R_{abcd}= \frac{R}{2}\left(\gamma_{ac}\gamma_{bd} - \gamma_{ad}\gamma_{bc}\right)$ and as a result:
 		\begin{align}
-			R_{ab} &= \gamma^{cd} R_{acbd}= \frac{R}{2}\,\gamma^{cd}\left(\gamma_{ac}\gamma_{bd} - \gamma_{ad}\gamma_{bc}\right)= \frac{R}{2}\left(\delta^d_a \gamma_{bd} - \delta^c_a \gamma_{bc}\right) \nonumber\\[6pt]
+			R_{ab} &= \gamma^{cd} R_{acbd}= \frac{R}{2}\,\gamma^{cd}\left(\gamma_{ab}\gamma_{cd} - \gamma_{ad}\gamma_{cb}\right)= \frac{R}{2}\left(2\gamma_{ab} - \gamma_{ab}\right) \nonumber\\[6pt]
 			&= \frac{R}{2}\,\gamma_{ab}.
 		\end{align} 
 	\end{remark}
@@ -435,40 +480,45 @@ $S_{\mathrm{P}}^\prime$ looks like the Hilbert action $\int (-\gamma)^{1/2}R$ fo
 There are further ways to generalize the theory. Since we are interested in $D=4$ in the end, we could allow more than four fields $X^\mu$ but require only four-dimensional Poincaré invariance. More generally, we could keep the local symmetries and four-dimensional Poincaré invariance and allow other two-dimensional fields, in different representations of the worldsheet and spacetime symmetry groups. We will return to both ideas. A third idea is to enlarge the local symmetry of the worldsheet, which leads to the superstring.
 
 \section{\texorpdfstring{The open string spectrum}{The open string spectrum}}  \label{sec:1.3}
-In this section we find the spectrum of the open string, and in the next that of the closed string. We use light-cone gauge to remove the diff $\times$ Weyl redundancy. This gauge hides the covariance of the theory, but it leads to the spectrum quickly and shows important features, such as the critical dimension and the massless gauge particles. The results matter here more than the method. A systematic treatment in the covariant conformal gauge starts in the next chapter.
+In this section we find the spectrum of the open string, and in the next that of the closed string. The spectrum is the list of the states of a single string with their masses and spins. At distances much larger than its length a string looks like a particle, so the spectrum shows which particles the theory contains. We use light-cone gauge to remove the diff $\times$ Weyl redundancy. In this gauge the constraints that accompany the redundancy can be solved explicitly, and only the independent variables have to be quantized. The gauge hides the covariance of the theory, but it leads to the spectrum quickly and shows important features, such as the critical dimension and the massless gauge particles. The results matter here more than the method. A systematic treatment in the covariant conformal gauge starts in the next chapter.
 
-Introduce light-cone coordinates in spacetime: 
+We introduce light-cone coordinates in spacetime,
 \begin{equation}
 	x^{\pm}=2^{-1 / 2}\left(x^{0} \pm x^{1}\right), \quad x^{i},\quad  i=2, \ldots, D-1
 \end{equation}
-We write $x^\mu$ for the spacetime coordinates and $X^\mu(\tau, \sigma)$ for the corresponding fields on the worldsheet. 
-In these coordinates, the metric is: 
+We write $x^\mu$ for the spacetime coordinates and $X^\mu(\tau, \sigma)$ for the corresponding fields on the worldsheet. In these coordinates the metric is
 \begin{subequations} \label{1.3.2} %
 	\begin{align}
 		&a^{\mu} b_{\mu}=-a^{+} b^{-}-a^{-} b^{+}+a^{i} b^{i} \\
 		&a_{-}=-a^{+}, \quad a_{+}=-a^{-}, \quad a_{i}=a^{i}
 	\end{align} 
 \end{subequations}
-Let the worldsheet parameter $\tau$ be the spacetime coordinate $x^+$. Then $x^+$ plays the role of time, and $p^-$ is the energy. The longitudinal components $x^-, p^+$ act like spatial coordinates and momentum, as do the transverse $x^i, p^i$. The more obvious choice $\tau=x^0$ does not give the same simplifications. 
-Starting from the point particle, using $S_{\mathrm{pp}}^\prime$: 
-Fix the worldline parameterization via: 
+We set the worldsheet parameter $\tau$ equal to the spacetime coordinate $x^+$. Then $x^+$ plays the role of time, and $p^-$ that of energy. The longitudinal components $x^-, p^+$ act like a spatial coordinate and its momentum, as do the transverse $x^i, p^i$.
+
+The more obvious choice $\tau=x^0$ does not give the same simplifications. The reason can be seen in the mass-shell condition $p^\mu p_\mu=-m^2$. Solved for $p^0$, it gives $p^0=(p^1p^1+p^ip^i+m^2)^{1/2}$. In light-cone components it is linear in $p^-$,
+\begin{equation*}
+	-2p^{+}p^{-}+p^{i}p^{i}+m^{2}=0 \quad\Rightarrow\quad p^{-}=\frac{p^{i}p^{i}+m^{2}}{2p^{+}} \:.
+\end{equation*}
+With $x^+$ as the time, a relativistic particle therefore has a Hamiltonian that is quadratic in the transverse momenta, like a nonrelativistic particle of mass $p^+$.
+
+We first illustrate the procedure with the point particle and its action $S_{\mathrm{pp}}^\prime$ from \eqref{action-reparameter}, where $\eta(\tau)$ is the einbein. The parameterization of the worldline is arbitrary, and we fix it by
 \begin{equation}
 	X^+(\tau)=\tau
 \end{equation}
-The action becomes: 
+The action becomes
 \begin{equation}
 	S_{\mathrm{pp}}^{\prime}=\frac{1}{2} \int \dif\tau\left(-2 \eta^{-1} \dot{X}^{-}+\eta^{-1} \dot{X}^{i} \dot{X}^{i}-\eta m^{2}\right)
 \end{equation}
 \begin{tcolorbox}
 	\begin{remark}
-		Here we used $\dot{X}^{\mu} \dot{X}_{\mu}=-\dot{X}^{+} \dot{X}^{-}-\dot{X}^{+} \dot{X}^{-}+\dot{X}^{i} \dot{X}^{i}=-2 \dot{X}^{-}+\dot{X}^{i} \dot{X}^{i}$. 
+				Here we used \eqref{1.3.2} and $\dot X^+=1$, so that $\dot{X}^{\mu} \dot{X}_{\mu}=-\dot{X}^{+} \dot{X}^{-}-\dot{X}^{+} \dot{X}^{-}+\dot{X}^{i} \dot{X}^{i}=-2 \dot{X}^{-}+\dot{X}^{i} \dot{X}^{i}$. 
 	\end{remark}
 \end{tcolorbox}
-\noindent The canonical momentum $p_{\mu}=\partial L / \partial \dot{X}^{\mu}$ is: 
+\noindent The canonical momentum $p_{\mu}=\partial L / \partial \dot{X}^{\mu}$ is
 \begin{equation}
 	p_{-}=-\eta^{-1}, \quad p_{i}=\eta^{-1} \dot{X}^{i}
 \end{equation}
-Using the metric $p^i=p_i$ and $p^+=-p_-$, the Hamiltonian is: 
+With $p^i=p_i$ and $p^+=-p_-$ from the metric, the Hamiltonian is
 \begin{equation}
 	\begin{aligned}
 		H &=p_{-} \dot{X}^{-}+p_{i} \dot{X}^{i}-L \\
@@ -476,16 +526,16 @@ Using the metric $p^i=p_i$ and $p^+=-p_-$, the Hamiltonian is:
 		&=\frac{p^{i} p^{i}+m^{2}}{2 \eta^{-1}}=\frac{p^{i} p^{i}+m^{2}}{2 p^{+}}\label{string-H}
 	\end{aligned}
 \end{equation}
-There is no $p_+ \dot{X}^+$ term because $X^+$ is not a dynamical variable. 
-Furthermore, $\dot{\eta}$ does not appear in the action, so $p_\eta=0$. Since $\eta=-1/p_{-}$, we should not treat $\eta$ as an independent canonical coordinate. A more complete treatment would justify this with the theory of constrained systems. 
+There is no $p_+ \dot{X}^+$ term, because $X^+$ is not a dynamical variable after the gauge is fixed. Furthermore, $\dot{\eta}$ does not appear in the action, so $p_\eta=0$. Since $\eta=-1/p_{-}$ is a function of the momentum conjugate to $X^-$, we should not treat $\eta$ as an independent canonical coordinate. A more complete treatment would justify this with the theory of constrained systems.
 
-For quantization, impose canonical commutators on the dynamical fields: 
+For the quantization we impose canonical commutators on the dynamical fields,
 \begin{equation}
 	\left[p_{i}, X^{j}\right]=-\mi \delta_{i}^{j}, \quad\left[p_{-}, X^{-}\right]=-\mi
 \end{equation}
-The momentum eigenstates $|k_-, k^i\rangle$ form a complete set. The remaining component $p_+$ is determined by the others. The gauge choice associates $\tau$ with $X^+$, so $H=-p_+ =p^-$. The negative sign between $H$ and $p_+$ is because the former is active and the latter is passive. Thus, (\ref{string-H}) becomes the relativistic mass-shell condition. We have obtained the spectrum of a relativistic scalar. 
+The momentum eigenstates $|k_-, k^i\rangle$ form a complete set, and the remaining component $p_+$ is determined by the others. The gauge choice identifies translations of $\tau$ with translations of $X^+$, so $H=-p_+ =p^-$. The relative sign between $H$ and $p_+$ arises because the former is active and the latter is passive,
+as in the relation $E=-p_0=p^0$ for ordinary time. Thus (\ref{string-H}) becomes the relativistic mass-shell condition, and we have obtained the spectrum of a relativistic scalar, one state for each momentum, all with the same mass $m$. The Hamiltonian of the string will have the same form, with the energy of its oscillations in the place of $m^2$.
 
-Turning to the open string. The coordinate region is $-\infty<\tau<+\infty$ and $0\leq \sigma\leq \ell$. Choose the following gauge fixing condition to remove Polyakov redundancies. Let: 
+We now turn to the open string, with the coordinate region $-\infty<\tau<+\infty$ and $0\leq \sigma\leq \ell$. The Polyakov action has three local symmetries, the choice of two worldsheet coordinates and the Weyl scaling. We can therefore impose three conditions, and we choose
 \begin{subequations} 
 	\begin{align} 
 		X^+&=\tau \label{1.3.8a} \\
@@ -493,10 +543,16 @@ Turning to the open string. The coordinate region is $-\infty<\tau<+\infty$ and 
 		\operatorname{det} \gamma_{a b}&=-1 \label{1.3.8c}
 	\end{align}   \label{1.3.8}
 \end{subequations}
-These are three conditions for three local symmetries, the choice of two worldsheet coordinates and the Weyl scaling. With this choice the equations of motion also become simple.
+The first is the light-cone condition used for the particle, and the other two restrict the worldsheet metric. In Figure~\ref{fig:1.3a} the lines of constant $X^+$ are tilted against those of constant $X^0$, so the string at a given $\tau$ consists of points with different $X^0$. With this choice the equations of motion also become simple. The $D$ fields $X^\mu$ and the three components of $\gamma_{ab}$ are then no longer independent. The gauge fixes $X^+$, and we will find that the equations of motion of the metric determine $X^-$ except for its mean value. The independent oscillations are those of the $D-2$ transverse fields $X^i$.
 
-How to obtain this gauge? 
-First, choose $\tau$ according to (\ref{1.3.8a}). Note that $f=\gamma_{\sigma \sigma}\left(-\operatorname{det} \gamma_{a b}\right)^{-1 / 2}$ transforms under reparameterizations of $\sigma$ at fixed $\tau$ as: 
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.87\textwidth]{figure/fig_1_3a.pdf}
+		\caption{Worldsheet of an open string in light-cone gauge, for the motion $X^2\propto\cos(\pi\sigma/\ell)\cos(\pi c\tau/\ell)$ in its rest frame, seen along $X^1$ (left) and along $X^2$ (right). The blue lines have constant $X^+=\tau$, the gray ones constant $\sigma$. The dashed line is a slice of constant $X^0$.}\label{fig:1.3a}
+	\end{center}
+\end{figure}
+
+It has to be shown that this gauge can be reached. First, we choose $\tau$ according to (\ref{1.3.8a}). For (\ref{1.3.8b}) we need a coordinate $\sigma$ defined by the metric itself. The combination $f=\gamma_{\sigma \sigma}\left(-\operatorname{det} \gamma_{a b}\right)^{-1 / 2}$ transforms under reparameterizations of $\sigma$ at fixed $\tau$ as
 \begin{equation}
 	f^{\prime} \dif \sigma^{\prime}=f \dif \sigma\label{1.3.9}
 \end{equation}
@@ -509,7 +565,7 @@ First, choose $\tau$ according to (\ref{1.3.8a}). Note that $f=\gamma_{\sigma \s
 			\frac{\partial x'^d}{\partial x^b}
 			\gamma'_{cd} \, .
 		\end{equation}
-		with $x^a=(\sigma,\tau)$. In matrix form this may be written as
+		with $x^a=(\sigma,\tau)$. In matrix form this is
 		\begin{equation}
 			\gamma = J^{\mathrm T} \, \gamma' \, J \, ,
 		\end{equation}
@@ -520,7 +576,7 @@ First, choose $\tau$ according to (\ref{1.3.8a}). Note that $f=\gamma_{\sigma \s
 			= (\det J)^2 \det \gamma' \, .
 		\end{equation}
 		
-		For the specific transformation $\tau' = \tau$, $\sigma' = \sigma'(\sigma,\tau)$, the Jacobian takes the triangular form
+		For the transformation $\tau' = \tau$, $\sigma' = \sigma'(\sigma,\tau)$, the Jacobian takes the triangular form
 		\begin{equation}
 			J =
 			\begin{pmatrix}
@@ -532,25 +588,29 @@ First, choose $\tau$ according to (\ref{1.3.8a}). Note that $f=\gamma_{\sigma \s
 		\begin{equation}
 			\det J = \frac{\partial \sigma'}{\partial \sigma} \, .
 		\end{equation}
-		Hence,
+		This gives
 		\begin{equation}
 			\det \gamma
 			= \left(\frac{\partial \sigma'}{\partial \sigma}\right)^2 \det \gamma' \, .
 		\end{equation}
-		One can prove \eqref{1.3.9} together with the following
+		The other two factors in \eqref{1.3.9} transform at fixed $\tau$ as
 		\begin{align}
 			\gamma_{\sigma'\sigma'}&=\pdv{\sigma}{\sigma'}\pdv{\sigma}{\sigma'}\gamma_{\sigma\sigma}\\
 			\dif \sigma'&=\pdv{\sigma'}{\sigma}\dif \sigma
 		\end{align}
+		Therefore
+				\begin{equation*}
+			f'=\gamma_{\sigma'\sigma'}(-\det\gamma')^{-1/2}=\left(\pdv{\sigma}{\sigma'}\right)^{2}\pdv{\sigma'}{\sigma}\,f=\pdv{\sigma}{\sigma'}\,f \:,
+		\end{equation*}
+		so $f'\dif\sigma'=f\dif\sigma$, which is \eqref{1.3.9}.
 	\end{proof}
 \end{tcolorbox}
-Define the invariant length $\dif l=f\dif \sigma$. Define the $\sigma$ coordinate of a point proportional to the invariant length from $\sigma=0$ to that point. The proportionality constant is determined by keeping the right endpoint at $\sigma=\ell$. In this coordinate system, $f=\dif l/\dif \sigma$ is independent of $\sigma$, though it may depend on $\tau$. This dependence cannot be removed, because we want to keep the parameter region $0\leq\sigma\leq\ell$ unchanged. 
-Finally, perform a Weyl transformation to satisfy (\ref{1.3.8c}). Since $f$ is Weyl-invariant, $\partial_\sigma f$ remains zero. Combined with (\ref{1.3.8c}), this implies $\partial_{\sigma} \gamma_{\sigma \sigma}=0$, so (\ref{1.3.8b}) is also satisfied.
+\noindent The quantity $f\dif\sigma$ is therefore the same for every choice of $\sigma$ and can serve as a length along the string.
+We define the invariant length $\dif l=f\dif \sigma$ and take $\sigma=\ell\,l/l_{\rm tot}$ as the coordinate of a point, where $l$ is its invariant length from the left endpoint and $l_{\rm tot}(\tau)$ that of the whole string, so that the right endpoint stays at $\sigma=\ell$. In this coordinate system, $f=\dif l/\dif \sigma=l_{\rm tot}/\ell$ is independent of $\sigma$, though it may depend on $\tau$. This dependence cannot be removed, because we want to keep the parameter region $0\leq\sigma\leq\ell$ unchanged. Finally, we perform a Weyl transformation to satisfy (\ref{1.3.8c}). Since $f$ is Weyl-invariant, $\partial_\sigma f$ remains zero. Combined with (\ref{1.3.8c}), this implies $\partial_{\sigma} \gamma_{\sigma \sigma}=0$, so (\ref{1.3.8b}) is also satisfied.
 
 We have assigned values $(\tau,\sigma)$ to each point of the worldsheet, but we have not shown that different points have different coordinates. This requires that the worldsheet does not double back through a hyperplane of constant $x^+$, and that $f$ is positive everywhere. Both hold for the allowed classical motions, in which all points move slower than light. In the quantum theory of the point particle, one can show that worldlines that double back give no net contribution, and presumably this extends to the string. 
 
-For $\gamma_{\tau\tau}(\tau, \sigma)$, we can solve the gauge condition (\ref{1.3.8c}). Since $\gamma_{\sigma\sigma}$ is independent of $\sigma$, the only independent degrees of freedom in the metric are now $\gamma_{\sigma\sigma}(\tau)$ and $\gamma_{\sigma\tau}(\tau, \sigma)$. 
-The inverse metric is: 
+The gauge condition (\ref{1.3.8c}) can be solved for $\gamma_{\tau\tau}(\tau, \sigma)$. Since $\gamma_{\sigma\sigma}$ is independent of $\sigma$, the only independent degrees of freedom in the metric are now $\gamma_{\sigma\sigma}(\tau)$ and $\gamma_{\sigma\tau}(\tau, \sigma)$. In terms of these, the inverse metric is
 \begin{equation}
 	\begin{bmatrix}
 		\gamma^{\tau \tau} & \gamma^{\tau \sigma} \\
@@ -577,10 +637,10 @@ The inverse metric is:
 			-\gamma_{\sigma \sigma} \gamma_{\tau \sigma}+\gamma_{\sigma \sigma} \gamma_{\tau \sigma} & \gamma_{\tau \sigma}^{2}+1-\gamma_{\tau \sigma}^{2}  
 		\end{bmatrix}
 		\]
-		Then use (\ref{1.3.8c}) given by $\gamma_{\tau\tau} \gamma_{\sigma \sigma}-\gamma_{\tau \sigma}^{2}=-1$. 
-	\end{proof} 
+		This is the unit matrix, because (\ref{1.3.8c}) gives $\gamma_{\tau\tau} \gamma_{\sigma \sigma}-\gamma_{\tau \sigma}^{2}=-1$.
+	\end{proof}
 \end{tcolorbox}
-\noindent Thus, the Polyakov Lagrangian becomes: 
+\noindent In the Lagrangian it is useful to split $X^-(\tau, \sigma)$ into its average value $x^-(\tau)$ along the string and the rest, $Y^-(\tau, \sigma)$. The Polyakov Lagrangian becomes
 \begin{equation}
 	\begin{aligned}
 		L&=-\frac{1}{4 \pi \alpha^{\prime}} \int_{0}^{\ell} \dif\sigma\: \Bigl[\gamma_{\sigma \sigma}\left(2 \partial_{\tau} x^{-}-\partial_{\tau} X^{i} \partial_{\tau} X^{i}\right) \\
@@ -590,13 +650,13 @@ The inverse metric is:
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		Expand the Polyakov action (\ref{1.2.13}) by components:
+				We insert the inverse metric into the Polyakov action (\ref{1.2.13}), with $(-\gamma)^{1/2}=1$:
 		\begin{align*}
 			L=-\frac{1}{4 \pi \alpha^{\prime}} \int_{0}^{\ell} \dif\sigma \:\Bigl[-\gamma_{\sigma \sigma}\underbrace{(\partial_\tau X^{\mu} \partial_\tau X_{\mu})}_{(1)} 
 			+2 \gamma_{\tau \sigma}\underbrace{(\partial_{\tau} X^{\mu} \partial_{\sigma} X_{\mu})}_{(2)} 
 			+\gamma_{\sigma \sigma}^{-1}(1-\gamma_{\tau \sigma}^{2}) \underbrace{(\partial_{\sigma} X^{\mu} \partial_{\sigma} X_{\mu})}_{(3)}\Bigr] 
 		\end{align*}
-		where
+				With $\partial_\tau X^+=1$ and $\partial_\sigma X^+=0$, the three products are
 		\begin{align*}
 			(1) &=-\dot{X}^{+} \dot{X}^{-}-\dot{X}^{+} \dot{X}^{-}+\dot{X}^{i} \dot{X}^{i} =-2 \partial_{\tau} X^{-}+\partial_{\tau} X^{i} \partial_{\tau} X^{i} \\
 			(2) &=-\partial_{\tau} X^{+} \partial_{\sigma} X^{-}-\partial_{\tau} X^{-} \partial_{\sigma} X^{+}+\partial_{\tau} X^{i} \partial_{\sigma} X^{i} \\
@@ -604,50 +664,54 @@ The inverse metric is:
 			(3) &=-\partial_{\sigma} X^{-} \partial_{\sigma} X^{+}-\partial_{\sigma} X^{+} \partial_{\sigma} X^{-}+\partial_{\sigma} X^{i} \partial_{\sigma}X^{i} 
 			=\partial_{\sigma} X^{i} \partial_{\sigma} X^{i}
 		\end{align*}
-		Q.E.D. 
+		In (1), the factor $\gamma_{\sigma\sigma}$ does not depend on $\sigma$, and the integral of $Y^-$ along the string is zero. Only the part $\partial_\tau x^-$ of $\partial_\tau X^-$ therefore contributes to $L$.
 	\end{proof}
 \end{tcolorbox}
-\noindent Here we split $X^-(\tau, \sigma)$ into two parts: $x^-(\tau)$ and $Y^-(\tau, \sigma)$. $x^-(\tau)$ is the average value of $X^-$ at time $\tau$. 
+\noindent where the two parts of $X^-$ are
 \begin{subequations}
 	\begin{align}
 		x^{-}(\tau)&=\frac{1}{\ell} \int_{0}^{\ell} \dif \sigma X^{-}(\tau, \sigma) \\
 		Y^{-}(\tau, \sigma)&=X^{-}(\tau, \sigma)-x^{-}(\tau)
 	\end{align}
 \end{subequations}
-$Y^-$ does not appear in terms containing time derivatives and is thus non-dynamical. It acts like a Lagrange multiplier, constraining $\partial_\sigma^2 \gamma_{\tau\sigma}$ to be zero. The second derivative appears because $Y^-$ has zero mean, so varying it only makes $\partial_\sigma \gamma_{\tau\sigma}$ independent of $\sigma$. 
-Under gauge (\ref{1.3.8}), the open string boundary condition (\ref{Neumann-bound}) becomes: 
+The field $Y^-$ does not appear in terms containing time derivatives and is thus non-dynamical. It acts like a Lagrange multiplier, constraining $\partial_\sigma^2 \gamma_{\tau\sigma}$ to be zero. The second derivative appears because $Y^-$ has zero mean, so varying it only makes $\partial_\sigma \gamma_{\tau\sigma}$ independent of $\sigma$. 
+
+The value of $\gamma_{\tau\sigma}$ then follows from the ends of the string. In the gauge (\ref{1.3.8}), the open string boundary condition (\ref{Neumann-bound}) becomes
 \begin{equation}
 	\gamma_{\tau \sigma} \partial_{\tau} X^{\mu}-\gamma_{\tau \tau} \partial_{\sigma} X^{\mu}=0 \quad \text { at } \sigma=0, \ell
 \end{equation}
-\begin{proof}
-	$
-	\partial^{\sigma} X^{\mu} =\gamma^{\sigma a} \partial_{a} X^{\mu}=\gamma^{\sigma \tau} \partial_{\tau} X^{\mu}+\gamma^{\sigma \sigma} \partial_{\sigma} X^{\mu} =\gamma_{\tau \sigma} \partial_{\tau} X^{\mu}+\gamma_{\sigma \sigma}^{-1}\left(1-\gamma_{\tau \sigma}^{2}\right) \partial_{\sigma} X^{\mu} =\gamma_{\tau \sigma} \partial_{\tau} X^{\mu}-\gamma_{\tau \tau} \partial_{\sigma} X^{\mu}
-	$
-	Q.E.D. 
-\end{proof}
-\noindent For $\mu=+$: 
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+				We raise the index of $\partial^\sigma X^\mu$ with the inverse metric above and use $1-\gamma_{\tau\sigma}^2=-\gamma_{\tau\tau}\gamma_{\sigma\sigma}$ from (\ref{1.3.8c}):
+				\begin{align*}
+			\partial^{\sigma} X^{\mu} &=\gamma^{\sigma a} \partial_{a} X^{\mu}=\gamma^{\sigma \tau} \partial_{\tau} X^{\mu}+\gamma^{\sigma \sigma} \partial_{\sigma} X^{\mu} \\
+			&=\gamma_{\tau \sigma} \partial_{\tau} X^{\mu}+\gamma_{\sigma \sigma}^{-1}\left(1-\gamma_{\tau \sigma}^{2}\right) \partial_{\sigma} X^{\mu} =\gamma_{\tau \sigma} \partial_{\tau} X^{\mu}-\gamma_{\tau \tau} \partial_{\sigma} X^{\mu} \:.
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+\noindent For $\mu=+$, where $\partial_\tau X^+=1$ and $\partial_\sigma X^+=0$, this gives
 \begin{equation}
 	\gamma_{\tau \sigma}=0 \quad \text { at } \sigma=0, \ell
 \end{equation}
-Since $\partial_\sigma^2 \gamma_{\tau\sigma}=0$, $\gamma_{\tau\sigma}$ vanishes everywhere. 
-For $\mu=i$, the boundary condition is: 
+Since $\partial_\sigma^2 \gamma_{\tau\sigma}=0$, $\gamma_{\tau\sigma}$ is a linear function of $\sigma$, and because it is zero at both ends, it vanishes everywhere. For $\mu=i$, the boundary condition is then
 \begin{equation}
 	\partial_{\sigma} X^{i}=0 \quad \text { at } \sigma=0, \ell   \label{bound-mu-i}
 \end{equation}
-After imposing the gauge conditions and taking the Lagrange multiplier $Y^-$ into account, we can use ordinary canonical methods for the remaining variables $x^-(\tau)$, $\gamma_{\sigma\sigma}(\tau)$ and $X^i(\tau,\sigma)$. The Lagrangian is: 
+The ends of the string move freely, and no momentum flows out through them.
+
+After imposing the gauge conditions and taking the Lagrange multiplier $Y^-$ into account, we can use ordinary canonical methods for the remaining variables $x^-(\tau)$, $\gamma_{\sigma\sigma}(\tau)$ and $X^i(\tau,\sigma)$. The Lagrangian is
 \begin{equation}
 	L=-\frac{\ell}{2 \pi \alpha^{\prime}} \gamma_{\sigma \sigma} \partial_{\tau} x^{-}+\frac{1}{4 \pi \alpha^{\prime}} \int_{0}^{\ell} \dif\sigma\,\Bigl(\gamma_{\sigma \sigma} \partial_{\tau} X^{i} \partial_{\tau} X^{i}-\gamma_{\sigma \sigma}^{-1} \partial_{\sigma} X^{i} \partial_{\sigma} X^{i}\Bigr)
 \end{equation}
-The conjugate momentum to $x^-$ is: 
+The momentum conjugate to $x^-$ is
 \begin{equation}
 	p_{-}=-p^{+}=\frac{\partial L}{\partial\left(\partial_{\tau} x^{-}\right)}=-\frac{\ell}{2 \pi \alpha^{\prime}} \gamma_{\sigma \sigma}\label{1.3.17}
 \end{equation}
-As with the einbein $\eta$ in the particle case, $\gamma_{\sigma\sigma}$ is momentum rather than a coordinate. 
-The conjugate momentum density to $X^i(\tau, \sigma)$ is: 
+As with the einbein $\eta$ in the particle case, $\gamma_{\sigma\sigma}$ is a momentum and not a coordinate. Since $\gamma_{\sigma\sigma}$ does not depend on $\sigma$, the momentum $p^+$ is distributed uniformly along the string, with the density $p^+/\ell$. The momentum density conjugate to $X^i(\tau, \sigma)$ is
 \begin{equation}
 	\Pi^{i}=\frac{\delta L}{\delta\left(\partial_{\tau} X^{i}\right)}=\frac{1}{2 \pi \alpha'} \gamma_{\sigma \sigma} \partial_{\tau} X^{i}=\frac{p^{+}}{\ell} \partial_{\tau} X^{i} \label{1.3.18}
 \end{equation}
-Thus, the Hamiltonian is: 
+so $p^+/\ell$ also plays the role of a mass density for the transverse motion. The Hamiltonian is
 \begin{align}
 	H &=p_{-} \partial_{\tau} x^{-}-L+\int_{0}^{\ell} \dif \sigma\: \Pi_{i} \partial_{\tau} X^{i} \nonumber \\
 	&= p_{-} \partial_{\tau}  x^{-}-p_{-} \partial_{\tau} x^{-} -\frac{1}{4 \pi \alpha^{\prime}} \int_{0}^{\ell} \dif \sigma\:\biggl(\gamma_{\sigma \sigma} \partial_{\tau} X^{i} \partial_{\tau} X^{i}-\frac{\partial_{\sigma} X^{i} \partial_{\sigma} X^{i}}{\gamma_{\sigma \sigma}}\biggr) 
@@ -655,8 +719,7 @@ Thus, the Hamiltonian is:
 	&=\frac{\ell}{4 \pi \alpha^{\prime} p^{+}} \int_{0}^{\ell} \dif \sigma\, 4 \pi \alpha^{\prime}\Pi_{i}^{2} -\frac{\gamma_{\sigma\sigma}^{-1}}{4 \pi \alpha^{\prime}} \int_{0}^{\ell} \dif \sigma\,\Bigl(\left(2 \pi \alpha^{\prime} \Pi^{i}\right)^{2}-\partial_\sigma X^{i} \partial _\sigma X^{i} \Bigr)\nonumber \\
 	&=\frac{\ell}{4 \pi \alpha^{\prime} p^{+}} \int_{0}^{\ell} d \sigma\left(2 \pi \alpha^{\prime} \Pi^{i} \Pi^{i}+\frac{1}{2 \pi \alpha^{\prime}} \partial_{\sigma} X^{i} \partial_{\sigma} X^{i}\right) \label{1.3.19}
 \end{align}
-This is precisely the Hamiltonian for $D-2$ free fields $X^i$, where $p^+$ is a conserved quantity. 
-The equations of motion are: 
+This is the Hamiltonian for $D-2$ free fields $X^i$, where $p^+$ is a conserved quantity. The first term is the kinetic energy of the transverse motion, and the second is the energy needed to stretch the string against its tension $1/2\pi\alpha'$. The equations of motion are
 \begin{subequations}
 	\begin{align}
 		\partial_{\tau} x^{-}&=\frac{\partial H}{\partial p_-}=-\frac{\partial H}{\partial p^{+}}=-\frac{H p^{+} \partial(p^+)^{-1}}{\partial p^{+}}=\frac{H}{p^+} \:,\quad
@@ -665,28 +728,59 @@ The equations of motion are:
 		\partial_\tau \Pi^{i}=-\frac{\delta H}{\delta X^{i}}=\frac{c}{2 \pi \alpha^{\prime}} \partial_{\sigma}^{2} X^{i} \:,
 	\end{align}
 \end{subequations}
-where $c=\ell/(2 \pi \alpha^{\prime} p^{+})$. 
-This leads to the wave equation: 
+where $c=\ell/(2 \pi \alpha^{\prime} p^{+})$. They lead to the wave equation
 \begin{equation}
 	\partial_{\tau}^{2} X^{i}=c^{2} \partial_{\sigma}^{2} X^{i}
 \end{equation}
-We will not develop interactions in light-cone gauge, but for them it is useful to choose the length $\ell$ of each string proportional to $p^+$, so that $c=1$. Since $p^+$ is positive and conserved, the total string length is then also conserved. 
+for waves that travel along the string with the velocity $c$. We will not develop interactions in light-cone gauge, but for them it is useful to choose the length $\ell=2\pi\alpha^\prime p^+$ of each string, so that $c=1$. Since $p^+$ is positive and conserved, the total string length is then also conserved. 
 
-$X^\pm$ also satisfy the wave equation. For $X^+$ this is trivial, and for $X^-$ it requires some calculation. Under (\ref{bound-mu-i}), the general solution to the wave equation is: 
+The fields $X^\pm$ also satisfy the wave equation. For $X^+$ this is trivial, and for $X^-$ it requires some calculation. The equation of motion $T_{ab}=0$ of the metric, \eqref{vanish:Tab}, expresses the derivatives of $X^-$ through the transverse fields,
+\begin{equation*}
+	\partial_\tau X^-=\frac12\Bigl(\partial_\tau X^i\partial_\tau X^i+c^2\,\partial_\sigma X^i\partial_\sigma X^i\Bigr)\:,\qquad
+	\partial_\sigma X^-=\partial_\tau X^i\,\partial_\sigma X^i \:.
+\end{equation*}
+The field $X^-$ therefore has no independent oscillations, and only its mean value $x^-$ is a separate variable. The independent oscillations of the string are transverse, because a displacement along the string only changes the labels $\sigma$ of its points.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+				With $\gamma_{\tau\sigma}=0$, (\ref{1.3.8c}) and \eqref{1.3.17} give $\gamma_{\sigma\sigma}=1/c$ and $\gamma_{\tau\tau}=-c$. The energy-momentum tensor is $\propto\partial_aX^\mu\partial_bX_\mu-\frac12\gamma_{ab}\gamma^{cd}\partial_cX^\mu\partial_dX_\mu$, so it vanishes when
+				\begin{align*}
+			\partial_\tau X^\mu\partial_\sigma X_\mu&\eqs{1}-\partial_\sigma X^-+\partial_\tau X^i\partial_\sigma X^i=0\:,\\
+			\partial_\tau X^\mu\partial_\tau X_\mu+c^2\,\partial_\sigma X^\mu\partial_\sigma X_\mu&\eqs{2}-2\,\partial_\tau X^-+\partial_\tau X^i\partial_\tau X^i+c^2\,\partial_\sigma X^i\partial_\sigma X^i=0\:.
+		\end{align*}
+				At (1) and (2) we used $\partial_\tau X^+=1$ and $\partial_\sigma X^+=0$. These are the two relations in the text. The second derivatives of $X^-$ are
+				\begin{align*}
+			\partial_\tau^2X^-&=\partial_\tau X^i\,\partial_\tau^2X^i+c^2\,\partial_\sigma X^i\,\partial_\tau\partial_\sigma X^i\:,\\
+			c^2\,\partial_\sigma^2X^-&=c^2\,\partial_\sigma X^i\,\partial_\tau\partial_\sigma X^i+c^2\,\partial_\tau X^i\,\partial_\sigma^2X^i\:.
+		\end{align*}
+		The two are equal by the wave equation of the $X^i$, so $X^-$ satisfies the same wave equation.
+	\end{proof}
+\end{tcolorbox}
+
+The wave equation with the boundary condition (\ref{bound-mu-i}) has the normal modes $\cos(\pi n\sigma/\ell)$, which are standing waves with $\partial_\sigma X^i=0$ at both ends. In Figure~\ref{fig:1.3b} the string is horizontal at $\sigma=0$ and $\sigma=\ell$ at all times, and $n$ half wavelengths fit between the ends. The amplitude $q_n(\tau)$ of such a mode satisfies
+\begin{equation*}
+	\ddot q_n=-\omega_n^2\,q_n\:,\qquad \omega_n=\frac{\pi nc}{\ell}=\frac{n}{2\alpha'p^+}\:.
+\end{equation*}
+This is the equation of a harmonic oscillator, and the modes are independent of each other because the wave equation is linear. Quantizing the string therefore means quantizing one harmonic oscillator for each $n\geq1$ and each transverse direction $i$. The mode with $n=0$ has no restoring force and describes the motion of the string as a whole. The general solution is
 \begin{equation}
 	X^{i}(\tau, \sigma)=x^{i}+\frac{p^{i}}{p^{+}} \tau+\mi\left(2 \alpha^{\prime}\right)^{1 / 2} \sum_{n=-\infty \atop n \neq 0}^{\infty} \frac{1}{n} \alpha_{n}^{i} \exp \left(-\frac{\pi \mi n c \tau}{\ell}\right) \cos \frac{\pi n \sigma}{\ell} \label{1.3.22}
 \end{equation}
-where we write the expansion coefficient $A_n=\sqrt{2\alpha'}\frac{\alpha_n^i}{n}$ to make \eqref{1.3.25b} cleaner and the purpose of $\sqrt{2\alpha'}$ factor is to make the constants $\alpha_n^i$ dimensionless. The reality of $X^i$ requires $\alpha_{-n}^{i}=\left(\alpha_{n}^{i}\right)^{\dagger}$. 
-Define center-of-mass variables: 
+The expansion coefficient is written as $A_n=\sqrt{2\alpha'}\frac{\alpha_n^i}{n}$. The factor $1/n$ makes the commutator \eqref{1.3.25b} below simple, and $\sqrt{2\alpha'}$, which has the dimension of a length, makes the constants $\alpha_n^i$ dimensionless. The reality of $X^i$ requires $\alpha_{-n}^{i}=\left(\alpha_{n}^{i}\right)^{\dagger}$.
+
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.86\textwidth]{figure/fig_1_3b.pdf}
+		\caption{The first three modes of an open string with free ends. The dark curve shows $\cos(\pi n\sigma/\ell)$, and the light curves show the same mode at later times. The red points stay at rest.}\label{fig:1.3b}
+	\end{center}
+\end{figure}
+
+We define the center-of-mass variables
 \begin{subequations}
 	\begin{align}
 		x^{i}(\tau)&=\frac{1}{\ell} \int_{0}^{\ell} \dif \sigma\: X^{i}(\tau, \sigma) \\
 		p^{i}(\tau)&=\int_{0}^{\ell} \dif \sigma\: \Pi^{i}(\tau, \sigma)=\frac{p^{+}}{\ell} \int_{0}^{\ell} \dif \sigma \:\partial_{\tau} X^{i}(\tau, \sigma)
 	\end{align}
 \end{subequations}
-These represent the average position and total momentum. These are Heisenberg operators. 
-In (\ref{1.3.22}), they are Schrödinger operators $x^{i} \equiv x^{i}(0)$ and $p^{i} \equiv p^{i}(0)$. 
-For quantization, impose the equal-time canonical commutation relations 
+which are the average position and the total momentum. These are Heisenberg operators, whereas (\ref{1.3.22}) contains the Schrödinger operators $x^{i} \equiv x^{i}(0)$ and $p^{i} \equiv p^{i}(0)$. For quantization, we impose the equal-time canonical commutation relations
 \begin{subequations}
 	\begin{align}
 		\left[x^{-}, p^{+}\right]&=\mi \eta^{-+}=-\mi  \label{1.3.24a}\\
@@ -694,44 +788,43 @@ For quantization, impose the equal-time canonical commutation relations
 		\label{1.3.24b}
 	\end{align}
 \end{subequations}
-All other commutators between the independent variables vanish. Written in terms of Fourier components: 
+All other commutators between the independent variables vanish. In terms of the Fourier components, they are
 \begin{subequations}
 	\begin{align}
 		\left[x^{i}, p^{j}\right]&=\mi \delta^{i j}   \label{1.3.25a}\\
 		\left[\alpha_{m}^{i}, \alpha_{n}^{j}\right]&=m \delta^{i j} \delta_{m,-n}   \label{1.3.25b}
 	\end{align} \label{1.3.25}
 \end{subequations}
-\noindent For each $m$ and $i$, the modes satisfy the harmonic oscillator algebra with a nonstandard normalization: 
+\noindent For each $m$ and $i$, the modes satisfy the harmonic oscillator algebra with a nonstandard normalization,
 \begin{equation}
 	\alpha_{m}^{i} \sim m^{1 / 2} a, \quad \alpha_{-m}^{i} \sim m^{1 / 2} a^{\dagger}, \quad m>0
 \end{equation}
-where $[a, a^\dagger]=1$. 
+where $[a, a^\dagger]=1$. So $\alpha_{-m}^i$ adds a quantum of energy $\omega_m$ to the mode $m$ in the direction $i$, and $\alpha_m^i$ removes one.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		Equations (\ref{1.3.24b}), (\ref{1.3.25a}), and (\ref{1.3.25b}) form a logical loop; knowing any two allows derivation of the third. 
-		Assume the latter two are known to prove the first. Introduce the notation:
+		The relations (\ref{1.3.24b}), (\ref{1.3.25a}), and (\ref{1.3.25b}) are not independent, and any two of them give the third. We start from the last two, for equal indices $i$ without a sum, and write
 		\[\sideset{}{'}\sum={\sum_{n=-\infty\atop n \neq 0}^{+\infty} }\]
-		From (\ref{1.3.18}) and (\ref{1.3.22}), we have:
+		From (\ref{1.3.18}) and (\ref{1.3.22}), we have
 		\begin{align}
 			\Pi^{i}(\tau, \sigma)
 			=&\frac{p^{i}}{\ell}+\frac{p^+}{\ell}\mi \left(2 \alpha^{\prime}\right)^{1 / 2} \sideset{}{'}\sum \frac{1}{n} \alpha_{n}^{i}\left(-\frac{\pi \mi n c}{\ell}\right) \exp \left(-\frac{\pi \mi n c \tau}{\ell}\right) \cos \frac{n \pi \sigma}{\ell} \nonumber \\
 			=&\frac{p^ i}{\ell}+\frac{1}{\left(2 \alpha^{\prime}\right)^{1 / 2} \ell} \sideset{}{'}\sum \alpha_{n}^{i} \exp \left(-\frac{\pi \mi n c\tau}{\ell}\right) \cos \frac{n \pi \sigma}{\ell} \tag{1.a} \label{1.a}
 		\end{align}
-		where we used:
+		where we used
 		\[
 		\mi\left(2 \alpha^{\prime }\right)^{1 / 2} \frac{-\mi \pi c}{\ell}=\pi\left(2 \alpha^{\prime}\right)^{1 / 2} \frac{1}{2 \alpha^{\prime} \pi p^{+}}=\frac{1}{(2 \alpha^\prime)^{1 / 2} p^{+}}
 		\]
-		Then:
+		The commutator is then
 		\[
 		[X^{i} , \Pi^{i}]=\frac{1}{\ell}\left[x^{i} , p^{i}\right]+\frac{\mi}{\ell } \sideset{}{'}\sum_{n,m} \frac{1}{n} \exp \left(-\frac{\pi \mi n c \tau}{\ell}\right) \cos \frac{n \pi \sigma}{\ell}
 		\left[\alpha_{n}^{i}, \alpha_{m}^{i}\right] \exp \left(-\frac{\pi \mi m c \tau}{\ell}\right) \cos \frac{m \pi \sigma^\prime}{\ell}
 		\]
-		Let $\left[\alpha_{m}^{i}, \alpha_{n}^{i}\right]=m \delta_{m,-n}$. Given the completeness relation:
+		We insert $\left[\alpha_{m}^{i}, \alpha_{n}^{i}\right]=m \delta_{m,-n}$ and use the completeness relation
 		\[
 		2\pi\delta(\sigma^{\prime}-\sigma)=\sum_{n=-\infty}^{+\infty} \me^{ \mi n\left(\sigma^{\prime}-\sigma\right)}
 		=1+\sideset{}{'}\sum \me^{  \mi n \left(\sigma^{\prime}-\sigma\right)}
 		\]
-		The latter term becomes:
+		The second term becomes
 		\begin{align*}
 			&\quad -\frac{\mi}{\ell} {\sum}^\prime \frac{1}{n} \exp \left(-\frac{\pi \mi n c \tau}{\ell}\right) \cos \frac{n \pi \sigma}{\ell}(-n)  \exp \left(+\frac{\pi \mi n c \tau}{\ell}\right) \cos \frac{-n \pi \sigma^\prime}{\ell}\\
 			&=\frac{\mi}{\ell} {\sum}^\prime \cos\frac{n \pi \sigma}{\ell} \cos \frac{n \pi \sigma^{\prime}}{\ell} \\
@@ -740,41 +833,41 @@ where $[a, a^\dagger]=1$.
 			&=-\frac{\mi}{\ell}+\frac{\mi \pi}{ \ell} \delta\bigl(\pi(\sigma-\sigma^{\prime})/\ell\bigr) 
 			=-\frac{\mi}{\ell}+\mi \delta(\sigma-\sigma^{\prime})
 		\end{align*}
-		Note $\delta(\sigma-\sigma^\prime)=\delta(\sigma^\prime-\sigma)$, giving a factor of 2; and $\sigma, \sigma^\prime>0$ makes $\delta\bigl(\pi(\sigma+\sigma^{\prime})/\ell\bigr)=0$. 
-		Since $[x^{i}, p^{i}]=\mi$, we have:
-		$$\left[X^{i} , \Pi^{i}\right]=\mi \delta(\sigma-\sigma^{\prime})$$ 
-		Q.E.D.
+		Here $\delta(\sigma-\sigma^\prime)=\delta(\sigma^\prime-\sigma)$, and $\delta\bigl(\pi(\sigma+\sigma^{\prime})/\ell\bigr)=0$ because $\sigma, \sigma^\prime>0$. The first term of the commutator, $[x^{i}, p^{i}]/\ell=\mi/\ell$, cancels the $-\mi/\ell$ of the second, so
+		$$\left[X^{i} , \Pi^{i}\right]=\mi \delta(\sigma-\sigma^{\prime})$$
+		which is (\ref{1.3.24b}) for equal indices.
 	\end{proof}
 \end{tcolorbox}
-The state $|0;k \rangle$ (where $k=(k^+, k^i)$) is annihilated by lowering operators and is an eigenstate of the center-of-mass momentum: 
+The state $|0;k \rangle$, where $k=(k^+, k^i)$, is annihilated by the lowering operators and is an eigenstate of the center-of-mass momentum,
 \begin{subequations}
 	\begin{align}
 		p^{+}|0 ; k\rangle&=k^{+}|0 ; k\rangle, \quad p^{i}|0 ; k\rangle=k^{i}|0 ; k\rangle \\
 		\alpha_{m}^{i}|0 ; k\rangle&=0, \quad m>0
 	\end{align}
 \end{subequations}
-General states are obtained by acting with raising operators on $|0;k \rangle$: 
+General states are obtained by acting with raising operators on $|0;k \rangle$,
 \begin{equation}
 	|N ;  k\rangle=\left[\prod_{i=2}^{D-1} \prod_{n=1}^{\infty} \frac{\left(\alpha_{-n}^{i}\right)^{N_{i n}}}{\left(n^{N_{i n}} N_{i n} !\right)^{1 / 2}}\right]|0 ; k\rangle\label{general-state}
 \end{equation}
-Independent states can be labeled by center-of-mass momenta $k^+, k^i$ and occupation numbers $N_{in}$. Center-of-mass momentum represents the point particle degrees of freedom, while oscillators represent infinite internal degrees of freedom. From a spacetime view, each choice of occupation numbers corresponds to a different particle state or spin. States (\ref{general-state}) form the single open string Hilbert space $\mathscr{H}_1$. 
-In particular, state $|0;0 \rangle$ is the ground state of a single string with zero momentum, not the vacuum state without strings. We call the latter $|\text{vacuum} \rangle$. The operators introduced so far do not create or annihilate strings. They act only on the states of a single string. The $n$-string Hilbert space $\mathscr{H}_n$ is formed by the product of $n$ spaces of (\ref{general-state}); wave functions must be symmetric, as all these states have integer spin (to be proven). 
-In the free limit, the total Hilbert space of string theory is: 
+Independent states can be labeled by the center-of-mass momenta $k^+, k^i$ and the occupation numbers $N_{in}$. The center-of-mass momentum represents the degrees of freedom of a point particle, while the oscillators represent infinitely many internal degrees of freedom. From the spacetime point of view, each choice of occupation numbers corresponds to a different particle or spin state.
+
+The states (\ref{general-state}) form the Hilbert space $\mathscr{H}_1$ of a single open string. In particular, the state $|0;0 \rangle$ is the ground state of a single string with zero momentum, not the vacuum state without strings. We call the latter $|\text{vacuum} \rangle$. The operators introduced so far do not create or annihilate strings. They act only on the states of a single string. The $n$-string Hilbert space $\mathscr{H}_n$ is formed by the product of $n$ copies of the space (\ref{general-state}). Its wave functions must be symmetric, because all these states have integer spin, as we will see. In the free limit, the total Hilbert space of string theory is
 \begin{equation}
 	\mathscr{H}=\lvert \text{vacuum}\rangle \oplus \mathscr{H}_{1} \oplus \mathscr{H}_{2} \oplus \ldots
 \end{equation}
-Substituting (\ref{1.3.22}) into (\ref{1.3.19}) yields: 
+
+The masses of the states follow from the Hamiltonian. Substituting (\ref{1.3.22}) into (\ref{1.3.19}) yields
 \begin{equation}
 	H=\frac{p^{i} p^{i}}{2 p^{+}}+\frac{1}{2 p^{+} \alpha^{\prime}}\left(\sum_{n=1}^{\infty} \alpha_{-n}^{i} \alpha_{n}^{i}+A\right)
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		First, split the string Hamiltonian (\ref{1.3.19}) into two parts:
+		We split the string Hamiltonian (\ref{1.3.19}) into two parts,
 		\begin{align*}
 			H_{\Pi}=\frac{\ell}{2 p^+} \int_{0}^{\ell} \dif \sigma \: \Pi^{i} \Pi^{i}\:, \quad 
 			H_{X}=\frac{\ell}{2p^{+}(2 \pi \alpha^\prime)^{2} } \int_{0}^{\ell} \dif \sigma \:\partial_{\sigma} X^{i} \partial_{\sigma} X^{i} \:. 
 		\end{align*}  
-		Using (\ref{1.a}), we have:
+		Using (\ref{1.a}), we have
 		\begin{align*}
 			H_\Pi&=\frac{\ell}{2 p^+} \int_{0}^{\ell} \dif \sigma \:
 			\Biggl( \frac{p^{i} p^{i}}{\ell^{2}}
@@ -782,70 +875,81 @@ Substituting (\ref{1.3.22}) into (\ref{1.3.19}) yields:
 			&\qquad \qquad\qquad  +\frac{2p^{i}}{\left(2 \alpha^{\prime}\right)^{1 / 2 } \ell^{2}} \sideset{}{'}\sum \alpha_{n}^{i} \exp \left(-\frac{\pi \mi n c \tau}{\ell}\right) \cos \frac{n \pi \sigma}{\ell} \Biggr) \\
 			&=\frac{p^{i}p^{i}}{2p^{+}}+\frac{1}{4p^{+}\alpha'}\sideset{}{'}\sum_{n,m} \alpha_{n}^{i} \alpha_{m}^{i}\exp\Bigl(-\frac{\pi \mi c \tau}{\ell}(n+m)\Bigr)\bigl(\delta_{n,m}+\delta_{n,-m}\bigr)/2
 		\end{align*}
-		Using (\ref{1.3.22}), we have:
+		Using (\ref{1.3.22}), we have
 		\begin{align*}
 			\partial_\sigma X^{i} =-\frac{\mi\left(2 \alpha^{\prime}\right)^{1 / 2} \pi}{\ell} \sideset{}{'}\sum \alpha_{n}^{i} \exp \Bigl(-\frac{\pi \mi n c \tau}{\ell}\Bigr) \sin \frac{n \pi \sigma}{\ell} \:,
 		\end{align*}
-		Then:
+		and therefore
 		\begin{align*}
 			H_X &=\frac{\ell}{2p^{+}(2 \pi \alpha^\prime)^{2} } \frac{-2 \alpha^\prime \pi^2}{\ell^2} \int_{0}^{\ell} \dif \sigma \sideset{}{'}\sum _{n,m} \alpha_{n}^{i}\alpha_{m}^{i} 
 			\exp \Bigl(-\frac{\pi \mi c \tau}{\ell}(n+m)\Bigr) \sin \frac{n \pi \sigma}{l}\sin \frac{m \pi \sigma}{\ell} \\
 			&=-\frac{1}{4p^{+}\alpha^\prime  }  \sideset{}{'}\sum _{n,m} \alpha_{n}^{i}\alpha_{m}^{i} 
 			\exp \Bigl(-\frac{\pi \mi c \tau}{\ell}(n+m)\Bigr) \bigl(\delta_{n,m}-\delta_{n,-m}\bigr)/2
 		\end{align*}
-		So:
+		In the sum the terms with $\delta_{n,m}$, which depend on $\tau$, cancel:
 		\begin{align*}
 			H&=H_{\Pi}+H_{X}=\frac{p^{i}p^{i}}{2p^{+}} +\frac{1}{4p^{+}\alpha'}\sideset{}{'}\sum_{n,m} \alpha_{n}^{i} \alpha_{m}^{i}\exp\Bigl(-\frac{\pi \mi c \tau}{\ell}(n+m)\Bigr)\delta_{n,-m} \\
 			&=\frac{p^{i}p^{i}}{2p^{+}} +\frac{1}{4p^{+}\alpha'}\sideset{}{'}\sum_{m} \alpha_{-m}^{i} \alpha_{m}^{i}
 		\end{align*}
-		And:
+		We move the lowering operators to the right with (\ref{1.3.25b}):
 		\begin{align*}
 			\sum_{n} \alpha_{-n}^{i} \alpha_{n}^{i}&=\sum_{n=-\infty}^{-1} \alpha_{-n}^{i} \alpha_{n}^{i}+\sum_{n=1}^{\infty} \alpha_{-n}^{i} \alpha_{n}^{i}=\sum_{n=\infty}^{1} \alpha_{n}^{i} \alpha_{-n}^{i}+\sum_{n=1}^{\infty} \alpha_{-n}^{i} \alpha_{n}^{i}\\
 			&=\sum_{n=1}^{\infty} (\alpha_{n}^{i} \alpha_{-n}^{i}+\alpha_{-n}^{i} \alpha_{n}^{i})\\
 			&=2 \sum_{n=1}^{\infty} \alpha_{-n}^{i} \alpha_{n}^{i}+\sum_{n=1}^{\infty} n\delta^{ii}=2 \sum_{n=1}^{\infty} \alpha_{-n}^{i} \alpha_{n}^{i}+(D-2)\sum_{n=1}^{\infty} n
 		\end{align*}
-		Since $i=2,3...,D-1$, thus $A=(D-2)\sum_{n=1}^{\infty}n/2=(D-2)\zeta(-1)/2$. 
-		Q.E.D.
+				The index $i$ runs over $2,3,\dots,D-1$, so $\delta^{ii}=D-2$ and $A=(D-2)\sum_{n=1}^{\infty}n/2=(D-2)\zeta(-1)/2$, where the last form is the value of the divergent sum in zeta function regularization.
 	\end{proof}
 \end{tcolorbox}
-\noindent In this $H$, the operator ordering is ambiguous. We have placed lowering operators on the right and raising operators on the left. The constant $A$ in Hamiltonian arises from the commutators. In the detailed treatment of light-cone quantization, the constant is determined as follows: the choice of light-cone gauge obstructs the theory's Lorentz invariance. By seeking the generator of Lorentz transformations $M^{\mu\nu}$ and verifying their algebra with $p^\mu$ and with each other, one finds that the algebra is correct only for $A=-1$ and only for $D=26$. 
+\noindent Comparison with the Hamiltonian (\ref{string-H}) of the particle shows that the oscillators take the place of the mass,
+\begin{equation*}
+	m^2=\frac{1}{\alpha'}\left(\sum_{n=1}^{\infty} \alpha_{-n}^{i} \alpha_{n}^{i}+A\right) \:,
+\end{equation*}
+and the constant $A$ contributes $A/\alpha^\prime$ to $m^2$ for every state. The value of $A$ therefore decides whether the string has massless states.
 
-In light-cone quantization, we do not wish to dwell too much on this, and will only show that the result is plausible. We will obtain the values of $A$ and $D$ using conformal gauge methods. It will show us why incorrect values of $A$ and $D$ in the light-cone method lose Lorentz invariance. 
-First, we consider the operator ordering constant in the Hamiltonian to originate from the sum of zero-point energies of each oscillator mode. 
-For a bosonic field like $X^\mu$, this is $\omega/2$. Equivalently, the natural operator order is the averaged one, $\frac{1}{2} \omega\left(a a^{\dagger}+a^{\dagger} a\right)=\omega\left(a^{\dagger} a+\frac{1}{2}\right)$. In $H$: 
+The operator ordering in this $H$ is ambiguous. We have placed lowering operators on the right and raising operators on the left, and the constant $A$ arises from the commutators. In a detailed treatment of light-cone quantization, $A$ is determined by Lorentz invariance, which is not manifest in this gauge. One constructs the generators $M^{\mu\nu}$ of the Lorentz transformations and verifies their algebra with $p^\mu$ and with each other. The algebra is correct only for $A=-1$ and only for $D=26$. The critical generators are the $M^{i-}$, which do not preserve the gauge condition $X^+=\tau$. They contain $X^-$, which is quadratic in the transverse oscillators, so their commutators depend on the operator ordering.
+
+We do not carry out this calculation, and only show that the result is plausible. We will obtain the values of $A$ and $D$ with conformal gauge methods, which will also show why Lorentz invariance is lost in the light-cone method for other values of $A$ and $D$. First, the operator ordering constant in the Hamiltonian of a free field is the sum of the zero-point energies of its oscillator modes, which is $\omega/2$ for each mode of a bosonic field like $X^\mu$. Equivalently, the natural operator order is the averaged one, $\frac{1}{2} \omega\left(a a^{\dagger}+a^{\dagger} a\right)=\omega\left(a^{\dagger} a+\frac{1}{2}\right)$. With $\omega_n=n/(2\alpha'p^+)$ and $D-2$ transverse directions, the zero-point energy is
+\begin{equation*}
+	\frac{D-2}{2}\sum_{n=1}^\infty\omega_n=\frac{1}{2p^+\alpha'}\;\frac{D-2}{2}\sum_{n=1}^\infty n \:.
+\end{equation*}Comparison with the term $A/(2p^+\alpha')$ in $H$ gives
 \begin{equation}
 	A=\frac{D-2}{2} \sum_{n=1}^{\infty} n \:, \label{1.3.31}
 \end{equation}
-where $D-2$ comes from the sum over transverse directions. This zero-point energy diverges. It can be evaluated by regulating the theory and preserving Lorentz invariance in the renormalization, which gives the odd result 
+where $D-2$ comes from the sum over transverse directions.
+
+This zero-point energy diverges. In a field theory without gravity it could be dropped, because only energy differences are observable. Here it contributes to the mass of the string and has to be calculated. It can be evaluated by regulating the theory and preserving Lorentz invariance in the renormalization, which gives the odd result 
 \begin{equation}
 	\sum_{n=1}^{\infty} n \rightarrow-\frac{1}{12} \:.  \label{1.3.32}
 \end{equation}
-To obtain this, insert a smooth cutoff factor: 
+The arrow stands for the finite part that remains after the divergent part has been removed by renormalization. To obtain it, we insert into the sum the smooth cutoff factor
 \begin{equation}
 	\exp (-\epsilon \gamma_{\sigma \sigma}^{-1 / 2}|k_{\sigma}|)=	\exp \left(-\frac{n\pi\epsilon}{\sqrt{\gamma_{\sigma\sigma}}\ell}\right) \label{1.3.33}
 \end{equation}
-where $k_\sigma=n\pi/\ell$. The factor $\gamma_{\sigma\sigma}^{-1/2}$ ensures invariance under $\sigma$ reparameterization (the proper length of the string is $\int_{0}^{\ell} \sqrt{\gamma_{\sigma\sigma}}\,d\sigma=\sqrt{\gamma_{\sigma\sigma}}\,\ell$). 
+where $k_\sigma=n\pi/\ell$ is the wave number of the mode. Modes with a wavelength much shorter than the small length $\epsilon$ are suppressed, and $\epsilon\to0$ at the end. The factor $\gamma_{\sigma\sigma}^{-1/2}$ ensures invariance under $\sigma$ reparameterization, because $\epsilon$ is then a proper length on the string. The proper length of the whole string is $\int_{0}^{\ell} \sqrt{\gamma_{\sigma\sigma}}\,d\sigma=\sqrt{\gamma_{\sigma\sigma}}\,\ell$. For small $y$ the regulated sum is
+\begin{equation*}
+	\sum_{n=1}^\infty n\,\me^{-ny}=-\frac{\dif}{\dif y}\,\frac{1}{\me^{y}-1}=\frac{\me^{-y}}{(1-\me^{-y})^2}=\frac{1}{y^2}-\frac{1}{12}+O(y^2) \:.
+\end{equation*}With $\gamma_{\sigma\sigma}$ from \eqref{1.3.17}, the constant $A$ becomes
 \begin{equation}
 	\begin{aligned}
 		A & \rightarrow \frac{D-2}{2} \sum_{n=1}^{\infty} n \exp \left[-\epsilon n\left(\pi / 2 p^{+} \alpha^{\prime} \ell\right)^{1 / 2}\right]\\
 		&=\frac{D-2}{2}\left(\frac{2 \ell p^{+} \alpha^{\prime}}{\epsilon^{2} \pi}-\frac{1}{12}+O(\epsilon)\right)
 	\end{aligned}
 \end{equation}
-The first term of the cutoff is proportional to the string length $\ell$ and can be canceled by counterterms in the action proportional to $\int \dif^2\sigma(-\gamma)^{1/2}$. 
-In fact, Weyl invariance $\gamma_{\sigma\sigma}\to e^{2\omega}\gamma_{\sigma\sigma}$ requires it to be canceled, leaving only the cutoff-independent second term: 
+
+The first term depends on the cutoff and is $\propto\ell$. In $H$ it is the energy $(D-2)\,\ell/(2\pi\epsilon^2)$, a constant energy per unit length that is the same for all states. It can be canceled by a counterterm $\propto\int \dif^2\sigma(-\gamma)^{1/2}$ in the action. In fact, Weyl invariance requires it to be canceled, because it is $\propto\gamma_{\sigma\sigma}$ and changes under $\gamma_{\sigma\sigma}\to e^{2\omega}\gamma_{\sigma\sigma}$. This leaves only the cutoff-independent second term,
 \begin{equation}
 	A=\frac{2-D}{24}
 \end{equation}
 \begin{tcolorbox}
 	\begin{proof}
-		From \eqref{1.3.17} we have $\gamma_{\sigma\sigma}=\frac{2\pi\alpha'p^{+}}{\ell}$ thus \eqref{1.3.31} becomes:
+		From \eqref{1.3.17} we have $\gamma_{\sigma\sigma}=\frac{2\pi\alpha'p^{+}}{\ell}$, so \eqref{1.3.31} with the factor \eqref{1.3.33} becomes
 		\begin{equation}
 			\begin{aligned}
 				A & \rightarrow \frac{D-2}{2} \sum_{n=1}^{\infty} n \exp \left[-\epsilon n\left(\pi / 2 p^{+} \alpha^{\prime} \ell\right)^{1 / 2}\right]\\
 				&=-\frac{D-2}{2} \dv{[\epsilon\left(\pi / 2 p^{+} \alpha^{\prime} \ell\right)^{1 / 2}]}\sum_{n=1}^{\infty} \exp \left[-\epsilon n\left(\pi / 2 p^{+} \alpha^{\prime} \ell\right)^{1 / 2}\right]
 			\end{aligned}
 		\end{equation}
-		This is geometric series and the summation is known to be:
+		Summing the geometric series and expanding for small $\epsilon$, we find
 		\begin{equation}
 			\begin{aligned}
 				&=\frac{D-2}{2} \dv{\epsilon\left(\pi / 2 p^{+} \alpha^{\prime} \ell\right)^{1 / 2}}\left[\frac{1}{1-\exp \left[\epsilon\left(\pi / 2 p^{+} \alpha^{\prime} \ell\right)^{1 / 2}\right]}\right]\\
@@ -855,82 +959,96 @@ In fact, Weyl invariance $\gamma_{\sigma\sigma}\to e^{2\omega}\gamma_{\sigma\sig
 		\end{equation}
 	\end{proof}
 \end{tcolorbox}
-The finite residue is an example of Casimir energy, which arises because the string length is finite. As for the point particle, $p^-=H$, so: 
+\noindent The finite remainder is an example of a Casimir energy, which arises because the string length is finite. In $H$ it is
+\begin{equation*}
+	\frac{A}{2p^+\alpha'}=-(D-2)\,\frac{\pi c}{24\,\ell} \:,
+\end{equation*}
+which falls off as $1/\ell$ at fixed $c$. A local term in the action gives an energy $\propto\ell$, or independent of $\ell$ if it is located at the ends, so no counterterm can change the Casimir energy.
+
+As for the point particle, $p^-=H$, so
 \begin{equation}
 	m^{2}=2 p^{+} H-p^{i} p^{i}=\frac{1}{\alpha^{\prime}}\left(N+\frac{2-D}{24}\right)
 \end{equation}
-where $N$ is the level: 
+where $N$ is the level,
 \begin{equation}
 	N=\sum_{i=2}^{D-1} \sum_{n=1}^{\infty} n N_{i n}
 \end{equation}
-The mass of each state is determined by its excitation level. Consider some light string states. The lightest is: 
+A quantum of the mode $n$ contributes $n$ to the level, because its frequency is $\omega_n=n\,\omega_1$. The mass of each state is determined by its level. We now consider the light string states. The lightest is
 \begin{equation}
 	|0 ; k\rangle, \quad m^{2}=\frac{2-D}{24 \alpha^{\prime}}
 \end{equation}
-If $D>2$, $m^2$ is negative, and this state is a tachyon. 
-In field theory, the scalar potential is $\frac{1}{2}m^2\phi^2$, so a negative mass squared implies that the "no-string" vacuum is actually unstable, similar to symmetric states in spontaneous symmetry breaking. Whether the bosonic string has any stable vacuum is a complex question, and the answer remains unclear. For superstrings, there are "tachyon-free" theories. We will continue to use the bosonic string as a model for developing string techniques, ignoring this instability. Occasionally the tachyon will cause divergences, but they will not interfere with our purpose. 
+If $D>2$, this state is a tachyon, $m^2<0$.
+In field theory, the scalar potential is $\frac{1}{2}m^2\phi^2$, and for $m^2<0$ it has a maximum at $\phi=0$. A negative mass squared therefore implies that the ``no-string'' vacuum is actually unstable, similar to the symmetric state in spontaneous symmetry breaking. Whether the bosonic string has any stable vacuum is a complicated question, and the answer is not known. For superstrings, there are tachyon-free theories. We will continue to use the bosonic string as a model for developing string techniques, ignoring this instability. Occasionally the tachyon will cause divergences, but they will not interfere with our purpose. 
 
-The lowest excited state of the string is the excitation of the $n=1$ mode once: 
+The lowest excited states of the string have the $n=1$ mode excited once,
 \begin{equation}
 	\alpha_{-1}^{i}|0 ; k\rangle, \quad m^{2}=\frac{26-D}{24 \alpha^{\prime}}
 \end{equation}
-Lorentz invariance imposes requirements on $D$. For massless and massive particles, the spin analysis is different. For massive particles, in the rest frame $p^\mu=(m, 0, \cdots, 0)$. 
-Then the internal states form a representation of the spatial rotation group $SO(D-1)$. For massless particles, there is no rest frame; we choose a frame $p^\mu=(E, E, 0, \cdots, 0)$. Then $SO(D-2)$ acts on the transverse dimensions leaving $p^\mu$ invariant, and the internal states form a representation of this smaller group. For $D=4$, a massive particle is labeled by spin $j$, an $SO(3)$ representation, so there are $2j+1$ states. A massless particle is labeled by helicity $\lambda$, its eigenvalue under the single generator of $SO(2)$. Lorentz invariance requires only one state, but $\mathsf{CPT}$ symmetry takes $\lambda$ to $-\lambda$ and so requires two states for $\lambda\neq0$. 
-In $D$ dimensions, a massive vector particle has $D-1$ spin states, while a massless vector particle has $D-2$ states. In the first level, we only find $D-2$ states $\alpha_{-1}^{i}|0 ;  k\rangle$, so it must be massless.
+These are $D-2$ states, one for each transverse direction, and they form a vector of the rotation group $SO(D-2)$ of the transverse directions. Lorentz invariance now requires a specific value of $D$, because the spin states of massive and massless particles are different. A massive particle has a rest frame, $p^\mu=(m, 0, \cdots, 0)$, so its internal states form a representation of the spatial rotation group $SO(D-1)$. For a massless particle there is no rest frame, and we choose the frame $p^\mu=(E, E, 0, \cdots, 0)$. The group $SO(D-2)$ that acts on the transverse directions leaves $p^\mu$ invariant, and the internal states form a representation of this smaller group.
+
+For $D=4$, a massive particle is labeled by its spin $j$, an $SO(3)$ representation, so there are $2j+1$ states. A massless particle is labeled by its helicity $\lambda$, the eigenvalue under the single generator of $SO(2)$. Lorentz invariance requires only one state, but $\mathsf{CPT}$ symmetry takes $\lambda$ to $-\lambda$ and so requires two states for $\lambda\neq0$. The massive $W$ boson has three spin states, for example, and the massless photon has only its two transverse polarizations.
+
+In $D$ dimensions, a massive vector particle has $D-1$ spin states, while a massless vector particle has $D-2$ states. At the first level we find only the $D-2$ states $\alpha_{-1}^{i}|0 ;  k\rangle$, and the longitudinal polarization of a massive vector is missing, so they must be massless. Since $m^2=(1+A)/\alpha'$ at $N=1$, this requires $A=-1$, and $A=(2-D)/24$ then fixes the dimension:
 \begin{equation}
 	A=-1,\quad D=26
 \end{equation}
-This is a striking and important result. Only when the spacetime dimension $D=26$ is the spectrum Lorentz-invariant. The classical theory is Lorentz-invariant for any $D$, but there is an anomaly: except for $D=26$, quantization does not preserve Lorentz invariance. Later chapters give a deeper understanding of how this comes about and what it implies. 
+This is a striking and important result. Only when the spacetime dimension is $D=26$ is the spectrum Lorentz-invariant. The classical theory is Lorentz-invariant for any $D$, but there is an anomaly: except for $D=26$, the quantization does not preserve Lorentz invariance. Later chapters give a deeper understanding of how this comes about and what it implies. 
 
-Light-cone quantization picks out two directions, leaving $SO(D-2)$ acting on the transverse dimensions. For the transverse directions, the spin generator is: 
+The spin of a general state is less easy to see in this gauge. Light-cone quantization picks out two directions and leaves only the $SO(D-2)$ of the transverse directions manifest. The spin generator for the transverse directions is
 \begin{equation}
 	S^{i j}=-\mi \sum_{n=1}^{\infty} \frac{1}{n}(\alpha_{-n}^{i} \alpha_{n}^{j}-\alpha_{-n}^{j} \alpha_{n}^{i})
 \end{equation}
-It is antisymmetric in $i, j$, and this together with Lorentz invariance does not allow a zero-point constant in it. 
+It is antisymmetric in $i, j$, and this together with Lorentz invariance does not allow a zero-point constant in it. For $D>4$, the only constant tensor with two indices that is invariant under the rotations $SO(D-2)$ is $\delta^{ij}$, and it is symmetric.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		$S^{ij}$ is defined as $S^{ij}= \int_{0}^{\ell}\dif\sigma\: X^{i}\Pi^{j}-X^{j}\Pi^{i}$. Note that at this point $p_{i}=0$, so:
+		The angular momentum in the transverse directions is $S^{ij}= \int_{0}^{\ell}\dif\sigma\: X^{i}\Pi^{j}-X^{j}\Pi^{i}$. The center-of-mass variables contribute the orbital part $x^ip^j-x^jp^i$. We take $p_{i}=0$, where only the oscillators contribute:
 		\begin{equation*}
 			X^{i} \Pi^{j}-X^{j}\Pi^{i}=\frac{\mi}{\ell} \sideset{}{'}\sum_{n, m} \frac{1}{n} \alpha_{n}^{i} \alpha_{m}^{j} \exp \Bigl(-\frac{\pi \mi c \tau}{\ell}(n+m)\Bigr) \cos \frac{n \pi \sigma}{\ell} \cos \frac{m \pi \sigma}{\ell} -(i\leftrightarrow j). 
 		\end{equation*}
-		From this, it follows:
+		The integral over $\sigma$ gives
 		\begin{align*}
 			S^{ij}&=\mi\sideset{}{'}\sum_{n, m} \frac{1}{n} \alpha_{n}^{i} \alpha_{m}^{j} \exp \Bigl(-\frac{\pi \mi c \tau}{\ell}(n+m)\Bigr)\bigl(\delta_{n,m}+\delta_{n,-m}\bigr)/2-(i\leftrightarrow j) \\
 			&=\frac{\mi}{2}\sideset{}{'}\sum_{n} \frac{1}{n} \alpha_{n}^{i} \alpha_{-n}^{j}-\frac{1}{n} \alpha_{n}^{j} \alpha_{-n}^{i}\\
 			&=\frac{\mi}{2}\left(\sum_{n=-\infty}^{-1} \frac{1}{n} \alpha_{n}^{i} \alpha_{-n}^{j}-\frac{1}{n} \alpha_{n}^{j} \alpha_{-n}^{i}\right)+\frac{\mi}{2}\left(\sum_{n=1}^{\infty} \frac{1}{n} \alpha_{n}^{i} \alpha_{-n}^{j}-\frac{1}{n} \alpha_{n}^{j} \alpha_{-n}^{i}\right)\\
 			&=\frac{\mi}{2}\sum_{n=1}^{\infty} -\frac{1}{n}\mathcolor{red}{\alpha_{-n}^{i} \alpha_{n}^{j}}+\frac{1}{n}\mathcolor{blue}{ \alpha_{-n}^{j} \alpha_{n}^{i}}+ \frac{1}{n} \mathcolor{blue}{\alpha_{n}^{i} \alpha_{-n}^{j}}-\frac{1}{n} \mathcolor{red}{\alpha_{n}^{j} \alpha_{-n}^{i}}
 		\end{align*}
-		Since $S^{ii}=0$ and $[\alpha^i_m,\alpha^j_n]=0$ for $i\ne j$, we have:
+		Since $S^{ii}=0$ and $[\alpha^i_m,\alpha^j_n]=0$ for $i\ne j$, the two terms of each color are equal, and
 		\begin{align*}
 			S^{ij}&=-\mi\sum_{n=1}^{\infty} \frac{1}{n} (\alpha_{-n}^{i} \alpha_{n}^{j}- \alpha_{-n}^{j} \alpha_{n}^{i})
 		\end{align*}
-		Q.E.D. 
 	\end{proof}
 \end{tcolorbox}
 
-For a massless particle, by choosing the momentum direction to be the "1" direction selected by quantization, the entire $SO(D-2)$ spin symmetry is made manifest. 
-For massive particles, only an $SO(D-2)$ subgroup of the $SO(D-1)$ spin symmetry is manifest in light-cone quantization. But this is still useful. 
-Under the action of $SO(D-2)$ on the transverse directions, the vector representation of $SO(D-1)$ breaks into an invariant and a $(D-2)$-vector: 
+For a massless particle, the entire $SO(D-2)$ spin symmetry is made manifest by choosing the momentum along the ``1'' direction selected by the quantization. For massive particles, only an $SO(D-2)$ subgroup of the $SO(D-1)$ spin symmetry is manifest in light-cone quantization, but this is still useful. Under the action of $SO(D-2)$ on the transverse directions, the vector representation of $SO(D-1)$ breaks into an invariant and a $(D-2)$-vector,
 \begin{equation}
 	\mathbf{v}=\left(v^{1}, 0, \ldots, 0\right)+\left(0, v^{2}, \ldots, v^{D-1}\right)
 \end{equation}
-Thus, if a massive particle is in the vector representation of $SO(D-1)$, when we examine its transformation properties under $SO(D-2)$, we will see a scalar and a vector. The same holds for any representation: the $SO(D-1)$ representation can always be reconstructed from the behavior under $SO(D-2)$. Higher excited states of the string are massive, forming full representations of $SO(D-1)$. For a few levels this can be checked by hand. In general, it follows from the existence of all the Lorentz generators, and we will show it indirectly by finding a consistent covariant quantization. 
-At level $N$, the maximum eigenvalue of the spin component $S^{23}$ is $N$, obtained by acting $N$ times with $\alpha_{-1}^{2}+\mi \alpha_{-1}^{3}$. 
-Therefore: 
+Thus, if a massive particle is in the vector representation of $SO(D-1)$, we will see a scalar and a vector when we examine its transformation properties under $SO(D-2)$. The same holds for any representation: the $SO(D-1)$ representation can always be reconstructed from the behavior under $SO(D-2)$.
+
+The higher excited states of the string are massive and form full representations of $SO(D-1)$. For a few levels this can be checked by hand. At $N=2$ the states are $\alpha_{-2}^i|0;k\rangle$ and $\alpha_{-1}^i\alpha_{-1}^j|0;k\rangle$, a vector and a symmetric tensor of $SO(24)$ with $24+300=324$ components. A symmetric traceless tensor of $SO(25)$ also has $\frac{25\cdot26}{2}-1=324$ components, and under $SO(24)$ it breaks up into just these states. Figure~\ref{fig:1.3c} shows this together with the next level, whose $3200$ states form two multiplets of $SO(25)$, while the $24$ states at $N=1$ are too few for a massive vector. In general, the result follows from the existence of all the Lorentz generators, and we will show it indirectly by finding a consistent covariant quantization.
+
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.79\textwidth]{figure/fig_1_3c.pdf}
+		\caption{The levels $N=0,\dots,3$ of the open string for $D=26$, where $\alpha'm^2=N-1$. Left: the states built from the transverse oscillators, separated into $SO(24)$ multiplets with their numbers of states. A dot is a scalar, one box a vector, boxes in a row a symmetric traceless tensor, and boxes in a column an antisymmetric tensor. Right: the $SO(25)$ multiplets that these states form at the massive levels, in the same colors. At $N=3$ each of them contains one combination of the two vectors.}\label{fig:1.3c}
+	\end{center}
+\end{figure}
+
+At level $N$, the maximum eigenvalue of the spin component $S^{23}$ is $N$, obtained with $(\alpha_{-1}^{2}+\mi \alpha_{-1}^{3})^N$. An oscillator with larger $n$ carries the same spin but contributes more to the level. Therefore
 \begin{equation}
 	S^{23} \leq 1+\alpha^{\prime} m^{2}
 \end{equation}
 \begin{tcolorbox}[breakable]
-	\begin{remark}
-		We find the spin that each oscillator carries. For the $2$ and $3$ directions define $\alpha_{n}^{\pm}=\alpha_{n}^{2}\pm\mi\alpha_{n}^{3}$. With \eqref{1.3.25b}, for $n>0$,
+	\begin{proof}
+		For the $2$ and $3$ directions define $\alpha_{n}^{\pm}=\alpha_{n}^{2}\pm\mi\alpha_{n}^{3}$. With \eqref{1.3.25b}, for $n>0$,
 		\begin{align*}
 			[S^{23},\alpha_{-n}^{2}]&\eqs{1}\frac{\mi}{n}\,\alpha_{-n}^{3}\,[\alpha_{n}^{2},\alpha_{-n}^{2}]=\mi\alpha_{-n}^{3}\:,\qquad
 			[S^{23},\alpha_{-n}^{3}]\eqs{1}-\frac{\mi}{n}\,\alpha_{-n}^{2}\,[\alpha_{n}^{3},\alpha_{-n}^{3}]=-\mi\alpha_{-n}^{2}\:,\\
 			[S^{23},\alpha_{-n}^{\pm}]&\eqs{2}\mi\alpha_{-n}^{3}\pm\alpha_{-n}^{2}=\pm\alpha_{-n}^{\pm}\:.
 		\end{align*}
-		At (1), only the term of $S^{23}$ with the same mode number contributes. At (2), the two commutators were added with the coefficients $1$ and $\pm\mi$.
+		At (1), only the term of $S^{23}$ with the same mode number contributes. At (2), $\alpha_{-n}^{\pm}=\alpha_{-n}^{2}\pm\mi\alpha_{-n}^{3}$.
 
-		So $\alpha_{-n}^{+}$ raises $S^{23}$ by one and $\alpha_{-n}^{-}$ lowers it by one, for each $n$, while the oscillators in the other transverse directions commute with $S^{23}$. The ground state has $S^{23}\,|0;k\rangle=0$, so for example
+		So $\alpha_{-n}^{\pm}$ gives $S^{23}\to S^{23}\pm1$ for each $n$, while the oscillators in the other transverse directions commute with $S^{23}$. The ground state has $S^{23}\,|0;k\rangle=0$, so for example
 		\begin{equation*}
 			S^{23}\,(\alpha_{-n}^{+})^{p}\,|0;k\rangle=p\,(\alpha_{-n}^{+})^{p}\,|0;k\rangle \:.
 		\end{equation*}
@@ -939,41 +1057,42 @@ Therefore:
 			S^{23}=N_{+}-N_{-}\overset{(3)}{\leq}N_{+}\overset{(4)}{\leq}N\eqs{5}1+\alpha^{\prime}m^{2} \:.
 		\end{equation*}
 		At (3), $N_{-}\geq0$. At (4), an oscillator with mode number $n$ adds $n\geq1$ to the level $N$. At (5), the mass formula above was used with $D=26$, $\alpha^{\prime}m^{2}=N-1$. Both inequalities become equalities when every excitation is an $\alpha_{-1}^{+}$, which is the state $(\alpha_{-1}^{2}+\mi\alpha_{-1}^{3})^{N}\,|0;k\rangle$.
-	\end{remark}
+	\end{proof}
 \end{tcolorbox}
-The slope in the inequality is called the Regge slope. Meson resonances follow this form of linear relationship, i.e., $\alpha^{\prime} \sim(1 \mathrm{GeV})^{-2}$. For this and other reasons, string theory was first proposed, in 1970, as a theory of the strong interaction. Within a few years, however, the $SU(3)$ gauge theory QCD was found to be the correct theory, with string-like behavior only in certain limits. Now, as a theory of quantum gravity, $\alpha^\prime$ is on the order of $M_P^{-2}$, and the mass of massive particles is on the order of $M_P$. 
-It is so large that at current experimental levels, these particles only appear as virtual states. Therefore, we are particularly interested in the massless string spectrum, which must contain all the particles of the Standard Model. 
-Most known particles have mass, but it is so small compared to $M_P$ that it is zero to first approximation, becoming non-zero due to small symmetry breaking.
+\noindent The slope $\alpha'$ in this inequality is called the Regge slope. Meson resonances obey a linear relation of this form, $J_{\max}\simeq\alpha^\prime m^2+\text{const}$ for the largest spin at a given mass, with $\alpha^{\prime} \sim(1 \mathrm{GeV})^{-2}$. For this and other reasons, string theory was first proposed, in 1970, as a theory of the strong interaction. Within a few years, however, the $SU(3)$ gauge theory QCD was found to be the correct theory, with string-like behavior only in certain limits.
+
+In a theory of quantum gravity, $\alpha^\prime\sim M_P^{-2}$, the natural scale formed from the constants of gravity and quantum mechanics, and the masses of the massive states are $\sim M_P$. These masses are so large that at current experimental energies the particles appear only as virtual states. We are therefore particularly interested in the massless string spectrum, which must contain all the particles of the Standard Model. Most known particles have mass, but it is so small compared to $M_P$ that it is zero to first approximation, becoming non-zero due to small symmetry breaking.
 
 QCD may still be equivalent to a string theory, at least in some approximation. This possibility has motivated part of the work on strings, and there has been an exchange of ideas with strings as a fundamental theory. The connection is outside the scope of these chapters. 
 
 \section{\texorpdfstring{Closed and unoriented strings}{Closed and unoriented strings}} \label{sec:1.4}
-Light-cone quantization of the closed string is very similar to the open string. Again, impose gauge conditions (\ref{1.3.8a})-(\ref{1.3.8c}). For the open string, these completely determine the gauge. 
-For the closed string, some additional coordinate freedom remains: 
+The light-cone quantization of the closed string is very similar to that of the open string. The differences arise because a closed string has no ends. Waves travel along it in both directions independently, and no point of the string is distinguished as the origin of $\sigma$. We again impose the gauge conditions (\ref{1.3.8a})-(\ref{1.3.8c}). For the open string, these completely determine the gauge, because $\sigma$ is measured from one end. For the closed string, some additional coordinate freedom remains,
 \begin{equation}
 	\sigma^{\prime}=\sigma+s(\tau) \bmod \ell
 \end{equation}
-Since $\sigma=0$ can be chosen as any point on the string, most of this residual freedom can be fixed by an extra gauge condition: 
+because $\sigma=0$ can be chosen as any point on the string at each $\tau$. Most of this residual freedom can be fixed by an extra gauge condition,
 \begin{equation}
 	\gamma_{\tau \sigma}(\tau, 0)=0
 \end{equation}
-i.e., the line $\sigma=0$ is perpendicular to the lines $\tau=C$ (where $C$ is a constant). Except for a global translation, this completely determines the line $\sigma=0$. Thus, (1.3.8) and (1.4.2), except for a $\tau$-independent translation of $\sigma$, fix all gauge freedom. 
+so that the line $\sigma=0$ is perpendicular to the lines of constant $\tau$. This determines the line $\sigma=0$ except for a global translation. The conditions (\ref{1.3.8}) and (1.4.2) thus fix all gauge freedom except for a $\tau$-independent translation of $\sigma$,
 \begin{equation}
 	\sigma^{\prime}=\sigma+s \bmod \ell   \label{sigma-translation}
 \end{equation}
-The analysis now parallels the open string: Lagrangian, canonical momentum, Hamiltonian, equations of motion, etc. General periodic solutions to the equations of motion: 
+which will give a condition on the states below. As for the open string, $Y^-$ imposes $\partial_\sigma^2\gamma_{\tau\sigma}=0$. A periodic function with this property is constant along the string, and by (1.4.2) this constant is zero, so $\gamma_{\tau\sigma}$ again vanishes everywhere.
+
+The analysis now parallels that of the open string, with the same Lagrangian, canonical momenta, Hamiltonian and equations of motion. The general periodic solution of the equations of motion is
 \begin{equation}
 	\begin{aligned}
 		X^{i}(\tau, \sigma) &=x^{i}+\frac{p^{i}}{p^{+}} \tau+\mi\left(\frac{\alpha^{\prime}}{2}\right)^{1 / 2} \\
 		& \times \sum_{n=-\infty \atop n \neq 0}^{\infty}\left\{\frac{\alpha_{n}^{i}}{n} \exp \left[-\frac{2 \pi \mi n(\sigma+c \tau)}{\ell}\right]+\frac{\tilde{\alpha}_{n}^{i}}{n} \exp \left[\frac{2 \pi \mi n(\sigma-c \tau)}{\ell}\right]\right\} \label{general-periodic-solution}
 	\end{aligned}
 \end{equation}
-In the closed string, there are two sets of independent oscillatory solutions $\alpha_{n}^{i}, \tilde{\alpha}_{n}^{i}$, corresponding to waves moving left and right along the string. 
-In the open string, boundary conditions at the ends mix these. The independent degrees of freedom are again transverse oscillations and center-of-mass variables for both transverse and longitudinal directions: 
+In the closed string, there are two independent sets of oscillators, $\alpha_{n}^{i}$ and $\tilde{\alpha}_{n}^{i}$, corresponding to waves moving left and right along the string. In the open string, the boundary conditions at the ends mix these: a wave is reflected at an end, and only standing waves remain.
+The frequencies of the closed string are $2\pi nc/\ell=n/(\alpha'p^+)$, twice those of the open string, because a whole number of wavelengths has to fit on it instead of a whole number of half wavelengths. The independent degrees of freedom are again the transverse oscillators and the center-of-mass variables for both transverse and longitudinal directions,
 \begin{equation}
 	\alpha_{n}^{i}, \tilde{\alpha}_{n}^{i}, x^{i}, p^{i}, x^{-}, p^{+}
 \end{equation}
-with canonical commutators: 
+with canonical commutators
 \begin{subequations}
 	\begin{align}
 		\left[x^{-}, p^{+}\right]&=-\mi \\
@@ -982,14 +1101,14 @@ with canonical commutators:
 		\left[\tilde{\alpha}_{m}^{i}, \tilde{\alpha}_{n}^{j}\right]&=m \delta^{i j} \delta_{m,-n} 
 	\end{align}
 \end{subequations}
-Starting from the state $|0,0;k \rangle$, which has center-of-mass momentum $k^\mu$ and is annihilated by $\alpha_{m}^{i}, \tilde{\alpha}_{m}^{i}$ for $m>0$. 
-General states are: 
+
+The states are built as for the open string. The state $|0,0;k \rangle$ has center-of-mass momentum $k^\mu$ and is annihilated by $\alpha_{m}^{i}$ and $\tilde{\alpha}_{m}^{i}$ for $m>0$, and the general state is
 \begin{equation}
 	|N, \tilde{N} ; k\rangle=\left[
 	\prod_{i=2}^{D-1} \prod_{n=1}^{\infty} \frac{(\alpha_{-n}^{i})^{N_{i n}}(\tilde{\alpha}_{-n}^{i})^{\tilde{N}_{i n}}}{(n^{N_{i n}} N_{i n}! n^{\tilde{N}_{i n}} \tilde{N}_{i n}!)^{1 / 2}}
 	\right] |0,0 ;  k\rangle
 \end{equation}
-The mass formula is: 
+The mass formula is
 \begin{equation}
 	\begin{aligned}
 		m^{2} &=2 p^{+} H-p^{i} p^{i} \\
@@ -997,12 +1116,12 @@ The mass formula is:
 		&=\frac{2}{\alpha^{\prime}}(N+\tilde{N}+A+\tilde{A})
 	\end{aligned}
 \end{equation}
-We split levels and zero-point energies into two parts: left-moving and right-moving. Summing zero-point energies gives: 
+The factor $2/\alpha'$ instead of $1/\alpha'$ comes from the doubled frequencies. We have split the level and the zero-point constant into a left-moving and a right-moving part. Summing the zero-point energies of each part as for the open string gives
 \begin{equation}
 	A=\tilde{A}=\frac{2-D}{24}
 \end{equation}
-Due to the residual gauge freedom, i.e., the $\sigma$ translation in (\ref{sigma-translation}), there is an additional constraint: the physical spectrum consists only of gauge-invariant states. 
-The operator generating $\sigma$ translations is: 
+
+The residual gauge freedom, the $\sigma$ translation in (\ref{sigma-translation}), leads to an additional constraint: the physical spectrum consists only of gauge-invariant states. The operator generating $\sigma$ translations is
 \begin{equation}
 	\begin{aligned}
 		P &=-\int_{0}^{\ell} \dif \sigma \:\Pi^{i} \partial_{\sigma} X^{i} \\
@@ -1010,31 +1129,33 @@ The operator generating $\sigma$ translations is:
 		&=-\frac{2 \pi}{\ell}(N-\tilde{N})
 	\end{aligned}
 \end{equation}
-States must satisfy: 
+This is the momentum of the waves along the string, not a momentum in spacetime. A left-moving quantum of mode number $n$ carries $-2\pi n/\ell$ and a right-moving one $+2\pi n/\ell$. Invariance under all translations of $\sigma$ requires $P=0$ on a state. States must therefore satisfy
 \begin{equation}
 	N=\tilde{N}
 \end{equation}
-The lightest closed string state: 
+This condition is called level matching. The left-moving and right-moving waves are otherwise independent, but their momenta along the string must cancel, because the position of $\sigma=0$ on the string has no physical meaning.
+
+The lightest closed string state,
 \begin{equation}
 	|0,0 ; k\rangle, \quad m^{2}=\frac{2-D}{6 \alpha^{\prime}}
 \end{equation}
-is also a tachyon. 
-The first excited state: 
+is also a tachyon. Exciting a single oscillator $\alpha_{-1}^i$ or $\tilde\alpha_{-1}^i$ would violate level matching. The first excited states therefore contain one of each,
 \begin{equation}
 	\alpha_{-1}^{i} \tilde{\alpha}_{-1}^{j}|0,0 ; k\rangle, \quad m^{2}=\frac{26-D}{6 \alpha^{\prime}} \label{1-excited-state}
 \end{equation}
-As with the open string, these states do not add up to a full representation of $SO(D-1)$, so the level must be massless: 
+As with the open string, these states do not add up to a full representation of $SO(D-1)$. A massive symmetric tensor, for example, would also have polarizations with one longitudinal and one transverse index, which form a vector of $SO(D-2)$, but all states at this level have two transverse indices. The level must therefore be massless, with the same result as for the open string,
 \begin{equation}
 	A=\tilde{A}=-1, \quad D=26
 \end{equation}
-State (\ref{1-excited-state}) transforms as a 2nd-rank tensor under $SO(D-2)$. This is a reducible representation. It can be decomposed into a symmetric traceless tensor, an antisymmetric tensor, and a scalar. 
-That is, any tensor $e^{ij}$ can be split into: 
+
+The states (\ref{1-excited-state}) transform as a 2nd-rank tensor under $SO(D-2)$. This is a reducible representation. It can be decomposed into a symmetric traceless tensor, an antisymmetric tensor, and a scalar. That is, any tensor $e^{ij}$ can be split into
 \begin{equation}
 	e^{i j}=\frac{1}{2}\left(e^{i j}+e^{j i}-\frac{2}{D-2} \delta^{i j} e^{k k}\right)+\frac{1}{2}\left(e^{i j}-e^{j i}\right)+\frac{1}{D-2} \delta^{i j} e^{k k} \label{1.4.15}
 \end{equation}
-These three separate terms do not mix under rotation. 
+These three separate terms do not mix under rotation, so they are three different kinds of particles. For $D=26$, the $24^2=576$ states split into $299+276+1$.
 \begin{tcolorbox}
 	\begin{remark}
+		For the states (\ref{1-excited-state}), with $e^{ij}\to\alpha_{-1}^{i}\tilde{\alpha}_{-1}^{j}$, the decomposition reads
 		\begin{align*}
 			&(\ref{1.4.15})= \\
 			&\frac{1}{2}\left(\alpha_{-1}^{i} \tilde{\alpha}_{-1}^{j}+\alpha_{-1}^{j} \tilde{\alpha}_{-1}^{i}-\frac{2}{D-2} \delta^{i j} \alpha_{-1}^{k} \tilde{\alpha}_{-1}^{k}\right)
@@ -1043,60 +1164,83 @@ These three separate terms do not mix under rotation.
 		\end{align*}
 	\end{remark}
 \end{tcolorbox}
+\noindent At any mass level, $N_{in}$ and $\tilde{N}_{in}$ are independent except for the constraint $N=\tilde{N}$. Therefore, the closed string spectrum at $m^{2}=4(N-1)/\alpha^{\prime}$ is the product of two copies of the open string level at $m^{2}=(N-1) / \alpha^{\prime}$. 
 
-At any energy level, $N_{in}$ and $\tilde{N}_{in}$ are independent except for the $N=\tilde{N}$ constraint. 
-Therefore, the closed string spectrum at $m^{2}=4(N-1)/\alpha^{\prime}$ is the product of two copies of the open string level at $m^{2}=(N-1) / \alpha^{\prime}$. 
-
-Light cone quantization was gauge fixed version, even thought $\Pi^0\ne0$, but $T^{ab}=0$ which implies $\Pi^0$ and $\Pi^i$ are not independent. Since $X^0$ comes with wrong sign, we need to eliminate $\Pi^0$. 2D diff invariance removes two classes of normal modes from the spectrum. If we attempted to build a covariant theory without this invariance, we would have to generalize the transverse commutators (\ref{1.3.25}) to: 
+In light-cone quantization we fixed the gauge before quantizing. The momentum $\Pi^0$ is not zero, but the constraint \eqref{vanish:Tab}, $T^{ab}=0$, implies that $\Pi^0$ and $\Pi^i$ are not independent. We need to eliminate $\Pi^0$, because $X^0$ enters the action with the wrong sign. The two-dimensional diff invariance thus removes two families of normal modes from the spectrum, the timelike and the longitudinal ones. If we attempted to build a covariant theory without this invariance, we would have to generalize the transverse commutators (\ref{1.3.25}) to
 \begin{equation}
 	\left[\alpha_{m}^{\mu}, \alpha_{n}^{\nu}\right]=m \eta^{\mu \nu} \delta_{m,-n} \label{1.4.16}
 \end{equation}
-Lorentz invariance forces the timelike oscillators to have a wrong-sign commutator. 
-\begin{remark}
-	$\left[\alpha_{m}^{\mu}, \alpha_{n}^{\nu}\right]=m \eta^{\mu \nu} \delta_{m,-n}$, so $\left[\alpha_{m}^{0}, \alpha_{-m}^{0}\right]=-m$, and
-	$\alpha_{-m}^{0}={\alpha_{m}^{0}}^\dagger$. Because $\langle 0|\alpha_{m}^{0} \alpha_{-m}^{0}|  0\rangle=-m\langle 0\vert 0\rangle<0$, $\alpha_{-m}^{0}\vert 0\rangle$ is, for $m>0$, a negative-norm state.
-\end{remark}
-\noindent States with an odd number of timelike excitations will have a negative norm. This is inconsistent with quantum mechanics, where the norm is a probability. 
-In fact, the theory of (\ref{1.4.16}) predates the string theory we describe, which was discovered by requiring that negative-norm states cannot be produced in physical processes. The commutator (\ref{1.4.16}) arises from covariant quantization of string theory, where coordinate invariance appears as a constraint to eliminate negative-norm states. 
+Lorentz invariance forces the timelike oscillators to have a wrong-sign commutator, since $\eta^{00}=-1$.
+\begin{tcolorbox}[breakable]
+	\begin{remark}
+		From \eqref{1.4.16}, $\left[\alpha_{m}^{0}, \alpha_{-m}^{0}\right]=-m$, and
+		$\alpha_{-m}^{0}={\alpha_{m}^{0}}^\dagger$. For $m>0$, the norm of $\alpha_{-m}^{0}\vert 0\rangle$ is $\langle 0|\alpha_{m}^{0} \alpha_{-m}^{0}|  0\rangle=-m\langle 0\vert 0\rangle<0$, so it is a negative-norm state.
+	\end{remark}
+\end{tcolorbox}
+\noindent States with an odd number of timelike excitations have a negative norm. This is inconsistent with quantum mechanics, where the norm is a probability. In fact, the theory of (\ref{1.4.16}) predates the string theory we describe, which was discovered by requiring that negative-norm states cannot be produced in physical processes. The commutator (\ref{1.4.16}) also arises in the covariant quantization of string theory, where the coordinate invariance appears as a constraint that eliminates the negative-norm states.
 
-The appearance of massless vectors in open string theory, and massless symmetric and antisymmetric tensors in closed string theory, is significant. General principles require a massless vector to couple to a conserved current, thus the theory has gauge invariance. 
-This is our first example of the massless gauge particles that are present in all fundamental string theories. Actually, this particular gauge boson, called the photon, is not very interesting because the gauge group is only $U(1)$, and all particles in the theory are neutral. In Chapter~\hyperref[cha:6]{6}, we will discuss a simple generalization of open string theory, adding Chan–Paton degrees of freedom at the string endpoints. This leads to $U(n)$, $SO(n)$, and $Sp(n)$ gauge groups. Similarly, massless symmetric tensor particles must couple to a conserved symmetric tensor source. The only such source is the energy-momentum tensor (there are other possibilities in special cases, which are not relevant here). To couple to it consistently, the theory must have spacetime coordinate invariance. Therefore, the massless symmetric tensor is the graviton, and general relativity is included as a small part of closed string theory. The massless antisymmetric tensor is called a 2-form gauge boson. In section~\hyperref[sec:3.7]{3.7}, we will see that there is a local spacetime symmetry associated with it. 
+The appearance of a massless vector in open string theory, and of massless symmetric and antisymmetric tensors in closed string theory, is significant. General principles require a massless vector to couple to a conserved current, and the theory therefore has gauge invariance. The reason is again the number of states. A covariant polarization vector $e_\mu$ has $D$ components, but only $D-2$ of them are physical. One is removed by $k^\mu e_\mu=0$, and another because a polarization proportional to the momentum $k_\mu$ must decouple. The amplitude for the emission by a source $J^\mu$ is $e_\mu J^\mu(k)$, so this requires
+\begin{equation*}
+	k_\mu J^\mu(k)=0 \:,
+\end{equation*}
+which is current conservation. The shift $e_\mu\to e_\mu+c\,k_\mu$ is the gauge transformation $\delta A_\mu=\partial_\mu\lambda$ in momentum space.
 
-None of these gauge and coordinate invariances was visible in the Nambu-Goto or Polyakov action. We found them in reverse: we added up zero-point energies, required a Lorentz-invariant spectrum, and used general results about the interactions of massless particles. Gauge theory and general relativity start instead from a spacetime symmetry. In string theory we would also like to find the full spacetime symmetry first and use it to define the theory. There have been attempts, but no complete picture yet. One connection can already be seen. The local diff symmetry of the worldsheet removes the timelike and longitudinal modes, which would give states of negative norm. For example, the open string photon would otherwise have $D$ states instead of $D-2$. In spacetime, the same unphysical states are removed by the local spacetime invariances.
+This is our first example of the massless gauge particles that are present in all fundamental string theories. Actually, this particular gauge boson, called the photon, is not very interesting, because the gauge group is only $U(1)$ and all particles in the theory are neutral. In Chapter~\hyperref[cha:6]{6}, we will discuss a simple generalization of open string theory, adding Chan–Paton degrees of freedom at the string endpoints. This leads to $U(n)$, $SO(n)$, and $Sp(n)$ gauge groups.
 
+Similarly, a massless symmetric tensor particle must couple to a conserved symmetric tensor source. The only such source is the energy-momentum tensor (there are other possibilities in special cases, which are not relevant here). To couple to it consistently, the theory must have spacetime coordinate invariance. For a symmetric tensor field $h_{\mu\nu}$, the transformation that corresponds to the gauge transformation of $A_\mu$ is
+\begin{equation*}
+	\delta h_{\mu\nu}=\partial_\mu\xi_\nu+\partial_\nu\xi_\mu \:.
+\end{equation*}
+In general relativity, a small perturbation $h_{\mu\nu}$ of the flat metric changes in this way under an infinitesimal coordinate transformation. Therefore, the massless symmetric tensor is the graviton, and general relativity is included as a small part of closed string theory. The massless antisymmetric tensor is called a 2-form gauge boson. In section~\hyperref[sec:3.7]{3.7}, we will see that there is a local spacetime symmetry associated with it. 
 
-In 4D, massless string states excited by 2nd and 3rd direction oscillators are identified by their helicity $\lambda=S^{23}$. The photon has $\lambda=\pm1$, the graviton $\lambda=\pm2$, which justifies their names. Closed string scalars and antisymmetric tensors give $\lambda=0$ states, called the dilaton and axion, respectively. 
+None of these gauge and coordinate invariances was visible in the Nambu-Goto or Polyakov action. We found them in reverse: we added up zero-point energies, required a Lorentz-invariant spectrum, and used general results about the interactions of massless particles. Gauge theory and general relativity start instead from a spacetime symmetry. In string theory we would also like to find the full spacetime symmetry first and use it to define the theory. There have been attempts, but no complete picture yet.
 
-We conclude this section with unoriented string theory. Everything discussed previously was oriented string theory. we have not considered the coordinate transformation: 
+One connection can already be seen. The local diff symmetry of the worldsheet removes the timelike and longitudinal modes, which would give states of negative norm. For example, the open string photon would otherwise have $D$ states instead of $D-2$. In spacetime, the same unphysical states are removed by the local spacetime invariances.
+
+In four dimensions, the massless string states excited by the oscillators in the 2nd and 3rd directions are classified by their helicity $\lambda=S^{23}$. The photon has $\lambda=\pm1$ and the graviton $\lambda=\pm2$, which justifies their names. The closed string scalar and antisymmetric tensor each give a $\lambda=0$ state, called the dilaton and the axion, respectively.
+In terms of $\alpha_{-1}^\pm=\alpha_{-1}^2\pm\mi\alpha_{-1}^3$, which change $\lambda$ by $\pm1$, the graviton states are created by $\alpha_{-1}^+\tilde\alpha_{-1}^+$ and $\alpha_{-1}^-\tilde\alpha_{-1}^-$. The two states with $\lambda=0$ are created by
+\begin{align*}
+	\alpha_{-1}^{+}\tilde\alpha_{-1}^{-}+\alpha_{-1}^{-}\tilde\alpha_{-1}^{+}&=2\bigl(\alpha_{-1}^{2}\tilde\alpha_{-1}^{2}+\alpha_{-1}^{3}\tilde\alpha_{-1}^{3}\bigr)\:,\\
+	\alpha_{-1}^{+}\tilde\alpha_{-1}^{-}-\alpha_{-1}^{-}\tilde\alpha_{-1}^{+}&=-2\mi\bigl(\alpha_{-1}^{2}\tilde\alpha_{-1}^{3}-\alpha_{-1}^{3}\tilde\alpha_{-1}^{2}\bigr)\:.
+\end{align*}
+The first is the trace, which is the dilaton, and the second is antisymmetric, which is the axion.
+
+We conclude this section with unoriented string theory. Everything discussed so far was oriented string theory, because we have not considered the coordinate transformation
 \begin{equation}
 	\sigma^{\prime}=\ell-\sigma, \quad \tau^{\prime}=\tau \label{unoriented-transformation}
 \end{equation}
-This changes the orientation (chirality) of the worldsheet. This symmetry is generated by the worldsheet parity operator $\Omega$. Performing (\ref{unoriented-transformation}) twice gives the identity, so $\Omega^2=1$, and eigenvalues of $\Omega$ are $\pm 1$. 
-From the mode expansions (\ref{1.3.22}) and (\ref{general-periodic-solution}), we see that in the open string: 
+This changes the orientation (handedness) of the worldsheet. It exchanges the two ends of an open string, and it reverses the direction of a closed string, so that left-moving waves become right-moving ones. In Figure~\ref{fig:1.4a} the blue wave runs against the direction of $\sigma$ on the left and along it on the right. The symmetry is generated by the worldsheet parity operator $\Omega$. Performing (\ref{unoriented-transformation}) twice gives the identity, so $\Omega^2=1$, and the eigenvalues of $\Omega$ are $\pm 1$.
+
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.71\textwidth]{figure/fig_1_4a.pdf}
+		\caption{Schematic drawing of a closed string with a left-moving wave ($\alpha^i_n$) and a right-moving one ($\tilde\alpha^i_n$), drawn as displacements of a circle, and its image under $\Omega$. Left-moving means towards smaller $\sigma$. Each color marks the same wave before and after the reversal.}\label{fig:1.4a}
+	\end{center}
+\end{figure}
+
+The action of $\Omega$ on the oscillators follows from the mode expansions (\ref{1.3.22}) and (\ref{general-periodic-solution}). In the open string,
+$\cos[\pi n(\ell-\sigma)/\ell]=(-1)^n\cos(\pi n\sigma/\ell)$, so
 \begin{equation}
 	\Omega \alpha_{n}^{i} \Omega^{-1}=(-1)^{n} \alpha_{n}^{i}
 \end{equation}
-In the closed string: 
+In the closed string, the exponentials of left-moving and right-moving waves are exchanged,
 \begin{subequations}
 	\begin{align}
 		\Omega \alpha_{n}^{i} \Omega^{-1}&=\tilde{\alpha}_{n}^{i}\\
 		\Omega \tilde{\alpha}_{n}^{i} \Omega^{-1}&=\alpha_{n}^{i}
 	\end{align}
 \end{subequations}
-By fixing $\Omega=+1$ for the ground states $|0;k\rangle, |0,0;k\rangle$, we define the phase of $\Omega$. Later, we will see this choice is made so that $\Omega$ is conserved under interactions. Thus: 
+We define the phase of $\Omega$ by fixing $\Omega=+1$ for the ground states $|0;k\rangle$ and $|0,0;k\rangle$. Later, we will see that this choice is needed for $\Omega$ to be conserved by the interactions. Then
 \begin{subequations}
 	\begin{align}
 		\Omega|N ; k\rangle&=(-1)^{N}|N ;  k\rangle \\
 		\Omega|N, \tilde{N} ; k\rangle&=|\tilde{N}, N ; k\rangle.
 	\end{align}
 \end{subequations}
-There is a consistent interacting string theory, the unoriented string theory, in which only states with $\Omega=+1$ are retained. Focusing on massless states, the open string photon has $\Omega=-1$ and is thus forbidden in the unoriented theory. Acting on massless tensor states in the closed string, the parity operator $\Omega$ changes $e^{ij}$ into $e^{ji}$. Thus gravitons and dilatons appear in unoriented theory, but the antisymmetric tensor does not. 
-Note that both open and closed string tachyons survive in unoriented theory, so we have to work harder to remove them. 
 
-Two other constraints arise when studying interactions: 
-First, it is possible to have consistent theories with only closed strings, or both closed and open strings, but not with only open strings. Closed strings can always be produced in open string scattering. 
-Second, oriented or unoriented open strings can only couple with the same type of closed strings. We list possible combinations and their massless spectra. Let $G_{\mu\nu}, B_{\mu\nu}, \Phi, A_\mu$ denote the graviton, antisymmetric tensor, dilaton, and photon. 
-Then: 
+There is a consistent interacting string theory, the unoriented string theory, in which only states with $\Omega=+1$ are retained. In this theory a string has no direction: a state and its image under $\Omega$ are the same. We focus on the massless states. The open string photon is at level $N=1$, so it has $\Omega=-1$ and is absent in the unoriented theory. Acting on the massless tensor states in the closed string, the parity operator $\Omega$ acts as $e^{ij}\to e^{ji}$. Thus the graviton and the dilaton, which are symmetric, appear in the unoriented theory, but the antisymmetric tensor does not. Both the open and the closed string tachyons survive in the unoriented theory, so we have to work harder to remove them.
+
+Two other constraints arise when studying interactions. First, it is possible to have consistent theories with only closed strings, or with both closed and open strings, but not with only open strings, because closed strings can always be produced in open string scattering. Open strings interact by joining at their ends, and the two ends of a single string can join in the same way and form a closed string. Second, oriented or unoriented open strings can only couple to closed strings of the same type. We list the possible combinations and their massless spectra, where $G_{\mu\nu}, B_{\mu\nu}, \Phi, A_\mu$ stand for the graviton, antisymmetric tensor, dilaton, and photon:
 \begin{enumerate}
 	\item Oriented bosonic closed string: $G_{\mu\nu}, B_{\mu\nu}, \Phi$.
 	\item Unoriented bosonic closed string: $G_{\mu\nu}, \Phi$.
@@ -1104,4 +1248,3 @@ Then:
 	\item Unoriented bosonic closed and open strings: $G_{\mu\nu}, \Phi$.
 \end{enumerate}
 All of these theories contain the graviton, the dilaton and the tachyon. In Chapter \ref{cha:6} we will study more general open strings, with Chan--Paton degrees of freedom at the endpoints. The massless oriented open strings are then $U(n)$ gauge bosons, and the massless unoriented ones are $SO(n)$ or $Sp(n)$ gauge bosons.
-All of these have gravitons, dilatons, and tachyons. Massless oriented open strings will be $U(n)$ gauge bosons, while massless unoriented open strings will be $SO(n)$ or $Sp(n)$ gauge bosons. 
