@@ -2378,33 +2378,41 @@ because a weight of $\mathbf{8}_{v}$ is $\pm1$ in one of the four planes and 0 i
 \end{align*}The 12 vectors are the 6 Kaluza-Klein gauge bosons $G_{\mu m}$ and the 6 gauge bosons $B_{\mu m}$ of the antisymmetric tensor. Of the 38 states with helicity 0, 36 are moduli{}, 21 from $G_{mn}$ and 15 from $B_{mn}$. The last two are the dilaton and the axion. In 4 dimensions the second-rank tensor $B_{\mu\nu}$ is equivalent to a scalar. This is the axion, whose physics is discussed further in chapter 18 of Polchinski's book.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		By \eqref{3.7.25} with $D=4$, in the Einstein metric $G_{\mu\nu}$ and with the gauge fields set to zero, $H_{\textit 3}=\dif B_{\textit 2}$ has the action
+		By \eqref{3.7.25} with $D=4$, the field equation of $B_{\mu\nu}$ in the Einstein metric is, for vanishing gauge fields and with the four-dimensional dilaton $\Phi_4$ of \eqref{8.1.9},
 		\begin{equation*}
-			S_B=-\frac{1}{4\kappa_4^2}\int\dif^4x\,(-G)^{1/2}\,\me^{-4\Phi_4}\lvert H_{\textit 3}\rvert^2 \:,\qquad \lvert H_{\textit 3}\rvert^2=\frac16H_{\mu\nu\rho}H^{\mu\nu\rho} \:,
+			\nabla_\mu\bigl(\me^{-4\Phi_4}H^{\mu\nu\rho}\bigr)=0 \:,\qquad H_{\mu\nu\rho}=\partial_\mu B_{\nu\rho}+\partial_\nu B_{\rho\mu}+\partial_\rho B_{\mu\nu} \:.
 		\end{equation*}
-		where $\Phi_4$ is the four-dimensional dilaton, as in \eqref{8.1.9}. For a $p$-form $\omega$ we take $(*\omega)_{\mu\dots\nu}=\frac1{p!}\,\epsilon_{\mu\dots\nu}{}^{\lambda\dots\sigma}\omega_{\lambda\dots\sigma}$ with $\epsilon_{0123}=(-G)^{1/2}$, so that $**=1$ on 1-forms and 3-forms and $**=-1$ on 2-forms. Varying $B_{\textit 2}$ gives
+		It is solved by
 		\begin{equation*}
-			\dif\bigl(\me^{-4\Phi_4}{*H_{\textit 3}}\bigr)=0\quad\Longrightarrow\quad\me^{-4\Phi_4}{*H_{\textit 3}}=\dif a \:.
+			\me^{-4\Phi_4}H^{\mu\nu\rho}=\epsilon^{\mu\nu\rho\sigma}\partial_\sigma a \:,\qquad \epsilon_{0123}=(-G)^{1/2} \:,
 		\end{equation*}
-		The scalar $a$ exists locally, and it need not return to its value around a noncontractible loop. So $H_{\textit 3}=\me^{4\Phi_4}{*\dif a}$, and the Bianchi identity of $H_{\textit 3}$ reads
+		because $\epsilon^{\mu\nu\rho\sigma}\partial_\mu\partial_\sigma a=0$. Locally every solution has this form, but $a$ need not return to its value around a noncontractible loop. The definition of $H_{\mu\nu\rho}$ gives the Bianchi identity $\epsilon^{\lambda\mu\nu\rho}\partial_\lambda H_{\mu\nu\rho}=0$, and with $\epsilon^{\lambda\mu\nu\rho}\epsilon_{\mu\nu\rho\sigma}=6\,\delta^\lambda{}_\sigma$ it becomes
 		\begin{equation*}
-			0=\dif H_{\textit 3}=\dif\bigl(\me^{4\Phi_4}{*\dif a}\bigr)\quad\Longleftrightarrow\quad\nabla_\mu\bigl(\me^{4\Phi_4}\partial^\mu a\bigr)=0 \:. \qedhere
+			0=\epsilon^{\lambda\mu\nu\rho}\epsilon_{\mu\nu\rho\sigma}\nabla_\lambda\bigl(\me^{4\Phi_4}\partial^\sigma a\bigr)=6\,\nabla_\lambda\bigl(\me^{4\Phi_4}\partial^\lambda a\bigr)\quad\Longrightarrow\quad\nabla_\mu\bigl(\me^{4\Phi_4}\partial^\mu a\bigr)=0 \:. \qedhere
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
-\noindent The Bianchi identity of $B_{\textit 2}$ has become the field equation of $a$, and the field equation of $B_{\textit 2}$ holds because $\dif\dif a=0$. Inserting $H_{\textit 3}=\me^{4\Phi_4}{*\dif a}$ into $S_B$ would give the kinetic term of $a$ with the wrong sign. The action of $a$ follows instead from an action in which $H_{\textit 3}$ is independent.
+\noindent The equivalence is thus already one of the field equations, and no action was needed. The Bianchi identity of $B_{\mu\nu}$ has become the field equation of $a$, and the field equation of $B_{\mu\nu}$ holds identically. In the same way the exchange of $\mathbf E$ and $\mathbf B$ in Maxwell's equations without charges turns $\nabla_\mu F^{\mu\nu}=0$ into $\epsilon^{\mu\nu\rho\sigma}\partial_\nu F_{\rho\sigma}=0$.
+
+Differential forms make this shorter. For a $p$-form $\omega$ we take $(*\omega)_{\mu\dots\nu}=\frac1{p!}\,\epsilon_{\mu\dots\nu}{}^{\lambda\dots\sigma}\omega_{\lambda\dots\sigma}$, so that $**=1$ on 1-forms and 3-forms and $**=-1$ on 2-forms. With $H_{\textit 3}=\dif B_{\textit 2}$, the two steps of the proof are
+\begin{align*}
+	\dif\bigl(\me^{-4\Phi_4}{*H_{\textit 3}}\bigr)=0\quad&\Longrightarrow\quad\me^{-4\Phi_4}{*H_{\textit 3}}=\dif a \:,\\
+	0=\dif H_{\textit 3}=\dif\bigl(\me^{4\Phi_4}{*\dif a}\bigr)\quad&\Longleftrightarrow\quad\nabla_\mu\bigl(\me^{4\Phi_4}\partial^\mu a\bigr)=0 \:.
+\end{align*}
+
+The action needs more care. Inserting the solution for $H_{\mu\nu\rho}$ into the action of $B_{\mu\nu}$ would give the kinetic term of $a$ with the wrong sign, and the right one follows from an action in which $H_{\mu\nu\rho}$ is independent.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		With $H_{\textit 3}$ as the independent field and $\dif H_{\textit 3}=0$ imposed by a Lagrange multiplier $a(x)$,
+		With $H_{\mu\nu\rho}$ as the independent field and its Bianchi identity imposed by a Lagrange multiplier $a(x)$,
 		\begin{align*}
 			S&=\frac{1}{\kappa_4^2}\int\dif^4x\,(-G)^{1/2}\Bigl[-\frac1{24}\,\me^{-4\Phi_4}H_{\nu\rho\sigma}H^{\nu\rho\sigma}+\frac1{12}\,a\,\epsilon^{\mu\nu\rho\sigma}\partial_\mu H_{\nu\rho\sigma}\Bigr]\\
 			&\eqs{1}\frac{1}{\kappa_4^2}\int\dif^4x\,(-G)^{1/2}\Bigl[-\frac1{24}\,\me^{-4\Phi_4}H_{\nu\rho\sigma}H^{\nu\rho\sigma}-\frac1{12}\,\epsilon^{\mu\nu\rho\sigma}\partial_\mu a\,H_{\nu\rho\sigma}\Bigr] \:.
 		\end{align*}
-		At (1), integration by parts, where $(-G)^{1/2}\epsilon^{\mu\nu\rho\sigma}$ is constant. Varying $a$ gives $\dif H_{\textit 3}=0$, so $H_{\textit 3}=\dif B_{\textit 2}$ and $S$ is $S_B$. Varying $H_{\nu\rho\sigma}$ instead gives
+		At (1), integration by parts, where $(-G)^{1/2}\epsilon^{\mu\nu\rho\sigma}$ is constant. Varying $a$ gives $\epsilon^{\mu\nu\rho\sigma}\partial_\mu H_{\nu\rho\sigma}=0$, so $H_{\mu\nu\rho}=\partial_\mu B_{\nu\rho}+\partial_\nu B_{\rho\mu}+\partial_\rho B_{\mu\nu}$ and $S$ is the action of $B_{\mu\nu}$ in \eqref{3.7.25}. Varying $H_{\nu\rho\sigma}$ instead gives
 		\begin{equation*}
-			H^{\nu\rho\sigma}=-\me^{4\Phi_4}\epsilon^{\mu\nu\rho\sigma}\partial_\mu a \:,
+			H^{\nu\rho\sigma}=-\me^{4\Phi_4}\epsilon^{\mu\nu\rho\sigma}\partial_\mu a=\me^{4\Phi_4}\epsilon^{\nu\rho\sigma\mu}\partial_\mu a \:,
 		\end{equation*}
-		which is $H_{\textit 3}=\me^{4\Phi_4}{*\dif a}$. Using $\epsilon^{\mu\nu\rho\sigma}\epsilon_{\lambda\nu\rho\sigma}=-6\delta^\mu{}_\lambda$,
+		the same relation as above. Using $\epsilon^{\mu\nu\rho\sigma}\epsilon_{\lambda\nu\rho\sigma}=-6\,\delta^\mu{}_\lambda$,
 		\begin{align*}
 			S&=\frac{1}{\kappa_4^2}\int\dif^4x\,(-G)^{1/2}\Bigl(\frac14-\frac12\Bigr)\me^{4\Phi_4}\partial_\mu a\,\partial^\mu a\\
 			&=-\frac{1}{4\kappa_4^2}\int\dif^4x\,(-G)^{1/2}\,\me^{4\Phi_4}\,\partial_\mu a\,\partial^\mu a \:. \qedhere

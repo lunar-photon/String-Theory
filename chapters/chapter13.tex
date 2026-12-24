@@ -924,33 +924,51 @@ This combination also gives $B_{\mu\nu}$ a mass.\footnote{This mixing of open an
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
-\noindent Varying $B_{\mu\nu}$ gives $\nabla_\mu H^{\mu\nu\rho}=m^2B^{\nu\rho}$, or $\dif{*H_{\textit 3}}=-m^2{*B_{\textit 2}}$ with the $*$ of section~\hyperref[sec:11.6]{11.6}. A massless $B_{\mu\nu}$ has one state and the gauge boson has two, and a massive particle of spin 1 has three. The field equations are indeed those of a massive vector.
+\noindent The field equation of the massive tensor is
+\begin{equation*}
+	\nabla_\mu H^{\mu\nu\rho}=m^2B^{\nu\rho} \:,\qquad H_{\mu\nu\rho}=\partial_\mu B_{\nu\rho}+\partial_\nu B_{\rho\mu}+\partial_\rho B_{\mu\nu} \:.
+\end{equation*}
+A massless $B_{\mu\nu}$ has one state and the gauge boson has two, and a massive particle of spin 1 has three. This suggests that $B_{\mu\nu}$ now describes a massive vector $V_\mu$, and the field equations show it without the use of an action.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		Applying $\dif$ to $\dif{*H_{\textit 3}}=-m^2{*B_{\textit 2}}$ gives $m^2\,\dif{*B_{\textit 2}}=0$. We define the 1-form $V_{\textit 1}=-{*H_{\textit 3}}/m$, in components $V_\mu=-\epsilon_{\mu\nu\rho\sigma}H^{\nu\rho\sigma}/6m$. The field equation then reads
+		We define $V_\mu$ and, by inverting the definition with $\epsilon^{\nu\rho\sigma\lambda}\epsilon_{\lambda\alpha\beta\gamma}H^{\alpha\beta\gamma}=6H^{\nu\rho\sigma}$, write $H^{\nu\rho\sigma}$ in terms of it:
 		\begin{equation*}
-			\dif V_{\textit 1}=m\,{*B_{\textit 2}} \:.
+			V_\mu=-\frac1{6m}\,\epsilon_{\mu\nu\rho\sigma}H^{\nu\rho\sigma} \:,\qquad H^{\nu\rho\sigma}=-m\,\epsilon^{\nu\rho\sigma\lambda}V_\lambda \:.
 		\end{equation*}
-		Unlike the $a$ of the massless field, $V_{\textit 1}$ exists on the whole spacetime, whatever its topology. We now have $B_{\textit 2}=-{*\dif V_{\textit 1}}/m$ and $H_{\textit 3}=-m\,{*V_{\textit 1}}$, so the definition $H_{\textit 3}=\dif B_{\textit 2}$ reads
+		With $F_{\mu\nu}=\partial_\mu V_\nu-\partial_\nu V_\mu$ the field equation of $B_{\mu\nu}$ becomes
 		\begin{equation*}
-			\dif{*\dif V_{\textit 1}}=m^2\,{*V_{\textit 1}}\quad\Longleftrightarrow\quad\nabla_\mu\bigl(\partial^\mu V^\nu-\partial^\nu V^\mu\bigr)=m^2V^\nu \:. \qedhere
+			m^2B^{\nu\rho}=\nabla_\mu H^{\mu\nu\rho}=-m\,\epsilon^{\mu\nu\rho\lambda}\nabla_\mu V_\lambda\quad\Longrightarrow\quad B^{\nu\rho}=-\frac1{2m}\,\epsilon^{\nu\rho\mu\lambda}F_{\mu\lambda} \:.
+		\end{equation*}
+		We insert this into the definition of $H_{\mu\nu\rho}$ and contract with $\epsilon$:
+		\begin{align*}
+			-6m\,V_\lambda&=\epsilon_{\lambda\nu\rho\sigma}H^{\nu\rho\sigma}\eqs{1}3\,\epsilon_{\lambda\nu\rho\sigma}\nabla^\nu B^{\rho\sigma}\\
+			&=-\frac3{2m}\,\epsilon_{\lambda\nu\rho\sigma}\epsilon^{\rho\sigma\alpha\beta}\,\nabla^\nu F_{\alpha\beta}\eqs{2}\frac6m\,\nabla^\nu F_{\lambda\nu} \:.
+		\end{align*}
+		At (1), the three terms of $H^{\nu\rho\sigma}$ are equal under the contraction. At (2), $\epsilon_{\lambda\nu\rho\sigma}\epsilon^{\rho\sigma\alpha\beta}=-2(\delta_\lambda{}^\alpha\delta_\nu{}^\beta-\delta_\lambda{}^\beta\delta_\nu{}^\alpha)$. Since $F_{\lambda\nu}=-F_{\nu\lambda}$,
+		\begin{equation*}
+			\nabla^\mu F_{\mu\nu}=m^2V_\nu \:. \qedhere
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
-\noindent This is the field equation of a vector of mass $m$, in any metric $G_{\mu\nu}$, and applying $\dif$ to it gives $\dif{*V_{\textit 1}}=0$, which leaves three polarizations. In the other direction, a solution $V_{\textit 1}$ gives $B_{\textit 2}=-{*\dif V_{\textit 1}}/m$ with $H_{\textit 3}=-m\,{*V_{\textit 1}}$, which solves the field equation of $B_{\textit 2}$, so the solutions of the two descriptions correspond one to one. Inserting these expressions into the action of $B_{\mu\nu}$ would give minus the Lagrangian of a massive vector. The right sign again follows from an action in which $H_{\textit 3}$ is independent.
+\noindent This is the field equation of a vector of mass $m$, known as the Proca equation, and it holds in any metric $G_{\mu\nu}$. Its divergence gives $\nabla^\nu V_\nu=0$, which leaves three polarizations. In the rest frame $V_1$, $V_2$ and $V_3$ are, up to a phase, the components $B_{23}$, $B_{31}$ and $B_{12}$. The steps can be read backwards, so every solution $V_\mu$ gives a solution $B_{\mu\nu}$. Unlike the scalar $a$ of the massless field, $V_\mu$ is defined by $H_{\mu\nu\rho}$ itself and exists on the whole spacetime. In the differential forms of section~\hyperref[sec:11.6]{11.6}, with $V_{\textit 1}=-{*H_{\textit 3}}/m$, the calculation is
+\begin{align*}
+	\dif{*H_{\textit 3}}=-m^2{*B_{\textit 2}}\quad&\Longrightarrow\quad\dif V_{\textit 1}=m\,{*B_{\textit 2}} \:,\qquad B_{\textit 2}=-\frac1m\,{*\dif V_{\textit 1}} \:,\\
+	H_{\textit 3}=\dif B_{\textit 2}\quad&\Longrightarrow\quad\dif{*\dif V_{\textit 1}}=m^2\,{*V_{\textit 1}} \:.
+\end{align*}
+As in the massless case, inserting the solution into the action of $B_{\mu\nu}$ would give the wrong sign, and the action of $V_\mu$ follows with $H_{\mu\nu\rho}$ as an independent field.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		With $H_{\textit 3}$ as the independent field and $H_{\textit 3}=\dif B_{\textit 2}$ imposed by a Lagrange multiplier $V_\sigma$,
+		With the definition of $H_{\mu\nu\rho}$ imposed by a Lagrange multiplier $V_\sigma$,
 		\begin{equation*}
 			S=\frac1{2\kappa_4^2}\int\dif^4x\,(-G)^{1/2}\Bigl[-\frac{H_{\mu\nu\rho}H^{\mu\nu\rho}}{12}-\frac{m^2}4B_{\mu\nu}B^{\mu\nu}-\frac m6\,\epsilon^{\mu\nu\rho\sigma}\bigl(H_{\mu\nu\rho}-3\partial_\mu B_{\nu\rho}\bigr)V_\sigma\Bigr] \:.
 		\end{equation*}
-		Varying $V_\sigma$ gives back $H_{\textit 3}=\dif B_{\textit 2}$. Varying $H_{\mu\nu\rho}$ instead gives $H^{\mu\nu\rho}=-m\,\epsilon^{\mu\nu\rho\sigma}V_\sigma$. We insert this and integrate the last term by parts,
+		Varying $V_\sigma$ gives back the definition of $H_{\mu\nu\rho}$. Varying $H_{\mu\nu\rho}$ instead gives $H^{\mu\nu\rho}=-m\,\epsilon^{\mu\nu\rho\sigma}V_\sigma$. We insert this and integrate the last term by parts,
 		\begin{equation*}
-			S=\frac1{2\kappa_4^2}\int\dif^4x\,(-G)^{1/2}\Bigl[-\frac{m^2}2V_\mu V^\mu-\frac{m^2}4B_{\mu\nu}B^{\mu\nu}-\frac m2B_{\mu\nu}({*\dif V_{\textit 1}})^{\mu\nu}\Bigr] \:.
+			S=\frac1{2\kappa_4^2}\int\dif^4x\,(-G)^{1/2}\Bigl[-\frac{m^2}2V_\mu V^\mu-\frac{m^2}4B_{\mu\nu}B^{\mu\nu}-\frac m4\,\epsilon^{\mu\nu\rho\sigma}B_{\mu\nu}F_{\rho\sigma}\Bigr] \:.
 		\end{equation*}
-		Varying $B_{\mu\nu}$ gives $B_{\textit 2}=-{*\dif V_{\textit 1}}/m$, and since $({*\dif V_{\textit 1}})_{\mu\nu}({*\dif V_{\textit 1}})^{\mu\nu}=-(\dif V_{\textit 1})_{\mu\nu}(\dif V_{\textit 1})^{\mu\nu}$,
+		Varying $B_{\mu\nu}$ gives $B^{\mu\nu}=-\frac1{2m}\,\epsilon^{\mu\nu\rho\sigma}F_{\rho\sigma}$, as above, and with $B_{\mu\nu}B^{\mu\nu}=-F_{\mu\nu}F^{\mu\nu}/m^2$
 		\begin{equation*}
-			S=\frac1{2\kappa_4^2}\int\dif^4x\,(-G)^{1/2}\Bigl[-\frac14(\partial_\mu V_\nu-\partial_\nu V_\mu)(\partial^\mu V^\nu-\partial^\nu V^\mu)-\frac12m^2V_\mu V^\mu\Bigr] \:. \qedhere
+			S=\frac1{2\kappa_4^2}\int\dif^4x\,(-G)^{1/2}\Bigl[-\frac14F_{\mu\nu}F^{\mu\nu}-\frac12m^2V_\mu V^\mu\Bigr] \:. \qedhere
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
