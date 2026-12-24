@@ -552,27 +552,27 @@ Chiral fermions in the right representations and their repetition in generations
 
 \section{Cycles and Massless Fields} \label{sec:17.3}
 
-On a circle a field with the momentum $n/R$ has the mass $\lvert n\rvert/R$ in the noncompact dimensions \eqref{8.1.7}, so only its constant part is massless. A curved space has no conserved momentum, and the potentials $B_{\textit2}$ and $C_{\textit p}$ have several indices. We first take a potential $C_{\textit p}$ with all indices along the compact space and neglect its interactions. In the gauge $\dif^\dagger C_{\textit p}=0$ the field equation $\dif\ast\dif C_{\textit p}=0$ separates,
+On a circle a field with the momentum $n/R$ has the mass $\lvert n\rvert/R$ in the noncompact dimensions \eqref{8.1.7}, so only its constant part is massless. A curved space has no conserved momentum, and the potentials $B_{\textit2}$ and $C_{\textit p}$ have several indices, so there the masses have to be found from the field equation. We first take a potential $C_{\textit p}$ with all indices along the compact space and neglect its interactions. In the gauge $\dif^\dagger C_{\textit p}=0$ the field equation $\dif\ast\dif C_{\textit p}=0$ separates,
 \begin{equation}
 	C_{\textit p}(x,y)=\sum_n\phi_n(x)\,\omega_n(y) \:, \qquad \Delta\,\omega_n=m_n^2\,\omega_n \:, \qquad \partial_\mu\partial^\mu\phi_n=m_n^2\,\phi_n \:, \label{17.3.1}
 \end{equation}
-where the $\omega_n$ are $p$-forms on the compact space and $\Delta=\dif\,\dif^\dagger+\dif^\dagger\dif$ is the Laplacian for forms. The operator $\dif^\dagger$ is the adjoint of $\dif$. It is defined by $\int\dif\alpha\wedge\ast\beta=\int\alpha\wedge\ast\,\dif^\dagger\beta$, and in components it is the divergence, $(\dif^\dagger\beta)_{n\dots}=-\nabla^m\beta_{mn\dots}$. In flat space $\Delta=-\partial_m\partial^m$ on each component.
+where the $\omega_n$ are $p$-forms on the compact space and $\Delta=\dif\,\dif^\dagger+\dif^\dagger\dif$ is the Laplacian for forms. It contains the adjoint $\dif^\dagger$ of $\dif$, which is defined by $\int\dif\alpha\wedge\ast\beta=\int\alpha\wedge\ast\,\dif^\dagger\beta$ and in components is the divergence, $(\dif^\dagger\beta)_{n\dots}=-\nabla^m\beta_{mn\dots}$. In flat space $\Delta=-\partial_m\partial^m$ on each component, which on a circle gives back the masses $\lvert n\rvert/R$.
 
-The massless fields belong to the solutions of $\Delta\omega=0$. On a circle these are the function $1$ and the one-form $\dif y$. The second one is the constant component of a gauge field along the circle, whose integral is the phase of the Wilson line \eqref{8.6.2}. On $T^2$ there are four,
+The massless fields belong to the solutions of $\Delta\omega=0$. On a circle these are the constant forms, the function $1$ and the one-form $\dif y$. The one-form gives the constant component of a gauge field along the circle, whose integral is the phase of the Wilson line \eqref{8.6.2}. Products of such one-forms are constant as well, so on $T^2$ there are four,
 \begin{equation*}
 	1 \:; \qquad \dif x \:, \quad \dif y \:; \qquad \dif x\wedge\dif y \:,
 \end{equation*}
-and on $T^k$ there are $\binom kp$ constant $p$-forms. On a curved space a form cannot in general be constant. The condition for a massless field follows from
+and on $T^k$ there are $\binom kp$ constant $p$-forms. On a curved space a form cannot in general be constant, but the definition of $\dif^\dagger$ still gives a condition for a massless field,
 \begin{equation}
 	\int\omega\wedge\ast\,\Delta\omega=\int\bigl(\dif\omega\wedge\ast\,\dif\omega+\dif^\dagger\omega\wedge\ast\,\dif^\dagger\omega\bigr) \:. \label{17.3.2}
 \end{equation}
 Neither term on the right is negative, so $\Delta\omega=0$ requires $\dif\omega=0$ and $\dif^\dagger\omega=0$. Such a form is called harmonic.
 
-The first condition, $\dif\omega=0$, does not contain the metric. By Stokes's theorem the integral of a closed form over a closed curve or surface does not change when the surface is deformed, and it does not change under $\omega\to\omega+\dif\alpha$ either. The integrals can thus distinguish closed forms only up to exact ones, the cohomology that we used for $Q_{\rm B}$ in \eqref{4.2.18}. The second condition selects one form in each class. If $\omega$ is harmonic,
+The first condition, $\dif\omega=0$, does not contain the metric, and neither do the integrals of a closed form over closed curves and surfaces. By Stokes's theorem these do not change when the surface is deformed, nor under $\omega\to\omega+\dif\alpha$. The integrals can thus distinguish closed forms only up to exact ones, which divides them into classes, as in the cohomology that we used for $Q_{\rm B}$ in \eqref{4.2.18}. The second condition contains the metric and selects one form in each class. If $\omega$ is harmonic,
 \begin{equation}
 	\int(\omega+\dif\alpha)\wedge\ast(\omega+\dif\alpha)=\int\omega\wedge\ast\,\omega+\int\dif\alpha\wedge\ast\,\dif\alpha \:, \label{17.3.3}
 \end{equation}
-because the mixed term is $2\int\alpha\wedge\ast\,\dif^\dagger\omega=0$. The harmonic form is the one of lowest energy for given integrals, like the field of a given magnetic flux that has spread out as far as possible. Figure~\ref{fig:17.3a}(b) and (c) shows this on the torus. Conversely, every class contains a form for which $\int\omega\wedge\ast\,\omega$ is smallest, a fact that we take from the literature.\footnote{By \eqref{17.3.3} it is equivalent to the existence of a harmonic form in every class, which is shown in C. Nash, \textit{Differential Topology and Quantum Field Theory}, Academic Press 1991, chapter II; see also \notesTop, sec.~T1.6.} It follows that every class contains exactly one harmonic form, which is Hodge's theorem.
+because the mixed term is $2\int\alpha\wedge\ast\,\dif^\dagger\omega=0$. The harmonic form is thus the one of lowest energy for given integrals, like the field of a given magnetic flux that has spread out as far as possible. Figure~\ref{fig:17.3a}(b) and (c) shows this on the torus. Conversely, every class contains a form for which $\int\omega\wedge\ast\,\omega$ is smallest, a fact that we take from the literature.\footnote{By \eqref{17.3.3} it is equivalent to the existence of a harmonic form in every class, which is shown in C. Nash, \textit{Differential Topology and Quantum Field Theory}, Academic Press 1991, chapter II; see also \notesTop, sec.~T1.6.} It follows that every class contains exactly one harmonic form, which is Hodge's theorem.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
 		Let $\omega$ have the smallest value in its class. The forms $\omega+t\,\dif\alpha$ belong to the same class, so for every $\alpha$
@@ -593,19 +593,21 @@ because the mixed term is $2\int\alpha\wedge\ast\,\dif^\dagger\omega=0$. The har
 	\label{fig:17.3a}
 \end{figure}
 
-The number of classes is a property of the closed surfaces in the space. A closed $p$-dimensional surface is called a $p$-cycle, and cycles are independent if no combination of them is the boundary of a $(p+1)$-dimensional region. In Figure~\ref{fig:17.3a}(a), $\mathcal A$ and $\mathcal A'$ bound a region, so every closed form has the same integral over both. The curve $\mathcal C$ is a boundary by itself, and the integral over it is zero. On a surface of genus $g$ there remain the $\mathcal A$- and $\mathcal B$-cycles of Figure~\ref{Fig9.1}, and the harmonic one-forms are the $g$ holomorphic forms of \eqref{9.2.5} and their $g$ conjugates.
+The number of harmonic forms is therefore the number of classes, which is a property of the closed surfaces in the space. A closed $p$-dimensional surface is called a $p$-cycle, and cycles are independent if no combination of them is the boundary of a $(p+1)$-dimensional region, because the integral of a closed form over a boundary is zero. In Figure~\ref{fig:17.3a}(a), $\mathcal A$ and $\mathcal A'$ bound a region, so every closed form has the same integral over both. The curve $\mathcal C$ is a boundary by itself, and the integral over it is zero. On a surface of genus $g$ there remain the $\mathcal A$- and $\mathcal B$-cycles of Figure~\ref{Fig9.1}, as many as there are harmonic one-forms, the $g$ holomorphic forms of \eqref{9.2.5} and their $g$ conjugates.
 
-In general, by de Rham's theorem, the integrals of a closed form over the independent cycles can have any values, and they determine its class.\footnote{C. Nash, \textit{Differential Topology and Quantum Field Theory}, Academic Press 1991, chapter I; \notesTop, sec.~T2.4.} The number $b_p$ of independent $p$-cycles is therefore also the number of harmonic $p$-forms, and
+This equality holds in general. By de Rham's theorem the integrals of a closed form over the independent cycles can have any values, and they determine its class.\footnote{C. Nash, \textit{Differential Topology and Quantum Field Theory}, Academic Press 1991, chapter I; \notesTop, sec.~T2.4.} The number $b_p$ of independent $p$-cycles is therefore also the number of harmonic $p$-forms, and the Euler number is
 \begin{equation}
 	\chi=\sum_p(-1)^p\,b_p \:, \qquad \text{for a surface of genus $g$:}\quad \chi=1-2g+1=2-2g \:. \label{17.3.4}
 \end{equation}
-Since $\ast$ takes harmonic forms to harmonic forms, $b_p=b_{k-p}$ in $k$ dimensions. A potential $C_{\textit p}$ of ten dimensions can also have only $q$ of its indices along the compact space. Each harmonic $q$-form $\omega_A$ then gives a massless potential $c^A$ with $p-q$ indices in four dimensions, $C_{\textit p}=\sum_Ac^A(x)\wedge\omega_A(y)$. For $B_{\textit2}$ on $T^2$ the function 1 gives the two-form $B_{\mu\nu}$, the forms $\dif x$ and $\dif y$ give two vectors, and $\dif x\wedge\dif y$ gives a scalar, which is the real part of $\rho$ in \eqref{8.4.37}. All other modes have masses of the order $1/R$, where $R$ is the size of the space.
+In $k$ dimensions $b_p=b_{k-p}$, because $\ast$ takes harmonic forms to harmonic forms.
+
+A potential $C_{\textit p}$ of ten dimensions can also have only $q$ of its indices along the compact space. Each harmonic $q$-form $\omega_A$ then gives a massless potential $c^A$ with $p-q$ indices in four dimensions, $C_{\textit p}=\sum_Ac^A(x)\wedge\omega_A(y)$. For $B_{\textit2}$ on $T^2$ the function 1 gives the two-form $B_{\mu\nu}$, the forms $\dif x$ and $\dif y$ give two vectors, and $\dif x\wedge\dif y$ gives a scalar, which is the real part of $\rho$ in \eqref{8.4.37}. All other modes have masses of the order $1/R$, where $R$ is the size of the space.
 
 \subsection*{Hodge Numbers}
 
-On a Calabi--Yau space the forms can be sorted further. In the coordinates of \eqref{17.2.11} a $(p,q)$-form has $p$ factors $\dif z^i$ and $q$ factors $\dif\bar z^{\bar\imath}$. The Hodge number $h^{p,q}$ is the number of harmonic $(p,q)$-forms, and $b_k=\sum_{p+q=k}h^{p,q}$.
+On a Calabi--Yau space the forms can be sorted further, because it has complex coordinates. In the coordinates of \eqref{17.2.11} a $(p,q)$-form has $p$ factors $\dif z^i$ and $q$ factors $\dif\bar z^{\bar\imath}$. The Hodge number $h^{p,q}$ is the number of harmonic $(p,q)$-forms, and $b_k=\sum_{p+q=k}h^{p,q}$, because $\Delta$ does not mix the different types.
 
-How many of these numbers are independent is decided by the holonomy, which enters through the curvature in $\Delta$. Let $\Sigma^{mn}$ generate the rotations of tensors, $(\Sigma^{mn}V)_r=\delta^m_rV^n-\delta^n_rV^m$ for each index. Then
+The reason for this is the holonomy, which enters through the curvature in $\Delta$ and also decides how many of the Hodge numbers are independent. With the generators $\Sigma^{mn}$ of the rotations of tensors, $(\Sigma^{mn}V)_r=\delta^m_rV^n-\delta^n_rV^m$ for each index, the Laplacian is
 \begin{equation}
 	\Delta=-\nabla^m\nabla_m-\tfrac14\,\mathbf R_{mnpq}\,\Sigma^{mn}\,\Sigma^{pq} \:. \label{17.3.5}
 \end{equation}
@@ -621,7 +623,7 @@ How many of these numbers are independent is decided by the holonomy, which ente
 	\end{proof}
 \end{tcolorbox}
 
-\noindent The rotations $\mathbf R_{mnpq}\Sigma^{pq}$ belong to the holonomy group $SU(3)$, which leaves $J$ and $\Omega$ invariant, and $\nabla J=\nabla\Omega=0$. Hence $\Delta$ commutes with the contraction with $J$ or $\Omega$, and these contractions turn a harmonic form into another harmonic form or into zero. In particular, $J$ has the eigenvalues $\pm\mi$ on $\dif z^i$ and $\dif\bar z^{\bar\imath}$, so the parts of different type $(p,q)$ are harmonic separately. The Hodge numbers are then fixed except for two of them,
+\noindent The rotations $\mathbf R_{mnpq}\Sigma^{pq}$ belong to the holonomy group $SU(3)$, which leaves $J$ and $\Omega$ invariant, and $\nabla J=\nabla\Omega=0$. Hence $\Delta$ commutes with the contraction with $J$ or $\Omega$, and these contractions turn a harmonic form into another harmonic form or into zero. Since $J$ has the eigenvalues $\pm\mi$ on $\dif z^i$ and $\dif\bar z^{\bar\imath}$, the parts of different type $(p,q)$ are harmonic separately. The contraction with $\Omega$ relates different types to each other, and the Hodge numbers are then fixed except for two of them,
 \begin{equation}
 	\begin{array}{ccccccc}
 		&&&h^{0,0}&&&\\
@@ -662,32 +664,32 @@ How many of these numbers are independent is decided by the holonomy, which ente
 	\end{proof}
 \end{tcolorbox}
 
-\noindent The only harmonic $(3,0)$-form is $\Omega$, and $J$ is one of the harmonic $(1,1)$-forms, so $h^{1,1}\ge1$. For the number of three-cycles and the Euler number we obtain
+\noindent The only harmonic $(3,0)$-form is $\Omega$, and $J$ is one of the harmonic $(1,1)$-forms, so $h^{1,1}\ge1$. Each row contains the forms of one rank, which gives the number of three-cycles and the Euler number,
 \begin{equation}
 	b_3=2+2h^{2,1} \:, \qquad \chi=2\,(h^{1,1}-h^{2,1}) \:. \label{17.3.7}
 \end{equation}
 
-We can now count these numbers for both examples of the last section. The harmonic forms on $T^6$ are constant, and those on the orbifold are the ones invariant under the rotation \eqref{17.2.14}, which acts as $\dif z^i\to\me^{2\pi\mi/3}\dif z^i$. The nine forms $\dif z^i\wedge\dif\bar z^{\bar\jmath}$ are invariant, and so are $\Omega$ and $\overline\Omega$, but $\dif z^i\wedge\dif z^j\wedge\dif\bar z^{\bar k}$ obtains the phase $\me^{2\pi\mi/3}$. The smoothing puts a $\mathds{CP}^2$ in the place of each fixed point. It contains a new two-cycle, a $\mathds{CP}^1$ in $\mathds{CP}^2$, and a new four-cycle, the $\mathds{CP}^2$ itself. Hence
+The two remaining numbers can be counted for both examples of the last section. The harmonic forms on $T^6$ are constant, and the orbifold keeps the ones invariant under the rotation \eqref{17.2.14}, which acts as $\dif z^i\to\me^{2\pi\mi/3}\dif z^i$. The nine forms $\dif z^i\wedge\dif\bar z^{\bar\jmath}$ are invariant, and so are $\Omega$ and $\overline\Omega$, but $\dif z^i\wedge\dif z^j\wedge\dif\bar z^{\bar k}$ obtains the phase $\me^{2\pi\mi/3}$. Further cycles come from the smoothing, which puts a $\mathds{CP}^2$ in the place of each fixed point. It contains a new two-cycle, a $\mathds{CP}^1$ in $\mathds{CP}^2$, and a new four-cycle, the $\mathds{CP}^2$ itself, but no new three-cycle. Hence
 \begin{equation}
 	h^{1,1}=9+27=36 \:, \qquad h^{2,1}=0 \:, \qquad \chi=2\cdot36=72 \:, \label{17.3.8}
 \end{equation}
 in agreement with \eqref{17.2.16}, which was found by cutting the space into parts.
 
-For the quintic we use a theorem of Lefschetz. A space given by one equation in $\mathds{CP}^4$ has the same independent two-cycles as $\mathds{CP}^4$ itself.\footnote{P. Griffiths and J. Harris, \emph{Principles of Algebraic Geometry} (Wiley, 1978), section 1.2.} There is only one, a $\mathds{CP}^1$, and the corresponding form is $J$. With the Euler number \eqref{17.2.23} we find
+For the quintic, which is not made from a torus, we use a theorem of Lefschetz. A space given by one equation in $\mathds{CP}^4$ has the same independent two-cycles as $\mathds{CP}^4$ itself.\footnote{P. Griffiths and J. Harris, \emph{Principles of Algebraic Geometry} (Wiley, 1978), section 1.2.} There is only one, a $\mathds{CP}^1$, and the corresponding form is $J$. This gives $h^{1,1}$, and $h^{2,1}$ then follows from the Euler number \eqref{17.2.23},
 \begin{equation}
 	h^{1,1}=1 \:, \qquad h^{2,1}=h^{1,1}-\frac\chi2=1+100=101 \:. \label{17.3.9}
 \end{equation}
-This is also the number of coefficients of the polynomial that no change of coordinates removes \eqref{17.2.24}. The first count uses cycles and the second one equations. They agree because each harmonic $(2,1)$-form is a change of the shape of the space.
+The value of $h^{2,1}$ is also the number of coefficients of the polynomial that no change of coordinates removes \eqref{17.2.24}. One count uses cycles and the other one equations, and they agree because each harmonic $(2,1)$-form is a change of the shape of the space.
 
-The Hodge numbers also appear in the heterotic string of section~\hyperref[sec:17.2]{17.2}, where the gauge field is equal to the connection. The generations in the $\mathbf{27}$ and the $\overline{\mathbf{27}}$ are then counted separately by $h^{2,1}$ and $h^{1,1}$ (Polchinski, volume 2, section 17.3), and \eqref{17.2.26} becomes
+The Hodge numbers also appear in the heterotic string of section~\hyperref[sec:17.2]{17.2}, where the gauge field is equal to the connection. The Euler number gave only the difference between the generations in the $\mathbf{27}$ and the $\overline{\mathbf{27}}$. The two are counted separately by $h^{2,1}$ and $h^{1,1}$ (Polchinski, volume 2, section 17.3), and \eqref{17.2.26} becomes
 \begin{equation*}
 	\lvert n_{\mathbf{27}}-n_{\overline{\mathbf{27}}}\rvert=\lvert h^{2,1}-h^{1,1}\rvert=\frac{\lvert\chi\rvert}2 \:.
 \end{equation*}
-The quintic has 101 generations of one kind and 1 of the other. A mass term can pair a $\mathbf{27}$ with a $\overline{\mathbf{27}}$, so only the difference 100 is protected when the space or the gauge field is deformed. On the smoothed orbifold all 36 are of the same kind.
+The quintic thus has 101 generations of one kind and 1 of the other. A mass term can pair a $\mathbf{27}$ with a $\overline{\mathbf{27}}$, so only the difference 100 is protected when the space or the gauge field is deformed. On the smoothed orbifold there are no such pairs, because all 36 are of the same kind.
 
 \subsection*{Sizes and Shapes}
 
-The torus $T^2$ shows how the metric can change while the curvature stays zero. With $x$ and $y$ of period 1, its flat metrics are, as in \eqref{8.4.38},
+The metric also has massless components, the changes that preserve the field equation. On the torus $T^2$ the curvature stays zero under these changes. With $x$ and $y$ of period 1, its flat metrics are, as in \eqref{8.4.38},
 \begin{equation}
 	\dif s^2=\frac A{\tau_2}\,\lvert\dif z\rvert^2 \:, \qquad \dif z=\dif x+\tau\,\dif y \:, \label{17.3.10}
 \end{equation}
@@ -704,7 +706,7 @@ The change of the size has one index of each kind, $\delta G_{z\bar z}$, and tha
 	\label{fig:17.3b}
 \end{figure}
 
-On a Calabi--Yau space we look for all $h_{mn}=\delta G_{mn}$ that preserve $\mathbf R_{mn}=0$. A change of coordinates also changes $G_{mn}$, and we use this freedom to set $\nabla^mh_{mn}=\frac12\partial_nh^m{}_m$. The trace of the linearized equation is then $\nabla^2h^m{}_m=0$, so $h^m{}_m$ is constant and $\nabla^mh_{mn}=0$. This leaves
+On a Calabi--Yau space, which is curved, we look for all $h_{mn}=\delta G_{mn}$ that preserve $\mathbf R_{mn}=0$. A change of coordinates also changes $G_{mn}$, and we use this freedom to set $\nabla^mh_{mn}=\frac12\partial_nh^m{}_m$. The trace of the linearized equation is then $\nabla^2h^m{}_m=0$, so $h^m{}_m$ is constant and $\nabla^mh_{mn}=0$. This leaves
 \begin{equation}
 	\delta\mathbf R_{mn}=\tfrac12\,\Delta h_{mn}=0 \:, \label{17.3.12}
 \end{equation}
@@ -724,28 +726,28 @@ with the operator \eqref{17.3.5}, now acting on a symmetric tensor.
 	\end{proof}
 \end{tcolorbox}
 
-\noindent Since $\Delta$ commutes with $J$, the components $h_{i\bar\jmath}$ and $h_{\bar\imath\bar\jmath}$ satisfy this equation separately. They are the two kinds of \eqref{17.3.11}, and contraction with $J$ or $\Omega$ makes a harmonic form of each,
+\noindent This is the equation of a harmonic form. Since $\Delta$ commutes with $J$, the components $h_{i\bar\jmath}$ and $h_{\bar\imath\bar\jmath}$ satisfy it separately. They are the two kinds of \eqref{17.3.11}, and contraction with $J$ or $\Omega$ makes a harmonic form of each,
 \begin{equation}
 	\delta J=\mi\,h_{i\bar\jmath}\,\dif z^i\wedge\dif\bar z^{\bar\jmath} \:, \qquad
 	\delta\Omega=\tfrac12\,\Omega_{ijk}\,\mu^k{}_{\bar l}\;\dif z^i\wedge\dif z^j\wedge\dif\bar z^{\bar l} \:, \qquad \mu^k{}_{\bar l}=\tfrac12\,G^{k\bar\jmath}\,h_{\bar\jmath\bar l} \:. \label{17.3.13}
 \end{equation}
-The first one is a real $(1,1)$-form. The second one is the change of $\Omega$ under $\dif z^k\to\dif z^k+\mu^k{}_{\bar l}\,\dif\bar z^{\bar l}$, as for the torus, and it is a complex $(2,1)$-form. In the other direction, a harmonic $(2,1)$-form determines a tensor $h_{\bar\jmath\bar l}$. Its antisymmetric part would be a harmonic $(0,2)$-form, and by \eqref{17.3.6} there is none. The metrics with $\mathbf R_{mn}=0$ near a given one thus have $h^{1,1}$ real parameters for the sizes, the K\"ahler moduli, and $h^{2,1}$ complex parameters for the shapes, the complex structure moduli. The linearized solutions extend to finite deformations by Yau's theorem for the sizes and by a theorem of Tian and Todorov for the shapes.\footnote{G. Tian, in \emph{Mathematical Aspects of String Theory}, ed. S.-T. Yau (World Scientific, 1987); A. N. Todorov, Commun. Math. Phys. 126 (1989) 325. The space of all these metrics is described in P. Candelas and X. C. de la Ossa, Nucl. Phys. B355 (1991) 455.}
+The change of the size is a real $(1,1)$-form. The change of the shape is a complex $(2,1)$-form, the change of $\Omega$ under $\dif z^k\to\dif z^k+\mu^k{}_{\bar l}\,\dif\bar z^{\bar l}$, as for the torus. In the other direction, a harmonic $(2,1)$-form determines a tensor $h_{\bar\jmath\bar l}$, which is symmetric like the metric, because an antisymmetric part would be a harmonic $(0,2)$-form, and by \eqref{17.3.6} there is none. The metrics with $\mathbf R_{mn}=0$ near a given one thus have $h^{1,1}$ real parameters for the sizes, the K\"ahler moduli, and $h^{2,1}$ complex parameters for the shapes, the complex structure moduli. The linearized solutions extend to finite deformations by Yau's theorem for the sizes and by a theorem of Tian and Todorov for the shapes.\footnote{G. Tian, in \emph{Mathematical Aspects of String Theory}, ed. S.-T. Yau (World Scientific, 1987); A. N. Todorov, Commun. Math. Phys. 126 (1989) 325. The space of all these metrics is described in P. Candelas and X. C. de la Ossa, Nucl. Phys. B355 (1991) 455.}
 
-For the quintic these are its total volume and the 101 coefficients. The smoothed orbifold has 36 sizes and no shape. Nine of the sizes are the constant components $G_{i\bar\jmath}$ on the torus, a Hermitian $3\times3$ matrix, and the other 27 are the lengths $\rho$ in \eqref{17.2.15}, one for each fixed point. The shape of the torus is fixed, because only the lattice with $\tau=\me^{\pi\mi/3}$ in each plane is invariant under the rotation.
+For the quintic these parameters are its total volume and the 101 coefficients. The smoothed orbifold has 36 sizes and no shape. Nine of the sizes are the constant components $G_{i\bar\jmath}$ on the torus, a Hermitian $3\times3$ matrix, and the other 27 are the lengths $\rho$ in \eqref{17.2.15}, one for each fixed point. The shape of the torus is fixed, because only the lattice with $\tau=\me^{\pi\mi/3}$ in each plane is invariant under the rotation.
 
-The moduli are determined by integrals of $J$, for which the metric itself does not have to be known. If the harmonic forms $\omega_A$ are chosen such that $\int_{S_B}\omega_A=\delta_{AB}$ for a set of independent two-cycles $S_A$, then
+The moduli are determined by integrals over cycles, for which the metric itself does not have to be known. For the sizes these are the integrals of $J$. If the harmonic forms $\omega_A$ are chosen such that $\int_{S_B}\omega_A=\delta_{AB}$ for a set of independent two-cycles $S_A$, then
 \begin{equation}
 	J=\sum_{A=1}^{h^{1,1}}v^A\,\omega_A \:, \qquad v^A=\int_{S_A}J \:, \label{17.3.14}
 \end{equation}
-and the integrals of $\Omega$ over the three-cycles depend in the same way on the shape. These integrals are related to volumes. For any closed surface $S$ of dimension 2 and $\Sigma$ of dimension 3,
+and the integrals of $\Omega$ over the three-cycles depend in the same way on the shape. Both kinds of integrals are related to volumes, because for any closed surface $S$ of dimension 2 and $\Sigma$ of dimension 3,
 \begin{equation}
 	\operatorname{Area}(S)\ge\Bigl\lvert\int_SJ\,\Bigr\rvert \:, \qquad \operatorname{Vol}(\Sigma)\ge\Bigl\lvert\int_\Sigma\Omega\,\Bigr\rvert \:. \label{17.3.15}
 \end{equation}
-For two orthonormal tangent vectors, $J(u,v)$ is up to a sign the component of $v$ along the direction $\mi u$, and it is at most 1. For three of them, $\Omega(u,v,w)$ is the determinant of a $3\times3$ matrix whose columns are unit vectors in $\mathds C^3$, and its absolute value is also at most 1. The first bound is reached by surfaces that are given by holomorphic equations, such as the $\mathds{CP}^1$ at a smoothed tip, whose area in the metric \eqref{17.2.15} is $\pi\rho^2$. The second one is reached if $J$ vanishes on $\Sigma$ and $\Omega$ has a constant phase there, as on the three-torus $\operatorname{Im}z^i=0$ in $T^6$. Such surfaces have the smallest volume in their class. The size moduli are thus areas of two-cycles, and the shape moduli determine volumes of three-cycles.
+Both follow from a bound at each point of the surface. For two orthonormal tangent vectors, $J(u,v)$ is up to a sign the component of $v$ along the direction $\mi u$, and it is at most 1. For three of them, $\Omega(u,v,w)$ is the determinant of a $3\times3$ matrix whose columns are unit vectors in $\mathds C^3$, and its absolute value is also at most 1. The first bound is reached by surfaces that are given by holomorphic equations, such as the $\mathds{CP}^1$ at a smoothed tip, whose area in the metric \eqref{17.2.15} is $\pi\rho^2$. The second one is reached if $J$ vanishes on $\Sigma$ and $\Omega$ has a constant phase there, as on the three-torus $\operatorname{Im}z^i=0$ in $T^6$. Such surfaces have the smallest volume in their class, because the integrals depend only on the class. The size moduli are thus areas of two-cycles, and the shape moduli determine volumes of three-cycles.
 
 \subsection*{Type IIB String Theory on a Calabi--Yau Space}
 
-Each harmonic form in \eqref{17.3.6} gives a massless component of each potential of the Type IIB string. An example is $B_{\textit2}=B_{\mu\nu}\,\frac12\dif x^\mu\wedge\dif x^\nu+\sum_Ab^A(x)\,\omega_A$, and there are no vectors $B_{\mu m}$ because $b_1=0$. For the same reason the metric gives no Kaluza--Klein gauge fields. In four dimensions the two-form $B_{\mu\nu}$ is equivalent to a scalar, as in section~\hyperref[sec:11.6]{11.6}. Table~\ref{tab:17.3} contains the result.
+Besides the moduli of the metric, each harmonic form in \eqref{17.3.6} gives a massless component of each potential of the Type IIB string. An example is $B_{\textit2}=B_{\mu\nu}\,\frac12\dif x^\mu\wedge\dif x^\nu+\sum_Ab^A(x)\,\omega_A$, where vectors $B_{\mu m}$ are absent because $b_1=0$. For the same reason the metric gives no Kaluza--Klein gauge fields. The two-form $B_{\mu\nu}$ is equivalent to a scalar in four dimensions, as in section~\hyperref[sec:11.6]{11.6}, and is counted as one in Table~\ref{tab:17.3}, which contains the result.
 
 \begin{table}[htbp]
 	\caption{Massless bosonic fields of the Type IIB string on a Calabi--Yau space. A two-form in four dimensions is counted as the scalar that is equivalent to it.}
@@ -767,13 +769,13 @@ Each harmonic form in \eqref{17.3.6} gives a massless component of each potentia
 	\end{tabular}
 \end{table}
 
-The field $C_{\textit4}$ needs care because of its self-dual field strength \eqref{12.1.29}. The three-cycles can be chosen in pairs $\mathcal A_I,\mathcal B^I$ such that $\mathcal A_I$ intersects only $\mathcal B^I$, and only once, as on a surface of genus $g$. With harmonic forms $\alpha_I$ and $\beta^I$ that have the integral 1 over $\mathcal A_I$ and $\mathcal B^I$, respectively, and 0 over all other cycles,
+The field $C_{\textit4}$ needs care, because its field strength is self-dual \eqref{12.1.29} and only half of its components are independent. To count the vectors, we choose the three-cycles in pairs $\mathcal A_I,\mathcal B^I$ such that $\mathcal A_I$ intersects only $\mathcal B^I$, and only once, as on a surface of genus $g$. With harmonic forms $\alpha_I$ and $\beta^I$ that have the integral 1 over $\mathcal A_I$ and $\mathcal B^I$, respectively, and 0 over all other cycles,
 \begin{equation}
 	C_{\textit4}=\sum_{I=0}^{h^{2,1}}\bigl(A^I\wedge\alpha_I+\tilde A_I\wedge\beta^I\bigr)+\dots \:, \label{17.3.16}
 \end{equation}
-where $A^I$ and $\tilde A_I$ are vectors in four dimensions. The operation $\ast$ in ten dimensions takes $F_{\mu\nu}$ to its dual in four dimensions and the $\alpha_I$ to combinations of all $\alpha_J$ and $\beta^J$. The condition $\ast\tilde F_{\textit5}=\tilde F_{\textit5}$ thus determines the field strengths of the $\tilde A_I$, which are the electric--magnetic duals of the others, and $h^{2,1}+1$ independent vectors remain. In the same way the scalars from the four-cycles are equivalent to the two-forms $C_{\mu\nu mn}$ from the two-cycles, so they are counted once.
+where $A^I$ and $\tilde A_I$ are vectors in four dimensions. The self-duality relates the two sets, because the operation $\ast$ in ten dimensions takes $F_{\mu\nu}$ to its dual in four dimensions and the $\alpha_I$ to combinations of all $\alpha_J$ and $\beta^J$. The condition $\ast\tilde F_{\textit5}=\tilde F_{\textit5}$ thus determines the field strengths of the $\tilde A_I$, which are the electric--magnetic duals of the others, and $h^{2,1}+1$ independent vectors remain. In the same way the scalars from the four-cycles are equivalent to the two-forms $C_{\mu\nu mn}$ from the two-cycles, so they are counted once.
 
-The fields must form multiplets of $\mathcal N=2$ supersymmetry. Two supercharges lower the helicity in steps of $\frac12$, as in \eqref{17.1.18}, and with the opposite helicities the states are
+On a Calabi--Yau space $\mathcal N=2$ supersymmetry is left, so the fields of the table must form its multiplets. Two supercharges lower the helicity in steps of $\frac12$, as in \eqref{17.1.18}, and with the opposite helicities the states are
 \begin{equation}
 	\begin{array}{ll}
 		\text{gravity multiplet:} & \pm2 \:, \quad 2\times\pm\frac32 \:, \quad \pm1 \:,\\[3pt]
@@ -781,19 +783,19 @@ The fields must form multiplets of $\mathcal N=2$ supersymmetry. Two supercharge
 		\text{hypermultiplet:} & 2\times\pm\frac12 \:, \quad 4\times0 \:.
 	\end{array} \label{17.3.17}
 \end{equation}
-The graviton takes one of the vectors. Each of the other $h^{2,1}$ vectors is in a multiplet with two real scalars, which are one complex shape modulus. The remaining $4(h^{1,1}+1)$ scalars form hypermultiplets,
+The gravity multiplet takes the graviton and one of the vectors. Each of the other $h^{2,1}$ vectors is in a multiplet with two real scalars, which are one complex shape modulus. The remaining $4(h^{1,1}+1)$ scalars form hypermultiplets,
 \begin{equation}
 	1\ \text{gravity multiplet} \:, \qquad h^{2,1}\ \text{vector multiplets} \:, \qquad h^{1,1}+1\ \text{hypermultiplets} \:. \label{17.3.18}
 \end{equation}
-For each two-cycle the area $v^A$ is accompanied by the integrals of $B_{\textit2}$ and $C_{\textit2}$ over the cycle and by one scalar from $C_{\textit4}$. The last hypermultiplet contains the dilaton, $C_{\textit0}$ and the scalars from $B_{\mu\nu}$ and $C_{\mu\nu}$, and it exists on every Calabi--Yau space. The quintic leads to 101 vector multiplets and 2 hypermultiplets, and the smoothed orbifold to 37 hypermultiplets and only the vector in the gravity multiplet.
+All but one of the hypermultiplets belong to two-cycles. For each of these the area $v^A$ is accompanied by the integrals of $B_{\textit2}$ and $C_{\textit2}$ over the cycle and by one scalar from $C_{\textit4}$. The last hypermultiplet contains the dilaton, $C_{\textit0}$ and the scalars from $B_{\mu\nu}$ and $C_{\mu\nu}$, which need no two-cycle, so it exists on every Calabi--Yau space. The quintic leads to 101 vector multiplets and 2 hypermultiplets, and the smoothed orbifold to 37 hypermultiplets and only the vector in the gravity multiplet.
 
-In the Type IIA theory the R--R potentials have odd rank. The vectors then come from $C_{\textit3}$ on two-cycles and from $C_{\textit1}$, and the two Hodge numbers trade places, with $h^{1,1}$ vector multiplets and $h^{2,1}+1$ hypermultiplets. In that case $v^A$ and $b^A$ form one complex scalar, which is $\rho$ of \eqref{8.4.37} for each two-cycle. The Type IIA string on one Calabi--Yau space is in many cases known or conjectured to be the same theory as the Type IIB string on another one with $h^{1,1}$ and $h^{2,1}$ interchanged, which generalizes the $T$-duality $\rho\leftrightarrow\tau$ of the torus and is called mirror symmetry.\footnote{B. R. Greene and M. R. Plesser, Nucl. Phys. B338 (1990) 15; P. Candelas, X. C. de la Ossa, P. S. Green and L. Parkes, Nucl. Phys. B359 (1991) 21.}
+In the Type IIA theory the two Hodge numbers trade places. The R--R potentials have odd rank there, so the vectors come from $C_{\textit3}$ on two-cycles and from $C_{\textit1}$, and there are $h^{1,1}$ vector multiplets and $h^{2,1}+1$ hypermultiplets. The scalars of a vector multiplet are then $v^A$ and $b^A$, which form one complex scalar, the $\rho$ of \eqref{8.4.37} for each two-cycle. The $T$-duality $\rho\leftrightarrow\tau$ of the torus exchanges it with the shape. Its generalization is called mirror symmetry: the Type IIA string on one Calabi--Yau space is in many cases known or conjectured to be the same theory as the Type IIB string on another one with $h^{1,1}$ and $h^{2,1}$ interchanged.\footnote{B. R. Greene and M. R. Plesser, Nucl. Phys. B338 (1990) 15; P. Candelas, X. C. de la Ossa, P. S. Green and L. Parkes, Nucl. Phys. B359 (1991) 21.}
 
-None of the scalars has a potential. In the approximation of this section the reason is that every value of the moduli solves $\mathbf R_{mn}=0$, and constant $b^A$ have no field strength. A potential would arise from a field strength with a nonzero integral over a cycle, whose energy depends on the size of the cycle, as for the five-sphere in \eqref{17.1.8}. We have set these integrals to zero. In this case the result also holds beyond the leading approximation. All massless fields here are neutral, and $\mathcal N=2$ supersymmetry does not allow a potential for neutral fields (Polchinski, volume 2, section 19.2). It also forbids the scalars of the hypermultiplets to appear in the kinetic terms of the vector multiplets. In the Type IIB theory the string coupling and the volume are in hypermultiplets, so the kinetic terms of the shapes and the vectors that follow from \eqref{17.3.13} receive no corrections in $g$ or $\alpha'$.
+The scalars in these multiplets can take any constant value, because none of them has a potential. At leading order we can see this from the background: every value of the moduli solves $\mathbf R_{mn}=0$, and a constant $b^A$ has no field strength, so changing them costs no energy. This would be different if a field strength had a nonzero integral over a cycle, because its energy depends on the size of the cycle, as for the five-sphere in \eqref{17.1.8}. We have set these integrals to zero, and then supersymmetry extends the result beyond leading order: $\mathcal N=2$ does not allow a potential for neutral fields, and all massless fields here are neutral (Polchinski, volume 2, section 19.2). Supersymmetry also forbids the scalars of the hypermultiplets to appear in the kinetic terms of the vector multiplets. In the Type IIB theory the string coupling and the volume are such scalars, so the kinetic terms of the shapes and the vectors that follow from \eqref{17.3.13} receive no corrections in $g$ or $\alpha'$.
 
 \subsection*{Branes on Three-Cycles}
 
-The states of the closed string are neutral under the vectors from $C_{\textit4}$, as under all R--R potentials. The charges are carried by D3-branes. A D3-brane whose three spatial dimensions are wrapped on a three-cycle $\Sigma$ is a particle in four dimensions, and its coupling $\mu_3\int C_{\textit4}$ becomes $\int A_\mu\,\dif x^\mu$ with an integer charge for each cycle. Its mass is $M=\tau_3\operatorname{Vol}(\Sigma)$. With $\kappa_4^2=\kappa^2/V$ from \eqref{17.1.3} and $\kappa\tau_3=\pi^{1/2}$ from \eqref{13.3.4}, the bound \eqref{17.3.15} becomes
+All states of the closed string are neutral under the vectors from $C_{\textit4}$, as under all R--R potentials, and the charges are carried by D3-branes. A D3-brane whose three spatial dimensions are wrapped on a three-cycle $\Sigma$ is a particle in four dimensions, and its coupling $\mu_3\int C_{\textit4}$ becomes $\int A_\mu\,\dif x^\mu$ with an integer charge for each cycle. Its mass is $M=\tau_3\operatorname{Vol}(\Sigma)$. With $\kappa_4^2=\kappa^2/V$ from \eqref{17.1.3} and $\kappa\tau_3=\pi^{1/2}$ from \eqref{13.3.4}, the bound \eqref{17.3.15} on the volume becomes a bound on the mass,
 \begin{equation}
 	\kappa_4M\ge\pi^{1/2}\,\frac{\bigl\lvert\int_\Sigma\Omega\bigr\rvert}{V^{1/2}} \:, \qquad V=\frac{\mi}8\int\Omega\wedge\overline\Omega \:, \label{17.3.19}
 \end{equation}
@@ -810,23 +812,23 @@ where $V$ is the volume of the Calabi--Yau space \eqref{17.2.10}. This is the BP
 	\end{proof}
 \end{tcolorbox}
 
-\noindent The lightest particle of a given charge is a brane on a cycle for which \eqref{17.3.15} is an equality. It is a BPS state, and its mass in units of $1/\kappa_4$ depends neither on $g$ nor on the total volume, because $\Omega\to\lambda\,\Omega$ takes $V\to\lvert\lambda\rvert^2V$. On $T^6/\mathds Z_3$ the three-torus $\operatorname{Im}z^i=0$ has the volume $(2\pi R)^3$, and
+\noindent The lightest particle of a given charge is a brane on a cycle for which \eqref{17.3.15} is an equality. It is a BPS state, and its mass in units of $1/\kappa_4$ depends neither on $g$ nor on the total volume, because $\Omega\to\lambda\,\Omega$ takes $V\to\lvert\lambda\rvert^2V$. An example is the three-torus $\operatorname{Im}z^i=0$ on $T^6/\mathds Z_3$. It has the volume $(2\pi R)^3$, and
 \begin{equation*}
 	V=\frac13\Bigl(\frac{\sqrt3}2\Bigr)^3(2\pi R)^6 \:, \qquad \kappa_4M=\pi^{1/2}\,\Bigl(\frac8{\sqrt3}\Bigr)^{1/2}=3.8 \:, \qquad M=9.3\times10^{18}\,\mathrm{GeV}
 \end{equation*}
-for every $R$. Such a particle is heavier than the strings and plays no role at low energy. This changes when the shape can vary and the cycle can become small.
+for every $R$. Such a particle is heavier than the strings and plays no role at low energy. This changes when the shape can vary, because the cycle can then become small.
 
-For special values of the coefficients the quintic is singular. The family $\sum_iz_i^5-5\psi\,z_1z_2z_3z_4z_5=0$ has at $\psi=1$ the point $z_i=1$, among others, at which all derivatives of the polynomial are zero. Near such a point the equation is quadratic to leading order. In suitable coordinates $w_i$ and with a parameter $\varepsilon\propto\psi-1$ it is
+On the quintic this happens for special values of the coefficients, at which the space is singular. The family $\sum_iz_i^5-5\psi\,z_1z_2z_3z_4z_5=0$ has at $\psi=1$ the point $z_i=1$, among others, at which all derivatives of the polynomial are zero. Near such a point the equation is therefore quadratic to leading order, and in suitable coordinates $w_i$ and with a parameter $\varepsilon\propto\psi-1$ it is
 \begin{equation}
 	w_1^2+w_2^2+w_3^2+w_4^2=\varepsilon \:. \label{17.3.20}
 \end{equation}
-This space is called the conifold, and for $\varepsilon\ne0$ the deformed conifold.\footnote{P. Candelas and X. C. de la Ossa, Nucl. Phys. B342 (1990) 246.} For $\varepsilon>0$ the points with real $w_i$ form a three-sphere $\mathcal A$ of radius $\varepsilon^{1/2}$, which shrinks to a point for $\varepsilon\to0$ (Figure~\ref{fig:17.3c}). For $w_j=x_j+\mi y_j$ the equation is
+This space is called the conifold, and for $\varepsilon\ne0$ the deformed conifold.\footnote{P. Candelas and X. C. de la Ossa, Nucl. Phys. B342 (1990) 246.} For $\varepsilon>0$ its points with real $w_i$ form a three-sphere $\mathcal A$ of radius $\varepsilon^{1/2}$, which shrinks to a point for $\varepsilon\to0$ (Figure~\ref{fig:17.3c}). For complex $w_j=x_j+\mi y_j$ the equation is
 \begin{equation*}
 	x^2-y^2=\varepsilon \:, \qquad x\cdot y=0 \:,
 \end{equation*}
-so every point consists of a direction of $x$, which is a point of the three-sphere, and a vector $y$ orthogonal to it. At $y^2\gg\varepsilon$ we have $x^2\simeq y^2$, and the space is a cone. Its base is the set of pairs of orthogonal directions in four dimensions, with the topology of $S^3\times S^2$. For $\varepsilon=0$ the cone continues to its tip, and for $\varepsilon\neq0$ the $S^3$ keeps a finite size while the $S^2$ shrinks smoothly.
+so every point consists of a direction of $x$, which is a point of the three-sphere, and a vector $y$ orthogonal to it. Far from the three-sphere, at $y^2\gg\varepsilon$, we have $x^2\simeq y^2$, and the space is a cone. Its base is the set of pairs of orthogonal directions in four dimensions, with the topology of $S^3\times S^2$. The two spaces differ only near the tip. For $\varepsilon=0$ the cone continues to its tip, and for $\varepsilon\neq0$ the $S^3$ keeps a finite size while the $S^2$ shrinks smoothly.
 
-The three-form \eqref{17.2.20} is here $\Omega=\dif w_1\wedge\dif w_2\wedge\dif w_3/2w_4$, and with $r^2=w_1^2+w_2^2+w_3^2$
+The mass of a brane on this $S^3$ follows from the integral of $\Omega$. The three-form \eqref{17.2.20} is here $\Omega=\dif w_1\wedge\dif w_2\wedge\dif w_3/2w_4$, and with $r^2=w_1^2+w_2^2+w_3^2$
 \begin{equation}
 	\int_{\mathcal A}\Omega=2\int_0^{\sqrt\varepsilon}\frac{4\pi r^2\,\dif r}{2\,(\varepsilon-r^2)^{1/2}}=\pi^2\varepsilon \:. \label{17.3.21}
 \end{equation}
@@ -839,7 +841,7 @@ The factor 2 is due to the two signs of $w_4$. A D3-brane on $\mathcal A$ thus h
 	\label{fig:17.3c}
 \end{figure}
 
-This particle leaves a trace in the low-energy theory even if we do not include it as a field. The vector that couples to the brane on $\mathcal A$ has a coupling $g_4$ that depends on the shape. For $\varepsilon\to0$ we find
+This light particle leaves a trace in the low-energy theory even if we do not include it as a field. The trace is in the coupling $g_4$ of the vector that couples to the brane on $\mathcal A$, which depends on the shape. For $\varepsilon\to0$ we find
 \begin{equation}
 	\int_{\mathcal B}\Omega=\frac{\ln\varepsilon}{2\pi\mi}\int_{\mathcal A}\Omega+\dots \:, \qquad \frac1{g_4^2}=-\frac{1}{4\pi^2}\,\ln\lvert\varepsilon\rvert+\dots \:, \label{17.3.22}
 \end{equation}
@@ -855,7 +857,7 @@ where the dots are regular at $\varepsilon=0$.
 	\end{proof}
 \end{tcolorbox}
 
-\noindent A brane on $\mathcal A$ carries one unit of charge, and the charge calculated in the proof of \eqref{17.3.19} is then the coupling, $g_4^2=2\kappa_{10}^2\mu_3^2\int\eta\wedge\ast\,\eta$.
+\noindent The coupling follows from these integrals. A brane on $\mathcal A$ carries one unit of charge, so the charge calculated in the proof of \eqref{17.3.19} is the coupling, $g_4^2=2\kappa_{10}^2\mu_3^2\int\eta\wedge\ast\,\eta$.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
 		The closed form $\omega=\pi^{-2}\,\partial_\varepsilon\Omega$ then has $\int_{\mathcal A}\omega=1$ and $\int_{\mathcal B}\omega=\tau_{\mathcal B}=\frac1{2\pi\mi}\ln\varepsilon+\dots$. By \eqref{17.3.13} its singular part is a $(2,1)$-form, for which $\ast\,\omega\propto\omega$ with a phase. The harmonic form of the charge has $\int_{\mathcal A}\eta=0$ and $\int_{\mathcal B}\eta=1$, so
@@ -867,19 +869,19 @@ where the dots are regular at $\varepsilon=0$.
 	\end{proof}
 \end{tcolorbox}
 
-\noindent For $\varepsilon\to0$ the coupling goes to zero logarithmically, which has the form of a one-loop effect. By \eqref{13.7.12} a hypermultiplet of charge 1, with two Weyl fermions and four real scalars, has $b_0=-\frac43-\frac23=-2$. When the energy is lowered from $\Lambda$ to its mass $M$ this gives
+\noindent For $\varepsilon\to0$ the coupling goes to zero logarithmically, which has the form of a one-loop effect of light charged particles. By \eqref{13.7.12} a hypermultiplet of charge 1, with two Weyl fermions and four real scalars, has $b_0=-\frac43-\frac23=-2$. When the energy is lowered from $\Lambda$ to its mass $M$ this gives
 \begin{equation*}
 	\frac1{g_4^2(M)}=\frac1{g_4^2(\Lambda)}+\frac1{4\pi^2}\,\ln\frac\Lambda M \:, \qquad M\propto\lvert\varepsilon\rvert \:,
 \end{equation*}
-which is the logarithm in \eqref{17.3.22} with the same coefficient. Strominger therefore proposed that the singularity is due to one light hypermultiplet, the D3-brane on $\mathcal A$, whose loops are already contained in the geometry.\footnote{A. Strominger, Nucl. Phys. B451 (1995) 96, hep-th/9504090. The argument assumes that a brane wrapped $n>1$ times on $\mathcal A$ is not an additional bound state.} A theory that includes this field is regular at $\varepsilon=0$. General relativity fails at the singular point, but the string theory does not.
+which is the logarithm in \eqref{17.3.22} with the same coefficient. Strominger therefore proposed that the singularity is due to one light hypermultiplet, the D3-brane on $\mathcal A$, whose loops are already contained in the geometry.\footnote{A. Strominger, Nucl. Phys. B451 (1995) 96, hep-th/9504090. The argument assumes that a brane wrapped $n>1$ times on $\mathcal A$ is not an additional bound state.} A theory that includes this field is then regular at $\varepsilon=0$. General relativity fails at the singular point, but the string theory does not.
 
-The singular point can be reached by a change of the scalar fields. Supersymmetry relates the kinetic term of $\varepsilon$ to that of the vector in the same multiplet, so it is proportional to $-\ln\lvert\varepsilon\rvert\,\partial_\mu\varepsilon\,\partial^\mu\bar\varepsilon$, and the distance to $\varepsilon=0$ in the space of the scalars is finite,
+This matters because the singular point can be reached by a change of the scalar fields. Supersymmetry relates the kinetic term of $\varepsilon$ to that of the vector in the same multiplet, so it is proportional to $-\ln\lvert\varepsilon\rvert\,\partial_\mu\varepsilon\,\partial^\mu\bar\varepsilon$, and the distance to $\varepsilon=0$ in the space of the scalars is finite,
 \begin{equation*}
 	\int_0^1\dif\lvert\varepsilon\rvert\,\bigl(-\ln\lvert\varepsilon\rvert\bigr)^{1/2}=\frac{\sqrt\pi}2 \:.
 \end{equation*}
-If several cycles that are not independent shrink together, the new massless fields can also have expectation values, and the space then changes to one with other Hodge numbers. From the quintic, with $(h^{1,1},h^{2,1})=(1,101)$, one can reach a space with $(2,86)$ in this way.\footnote{B. R. Greene, D. R. Morrison and A. Strominger, Nucl. Phys. B451 (1995) 109, hep-th/9504145.}
+If several cycles that are not independent shrink together at such a point, the new massless fields can also have expectation values, and the space then changes to one with other Hodge numbers. From the quintic, with $(h^{1,1},h^{2,1})=(1,101)$, one can reach a space with $(2,86)$ in this way.\footnote{B. R. Greene, D. R. Morrison and A. Strominger, Nucl. Phys. B451 (1995) 109, hep-th/9504145.}
 
-As a description of nature this theory has two defects. With $\mathcal N=2$ supersymmetry the massless fermions of one helicity have partners of the other helicity in the same representation, so quarks and leptons are not possible, and one of the two supersymmetries has to be broken. The second defect is the large number of massless scalars. On the quintic there are $2\cdot101+4\cdot2=210$ of them, and on the smoothed orbifold $4\cdot37=148$. They include the string coupling and the size of the compact space, and nothing in the theory fixes their values. A Calabi--Yau space with half of the supersymmetry, in which the scalars can have a potential, requires additional objects that carry tension and charge.
+With the light D3-brane the theory is regular at the conifold, but as a description of nature it has two defects. With $\mathcal N=2$ supersymmetry the massless fermions of one helicity have partners of the other helicity in the same representation, so quarks and leptons are not possible, and one of the two supersymmetries has to be broken. The second defect is the large number of massless scalars, $2\cdot101+4\cdot2=210$ on the quintic and $4\cdot37=148$ on the smoothed orbifold. They include the string coupling and the size of the compact space, and nothing in the theory fixes their values. Both can be avoided with half of the supersymmetry, which allows fermions of one helicity without such partners and a potential for the scalars. On a Calabi--Yau space this requires additional objects that carry tension and charge.
 
 \section{Type IIB with Four Supersymmetries} \label{sec:17.4}
 
