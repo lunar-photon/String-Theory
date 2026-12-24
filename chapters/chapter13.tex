@@ -910,6 +910,50 @@ Here $G_{ab}$ and $B_{ab}$ are the spacetime NS--NS fields with components along
 \begin{equation*}
 	\delta\Bigl(\frac{\mi}{2\pi\alpha'}\int_MB_{\textit 2}+\mi\int_{\partial M}A_{\textit 1}\Bigr)=0\quad\Longrightarrow\quad\delta A_{\textit 1}=-\frac{\zeta_{\textit 1}}{2\pi\alpha'} \:,\qquad \delta(B_{\textit 2}+2\pi\alpha'F_{\textit 2})=0 \:.
 \end{equation*}
+This combination also gives $B_{\mu\nu}$ a mass.\footnote{This mixing of open and closed strings was found to give a massive vector in dual models: E. Cremmer and J. Scherk, Nucl. Phys. B72 (1974) 117; M. Kalb and P. Ramond, Phys. Rev. D9 (1974) 2273.} A D-brane that fills the four large dimensions adds to the four-dimensional action a term in $B_{\mu\nu}$ without derivatives, and $B_{\mu\nu}$ absorbs the gauge field on the brane. The strings have to be oriented for this. In the Type I theory $\Omega$ removes $B_{\mu\nu}$ (section~\hyperref[sec:10.6]{10.6}), and the gauge bosons stay massless.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For one brane at constant dilaton, the action \eqref{13.3.14} with $M_{\mu\nu}=B_{\mu\nu}+2\pi\alpha'F_{\mu\nu}$ is
+		\begin{align*}
+			S_{\mathrm D}&=-T\int\dif^4x\,\bigl[-\det(G_{\mu\nu}+M_{\mu\nu})\bigr]^{1/2}
+			\eqs{1}-T\int\dif^4x\,(-G)^{1/2}\Bigl(1+\frac14M_{\mu\nu}M^{\mu\nu}+\dots\Bigr) \:.
+		\end{align*}
+		Here $T$ is the tension per unit three-volume of the four dimensions, which contains $\mu_p$, $\me^{-\Phi}$ and the volume of the other directions of the brane. At (1), $\det(\delta^\mu{}_\nu+M^\mu{}_\nu)=1+\frac12M_{\mu\nu}M^{\mu\nu}+\dots$ for antisymmetric $M$. Since $\delta A_{\textit 1}=-\zeta_{\textit 1}/2\pi\alpha'$ and $\delta B_{\textit 2}=\dif\zeta_{\textit 1}$, the choice $\zeta_{\textit 1}=2\pi\alpha'A_{\textit 1}$ sets $A_{\textit 1}=0$ and $M_{\mu\nu}=B_{\mu\nu}$. We add the action of $B_{\mu\nu}$ from section~\hyperref[sec:11.6]{11.6}, with $\me^{-4\Phi_4}$ absorbed into $\kappa_4$, and drop the term without $B_{\mu\nu}$:
+		\begin{equation*}
+			S=\frac1{2\kappa_4^2}\int\dif^4x\,(-G)^{1/2}\Bigl(-\frac1{12}H_{\mu\nu\rho}H^{\mu\nu\rho}-\frac14m^2B_{\mu\nu}B^{\mu\nu}\Bigr) \:,\qquad m^2=2\kappa_4^2T \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent Varying $B_{\mu\nu}$ gives $\nabla_\mu H^{\mu\nu\rho}=m^2B^{\nu\rho}$, or $\dif{*H_{\textit 3}}=-m^2{*B_{\textit 2}}$ with the $*$ of section~\hyperref[sec:11.6]{11.6}. A massless $B_{\mu\nu}$ has one state and the gauge boson has two, and a massive particle of spin 1 has three. The field equations are indeed those of a massive vector.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Applying $\dif$ to $\dif{*H_{\textit 3}}=-m^2{*B_{\textit 2}}$ gives $m^2\,\dif{*B_{\textit 2}}=0$. We define the 1-form $V_{\textit 1}=-{*H_{\textit 3}}/m$, in components $V_\mu=-\epsilon_{\mu\nu\rho\sigma}H^{\nu\rho\sigma}/6m$. The field equation then reads
+		\begin{equation*}
+			\dif V_{\textit 1}=m\,{*B_{\textit 2}} \:.
+		\end{equation*}
+		Unlike the $a$ of the massless field, $V_{\textit 1}$ exists on the whole spacetime, whatever its topology. We now have $B_{\textit 2}=-{*\dif V_{\textit 1}}/m$ and $H_{\textit 3}=-m\,{*V_{\textit 1}}$, so the definition $H_{\textit 3}=\dif B_{\textit 2}$ reads
+		\begin{equation*}
+			\dif{*\dif V_{\textit 1}}=m^2\,{*V_{\textit 1}}\quad\Longleftrightarrow\quad\nabla_\mu\bigl(\partial^\mu V^\nu-\partial^\nu V^\mu\bigr)=m^2V^\nu \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent This is the field equation of a vector of mass $m$, in any metric $G_{\mu\nu}$, and applying $\dif$ to it gives $\dif{*V_{\textit 1}}=0$, which leaves three polarizations. In the other direction, a solution $V_{\textit 1}$ gives $B_{\textit 2}=-{*\dif V_{\textit 1}}/m$ with $H_{\textit 3}=-m\,{*V_{\textit 1}}$, which solves the field equation of $B_{\textit 2}$, so the solutions of the two descriptions correspond one to one. Inserting these expressions into the action of $B_{\mu\nu}$ would give minus the Lagrangian of a massive vector. The right sign again follows from an action in which $H_{\textit 3}$ is independent.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $H_{\textit 3}$ as the independent field and $H_{\textit 3}=\dif B_{\textit 2}$ imposed by a Lagrange multiplier $V_\sigma$,
+		\begin{equation*}
+			S=\frac1{2\kappa_4^2}\int\dif^4x\,(-G)^{1/2}\Bigl[-\frac{H_{\mu\nu\rho}H^{\mu\nu\rho}}{12}-\frac{m^2}4B_{\mu\nu}B^{\mu\nu}-\frac m6\,\epsilon^{\mu\nu\rho\sigma}\bigl(H_{\mu\nu\rho}-3\partial_\mu B_{\nu\rho}\bigr)V_\sigma\Bigr] \:.
+		\end{equation*}
+		Varying $V_\sigma$ gives back $H_{\textit 3}=\dif B_{\textit 2}$. Varying $H_{\mu\nu\rho}$ instead gives $H^{\mu\nu\rho}=-m\,\epsilon^{\mu\nu\rho\sigma}V_\sigma$. We insert this and integrate the last term by parts,
+		\begin{equation*}
+			S=\frac1{2\kappa_4^2}\int\dif^4x\,(-G)^{1/2}\Bigl[-\frac{m^2}2V_\mu V^\mu-\frac{m^2}4B_{\mu\nu}B^{\mu\nu}-\frac m2B_{\mu\nu}({*\dif V_{\textit 1}})^{\mu\nu}\Bigr] \:.
+		\end{equation*}
+		Varying $B_{\mu\nu}$ gives $B_{\textit 2}=-{*\dif V_{\textit 1}}/m$, and since $({*\dif V_{\textit 1}})_{\mu\nu}({*\dif V_{\textit 1}})^{\mu\nu}=-(\dif V_{\textit 1})_{\mu\nu}(\dif V_{\textit 1})^{\mu\nu}$,
+		\begin{equation*}
+			S=\frac1{2\kappa_4^2}\int\dif^4x\,(-G)^{1/2}\Bigl[-\frac14(\partial_\mu V_\nu-\partial_\nu V_\mu)(\partial^\mu V^\nu-\partial^\nu V^\mu)-\frac12m^2V_\mu V^\mu\Bigr] \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 Suppose now that there are $n$ D-branes close to each other. The strings between them are then light, and the low energy action has to contain them. As we saw, the collective coordinates $X^\mu(\xi)$ and the gauge fields $A_a(\xi)$ are then $n \times n$ matrices, and so are their fermionic partners $\lambda(\xi)$. The trace in \eqref{13.3.14} is over these matrices. The potential also contains a term
 \begin{equation}
