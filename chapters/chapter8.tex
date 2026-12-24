@@ -2678,7 +2678,7 @@ This state has a simple and important interpretation in the $T$-dual theory. It 
 
 This is the same phenomenon as with spacetime itself. We started with strings in a flat background and discovered that a massless closed string state corresponds to fluctuations of the geometry. Here we first found hyperplanes, and then discovered that a certain open string state corresponds to fluctuations of their shape. We should not be surprised that the hyperplanes are dynamical. String theory contains gravity, and a gravitational wave that passes through a hyperplane distorts spacetime itself, so the hyperplane can hardly remain rigid.
 
-Thus the hyperplanes are indeed dynamical objects. They are called Dirichlet membranes, or D-branes. Dualizing $25-p$ dimensions results in $p$-dimensional branes, called D$p$-branes. In this terminology, the original $U(n)$ open string theory contains $n$ D25-branes. A D25-brane fills space, so it does not restrict the string endpoint, which just carries an ordinary Chan-Paton factor. Since $T$-duality exchanges Neumann and Dirichlet boundary conditions, $T$-duality in a direction tangent to a D$p$-brane reduces it to a D$(p{-}1)$-brane, while $T$-duality in a normal direction turns it into a D$(p{+}1)$-brane. The case of a non-trivial angle will appear shortly.
+Thus the hyperplanes are indeed dynamical objects. They are called Dirichlet membranes, or D-branes, after the boundary condition at the ends of the strings (section~\hyperref[sec:1.2]{1.2}). Dualizing $25-p$ dimensions results in $p$-dimensional branes, called D$p$-branes. In this terminology, the original $U(n)$ open string theory contains $n$ D25-branes. A D25-brane fills space, so it does not restrict the string endpoint, which just carries an ordinary Chan-Paton factor. Since $T$-duality exchanges Neumann and Dirichlet boundary conditions, $T$-duality in a direction tangent to a D$p$-brane reduces it to a D$(p{-}1)$-brane, while $T$-duality in a normal direction turns it into a D$(p{+}1)$-brane. The case of a non-trivial angle will appear shortly.
 
 We could have started by studying Dirichlet boundary conditions in their own right. The route from $T$-duality is a good way to develop many of their properties. It also shows that a continuous process leads from an ``ordinary'' state to a state containing D-branes, namely the limit $R \rightarrow 0$ of the original theory, which leaves $n$ D-branes in non-compact space. In the superstring, we will use this to argue that D-branes are an essential part of the non-perturbative definition of the theory. For the bosonic string we do not make this argument, because there is no strong evidence that it has a non-perturbative definition. It possibly exists only as a truncated form of superstring theory.
 
@@ -2700,7 +2700,43 @@ Let us look at the breaking of the $U(n)$ symmetry in the $T$-dual picture. When
 \end{tcolorbox}
 
 \subsection*{D-brane Action}
-On the worldvolume of a D$p$-brane, the massless fields are a $U(1)$ vector and $25{-}p$ worldvolume scalars that describe the fluctuations. As always, it is useful to have the low-energy effective action of this system. We take the dual radius $R^{\prime}$ to be infinite and consider a single D-brane in the resulting 26-dimensional spacetime. The worldvolume fields interact with the massless closed string fields, whose action was discussed in section \ref{sec:3.7}. We introduce coordinates $\xi^{a}$ on the brane, where $a=0, \ldots p$. The fields on the brane are the embedding $X^{\mu}(\xi)$ and the gauge field $A_{a}(\xi)$. We claim that the action is
+The end of an open string shows that a D-brane must have an action of its own. In section~\hyperref[sec:1.2]{1.2} we removed the transverse part of the boundary term, which contains $\delta X^m\,\partial_\sigma X_m$, by holding the end on a plane with $\delta X^m=0$. But the string pulls on this plane, and the plane is not rigid. If $\xi^a$ with $a=0,\dots,p$ are coordinates on the brane, its position is a field $X^m(\xi)$. The end of the string moves with the brane, and $\delta X^m$ at the end is then the change of this position at that point. The boundary term no longer vanishes by itself. It has to cancel against the variation of another action, that of the brane. For small fluctuations of a flat brane, the symmetries of the brane allow, besides a constant, only one term with at most two derivatives, the kinetic term $-\frac12\tau_p\,\partial_aX^m\partial^aX^m$ with a constant $\tau_p$. The two variations then cancel if
+\begin{equation*}
+	\tau_p\,\partial_a\partial^aX^m(\xi)=-\frac{1}{2\pi\alpha'}\int\dif\tau\;\partial_\sigma X^m(\tau,0)\,\delta^{p+1}\bigl(\xi-\xi(\tau)\bigr) \:,
+\end{equation*}
+where $\xi^a(\tau)$ is the path of the end on the brane. The brane obeys a wave equation with a source at the end of the string.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $X^a=\xi^a$ and small $X^m(\xi)$ the brane is at $Y^\mu(\xi)=(\xi^a,X^m(\xi))$, and the end of the string at $X^\mu(\tau,0)=Y^\mu(\xi(\tau))$. A variation of the end has two parts, one from the motion of the brane and one from the motion of the end along it,
+		\begin{equation*}
+			\delta X^\mu(\tau,0)=\delta Y^\mu(\xi(\tau))+\partial_aY^\mu\,\delta\xi^a(\tau) \:,\qquad \delta Y^\mu=(0,\delta X^m) \:.
+		\end{equation*}
+		In the conformal gauge the variation of the string action leaves at $\sigma=0$
+		\begin{equation*}
+			\delta S_{\rm string}\supset\frac{1}{2\pi\alpha'}\int\dif\tau\,\delta X^\mu\,\partial_\sigma X_\mu
+			=\frac{1}{2\pi\alpha'}\int\dif\tau\,\bigl(\delta X^m\,\partial_\sigma X_m+\delta\xi^a\,\partial_aY^\mu\,\partial_\sigma X_\mu\bigr) \:,
+		\end{equation*}
+		where $\delta X^m$ is taken at $\xi(\tau)$. The action of the fluctuations has, after an integration by parts, the variation
+		\begin{equation*}
+			\delta S_{\mathrm D}=-\frac{\tau_p}2\,\delta\int\dif^{p+1}\xi\,\partial_aX^m\,\partial^aX_m=\tau_p\int\dif^{p+1}\xi\,\delta X_m\,\partial_a\partial^aX^m \:.
+		\end{equation*}
+		The sum $\delta S_{\rm string}+\delta S_{\mathrm D}$ vanishes for every $\delta\xi^a(\tau)$ and every $\delta X^m(\xi)$ only if
+		\begin{align*}
+			\partial_aY^\mu\,\partial_\sigma X_\mu(\tau,0)&=0 \:,\\
+			\tau_p\,\partial_a\partial^aX^m(\xi)&=-\frac{1}{2\pi\alpha'}\int\dif\tau\;\partial_\sigma X^m(\tau,0)\,\delta^{p+1}\bigl(\xi-\xi(\tau)\bigr) \:.
+		\end{align*}
+		The first line is the Neumann condition along the tangent directions of the bent brane. With the gauge field at the end of the string it becomes the mixed condition \eqref{13.6.10}.
+	\end{proof}
+\end{tcolorbox}
+\noindent This is the conservation of momentum. We integrate over the $p$ space directions of a brane that is undisturbed far away. With $t=\xi^0$ and the momentum $P^m=\tau_p\int\dif^p\xi\,\partial_tX^m$ of the brane, the wave equation becomes
+\begin{equation*}
+	\frac{\dif P^m}{\dif t}=\frac{1}{2\pi\alpha'}\,\frac{\partial_\sigma X^m}{\partial_\tau X^0}\Big\rvert_{\sigma=0} \:.
+\end{equation*}
+The brane gains exactly what the string loses at this end, as it must, since shifting string and brane together by a constant is a symmetry of the total action (section~\hyperref[sec:1.2]{1.2}). The boundary term that chapter~\hyperref[cha:1]{1} set to zero is therefore the momentum that passes to the brane.
+
+The string thus requires an action and determines its first term up to the constant $\tau_p$. The complete action also contains the gauge field and the fields of the closed string.
+
+On the worldvolume of a D$p$-brane, the massless fields are a $U(1)$ vector and $25{-}p$ worldvolume scalars that describe the fluctuations. As always, it is useful to have the low-energy effective action of this system. We take the dual radius $R^{\prime}$ to be infinite and consider a single D-brane in the resulting 26-dimensional spacetime. The worldvolume fields interact with the massless closed string fields, whose action was discussed in section \ref{sec:3.7}. The fields on the brane are the embedding $X^{\mu}(\xi)$ and the gauge field $A_{a}(\xi)$. We claim that the action is
 \begin{equation}
 	\bm{S}_{p} = -T_{p} \int \dif^{p+1} \xi \: 
 	\me^{-\Phi}[-\operatorname{det}(G_{ab} + B_{ab} + 2 \pi \alpha^{\prime} F_{a b})]^{1/2} \:, \label{8.7.2}
@@ -2722,7 +2758,7 @@ All features of \eqref{8.7.2} can be understood from general reasoning. We first
 	-T_p\me^{-\Phi}\int\dif^{p+1}\xi\,\bigl[-\det(\eta_{ab}+\partial_aX^m\partial_bX^m)\bigr]^{1/2}
 	=-T_p\me^{-\Phi}\int\dif^{p+1}\xi\,\Bigl(1+\frac12\,\partial_aX^m\partial^aX^m+\dots\Bigr) \:.
 \end{equation*}
-The first term is the rest energy of the brane, and the second one is the kinetic term of the $25-p$ massless scalars.
+The first term is the rest energy of the brane, and the second one is the kinetic term of the $25-p$ massless scalars. The constant $\tau_p$ in the wave equation of the brane is therefore the tension $T_p\,\me^{-\Phi}$.
 
 The dependence on the dilaton $\me^{-\Phi} \propto g_{\mathrm{c}}^{-1}$ appears because this is an open string tree-level action. The self-interactions of the open string fields, and their couplings to the closed string fields, first arise from the disk. Its Euler number is $\chi=1$, and a worldsheet has the weight $\me^{-\chi\Phi}$. The sphere has $\chi=2$, which gives the factor $\me^{-2\Phi}$ of the closed string action \eqref{3.7.20}.
 

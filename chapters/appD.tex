@@ -1,0 +1,467 @@
+\chapter{Supersymmetry} \label{cha:D}
+
+The Type II strings have 32 supercharges, and a set of D3-branes leaves 16 of them unbroken. In the four-dimensional theory on the branes these 16 charges are called $\mathcal N=4$, whereas the 16 charges of the Type I string in ten dimensions are called $\mathcal N=1$. The difference comes from the size of a spinor, which depends on the dimension of spacetime. A supercharge changes a boson into a fermion, so it is a spinor, and the supercharges of a theory are $\mathcal N$ copies of the smallest spinor that exists in its dimension. Their algebra has a geometric origin. A supercharge shifts a coordinate, as a momentum shifts $x^\mu$, but this coordinate is an anticommuting one.
+
+\section{The Smallest Spinor} \label{sec:D.1}
+
+Let $\Gamma^\mu$ with $\mu=0,1,\dots,D-1$ be matrices that satisfy
+\begin{equation}
+	\Gamma^\mu\Gamma^\nu+\Gamma^\nu\Gamma^\mu=2\eta^{\mu\nu} \:,\qquad \eta=\operatorname{diag}(-1,1,\dots,1) \:. \label{D.1.1}
+\end{equation}
+A spinor $\psi$ in $D$ dimensions is a column of complex numbers on which these matrices act. How many entries the column has, and what the matrices are, follows from \eqref{D.1.1}.
+
+In two dimensions there are only $\Gamma^0$ and $\Gamma^1$. In their place we use
+\begin{equation*}
+	\Gamma^{0+}=\tfrac12\bigl(\Gamma^0+\Gamma^1\bigr) \:,\quad \Gamma^{0-}=\tfrac12\bigl(-\Gamma^0+\Gamma^1\bigr) \qquad\Longrightarrow\qquad
+	\begin{aligned}
+		&(\Gamma^{0+})^2=(\Gamma^{0-})^2=0 \:,\\
+		&\Gamma^{0+}\Gamma^{0-}+\Gamma^{0-}\Gamma^{0+}=1 \:.
+	\end{aligned}
+\end{equation*}
+These are the relations of a raising and a lowering operator. Since $(\Gamma^{0-})^2=0$, there is a state that $\Gamma^{0-}$ annihilates. We call it $\lvert-\rangle$, and the raising operator leads from it to a second state,
+\begin{equation*}
+	\Gamma^{0-}\lvert-\rangle=0 \:,\qquad \lvert+\rangle=\Gamma^{0+}\lvert-\rangle \:,\qquad \Gamma^{0+}\lvert+\rangle=(\Gamma^{0+})^2\lvert-\rangle=0 \:,\qquad \Gamma^{0-}\lvert+\rangle=\lvert-\rangle \:.
+\end{equation*}
+There are no further states. We take the two as basis vectors, and the operators become matrices,
+\begin{equation*}
+	\lvert+\rangle=\begin{pmatrix}1\\0\end{pmatrix} \:,\quad \lvert-\rangle=\begin{pmatrix}0\\1\end{pmatrix} \qquad\Longrightarrow\qquad
+	\Gamma^{0+}=\begin{pmatrix}0&1\\0&0\end{pmatrix} \:,\quad \Gamma^{0-}=\begin{pmatrix}0&0\\1&0\end{pmatrix} \:.
+\end{equation*}
+Their difference and their sum are the original matrices,
+\begin{equation*}
+	\Gamma^0=\Gamma^{0+}-\Gamma^{0-}=\begin{pmatrix}0&1\\-1&0\end{pmatrix} \:,\qquad \Gamma^1=\Gamma^{0+}+\Gamma^{0-}=\begin{pmatrix}0&1\\1&0\end{pmatrix} \:.
+\end{equation*}
+A spinor is a linear combination of the two basis vectors with complex coefficients $\psi_+$ and $\psi_-$,
+\begin{equation*}
+	\psi=\psi_+\lvert+\rangle+\psi_-\lvert-\rangle=\psi_+\begin{pmatrix}1\\0\end{pmatrix}+\psi_-\begin{pmatrix}0\\1\end{pmatrix}=\begin{pmatrix}\psi_+\\\psi_-\end{pmatrix} \:.
+\end{equation*}
+The states $\lvert\pm\rangle$ are the same for every spinor, like the unit vectors in $\vec v=v_x\hat x+v_y\hat y$. The numbers $\psi_\pm$ are the components of the particular spinor $\psi$, like $v_x$ and $v_y$, and the sign says to which basis vector a component belongs.
+
+In four dimensions $\Gamma^2$ and $\Gamma^3$ are added, and they give a second pair of operators,
+\begin{equation*}
+	\Gamma^{1+}=\tfrac12\bigl(\Gamma^2+\mi\Gamma^3\bigr) \:,\qquad \Gamma^{1-}=\tfrac12\bigl(\Gamma^2-\mi\Gamma^3\bigr) \:.
+\end{equation*}
+They satisfy the same relations as the first pair and anticommute with it. Each of the two raising operators can act once or not at all, so there are four states, and each needs two signs. The first sign is $+$ if $\Gamma^{0+}$ has acted, and the second is $+$ if $\Gamma^{1+}$ has acted. The state $\lvert--\rangle$ is annihilated by both lowering operators, and the other three follow from it,
+\begin{equation*}
+	\begin{array}{ccc}
+		\lvert--\rangle&\xrightarrow{\ \ \Gamma^{0+}\ \ }&\lvert+-\rangle\\[4pt]
+		\Big\downarrow{\scriptstyle-\Gamma^{1+}}&&\Big\downarrow{\scriptstyle\Gamma^{1+}}\\[6pt]
+		\lvert-+\rangle&\xrightarrow{\ \ \Gamma^{0+}\ \ }&\lvert++\rangle
+	\end{array}
+	\qquad\qquad
+	\begin{aligned}
+		\lvert+-\rangle&=\Gamma^{0+}\lvert--\rangle \:,\\
+		\lvert-+\rangle&=-\Gamma^{1+}\lvert--\rangle \:,\\
+		\lvert++\rangle&=\Gamma^{1+}\lvert+-\rangle=\Gamma^{0+}\lvert-+\rangle \:.
+	\end{aligned}
+\end{equation*}
+The minus sign is necessary because $\Gamma^{0+}\Gamma^{1+}=-\Gamma^{1+}\Gamma^{0+}$. Without it the two ways to $\lvert++\rangle$ would give opposite signs. We take the four states as basis vectors,
+\begin{equation*}
+	\renewcommand{\arraystretch}{1.1}
+	\lvert++\rangle=\begin{pmatrix}1\\0\\0\\0\end{pmatrix} ,\ \ \lvert+-\rangle=\begin{pmatrix}0\\1\\0\\0\end{pmatrix} ,\ \
+	\lvert-+\rangle=\begin{pmatrix}0\\0\\1\\0\end{pmatrix} ,\ \ \lvert--\rangle=\begin{pmatrix}0\\0\\0\\1\end{pmatrix} ,
+\end{equation*}
+and a spinor is again a linear combination of them,
+\begin{equation*}
+	\renewcommand{\arraystretch}{1.1}
+	\psi=\psi_{++}\lvert++\rangle+\psi_{+-}\lvert+-\rangle+\psi_{-+}\lvert-+\rangle+\psi_{--}\lvert--\rangle=\begin{pmatrix}\psi_{++}\\\psi_{+-}\\\psi_{-+}\\\psi_{--}\end{pmatrix} .
+\end{equation*}
+The matrices $\Gamma^{0+}$ and $\Gamma^{1+}$ can be read off the arrows. In the first row, $\Gamma^{0+}$ takes the fourth basis vector to the second, and in the second row it takes the third to the first,
+\begin{equation*}
+	\Gamma^{0+}=\begin{pmatrix}0&0&1&0\\0&0&0&1\\0&0&0&0\\0&0&0&0\end{pmatrix} \:,\qquad
+	\Gamma^{1+}=\begin{pmatrix}0&1&0&0\\0&0&0&0\\0&0&0&-1\\0&0&0&0\end{pmatrix} \:.
+\end{equation*}
+The lowering operators lead back and are the transposed matrices. The sums and differences are now, with the Pauli matrices $\sigma_i$ and with $2\times2$ blocks as entries,
+\begin{equation}
+	\begin{aligned}
+		\Gamma^0&=\Gamma^{0+}-\Gamma^{0-}=\begin{pmatrix}0&1\\-1&0\end{pmatrix} \:, &\qquad
+		\Gamma^1&=\Gamma^{0+}+\Gamma^{0-}=\begin{pmatrix}0&1\\1&0\end{pmatrix} \:,\\
+		\Gamma^2&=\Gamma^{1+}+\Gamma^{1-}=\begin{pmatrix}\sigma_1&0\\0&-\sigma_1\end{pmatrix} \:, &
+		\Gamma^3&=-\mi\bigl(\Gamma^{1+}-\Gamma^{1-}\bigr)=\begin{pmatrix}\sigma_2&0\\0&-\sigma_2\end{pmatrix} \:.
+	\end{aligned} \label{D.1.2}
+\end{equation}
+
+The number of states in any even dimension $D=2k$ follows in the same way. The matrices form $k$ pairs, one for each of the planes $(0,1),(2,3),\dots,(D-2,D-1)$, and each pair contains one raising operator. This gives $2^k$ states with $k$ signs, which are written as numbers $s_a=\pm\frac12$,
+\begin{equation*}
+	\lvert s_0,s_1,\dots,s_{k-1}\rangle \:,\qquad s_a=\pm\tfrac12 \:,\quad a=0,\dots,k-1 \:.
+\end{equation*}
+In section~\hyperref[sec:B.2]{B.2} these numbers were the spins in the planes. The general linear combination of the states,
+\begin{equation*}
+	\psi=\sum_{s_0,\dots,s_{k-1}}\psi_{s_0s_1\cdots s_{k-1}}\,\lvert s_0,s_1,\dots,s_{k-1}\rangle \:,
+\end{equation*}
+with arbitrary complex coefficients is called a Dirac spinor. It has $2\cdot2^k$ real components, 8 in four dimensions and 64 in ten.
+
+One more matrix is needed for what follows. The chirality $\Gamma_{(2k)}$ is diagonal and multiplies each state by the product of its signs,
+\begin{equation*}
+	\Gamma_{(2k)}\lvert s_0,s_1,\dots,s_{k-1}\rangle=(2s_0)(2s_1)\cdots(2s_{k-1})\,\lvert s_0,s_1,\dots,s_{k-1}\rangle \:.
+\end{equation*}
+Its square is 1, and it anticommutes with every $\Gamma^\mu$. The reason is that $\Gamma^\mu$ changes exactly one of the signs, so the product of the signs before and after its action is opposite,
+\begin{equation*}
+	\Gamma_{(2k)}\Gamma^\mu\lvert s_0,\dots,s_{k-1}\rangle=-(2s_0)\cdots(2s_{k-1})\,\Gamma^\mu\lvert s_0,\dots,s_{k-1}\rangle=-\Gamma^\mu\Gamma_{(2k)}\lvert s_0,\dots,s_{k-1}\rangle \:.
+\end{equation*}
+In two and in four dimensions
+\begin{equation*}
+	\Gamma_{(2)}=\Gamma^0\Gamma^1=\begin{pmatrix}1&0\\0&-1\end{pmatrix} \:,\qquad
+	\Gamma_{(4)}=-\mi\,\Gamma^0\Gamma^1\Gamma^2\Gamma^3=\begin{pmatrix}1&0&0&0\\0&-1&0&0\\0&0&-1&0\\0&0&0&1\end{pmatrix} \:.
+\end{equation*}
+The odd dimensions can now be included. For $D=2k+1$ one needs one more matrix that anticommutes with $\Gamma^0,\dots,\Gamma^{2k-1}$ and has the square 1, and the chirality is such a matrix. With $\Gamma^{2k}=\Gamma_{(2k)}$ the spinor has as many components as for $D=2k$. The chirality is also needed to construct the matrices for $D=2k+2$ from those for $D=2k$, which we now call $\gamma^\mu$ and $\gamma_{(2k)}$. Let $\gamma\otimes\sigma$ be the matrix $\gamma$ with every entry $\gamma_{ij}$ replaced by the block $\gamma_{ij}\,\sigma$. Then the matrices for $D=2k+2$ are
+\begin{equation*}
+	\Gamma^\mu=\gamma^\mu\otimes1 \:,\qquad \Gamma^{2k}=\gamma_{(2k)}\otimes\sigma_1 \:,\qquad \Gamma^{2k+1}=\gamma_{(2k)}\otimes\sigma_2 \:.
+\end{equation*}
+For $k=1$ these are the four matrices \eqref{D.1.2}.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Products are taken factor by factor, $(\gamma\otimes\sigma)(\gamma'\otimes\sigma')=\gamma\gamma'\otimes\sigma\sigma'$. For $\Gamma^\mu$ and $\Gamma^\nu$ with $\mu,\nu<2k$ the relation \eqref{D.1.1} is that of the $\gamma^\mu$. The others are
+		\begin{align*}
+			\Gamma^\mu\Gamma^{2k}+\Gamma^{2k}\Gamma^\mu&=\bigl(\gamma^\mu\gamma_{(2k)}+\gamma_{(2k)}\gamma^\mu\bigr)\otimes\sigma_1=0 \:,\\
+			\Gamma^{2k}\Gamma^{2k+1}+\Gamma^{2k+1}\Gamma^{2k}&=(\gamma_{(2k)})^2\otimes(\sigma_1\sigma_2+\sigma_2\sigma_1)=0 \:,\\
+			(\Gamma^{2k})^2=(\Gamma^{2k+1})^2&=(\gamma_{(2k)})^2\otimes1=1 \:,
+		\end{align*}
+		and the first line holds with $\Gamma^{2k+1}$ and $\sigma_2$ in the same way.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent A Lorentz transformation with the real parameters $\omega_{\mu\nu}=-\omega_{\nu\mu}$ acts on a spinor as
+\begin{equation}
+	\psi'=S\psi \:,\qquad S=\exp\bigl(\tfrac14\,\omega_{\mu\nu}\Gamma^\mu\Gamma^\nu\bigr) \:. \label{D.1.3}
+\end{equation}
+A spinor with fewer components is obtained if one imposes a condition on $\psi$. The condition is useful only if it holds in every frame once it holds in one, and there are two of this kind.
+
+The first condition fixes the chirality in an even dimension. The matrix $\Gamma_{(D)}$ anticommutes with every $\Gamma^\mu$ and therefore commutes with the products $\Gamma^\mu\Gamma^\nu$ in $S$,
+\begin{equation}
+	\Gamma_{(D)}\psi=\pm\psi \qquad\Longrightarrow\qquad \Gamma_{(D)}\psi'=S\,\Gamma_{(D)}\psi=\pm\psi' \:. \label{D.1.4}
+\end{equation}
+Half of the components are then zero, and $\psi$ is called a Weyl spinor. In odd dimensions there is no such condition. For $D=2k+1$ the matrix $\Gamma_{(2k)}$ is itself one of the $\Gamma^\mu$, and it does not commute with the products $\Gamma^\nu\Gamma^{2k}$.
+
+The second condition is reality. It relates $\psi^*$ to $\psi$ by a constant matrix $B$,
+\begin{equation}
+	\psi^*=B\psi \:. \label{D.1.5}
+\end{equation}
+In another frame $\psi'^*=S^*\psi^*=S^*B\psi$, and this must be equal to $B\psi'=BS\psi$. So $BSB^{-1}=S^*$ is required for every Lorentz transformation, and since the parameters $\omega_{\mu\nu}$ in \eqref{D.1.3} are real,
+\begin{equation}
+	B\,\Gamma^\mu\Gamma^\nu B^{-1}=(\Gamma^\mu\Gamma^\nu)^* \:. \label{D.1.6}
+\end{equation}
+This is the case if $B\Gamma^\mu B^{-1}=+\Gamma^{\mu*}$ for all $\mu$, and also if $B\Gamma^\mu B^{-1}=-\Gamma^{\mu*}$ for all $\mu$, because the sign cancels in the product. The condition must also be consistent with itself. Applied twice, it has to give $\psi$ back,
+\begin{equation}
+	\psi=(\psi^*)^*=B^*\psi^*=B^*B\,\psi \qquad\Longrightarrow\qquad B^*B=1 \:. \label{D.1.7}
+\end{equation}
+With $B^*B=1$ half of the real components are left, and $\psi$ is called a Majorana spinor. A phase $B\to\me^{\mi\alpha}B$ does not change $B^*B$. If a matrix has $B^*B=-1$, no choice of its phase helps, and \eqref{D.1.5} has only the solution $\psi=0$.
+
+In four dimensions we can write out both conditions with the matrices \eqref{D.1.2}. Only $\Gamma^3$ is imaginary, and the other three are real. Two matrices satisfy \eqref{D.1.6}, the imaginary one, which we call $B$, and the product of the three real ones, which we call $B'$,
+\begin{equation}
+	\begin{aligned}
+		B&=\Gamma^3: &\qquad B\Gamma^\mu B^{-1}&=-\Gamma^{\mu*} \:, &\qquad B^*B&=-(\Gamma^3)^2=-1 \:,\\
+		B'&=\Gamma^0\Gamma^1\Gamma^2: & B'\Gamma^\mu B'^{-1}&=+\Gamma^{\mu*} \:, & B'^*B'&=(\Gamma^0\Gamma^1\Gamma^2)^2=+1 \:.
+	\end{aligned} \label{D.1.8}
+\end{equation}
+Since $B^*B$ has to be 1, only $B'$ allows a Majorana spinor.\footnote{A combination $aB+bB'$ satisfies \eqref{D.1.6} as well. Where it allows a Majorana spinor, its condition differs from the one with $B'$ only by a phase and a relative factor between the two chiralities.}
+
+A spinor in four dimensions can thus be reduced in two ways, by reality or by chirality, and we impose one of the two conditions at a time. The conditions are $\psi^*=B'\psi$ and $\psi=\Gamma_{(4)}\psi$, and written out they are
+\begin{equation*}
+	\begin{aligned}
+	\text{reality:}\quad\begin{pmatrix}\psi_{++}^*\\\psi_{+-}^*\\\psi_{-+}^*\\\psi_{--}^*\end{pmatrix}&=\begin{pmatrix}0&1&0&0\\1&0&0&0\\0&0&0&1\\0&0&1&0\end{pmatrix}\begin{pmatrix}\psi_{++}\\\psi_{+-}\\\psi_{-+}\\\psi_{--}\end{pmatrix}=\begin{pmatrix}\psi_{+-}\\\psi_{++}\\\psi_{--}\\\psi_{-+}\end{pmatrix} &&\Longrightarrow\quad \begin{matrix}\psi_{+-}=\psi_{++}^*\\\psi_{-+}=\psi_{--}^*\end{matrix} \:,\\[6pt]
+	\text{chirality:}\quad\begin{pmatrix}\psi_{++}\\\psi_{+-}\\\psi_{-+}\\\psi_{--}\end{pmatrix}&=\begin{pmatrix}1&0&0&0\\0&-1&0&0\\0&0&-1&0\\0&0&0&1\end{pmatrix}\begin{pmatrix}\psi_{++}\\\psi_{+-}\\\psi_{-+}\\\psi_{--}\end{pmatrix}=\begin{pmatrix}\psi_{++}\\-\psi_{+-}\\-\psi_{-+}\\\psi_{--}\end{pmatrix} &&\Longrightarrow\quad \begin{matrix}\psi_{+-}=0\\\psi_{-+}=0\end{matrix} \:.
+	\end{aligned}
+\end{equation*}
+That the second condition holds in every frame can also be seen from the form of the matrices. Every $\Gamma^\mu$ changes one of the two signs, so a product $\Gamma^\mu\Gamma^\nu$ changes both or neither, and a Lorentz transformation does not mix the outer components with the middle ones,
+\begin{equation*}
+	\renewcommand{\arraystretch}{1.1}
+	S\psi=\begin{pmatrix}\ast&0&0&\ast\\0&\ast&\ast&0\\0&\ast&\ast&0\\\ast&0&0&\ast\end{pmatrix}\begin{pmatrix}\psi_{++}\\\psi_{+-}\\\psi_{-+}\\\psi_{--}\end{pmatrix} \:.
+\end{equation*}
+Each condition leaves two of the four complex components free. We call them $\chi_1$ and $\chi_2$ and write $\psi_{\rm M}$ for the Majorana spinor and $\psi_{\rm W}$ for the Weyl spinor,
+\begin{equation}
+	\renewcommand{\arraystretch}{1.15}
+	\underbrace{\psi=\begin{pmatrix}\psi_{++}\\\psi_{+-}\\\psi_{-+}\\\psi_{--}\end{pmatrix}}_{\text{Dirac: 8 real components}} \::\qquad
+	\underbrace{\psi_{\rm M}=\begin{pmatrix}\chi_1\\\chi_1^*\\\chi_2^*\\\chi_2\end{pmatrix}}_{\text{only reality: 4}}
+	\qquad\text{or}\qquad
+	\underbrace{\psi_{\rm W}=\begin{pmatrix}\chi_1\\0\\0\\\chi_2\end{pmatrix}}_{\text{only chirality: 4}} \:. \label{D.1.9}
+\end{equation}
+The two contain the same four real numbers, because the two middle components of $\psi_{\rm M}$ only repeat the outer ones. If we remove them, the Weyl spinor remains, and if we add the complex conjugates to the Weyl spinor, we are back at the Majorana spinor,
+\begin{equation*}
+	\renewcommand{\arraystretch}{1.15}
+	\tfrac12\bigl(1+\Gamma_{(4)}\bigr)\psi_{\rm M}=\begin{pmatrix}\chi_1\\0\\0\\\chi_2\end{pmatrix}=\psi_{\rm W} \:,\qquad
+	\psi_{\rm W}+B'^*\psi_{\rm W}^*=\begin{pmatrix}\chi_1\\0\\0\\\chi_2\end{pmatrix}+\begin{pmatrix}0\\\chi_1^*\\\chi_2^*\\0\end{pmatrix}=\psi_{\rm M} \:.
+\end{equation*}
+This is a change of notation and not a second condition. If both conditions were imposed, nothing would be left, since $\psi_{++}^*=\psi_{+-}=0$ and $\psi_{--}^*=\psi_{-+}=0$. The smallest spinor in four dimensions therefore has 4 real components, and one may write it in either form.
+
+The Majorana form is a set of real numbers in a suitable basis. We change the basis with a matrix $M$,
+\begin{equation*}
+	\xi=M\psi_{\rm M}=\frac{1}{\sqrt2}\begin{pmatrix}1&1&0&0\\-\mi&\mi&0&0\\0&0&1&1\\0&0&-\mi&\mi\end{pmatrix}\psi_{\rm M}
+	=\sqrt2\begin{pmatrix}\operatorname{Re}\chi_1\\\operatorname{Im}\chi_1\\\operatorname{Re}\chi_2\\-\operatorname{Im}\chi_2\end{pmatrix} \:.
+\end{equation*}
+The condition is now $\xi^*=\xi$, and the matrices $M\Gamma^\mu M^{-1}$, which we again call $\Gamma^\mu$, are real,
+\begin{equation}
+	\Gamma^0=\begin{pmatrix}0&1\\-1&0\end{pmatrix} ,\quad
+	\Gamma^1=\begin{pmatrix}0&1\\1&0\end{pmatrix} ,\quad
+	\Gamma^2=\begin{pmatrix}\sigma_3&0\\0&-\sigma_3\end{pmatrix} ,\quad
+	\Gamma^3=\begin{pmatrix}-\sigma_1&0\\0&\sigma_1\end{pmatrix} . \label{D.1.10}
+\end{equation}
+This is the Majorana basis of chapters~\hyperref[cha:12]{12} and~\hyperref[cha:13]{13}, where the conjugate spinor is $\bar\psi=\psi^{\mathrm T}C$ with $C=\Gamma^0$. The matrix $\Gamma^0$ is antisymmetric and the $\Gamma^i$ are symmetric.
+
+In other dimensions only the number of real and imaginary matrices is different. In three dimensions $\Gamma^0$, $\Gamma^1$ and $\Gamma^2$ are real $2\times2$ matrices, so $B=1$ and the smallest spinor has 2 real components. In five dimensions $\Gamma^4=\Gamma_{(4)}$ is added to \eqref{D.1.2}. It is real, but $B'\Gamma^4B'^{-1}=-\Gamma^4$, so $B'$ no longer treats all matrices alike. This leaves $B=\Gamma^3$ with $B^*B=-1$. Neither condition is possible, and the smallest spinor is the Dirac spinor with 8 real components. For all dimensions
+\begin{equation}
+	\begin{aligned}
+		D=2k,\ 2k+1:&\qquad B=\Gamma^3\Gamma^5\cdots\Gamma^{2k-1} \:, &\qquad B^*B&=(-1)^{k(k-1)/2} \:,\\
+		D=2k:&\qquad B'=\Gamma^0\Gamma^1\,\Gamma^2\Gamma^4\cdots\Gamma^{2k-2} \:, & B'^*B'&=(-1)^{(k-1)(k-2)/2} \:,
+	\end{aligned} \label{D.1.11}
+\end{equation}
+and a real spinor exists if one of the two signs is $+1$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In the plane $(0,1)$ both matrices are real, and every further plane adds one real matrix, with $\sigma_1$, and one imaginary matrix, with $\sigma_2$. So $k-1$ matrices are imaginary, $B$ is their product, and $B'$ is the product of the $k+1$ real ones. A matrix $\Gamma^\mu$ anticommutes with all factors except itself, which gives
+		\begin{align*}
+			B\Gamma^\mu B^{-1}&=\begin{cases}(-1)^{k-1}\,\Gamma^\mu&\Gamma^\mu\ \text{real}\\(-1)^{k-2}\,\Gamma^\mu&\Gamma^\mu\ \text{imaginary}\end{cases}\ \Biggr\}=(-1)^{k-1}\,\Gamma^{\mu*} \:,\\
+			B'\Gamma^\mu B'^{-1}&=\begin{cases}(-1)^{k}\,\Gamma^\mu&\Gamma^\mu\ \text{real}\\(-1)^{k+1}\,\Gamma^\mu&\Gamma^\mu\ \text{imaginary}\end{cases}\ \Biggr\}=(-1)^{k}\,\Gamma^{\mu*} \:.
+		\end{align*}
+		For $D=2k+1$ the additional matrix $\Gamma^{2k}=\Gamma_{(2k)}$ is real and anticommutes with all the others, so $B\Gamma^{2k}B^{-1}=(-1)^{k-1}\Gamma^{2k}$ has the same sign as the first line, whereas $B'\Gamma^{2k}B'^{-1}=(-1)^{k+1}\Gamma^{2k}$ has the opposite sign to the second. Only $B$ remains.
+
+		For anticommuting matrices $(M_1\cdots M_n)^2=(-1)^{n(n-1)/2}M_1^2\cdots M_n^2$, and all squares are 1 except $(\Gamma^0)^2=-1$. With $B^*=(-1)^{k-1}B$ and $B'^*=B'$,
+		\begin{align*}
+			B^*B&=(-1)^{k-1}\,(-1)^{(k-1)(k-2)/2}=(-1)^{k(k-1)/2} \:,\\
+			B'^*B'&=-(-1)^{(k+1)k/2}=(-1)^{(k-1)(k-2)/2} \:. \qedhere
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent Chirality and reality can hold together only if $\psi^*$ has the same chirality as $\psi$. The matrix $B$ in \eqref{D.1.11} contains one factor from every plane except the first, so conjugation reverses the $k-1$ signs $s_1,\dots,s_{k-1}$ and leaves $s_0$ unchanged. The product of all signs is then multiplied by $(-1)^{k-1}$, and the chiralities agree for odd $k$, in $D=2,6,10$. In ten dimensions $B^*B=1$ as well, so both conditions are possible and the 64 components are halved twice, $64\to32\to16$. This Majorana--Weyl spinor is the $\mathbf{16}$ of the superstring. In six dimensions both signs in \eqref{D.1.11} are $-1$, and only chirality is left, $16\to8$. Nothing smaller exists, since the spinors of one chirality are irreducible and only complex conjugation can still relate their components. Table~\ref{tab:D.1} contains all cases up to $D=11$.\footnote{The same table is derived in J. Polchinski, \emph{String Theory}, vol.~2, appendix~B.1, and in D. Z. Freedman and A. Van Proeyen, \emph{Supergravity} (Cambridge University Press, 2012), section~3.3.}
+
+\begin{table}[htbp]
+	\caption{The smallest spinor in $D$ dimensions. Every possible condition halves the number of real components of the Dirac spinor. The brackets in $D=4$ and $D=8$ mean that either of the two conditions can be imposed but not both.}
+	\label{tab:D.1}
+	\centering
+	\setlength{\tabcolsep}{7pt}
+	\begin{tabular}[c]{lcccccccccc}
+		\hline\hline
+		$\vphantom{\Big[}D$ & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 \\
+		\hline
+		$\vphantom{\Big[}$Dirac spinor, $2\cdot2^k$ & 4 & 4 & 8 & 8 & 16 & 16 & 32 & 32 & 64 & 64 \\
+		$B^*B$ & $+$ & $+$ & $-$ & $-$ & $-$ & $-$ & $+$ & $+$ & $+$ & $+$ \\
+		$B'^*B'$ & $+$ & & $+$ & & $-$ & & $-$ & & $+$ & \\[3pt]
+		Chirality & $\frac12$ & & $(\frac12)$ & & $\frac12$ & & $(\frac12)$ & & $\frac12$ & \\[3pt]
+		Reality & $\frac12$ & $\frac12$ & $(\frac12)$ & & & & $(\frac12)$ & $\frac12$ & $\frac12$ & $\frac12$ \\[4pt]
+		\hline
+		$\vphantom{\Big[}$Smallest spinor & 1 & 2 & 4 & 8 & 8 & 16 & 16 & 16 & 16 & 32 \\
+		\hline\hline
+	\end{tabular}
+\end{table}
+
+\section{The Number of Supersymmetries} \label{sec:D.2}
+
+The supercharges $Q_\alpha$ form at least one spinor of the smallest size. A theory can have several of them, up to a total of 32 charges by the box before \eqref{12.1.1}, and they are written $Q_\alpha^I$ with $I=1,\dots,\mathcal N$. The two indices have different origins. The spacetime index $\alpha$ is a spinor index, and a Lorentz transformation acts on it by \eqref{D.1.3}. The internal index $I$ numbers the copies, and a Lorentz transformation does not see it. The charges are therefore best written as a rectangular matrix, with a row for each $\alpha$ and a column for each $I$. For $\mathcal N=4$ in four dimensions, in a Majorana basis,
+\begin{equation}
+	\renewcommand{\arraystretch}{1.25}
+	Q'=S\begin{pmatrix}Q_1^1&Q_1^2&Q_1^3&Q_1^4\\Q_2^1&Q_2^2&Q_2^3&Q_2^4\\Q_3^1&Q_3^2&Q_3^3&Q_3^4\\Q_4^1&Q_4^2&Q_4^3&Q_4^4\end{pmatrix}O^{\mathrm T} \:,\qquad
+	Q'^{\,I}_\alpha=S_{\alpha\beta}\,O^{IJ}\,Q^J_\beta \:. \label{D.2.1}
+\end{equation}
+A Lorentz transformation $S$ acts from the left, and a rotation $O$ of the copies into each other acts from the right (Figure~\ref{fig:D.1}). The two commute, because $(SQ)O^{\mathrm T}=S(QO^{\mathrm T})$. A symmetry that acts on the index $I$ is an R-symmetry. The real matrices $O$ are only a part of it, the rotations $SO(4)$, since here they act on both chiralities in the same way.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.74\textwidth]{figure/fig_D_1.pdf}
+	\caption{The 16 supercharges of $\mathcal N=4$ in four dimensions. The Lorentz transformation $S$ mixes the four entries of a column, in every column in the same way. The internal rotation $O$ mixes the four entries of a row, in every row in the same way.}
+	\label{fig:D.1}
+\end{figure}
+
+The number of supercharges is the number of entries of this matrix,
+\begin{equation}
+	n_Q=\mathcal N\times(\text{real components of the smallest spinor}) \:. \label{D.2.2}
+\end{equation}
+For the D3-branes and for the Type I string this gives the same number in two ways,
+\begin{equation*}
+	\begin{array}{llcccccl}
+		\text{D3-branes,}&D=4:&\underbrace{\,8\,}_{\text{Dirac}}&\xrightarrow{\ \text{reality or chirality}\ }&\underbrace{\,4\,}_{\text{smallest}}&\xrightarrow{\ \times\,\mathcal N=4\ }&\underbrace{\,16\,}_{n_Q}&\:,\\[14pt]
+		\text{Type I,}&D=10:&\underbrace{\,64\,}_{\text{Dirac}}&\xrightarrow{\ \text{reality and chirality}\ }&\underbrace{\,16\,}_{\text{smallest}}&\xrightarrow{\ \times\,\mathcal N=1\ }&\underbrace{\,16\,}_{n_Q}&\:.
+	\end{array}
+\end{equation*}
+The two are related, because the charges of the D3-branes also form one Majorana--Weyl spinor in ten dimensions. The index $I$ appears when six dimensions are compact or transverse to the branes. A rotation of these six directions is no longer a Lorentz transformation, so what was a single spinor index becomes the pair $(\alpha,I)$. This is the content of \eqref{13.7.10}. In the form with two-component Weyl spinors, the charges are a $2\times4$ matrix of complex numbers,
+\begin{equation}
+	\renewcommand{\arraystretch}{1.25}
+	q=\begin{pmatrix}q_1^1&q_1^2&q_1^3&q_1^4\\q_2^1&q_2^2&q_2^3&q_2^4\end{pmatrix} \:,\qquad
+	q'=s\,q\,U^{\mathrm T} \:, \label{D.2.3}
+\end{equation}
+where the $2\times2$ matrix $s$ is the Lorentz transformation of a Weyl spinor and $U$ is an $SU(4)$ matrix. This is the $(\mathbf2,\mathbf4)$, and $q^*$ is the $(\mathbf2',\overline{\mathbf4})$. The R-symmetry $SU(4)$ is the group $SO(6)$ of rotations of the six directions in its action on spinors. A dimensional reduction thus changes $\mathcal N$, from 1 to 4 in this example, whereas $n_Q$ stays the same. Table~\ref{tab:D.2} contains the values of $\mathcal N$ for 16 and 32 supercharges.
+
+\begin{table}[htbp]
+	\caption{The number $\mathcal N$ for the 32 supercharges of the Type II theories and for 16 supercharges, after reduction from ten dimensions to $D$. For $D=11$ the 32 charges are those of eleven-dimensional supergravity.}
+	\label{tab:D.2}
+	\centering
+	\setlength{\tabcolsep}{5.5pt}
+	\begin{tabular}[c]{lcccccccccc}
+		\hline\hline
+		$\vphantom{\Big[}D$ & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 \\
+		\hline
+		$\vphantom{\Big[}$Smallest spinor & 1 & 2 & 4 & 8 & 8 & 16 & 16 & 16 & 16 & 32 \\
+		$\mathcal N$ for $n_Q=16$ & $(8,8)$ & 8 & 4 & 2 & $(1,1)$ & 1 & 1 & 1 & $(1,0)$ & \\
+		$\mathcal N$ for $n_Q=32$ & $(16,16)$ & 16 & 8 & 4 & $(2,2)$ & 2 & 2 & 2 & $(1,1)$, $(2,0)$ & 1 \\[3pt]
+		\hline\hline
+	\end{tabular}
+\end{table}
+
+In $D=2,6,10$ the number $\mathcal N$ is a pair. The conjugate of a Weyl spinor has the same chirality there, so there are two different smallest spinors, and one counts the copies of each. The IIA theory has one $\mathbf{16}$ and one $\mathbf{16}'$ and is $(1,1)$, the IIB theory has two $\mathbf{16}$'s and is $(2,0)$, and the heterotic and Type I theories are $(1,0)$. In $D=4$ and $D=8$ the conjugate of a Weyl spinor has the opposite chirality. Every charge of one chirality is then accompanied by one of the other, and a single number is enough.
+
+Two conventions have to be kept in mind when numbers are compared. In $D=5,6,7$, where every choice has $B^*B=-1$, two spinors can satisfy a reality condition together,
+\begin{equation*}
+	\psi_1^*=B\psi_2 \:,\qquad \psi_2^*=-B\psi_1 \qquad\Longrightarrow\qquad \psi_1=B^*\psi_2^*=-B^*B\,\psi_1=\psi_1 \:.
+\end{equation*}
+The pair has as many real components as one spinor without the condition, so nothing becomes smaller. Some authors count the two members of the pair separately, however, and call $\mathcal N=2$ what is $\mathcal N=1$ in Table~\ref{tab:D.2}. The second convention concerns conformal theories. There $\mathcal N$ counts only the charges $Q$ whose anticommutator is the momentum. The other 16 charges in \eqref{13.7.17} are not included, so the $\mathcal N=4$ theory has 32 supercharges in total.
+
+With several copies the algebra is a matrix in both indices. In a Majorana basis $Q^\dagger=Q$, and in four dimensions
+\begin{equation}
+	\{Q^I_\alpha,Q^J_\beta\}=2\delta^{IJ}P_\mu(\Gamma^\mu\Gamma^0)_{\alpha\beta}+2Z^{IJ}(\Gamma^0)_{\alpha\beta} \:. \label{D.2.4}
+\end{equation}
+The first term is \eqref{11.6.23} once for every copy. A more general symmetric matrix in the place of $\delta^{IJ}$ has to be positive, because the masses are, and it becomes $\delta^{IJ}$ in a suitable basis of the copies. The charges $Z^{IJ}$ stand between different copies. The left-hand side is symmetric under $(\alpha,I)\leftrightarrow(\beta,J)$ and $\Gamma^0$ is antisymmetric, so $Z^{IJ}=-Z^{JI}$, and such a charge exists only for $\mathcal N\geq2$.\footnote{A second set of charges comes with the matrix $(\Gamma^1\Gamma^2\Gamma^3)_{\alpha\beta}$, which is also antisymmetric. If the charges with $\Gamma^0$ are electric, these are magnetic.} For $\mathcal N=2$, $Z^{12}=Z$ and a particle at rest, $P_0=-M$, the $8\times8$ matrix consists of $4\times4$ blocks,
+\begin{equation}
+	\{Q,Q^{\mathrm T}\}=2\begin{pmatrix}M&Z\,\Gamma^0\\-Z\,\Gamma^0&M\end{pmatrix} \:,\qquad \text{eigenvalues}\quad 2(M\pm\lvert Z\rvert) \:, \label{D.2.5}
+\end{equation}
+where each eigenvalue occurs four times. This has the form of \eqref{11.6.25}, where the momentum $k_R$ in the compact directions takes the place of $Z$. The bound $M\geq\lvert Z\rvert$ and the states at $M=\lvert Z\rvert$, which are annihilated by half of the supercharges, are the BPS bound and the BPS states of section~\hyperref[sec:11.6]{11.6}. In ten dimensions the two copies of the Type II theories are $Q$ and $\tilde Q$, and the charges of the D-branes in \eqref{13.2.9c} fill the blocks between them.
+
+\section{Superspace} \label{sec:D.3}
+
+A theory that is invariant under translations is formulated in a space with the coordinates $x^\mu$, on which the generators $P_\mu$ act as shifts. Supersymmetry adds the generators $Q_\alpha$, and each of them can be given a coordinate $\theta^\alpha$ that it shifts. The parameters of supersymmetry anticommute, and therefore the coordinates anticommute too,
+\begin{equation}
+	\theta^\alpha\theta^\beta=-\theta^\beta\theta^\alpha \:,\qquad (\theta^\alpha)^2=0 \:. \label{D.3.1}
+\end{equation}
+The number of fermionic dimensions is thus the number $n_Q$ of supercharges. For $\mathcal N=1$ in four dimensions there are four real $\theta^\alpha$, which form a Majorana spinor, and for $\mathcal N=4$ there would be 16. The space with the coordinates $(x^\mu,\theta^\alpha)$ is called superspace, and the coordinates $(z,\theta)$ of section~\hyperref[sec:12.3]{12.3} are an example with one $\theta$ and its conjugate.
+
+A function on superspace, a superfield, is a power series in $\theta$ that ends, because no $\theta^\alpha$ can occur twice. The smallest case has only the time $t$ and one real $\theta$,
+\begin{equation}
+	\Phi(t,\theta)=A(t)+\mi\theta\psi(t) \:, \label{D.3.2}
+\end{equation}
+and contains a boson $A$ and a fermion $\psi$. The factor $\mi$ makes the second term real, since conjugation reverses the order of anticommuting quantities, $(\theta\psi)^*=\psi\theta=-\theta\psi$. With $n$ coordinates every $\theta^\alpha$ is either present in a term or not, so there are $2^n$ terms. In a commuting superfield the terms with an even number $p$ of $\theta$'s have bosonic coefficients and the others fermionic ones. The two kinds are equally many, because $\sum_p(-1)^p\binom np=(1-1)^n=0$.
+
+For $\mathcal N=1$ in four dimensions, $n=4$, the 16 terms are
+\begin{equation}
+	\begin{gathered}
+		\Phi(x,\theta)=A+\mi\bar\theta\psi+\Bigl(\mi\bar\theta\theta\,F_1+\bar\theta\,\Gamma_{(4)}\theta\,F_2+\bar\theta\,\Gamma^\mu\Gamma_{(4)}\theta\,V_\mu\Bigr)+\bar\theta\theta\,\bar\theta\lambda+(\bar\theta\theta)^2G \:,\\[6pt]
+		\begin{array}{ccccccccccc}
+			2^4&=&\underbrace{\ 1\ \vphantom{1_1}}_{A}&+&\underbrace{\ 4\ \vphantom{1_1}}_{\psi}&+&\underbrace{\ 1+1+4\ \vphantom{1_1}}_{F_1,\ F_2,\ V_\mu}&+&\underbrace{\ 4\ \vphantom{1_1}}_{\lambda}&+&\underbrace{\ 1\ \vphantom{1_1}}_{G}
+		\end{array}
+	\end{gathered} \label{D.3.3}
+\end{equation}
+where all components are real functions of $x$. A Lorentz transformation $\Lambda$ acts on both kinds of coordinates, $x\to\Lambda x$ and $\theta\to S\theta$, and it leaves the superfield unchanged, $\Phi'(\Lambda x,S\theta)=\Phi(x,\theta)$. Each term is therefore a scalar as a whole, and this determines what the components are: $A$, $F_1$, $F_2$ and $G$ are scalars, $V_\mu$ is a vector, and $\psi$ and $\lambda$ are Majorana spinors. There are $1+6+1=8$ real bosonic and $4+4=8$ real fermionic functions. The vector with a single $\Gamma$ matrix is absent, because
+\begin{equation}
+	\bar\theta\,\Gamma^\mu\theta=\theta^{\mathrm T}(C\Gamma^\mu)\theta=0 \:,\qquad (C\Gamma^\mu)^{\mathrm T}=C\Gamma^\mu \:. \label{D.3.4}
+\end{equation}
+The matrices $C\Gamma^\mu$ are symmetric, whereas the product of two $\theta$'s is antisymmetric.
+
+What transformations does this space have?\footnote{The construction follows I. L. Buchbinder and S. M. Kuzenko, \emph{Ideas and Methods of Supersymmetry and Supergravity} (IOP Publishing, 1998), section~2.0, where it is carried out with two-component spinors.} The Lorentz transformations act on $x$ and $\theta$, but the translations $x^\mu\to x^\mu+a^\mu$ act only on $x$. A translation cannot also change $\theta$. The linear change $\delta\theta=a_\mu\Gamma^\mu(h_0+\mi h_1\Gamma_{(4)})\theta$ with real $h_0$ and $h_1$ would be compatible with Lorentz invariance, but two translations $a$ and $b$ have to commute, and $(h_0^2+h_1^2)\,a_\mu b_\nu[\Gamma^\mu,\Gamma^\nu]\,\theta=0$ requires $h_0=h_1=0$. It is then natural to admit shifts of $\theta$ as well,
+\begin{equation*}
+	\theta\to\theta+\epsilon \:,
+\end{equation*}
+with a constant anticommuting spinor $\epsilon$. The coordinate $x^\mu$ may change at the same time. The change $\delta x^\mu$ is a real commuting vector and linear in $\epsilon$, so it contains an odd number of $\theta$'s. By \eqref{13.7.4} two supersymmetry transformations combine to a displacement, so $\epsilon_1\epsilon_2$, and with it $\epsilon\theta$, has the dimension of a length. A term with three $\theta$'s would need a dimensional constant, and the algebra contains none. Among the bilinears $\epsilon^{\mathrm T}M\theta$ there are two vectors,
+\begin{equation}
+	\delta\theta=\epsilon \:,\qquad \delta x^\mu=-\mi c_1\,\bar\epsilon\,\Gamma^\mu\theta+c_2\,\bar\epsilon\,\Gamma^\mu\Gamma_{(4)}\theta \:, \label{D.3.5}
+\end{equation}
+with real constants $c_1$ and $c_2$. The second term could be absorbed by a change of coordinates. The matrix $C\Gamma^\mu\Gamma_{(4)}$ is antisymmetric, so $\bar\theta\,\Gamma^\mu\Gamma_{(4)}\epsilon=\bar\epsilon\,\Gamma^\mu\Gamma_{(4)}\theta$, and
+\begin{equation*}
+	x'^\mu=x^\mu-\frac{c_2}2\,\bar\theta\,\Gamma^\mu\Gamma_{(4)}\theta \qquad\Longrightarrow\qquad \delta x'^\mu=\delta x^\mu-c_2\,\bar\epsilon\,\Gamma^\mu\Gamma_{(4)}\theta=-\mi c_1\,\bar\epsilon\,\Gamma^\mu\theta \:.
+\end{equation*}
+The first term cannot be absorbed, because the only candidate $\bar\theta\,\Gamma^\mu\theta$ is zero by \eqref{D.3.4}. The size of $c_1$ is a normalization of the coordinates, since $\theta\to r\theta$ and $\epsilon\to r\epsilon$ change $c_1\to r^2c_1$, and its sign follows from the positivity of the energy. With $c_1=1$,
+\begin{equation}
+	\delta\theta=\epsilon \:,\qquad \delta x^\mu=-\mi\,\bar\epsilon\,\Gamma^\mu\theta \:. \label{D.3.6}
+\end{equation}
+
+The generators are the first-order terms of the power series. For a translation, $f(x+a)=(1+\mi a^\mu P_\mu+\cdots)f$ with $P_\mu=-\mi\partial_\mu$. For the shift \eqref{D.3.6} we write in the same way
+\begin{equation}
+	\Phi(x+\delta x,\theta+\epsilon)=\Phi+\epsilon^\alpha\frac{\partial\Phi}{\partial\theta^\alpha}-\mi\,\bar\epsilon\,\Gamma^\mu\theta\,\partial_\mu\Phi+\cdots=(1+\bar\epsilon Q+\cdots)\Phi \:, \label{D.3.7}
+\end{equation}
+and because $\bar\epsilon Q=\epsilon^{\mathrm T}\Gamma^0Q$ and $(\Gamma^0)^2=-1$, the generator is
+\begin{equation}
+	Q=-\Gamma^0\frac{\partial}{\partial\theta}-\mi\,\Gamma^\mu\theta\,\partial_\mu \:. \label{D.3.8}
+\end{equation}
+Its anticommutator is\footnote{The operators $P_\mu$ and $Q_\alpha$ here act on functions. For a field operator, $[P_\mu,\Phi]=\mi\partial_\mu\Phi$ as in section~\hyperref[sec:13.7]{13.7} and $[\bar\epsilon Q,\Phi]=-\bar\epsilon Q\,\Phi$, where on the right $Q$ is \eqref{D.3.8}. The minus signs account for the reversed order of two successive transformations, and the algebra is the same.}
+\begin{equation}
+	\{Q_\alpha,Q_\beta\}=2P_\mu(\Gamma^\mu\Gamma^0)_{\alpha\beta} \:,\qquad [P_\mu,Q_\alpha]=0 \:. \label{D.3.9}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We write \eqref{D.3.8} with its indices and use $\bigl\{\partial/\partial\theta^\gamma,\theta^\delta\bigr\}=\delta_\gamma^\delta$. The derivatives anticommute with each other, and so do the $\theta$'s, so only the mixed terms contribute:
+		\begin{align*}
+			\{Q_\alpha,Q_\beta\}&=\mi\,\Gamma^0_{\alpha\gamma}\,\Gamma^\mu_{\beta\delta}\Bigl\{\frac{\partial}{\partial\theta^\gamma},\theta^\delta\Bigr\}\partial_\mu+\mi\,\Gamma^\mu_{\alpha\delta}\,\Gamma^0_{\beta\gamma}\Bigl\{\theta^\delta,\frac{\partial}{\partial\theta^\gamma}\Bigr\}\partial_\mu\\
+			&=\mi\bigl(\Gamma^0\Gamma^{\mu\mathrm T}+\Gamma^\mu\Gamma^{0\mathrm T}\bigr)_{\alpha\beta}\,\partial_\mu
+			\eqs{1}-2\mi\,(\Gamma^\mu\Gamma^0)_{\alpha\beta}\,\partial_\mu
+			=2P_\mu(\Gamma^\mu\Gamma^0)_{\alpha\beta} \:. \qedhere
+		\end{align*}
+		At (1), $\Gamma^{0\mathrm T}=-\Gamma^0$. Since $C\Gamma^\mu=\Gamma^0\Gamma^\mu$ is symmetric, $\Gamma^0\Gamma^\mu=\Gamma^{\mu\mathrm T}\Gamma^{0\mathrm T}=-\Gamma^{\mu\mathrm T}\Gamma^0$, and therefore
+		\begin{equation*}
+			\Gamma^\mu\Gamma^0=-\Gamma^0(\Gamma^0\Gamma^\mu)\Gamma^0=\Gamma^0(\Gamma^{\mu\mathrm T}\Gamma^0)\Gamma^0=-\Gamma^0\Gamma^{\mu\mathrm T} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent This is the algebra \eqref{11.6.23} without the charges of the compact directions. It has not been assumed but follows from \eqref{D.3.6}, and the symmetry of $C\Gamma^\mu$ is essential for it. With the antisymmetric matrix $C\Gamma^\mu\Gamma_{(4)}$ in its place the two terms would cancel. For general $c_1$ the right-hand side is $2c_1P_\mu\Gamma^\mu\Gamma^0$, which for a particle at rest is $2c_1M$. The left-hand side with $\alpha=\beta$ is $2Q_\alpha^2\geq0$ for a Hermitian charge, so the masses are positive only for $c_1>0$. For $c_1=0$ all charges would be zero.
+
+Could another generator appear on the right-hand side?\footnote{Buchbinder and Kuzenko, section~2.2.1, give the argument for two-component spinors.} The anticommutator is a symmetric $4\times4$ matrix with 10 independent entries, and the symmetric matrices are the four $\Gamma^\mu\Gamma^0$ and the six $\Gamma^{\mu\nu}\Gamma^0$ with $\Gamma^{\mu\nu}=\frac12[\Gamma^\mu,\Gamma^\nu]$. A rotation transforms the coefficients as a vector and as an antisymmetric tensor, and the Poincar\'e group has one generator of each kind, the momentum $P_\mu$ and the generator $L_{\mu\nu}$ of the Lorentz transformations. The second is excluded by the translations. All $Q_\alpha$ commute with $P_\lambda$, so their anticommutator commutes with it too, but $[P_\lambda,L_{\mu\nu}]\neq0$. Of the generators only the momentum remains. A constant tensor in the place of $L_{\mu\nu}$ is the charge of an extended object, as for the D-branes in \eqref{13.2.9c}.
+
+\section{Shifts and Integrals} \label{sec:D.4}
+
+A translation of $x$ and a shift of $\theta$ look alike in \eqref{D.3.7}, but they do different things. We compare them for the superfield \eqref{D.3.2}. The two power series are
+\begin{equation}
+	\renewcommand{\arraystretch}{1.5}
+	\begin{array}{l@{\qquad}l}
+		t\to t+a: & A(t+a)=A+a\dot A+\tfrac12a^2\ddot A+\cdots \:,\\
+		\theta\to\theta+\epsilon: & \Phi(t,\theta+\epsilon)=A+\mi\theta\psi+\mi\epsilon\psi \:.
+	\end{array} \label{D.4.1}
+\end{equation}
+The first has infinitely many terms, and its sum is the value of $A$ at another time. The second ends after the first order, and $t$ is still the same. The shift has changed the components, $A\to A+\mi\epsilon\psi$. By \eqref{D.3.6} the shift also comes with a change of $t$. In one dimension $\bar\epsilon\,\Gamma^0\theta=\epsilon\,\Gamma^0\Gamma^0\theta=-\epsilon\theta$, so $\delta t=\mi\epsilon\theta$, but
+\begin{equation}
+	(\epsilon\theta)^2=0 \qquad\Longrightarrow\qquad A(t+\mi\epsilon\theta)=A(t)+\mi\epsilon\theta\,\dot A(t) \label{D.4.2}
+\end{equation}
+exactly. The right-hand side contains only $A$ and its derivative at the time $t$. A translation leads to another point of space or time, whereas a supersymmetry transformation remains at the same point and mixes the fields there.
+
+The mixing follows from the generator \eqref{D.3.8}, which for one $\theta$ is $\bar\epsilon Q=\epsilon(\partial_\theta+\mi\theta\partial_t)$. On the superfield
+\begin{equation}
+	\epsilon(\partial_\theta+\mi\theta\partial_t)(A+\mi\theta\psi)=\mi\epsilon\psi+\mi\theta\,(-\epsilon\dot A) \qquad\Longrightarrow\qquad \delta A=\mi\epsilon\psi \:,\quad \delta\psi=-\epsilon\dot A \:. \label{D.4.3}
+\end{equation}
+The boson receives the fermion from the shift of $\theta$, and the fermion receives $\dot A$ from the change of $t$ (Figure~\ref{fig:D.2}). On the world-sheet the transformations \eqref{12.3.14} have this form for $h=0$ and constant $\eta$. Two of them in different order do not give the same result,
+\begin{equation}
+	[\delta_1,\delta_2]A=\mi\epsilon_2\,\delta_1\psi-\mi\epsilon_1\,\delta_2\psi=-\mi\epsilon_2\epsilon_1\dot A+\mi\epsilon_1\epsilon_2\dot A=2\mi\epsilon_1\epsilon_2\,\dot A \:, \label{D.4.4}
+\end{equation}
+and the same holds for $\psi$. This is \eqref{13.7.4} with $v^0=2\mi\epsilon_1\epsilon_2$. Without the parameters it says that $Q^2=\mi\partial_t=H$. A single $Q$ does not move a point, but it is a square root of the generator of an ordinary translation, here of the time.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.84\textwidth]{figure/fig_D_2.pdf}
+	\caption{Left: a translation replaces the value of $A$ at $t$ by the value at another point $t+a$. Right: a shift of $\theta$ changes $A$ and $\psi$ at the same $t$ into each other, with the slope $\dot A$ at this point. The line for $\psi$ is only symbolic, since an anticommuting field has no numerical values.}
+	\label{fig:D.2}
+\end{figure}
+
+Two properties of every supersymmetric spectrum follow at once. The charges commute with $P_\mu$ and therefore with $P^2=-M^2$, so the states that they transform into each other have the same mass. On states of energy $E>0$ the relation $Q^2=E$ means that $Q$ takes a bosonic state to a fermionic one and that a second $Q$ leads back. There are then as many fermionic as bosonic states. Only a state with $E=0$, such as a vacuum with $Q\lvert0\rangle=0$, can be without a partner.
+
+To write an action in superspace one needs an integral over $\theta$. An integral $\int_a^b\dif x\,f(x)$ collects the values of $f$ at all points between $a$ and $b$. The coordinate $\theta$ takes no numerical values, since a number with $\theta^2=0$ is zero. Two values of $\theta$ cannot be ordered, there are no points between them, and an integral over $\theta$ has no limits.\footnote{Complex numbers are not ordered either, but there a path of numerical values leads from one point to another, and one integrates along the path.} Of the properties of $\int_{-\infty}^\infty\dif x\,f(x)$ two can be kept, linearity and invariance under a shift of the variable. In section~\hyperref[sec:12.3]{12.3} these two fixed the integral over one $\theta$ up to its normalization, $\int\dif\theta\,(f_0+\theta f_1)=f_1$. For several coordinates the integrals are carried out one after the other, and each removes one $\theta$. Only the last term of the power series is left. For \eqref{D.3.3},
+\begin{equation}
+	\int\dif^4\theta\;\Phi(x,\theta)\propto G(x) \:. \label{D.4.5}
+\end{equation}
+
+This last term is special under supersymmetry. The derivative $\partial/\partial\theta$ in \eqref{D.3.8} lowers the number of $\theta$'s, so the last term of $\bar\epsilon Q\Phi$ can come only from $-\mi\bar\epsilon\,\Gamma^\mu\theta\,\partial_\mu\Phi$, which is a total derivative,
+\begin{equation}
+	\delta G=\frac{\mi}{4}\,\partial_\mu\bigl(\bar\epsilon\,\Gamma^\mu\lambda\bigr) \qquad\Longrightarrow\qquad \delta\int\dif^4x\,\dif^4\theta\;\Phi=0 \:. \label{D.4.6}
+\end{equation}
+A product of superfields is again a superfield, because $Q$ is a first-order derivative and obeys the product rule. Any such product, integrated over superspace, is therefore a supersymmetric action, and the invariance need not be checked field by field as for \eqref{13.7.3}.
+
+For the superfield \eqref{D.3.2} the action must contain $\dot A^2$. The derivative $\dot\Phi$ is a superfield. Another one is $\mathcal D\Phi$ with $\mathcal D=\partial_\theta-\mi\theta\partial_t$, the counterpart of $D_\theta$ in \eqref{12.3.3}. It obeys $\{\mathcal D,Q\}=\mi\partial_t-\mi\partial_t=0$, so $\mathcal D\Phi$ transforms like $\Phi$. Their product gives
+\begin{equation}
+	\bm S=\frac{\mi}{2}\int\dif t\,\dif\theta\;\dot\Phi\,\mathcal D\Phi=\int\dif t\,\Bigl(\frac12\dot A^2+\frac{\mi}{2}\psi\dot\psi\Bigr) \:. \label{D.4.7}
+\end{equation}
+These are the kinetic terms of a boson and a fermion on a line, and the integral over $\theta$ has fixed their relative coefficient.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $\dot\Phi=\dot A+\mi\theta\dot\psi$ and $\mathcal D\Phi=\mi\psi-\mi\theta\dot A$ the product is
+		\begin{align*}
+			\dot\Phi\,\mathcal D\Phi&=\mi\dot A\psi-\mi\dot A\,\theta\dot A+\mi\theta\dot\psi\,\mi\psi
+			=\mi\dot A\psi+\theta\bigl(-\mi\dot A^2-\dot\psi\psi\bigr) \:.
+		\end{align*}
+		The term $\theta\dot\psi\,\theta\dot A$ is zero because $\theta^2=0$. The integral over $\theta$ takes the coefficient of $\theta$, and $\dot\psi\psi=-\psi\dot\psi$:
+		\begin{equation*}
+			\bm S=\frac{\mi}{2}\int\dif t\,\bigl(-\mi\dot A^2-\dot\psi\psi\bigr)=\int\dif t\,\Bigl(\frac12\dot A^2+\frac{\mi}{2}\psi\dot\psi\Bigr) \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent One can confirm the coefficient in components. If it were $c$ instead of $\frac{\mi}2$, the variation \eqref{D.4.3} would give
+\begin{equation}
+	\delta\Bigl(\frac12\dot A^2+c\,\psi\dot\psi\Bigr)=\mi\dot A\,\epsilon\dot\psi-c\,\epsilon\dot A\,\dot\psi-c\,\psi\epsilon\ddot A=(\mi-c)\,\dot A\,\epsilon\dot\psi+c\,\ddot A\,\epsilon\psi \:, \label{D.4.8}
+\end{equation}
+and this is a total derivative, $\frac{\mi}2\frac{\dif}{\dif t}(\dot A\,\epsilon\psi)$, only for $c=\frac{\mi}2$.
+
+The $\mathcal N=4$ theory is nevertheless written in components, as in \eqref{13.7.6}. One reason is the size of its superfields, which with 16 coordinates have $2^{16}=65\,536$ components, far more than the fields \eqref{13.7.1}. The other reason is that the components of a superfield obey the algebra \eqref{D.3.9} as arbitrary functions, before any field equation is used, and as functions the bosons and fermions of \eqref{13.7.1} are not equally many. The gauge field has $4-1=3$ of them, since a gauge transformation removes one, and with six scalars this gives 9, whereas four Majorana spinors have 16. The transformations \eqref{13.7.3} accordingly combine to a translation of $\lambda$ only if $\lambda$ satisfies its field equation. In a gauge theory with $\mathcal N=1$ an additional field without particles, the component $G$ of \eqref{D.3.3}, makes up the difference, $3+1=4$. For $\mathcal N=4$ no finite set of such fields is known, and a counting argument excludes it within the usual framework.\footnote{W. Siegel and M. Ro\v cek, Phys. Lett. B105 (1981) 275.} Superfields can still be used for an $\mathcal N=1$ part of the symmetry. Section~\hyperref[sec:13.6]{13.6} does this for the theory on D-strings, which also has 16 supercharges. Six of its scalars form three such superfields $\Phi^i$ with the superpotential $\operatorname{Tr}(\Phi^1[\Phi^2,\Phi^3])$, and only 4 of the 16 supersymmetries are visible in the action.

@@ -1,7 +1,7 @@
 \providecommand{\slashed}[1]{\not{#1}}
 \chapter{\texorpdfstring{D-Branes}{13 D-Branes}} \label{cha:13}
 
-In chapter~\hyperref[cha:8]{8} we compactified string theory on a torus and found several effects that exist only for strings. Two of them stood out: closed oriented strings have a T-duality, and D-branes appear when we take $R \to 0$ in the open string theory. Supersymmetry adds much more to both. In the bosonic string a D-brane is a hyperplane on which open strings end. It has a tension, and massless open strings describe its motion, but nothing told us what kind of object it is. In the superstring there is an answer. D-branes turn out to be BPS states, massive objects that keep half of the supersymmetry, and they carry Ramond--Ramond (R--R) charges, which no state of a string carries (section~\hyperref[sec:12.1]{12.1}).
+In chapter~\hyperref[cha:8]{8} we compactified string theory on a torus and found several effects that exist only for strings. Two of them stood out: closed oriented strings have a T-duality, and D-branes appear when we take $R \to 0$ in the open string theory. Supersymmetry adds much more to both. In the bosonic string a D-brane is a hyperplane on which open strings end. It came in as a boundary condition, but momentum leaves a string at a fixed end (section~\hyperref[sec:1.2]{1.2}) and is conserved only if the hyperplane takes it up, so a D-brane must carry momentum and energy and have an action of its own. It has a tension, and massless open strings describe its motion, but nothing told us what kind of object it is. In the superstring there is an answer. D-branes turn out to be BPS states, massive objects that keep half of the supersymmetry, and they carry Ramond--Ramond (R--R) charges, which no state of a string carries (section~\hyperref[sec:12.1]{12.1}).
 
 These two properties belong together, because for a state that keeps part of the supersymmetry the charge determines the mass. T-duality shows which D-branes exist in the Type II theories and which supersymmetries they keep (sections~\hyperref[sec:13.1]{13.1} and \hyperref[sec:13.2]{13.2}). Their tension and their charge then follow from the exchange of closed strings between two of them (section~\hyperref[sec:13.3]{13.3}). We will also argue that Type I, IIA and IIB are not separate theories. They are different states of one underlying theory, and this theory has further states with general configurations of D-branes in them. So far all our D-branes were parallel and had the same dimension, and now we want to drop this restriction. For such configurations we ask how supersymmetry is broken, what the spectrum and the effective action of strings stretched between different D-branes are, and how D-branes scatter and form bound states (sections~\hyperref[sec:13.4]{13.4} to \hyperref[sec:13.6]{13.6}). The open strings on $N$ coincident D3-branes are a gauge theory at low energy, and for large $gN$ the same branes curve the spacetime around them (sections~\hyperref[sec:13.7]{13.7} and \hyperref[sec:13.8]{13.8}). This chapter still uses only string perturbation theory, but in the next one many of its results help us to understand the strongly coupled theory.
 
@@ -902,7 +902,8 @@ We obtained the charges \eqref{13.3.7} by a completely different route, and it i
 
 \subsection*{D-Brane Actions}
 
-A D-brane couples to the NS--NS closed string fields through the Dirac--Born--Infeld action that we know from the bosonic string:
+
+The boundary term of an open string that ends on a D-brane cancels only against the variation of an action of the brane (section~\hyperref[sec:8.7]{8.7}). This is the Dirac--Born--Infeld action that we know from the bosonic string, and through it the brane also couples to the NS--NS closed string fields:
 \begin{equation}
 	S_{\mathrm{D}p} = -\mu_p\int \dif^{p+1}\xi\,\operatorname{Tr}\Bigl(\me^{-\Phi}\bigl[-\det(G_{ab} + B_{ab} + 2\pi\alpha' F_{ab})\bigr]^{1/2}\Bigr) \:, \label{13.3.14}
 \end{equation}
@@ -1142,6 +1143,45 @@ The Yang--Mills coupling on the D$p$-brane follows when we expand the action \eq
 	\end{tabular}
 \end{center}
 For $p>3$ the gauge theory is only a low energy description, and at the string scale the massive open strings replace it. The quantum corrections for $p=3$ are the subject of section~\hyperref[sec:13.7]{13.7}.
+
+With the tension and the coupling we can also say how far a brane gives way when a string pulls on it. We let one F-string end on a D3-brane at right angles, along one of the transverse directions $X$. We take $p=3$ because the field on the brane is then the Coulomb field of ordinary electrodynamics; for other $p>2$ the fields fall off as $r^{2-p}$, where $r$ is the distance from the end along the brane. The string pulls on one point of the brane with its tension $1/2\pi\alpha'$, and the brane is drawn out towards the string into the shape
+\begin{equation*}
+	X(r)=\frac{\pi g\alpha'}{r} \:.
+\end{equation*}
+The momentum that the string passes to the brane does not set it in motion here. It flows outward along the brane, and through every sphere around the end passes $4\pi r^2\,\tau_3\,\lvert X'(r)\rvert=1/2\pi\alpha'$. The end of the string is also a unit electric charge for the gauge field, through the term $\int_{\partial M}A_{\textit 1}$. With the coupling \eqref{13.3.25} its potential obeys $2\pi\alpha'A_0=\pm X$, with the sign fixed by the orientation of the string, so the electric potential and the shape of the brane are the same function. The energy of the two fields outside a radius $r_0$ is
+\begin{equation*}
+	E(r>r_0)=\frac{X(r_0)}{2\pi\alpha'} \:,
+\end{equation*}
+the tension of the string times the length of this part of the spike. The brane that is drawn out into a thin spike \emph{is} the string (Figure~\ref{fig:13.3act}).\footnote{C. G. Callan and J. M. Maldacena, Nucl. Phys. B513 (1998) 198; G. W. Gibbons, Nucl. Phys. B514 (1998) 603.}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For static fields the terms of \eqref{13.3.14} quadratic in $X$ and $A_0$, with \eqref{13.3.25}, and the unit charge give
+		\begin{equation*}
+			\tau_3\,\nabla^2X=-\frac{1}{2\pi\alpha'}\,\delta^3(\xi) \:,\qquad \nabla^2A_0=\mp g_{\mathrm D3}^2\,\delta^3(\xi) \:,\qquad g_{\mathrm D3}^2=\frac{1}{(2\pi\alpha')^2\tau_3}=2\pi g \:.
+		\end{equation*}
+		The source of $X$ is that of the wave equation of the brane in section~\hyperref[sec:8.7]{8.7}, with $\partial_\sigma X/\partial_\tau X^0=1$. Since $\nabla^2(1/r)=-4\pi\,\delta^3(\xi)$ and, by \eqref{13.3.23}, $\tau_3=1/g(2\pi)^3\alpha'^2$,
+		\begin{equation*}
+			X=\frac{1}{8\pi^2\alpha'\tau_3\,r}=\frac{\pi g\alpha'}{r} \:,\qquad 2\pi\alpha'A_0=\pm 2\pi\alpha'\,\frac{g}{2r}=\pm X \:.
+		\end{equation*}
+		The two fields contribute equally to the energy,
+		\begin{align*}
+			E(r>r_0)&=\frac{\tau_3}{2}\int_{r>r_0}\dif^3\xi\,\bigl[(\nabla X)^2+(2\pi\alpha'\nabla A_0)^2\bigr]
+			=4\pi\tau_3\int_{r_0}^\infty\dif r\,r^2\Bigl(\frac{\pi g\alpha'}{r^2}\Bigr)^2\\
+			&=\frac{4\pi^3g^2\alpha'^2\tau_3}{r_0}=\frac{g}{2r_0}=\frac{X(r_0)}{2\pi\alpha'} \:. \qedhere
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.84\textwidth]{figure/fig_13_3act.pdf}\\
+		\caption{(a) A string that ends on a rigid plane passes momentum into its end, and nothing there takes it up. (b) A D3-brane takes it up and is drawn out into the spike $X=\pi g\alpha'/r$, which continues as the string. One direction of the brane is not drawn.}\label{fig:13.3act}
+	\end{center}
+\end{figure}
+\noindent The same solution holds for the full action \eqref{13.3.14}. Since $\nabla X=\pm2\pi\alpha'\nabla A_0$, the two fields cancel under the square root,
+\begin{equation*}
+	-\det(\eta_{ab}+\partial_aX\,\partial_bX+2\pi\alpha'F_{ab})=1+(\nabla X)^2-(2\pi\alpha'\nabla A_0)^2=1 \:,
+\end{equation*}
+and the equations of the full action reduce to the linear ones. This action neglects derivatives of $F_{ab}$ and of $\partial_aX$, which is justified for $r\gg\alpha'^{1/2}$, whereas the thin part of the spike lies at smaller $r$. But the solution keeps half of the supersymmetries of the brane, and to lowest order in the string coupling it also satisfies the equations that include the higher derivatives.\footnote{L. Thorlacius, Phys. Rev. Lett. 80 (1998) 1588.} The string requires that the brane has an action, and this action in turn contains the string. We can even leave out the pull of the string and ask only for the supersymmetric solution with a unit charge. It is $X=\pm2\pi\alpha'A_0$, and its spike has the energy $1/2\pi\alpha'$ per unit length, the tension of the F-string.
 
 Next we want the relation between $\kappa$, $g_{\mathrm{YM}}$ and $\alpha'$ in the Type I theory. It is tempting to set $p = 9$ and read off $g_{\mathrm{YM}}$ from $g_{\mathrm{D}p}$, but this is not quite correct. We obtained $g_{\mathrm{D}p}$ in a theory that is locally oriented, and in the Type I theory some more factors of 2 appear. We could do the string calculation again. Instead we use T-duality, which is a longer way around but may teach us more. The Type I theory on a torus is T-dual to D-branes and orientifold planes in a Type II bulk, where \eqref{13.3.22} and \eqref{13.3.25} hold. The factors of 2 come from the images of the D-branes and from the volume of the orientifold.
 
@@ -3219,7 +3259,7 @@ Each end of the string can lie on any of the $N$ branes, so every state in \eqre
 
 At energies $E\ll\alpha'^{-1/2}$ these fields form a theory by themselves. The massive open strings cannot be produced, and their exchange gives only corrections suppressed by powers of $\alpha'E^2$. The closed strings decouple as well. Their coupling $\kappa\sim g\alpha'^2$ of \eqref{13.3.22} has $[\kappa]=\text{length}^4$, so the amplitude to emit a graviton from the branes is suppressed by $\kappa E^4\sim g(\alpha'E^2)^2$. The low energy theory is thus a four-dimensional field theory of the matrices \eqref{13.7.1}, without gravity.
 
-This theory is supersymmetric, because the branes leave the 16 supersymmetries \eqref{13.2.5} unbroken. A Weyl spinor in four dimensions has four real components, so these are $16/4=4$ spinors of supercharges. The number of such spinors is written $\mathcal N$, and the theory has $\mathcal N=4$ supersymmetry.
+This theory is supersymmetric, because the branes leave the 16 supersymmetries \eqref{13.2.5} unbroken. A Weyl spinor in four dimensions has four real components, so these are $16/4=4$ spinors of supercharges. The number of such spinors is written $\mathcal N$ (appendix~\hyperref[sec:D.2]{D.2}), and the theory has $\mathcal N=4$ supersymmetry.
 
 \subsection*{Ten-Dimensional Super-Yang--Mills Theory}
 

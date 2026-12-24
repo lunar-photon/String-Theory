@@ -7,7 +7,7 @@
 
 Chapter~\hyperref[cha:13]{13} ended with two descriptions of $N$ coincident D3-branes. For a small 't~Hooft coupling $\lambda=g_{\rm YM}^2N=4\pi gN$ the branes are surfaces in flat space, and the massless open strings on them are the fields of the $\mathcal N=4$ super-Yang--Mills theory, a gauge theory in four dimensions without gravity. For $1\ll\lambda\ll N$ the tension and the charge of the branes curve the ten-dimensional spacetime, and closed strings move in this background. The gauge theory also exists at large $\lambda$, where its perturbation series cannot be used, and it remained open what it becomes there. Maldacena's answer is that the gauge theory is the theory of the closed strings in the curved spacetime close to the branes, for any values of $\lambda$ and $N$. This spacetime is the product of an anti-de Sitter space and a five-sphere, and since the gauge theory is a conformal field theory, the equivalence is called the AdS/CFT correspondence.
 
-The correspondence is useful because its two sides are simple in opposite ranges of $\lambda$. The spacetime has the radius $L=\lambda^{1/4}\alpha'^{1/2}$, so for $\lambda\gg1$, where the gauge theory is strongly coupled, it is weakly curved, and for $N\gg\lambda$ the strings in it reduce to classical fields. A question about a strongly coupled quantum theory can then be answered by solving classical field equations. We first follow the argument that leads from the branes to the correspondence. It identifies the two theories but does not say which field in the curved spacetime belongs to which operator of the gauge theory or how correlation functions are calculated, so we determine these rules next. With them we find the force between two charges at strong coupling, the entropy of the gauge theory at finite temperature, and the energies of excited strings.
+The correspondence is useful because its two sides are simple in opposite ranges of $\lambda$. The spacetime has the radius $L=\lambda^{1/4}\alpha'^{1/2}$, so for $\lambda\gg1$, where the gauge theory is strongly coupled, it is weakly curved, and for $N\gg\lambda$ the strings in it reduce to classical fields. A question about a strongly coupled quantum theory can then be answered by solving classical field equations. We first follow the argument that leads from the branes to the correspondence. It identifies the two theories but does not say which field in the curved spacetime belongs to which operator of the gauge theory or how correlation functions are calculated, so we determine these rules next. With them we find the force between two charges at strong coupling, the entropy of the gauge theory at finite temperature, the entropy of a region of space in the vacuum, and the energies of excited strings.
 
 \section{The Correspondence} \label{sec:15.1}
 
@@ -1297,7 +1297,7 @@ The free energy also gives the entropy and the energy of the black hole,
 \begin{equation}
 	S=-\frac{\partial F_{\rm bh}}{\partial T}=\pi N^2\,\frac{\varrho_+^3}{L^3}=\frac{2\pi A_{\rm h}}{\kappa^2} \:, \qquad E-E_0=\frac{3N^2}{4R_{\rm s}}\,\frac{\varrho_+^2}{L^2}\Bigl(1+\frac{\varrho_+^2}{L^2}\Bigr) \:, \label{15.4.18}
 \end{equation}
-where $E_0$ is the energy of the ground state on the sphere, which is part of the free energy of both solutions.\footnote{For free fields the zero-point energies give $3(N^2-1)/16R_{\rm s}$, and the action \eqref{15.4.15} with the boundary terms that make it finite gives $3N^2/16R_{\rm s}$: V. Balasubramanian and P. Kraus, Commun. Math. Phys. 208 (1999) 413. A finite local counterterm, the integral of $R^2$, shifts $E_0$ by any multiple of $1/R_{\rm s}$.} The area law \eqref{15.4.8} is now derived from the action for these black holes.\footnote{The complete spacetime of the large black hole contains a second outside region with its own boundary. It has been proposed that it describes two copies of the gauge theory in the state $\lvert\Psi\rangle=Z^{-1/2}\sum_n\me^{-E_n/2T}\lvert n\rangle\lvert n\rangle^*$: J. Maldacena, JHEP 04 (2003) 021. The density matrix of one copy, $\operatorname{Tr}_2\lvert\Psi\rangle\langle\Psi\rvert=\me^{-\mathcal H/T}/Z$, is thermal, and $S$ measures the entanglement of the two copies.} At $T_{\rm c}$ the entropy jumps from order $N^0$ to $\pi N^2$, so the transition is of first order, with the latent heat $T_{\rm c}\,\pi N^2=3N^2/2R_{\rm s}$.
+where $E_0$ is the energy of the ground state on the sphere, which is part of the free energy of both solutions.\footnote{For free fields the zero-point energies give $3(N^2-1)/16R_{\rm s}$, and the action \eqref{15.4.15} with the boundary terms that make it finite gives $3N^2/16R_{\rm s}$: V. Balasubramanian and P. Kraus, Commun. Math. Phys. 208 (1999) 413. A finite local counterterm, the integral of $R^2$, shifts $E_0$ by any multiple of $1/R_{\rm s}$.} The area law \eqref{15.4.8} is now derived from the action for these black holes. At $T_{\rm c}$ the entropy jumps from order $N^0$ to $\pi N^2$, so the transition is of first order, with the latent heat $T_{\rm c}\,\pi N^2=3N^2/2R_{\rm s}$.
 
 \begin{tcolorbox}[breakable]
 	\begin{proof}
@@ -1379,11 +1379,257 @@ because the phase cancels in the adjoint representation and all fields stay peri
 	\langle WW^\dagger\rangle\sim\begin{cases}1 & \text{(black hole, deconfined)} \:,\\ 1/N^2 & \text{(thermal AdS, confined)} \:.\end{cases}
 \end{equation*}
 
-In the confined phase the traces of the gauge theory are thus the closed strings in $\mathrm{AdS}_5\times S^5$. For the massless strings the correspondence between the two is known in detail, but most of the traces belong to excited strings, for which we have only the estimate $\Delta\simeq2\,n^{1/2}\lambda^{1/4}$ of \eqref{15.2.22}. It does not tell which trace belongs to which oscillation, or how a string is built from the fields of the gauge theory. This requires the spectrum of the string in $\mathrm{AdS}_5\times S^5$, which in flat space was found in section~\hyperref[sec:1.3]{\ref*{sec:1.3}} by quantization in light-cone gauge.
+In the deconfined phase the entropy of the gauge theory is the area of a horizon, and in the confined phase there is neither a horizon nor an entropy of order $N^2$. The ground state has no entropy at all, as long as we have access to the whole space. But the fields in one part of space are correlated with the fields outside, so an observer who can measure only in this part finds a mixed state even in the vacuum. If the area law is more than a property of black holes, the entropy of this state should be an area as well, in a spacetime without a horizon.
+
+\section{Entanglement Entropy} \label{sec:15.6}
+
+The large black hole of section~\hyperref[sec:15.4]{\ref*{sec:15.4}} already contains an example of such an entropy. Its complete spacetime has a second outside region with its own boundary, and no signal can pass from one outside region to the other. Maldacena proposed that this spacetime describes two copies of the gauge theory in the state\footnote{J. Maldacena, JHEP 04 (2003) 021.}
+\begin{equation}
+	\lvert\Psi\rangle=Z^{-1/2}\sum_n\me^{-E_n/2T}\,\lvert n\rangle\,\lvert n\rangle^* \:, \label{15.6.1}
+\end{equation}
+where $\lvert n\rangle$ is the state of the first copy with the energy $E_n$ and $\lvert n\rangle^*$ is its complex conjugate in the second. The copies do not interact, but they are entangled, because if the first is in the state $n$, so is the second. An observer who measures only in the first copy has to sum over the states of the second and finds the density matrix
+\begin{equation*}
+	\operatorname{Tr}_2\lvert\Psi\rangle\langle\Psi\rvert=\frac1Z\sum_n\me^{-E_n/T}\,\lvert n\rangle\langle n\rvert=\frac{\me^{-\mathcal H/T}}Z \:.
+\end{equation*}
+This is the thermal state, and its entropy is \eqref{15.4.18}. The two copies together are in the single state $\lvert\Psi\rangle$ and have no entropy. The area of the horizon thus measures the entanglement between the two outside regions.
+
+In the same way we can separate two parts of one space. Let $A$ be a region of space at a fixed time, for example an interval or a ball, and $B$ the rest of space. If the gauge theory is in the state $\lvert\Psi\rangle$, every measurement in $A$ is described by the density matrix of $A$, and this matrix has an entropy,
+\begin{equation}
+	\rho_A=\operatorname{Tr}_B\lvert\Psi\rangle\langle\Psi\rvert \:, \qquad S_A=-\operatorname{Tr}\rho_A\ln\rho_A \:, \label{15.6.2}
+\end{equation}
+where $\operatorname{Tr}_B$ sums over the states of the fields in $B$.\footnote{In a gauge theory Gauss's law relates the fields on the two sides of the edge of $A$, so the states of the whole are not products of states of $A$ and of $B$, and the trace needs a prescription at the edge. Different prescriptions change $S_A$ only by terms on the edge: H. Casini, M. Huerta and J. A. Rosabal, Phys. Rev. D89 (2014) 085012.} The entropy $S_A$ is called the \textbf{entanglement entropy} of $A$. For the thermal state $-\ln\rho=(\mathcal H-F)/T$, and \eqref{15.6.2} is the usual entropy $(E-F)/T$.
+
+The smallest example is a pair of spins in the singlet state. If $A$ is the first spin,
+\begin{equation*}
+	\lvert\Psi\rangle=\frac1{\sqrt2}\bigl(\lvert\uparrow\rangle\lvert\downarrow\rangle-\lvert\downarrow\rangle\lvert\uparrow\rangle\bigr) \:, \qquad \rho_A=\frac12\bigl(\lvert\uparrow\rangle\langle\uparrow\rvert+\lvert\downarrow\rangle\langle\downarrow\rvert\bigr) \:, \qquad S_A=-2\cdot\frac12\ln\frac12=\ln2 \:.
+\end{equation*}
+The state of the pair is known completely, and yet nothing is known about the first spin alone. Its entropy $\ln2$ is the largest that a system with two states can have. The second spin has the same entropy, and this holds for any two parts of a system in a pure state. With the states $\lvert a\rangle$ of $A$, $\lvert b\rangle$ of $B$ and the coefficients $\psi_{ab}$ as a matrix $\psi$,
+\begin{equation}
+	\lvert\Psi\rangle=\sum_{a,b}\psi_{ab}\,\lvert a\rangle\lvert b\rangle \quad\Longrightarrow\quad \rho_A=\psi\psi^\dagger \:, \quad \rho_B=(\psi^\dagger\psi)^T \quad\Longrightarrow\quad S_A=S_B \:, \label{15.6.3}
+\end{equation}
+since $\psi\psi^\dagger$ and $\psi^\dagger\psi$ have the same nonzero eigenvalues.
+
+In the vacuum this excludes an entropy proportional to the volume as in \eqref{15.4.9}, which would be finite for a ball and infinite for the rest of space. What $A$ and $B$ have in common is the edge between them. Srednicki concluded that $S_A$ should be proportional to the area of the edge, and he confirmed it numerically for a free scalar field.\footnote{M. Srednicki, Phys. Rev. Lett. 71 (1993) 666.} The correlations across the edge are strongest between points that are close to each other, so $S_A$ depends on the shortest distance $\varepsilon$ in the theory, and in four dimensions $S_A\propto{\rm area}/\varepsilon^2$. This area belongs to the space of the gauge theory, whereas the area of a horizon belongs to a space with gravity and one more dimension.
+
+\subsection*{An Interval in Two Dimensions}
+
+In two dimensions the edge consists of points only, and the entropy can be calculated from what we know about thermal states. Let $A$ be the interval $0<x<l$ of a line, for a conformal field theory with $c=\tilde c$ in its vacuum. With $u=x-t$ and $v=x+t$, the fields in $A$ at $t=0$ determine the fields at all points with $0<u,v<l$, because every signal through such a point also passes through $A$. A conformal transformation turns this region into a complete space with the coordinates $\hat u=\hat x-\hat t$ and $\hat v=\hat x+\hat t$,
+\begin{equation}
+	\me^{\hat u}=\frac u{l-u} \:, \qquad \me^{\hat v}=\frac v{l-v} \:, \qquad -\infty<\hat u,\hat v<\infty \:. \label{15.6.4}
+\end{equation}
+For an observer who uses the time $\hat t$ nothing exists outside $A$. An accelerated observer in flat space is in the same position and sees only one side of a horizon. In sections~\hyperref[sec:bh.1]{\ref*{sec:bh.1}} and~\hyperref[sec:bh.3]{\ref*{sec:bh.3}} the vacuum was a thermal state for such an observer, and an exponential function of this kind was the reason. Here the argument is the same. Since $u$ and $v$ do not change under $\hat u\to\hat u+2\pi\mi$ and $\hat v\to\hat v+2\pi\mi$, the correlation functions of the vacuum are periodic in imaginary time $\hat t$ with the period $2\pi$. The state $\rho_A$ is thus a thermal state for the time $\hat t$ with the temperature $1/2\pi$, and its entropy is that of a gas,\footnote{C. Holzhey, F. Larsen and F. Wilczek, Nucl. Phys. B424 (1994) 443; P. Calabrese and J. Cardy, J. Stat. Mech. 0406 (2004) P06002.}
+\begin{equation}
+	S_A=\frac c3\,\ln\frac l\varepsilon \:. \label{15.6.5}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		At $t=0$ we have $\hat x=\ln[x/(l-x)]$, and the ends of the interval lie at $\hat x=\pm\infty$. There are no distances shorter than $\varepsilon$, so we keep only $\varepsilon<x<l-\varepsilon$. In the coordinate $\hat x$ this piece has the length
+		\begin{equation*}
+			\int\dif\hat x=2\ln\frac{l-\varepsilon}\varepsilon\simeq2\ln\frac l\varepsilon \:.
+		\end{equation*}
+		By \eqref{bh.3.18} the waves that move in one direction have the energy density $\pi cT^2/12$. Their entropy density is
+		\begin{equation*}
+			\int_0^T\frac{\dif T'}{T'}\,\frac{\dif}{\dif T'}\Bigl(\frac{\pi c}{12}\,T'^2\Bigr)=\frac{\pi c}6\,T \:.
+		\end{equation*}
+		Both directions contribute, each with $T=1/2\pi$, and
+		\begin{equation*}
+			S_A=2\cdot\frac{\pi c}6\cdot\frac1{2\pi}\cdot2\ln\frac l\varepsilon=\frac c3\,\ln\frac l\varepsilon \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The logarithm shows where this entropy comes from,
+\begin{equation*}
+	S_A=2\cdot\frac c6\int_\varepsilon^l\frac{\dif s}s \:.
+\end{equation*}
+Each of the two ends contributes, and at each end the distances from $s$ to $2s$ contribute the same amount $(c/6)\ln2$ for every $s$ between $\varepsilon$ and $l$. In the vacuum of a conformal field theory no distance is special, so the fields on the two sides of an end are correlated at every scale in the same way. The theory itself enters only through $c$, which counts its fields.
+
+\subsection*{The Smallest Surface}
+
+The same number has a meaning in $\mathrm{AdS}_3$. We write $L$ for its radius as in $\mathrm{AdS}_5$, which was called $\ell$ in section~\hyperref[sec:bh.3]{\ref*{sec:bh.3}}. By \eqref{bh.3.19} the metric and the central charge are
+\begin{equation*}
+	\dif s^2=\frac{L^2}{z^2}\,(-\dif t^2+\dif x^2+\dif z^2) \:, \qquad c=\frac{3L}{2G_3} \:,
+\end{equation*}
+and the entropy \eqref{15.6.5} becomes
+\begin{equation}
+	S_A=\frac1{4G_3}\cdot2L\ln\frac l\varepsilon \:. \label{15.6.6}
+\end{equation}
+In three dimensions a horizon is a curve, and the entropy of a black hole is the length of this curve in units of $4G_3$. If \eqref{15.6.6} has the same origin, there should be a curve of the length $2L\ln(l/\varepsilon)$ that belongs to the interval. There is one, the shortest curve at $t=0$ that joins the two ends of the interval (Figure~\ref{fig:15.6a}(a)).
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $x=\frac l2+r\cos\theta$ and $z=r\sin\theta$ the metric at $t=0$ is
+		\begin{equation*}
+			\dif s^2=\frac{L^2}{z^2}\,(\dif x^2+\dif z^2)=\frac{L^2}{\sin^2\theta}\Bigl(\dif\theta^2+\frac{\dif r^2}{r^2}\Bigr) \:.
+		\end{equation*}
+		The curve starts and ends at $r=l/2$. A change of $r$ in between only makes it longer, so the shortest curve is the semicircle $r=l/2$. It reaches the height $z=\varepsilon$ at the angle $\theta_0$ with $\sin\theta_0=2\varepsilon/l$, and its length is
+		\begin{equation*}
+			L\int_{\theta_0}^{\pi-\theta_0}\frac{\dif\theta}{\sin\theta}=2L\ln\cot\frac{\theta_0}2\simeq2L\ln\frac l\varepsilon \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The two calculations also agree piece by piece. In section~\hyperref[sec:15.D]{\ref*{sec:15.D}} the coordinate $z$ was the length scale of the field theory at the boundary. A piece of the curve at the height $z\ll l$ has the length $L\,\dif z/z$ and contributes $L\,\dif z/4G_3z=(c/6)\,\dif z/z$ to the entropy, as the correlations at the distance $s=z$ do.
+
+From this example and from the area law of black holes Ryu and Takayanagi conjectured in 2006 a formula for every dimension. If the gauge theory is described by a classical and static spacetime,\footnote{S. Ryu and T. Takayanagi, Phys. Rev. Lett. 96 (2006) 181602 and JHEP 08 (2006) 045.}
+\begin{equation}
+	S_A=\frac{{\rm area}(\gamma_A)}{4G_{\rm N}}=\frac{2\pi\,{\rm area}(\gamma_A)}{\kappa^2} \:, \label{15.6.7}
+\end{equation}
+where $\gamma_A$ is the surface of smallest area at fixed time that ends on the edge of $A$. Like a horizon, $\gamma_A$ has one dimension less than space. The formula is the area law \eqref{15.4.8}, now for a surface that is chosen by the region and not by the gravitational field alone.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.86\textwidth]{figure/fig_15_6a.pdf}
+	\caption{Space at fixed time for a theory in two dimensions. (a) The surface $\gamma_A$ of an interval in the vacuum is a semicircle in the coordinates $x$ and $z$. (b) A black hole for a theory on a circle of the length $2\pi R$, with $2\pi RT=1.5$. Distances are distorted such that infinity is on the outer circle. The region $A$ is one third of the circle, and the horizon lies between $\gamma_A$ and $\gamma_B$.}
+	\label{fig:15.6a}
+\end{figure}
+
+If there is a horizon, the formula needs one more condition, namely that $A$ and $\gamma_A$ together are the complete boundary of a part $W_A$ of space. The case in which $A$ is all of the space of one copy shows why. This region has no edge, and the smallest surface without an edge would be no surface at all, with zero entropy. But behind the horizon space continues to the boundary of the second copy, so $W_A$ has to end at a surface between the two boundaries. The smallest one is the horizon, and \eqref{15.6.7} gives the entropy of the black hole.
+
+For a smaller region the condition excludes the space behind the horizon from $W_A$ as well, and Figure~\ref{fig:15.6a}(b) depicts the result. The surfaces $\gamma_A$ and $\gamma_B$ pass the horizon on different sides, so in general $S_A\neq S_B$. This is no contradiction to \eqref{15.6.3}, because one copy alone is not in a pure state. If $A$ is small, the smallest surface for $B$ even consists of two pieces, $\gamma_A$ and the horizon, and $S_B$ exceeds $S_A$ by the entropy of the black hole. In the vacuum there is no horizon, and $\gamma_A=\gamma_B$.
+
+The horizon should also produce the thermal entropy of a large region. We take an interval of the length $l$ on an infinite line at the temperature $T$. The formula then gives
+\begin{equation}
+	S_A=\frac c3\,\ln\frac{\sinh\pi Tl}{\pi T\varepsilon}\simeq\begin{cases}\dfrac c3\,\ln\dfrac l\varepsilon & (l\ll1/T) \:,\\[2ex] \dfrac{\pi c}3\,Tl+\dfrac c3\,\ln\dfrac1{2\pi T\varepsilon} & (l\gg1/T) \:.\end{cases} \label{15.6.8}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		By \eqref{bh.3.17} with $T_{\rm L}=T_{\rm R}=T$ and $t=0$, the black hole has the metric $L^2(\dif w^2+\dif y^2)/y^2$ in the coordinates
+		\begin{equation*}
+			w=f^{1/2}\,\me^{2\pi Tx} \:, \qquad y=\frac{r_0}r\,\me^{2\pi Tx} \:, \qquad r_0=2\pi TL^2 \:.
+		\end{equation*}
+		The cutoff $z=L^2/r=\varepsilon$ gives $w\simeq\me^{2\pi Tx}$ and $y=2\pi T\varepsilon\,\me^{2\pi Tx}$ at the ends of the interval. The shortest curve is again a semicircle. Its ends now have different heights $y_1$ and $y_2$, and with the horizontal distance $\Delta w$ its length is
+		\begin{equation*}
+			L\ln\frac{\Delta w}{y_1}+L\ln\frac{\Delta w}{y_2}=L\ln\frac{(\me^{2\pi Tl}-1)^2}{(2\pi T\varepsilon)^2\,\me^{2\pi Tl}}=2L\ln\frac{\sinh\pi Tl}{\pi T\varepsilon} \:.
+		\end{equation*}
+		With \eqref{15.6.7} and $L/4G_3=c/6$
+		\begin{equation*}
+			S_A=\frac c6\cdot2\ln\frac{\sinh\pi Tl}{\pi T\varepsilon}=\frac c3\,\ln\frac{\sinh\pi Tl}{\pi T\varepsilon} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent For a short interval the temperature plays no role. For a long one the first term is the entropy of the gas in the volume $l$, with the density $\pi cT/6$ for each direction, and the second term belongs to the two ends. The curve $\gamma_A$ shows the same two contributions. Over most of its length it follows the horizon, whose area is the thermal entropy, and at both ends it rises to the boundary. The field theory gives \eqref{15.6.8} as well, because at the boundary the change of coordinates is the conformal transformation $w=\me^{2\pi Tx}$, which makes a thermal state from the vacuum.
+
+\subsection*{Why an Area}
+
+For a black hole the area law follows from the action and its dependence on the period $1/T$ of imaginary time. A region has no temperature that could be varied. What takes its place is the power $n$ of the density matrix, and Lewkowycz and Maldacena showed how the theory with gravity describes it.\footnote{A. Lewkowycz and J. Maldacena, JHEP 08 (2013) 090.} For $\rho=\me^{-\mathcal H/T}/Z$ the power $\rho^n$ belongs to the period $n/T$, and for any density matrix
+\begin{equation}
+	S_A=-\frac{\partial}{\partial n}\ln\operatorname{Tr}\rho_A^n\,\Big|_{n=1} \:, \qquad \operatorname{Tr}\rho_A^n=\frac{Z_n}{Z_1^n} \:. \label{15.6.9}
+\end{equation}
+Here $Z_n$ is a path integral that is easiest to describe for $n=2$. The path integral over the imaginary times $\tau<0$ prepares the vacuum $\lvert\Psi\rangle$, and that over $\tau>0$ prepares $\langle\Psi\rvert$. The trace over $B$ joins the two halves along $B$ and leaves a cut along $A$, whose two sides are the two indices of $\rho_A$. For $\operatorname{Tr}\rho_A^2$ we take two copies of this space with a cut and join each side of the first cut to the opposite side of the second. A path around the edge of $A$ then runs through both copies before it closes, so the angle around the edge is $4\pi$. With $n$ copies it is $2\pi n$, and $Z_n$ is the partition function of the gauge theory on this space.
+
+For $N\to\infty$ and $\lambda\gg1$ the correspondence gives $Z_n=\me^{-I_n}$, where $I_n$ is the action of the classical solution whose boundary is the space with $n$ copies. The copies are equivalent, and the solution should not change when each of them is replaced by the next. We identify the points that this symmetry relates. The new space has the same boundary as the solution for $n=1$, but in its interior there is a surface $\gamma$, the set of the fixed points, around which the angle is only $2\pi/n$. The space is a cone there, like a black hole with the wrong period of $\tau$. For $n\to1$ only the tip of the cone changes the action, and its contribution is an area,
+\begin{equation}
+	I_n=n\,I_1+(n-1)\,\frac{{\rm area}(\gamma)}{4G_{\rm N}}+O\bigl((n-1)^2\bigr) \quad\Longrightarrow\quad S_A=\frac{{\rm area}(\gamma)}{4G_{\rm N}} \:. \label{15.6.10}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The solution with $n$ copies is smooth. Its action is therefore $I_n=n\,I'$, where $I'$ is the action of the space with the cone without a contribution from the tip. We round off the tip as in the box after \eqref{bh.1.7}. The angle is $2\pi/n$ in place of $2\pi\beta/\beta_{\rm h}$, so the curvature of the rounded tip adds
+		\begin{equation*}
+			-\frac1{16\pi G_{\rm N}}\cdot4\pi\Bigl(1-\frac1n\Bigr)\,{\rm area}(\gamma)=-\Bigl(1-\frac1n\Bigr)\frac{{\rm area}(\gamma)}{4G_{\rm N}} \:.
+		\end{equation*}
+		The rounded space has the same boundary as the solution for $n=1$ and differs from it by terms of order $n-1$. At a solution the action is stationary, so the action of the rounded space is
+		\begin{equation*}
+			I'-\Bigl(1-\frac1n\Bigr)\frac{{\rm area}(\gamma)}{4G_{\rm N}}=I_1+O\bigl((n-1)^2\bigr) \:.
+		\end{equation*}
+		We solve for $I'$ and insert it in $I_n=n\,I'$,
+		\begin{equation*}
+			I_n=n\,I_1+(n-1)\,\frac{{\rm area}(\gamma)}{4G_{\rm N}}+O\bigl((n-1)^2\bigr) \:.
+		\end{equation*}
+		Since $\ln\operatorname{Tr}\rho_A^n=-(I_n-n\,I_1)$, the first relation in \eqref{15.6.9} gives
+		\begin{equation*}
+			S_A=\frac{\partial}{\partial n}\,(I_n-n\,I_1)\,\Big|_{n=1}=\frac{{\rm area}(\gamma)}{4G_{\rm N}} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent If $A$ is the whole space at the temperature $T$, this is the calculation of section~\hyperref[sec:15.4]{\ref*{sec:15.4}}. The $n$ copies then form one circle of the length $n/T$. The solution is the black hole with the temperature $T/n$, and
+\begin{equation*}
+	I_n=\frac nT\,F\Bigl(\frac Tn\Bigr) \quad\Longrightarrow\quad S=\frac{\partial}{\partial n}\,(I_n-n\,I_1)\,\Big|_{n=1}=-\frac{\partial F}{\partial T} \:.
+\end{equation*}
+
+The position of $\gamma$ follows from the field equations, which a cone does not solve without a source. With the angle $2\pi/n$ the source is a brane on $\gamma$ with the tension $(1-1/n)/4G_{\rm N}$, just as a cosmic string in four dimensions reduces the angle around it. For $n\to1$ the brane is so light that it does not change the space. Its own action $(1-1/n)\,{\rm area}(\gamma)/4G_{\rm N}$ has to be stationary, so $\gamma$ is a surface of extremal area. If there are several such surfaces, each contributes to $Z_n$ with $\me^{-(n-1)\,{\rm area}(\gamma)/4G_{\rm N}}$, and for $n>1$ the smallest area dominates.
+
+The argument assumes that the symmetry between the copies is also a symmetry of the solution, and that $Z_n$ can be continued from the integers to values close to 1. With these two assumptions \eqref{15.6.7} follows from the correspondence for static spacetimes, for $\lambda\gg1$ and at leading order in $1/N$. In a spacetime that changes with time no choice of space at fixed time is preferred. A smallest area does not exist there either, because a surface that runs back and forth in nearly light-like directions has almost no area. Hubeny, Rangamani and Takayanagi proposed for this case a surface whose area is stationary in spacetime, and the argument with the $n$ copies has been extended to it.\footnote{V. E. Hubeny, M. Rangamani and T. Takayanagi, JHEP 07 (2007) 062; X. Dong, A. Lewkowycz and M. Rangamani, JHEP 11 (2016) 028.}
+
+In four dimensions the area of $\gamma_A$ has to contain Srednicki's area of the edge. Let $A$ be a ball of radius $R$ in the vacuum of the $\mathcal N=4$ theory. The surface $\gamma_A$ in $\mathrm{AdS}_5$ is the hemisphere $x^ix^i+z^2=R^2$, and with $\kappa_5^2$ from \eqref{15.4.15}
+\begin{equation}
+	S_A=\frac{2\pi\,{\rm area}(\gamma_A)}{\kappa_5^2}=N^2\Bigl[\frac{R^2}{\varepsilon^2}-\ln\frac{2R}\varepsilon-\frac12+\dots\Bigr] \:. \label{15.6.11}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With a unit vector $n^i$ we write $x^i=r\,n^i\cos\theta$ and $z=r\sin\theta$, where $0<\theta\le\pi/2$. At fixed time
+		\begin{equation*}
+			\dif s^2=\frac{L^2}{z^2}\,(\dif x^i\dif x^i+\dif z^2)=\frac{L^2}{\sin^2\theta}\Bigl(\dif\theta^2+\cos^2\theta\,\dif\Omega_2^2+\frac{\dif r^2}{r^2}\Bigr) \:.
+		\end{equation*}
+		As for the interval, a change of $r$ along the surface only increases the area, so the smallest surface is $r=R$. It starts at $z=\varepsilon$ with $\sin\theta_0=\varepsilon/R$, and
+		\begin{align*}
+			{\rm area}(\gamma_A)&=4\pi L^3\int_{\theta_0}^{\pi/2}\dif\theta\,\frac{\cos^2\theta}{\sin^3\theta}=2\pi L^3\Bigl[\frac{\cos\theta_0}{\sin^2\theta_0}-\ln\cot\frac{\theta_0}2\Bigr]\\
+			&=2\pi L^3\Bigl[\frac{R^2}{\varepsilon^2}-\ln\frac{2R}\varepsilon-\frac12+\dots\Bigr] \:.
+		\end{align*}
+		With $2\pi/\kappa_5^2=N^2/2\pi L^3$
+		\begin{equation*}
+			S_A=N^2\Bigl[\frac{R^2}{\varepsilon^2}-\ln\frac{2R}\varepsilon-\frac12+\dots\Bigr] \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The first term is $N^2\cdot4\pi R^2/4\pi\varepsilon^2$, the area of the sphere around the ball in units of the cutoff, for about $N^2$ fields. It comes from the part of $\gamma_A$ close to the boundary, at $z\sim\varepsilon$, and thus from the shortest correlations across the edge. If we replace $\varepsilon$ by $b\varepsilon$, this term and the constant change, but the coefficient of $\ln R$ remains $-N^2$. It is the only number in \eqref{15.6.11} that depends on the theory and not on the cutoff.
+
+For a ball in any conformal field theory in four dimensions the coefficient of the logarithm is $-4a$. Here $a$ is the coefficient of the Euler density in the trace of the stress tensor in curved space, normalized to $a=1/360$ for a real scalar field.\footnote{S. N. Solodukhin, Phys. Lett. B665 (2008) 305; H. Casini, M. Huerta and R. C. Myers, JHEP 05 (2011) 036.} The central charge $c$ has the same role in two dimensions, where the trace is \eqref{3.4.15}. The $\mathcal N=4$ theory has $N^2-1$ copies of six real scalars, of four Weyl spinors with $a=11/720$ and of a vector with $a=62/360$. Together they give $a=(N^2-1)/4$, and $-4a$ is the $-N^2$ of \eqref{15.6.11} for large $N$. Supersymmetry does not allow $a$ to depend on $\lambda$, and the logarithm therefore has the same coefficient at weak coupling.\footnote{A free Maxwell field without charges is an exception to the rule $-4a$. The coefficient has this value when the field couples to charges, however heavy they are: H. Casini, M. Huerta, J. M. Mag\'an and D. Pontello, Phys. Rev. D101 (2020) 065020.} The entropy \eqref{15.4.9} of the thermal state is not protected in this way and changes with $\lambda$.
+
+\subsection*{What a Region Knows about the Interior}
+
+A formula for the entropy of a region has to respect the inequalities that hold for all density matrices. One of them concerns three regions $A$, $B$ and $C$ without common points, where $B$ is no longer the rest of space. With $AB$ for the region that consists of $A$ and $B$,
+\begin{equation}
+	S_{AB}+S_{BC}\ge S_{ABC}+S_B \:. \label{15.6.12}
+\end{equation}
+This is \textbf{strong subadditivity}. The combination $S_A+S_B-S_{AB}$ is zero if $\rho_{AB}$ is a product of $\rho_A$ and $\rho_B$, and it measures the correlations between $A$ and $B$. By \eqref{15.6.12} the correlations of $A$ with $B$ and $C$ together are at least as strong as those with $B$ alone. The proof for density matrices is difficult and was found by Lieb and Ruskai in 1973, but for surfaces it takes one line.\footnote{E. H. Lieb and M. B. Ruskai, J. Math. Phys. 14 (1973) 1938; M. Headrick and T. Takayanagi, Phys. Rev. D76 (2007) 106013.}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.94\textwidth]{figure/fig_15_6b.pdf}
+	\caption{Strong subadditivity for three adjacent intervals in the vacuum. (a) The smallest surfaces for $AB$ and for $BC$. (b) The same curves, now colored as the boundary of the union of $W_{AB}$ and $W_{BC}$ (blue) and of their intersection (red). The first ends on the edge of $ABC$ and the second on the edge of $B$, so they are not shorter than the smallest surfaces for these regions (dashed).}
+	\label{fig:15.6b}
+\end{figure}
+
+The parts $W_{AB}$ and $W_{BC}$ of space in Figure~\ref{fig:15.6b}(a) overlap. Their union contains the region $ABC$ of the boundary and their intersection the region $B$. We cut $\gamma_{AB}$ and $\gamma_{BC}$ where they cross and assemble the pieces into two new surfaces, $\gamma_\cup$ around the union and $\gamma_\cap$ around the intersection. Then
+\begin{equation*}
+	{\rm area}(\gamma_{AB})+{\rm area}(\gamma_{BC})={\rm area}(\gamma_\cup)+{\rm area}(\gamma_\cap)\ge{\rm area}(\gamma_{ABC})+{\rm area}(\gamma_B) \:,
+\end{equation*}
+because $\gamma_\cup$ and $\gamma_\cap$ end on the edges of $ABC$ and $B$ but are in general not the smallest surfaces that do. For three adjacent intervals of the lengths $l_A$, $l_B$ and $l_C$ in the vacuum, \eqref{15.6.5} turns \eqref{15.6.12} into
+\begin{equation*}
+	(l_A+l_B)(l_B+l_C)-(l_A+l_B+l_C)\,l_B=l_Al_C\ge0 \:.
+\end{equation*}
+
+The proof uses the regions $W$ and not only the surfaces, which suggests that the whole of $W_A$ belongs to $A$. The area in \eqref{15.6.7} cannot show this. At order $N^2$ it is the same for two states that differ only by a few particles in the interior. At the next order, $N^0$, the argument with the $n$ copies includes the fluctuations of the fields around the classical solution, and\footnote{T. Faulkner, A. Lewkowycz and J. Maldacena, JHEP 11 (2013) 074.}
+\begin{equation}
+	S_A=\frac{{\rm area}(\gamma_A)}{4G_{\rm N}}+S_{W_A}+\dots \:, \label{15.6.13}
+\end{equation}
+where $S_{W_A}$ is the entanglement entropy of the fields in the interior, for the part $W_A$ of space. The dots are further terms of order $N^0$ on $\gamma_A$ itself, such as the change of its area by the quantum fluctuations. Measurements in $A$ can therefore detect a particle in $W_A$, while one beyond $\gamma_A$ reaches $A$ only through its gravitational field. At this order, measurements in $A$ distinguish two states exactly as well as measurements in $W_A$ do.\footnote{D. L. Jafferis, A. Lewkowycz, J. Maldacena and S. J. Suh, JHEP 06 (2016) 004.}
+
+This determines which fields the operators in $A$ can describe. We follow the argument of Dong, Harlow and Wall.\footnote{X. Dong, D. Harlow and A. C. Wall, Phys. Rev. Lett. 117 (2016) 021601. Beyond order $N^0$ the argument assumes that \eqref{15.6.13} holds for the surface that makes its right-hand side stationary.} Let $\phi$ be a hermitian operator made of the fields in $W_A$, including the gravitational field of the particles that it creates, and $X_B$ any operator of the gauge theory in $B$. The transformation $\me^{\mi\alpha\phi}$ changes nothing in $W_B$, so it does not change $\rho_B$ either. In every state with a few particles on the given geometry
+\begin{equation*}
+	\langle\me^{-\mi\alpha\phi}\,X_B\,\me^{\mi\alpha\phi}\rangle=\langle X_B\rangle \quad\Longrightarrow\quad \langle[\phi,X_B]\rangle=0 \:.
+\end{equation*}
+For two spins the meaning is familiar, since a matrix that commutes with $\sigma^1,\sigma^2,\sigma^3$ of the second spin acts only on the first. Here the commutator vanishes in these states and to this order in $1/N$, and within these limits every field in $W_A$ can be represented by operators in $A$, which commute with the operators in $B$. In section~\hyperref[sec:19.2]{\ref*{sec:19.2}} we use this property to show that string theory on AdS space has no global symmetries.
+
+The second term in \eqref{15.6.13} can also become as large as the first, and this happens for the radiation of section~\hyperref[sec:bh.3]{\ref*{sec:bh.3}}. Let a black hole in AdS space form from a pure state and evaporate, and let the radiation be collected in a separate system. With $A$ the whole space of the gauge theory, $S_A$ is then also the entropy of the radiation. When both terms are large, a surface has to make their sum stationary and not the area alone, as Engelhardt and Wall proposed, and $\gamma_A$ is the surface of this kind with the smallest sum.\footnote{N. Engelhardt and A. C. Wall, JHEP 01 (2015) 073.} At first there is no surface, and $W_A$ includes the space behind the horizon with the partners of all quanta that have escaped. The entropy is $S_{W_A}=S_{\rm rad}$ and grows, as in Hawking's calculation. When $S_{\rm rad}$ has reached $A_{\rm h}/4G_{\rm N}$, a surface close to the horizon gives the smaller value, because it excludes the partners, and\footnote{G. Penington, JHEP 09 (2020) 002; A. Almheiri, N. Engelhardt, D. Marolf and H. Maxfield, JHEP 12 (2019) 063.}
+\begin{equation*}
+	S_A\simeq\min\Bigl(S_{\rm rad},\frac{A_{\rm h}}{4G_{\rm N}}\Bigr) \:.
+\end{equation*}
+From then on the entropy decreases together with the horizon, as unitary evolution requires. The geometry thus gives the entropy of a unitary evolution, but the calculation does not show how the information gets into the radiation.
+
+For the entropy of a region we needed only the metric and, at order $N^0$, the fields in it. The strings appeared as point particles, because for $\lambda\gg1$ they are much smaller than the radius $L$. A string differs from a point particle by its oscillations, and the gauge theory has to contain them as well.
 
 \section{Strings on a Plane Wave} \label{sec:15.G} \label{sec:15.5}
 
-The oscillations of a string in $\mathrm{AdS}_5\times S^5$ should be visible in the gauge theory, but the estimate $\Delta\simeq2\,n^{1/2}\lambda^{1/4}$ holds for $\lambda\gg1$, and no power $\lambda^{1/4}$ appears in perturbation theory.\footnote{For $\operatorname{Tr}(A_mA_m)$ the two limits have been connected numerically. If the $\mathcal N=4$ theory is integrable for $N\to\infty$, there are equations for the dimensions at every $\lambda$. Their solution starts at small $\lambda$ with \eqref{15.2.17}, and a fit at large $\lambda$ has the leading term $2.00\,\lambda^{1/4}$: N. Gromov, V. Kazakov and P. Vieira, Phys. Rev. Lett. 104 (2010) 211601.} A comparison becomes possible for strings that move fast, because time dilation reduces the energy of their oscillations. A string of mass $m$ that runs along a great circle of the five-sphere with a large angular momentum $J$ has, in units of $1/L$, the energy
+In the confined phase of section~\hyperref[sec:15.4]{\ref*{sec:15.4}} the traces of the gauge theory are the closed strings in $\mathrm{AdS}_5\times S^5$. For the massless strings the correspondence between the two is known in detail, but most of the traces belong to excited strings, for which we have only the estimate $\Delta\simeq2\,n^{1/2}\lambda^{1/4}$ of \eqref{15.2.22}. It does not tell which trace belongs to which oscillation, or how a string is built from the fields of the gauge theory. This requires the spectrum of the string in $\mathrm{AdS}_5\times S^5$, which in flat space was found in section~\hyperref[sec:1.3]{\ref*{sec:1.3}} by quantization in light-cone gauge.
+
+Even with this spectrum the two sides could not be compared directly, because the estimate holds for $\lambda\gg1$, and no power $\lambda^{1/4}$ appears in perturbation theory.\footnote{For $\operatorname{Tr}(A_mA_m)$ the two limits have been connected numerically. If the $\mathcal N=4$ theory is integrable for $N\to\infty$, there are equations for the dimensions at every $\lambda$. Their solution starts at small $\lambda$ with \eqref{15.2.17}, and a fit at large $\lambda$ has the leading term $2.00\,\lambda^{1/4}$: N. Gromov, V. Kazakov and P. Vieira, Phys. Rev. Lett. 104 (2010) 211601.} A comparison becomes possible for strings that move fast, because time dilation reduces the energy of their oscillations. A string of mass $m$ that runs along a great circle of the five-sphere with a large angular momentum $J$ has, in units of $1/L$, the energy
 \begin{equation*}
 	\Delta=(J^2+m^2L^2)^{1/2}\simeq J+\frac{m^2L^2}{2J} \:, \qquad m^2=\frac{2}{\alpha'}\sum_n\lvert n\rvert N_n \:,
 \end{equation*}

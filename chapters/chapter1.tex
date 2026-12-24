@@ -408,7 +408,59 @@ The variations at the ends of the string are independent of those in the interio
 			X^{\mu}(\tau, 0) = X^{\mu}_{0}.
 		\end{align}
 	\end{subequations}
-	Such boundary conditions generically break spacetime Poincar\'e invariance, since they single out preferred locations in spacetime. Momentum can now flow out of the string at a fixed end, and something in spacetime must absorb it. A more consistent formulation is obtained by allowing the string endpoints to lie on dynamical hypersurfaces, known as D-branes. In this case, one introduces boundary interactions, most notably the coupling to a gauge field, which modify the boundary variation of the action. The combined system of open strings and D-branes then leads to consistent mixed (Neumann and Dirichlet) boundary conditions, rather than purely fixed endpoints. We will explore these ideas in detail in Chapter~\ref{cha:8}.
+	This is the Dirichlet boundary condition, for which $\delta X^\mu=0$ at the ends. It breaks Poincar\'e invariance, since it singles out preferred locations in spacetime.
+	\begin{tcolorbox}[breakable]
+		\begin{proof}
+			Under a Poincar\'e transformation $X'^\mu=\Lambda^\mu{}_\nu X^\nu+b^\mu$, with constant $\Lambda^\mu{}_\nu$ and $b^\mu$, the end at $\sigma=0$ goes to
+			\begin{equation*}
+				X'^\mu(\tau,0)=\Lambda^\mu{}_\nu X^\nu_0+b^\mu \:.
+			\end{equation*}
+			In general this is not the point $X^\mu_0$. The transformed string is then fixed at another point and does not satisfy the original condition. Already a translation, $\Lambda^\mu{}_\nu=\delta^\mu_\nu$, moves the point to $X^\mu_0+b^\mu$. In the Neumann condition only derivatives of $X^\mu$ appear, and $b^\mu$ drops out.
+		\end{proof}
+	\end{tcolorbox}
+	Invariance under translations is the reason why momentum is conserved. Without it, momentum can flow out of the string at a fixed end, and something in spacetime must absorb it.
+	\begin{tcolorbox}[breakable]
+		\begin{proof}
+			On a flat worldsheet the momentum of the string is $p^\mu=\frac{1}{2\pi\alpha'}\int_0^\ell\dif\sigma\:\partial_\tau X^\mu$. With the wave equation $\partial_\tau^2X^\mu=\partial_\sigma^2X^\mu$,
+			\begin{equation*}
+				\frac{\dif p^\mu}{\dif\tau}=\frac{1}{2\pi\alpha'}\int_0^\ell\dif\sigma\:\partial_\sigma^2X^\mu=\frac{1}{2\pi\alpha'}\,\partial_\sigma X^\mu\Big\rvert_{\sigma=0}^{\sigma=\ell} \:.
+			\end{equation*}
+			Each end contributes separately, and for the Neumann condition both contributions vanish. For a string at rest that is stretched over a distance $d$ between two fixed ends, $X^0=\tau d/\ell$ and $X^1=\sigma d/\ell$, the momentum that passes through each end per unit of time is
+			\begin{equation*}
+				\frac{1}{2\pi\alpha'}\,\frac{\partial_\sigma X^1}{\partial_\tau X^0}=\frac{1}{2\pi\alpha'} \:.
+			\end{equation*}
+			This is the tension of the string, the force with which it pulls on the object that holds its end.
+		\end{proof}
+	\end{tcolorbox}
+	The boundary term is a sum over $\mu$, and each direction can have its own condition. We take the Neumann condition for the time and $p$ directions of space and the Dirichlet condition for the others. The end of the string then moves on a surface with $p$ space dimensions, called a D$p$-brane, where D stands for Dirichlet.
+	\begin{tcolorbox}[breakable]
+		\begin{proof}
+			At one end the boundary term is, with $D$ spacetime dimensions,
+			\begin{equation*}
+				\delta X^\mu\,\partial_\sigma X_\mu=\sum_{a=0}^{p}\delta X^a\,\partial_\sigma X_a+\sum_{m=p+1}^{D-1}\delta X^m\,\partial_\sigma X_m \:.
+			\end{equation*}
+			Every product vanishes if one of its two factors does,
+			\begin{equation*}
+				\partial_\sigma X^a=0\quad(a=0,\dots,p) \:,\qquad \delta X^m=0\:,\quad X^m=c^m\quad(m=p+1,\dots,D-1) \:.
+			\end{equation*}
+			The end moves freely along the $X^a$ and stays at the fixed position $c^m$ in the other directions. For $p=0$ it is attached to a point, and for $p=D-1$ all directions have the Neumann condition and the brane fills all of space.
+		\end{proof}
+	\end{tcolorbox}
+	A flat D$p$-brane breaks only a part of the Poincar\'e group. Translations and Lorentz transformations along the brane and rotations around it remain, while translations perpendicular to it and the transformations that tilt it or set it in motion do not.
+	\begin{tcolorbox}[breakable]
+		\begin{proof}
+			We choose the origin on the brane, $c^m=0$. The transformed end has the coordinates
+			\begin{equation*}
+				X'^m=\Lambda^m{}_a X^a+\Lambda^m{}_n X^n+b^m=\Lambda^m{}_a X^a+b^m \:.
+			\end{equation*}
+			It lies on the same brane, $X'^m=0$, for every $X^a$ only if
+			\begin{equation*}
+				\Lambda^m{}_a=0 \:,\qquad b^m=0 \:.
+			\end{equation*}
+			Since $\Lambda^\mu{}_\nu$ preserves the metric, $\Lambda^a{}_m=0$ then holds as well. What remains is the Poincar\'e group of the $p+1$ dimensions of the brane and the group $SO(D-p-1)$ of the rotations around it. The broken transformations are the $D-p-1$ translations $b^m$ and the $(p+1)(D-p-1)$ rotations and boosts $\Lambda^m{}_a$.
+		\end{proof}
+	\end{tcolorbox}
+	This holds for the boundary condition alone, with a brane that is held at $c^m$. But a string pulls on the brane, so the brane cannot be a rigid plane. It is a dynamical object that recoils and bends, and a translation then acts on the string and on the brane, $X^m\to X^m+b^m$ and $c^m\to c^m+b^m$. This is a symmetry again, and the total momentum of string and brane is conserved. The position of the brane breaks the symmetry only in the sense in which a particle at rest does: the laws are invariant, and the state is not. The symmetry is spontaneously broken, and for each broken translation there is a massless field on the brane, its displacement $X^m$ in this direction. We will see in chapter~\hyperref[cha:8]{8} that massless states of the open strings describe this motion. Other massless states are a gauge field on the brane. It adds a boundary term to the action, and the condition for the directions along the brane then relates $\partial_\sigma X^a$ to $\partial_\tau X^b$.
 \end{enumerate} 
 \begin{figure*}
 	\centering
