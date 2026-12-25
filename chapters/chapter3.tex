@@ -524,7 +524,7 @@ The first two take the circle to a circle. The shear makes it an ellipse. In the
 \begin{equation*}
 	\delta\sigma^a=(x,-y) \:,\qquad (P_1\delta\sigma)_{ab}=\begin{pmatrix}1&0\\0&-1\end{pmatrix} \:,
 \end{equation*}
-which stretches the circle along $x$ and compresses it along $y$. A Weyl transformation can undo the expansion, but it cannot turn the ellipse back into a circle.
+which stretches the circle along $x$ and compresses it along $y$.
 \begin{figure}[!htbp]
 	\begin{center}
 		\includegraphics[width=0.85\textwidth]{figure/fig_3_7p.pdf}\\
@@ -532,7 +532,14 @@ which stretches the circle along $x$ and compresses it along $y$. A Weyl transfo
 	\end{center}
 \end{figure}
 
-\noindent We need this operator because we want to split a general change of the metric into three parts:
+The expansion and the Weyl transformation both change the metric in proportion to $g_{ab}$, but they are different transformations. The expansion moves the points, and the fields $X^\mu$ change with them. The Weyl transformation leaves the points and $X^\mu$ as they are. In the flat plane with $\hat g_{ab}=\delta_{ab}$, we have
+\begin{align*}
+	\delta\sigma^a=\epsilon\,(x,y) &:\qquad \delta g_{ab}=-2\epsilon\,\delta_{ab} \:,\qquad \delta X^\mu=-\epsilon\,(x\partial_x+y\partial_y)X^\mu \:,\\
+	\delta\omega=\epsilon &:\qquad \delta g_{ab}=+2\epsilon\,\delta_{ab} \:,\qquad \delta X^\mu=0 \:.
+\end{align*}
+If we make both, the metric does not change, but $X^\mu$ does. This is the conformal transformation \eqref{3.3.7} with $f(z)=(1+\epsilon)z$, and $\delta\omega=\epsilon$ agrees with \eqref{3.3.9} to first order. In the same way, $\delta\omega=\frac12\nabla_c\delta\sigma^c$ cancels the trace part of \eqref{3.3.16} for any $\delta\sigma^a$. The shear remains, because a Weyl transformation cannot turn an ellipse back into a circle. The metric can therefore stay fixed only if $P_1\delta\sigma=0$, and in the plane these are the holomorphic transformations \eqref{3.3.7}.
+
+We need the operator $P_1$ because we want to split a general change of the metric into three parts:
 \begin{equation*}
 	\delta g = \underbrace{\text{Weyl}}_{\text{trace}}+\underbrace{\text{diffeo}}_{\text{pure gauge}} +\underbrace{\text{physical (moduli)}}_{\text{not gauge}}.
 \end{equation*}
