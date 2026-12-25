@@ -203,7 +203,51 @@ The two sides of the string then contain
 		\hline\hline
 	\end{tabular}
 \end{center}
-\noindent The total action of the matter fields is
+\noindent On each side the central charges of the matter and the ghosts add up to zero,
+\begin{equation*}
+	c=\underbrace{10}_{X^\mu_L}+\underbrace{16}_{\lambda^A}\underbrace{-\,26}_{b,\,c}=0 \:,\qquad\qquad
+	\tilde c=\underbrace{10}_{X^\mu_R}+\underbrace{5}_{\tilde\psi^\mu}\underbrace{-\,26}_{\tilde b,\,\tilde c}\underbrace{+\,11}_{\tilde\beta,\,\tilde\gamma}=0 \:.
+\end{equation*}
+These are two conditions, because the $L_n$ and the $\tilde L_n$ are two separate algebras. The $L_n$ generate a gauge symmetry, so they must not change anything physical. Their algebra contains the central term,
+\begin{equation*}
+	[L_m,L_n]=(m-n)L_{m+n}+\frac{c}{12}(m^3-m)\,\delta_{m+n,0} \:,\qquad\text{for example}\quad [L_2,L_{-2}]=4L_0+\frac{c}{2} \:,
+\end{equation*}
+and the number $c/2$ would remain even when all generators act trivially. The total $c$ must therefore vanish. All left-moving fields contribute to the same $L_n$, so their central charges add, and the ghosts $b$, $c$ cancel the sum of the 10 and the 16. The same holds for the $\tilde L_n$ on the right. The two parts of $X^\mu$ do not cancel each other: $X^\mu_L$ contributes to $c$, and $X^\mu_R$ contributes to $\tilde c$. Figure~\ref{fig:11.2h} shows the two sums.
+
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.88\textwidth]{figure/fig_11_2h.pdf}\\
+		\caption{Central charges of the heterotic string. On each side the ghosts (dashed) cancel the sum of the matter fields. The ten $X^\mu$ contribute to both sums. The band between them shows that their two parts have the same momentum, so they are the coordinates of spacetime.}\label{fig:11.2h}
+	\end{center}
+\end{figure}
+
+Every closed string has these two conditions. In the bosonic string and in the Type II strings they are identical, and it was enough to write one of them:
+\begin{center}
+	\begin{tabular}{lcccc}
+		\hline\hline
+		$\vphantom{\Big[}$ & \multicolumn{2}{c}{left-moving} & \multicolumn{2}{c}{right-moving} \\
+		closed string & matter & ghosts & matter & ghosts \\ \hline
+		$\vphantom{\Big[}$bosonic & $26$ & $-26$ & $26$ & $-26$ \\
+		Type II & $10+5$ & $-26+11$ & $10+5$ & $-26+11$ \\
+		heterotic & $10+16$ & $-26$ & $10+5$ & $-26+11$ \\
+		\hline\hline
+	\end{tabular}
+\end{center}
+\noindent The heterotic string has the left-moving ghosts of the bosonic string and the right-moving ghosts of the Type II string, and its matter is chosen to cancel both.
+
+The left-moving side has the central charge 26 of the bosonic string, but only ten dimensions. This is possible because the ghosts fix the total central charge of the matter on each side, and not the fields from which it comes. Let $D$ be the number of free fields $X^\mu$, and let $c_{\rm int}$ and $\tilde c_{\rm int}$ be the central charges of all other matter, where the $\tilde\psi^\mu$ are counted together with the $X^\mu$. In flat spacetime with a constant dilaton the two conditions are
+\begin{equation*}
+	\text{left-moving:}\quad D+c_{\rm int}=26 \:,\qquad\qquad \text{right-moving:}\quad \tfrac{3}{2}D+\tilde c_{\rm int}=15 \:.
+\end{equation*}
+The central charge therefore gives a number of dimensions only after we have said what the rest of the matter is. For the bosonic string with $c_{\rm int}=0$ it gives $D=26$, and for the superstring with $\tilde c_{\rm int}=0$ it gives $D=10$. A superstring in $D=4$ needs $\tilde c_{\rm int}=9$, for example from six compact dimensions and their fermions, $6\cdot\frac32=9$. In a unitary internal theory the central charge cannot be negative, so the right-moving side allows at most $D=10$. The left-moving side of the heterotic string contains the same $X^\mu$ and must then have $c_{\rm int}=16$.
+
+The two sides are thus not strings in two different spacetimes. A dimension in which the string can move freely needs both parts of the field with the same momentum,
+\begin{equation*}
+	X^\mu(z,\bar z)=X^\mu_L(z)+X^\mu_R(\bar z) \:,\qquad k^\mu_L=k^\mu_R \:.
+\end{equation*}
+Only the ten $X^\mu$ have both parts, and they are the spacetime of the heterotic string. The $\lambda^A$ exist only on the left and the $\tilde\psi^\mu$ only on the right.
+
+The total action of the matter fields is
 \begin{equation}
 	S=\frac{1}{4\pi} \int \dif^{2}z\: \biggl( \frac{2}{\alpha^{\prime}}\partial X^{\mu}\bar{\partial}X_{\mu}
 	+\lambda^{A}\bar{\partial}\lambda^{A}+\tilde{\psi}^{\mu}\partial\tilde{\psi}_{\mu}\biggr)\:.\label{11.2.3}
@@ -234,7 +278,13 @@ The world-sheet theory has the symmetry $SO(9,1)\times SO(32)$. The group $SO(32
 
 The right-moving ghosts are the same as in the RNS superstring, and the left-moving ghosts are the same as in the bosonic string. The construction of the nilpotent BRST charge and the proof of the no-ghost theorem are straightforward, for any periodicity conditions that respect BRST invariance. As usual, both still hold when any of the spatial $(X^{\mu},\tilde{\psi}^{\mu})$ and the $\lambda^{A}$ are replaced by a unitary $(0,1)$ SCFT with the same central charge.
 
-To complete the description of the theory, we must specify the boundary conditions on the fields and the sectors in the spectrum. This is more complex than in the Type II strings, because Poincaré invariance and BRST invariance do not require the same boundary condition for all $\lambda^{A}$. The Type II fields $\psi^\mu$ must have a common sign, since $T_F$ contains the sum $\psi^\mu\partial X_\mu$. The $\lambda^A$ appear only in $T_B$, through $\lambda^A\partial\lambda^A$. For $T_{B}$ to be periodic, the $\lambda^{A}$ have to be periodic only up to an $O(32)$ rotation,
+Two different sides can be combined because the closed string already consists of two nearly independent parts. Their oscillators commute,
+\begin{equation*}
+	[\alpha^\mu_m,\tilde\alpha^\nu_n]=0 \:,
+\end{equation*}
+and therefore the $L_n$ also commute with the $\tilde L_n$. Even in the Type IIA string the two sides are not the same, because their GSO projections keep opposite chiralities. What still connects them, apart from the common momentum $k^\mu$, are two conditions on the spectrum. The first is level matching. No point of a closed string is distinguished, so a state cannot change under translations along the string, and both sides must give the same mass. The second is modular invariance, which relates the sectors of the two sides on the torus. It is the stronger condition, and it decides which sectors and projections of the $\lambda^A$ are allowed.
+
+To complete the description of the theory, we must therefore specify the boundary conditions on the fields and the sectors in the spectrum. This is more complex than in the Type II strings, because Poincaré invariance and BRST invariance do not require the same boundary condition for all $\lambda^{A}$. The Type II fields $\psi^\mu$ must have a common sign, since $T_F$ contains the sum $\psi^\mu\partial X_\mu$. The $\lambda^A$ appear only in $T_B$, through $\lambda^A\partial\lambda^A$. For $T_{B}$ to be periodic, the $\lambda^{A}$ have to be periodic only up to an $O(32)$ rotation,
 \begin{equation}
 	\lambda^{A}(w+2\pi) = O^{AB}\lambda^{B}(w) \:. \label{11.2.6}
 \end{equation}
@@ -395,7 +445,11 @@ is the supergravity multiplet of the Type I string. The $SO(8)$ products are tho
 \end{equation}
 is an $N=1$ gauge multiplet in the adjoint representation of $SO(32)$, which is therefore the gauge symmetry in spacetime. The vertex operator $\lambda^{A}\lambda^{B}\,\me^{-\tilde\phi}\tilde{\psi}^{\mu}\,\me^{\mi k\cdot X}$ of a gauge boson shows how a symmetry of the world-sheet becomes a gauge symmetry. The left-moving factor is a current of weight $(1,0)$ and carries the charge, and the right-moving factor carries the polarization. In this way every $(1,0)$ current of the $\lambda^A$ that the projection keeps gives a massless gauge boson.
 
-This massless spectrum is exactly the same as that of the Type I theory with open and closed strings and the gauge group $SO(32)$. The massive spectra of the two theories, however, are different, because the charge is in a different place on the string (Figure~\ref{fig:11.2b}). In open strings, the gauge quantum numbers are carried by an $SO(32)$ vector at each endpoint, so even at the massive levels there are no representations higher than the second-rank tensors of the gauge group. In heterotic strings, the gauge quantum numbers are carried by fields that propagate along the whole string, and the charge is an integral over it,
+This massless spectrum is exactly the same as that of the Type I theory with open and closed strings and the gauge group $SO(32)$. The massive spectra of the two theories, however, are different, because the charge is in a different place on the string (Figure~\ref{fig:11.2b}). In open strings, the gauge quantum numbers are carried by an $SO(32)$ vector at each endpoint, so even at the massive levels there are no representations higher than the second-rank tensors of the gauge group. The perturbative heterotic string has no such endpoints. At the end of an open string a left-moving wave is reflected into a right-moving one,
+\begin{equation*}
+	\alpha^\mu_n=\pm\tilde\alpha^\mu_n \:,
+\end{equation*}
+but the $\lambda^A$ have no right-moving partner, and the constraint $\tilde T_F$ has no left-moving one. In heterotic strings, the gauge quantum numbers are carried instead by fields that propagate along the whole string, and the charge is an integral over it,
 \begin{equation*}
 	Q^{AB}=\oint\frac{\dif z}{2\pi\mi}\;\mi\lambda^{A}\lambda^{B}(z) \:,\qquad A\neq B \:.
 \end{equation*}
