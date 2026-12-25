@@ -14,7 +14,21 @@ In general relativity, the geometry of spacetime is dynamical. The three spatial
 \begin{equation}
 	x^{4} \cong x^{4}+2 \pi R \:, \label{8.1.1}
 \end{equation}
-while the other $x^{\mu}$ for $\mu=0,\ldots,3$ are non-compact. This is toroidal compactification. The 5-dimensional metric splits into $G_{\mu \nu}, G_{\mu 4}$, and $G_{44} $, which from the 4-dimensional perspective are a metric, a vector, and a scalar. The vector can be a photon only if it has a gauge invariance, and in a theory of gravity alone this can only come from the coordinate transformations.
+while the other $x^{\mu}$ for $\mu=0,\ldots,3$ are non-compact. This is toroidal compactification. The 5-dimensional metric splits into $G_{\mu \nu}, G_{\mu 4}$, and $G_{44} $,
+\begin{equation*}
+	G_{MN}=
+	\left(\begin{array}{c|c}
+		\underbrace{G_{\mu\nu}}_{\text{metric}} & \underbrace{G_{\mu4}}_{\text{vector}}\\[14pt] \hline
+		\rule{0pt}{14pt}G_{4\nu} & \underbrace{G_{44}}_{\text{scalar}}
+	\end{array}\right) \:.
+\end{equation*}
+The names follow from the symmetry that is left. Because $x^4$ is periodic, only the 4-dimensional Lorentz transformations $x^{\prime\mu}=\Lambda^\mu{}_\nu x^\nu$ remain, and they do not act on the index 4,
+\begin{equation*}
+	G^\prime_{\mu\nu}=\Lambda_\mu{}^\rho\Lambda_\nu{}^\sigma G_{\rho\sigma} \:,\qquad
+	G^\prime_{\mu4}=\Lambda_\mu{}^\rho G_{\rho4} \:,\qquad
+	G^\prime_{44}=G_{44} \:.
+\end{equation*}
+From the 4-dimensional perspective, the three blocks are therefore a metric, a vector, and a scalar. The vector can be a photon only if it has a gauge invariance, and in a theory of gravity alone this can only come from the coordinate transformations.
 
 We examine this for the more general case of $D=d+1$ spacetime dimensions, where $x^{d}$ is periodic. We parameterize the metric as
 \begin{equation}
@@ -1017,7 +1031,11 @@ The three-point amplitude for one gauge boson and two tachyons with non-zero com
 
 \subsection*{Enhanced Gauge Symmetry}
 
-Thus far, everything is almost exactly as in a field theory with one compact dimension. The 26-dimensional graviton yields the 25-dimensional graviton, a vector and a modulus. The only string effect is that winding states carry the $B_{\mu, 25}$ charge.
+Thus far, everything is almost exactly as in a field theory with one compact dimension. The 26-dimensional graviton yields the 25-dimensional graviton, a vector and a modulus, which are the blocks $G_{\mu\nu}$, $A_\mu$ and $G_{25,25}$ of the metric \eqref{8.1.2}. A massless graviton in $D$ dimensions has $\frac12D(D-3)$ polarizations and a massless vector has $D-2$, so no state is lost in the split,
+\begin{equation*}
+	\underbrace{\tfrac12\cdot26\cdot23}_{\substack{\text{graviton}\\D=26}}=299=\underbrace{\tfrac12\cdot25\cdot22}_{\substack{\text{graviton}\\D=25}}+\underbrace{\;23\;}_{\text{vector}}+\underbrace{\;1\;}_{\text{modulus}} \:.
+\end{equation*}
+The only string effect is that winding states carry the $B_{\mu, 25}$ charge.
 
 Further and more striking effects appear at special radii. Our discussion of the massless spectrum left out the states that are massless only at special values of the radius $R$. The zero-point energy in \eqref{8.3.2a} is negative, and it can cancel the energy of momentum and winding. The richest case is $R=\alpha^{\prime 1 / 2}$, where $k_{L, R}^{25}=(n \pm w) \alpha^{\prime-1 / 2}$. The condition for massless states is then
 \begin{equation}

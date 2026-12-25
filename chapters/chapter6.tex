@@ -1176,7 +1176,7 @@ In this section, we examine the interactions of the massless vector states of th
 
 At the end of chapter \ref{cha:3}, we introduced a broad class of bosonic string theories, but in this first look at the interactions we have concentrated on the simplest case, flat spacetime with 26 dimensions. We can characterize this theory by its symmetry, since it has the maximal 26-dimensional Poincar\'e invariance. For the closed bosonic string, this is the only theory with this symmetry. The argument is as follows. The worldsheet Noether currents of spacetime translations have components with weights $(1,0)$ and $(0,1)$. By the argument in section \ref{sec:2.9}, these currents are holomorphic in $z$ or in $\bar{z}$. This property was enough in the calculations of this chapter to determine all expectation values.
 
-In open string theory, however, there is a generalization. The open string has boundaries, its endpoints. In a quantum system with distinguished points, it is natural to have degrees of freedom at these points in addition to the fields that propagate in the bulk. At each endpoint of the open string we add a new degree of freedom, called a Chan-Paton degree of freedom, which can be in one of $n$ states, see figure~\ref{fig:6.4}. A basis of string states is then
+In open string theory, however, there is a generalization. The open string has boundaries, its endpoints. In a quantum system with distinguished points, it is natural to have degrees of freedom at these points in addition to the fields that propagate in the bulk. The endpoints are the only distinguished points of the string. A change of the worldsheet coordinate $\sigma$ moves the interior points, so a label attached to one of them would depend on the choice of coordinates, but it maps the endpoints to themselves. An endpoint therefore moves along a worldline of its own, like a particle, and a particle can have internal states. A closed string has no such point and carries no such label. At each endpoint of the open string we add a new degree of freedom, called a Chan-Paton degree of freedom, which can be in one of $n$ states, see figure~\ref{fig:6.4}. A basis of string states is then
 \begin{equation}
 	|N ; k ; i j\rangle \:, \label{6.5.1}
 \end{equation}
@@ -1189,7 +1189,28 @@ where $i$ and $j$ label the states of the left and right endpoints and run from 
 	\end{center}
 \end{figure}
 
-In the string theory of the strong interaction, the motivation for Chan-Paton factors was to introduce the $SU(3)$ flavor quantum numbers. The endpoints are like quarks and antiquarks connected by a color-electric flux tube. We introduce them here in a more general spirit, as one of all the possibilities with given symmetries. In chapter \ref{cha:8} we will give a new interpretation of the Chan-Paton degrees of freedom, and chapter 14 of Polchinski's book adds a possible further refinement. Now there are $n^2$ scalar tachyons, $n^2$ massless vector bosons, and so on. We introduce $n^2$ Hermitian matrices $\lambda_{i j}^{a}$, normalized as
+In the string theory of the strong interaction, the motivation for Chan-Paton factors was to introduce the $SU(3)$ flavor quantum numbers. The endpoints are like quarks and antiquarks connected by a color-electric flux tube, as in figure~\ref{fig:6.5q}. The field lines of an electric dipole spread out in space, but the gluon field between a quark and an antiquark stays in a tube of fixed thickness. The energy of the tube is therefore proportional to its length, as for a string with the tension $T=1/2\pi\alpha^\prime$. With $\alpha^\prime\sim(1\,\mathrm{GeV})^{-2}$ from the masses of the mesons,
+\begin{equation*}
+	V(r)\simeq Tr \:,\qquad T=\frac{1}{2\pi\alpha^\prime}\approx0.8\,\mathrm{GeV/fm} \:.
+\end{equation*}
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.55\textwidth]{figure/fig_6_5q.pdf}\\
+		\caption{(a) A meson as a quark and an antiquark at the distance $r$, connected by a tube of color-electric flux. (b) The same meson as an open string. The tube has become the string, and the flavors of the quark and the antiquark are the Chan-Paton labels of its ends.}\label{fig:6.5q}
+	\end{center}
+\end{figure}
+
+\noindent The label of an end is the flavor of the quark there, $i,j=u,d,s$. For $n=3$ the string states $|ij\rangle$ form a $3\times3$ matrix, which contains the flavor states of the mesons,
+\begin{equation*}
+	\begin{pmatrix}
+		u\bar u & u\bar d & u\bar s\\
+		d\bar u & d\bar d & d\bar s\\
+		s\bar u & s\bar d & s\bar s
+	\end{pmatrix}
+	\:,\qquad
+	u\bar d=\pi^+ \:,\quad d\bar u=\pi^- \:,\quad u\bar s=K^+ \:,\quad s\bar u=K^- \:,\quad d\bar s=K^0 \:,\quad s\bar d=\bar K^0 \:.
+\end{equation*}
+We introduce the Chan-Paton factors here in a more general spirit, as one of all the possibilities with given symmetries. In chapter \ref{cha:8} we will give a new interpretation of the Chan-Paton degrees of freedom, and chapter 14 of Polchinski's book adds a possible further refinement. Now there are $n^2$ scalar tachyons, $n^2$ massless vector bosons, and so on. We introduce $n^2$ Hermitian matrices $\lambda_{i j}^{a}$, normalized as
 \begin{equation}
 	\operatorname{Tr}(\lambda^{a} \lambda^{b})=\delta^{a b} \:, \label{6.5.2}
 \end{equation}
