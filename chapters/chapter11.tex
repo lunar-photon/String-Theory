@@ -243,8 +243,8 @@ The central charge therefore gives a number of dimensions only after we have sai
 
 The two sides are thus not strings in two different spacetimes. In the bosonic string all 26 units of the left-moving central charge are dimensions of spacetime. In the heterotic string only ten of them are,
 \begin{equation*}
-	\text{bosonic:}\quad 26=\underbrace{26}_{X^\mu_L\text{, with }X^\mu_R} \:,\qquad\qquad
-	\text{heterotic:}\quad 26=\underbrace{10}_{X^\mu_L\text{, with }X^\mu_R}+\underbrace{16}_{\text{only left-moving}} \:.
+	\text{bosonic:}\quad 26=\underbrace{26}_{\substack{X^\mu_L\text{, with }X^\mu_R\\[1pt] \mu=0,\dots,25}} \:,\qquad\qquad
+	\text{heterotic:}\quad 26=\underbrace{10}_{\substack{X^\mu_L\text{, with }X^\mu_R\\[1pt] \mu=0,\dots,9}}+\underbrace{16}_{\substack{\text{only left-moving}\\[1pt] K=1,\dots,16}} \:.
 \end{equation*}
 To see what the missing right-moving part changes, we let the string move. The part of $X^\mu$ without oscillations is
 \begin{equation*}
@@ -261,15 +261,29 @@ Since $k^\mu_L=k^\mu_R=k^\mu$, the dependence on $\sigma^1$ cancels. All points 
 
 For comparison we write the other sixteen units as scalars too. By \eqref{10.3.10} two of the $\lambda^A$ are equivalent to one scalar,
 \begin{equation*}
-	2^{-1/2}(\lambda^{2K-1}\pm\mi\lambda^{2K})\cong\me^{\pm\mi H^K} \:,\qquad K=1,\dots,16 \:,
+	2^{-1/2}(\lambda^{2K-1}\pm\mi\lambda^{2K})\cong\me^{\pm\mi H^K} \:,
 \end{equation*}
-and $H^K$ has only the left-moving part. If $q_K$ is its momentum, then
+and $H^K$ has only the left-moving part. The index $\mu=0,\dots,9$ is a spacetime index, on which Lorentz transformations act, whereas $K=1,\dots,16$ only counts internal fields. If $q_K$ is the momentum of $H^K$, then
 \begin{equation*}
 	H^K=q_K(\sigma^0-\sigma^1) \:,\qquad H^K(\sigma^1+2\pi)=H^K(\sigma^1)-2\pi q_K \:.
 \end{equation*}
 Now nothing cancels the dependence on $\sigma^1$, and the two ends in Figure~\ref{fig:11.2p}(b) differ by $2\pi q_K$. If $H^K$ were the coordinate of an infinite dimension, the string would not close unless $q_K=0$, so it could not move there. But $H^K$ appears in $\me^{\pm\mi H^K}$ and is an angle, and the string closes for discrete values of $q_K$. A discrete conserved number that does not describe motion through space is a charge. In the Kaluza-Klein theory of section~\ref{sec:8.1} the momentum on a circle becomes an electric charge in the same way. The heterotic string has sixteen such charges, and they belong to its gauge group.
 
-The ten paired fields therefore tell us where the string is, and the sixteen unpaired ones which charge it carries. The $\tilde\psi^\mu$ on the right have no partner either, but they have the index $\mu$ of spacetime and give the string spin instead of charge.
+The ten paired fields therefore tell us where the string is, and the sixteen unpaired ones which charge it carries.
+
+Superspace, which section~\ref{sec:D.3} introduces for supersymmetry, also has coordinates that are not positions in space. It adds anticommuting coordinates $\theta$ to the $x^\mu$. In each case one object with an additional variable becomes several fields in $x$,
+\begin{align*}
+	\text{circle:}&\quad \phi(x,y)=\sum_n\phi_n(x)\,\me^{\mi ny/R} && \text{different charges }n \:,\\
+	\text{heterotic string:}&\quad \me^{\mi\sum_K q_KH^K}\,\me^{\mi k\cdot X} && \text{different charges }q_K \:,\\
+	\text{superspace:}&\quad \Phi(x,\theta)=A(x)+\mi\bar\theta\psi(x)+\dots && \text{different spins} \:.
+\end{align*}
+They fail to be positions for different reasons, however. The $\theta$ take no numerical values at which something could be, and their series ends because $\theta^2=0$. The $H^K$ take ordinary values, but without a right-moving part the string cannot move along them. The symmetries differ too. Two supersymmetry transformations give a translation, $\{Q,\bar Q\}\sim P$, so superspace extends the symmetry of spacetime itself. The gauge transformations commute with the translations and are an internal symmetry. The sixteen $H^K$ are therefore closest to the circle of Kaluza and Klein, with one half of the field missing.
+
+The heterotic string has an anticommuting coordinate as well, but on the world-sheet and only on the right-moving side. The $\tilde\psi^\mu$ have no left-moving part, but supersymmetry on the world-sheet connects them with $X^\mu$. For $\alpha'=2$, as in section~\ref{sec:12.3}, the two form one field
+\begin{equation*}
+	\bm{X}^\mu(z,\bar z,\bar\theta)=X^\mu(z,\bar z)+\mi\bar\theta\,\tilde\psi^\mu(\bar z) \:.
+\end{equation*}
+So the $\tilde\psi^\mu$ have the index $\mu$ of spacetime and give the string spin, while the $\lambda^A$ have only the index $A$ and give it charge.
 
 The total action of the matter fields is
 \begin{equation}
