@@ -452,7 +452,7 @@ To obtain the correct measure in the path integral, we use the Faddeev-Popov pro
 \begin{figure}[!htbp]
 	\begin{center}
 		\includegraphics[width=0.8\textwidth]{figure/fig_3_7.pdf}\\
-		\caption{Graphical representation of the Faddeev–Popov procedure. A gauge orbit is a family of gauge-equivalent configurations. Integrating over the entire field space and dividing by the orbit volume is equivalent to integrating on a slice that intersects all orbits exactly once.    }\label{Fig:3.7}
+		\caption{Graphical representation of the Faddeev–Popov procedure. A gauge orbit is a family of gauge-equivalent configurations. Integrating over the entire field space and dividing by the orbit volume is equivalent to integrating on a slice that intersects all orbits exactly once. The red point is the configuration with the chosen metric $\hat g$, and the blue point is a gauge-equivalent one, whose metric $g=\hat g^{\,\zeta}$ is reached from $\hat g$ by the transformation $\zeta$.}\label{Fig:3.7}
 	\end{center}
 \end{figure}
 
@@ -467,7 +467,7 @@ Following the standard procedure, we define the Faddeev-Popov measure $\Delta_{\
 \begin{equation}\label{3.3.11}
 	1=\Delta_{\mathrm{FP}}(g) \int[\dif \zeta] \: \delta(g-\hat{g}^{\zeta}) \:, 
 \end{equation}
-where $\hat{g}_{a b}$ is the fiducial metric. In \eqref{3.3.11}, $[\dif \zeta]$ is the gauge-invariant measure on the diff $\times$ Weyl group. We do not need its explicit form, and the next section discusses whether it exists. The $\delta$-function is actually a $\delta$-functional, requiring $g_{a b}(\sigma)=\hat{g}_{a b}^{\zeta}(\sigma)$ at every point.
+where $\hat{g}_{a b}$ is the fiducial metric, the one metric we have chosen, while $g_{ab}$ is the integration variable, see Figure~\ref{Fig:3.7}. In \eqref{3.3.11}, $[\dif \zeta]$ is the gauge-invariant measure on the diff $\times$ Weyl group. We do not need its explicit form, and the next section discusses whether it exists. The $\delta$-function is actually a $\delta$-functional, requiring $g_{a b}(\sigma)=\hat{g}_{a b}^{\zeta}(\sigma)$ at every point.
 It selects the transformation $\zeta$ that takes $\hat g$ to $g$, and the integral over it leaves a Jacobian, whose inverse is $\Delta_{\mathrm{FP}}$. In the example of the plane, a small rotation takes the point $(r,0)$ to $y=r\theta$, and $1=\Delta_{\mathrm{FP}}\int\dif\theta\:\delta(r\theta)$ gives $\Delta_{\mathrm{FP}}=r$.
 
 Substituting \eqref{3.3.11} into the functional integral \eqref{3.3.1} gives
@@ -497,7 +497,15 @@ Finally, since nothing in the integrand depends on $\zeta$, the integral over $\
 \end{equation}
 Thus, $\Delta_{\mathrm{FP}}(\hat{g})$ is the correct measure on the slice.
 
-To calculate the Faddeev-Popov measure \eqref{3.3.11}, we assume that the choice of gauge perfectly fixes the gauge symmetry, so that $\delta(g-\hat{g} ^\zeta)$ is non-zero for exactly one value of $\zeta$. For $\delta(\hat{g}-\hat{g}^\zeta)$, this value is the identity, so only infinitesimal transformations with the parameters $\delta\omega$ and $\delta\sigma^a$ are needed. As mentioned earlier, there is a small global mismatch, which we will address later. It does not affect the local properties of the worldsheet. For $\zeta$ near the identity, we can expand
+To calculate the Faddeev-Popov measure \eqref{3.3.11}, we assume that the choice of gauge perfectly fixes the gauge symmetry, so that $\delta(g-\hat{g} ^\zeta)$ is non-zero for exactly one value of $\zeta$. For $\delta(\hat{g}-\hat{g}^\zeta)$, this value is the identity, so only infinitesimal transformations with the parameters $\delta\omega$ and $\delta\sigma^a$ are needed. As mentioned earlier, there is a small global mismatch, which we will address later. It does not affect the local properties of the worldsheet. The vector field $\delta\sigma^a(\sigma)$ generates the coordinate transformation and moves the points of the worldsheet, while $\delta\omega(\sigma)$ moves no point and changes only the lengths, as shown in Figure~\ref{fig:3.7s}.
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.85\textwidth]{figure/fig_3_7s.pdf}\\
+		\caption{(a) The vector $\delta\sigma^a(\sigma)$ (blue) takes each point $\sigma$ of the worldsheet to $\sigma+\delta\sigma(\sigma)$, and the grey grid to the red one. (b) A Weyl transformation leaves every point in place. The red circles show how the lengths at each point have changed compared with the dashed ones. Both changes are drawn much larger than infinitesimal ones.}\label{fig:3.7s}
+	\end{center}
+\end{figure}
+
+\noindent For $\zeta$ near the identity, we can expand
 \begin{align}
 	\delta g_{a b} &=(1-\mathcal{L}_{\sigma})(1+2\delta\omega)g_{ab}-g_{ab}=2 \delta \omega \,g_{a b}-\nabla_{a} \delta \sigma_{b}-\nabla_{b} \delta \sigma_{a} \nonumber \\
 	&=\underbrace{(2 \delta \omega-\nabla_{c} \delta \sigma^{c}) g_{a b}}_{\rm trace \,part}-2(P_{1} \delta \sigma)_{a b} \:.
@@ -508,7 +516,23 @@ where $P_1$ is the differential operator that takes a vector into a traceless sy
 	(P_{1} \delta \sigma)_{a b}=\frac{1}{2}(\nabla_{a} \delta \sigma_{b}+\nabla_{b} \delta \sigma_{a}-g_{a b} \nabla_{c} \delta \sigma^{c}) \:.
 	\label{3.3.17}
 \end{equation}
-This is the part of a diffeomorphism that actually changes the shape of the metric, after removing pure scaling. It changes the angles between directions, which a Weyl transformation leaves fixed. We need this operator because we want to split a general change of the metric into three parts:
+This is the part of a diffeomorphism that actually changes the shape of the metric, after removing pure scaling. It changes the angles between directions, which a Weyl transformation leaves fixed. To see this, we consider $\delta\sigma^a$ as the displacement of the points on a small circle, as in Figure~\ref{fig:3.7p}. The derivative of the displacement has three parts,
+\begin{equation*}
+	\nabla_a\delta\sigma_b=\underbrace{\tfrac12(\nabla_a\delta\sigma_b-\nabla_b\delta\sigma_a)}_{\text{rotation}}+\underbrace{\tfrac12\,g_{ab}\nabla_c\delta\sigma^c}_{\text{expansion}}+\underbrace{(P_1\delta\sigma)_{ab}}_{\text{shear}} \:.
+\end{equation*}
+The first two take the circle to a circle. The shear makes it an ellipse. In the flat plane, for example,
+\begin{equation*}
+	\delta\sigma^a=(x,-y) \:,\qquad (P_1\delta\sigma)_{ab}=\begin{pmatrix}1&0\\0&-1\end{pmatrix} \:,
+\end{equation*}
+which stretches the circle along $x$ and compresses it along $y$. A Weyl transformation can undo the expansion, but it cannot turn the ellipse back into a circle.
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.85\textwidth]{figure/fig_3_7p.pdf}\\
+		\caption{The displacement $\delta\sigma^a$ (blue) of the points on a small circle (dashed) and the resulting curve (red), drawn much larger than an infinitesimal one. Only the shear contributes to $P_1\delta\sigma$.}\label{fig:3.7p}
+	\end{center}
+\end{figure}
+
+\noindent We need this operator because we want to split a general change of the metric into three parts:
 \begin{equation*}
 	\delta g = \underbrace{\text{Weyl}}_{\text{trace}}+\underbrace{\text{diffeo}}_{\text{pure gauge}} +\underbrace{\text{physical (moduli)}}_{\text{not gauge}}.
 \end{equation*}
