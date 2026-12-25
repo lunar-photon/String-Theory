@@ -1176,7 +1176,17 @@ In this section, we examine the interactions of the massless vector states of th
 
 At the end of chapter \ref{cha:3}, we introduced a broad class of bosonic string theories, but in this first look at the interactions we have concentrated on the simplest case, flat spacetime with 26 dimensions. We can characterize this theory by its symmetry, since it has the maximal 26-dimensional Poincar\'e invariance. For the closed bosonic string, this is the only theory with this symmetry. The argument is as follows. The worldsheet Noether currents of spacetime translations have components with weights $(1,0)$ and $(0,1)$. By the argument in section \ref{sec:2.9}, these currents are holomorphic in $z$ or in $\bar{z}$. This property was enough in the calculations of this chapter to determine all expectation values.
 
-In open string theory, however, there is a generalization. The open string has boundaries, its endpoints. In a quantum system with distinguished points, it is natural to have degrees of freedom at these points in addition to the fields that propagate in the bulk. The endpoints are the only distinguished points of the string. A change of the worldsheet coordinate $\sigma$ moves the interior points, so a label attached to one of them would depend on the choice of coordinates, but it maps the endpoints to themselves. An endpoint therefore moves along a worldline of its own, like a particle, and a particle can have internal states. A closed string has no such point and carries no such label. At each endpoint of the open string we add a new degree of freedom, called a Chan-Paton degree of freedom, which can be in one of $n$ states, see figure~\ref{fig:6.4}. A basis of string states is then
+In open string theory, however, there is a generalization. The open string has boundaries, its endpoints. In a quantum system with distinguished points, it is natural to have degrees of freedom at these points in addition to the fields that propagate in the bulk. To see which points of a string are distinguished, we compare the closed and the open string. On a closed string, a translation along the string,
+\begin{equation*}
+	\sigma\to\sigma+a \:,
+\end{equation*}
+is a symmetry for every $a$. It takes any point to any other, so none is distinguished, and a label at one point $\sigma_0$ would break the symmetry. On an open string, $0\leq\sigma\leq\ell$, the same translation would move the string past its ends, so the boundaries break it. What remains are the changes of coordinate that keep the ends in place,
+\begin{equation*}
+	\sigma\to\sigma^\prime(\sigma) \:,\qquad \sigma^\prime(0)=0 \:,\qquad \sigma^\prime(\ell)=\ell \:.
+\end{equation*}
+They can still take any interior point to any other. Even the midpoint $\sigma=\ell/2$ has no meaning that is independent of the coordinates, and a label could not be attached to it. Only the two endpoints are the same points in all coordinates.
+
+An endpoint therefore has a worldline of its own, like a particle, and a particle can have internal states, such as the two spin states of an electron. At each endpoint of the open string we add a new degree of freedom, called a Chan-Paton degree of freedom, which can be in one of $n$ states, see figure~\ref{fig:6.4}. A basis of string states is then
 \begin{equation}
 	|N ; k ; i j\rangle \:, \label{6.5.1}
 \end{equation}
@@ -1195,7 +1205,7 @@ In the string theory of the strong interaction, the motivation for Chan-Paton fa
 \end{equation*}
 \begin{figure}[!htbp]
 	\begin{center}
-		\includegraphics[width=0.55\textwidth]{figure/fig_6_5q.pdf}\\
+		\includegraphics[width=0.95\textwidth]{figure/fig_6_5q.pdf}\\
 		\caption{(a) A meson as a quark and an antiquark at the distance $r$, connected by a tube of color-electric flux. (b) The same meson as an open string. The tube has become the string, and the flavors of the quark and the antiquark are the Chan-Paton labels of its ends.}\label{fig:6.5q}
 	\end{center}
 \end{figure}

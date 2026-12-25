@@ -1314,28 +1314,38 @@ In deriving the Weyl variation \eqref{3.6.16}, we integrated by parts and used t
 The left side would naively be zero by the equations of motion, but here $\nabla^2X^\mu$ and another operator are at the same point. The contraction between the two is $\mi k^\mu\nabla^2\Delta$, and on a curved worldsheet $\nabla^2\ln d^2\propto R\neq0$ at coincident points.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		\textit{Direct derivation.} We write $E=\me^{\mi k\cdot X}$ and first take the two fields at different points $\sigma^\prime\neq\sigma$, where the equation of motion holds. Then
-		\begin{align*}
-			\nabla^{\prime2}\bigl[X^\mu(\sigma^\prime)E(\sigma)\bigr]_{\rm r}
-			&\eqs{1}\nabla^{\prime2}\Bigl(X^\mu(\sigma^\prime)[E(\sigma)]_{\rm r}+\mi k^\mu\Delta(\sigma^\prime,\sigma)[E(\sigma)]_{\rm r}\Bigr)\\
-			&\eqs{2}\mi k^\mu\,\nabla^{\prime2}\Delta(\sigma^\prime,\sigma)\,[E(\sigma)]_{\rm r} \:.
-		\end{align*}
-		At (1), the definition \eqref{3.6.5} was used for the pair $X^\mu,E$. At (2), $\nabla^{\prime2}X^\mu(\sigma^\prime)[E(\sigma)]_{\rm r}=0$. The $\delta$-functions at $\sigma^\prime=\sigma$ cancel between the two terms of the first line,
+		We write $E=\me^{\mi k\cdot X}$ and take the two operators at different points, $\sigma^\prime\neq\sigma$. Renormalizing the product adds one contraction between $X^\mu$ and $E$,
+		\begin{equation*}
+			\bigl[X^\mu(\sigma^\prime)E(\sigma)\bigr]_{\rm r}=X^\mu(\sigma^\prime)[E(\sigma)]_{\rm r}+\mi k^\mu\Delta(\sigma^\prime,\sigma)[E(\sigma)]_{\rm r} \:,\qquad \Delta=\alpha^\prime\ln d(\sigma^\prime,\sigma) \:.
+		\end{equation*}
+		Acting with $\nabla^{\prime2}$ gives
+		\begin{equation*}
+			\bigl[\nabla^{\prime2}X^\mu(\sigma^\prime)E(\sigma)\bigr]_{\rm r}=\nabla^{\prime2}X^\mu(\sigma^\prime)[E(\sigma)]_{\rm r}+\mi k^\mu\,\nabla^{\prime2}\Delta(\sigma^\prime,\sigma)\,[E(\sigma)]_{\rm r} \:.
+		\end{equation*}
+		By the equation of motion, the first term is zero except at $\sigma^\prime=\sigma$, and the logarithm in the second term has the opposite $\delta$-function,
 		\begin{align*}
 			\nabla^{\prime2}X^\mu(\sigma^\prime)[E(\sigma)]_{\rm r}&=-2\pi\alpha^\prime\,\mi k^\mu g^{-1/2}\delta^2(\sigma^\prime-\sigma)[E(\sigma)]_{\rm r} \:,\\
-			\nabla^{\prime2}\Delta(\sigma^\prime,\sigma)&=+2\pi\alpha^\prime g^{-1/2}\delta^2(\sigma^\prime-\sigma)+\dots \:,
+			\nabla^{\prime2}\Delta(\sigma^\prime,\sigma)&=+2\pi\alpha^\prime g^{-1/2}\delta^2(\sigma^\prime-\sigma)+(\text{smooth part}) \:.
 		\end{align*}
-		so the limit $\sigma^\prime\to\sigma$ is smooth. For the limit we use geodesic polar coordinates around $\sigma$, in which $r=d(\sigma^\prime,\sigma)$ and
+		The $\delta$-functions cancel, and only the smooth part of $\nabla^{\prime2}\Delta$ contributes. To find it, we use the distance $r=d(\sigma^\prime,\sigma)$ and an angle $\theta$ around $\sigma$,
 		\begin{equation*}
-			\dif s^2=\dif r^2+f(r,\theta)^2\,\dif\theta^2\:,\qquad \partial_r^2f=-\frac{R}{2}\,f\:,\qquad f=r-\frac{R}{12}\,r^3+\dots \:.
+			\dif s^2=\dif r^2+f(r,\theta)^2\,\dif\theta^2 \:,\qquad \partial_r^2f=-\frac{R}{2}\,f \:,\qquad f=r-\frac{R}{12}\,r^3+\dots \:,
 		\end{equation*}
-		With $\Delta=\alpha^\prime\ln r$,
+		where the $r^3$ term is the effect of the curvature on the circumference of a small circle. For $r\neq0$, $\Delta=\alpha^\prime\ln r$ depends only on $r$, and
+		\begin{align*}
+			\nabla^{\prime2}\Delta&=\frac{\alpha^\prime}{f}\,\partial_r\bigl(f\,\partial_r\ln r\bigr)=\alpha^\prime\Bigl(\frac{\partial_rf}{rf}-\frac{1}{r^2}\Bigr)\\
+			&=\alpha^\prime\Bigl(\frac{1}{r^2}\,\frac{1-\frac{1}{4}Rr^2}{1-\frac{1}{12}Rr^2}-\frac{1}{r^2}+\dots\Bigr)=\alpha^\prime\Bigl(-\frac{R}{4}+\frac{R}{12}+\dots\Bigr)\;\to\;-\frac{\alpha^\prime}{6}R \:.
+		\end{align*}
+		The limit $\sigma^\prime\to\sigma$ is therefore finite,
 		\begin{equation*}
-			\nabla^{\prime2}\Delta=\frac{\alpha^\prime}{f}\,\partial_r\bigl(f\,\partial_r\ln r\bigr)=\alpha^\prime\Bigl(\frac{\partial_rf}{rf}-\frac{1}{r^2}\Bigr)\;\to\;-\frac{\alpha^\prime}{6}R=\frac{\alpha^\prime\gamma}{4}R \:,\qquad \gamma=-\frac{2}{3} \:.
+			\bigl[\nabla^2X^\mu\,\me^{\mi k\cdot X}\bigr]_{\rm r}=-\frac{\mi\alpha^\prime}{6}\,k^\mu R\,\bigl[\me^{\mi k\cdot X}\bigr]_{\rm r}=\mi\,\frac{\alpha^\prime\gamma}{4}\,k^\mu R\,\bigl[\me^{\mi k\cdot X}\bigr]_{\rm r} \:,\qquad \gamma=-\frac{2}{3} \:.
 		\end{equation*}
-		This is \eqref{3.6.18}.
-
-		\textit{In conformal gauge.} The same result follows from the expansion of $\Delta$ in conformal gauge. The renormalized operator is
+	\end{proof}
+\end{tcolorbox}
+\noindent On a flat worldsheet $R=0$, and the operator vanishes, as the equation of motion $\nabla^2X^\mu=0$ suggests. On a curved one, the distance in the renormalization depends on the curvature, and this gives the term proportional to $R$. In conformal gauge the same term comes from the expansion of $\Delta$ in $\omega$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The renormalized operator is
 			\begin{equation}
 				[\mathcal{F}]_r = \exp\!\left( \frac12 \iint d^2\sigma_1 d^2\sigma_2 \,\Delta(\sigma_1,\sigma_2) \frac{\delta}{\delta X^\nu(\sigma_1)} \frac{\delta}{\delta X_\nu(\sigma_2)} \right) \mathcal{F},
 			\end{equation}
@@ -1383,7 +1393,7 @@ The left side would naively be zero by the equations of motion, but here $\nabla
 			\begin{equation}
 				i k^\mu \Bigl( \nabla^2_\sigma \Delta(\sigma,\sigma') \big|_{\sigma'=\sigma}^{\text{ren}} \Bigr) [e^{ik\cdot X(\sigma)}]_r,
 			\end{equation}
-		where ``ren'' means that the $\delta$-function in $\nabla^2\Delta$ is left out. It cancels the $\delta$-function in $\nabla^2X^\mu[e^{ik\cdot X}]_r$, as in the direct derivation. Adding the two kinds of terms, we obtain
+		where ``ren'' means that the $\delta$-function in $\nabla^2\Delta$ is left out. It cancels the $\delta$-function in $\nabla^2X^\mu[e^{ik\cdot X}]_r$. Adding the two kinds of terms, we obtain
 			\begin{equation}
 				\boxed{ [\nabla^2 X^\mu e^{ik\cdot X}]_r = \nabla^2 X^\mu \,[e^{ik\cdot X}]_r \;+\; i k^\mu \Bigl( \nabla^2_\sigma \Delta(\sigma,\sigma') \big\lvert_{\sigma'=\sigma}^{\text{ren}} \Bigr) [e^{ik\cdot X}]_r } \label{dagger}
 			\end{equation}
@@ -1421,8 +1431,12 @@ The left side would naively be zero by the equations of motion, but here $\nabla
 				\ev{\frac{\delta S}{\delta X}[e^{ikX}]_r}=\ev{\frac{\delta}{\delta X}[e^{ikX}]_r}
 			\end{equation}
 		With $\delta S/\delta X_\mu=-\frac{1}{2\pi\alpha^\prime}g^{1/2}\nabla^2X^\mu$ it says that $\nabla^2X^\mu\,[e^{ik\cdot X}]_r$ contains only the $\delta$-function that has already been cancelled. The first term is therefore zero, and \eqref{3.6.18} remains.
-
-		\textit{From the Weyl variation.} The relation \eqref{3.6.18} can also be obtained from the Weyl variation of both sides. We write $\omega$ for $\delta\omega$, so $\delta_W g_{ab} = 2\omega g_{ab}$, and $\nabla^2$ is again the covariant Laplacian. The transformations are
+	\end{proof}
+\end{tcolorbox}
+\noindent The coefficient in \eqref{3.6.18} also follows from the Weyl variation of both sides.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We write $\omega$ for $\delta\omega$, so $\delta_W g_{ab} = 2\omega g_{ab}$, and $\nabla^2$ is again the covariant Laplacian. The transformations are
 			\begin{itemize}
 				\item \textbf{Ricci Scalar:} 
 				\begin{equation}
@@ -1459,7 +1473,7 @@ The left side would naively be zero by the equations of motion, but here $\nabla
 	\frac{1}{2} \int d^{2} \sigma' d^{2} \sigma'' \delta_{\mathrm{W}} \Delta\left(\sigma', \sigma''\right) \frac{\delta^2 \mathcal{O}_L(\sigma)}{\delta X^\nu(\sigma'') \delta X_\nu(\sigma')} \\
 	= ik^\mu e^{ik\cdot X} \left[ \nabla^2_{\sigma'} \delta_{\mathrm{W}} \Delta(\sigma', \sigma) \right]_{\sigma' \to \sigma} - \frac{1}{2} k^2 \nabla^2 X^\mu e^{ik\cdot X} \delta_{\mathrm{W}} \Delta(\sigma, \sigma)
 	\end{multline}
-		Using \eqref{13}, \eqref{16} and \eqref{17},
+		With $\nabla^2\Delta|_{\text{ren}}=-\frac{\alpha^\prime}{6}R$ from the previous proof and the transformations \eqref{16} and \eqref{17},
 	\begin{align}
 		\delta_{\mathrm{W}} (\nabla^2 \Delta \big|_{\text{ren}}) &= \frac{\alpha'}{3} \nabla^2 \omega + \frac{\alpha'}{3} R \omega \notag\\
 		\nabla^2 \delta_{\mathrm{W}} \Delta &= \delta_{\mathrm{W}}(\nabla^2 \Delta) - (\delta_W\nabla^2)\Delta = \delta_{\mathrm{W}} (\nabla^2 \Delta \big|_{\text{ren}}) + 2\omega\nabla^2\Delta \big|_{\text{ren}}\notag
@@ -1484,7 +1498,7 @@ The left side would naively be zero by the equations of motion, but here $\nabla
 		so the two sides of \eqref{3.6.18} have the same Weyl variation. This also determines the coefficient. For $\mathcal{O}_R=C\,k^\mu RV$ with an unknown $C$, the terms with $\nabla^2\omega$ require $-2C=\frac{\mi\alpha^\prime}{3}$, so $C=-\frac{\mi\alpha^\prime}{6}=\frac{\mi\alpha^\prime\gamma}{4}$.
 	\end{proof}
 \end{tcolorbox}
-\noindent The general principle is that such an operator need not be zero, but it is not independent. It can be expanded in terms of the other local operators in the theory. In general the coefficients depend on the renormalization scheme, and \eqref{3.6.18} can be obtained by taking the Weyl variation of both sides.
+\noindent The general principle is that such an operator need not be zero, but it is not independent. It can be expanded in terms of the other local operators in the theory. In general the coefficients depend on the renormalization scheme.
 
 Since $S_{\mu\nu}, A_{\mu\nu}$, and $F$ are the coefficients of independent operators, the condition for Weyl invariance is
 \begin{equation}
@@ -1667,6 +1681,24 @@ To first order, a curved metric in the action therefore has the same effect as a
 	\me^{-S_{\sigma}}=\me^{-S_{\rm P}}\,\me^{V_{1}}=\me^{-S_{\rm P}}\sum_{n=0}^{\infty}\frac{1}{n!}\,(V_{1})^{n} \:.
 \end{equation*}
 The term of order $n$ describes a string that interacts with $n$ gravitons, all with the same wavefunction $\chi_{\mu\nu}(X)$, and the weights are those of the coherent state above. By exponentiating the vertex operator, \eqref{3.7.2} thus describes a string in a coherent state of gravitons.
+
+The gravitons change $\eta_{\mu\nu}$ to $G_{\mu\nu}$ in the action of every string, and only the sum of $\eta_{\mu\nu}$ and $\chi_{\mu\nu}$ appears there. If all matter consists of strings, this also holds for clocks, rulers and light, so nothing can measure $\eta_{\mu\nu}$ separately. The geometry we observe is $G_{\mu\nu}$. The same metric can also be divided in another way,
+\begin{equation*}
+	G_{\mu\nu}=\eta_{\mu\nu}+\chi_{\mu\nu}=G^{(0)}_{\mu\nu}+\chi^\prime_{\mu\nu} \:,\qquad \chi^\prime_{\mu\nu}=\eta_{\mu\nu}-G^{(0)}_{\mu\nu}+\chi_{\mu\nu} \:,
+\end{equation*}
+and the action \eqref{3.7.2} does not change. Whether a part of the curvature belongs to the background or to the gravitons is therefore a choice of description.
+
+Two properties of the geometry do not depend on this choice. The first is its form at large distance. The field of a body of finite mass decreases with the distance, for example in four dimensions
+\begin{equation*}
+	G_{00}=-\Bigl(1-\frac{2G_{\rm N}M}{r}\Bigr)\;\to\;-1 \:,\qquad r\to\infty \:.
+\end{equation*}
+The strings in the body and their gravitons determine the geometry at finite $r$, but every state of finite energy has the same limit $\eta_{\mu\nu}$. This asymptotic metric is a condition we impose, and no such state can change it. In AdS/CFT, the subject of chapter~\hyperref[cha:15]{\ref*{cha:15}}, the metric at the boundary of AdS space has this role.
+
+The second is that one more string hardly changes the geometry when the coupling is weak. By \eqref{3.7.5}, a graviton contributes to $\chi_{\mu\nu}$ in proportion to $g_{\rm c}$, so the number of gravitons in a given classical field is
+\begin{equation*}
+	\chi_{\mu\nu}\sim g_{\rm c}\sqrt{N} \quad\Rightarrow\quad N\sim\frac{1}{g_{\rm c}^2} \:.
+\end{equation*}
+For $g_{\rm c}\to0$ at fixed $\chi_{\mu\nu}$, the effect of a single string on the metric is negligible compared with that of the $N$ gravitons. The geometry is then a fixed background in which the string moves, and this is the approximation made in \eqref{3.7.2}.
 
 Besides the graviton, the closed bosonic string has two more massless states, the antisymmetric tensor and the dilaton. The states above them have increasing masses, governed by the mass scale $1/\sqrt{\alpha'}$, and each string mode corresponds to a spacetime field of the same mass. In the low energy limit, which can be thought of as the limit $\alpha'\to0$, the massive modes do not contribute, and a theory of the fields $G_{\mu\nu}$, $B_{\mu\nu}$ and $\Phi$ of the massless states remains. A massless quantum of long wavelength has very little energy, so a state can contain many of them. The massless modes can therefore condense and form classical backgrounds, which are the expectation values of $G_{\mu\nu}$, $B_{\mu\nu}$ and $\Phi$ in this state and receive quantum corrections. The string interacts with them through the vertex operators of their quanta, as in \eqref{3.7.4}.
 
