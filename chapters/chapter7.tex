@@ -924,7 +924,11 @@ Here $\mathscr{H}^{\perp}$ is the closed string Hilbert space without the ghosts
 	\end{proof}
 \end{tcolorbox}
 
-Each state of the string is a particle with a definite mass, so the amplitude should be related to the loops of all these particles. To understand its physics, we therefore compare it with the corresponding quantity in field theory, the sum over all particle paths with the topology of a circle,
+To understand the physics of this amplitude, we ask what quantum field theory would give in its place. From a distance much larger than $\alpha^{\prime\,1/2}$ a string looks like a point particle, and each of its vibration states has a definite mass. We can therefore treat every vibration state as a point particle of its own kind, with its own quantum field, and forget for the moment that they are all states of one string. In field theory each of these particles has a bubble diagram, shown in Figure~\ref{fig:7.3l}(a). The sum of all bubbles is the field theory approximation to the string diagram in Figure~\ref{fig:7.3l}(b),
+\begin{equation*}
+	Z_{T^{2}}\;\overset{?}{=}\;\sum_{i}Z_{S_1}(m_i^2) \:,
+\end{equation*}
+where $i$ runs over the vibration states. If a string were nothing more than the collection of its particles, the two sides would be equal. We first calculate the right side and then compare it with \eqref{7.3.8}. The bubble of one particle is the sum over all its paths with the topology of a circle,
 \begin{align}
 	Z_{S_{1}}(m^{2}) &=V_{d} \int \frac{\dif^{d} k}{(2 \pi)^{d}} \int_{0}^{\infty} \frac{\dif l}{2 l}  \: 
 	\exp [-(k^{2}+m^{2}) l / 2] \nonumber \\
@@ -935,6 +939,13 @@ This can be derived by gauge-fixing the path integral of the point particle, as 
 	-\frac{\partial}{\partial m^2}\,Z_{S_1}(m^2)=\frac12\,V_d\int\frac{\dif^dk}{(2\pi)^d}\,\frac{1}{k^2+m^2} \:,
 \end{equation*}
 which is the propagator from a point back to the same point, for all $V_d$ points of spacetime. Here one point of the loop is marked, and the factor $1/l$ is gone.
+
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.95\textwidth]{figure/fig_7_3l.pdf}\\
+		\caption{(a) In quantum field theory, each vibration state of the string is a point particle with its own field, and the one-loop vacuum amplitude is the sum of their bubble diagrams with the loop momentum $k$. In \eqref{7.3.9} the integral over $k$ becomes an integral over the proper time $l$ of the loop. (b) In string theory, the string itself goes around the loop, and its worldsheet is a torus.}\label{fig:7.3l}
+	\end{center}
+\end{figure}
 
 We now take this point-particle result, which holds for a given $m^{2}$, and sum it over the string spectrum. As shown in Chapter~\ref{cha:4}, the physical states correspond one-to-one to the states of $\mathscr{H}^{\perp}$, where the mass is related to the transverse weights by
 \begin{equation}
@@ -958,18 +969,39 @@ where $\theta+\mi l / \alpha^{\prime}=2 \pi \tau$. The two variables of the sum 
 	\tau_1=\frac{\theta}{2\pi}\:,\qquad\tau_2=\frac{l}{2\pi\alpha^\prime}\:,\qquad
 	\frac{\dif l}{2l}\,\frac{\dif\theta}{2\pi}=\frac{\dif\tau_1\dif\tau_2}{2\tau_2}=\frac{\dif\tau\dif\bar\tau}{4\tau_2} \:.
 \end{equation*}
-The Schwinger time $l$ is the length of the torus, and $\theta$ is the angle by which the string is rotated before the loop is closed. The region of integration $R$ is
+The Schwinger time $l$ is the length of the torus in the time direction, along which the string propagates, and $\theta$ is the angle by which the string is rotated before the loop is closed. The region of integration $R$ is
 \begin{equation}
 	R: \quad \tau_{2}>0, \quad |\tau_{1}|<\frac{1}{2} \:. \label{7.3.13} 
 \end{equation}
 
-We now interpret this result. The amplitude \eqref{7.3.9} of a single point particle diverges as $l \rightarrow 0$. This is the usual UV divergence of quantum field theory, since $l$ has units of spacetime length squared. The sum \eqref{7.3.12} over the string spectrum only makes the situation worse, because all states of the string contribute with the same sign. However, when we compare it with the actual string amplitude \eqref{7.3.8}, there is great similarity and one remarkable difference. The integrands are identical, but the regions of integration are not. In string theory, it is the fundamental region
+We now interpret this result. The amplitude \eqref{7.3.9} of a single point particle diverges as $l \rightarrow 0$. This is the usual UV divergence of quantum field theory, which is more familiar as a divergence at large momentum. The two are related by the Schwinger form of the propagator, for example in the loop
+\begin{equation*}
+	\int\frac{\dif^4k}{(2\pi)^4}\,\frac{1}{k^2+m^2}=\frac12\int_0^\infty\dif l\int\frac{\dif^4k}{(2\pi)^4}\,\me^{-(k^2+m^2)l/2} \:.
+\end{equation*}
+The exponential allows only momenta up to $k^2\sim1/l$, so a short proper time belongs to a large momentum. For $m=0$ we can cut off the integral at the momentum $\Lambda$ or at the proper time $l=2/\Lambda^2$, and both give the same divergence,
+\begin{equation*}
+	\frac{1}{8\pi^2}\int_0^\Lambda\dif k\,k=\frac{\Lambda^2}{16\pi^2} \:,\qquad
+	\frac12\int_{2/\Lambda^2}^\infty\frac{\dif l}{(2\pi l)^2}=\frac{\Lambda^2}{16\pi^2} \:.
+\end{equation*}
+The sum \eqref{7.3.12} over the string spectrum only makes the situation worse, because all states of the string contribute with the same sign. However, when we compare it with the actual string amplitude \eqref{7.3.8}, there is great similarity and one remarkable difference. The integrands are identical, but the regions of integration are not. In string theory, it is the fundamental region
 \begin{equation}
 	F_{0}: \quad|\tau|>1, \quad |\tau_{1}|<\frac{1}{2}, \quad \tau_{2}>0 \label{7.3.14} 
 \end{equation}
-and in field theory it is the larger region $R$. The region of the UV divergence, $\tau_2\to0$, is absent from the string amplitude.
+and in field theory it is the larger region $R$. The region of the UV divergence, $\tau_2\to0$, is absent from the string amplitude. For long loops, $\tau_2>1$, the two regions coincide, and there the string diagram is the sum of the bubbles of its particles. For short loops the approximation fails, because the string can no longer be treated as a point.
 
 Figure~\ref{fig:7.3a} shows the reason. The sum over particles treats $l$ and $\theta$ as independent and does not know that $\tau$ and $-1/\tau$ describe the same worldsheet. The strip $R$ consists of infinitely many copies of $F_0$, which are mapped to $F_0$ by modular transformations. The integrand is modular invariant, so every copy gives the same contribution as $F_0$, and the sum over particles counts each torus infinitely many times. The copies accumulate at $\tau_2\to0$. For $\tau=\mi\tau_2$, for example, a short loop with the time $2\pi\tau_2$, in which very heavy strings contribute, is the same torus as a long loop with the time $2\pi/\tau_2$, in which only the lightest strings contribute.
+
+Two symmetries of the worldsheet are at work here. We write the torus as a rectangle whose sides are the circumference of the string and the time, as in Figure~\ref{fig:7.3w},
+\begin{equation*}
+	(2\pi\:,\;2\pi\tau_2)\;\overset{\text{Weyl}}{\cong}\;\Bigl(\frac{2\pi}{\tau_2}\:,\;2\pi\Bigr)\;\overset{\text{exchange}}{\cong}\;\Bigl(2\pi\:,\;\frac{2\pi}{\tau_2}\Bigr) \:.
+\end{equation*}
+By Weyl invariance the size of the torus has no meaning, and only the ratio of its sides is left. By invariance under coordinate transformations, either side can be called the time. Both symmetries are gauge symmetries, so the first and the last rectangle are the same surface and are counted once. A particle has neither of them. Its loops of different proper time $l$ are different paths, and all of them contribute down to $l=0$.
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.9\textwidth]{figure/fig_7_3w.pdf}\\
+		\caption{A torus with a short time, drawn for $\tau_2=0.4$, is the same surface as one with a long time. Opposite sides are identified. The Weyl transformation enlarges both sides by the factor $1/\tau_2$, and the exchange turns the blue side into the string and the red side into the time.}\label{fig:7.3w}
+	\end{center}
+\end{figure}
 
 \begin{figure}[!htbp]
 	\begin{center}
