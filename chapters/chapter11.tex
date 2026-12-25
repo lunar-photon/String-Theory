@@ -241,11 +241,35 @@ The left-moving side has the central charge 26 of the bosonic string, but only t
 \end{equation*}
 The central charge therefore gives a number of dimensions only after we have said what the rest of the matter is. For the bosonic string with $c_{\rm int}=0$ it gives $D=26$, and for the superstring with $\tilde c_{\rm int}=0$ it gives $D=10$. A superstring in $D=4$ needs $\tilde c_{\rm int}=9$, for example from six compact dimensions and their fermions, $6\cdot\frac32=9$. In a unitary internal theory the central charge cannot be negative, so the right-moving side allows at most $D=10$. The left-moving side of the heterotic string contains the same $X^\mu$ and must then have $c_{\rm int}=16$.
 
-The two sides are thus not strings in two different spacetimes. A dimension in which the string can move freely needs both parts of the field with the same momentum,
+The two sides are thus not strings in two different spacetimes. In the bosonic string all 26 units of the left-moving central charge are dimensions of spacetime. In the heterotic string only ten of them are,
 \begin{equation*}
-	X^\mu(z,\bar z)=X^\mu_L(z)+X^\mu_R(\bar z) \:,\qquad k^\mu_L=k^\mu_R \:.
+	\text{bosonic:}\quad 26=\underbrace{26}_{X^\mu_L\text{, with }X^\mu_R} \:,\qquad\qquad
+	\text{heterotic:}\quad 26=\underbrace{10}_{X^\mu_L\text{, with }X^\mu_R}+\underbrace{16}_{\text{only left-moving}} \:.
 \end{equation*}
-Only the ten $X^\mu$ have both parts, and they are the spacetime of the heterotic string. The $\lambda^A$ exist only on the left and the $\tilde\psi^\mu$ only on the right.
+To see what the missing right-moving part changes, we let the string move. The part of $X^\mu$ without oscillations is
+\begin{equation*}
+	X^\mu=\underbrace{\frac{\alpha'}{2}k^\mu(\sigma^0-\sigma^1)}_{X^\mu_L}+\underbrace{\frac{\alpha'}{2}k^\mu(\sigma^0+\sigma^1)}_{X^\mu_R}=\alpha' k^\mu\sigma^0 \:.
+\end{equation*}
+Since $k^\mu_L=k^\mu_R=k^\mu$, the dependence on $\sigma^1$ cancels. All points of the string move together, and $k^\mu$ can have any value. This is motion through space, as in Figure~\ref{fig:11.2p}(a), and $X^\mu$ is a coordinate of spacetime.
+
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.84\textwidth]{figure/fig_11_2p.pdf}\\
+		\caption{Motion of a closed string at three times $\sigma^0$, without oscillations. (a) With both parts the string is at one position $X^\mu$, which changes with time. (b) With only the left-moving part the field changes along the string, and the string closes only if $H^K$ is an angle.}\label{fig:11.2p}
+	\end{center}
+\end{figure}
+
+For comparison we write the other sixteen units as scalars too. By \eqref{10.3.10} two of the $\lambda^A$ are equivalent to one scalar,
+\begin{equation*}
+	2^{-1/2}(\lambda^{2K-1}\pm\mi\lambda^{2K})\cong\me^{\pm\mi H^K} \:,\qquad K=1,\dots,16 \:,
+\end{equation*}
+and $H^K$ has only the left-moving part. If $q_K$ is its momentum, then
+\begin{equation*}
+	H^K=q_K(\sigma^0-\sigma^1) \:,\qquad H^K(\sigma^1+2\pi)=H^K(\sigma^1)-2\pi q_K \:.
+\end{equation*}
+Now nothing cancels the dependence on $\sigma^1$, and the two ends in Figure~\ref{fig:11.2p}(b) differ by $2\pi q_K$. If $H^K$ were the coordinate of an infinite dimension, the string would not close unless $q_K=0$, so it could not move there. But $H^K$ appears in $\me^{\pm\mi H^K}$ and is an angle, and the string closes for discrete values of $q_K$. A discrete conserved number that does not describe motion through space is a charge. In the Kaluza-Klein theory of section~\ref{sec:8.1} the momentum on a circle becomes an electric charge in the same way. The heterotic string has sixteen such charges, and they belong to its gauge group.
+
+The ten paired fields therefore tell us where the string is, and the sixteen unpaired ones which charge it carries. The $\tilde\psi^\mu$ on the right have no partner either, but they have the index $\mu$ of spacetime and give the string spin instead of charge.
 
 The total action of the matter fields is
 \begin{equation}
