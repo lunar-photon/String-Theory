@@ -1,0 +1,46 @@
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+
+\begin{exercise}[Two intervals and a torus]\label{ex:9.1}
+A CFT of central charge $c=\tilde c$ is in its ground state on a line, and $A$ is the union of the intervals $[x_1,x_2]$ and $[x_3,x_4]$. For the reduced density matrix $\rho_A$ of $A$, $\operatorname{Tr}\rho_A^n$ is proportional to the path integral on $n$ copies of the plane, glued cyclically along $A$. This is the surface $M$
+\begin{equation*}
+y^n=(z-x_1)(z-x_2)^{n-1}(z-x_3)(z-x_4)^{n-1}\:,
+\end{equation*}
+made smooth at the points $z=x_i$.
+\begin{enumerate}
+\item[(a)] Find the genus of $M$, a basis of Abelian differentials and how each element changes under $y\to\me^{2\pi\mi/n}y$.
+\item[(b)] The $n$ copies can be regarded as one CFT on the plane with central charge $nc$, with a field $\sigma$ or $\sigma'$ at each $x_i$ that permutes the copies on circling it. By computing $\ev{T_{zz}}$ on the surface with a single interval, show that $h=\tilde h=\frac c{24}\bigl(n-\frac1n\bigr)$ for these fields.
+\item[(c)] Let $n=2$ and $(x_1,x_2,x_3,x_4)=(0,x,1,\infty)$ with $0<x<1$. Show that $M$ is a torus with $\tau=\mi K(1-x)/K(x)$, where $K(m)=\int_0^{\pi/2}\dif\theta\,(1-m\sin^2\theta)^{-1/2}$.
+\item[(d)] With the four-point function normalized to $\lvert x\rvert^{-c/4}$ as $x\to0$, the path integral on $M$ is
+\begin{equation*}
+\ev{\sigma(0)\,\sigma'(x)\,\sigma(1)\,\sigma'(\infty)}=\lvert2^8x(1-x)\rvert^{-c/12}\,Z(\tau)\:,
+\end{equation*}
+where $Z$ is the torus partition function of the CFT. Assume that the CFT is unitary, with a unique vacuum and no other primary field with $h+\tilde h\le1$. Expand the right side up to the terms in $x^2$, and obtain the coefficient of $x^2$ from the states that run through \eqref{9.4.6}.
+\item[(e)] For a CFT with large $c$ and few light states one has $Z(\mi\ell)\approx\max\bigl(\me^{\pi c\ell/6},\me^{\pi c/6\ell}\bigr)$. At which $x$ is $\ln\operatorname{Tr}\rho_A^2$ not analytic, and by how much does its derivative jump?
+\end{enumerate}
+The functions $\operatorname{Tr}\rho_A^n$ of two intervals were found for the free boson with theta functions of the surface $M$,\footnote{P. Calabrese, J. Cardy and E. Tonni, J. Stat. Mech. (2009) P11001, arXiv:0905.2069.} and Headrick used the jump of (e) to test the holographic formula for the entanglement entropy.\footnote{M. Headrick, Phys. Rev. D82 (2010) 126010, arXiv:1006.0047.}
+\end{exercise}
+
+\begin{exercise}[The fate of the D25-brane]\label{ex:9.2}
+Set $\alpha'=1$ and take the open string field theory with the action \eqref{9.6.12}. Normalize the disk per unit spacetime volume by $\ev{c(z_1)c(z_2)c(z_3)}=z_{12}z_{13}z_{23}$, and choose the overall sign so that the potential $U$ of constant fields has a maximum at the origin. The D25-brane has the tension $\tau_{25}=1/(2\pi^2g^2)$.
+\begin{enumerate}
+\item[(a)] Using the maps of Figure~\ref{Fig9.11}b, show that the coupling of three tachyons with momenta $k_i$ is proportional to $K^{3-k_1^2-k_2^2-k_3^2}$ with $K=3\sqrt3/4$. What is it on shell?
+\item[(b)] Keep only a constant tachyon, $\mathscr V_\Psi=t\,c$. Find $U(t)$, its stationary point $t_*$ and $\bigl(U(0)-U(t_*)\bigr)/\tau_{25}$.
+\item[(c)] In the gauge $b_0\Psi=0$, show that the fields of odd level can be set to zero consistently. Which constant Lorentz invariant fields are there at level two, and what are their kinetic terms?
+\item[(d)] Include them, keeping in $U$ all terms of total level at most four. Find $\bigl(U(0)-U(t_*)\bigr)/\tau_{25}$.
+\item[(e)] Return to the tachyon alone and expand the action to second order around $t_*$, keeping the momentum dependence of (a). Is there a particle with real mass squared, of either sign, at this point?
+\end{enumerate}
+Sen conjectured that at this minimum the D25-brane has disappeared, together with its open strings. Sen and Zwiebach tested the first statement by the expansion of (d),\footnote{A. Sen and B. Zwiebach, JHEP 03 (2000) 002, arXiv:hep-th/9912249.} Moeller and Taylor reached $99.91\%$ of the tension with fields up to level ten,\footnote{N. Moeller and W. Taylor, Nucl. Phys. B583 (2000) 105, arXiv:hep-th/0002237.} and Ellwood and Taylor found evidence that no physical open string states are left.\footnote{I. Ellwood and W. Taylor, Phys. Lett. B512 (2001) 181, arXiv:hep-th/0103085.}
+\end{exercise}
+
+\begin{exercise}[Strings in two dimensions and effects of order $\me^{-1/g}$]\label{ex:9.3}
+The non-critical string with one scalar field moves in two spacetime dimensions, and it can be solved through a matrix model.
+\begin{enumerate}
+\item[(a)] In the non-critical string of section~\ref{sec:9.9}, replace the fields $X^\mu$ by a single free scalar, so that $\phi$ has the action $\frac1\pi\int\dif^2\sigma\,\hat g^{1/2}(\hat g^{ab}\partial_a\phi\,\partial_b\phi+\hat R\phi)$. Dress the unit operator to $\me^{\alpha_1\phi}$. Let $Z_g(A)$ be the path integral on a surface of genus $g$ restricted to $\int\dif^2\sigma\,\hat g^{1/2}\me^{\alpha_1\phi}=A$. Find how $Z_g(A)$ depends on $A$, and how $Z_g(\mu)=\int_0^\infty\dif A\,\me^{-\mu A}Z_g(A)$ depends on $\mu$ for $g\ge2$. What plays the role of the string coupling?
+\item[(b)] The matrix model of this theory has free fermions with the Hamiltonian $H=\frac12(p^2-x^2)$, $\hbar=1$, on the line $\lvert x\rvert\le\Lambda$, with Fermi level $-\mu<0$. Show that the number of states per unit energy at $-\mu$ is $-\pi^{-1}\operatorname{Re}\psi(\tfrac12+\mi\mu)$, up to a constant that depends on $\Lambda$, where $\psi=\Gamma'/\Gamma$.
+\item[(c)] The string uses the fermions on one side of the barrier, with half of this density $\rho(\mu)$. Find the expansion of $\rho$ in $1/\mu$ to all orders, apart from the constant. With $\partial_\mu^2F=\rho$, which genera contribute to $F$, and how does this compare with (a)?
+\item[(d)] How do the coefficients of the series grow with the order? Where is its smallest term and how large is it? Compare with \eqref{9.7.9}.
+\item[(e)] Find the probability that a fermion at the Fermi level crosses the barrier. Which Euclidean motion gives its leading behaviour at large $\mu$, and what is its action in terms of the string coupling? What is the corresponding object of the string theory?
+\end{enumerate}
+The matching of the matrix model with continuum computations is reviewed by Ginsparg and Moore.\footnote{P. Ginsparg and G. Moore, TASI lectures 1992, arXiv:hep-th/9304011.} McGreevy and Verlinde identified a single eigenvalue with an unstable D0-brane of the two-dimensional string,\footnote{J. McGreevy and H. Verlinde, JHEP 12 (2003) 054, arXiv:hep-th/0304224.} and Balthazar, Rodriguez and Yin reproduced the effects of (e) from D-instantons.\footnote{B. Balthazar, V. A. Rodriguez and X. Yin, ``ZZ instantons and the non-perturbative dual of $c=1$ string theory'', arXiv:1907.07688.}
+\end{exercise}

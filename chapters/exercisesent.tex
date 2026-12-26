@@ -1,0 +1,51 @@
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+
+\begin{exercise}[Entanglement as a test of confinement]\label{ex:ent.1}
+The $\mathcal N=4$ theory with one direction compactified on a circle of radius $R$ is described by the geometry of exercise~\ref{ex:16.2}(a), with $N\to\infty$ and $\lambda\gg1$. Let $A$ be the strip $0<x^1<l$, which extends over a length $V_2$ of $x^2$ and around the circle.
+\begin{enumerate}
+\item[(a)] Find the surfaces that compete in \eqref{15.6.7}. For the surface that connects the two edges of the strip and reaches $z=z_*$, show that
+\begin{equation*}
+\frac{\dif S_A}{\dif l}=\frac{N^2V_2R}{z_*^3}\,\Bigl(1-\frac{z_*^4}{z_0^4}\Bigr)^{1/2}\:.
+\end{equation*}
+\item[(b)] At which $l$ does the smallest surface change its form, and what is $\dif S_A/\dif l$ beyond this point?
+\item[(c)] Find $\dif S_A/\dif l$ for $l\ll R$. Which theory does the result describe?
+\item[(d)] Show that \eqref{15.6.12} requires $\dif^2S_A/\dif l^2\le0$ for strips. Which of the surfaces of (a) would violate this inequality?
+\item[(e)] Now give the theory a temperature above the one at which the solutions of exercise~\ref{ex:16.2}(d) exchange their roles. Find $\dif S_A/\dif l$ for large $l$. What do the values at large $l$ below and above this temperature say about the number of states of the theory?
+\end{enumerate}
+Nishioka and Takayanagi computed the entanglement entropy of this geometry and compared it with the free field theory,\footnote{T. Nishioka and T. Takayanagi, JHEP 01 (2007) 090, arXiv:hep-th/0611035.} and Klebanov, Kutasov and Murugan proposed the change of the surface in (b) as a test of confinement.\footnote{I. R. Klebanov, D. Kutasov and A. Murugan, Nucl. Phys. B796 (2008) 274, arXiv:0709.2140.}
+\end{exercise}
+
+\begin{exercise}[Two baths for one black hole]\label{ex:ent.2}
+Let the evaporating black hole of section~\hyperref[sec:ent.2]{\ref*{sec:ent.2}} radiate into two baths. The massless fields are of two kinds, with the central charges $c_1$ and $c_2$ and $c'=c_1+c_2\ll c$, and the fields of each kind continue beyond the boundary on a half line of their own, the bath $R_1$ or $R_2$. The initial entropy of the black hole is $S_0$, and $\Gamma$ is the evaporation rate of \eqref{15.6.16}.
+\begin{enumerate}
+\item[(a)] Express the entropies that Hawking's calculation gives for $R_1$ and for $R_2$ through $S_0-S_{\rm BH}$. What is the entropy of the two baths together?
+\item[(b)] Show that the generalized entropy in \eqref{15.6.27} for the bath $R_1$ alone has a quantum extremal surface at the radius of \eqref{ent.2.11} if $c_2<3c_1$. The outgoing ray that passes through it reaches the boundary at the time $t$ after the delay
+\begin{equation*}
+t-v_\gamma=\frac1{2\pi T}\,\ln\frac{48S_{\rm BH}}{3c_1-c_2}\:.
+\end{equation*}
+\item[(c)] Find the entropy of $R_1$ during the whole evaporation. For which $c_1$ and $c_2$ does the entanglement wedge of $R_1$ ever contain an island, from which time on, and what are the entropies of the two baths at the end?
+\item[(d)] In the model of section~\hyperref[sec:ent.3]{\ref*{sec:ent.3}} at fixed energy, let the states of the brane carry two labels, $i=(i_1,i_2)$ with $i_1=1,\dots,k_1$ belonging to $R_1$ and $i_2=1,\dots,k_2$ to $R_2$. Compute $\operatorname{Tr}\rho_{R_1}^2$ from the geometries that end on two boundaries. For which $k_1$ is the replica wormhole the larger contribution? Compare with (c), taking for $\ln k_1$ and $\ln k_2$ the entropies of (a).
+\item[(e)] Let $c_1=c_2$. Find the mutual information $S_{R_1}+S_{R_2}-S_{R_1R_2}$ during the whole evaporation. After the Page time of the two baths together, decide for the boundary theory, for $R_1$, for $R_2$ and for each pair of these three whether the fields in the island can be reconstructed from it. Which system of section~\hyperref[sec:ent.4]{\ref*{sec:ent.4}} behaves in this way?
+\end{enumerate}
+Balasubramanian, Kar, Parrikar, S\'arosi and Ugajin found in a model in three dimensions that a part of the interior can be recovered from all the radiation together and from none of its parts, as in a scheme for sharing a secret.\footnote{V. Balasubramanian, A. Kar, O. Parrikar, G. S\'arosi and T. Ugajin, JHEP 01 (2021) 177, arXiv:2003.05448.}
+\end{exercise}
+
+\begin{exercise}[A traversable wormhole]\label{ex:ent.3}
+In the two-sided black hole \eqref{ent.5.2} call the side with $w_\pm<0$ left and that with $w_\pm>0$ right. A signal that leaves the left boundary at the time $-t_s$, with $t_s\gg1/T$, runs inwards on the ray $w_-=-\me^{-2\pi Tt_s}$ and crosses the horizon $w_+=0$.
+\begin{enumerate}
+\item[(a)] A quantum of energy $E$ leaves the right boundary at the time $-t_w$, spread evenly over the circle, with $t_w\gg1/T$. Show that it shifts the $w_-$ of the signal by $-\pi p/S_{\rm BH}$, where $p=E\,\me^{2\pi Tt_w}/2\pi T$ is its momentum. The same shift holds for any matter that crosses the horizon $w_-=0$ at $w_+>0$ with the total momentum $p$. Show that for $p<0$ the signal can reach the right boundary, and find the time at which it arrives.
+\item[(b)] Such matter is produced if the two boundaries are coupled for an instant. At $t_L=t_R=0$ the state \eqref{15.6.1} is multiplied by $\me^{\mi gV}$, with
+\begin{equation*}
+V=\frac1K\sum_{j=1}^K\int\frac{\dif x}{2\pi R}\;\mathcal O^j_L(0,x)\,\mathcal O^j_R(0,x)\:,
+\end{equation*}
+where the $\mathcal O^j$ are the hermitian operators of $K$ light bulk fields, normalized such that $\langle\mathcal O^j_L(t_L,x)\,\mathcal O^j_R(t_R,x)\rangle=\cosh^{-2\Delta}\pi T(t_L+t_R)$. Let $P$ be the operator of the momentum that crosses $w_-=0$ at $w_+>0$. It commutes with $\mathcal O^j_L$, and $\me^{\mi aP}\,\mathcal O^j_R\,\me^{-\mi aP}$ is $\mathcal O^j_R$ moved by $a$ in $w_+$, whose correlator with $\mathcal O^j_L$ at $t_L=t_R=0$ is that of a shock wave with $\alpha=a$, $(1+a/2)^{-2\Delta}$. Find $\langle P\rangle$ to first order in $g$. For which sign of $g$ can signals cross? Show that the shift of (a) is then $\pi g\Delta/S_{\rm BH}$. How long before the coupling must a signal leave, and how does this time compare with \eqref{ent.5.5}?
+\item[(c)] The signal has an energy $E_s$ at the boundary and therefore, for large $t_s$, a large momentum. Include its own shock wave in the correlator that enters (b). Find the shift that the signal then receives, as a function of $E_s$ and $t_s$, and show that no $t_s$ lets it through if
+\begin{equation*}
+E_s>2\pi gT\,\Bigl(\frac{2\Delta}{2\Delta+1}\Bigr)^{2\Delta+1}\:.
+\end{equation*}
+How many quanta of energy $T$ can cross, in order of magnitude?
+\item[(d)] Show that the right boundary theory ends in the same state if, in place of the coupling, one measures the $\mathcal O^j_L(0,x)$ on the left, obtains the values $o^j(x)$ and applies to the right $\me^{\mi gV}$ with $o^j$ in place of $\mathcal O^j_L$. Each coupling $g/K$ is small. Compare the number of results that have to be sent with the number of quanta in (c).
+\end{enumerate}
+Gao, Jafferis and Wall showed that such a coupling gives a negative average null energy and makes the wormhole traversable.\footnote{P. Gao, D. L. Jafferis and A. C. Wall, JHEP 12 (2017) 151, arXiv:1608.05687.} Maldacena, Stanford and Yang included the effect of the signal, which limits the information that can be sent, and described the process as a teleportation.\footnote{J. Maldacena, D. Stanford and Z. Yang, Fortsch. Phys. 65 (2017) 1700034, arXiv:1704.05333.}
+\end{exercise}

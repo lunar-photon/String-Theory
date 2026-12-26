@@ -1,0 +1,42 @@
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+
+\begin{exercise}[The torus at its symmetric points]\label{ex:5.1}
+Take the torus with the metric \eqref{5.1.9}, $0\leq\sigma^a\leq2\pi$, and a matter CFT with $c=\tilde c=26$.
+\begin{enumerate}
+\item[(a)] Find all points of the fundamental region $F_0$ that are left unchanged by an element of $PSL(2,\mathds Z)$ other than the identity, and these elements. Which rotations of the $w$ plane map the torus to itself at these points? Write each as a transformation of $\sigma^1,\sigma^2$, and compare their number with $n_R=2$ of a generic torus in \eqref{5.3.9}.
+\item[(b)] Take one vertex operator fixed at $\hat\sigma^a$. Find normalized zero modes $\mathrm C_{0j}$ and $\mathrm B_{0k}$ and the finite determinants in \eqref{5.3.18}. Evaluate the functional determinant, defined by zeta function regularization, and give $\Delta_{\rm FP}(\tau)$.
+\item[(c)] Show that $\dif\tau_1\,\dif\tau_2\,\Delta_{\rm FP}\,\hat g^{1/2}\langle\mathscr V(\hat\sigma)\rangle$ is modular invariant for a matter vertex operator $\mathscr V$ of weight $(1,1)$.
+\item[(d)] Let $\mathscr O$ be an operator of weight $(h,\tilde h)$ that transforms by a phase under rotations. At which values of $h-\tilde h$ can $\langle\mathscr O\rangle$ be nonzero at each point of (a)?
+\item[(e)] A potential $U(\tau,\bar\tau)$ is smooth and invariant under \eqref{5.1.13}. What can be said about its first derivatives at the points of (a)?
+\end{enumerate}
+The points of (a) are therefore stationary points of every modular invariant potential for a modulus, which is used in tests of the swampland conjectures.\footnote{E. Gonzalo, L. E. Ib\'a\~nez and A. M. Uranga, ``Modular symmetries and the swampland conjectures'', arXiv:1812.06520.} The symmetry that survives at $\tau=\mi$ also restricts models in which fermion masses are modular forms of a modulus.\footnote{F. Feruglio, ``Are neutrino masses modular forms?'', arXiv:1706.08749.}
+\end{exercise}
+
+\begin{exercise}[The ghost measure at genus two]\label{ex:5.2}
+Let $M$ be the Riemann surface of the equation $y^2=\prod_{i=1}^{2g+2}(x-e_i)$ with distinct complex $e_i$ and $g\geq2$, including the two points at $x=\infty$.
+\begin{enumerate}
+\item[(a)] Give a holomorphic coordinate near each branch point $x=e_i$ and near the two points at infinity.
+\item[(b)] For an integer $n\geq2$, for which $k$ are $x^k(\dif x)^n/y^n$ and $x^k(\dif x)^n/y^{n-1}$ holomorphic on all of $M$? Compare their number with \eqref{5.3.22}. How many complex parameters of the $e_i$ describe different surfaces, and for which $g$ are these all the moduli?
+\item[(c)] Take a branch point $e_i$ as a modulus, keeping the others fixed, and let $u$ be your coordinate near $e_i$. Show that the holomorphic part of the insertion \eqref{5.4.15} for $t=e_i$ is a multiple of $b_{uu}$ at $u=0$, and find the multiple.
+\item[(d)] Which of the two families of (b), with $n=2$, can contribute to the insertions of (c)? What does this say about the surfaces that are obtained by moving the branch points?
+\item[(e)] For $g=2$ take $e_1,e_2,e_3$ as moduli and keep $e_4,e_5,e_6$ fixed. Write $b_{xx}(\dif x)^2=\sum_{k=0}^{2}b_k\,x^k(\dif x)^2/y^2$ for the zero modes and evaluate the product of the three holomorphic insertions as an integral over $b_0,b_1,b_2$. Show that it is $(e_4-e_5)(e_4-e_6)(e_5-e_6)$ times a function that treats all six points alike, up to a sign.
+\item[(f)] Where have you met the first factor of (e) before, and what does the result say about the choice of the three points that are held fixed?
+\end{enumerate}
+At genus two every surface has this form, and the modular group acts by permuting the six branch points, which is used in the computation of superstring amplitudes.\footnote{E. D'Hoker, M. Hidding and O. Schlotterer, ``Cyclic products of Szeg\H{o} kernels and spin structure sums, Part I: hyper-elliptic formulation'', arXiv:2211.09069.}
+\end{exercise}
+
+\begin{exercise}[A particle loop in an electric field]\label{ex:5.3}
+Take the point particle of section~\hyperref[sec:5.1]{5.1} in $D$ dimensions.\footnote{Part (a) is J. Polchinski, \emph{String Theory}, vol.~1, problem 5.1, and the later parts start from the closed paths of problem 5.2.}
+\begin{enumerate}
+\item[(a)] Sum over the paths that begin at $x_1$ and end at $x_2$. Fix the gauge, find the dependence of the Faddeev-Popov determinant on $l$, and show that the result is proportional to the Euclidean propagator of a scalar field of mass $m$.
+\item[(b)] Now take closed paths of a particle of charge $q$. It has an orientation, so that paths related by $\tau\to-\tau$ differ, and the connected loop of a free particle is
+\begin{equation*}
+\ln Z=V_D\int_0^\infty\frac{\dif l}{l}\,(2\pi l)^{-D/2}\,\me^{-m^2l/2}\:,
+\end{equation*}
+where $V_D$ is the volume of spacetime. Couple the particle to a vector potential $A_\mu$ by adding $-\mi q\int\dif\tau\,A_\mu\dot X^\mu$ to the action, and take a constant field $F_{12}=B$. Show that the integrand of $\ln Z$ is multiplied by $(qBl/2)/\sinh(qBl/2)$.
+\item[(c)] A constant electric field $E$ corresponds to $B=\pm\mi E$. Continued in this way, $\mathscr L=\ln Z/V_D$ is the effective Lagrangian density in Lorentzian signature, and the vacuum remains empty with probability $\exp(-2VT\operatorname{Im}\mathscr L)$. Find the pair production rate per unit volume $2\operatorname{Im}\mathscr L$ in $D$ dimensions, and give it for $D=4$.
+\item[(d)] For $m^2\gg qE$, obtain the exponential factors of (c) from the classical paths of the particle in Euclidean spacetime. Give the size of each path and its value of $l$. How does the action of the simplest path change when its size is varied, and what does this have to do with (c)?
+\end{enumerate}
+The paths of (d), called worldline instantons, give pair production rates in fields that depend on space and time,\footnote{C. Schneider, G. Torgrimsson and R. Sch\"utzhold, ``Discrete worldline instantons'', arXiv:1806.00943.} and at finite temperature.\footnote{O. Gould, A. Rajantie and C. Xie, ``Worldline sphaleron for thermal Schwinger pair production'', arXiv:1806.02665.}
+\end{exercise}

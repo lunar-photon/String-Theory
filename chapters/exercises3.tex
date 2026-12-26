@@ -1,0 +1,56 @@
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+
+\begin{exercise}[The two-dimensional black hole]\label{ex:3.1}
+A target space with two dimensions has $H_{\mu\nu\lambda}=0$, a dilaton $\Phi(r)$, and the metric
+\begin{equation*}
+\dif s^2=\alpha' k\,\bigl(\dif r^2+f(r)^2\,\dif\theta^2\bigr)\:,\qquad r\ge0\:,\quad\theta\cong\theta+2\pi\:,
+\end{equation*}
+with a constant $k\gg1$. The space is smooth at $r=0$, where $f(0)=0$, and $f\to1$ for $r\to\infty$. The coordinate $\theta$ is Euclidean time.
+\begin{enumerate}
+\item[(a)] Show that $\beta^G_{\mu\nu}=0$ is solved by $f=\tanh r$ and $\Phi=\Phi_0-\ln\cosh r$.
+\item[(b)] Find the central charge of this CFT to first order in $1/k$.
+\item[(c)] Which temperature does an observer far from $r=0$ measure, and how does the string coupling depend on $r$?
+\item[(d)] To first order in $\alpha'$ a scalar operator $\mathcal T(X)$ has the weights $h=\tilde h$ if $-\frac{\alpha'}{4}\bigl(\nabla^2\mathcal T-2\,\partial^\mu\Phi\,\partial_\mu\mathcal T\bigr)=h\,\mathcal T$. For $\mathcal T=t(r)\,\me^{\mi n\theta}$, normalizable in the measure $\dif^2x\,G^{1/2}\me^{-2\Phi}$ or in the sense of a continuum, find the allowed $h$.
+\item[(e)] On the region $r\le R$ the Euclidean spacetime action is
+\begin{equation*}
+I=-\frac{1}{2\kappa^2}\int\dif^2x\,G^{1/2}\me^{-2\Phi}\Bigl(\mathbf R+4\,\partial_\mu\Phi\,\partial^\mu\Phi+\frac{4}{\alpha'k}\Bigr)-\frac1{\kappa^2}\oint\dif s\,\me^{-2\Phi}\Bigl(K-\frac{2}{(\alpha'k)^{1/2}}\Bigr)\:,
+\end{equation*}
+where $K$ is the extrinsic curvature of the boundary. The constant $4/\alpha'k$ is that of \eqref{3.7.20} when the other fields of the string have $c=24-6/k$. With $I=-\ln Z$, the length $\ell$ of the boundary circle as inverse temperature, and $\ell$ and $\Phi$ on the boundary as the variables held fixed, find the energy and the entropy.
+\item[(f)] Let $R\to\infty$. How is the entropy related to the mass of the black hole?
+\end{enumerate}
+The solution is called the cigar, and its Lorentzian form is a black hole, whose thermodynamics Gibbons and Perry worked out.\footnote{G. W. Gibbons and M. J. Perry, Int. J. Mod. Phys. D1 (1992) 335, arXiv:hep-th/9204090.} Jafferis and Schneider started from the cigar and a dual description of the same CFT, with the exact form of the weights of (d), to relate the two-sided black hole to an entangled state of strings in two disconnected spacetimes.\footnote{D. L. Jafferis and E. Schneider, JHEP 10 (2022) 195, arXiv:2104.07233.}
+\end{exercise}
+
+\begin{exercise}[A flux through a three-sphere and the throat of a five-brane]\label{ex:3.2}
+Let three spatial dimensions form a three-sphere of radius $R$ with the field strength $H_{ijk}=h\,\varepsilon_{ijk}$, where $\varepsilon_{ijk}$ is its volume form and $h$ a constant.
+\begin{enumerate}
+\item[(a)] For constant dilaton on the sphere, for which $h$ do $\beta^G_{ij}$ and $\beta^B_{ij}$ vanish to first order in $\alpha'$?
+\item[(b)] The field $B_{\mu\nu}$ cannot be defined smoothly on the whole sphere. Write its coupling to the string through $H$, and find the condition on $R^2/\alpha'$ from the requirement that $\exp(-S_\sigma)$ is single-valued.
+\item[(c)] What does the sphere contribute to the central charge? The other $23$ coordinates are flat, with $D=26$. For which $V$ does a dilaton $\Phi=Vr$, linear in one of the flat coordinates $r$, make all three beta functions vanish?
+\item[(d)] Now let $y^m$, $m=1,\dots,4$, be four coordinates and $x^\mu$ the other $22$, with
+\begin{equation*}
+\dif s^2=\eta_{\mu\nu}\dif x^\mu\dif x^\nu+f(y)\,\dif y^m\dif y^m\:,\qquad H_{mnp}=\epsilon_{mnpq}\,\partial_qf\:,\qquad\me^{2\Phi}=g^2f\:,
+\end{equation*}
+where $\epsilon_{mnpq}=0,\pm1$ and $g$ is a constant. Show that the beta functions \eqref{3.7.14} vanish if $f$ is harmonic in $y$.
+\item[(e)] Take $f=1+Q/y^my^m$. Which values may $Q$ have, and what is the geometry near $y=0$?
+\item[(f)] For which $Q$ and in which region can the solution be trusted?
+\end{enumerate}
+In the superstring the same fields describe parallel NS five-branes, as found by Callan, Harvey and Strominger.\footnote{C. G. Callan, J. A. Harvey and A. Strominger, ``Supersymmetric string solitons'', arXiv:hep-th/9112030. Parts (a) to (c) extend J. Polchinski, \emph{String Theory}, vol.~1, problem 3.13.} String theory in the region near the branes is dual to a theory without gravity on their worldvolume, the little string theory.\footnote{O. Aharony, M. Berkooz, D. Kutasov and N. Seiberg, JHEP 10 (1998) 004, arXiv:hep-th/9808149.}
+\end{exercise}
+
+\begin{exercise}[The first massive level of the open string from Weyl invariance]\label{ex:3.3}
+On a flat worldsheet with a straight boundary, let $s$ be the length along the boundary and a dot the derivative with respect to $s$. Consider the boundary operator
+\begin{equation*}
+\int_{\partial M}\dif s\:\Bigl[\bigl(e_{\mu\nu}\dot X^\mu\dot X^\nu+e_\mu\ddot X^\mu\bigr)\me^{\mi k\cdot X}\Bigr]_{\rm r}\:,
+\end{equation*}
+with a constant symmetric tensor $e_{\mu\nu}$ and a constant vector $e_\mu$.
+\begin{enumerate}
+\item[(a)] The renormalization uses $\Delta_{\partial M}(s,s')=\alpha'\ln d^2(s,s')$, where $d$ is the geodesic distance. Find the first-order Weyl variations of $\Delta_{\partial M}$, $\partial_s\Delta_{\partial M}$, $\partial_s^2\Delta_{\partial M}$ and $\partial_s\partial_{s'}\Delta_{\partial M}$ at $s'=s$.
+\item[(b)] Which pairs $(e_{\mu\nu},e_\mu)$ give an operator that vanishes identically because its integrand is a total derivative?
+\item[(c)] Show that the operators of (b) can be used to set $e_\mu=0$, and that Weyl invariance then requires $k^2=-1/\alpha'$ and $k^\mu e_{\mu\nu}=\frac16\,e^\rho{}_\rho\,k_\nu$.
+\item[(d)] How many independent solutions are there for $D=26$? Compare with the number of states at this level in light-cone quantization.
+\item[(e)] Find the additional solution in the rest frame. Which state does the operator create? Show that only for $D=26$ it differs from a multiple of the state $\bigl(L_{-2}+\frac32L_{-1}^2\bigr)\lvert0;k\rangle$ by the operators of (b), and find the norm of the latter state.
+\end{enumerate}
+Covariant vertex operators for the massive states of the string are needed to describe highly excited strings, for example cosmic strings.\footnote{D. Skliros and M. Hindmarsh, arXiv:1107.0730. The exercise extends J. Polchinski, \emph{String Theory}, vol.~1, problem 3.10.}
+\end{exercise}

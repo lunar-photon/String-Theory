@@ -334,7 +334,7 @@ The second term after the equal sign comes from the four ways to contract a sing
 		\begin{align*}
 			\wick{ : \partial \c1 {X}^{\mu}(z) \partial X_{\mu}(z) : : \partial^{\prime} \c1 {X}^{\nu} (z^{\prime}) \partial^{\prime} X_{\nu}(z^{\prime}) : }
 			&=\partial \partial^{\prime}\left(-\frac{\alpha^{\prime}}{2} \eta^{\mu \nu}\ln \lvert z-z^{\prime}\rvert^{2}\right)
-			: \mathrel{\partial X_{\mu}(z) \partial X_{\nu}(z)}: \\
+			: \mathrel{\partial X_{\mu}(z) \partial^{\prime} X_{\nu}(z^{\prime})}: \\
 			&=-\frac{\alpha^{\prime}}{2} \Bigl(\partial \partial^{\prime} \ln \lvert z-z^{\prime}\rvert^{2}\Bigr)
 			: \mathrel{\partial X_{\mu}(z) \partial^{\prime} X^{\mu}(z^{\prime})}:
 		\end{align*}
@@ -510,6 +510,29 @@ In conformally invariant theories, usually $j_z$ is holomorphic and $j_{\bar{z}}
 	\operatorname{Res}_{z \to z_{0}} j(z) \mathscr{A}(z_{0}, \bar{z}_{0})+\overline{\operatorname{Res}}_{\bar{z} \to \bar{z}_{0}} \, \tilde{\jmath}(\bar{z}) \mathscr{A}(z_{0}, \bar{z}_{0})=\frac{1}{\mi \epsilon} \delta \mathscr{A}(z_{0}, \bar{z}_{0})
 \end{equation}
 Here $\operatorname{Res}$ and $\overline{\operatorname{Res}}$ are the coefficients of $(z-z_{0})^{-1}$ and $(\bar{z}-\bar{z}_{0})^{-1}$ respectively. This form of the Ward identity is especially convenient. To make it this simple, the worldsheet current is defined with an additional factor $2\pi\mi$ relative to the usual definition in field theory. The identity can be used in both directions. The OPE of the current with an operator gives the transformation of the operator, and a known transformation gives the simple pole of the OPE.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Near $z_{0}$ the products in \eqref{2.3.10} are Laurent series, since $j$ is holomorphic and $\tilde{\jmath}$ anti-holomorphic away from $z_{0}$:
+		\begin{equation*}
+			j(z)\,\mathscr{A}(z_{0},\bar{z}_{0})=\sum_{n=-\infty}^{\infty}\frac{\mathscr{B}_{n}}{(z-z_{0})^{n+1}} \:,\qquad
+			\tilde{\jmath}(\bar{z})\,\mathscr{A}(z_{0},\bar{z}_{0})=\sum_{n=-\infty}^{\infty}\frac{\tilde{\mathscr{B}}_{n}}{(\bar{z}-\bar{z}_{0})^{n+1}} \:.
+		\end{equation*}
+		On the circle $z-z_{0}=r\me^{\mi\theta}$, with $z$ counterclockwise,
+		\begin{align*}
+			\oint\frac{\dif z}{(z-z_{0})^{n+1}}&=\mi\,r^{-n}\int_{0}^{2\pi}\dif\theta\:\me^{-\mi n\theta}=2\pi\mi\,\delta_{n,0} \:,\\
+			\oint\frac{\dif \bar{z}}{(\bar{z}-\bar{z}_{0})^{n+1}}&=-\mi\,r^{-n}\int_{0}^{2\pi}\dif\theta\:\me^{\mi n\theta}=-2\pi\mi\,\delta_{n,0} \:.
+		\end{align*}
+		Only $\mathscr{B}_{0}=\operatorname{Res}j\mathscr{A}$ and $\tilde{\mathscr{B}}_{0}=\overline{\operatorname{Res}}\,\tilde{\jmath}\mathscr{A}$ survive, so
+		\begin{equation*}
+			\oint_{\partial R}(j\,\dif z-\tilde{\jmath}\,\dif\bar{z})\,\mathscr{A}
+			=2\pi\mi\,\bigl(\mathscr{B}_{0}+\tilde{\mathscr{B}}_{0}\bigr)
+			\eqs{1}\frac{2\pi}{\epsilon}\,\delta\mathscr{A}
+			\quad\Rightarrow\quad
+			\mathscr{B}_{0}+\tilde{\mathscr{B}}_{0}=\frac{1}{\mi\epsilon}\,\delta\mathscr{A} \:.
+		\end{equation*}
+		At (1), \eqref{2.3.10} was used.
+	\end{proof}
+\end{tcolorbox}
 
 As an example, we return to the massless free scalar field and consider the \emph{spacetime} translation $\delta X^{\mu}=\epsilon a^{\mu}$. The action contains only derivatives of $X^\mu$, so it is invariant for constant $a^\mu$. The corresponding charge is the spacetime momentum of the string. Under $\delta X^{\mu}(\sigma)=\epsilon \rho(\sigma) a^{\mu}$,
 \begin{align}
@@ -541,11 +564,11 @@ Under the translation $\delta(\me^{\mi k\cdot X})=\mi\epsilon\,a\cdot k\,\me^{\m
 		&\sim \frac{i}{\alpha'}
 		: \sum_{n=1}^{\infty} \frac{i^n}{n!}
 		\sum_{i=1}^{n}
-		\wick{ \c{\partial X^\mu(z)} (k \cdot \c{X(0)}) }_{i}
+		\wick{ \partial \c X^\mu(z)\, (k \cdot \c X(0)) }_{i}
 		\prod_{j\ne i}(k \cdot X(0))_j : \notag\\[6pt]
 		&= \frac{i}{\alpha'}
 		: \sum_{n=1}^{\infty} \frac{i^n}{n!}
-		\, n \, \wick{ \c{\partial X^\mu(z)} (k \cdot \c{X(0)}) }
+		\, n \, \wick{ \partial \c X^\mu(z)\, (k \cdot \c X(0)) }
 		(k \cdot X(0))^{n-1} : \notag\\[6pt]
 		&= \frac{i}{\alpha'} \left(-\frac{\alpha'}{2}\eta^{\mu\nu}\partial\ln(z\bar{z})\right)k_{\nu}
 		: \sum_{n=1}^{\infty} \frac{i^n}{(n-1)!}
@@ -693,7 +716,7 @@ Another example is the \emph{worldsheet} translation $\delta \sigma^{a}=\epsilon
 
 The energy-momentum tensor (\ref{2.3.15b}) is traceless, $T_a{}^a=0$. The two terms in \eqref{2.3.15b} cancel in the trace because $\delta_a{}^a=2$ in two dimensions. The trace measures how the theory responds to a change of scale. The rescaling $\delta\sigma^a=\epsilon\sigma^a$ has the current $j_a=\mi\sigma^bT_{ab}$, and because $T_{ab}$ is conserved, $\partial^aj_a=\mi T_a{}^a$. Without a trace this current is conserved, and the theory has no intrinsic length scale. In complex coordinates, with the metric \eqref{matrix-metric}, the trace is
 \begin{equation}
-	g^{ab}T_{ab}=\underbrace{g^{zz}}_{=0}T_{zz}+2g^{z\bar{z}}T_{z\bar{z}}+\underbrace{g^{\bar{z}\bar{z}}}_{=0}T_{\bar{z}\bar{z}}\implies T_{z \bar{z}}=0\:. \label{2.4.1}
+	g^{ab}T_{ab}=\underbrace{g^{zz}}_{\mathclap{=0}}T_{zz}+2g^{z\bar{z}}T_{z\bar{z}}+\underbrace{g^{\bar{z}\bar{z}}}_{\mathclap{=0}}T_{\bar{z}\bar{z}}\implies T_{z \bar{z}}=0\:. \label{2.4.1}
 \end{equation}
 The conservation law $\partial^a T_{ab}=0$ reads $\bar\partial T_{zz}+\partial T_{\bar zz}=0$ for $b=z$, and similarly for $b=\bar z$. It then implies that in any theory with $T_a{}^a=0$
 \begin{equation}
@@ -752,7 +775,11 @@ Here $f(z)$ is any holomorphic function, and (\ref{2.4.8}) is called a \emph{con
 	\frac{1}{\mi \epsilon} \delta X^{\mu}=\operatorname{Res}_{z \rightarrow z_{0}} \mi v^{z} T(z) X^{\mu}(z_{0},\bar{z}_{0})+
 	\overline{\operatorname{Res}}_{\bar{z} \rightarrow \bar{z}_{0}} \mi v^{\bar{z}} \bar{T}(\bar{z}) X^{\mu}(z_{0},\bar{z}_{0})
 	$$
-	The residues from (\ref{2.4.6}) are $\mi v\,\partial X^\mu$ and $\mi v^*\bar\partial X^\mu$. Multiplication by $\mi\epsilon$ gives (\ref{2.4.7}).
+	The pole in (\ref{2.4.6}) is simple, so only the constant term of the Taylor series of $v$ meets it:
+	\[
+	\mi v(z)T(z)X^{\mu}(z_{0},\bar{z}_{0})\sim\mi\bigl[v(z_{0})+(z-z_{0})\,\partial v(z_{0})+\dots\bigr]\frac{\partial X^{\mu}(z_{0})}{z-z_{0}} \:.
+	\]
+	The residue is $\mi v(z_{0})\,\partial X^{\mu}(z_{0})$, and in the same way $\mi v(z_{0})^{*}\bar{\partial}X^{\mu}(\bar{z}_{0})$ from $\tilde{T}$. Multiplication by $\mi\epsilon$ gives (\ref{2.4.7}).
 	\end{proof}
 \end{tcolorbox}
 
@@ -804,7 +831,11 @@ and similarly for $\tilde{T}$, where the operators $\mathscr{A}^{(n)}$ remain to
 			&= -\epsilon \sum_{n=0}^{\infty} \frac{1}{n!}\,\partial^n v(z_0)\,\mathscr{A}^{(n)}(z_0,\bar z_0)
 			-\epsilon \sum_{n=0}^{\infty} \frac{1}{n!}\,\bar\partial^n \bar v(\bar z_0)\,\bar{\mathscr{A}}^{(n)}(z_0,\bar z_0).
 		\end{align}
-		Only the terms with $k=n$ have a simple pole.
+		In the last step the product of the two series has the powers $(z-z_{0})^{k-n-1}$, and
+		\[
+		\oint_{C}\frac{\dif z}{2\pi\mi}\,(z-z_{0})^{k-n-1}=\delta_{kn} \:.
+		\]
+		For $k>n$ the term is holomorphic, for $k<n$ it is a pole of order $n-k+1\geq2$ without residue, and $k=n$ is the simple pole with residue 1. In the second integral $\bar{z}$ runs counterclockwise in its own plane, which includes the minus sign of \eqref{2.3.10}.
 	\end{proof}
 \end{tcolorbox}
 \noindent Thus the operators $\mathscr{A}^{(n)}$ are determined by the conformal transformation of $\mathscr{A}$. The constant part of $v$ is a translation, and $\mathscr{A}^{(0)}$ gives the response to it. The linear part is a rotation and rescaling around the position of the operator, with the response $\mathscr{A}^{(1)}$. The higher $\mathscr{A}^{(n)}$ appear only if $\mathscr{A}$ is sensitive to a rescaling that varies from point to point.
@@ -932,20 +963,56 @@ The energy-momentum tensor generates the conformal transformations, and it is al
 		& \sim \frac{D}{2 z^{4}}+\frac{2}{z^{2}} T(0)+\frac{1}{z} \partial T(0)
 	\end{aligned}
 \end{equation}
-A similar result holds for $\tilde{T}$. The OPE of $T(z) \tilde{T}(\bar{z}^{\prime})$ must be non-singular. It cannot have poles in $z-z^{\prime}$ because it is anti-holomorphic in $z^{\prime}$ at non-zero separation. Similarly, it cannot have poles in $\bar{z}-\bar{z}^{\prime}$. The same holds for any OPE of a holomorphic with an anti-holomorphic operator. Unless we say otherwise, OPEs hold only at non-zero separation, and we ignore possible $\delta$-functions. These do not matter for our applications, and in general they depend partly on definitions.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The single-contraction term of \eqref{2.4.22} still has one field at $z$, so we expand it around $0$:
+		\begin{align*}
+			-\frac{2}{\alpha^{\prime}z^{2}}:\mathrel{\partial X^{\mu}(z)\,\partial X_{\mu}(0)}:
+			&\eqs{1}-\frac{2}{\alpha^{\prime}z^{2}}:\mathrel{\bigl[\partial X^{\mu}+z\,\partial^{2}X^{\mu}+O(z^{2})\bigr]\partial X_{\mu}}:(0)\\
+			&\eqs{2}\frac{2}{z^{2}}\,T(0)+\frac{1}{z}\,\partial T(0)+O(1) \:.
+		\end{align*}
+		At (1), $\partial X^{\mu}(z)$ was Taylor expanded. At (2), $T=-\frac{1}{\alpha^{\prime}}:\mathrel{\partial X^{\mu}\partial X_{\mu}}:$ and $\partial T=-\frac{2}{\alpha^{\prime}}:\mathrel{\partial^{2}X^{\mu}\,\partial X_{\mu}}:$. The term $:\mathrel{T(z)T(0)}:$ is not singular.
+	\end{proof}
+\end{tcolorbox}
+\noindent A similar result holds for $\tilde{T}$. The OPE of $T(z) \tilde{T}(\bar{z}^{\prime})$ must be non-singular. It cannot have poles in $z-z^{\prime}$ because it is anti-holomorphic in $z^{\prime}$ at non-zero separation. Similarly, it cannot have poles in $\bar{z}-\bar{z}^{\prime}$. The same holds for any OPE of a holomorphic with an anti-holomorphic operator. Unless we say otherwise, OPEs hold only at non-zero separation, and we ignore possible $\delta$-functions. These do not matter for our applications, and in general they depend partly on definitions.
 
 The last two terms of (\ref{2.4.22}) are those of a primary field of weight 2, as expected for $T_{zz}$ with its two lower $z$ indices. The first term is additional. Thus $T$ is \emph{not} a tensor, and the OPE (\ref{2.4.22}) implies the transformation rule
 \begin{equation}
 	\epsilon^{-1} \delta T(z)=-\frac{D}{12} \partial_{z}^{3} v(z)-2 \partial_{z} v(z) T(z)-v(z) \partial_{z} T(z) \:.
 	\label{2.4.23}
 \end{equation}
-The first term follows from (\ref{2.4.12}) with $\mathscr{A}^{(3)}=\frac12D$, since $\frac{1}{3!}\cdot\frac{D}{2}=\frac{D}{12}$. It comes from the double contraction in (\ref{2.2.11}) and is a quantum effect: a classical $T_{zz}$ transforms as a tensor. In a general CFT, the transformation of $T(z)$ is
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The current is $\mi v(z)T(z)$, and $T(z)\tilde{T}$ has no singular terms, so by \eqref{2.3.11} with $\mathscr{A}=T$ and then \eqref{2.4.22},
+		\begin{equation*}
+			\epsilon^{-1}\delta T(0)=-\operatorname{Res}_{z\to0}\:v(z)\left[\frac{D}{2z^{4}}+\frac{2}{z^{2}}\,T(0)+\frac{1}{z}\,\partial T(0)\right] \:.
+		\end{equation*}
+		With $v(z)=v+z\,\partial v+\frac{z^{2}}{2}\,\partial^{2}v+\frac{z^{3}}{6}\,\partial^{3}v+\dots$, all derivatives taken at $0$, the coefficient of $1/z$ comes from one term of this series for each pole:
+		\begin{equation*}
+			\underbrace{\frac{\partial^{3}v}{6}\cdot\frac{D}{2}}_{\mathclap{z^{-4}}}+\underbrace{\partial v\cdot2T}_{\mathclap{z^{-2}}}+\underbrace{v\,\partial T}_{\mathclap{z^{-1}}}
+			\quad\Rightarrow\quad
+			\epsilon^{-1}\delta T=-\frac{D}{12}\,\partial^{3}v-2\,\partial v\,T-v\,\partial T \:.
+		\end{equation*}
+		There is no $\partial^{2}v$ term because there is no pole $z^{-3}$.
+	\end{proof}
+\end{tcolorbox}
+\noindent The first term follows from (\ref{2.4.12}) with $\mathscr{A}^{(3)}=\frac12D$, since $\frac{1}{3!}\cdot\frac{D}{2}=\frac{D}{12}$. It comes from the double contraction in (\ref{2.2.11}) and is a quantum effect: a classical $T_{zz}$ transforms as a tensor. In a general CFT, the transformation of $T(z)$ is
 \begin{equation}\label{2.4.24}
 	\epsilon^{-1} \delta T(z)=-\frac{c}{12} \partial_{z}^{3} v(z)-2 \partial_{z} v(z) T(z)-v(z) \partial_{z} T(z) \:,
 \end{equation}
 where $c$ is a constant called the \emph{central charge}. The central charge of a free scalar field is 1. For $D$ free scalar fields it is $D$. It thus counts the fields in this theory. In other CFTs it plays the role of the number of degrees of freedom, but it need not be an integer, and in Section~\hyperref[sec:2.5]{2.5} we will find theories in which it is negative.
 
 The transformation (\ref{2.4.24}) is the most general one linear in $v$ that respects the symmetry of the $TT$ OPE and carries the three lower $z$ indices required by invariance under rescalings and rotations. These requirements can be read as a counting of weights. Since $T$ has weight 2 and $v^z$ has weight $-1$, a term $\partial^nv\,\mathscr{A}$ in $\delta T$ contains an operator $\mathscr{A}$ of weight $3-n$. For $n=0$ and $n=1$ these are $\partial T$ and $T$. For $n=2$ the operator would appear in the OPE with $z^{-3}$, which changes sign when the two energy-momentum tensors are exchanged, whereas $T(z)T(0)=T(0)T(z)$. For $n=3$ the weight is zero, and a constant is allowed. Larger $n$ would need operators of negative weight, which do not exist in a unitary theory. Scaling, rotation and translation symmetries determine the coefficients of the second and third terms.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Suppose that $T(z)T(0)$ has a term $\mathscr{B}(0)/z^{3}$. With the two operators exchanged, the positions $0$ and $z$ exchange as well:
+		\begin{align*}
+			T(0)\,T(z)&\sim\frac{c}{2z^{4}}-\frac{\mathscr{B}(z)}{z^{3}}+\frac{2}{z^{2}}\,T(z)-\frac{1}{z}\,\partial T(z)\\
+			&\eqs{1}\frac{c}{2z^{4}}-\frac{\mathscr{B}}{z^{3}}-\frac{\partial\mathscr{B}}{z^{2}}-\frac{\partial^{2}\mathscr{B}}{2z}+\frac{2}{z^{2}}\,T+\frac{1}{z}\,\partial T \:,
+		\end{align*}
+		with all operators at $0$ on the last line. At (1), we Taylor expanded around $0$, where the $T$ terms give $2T/z^{2}+2\,\partial T/z-\partial T/z$. Since $T(0)T(z)=T(z)T(0)$, the coefficients of $z^{-3}$ agree, $-\mathscr{B}=\mathscr{B}$, so $\mathscr{B}=0$.
+	\end{proof}
+\end{tcolorbox}
 
 Furthermore, the commutator of two such transformations shows that $\partial_{a} c=0$. It is a general result in quantum field theory that an operator that is independent of position must be a $c$-number: such an operator commutes with every other local operator at spacelike separation, by locality, and then also at zero separation, because it does not depend on its position. The corresponding $TT$ OPE is
 \begin{equation}\label{2.4.25}
@@ -992,7 +1059,35 @@ The additional part comes from contracting the two terms $V_\mu\partial^2X^\mu$ 
 \begin{equation}
 	\delta X^{\mu}=-\epsilon v \partial X^{\mu}-\epsilon v^{*} \bar{\partial} X^{\mu}-\frac{\epsilon}{2} \alpha^{\prime} V^{\mu}\left[\partial v+(\partial v)^{*}\right]
 \end{equation}
-This is a different conformal symmetry of the same action. The field $X^\mu$ no longer transforms as a tensor, since its variation now has a non-homogeneous part. Under a rescaling $z\to\zeta z$ the string also moves in spacetime, $X^\mu\to X^\mu-\alpha'V^\mu\ln|\zeta|$. Incidentally, free massless scalar fields in two dimensions have a large class of symmetries, many more than those mentioned here.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The contraction is $X^{\mu}(z,\bar{z})X^{\nu}(w,\bar{w})\sim-\frac{\alpha^{\prime}}{2}\eta^{\mu\nu}\ln|z-w|^{2}$, and its derivatives are
+		\begin{align*}
+			\partial X^{\mu}(z)\,\partial X^{\nu}(w)&\sim-\frac{\alpha^{\prime}\eta^{\mu\nu}}{2(z-w)^{2}} \:,\qquad
+			\partial X^{\mu}(z)\,\partial^{2}X^{\nu}(w)\sim-\frac{\alpha^{\prime}\eta^{\mu\nu}}{(z-w)^{3}} \:,\\
+			\partial^{2}X^{\mu}(z)\,\partial^{2}X^{\nu}(w)&\sim\frac{3\alpha^{\prime}\eta^{\mu\nu}}{(z-w)^{4}} \:.
+		\end{align*}
+		\textit{The central charge.} Contracting the two added terms of \eqref{2.5.1a} with each other gives $3\alpha^{\prime}V_{\mu}V^{\mu}/z^{4}$. In the two cross terms one of the two fields of $-\frac{1}{\alpha^{\prime}}:\mathrel{\partial X\partial X}:$ is contracted, which gives a factor 2:
+		\begin{align*}
+			-\tfrac{1}{\alpha^{\prime}}:\mathrel{\partial X^{\mu}\partial X_{\mu}}:(z)\;V_{\nu}\partial^{2}X^{\nu}(0)&\sim\frac{2}{z^{3}}\,V\cdot\partial X(z) \:,\\
+			V_{\nu}\partial^{2}X^{\nu}(z)\,\bigl(-\tfrac{1}{\alpha^{\prime}}\bigr):\mathrel{\partial X^{\mu}\partial X_{\mu}}:(0)&\sim-\frac{2}{z^{3}}\,V\cdot\partial X(0) \:.
+		\end{align*}
+		With $\partial X(z)=\partial X(0)+z\,\partial^{2}X(0)+\frac{z^{2}}{2}\partial^{3}X(0)+\dots$ the poles $z^{-3}$ cancel, and the sum is
+		\begin{equation*}
+			\frac{2}{z^{2}}\,V\cdot\partial^{2}X(0)+\frac{1}{z}\,\partial\bigl(V\cdot\partial^{2}X\bigr)(0) \:.
+		\end{equation*}
+		These are the added terms of $2T(0)/z^{2}+\partial T(0)/z$. The $z^{-4}$ terms are $\bigl(\frac{D}{2}+3\alpha^{\prime}V_{\mu}V^{\mu}\bigr)/z^{4}$, which is $c/2z^{4}$ with $c=D+6\alpha^{\prime}V_{\mu}V^{\mu}$.
+
+		\textit{The transformation.} The added term of $T$ has one contraction with $X^{\nu}(0)$, and with \eqref{2.4.6}
+		\begin{equation*}
+			V_{\mu}\partial^{2}X^{\mu}(z)\,X^{\nu}(0)\sim\frac{\alpha^{\prime}V^{\nu}}{2z^{2}}
+			\quad\Rightarrow\quad
+			T(z)X^{\nu}(0)\sim\frac{\alpha^{\prime}V^{\nu}}{2z^{2}}+\frac{1}{z}\,\partial X^{\nu}(0) \:.
+		\end{equation*}
+		So $\mathscr{A}^{(0)}=\partial X^{\nu}$ and $\mathscr{A}^{(1)}=\frac{1}{2}\alpha^{\prime}V^{\nu}$ in \eqref{2.4.11}. Inserting them and their $\tilde{T}$ partners in \eqref{2.4.12} gives the transformation of $X^{\nu}$ above.
+	\end{proof}
+\end{tcolorbox}
+\noindent This is a different conformal symmetry of the same action. The field $X^\mu$ no longer transforms as a tensor, since its variation now has a non-homogeneous part. Under a rescaling $z\to\zeta z$ the string also moves in spacetime, $X^\mu\to X^\mu-\alpha'V^\mu\ln|\zeta|$. Incidentally, free massless scalar fields in two dimensions have a large class of symmetries, many more than those mentioned here.
 
 The energy-momentum tensor plays a special role in string theory. In particular, it determines how the theory couples to a curved metric, so different values of $V^\mu$ can be viewed as different CFTs. The vector $V^\mu$ picks out a direction in spacetime, so this CFT is not Lorentz invariant, and for the moment we have little interest in it. In Section \ref{sec:3.7} we will see a physical interpretation of the linear dilaton CFT, in which $V_\mu$ is the gradient of the dilaton. The additional terms in (\ref{2.5.1}) then correspond to a coupling of $V_\mu X^\mu$ to the curvature of the worldsheet, and the curvature becomes a source of spacetime momentum $\propto V^\mu$. For this reason $V^\mu$ is called a \emph{background charge}. We will also encounter this CFT in some technical applications later. A different variation of the free scalar CFT is to take some $X^\mu$ to be periodic, which we will address in Chapter \ref{cha:8}.
 %\centerline{\Large bc CFT}
@@ -1059,7 +1154,33 @@ Equation (\ref{2.5.11}) can be verified by calculating the OPEs of $T$ with $b$ 
 \begin{equation}
 	c=-3(2 \lambda-1)^{2}+1\:, \qquad \tilde{c}=0 \:. \label{2.5.12}
 \end{equation}
-The parameter $\lambda$ enters $T$ only through the total derivative $-\lambda\,\partial({:}bc{:})$ and has the same role as $V_\mu$ in the linear dilaton CFT: theories with different $\lambda$ have the same action, but different conformal transformations and central charges.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Let $T=(1-\lambda):\mathrel{(\partial b)c}:-\lambda:\mathrel{b\,\partial c}:$ and use $b(z)c(w)\sim c(z)b(w)\sim(z-w)^{-1}$.
+
+		\textit{Single contractions.} One field of $T(z)$ is contracted with one field of $T(0)$. These contractions are the ones of $T(z)b(0)$ and $T(z)c(0)$ above, and the same with $\partial b(0)$ is their derivative with respect to the position of $b$:
+		\begin{align*}
+			T(z):\mathrel{\partial b\,c}:(0)&\sim\frac{2\lambda}{z^{3}}:\mathrel{bc}:+\frac{2}{z^{2}}:\mathrel{\partial b\,c}:+\frac{1}{z}\,\partial:\mathrel{\partial b\,c}: \:,\\
+			T(z):\mathrel{bc}:(0)&\sim\frac{1}{z^{2}}:\mathrel{bc}:+\frac{1}{z}\,\partial:\mathrel{bc}: \:,\\
+			T(z)\,\partial\!:\mathrel{bc}:(0)&\sim\frac{2}{z^{3}}:\mathrel{bc}:+\frac{2}{z^{2}}\,\partial:\mathrel{bc}:+\frac{1}{z}\,\partial^{2}:\mathrel{bc}: \:,
+		\end{align*}
+		with all operators on the right at $0$. In the combination $T={:}(\partial b)c{:}-\lambda\,\partial{:}bc{:}$ the poles $z^{-3}$ cancel, $2\lambda-2\lambda=0$, and the single contractions give $2T(0)/z^{2}+\partial T(0)/z$.
+
+		\textit{Double contractions.} For two pairs, $:\mathrel{F_{1}G_{1}}:(z):\mathrel{F_{2}G_{2}}:(0)\to\langle F_{1}(z)G_{2}(0)\rangle\langle G_{1}(z)F_{2}(0)\rangle$ with a plus sign. The four terms of the product are
+		\begin{align*}
+			(1-\lambda)^{2}\,\langle\partial b\,c\rangle\langle c\,\partial b\rangle&=(1-\lambda)^{2}\Bigl(-\frac{1}{z^{2}}\Bigr)\Bigl(\frac{1}{z^{2}}\Bigr) \:,\\
+			\lambda^{2}\,\langle b\,\partial c\rangle\langle\partial c\,b\rangle&=\lambda^{2}\Bigl(\frac{1}{z^{2}}\Bigr)\Bigl(-\frac{1}{z^{2}}\Bigr) \:,\\
+			-\lambda(1-\lambda)\,\langle\partial b\,\partial c\rangle\langle c\,b\rangle&=-\lambda(1-\lambda)\Bigl(-\frac{2}{z^{3}}\Bigr)\frac{1}{z} \:,\\
+			-\lambda(1-\lambda)\,\langle b\,c\rangle\langle\partial c\,\partial b\rangle&=-\lambda(1-\lambda)\,\frac{1}{z}\Bigl(-\frac{2}{z^{3}}\Bigr) \:,
+		\end{align*}
+		where in each bracket the first field is at $z$ and the second at $0$. Their sum is
+		\begin{equation*}
+			\frac{-(1-\lambda)^{2}-\lambda^{2}+4\lambda(1-\lambda)}{z^{4}}=\frac{-6\lambda^{2}+6\lambda-1}{z^{4}}\equiv\frac{c}{2z^{4}}
+			\quad\Rightarrow\quad c=-3(2\lambda-1)^{2}+1 \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The parameter $\lambda$ enters $T$ only through the total derivative $-\lambda\,\partial({:}bc{:})$ and has the same role as $V_\mu$ in the linear dilaton CFT: theories with different $\lambda$ have the same action, but different conformal transformations and central charges.
 
 This is a purely holomorphic CFT, and also an example of $c \neq \tilde{c}$. Of course there is a corresponding anti-holomorphic theory
 \begin{equation}
@@ -1083,7 +1204,25 @@ whose finite form is
 \begin{equation}\label{2.5.17}
 	(\partial_{z} z^{\prime}) j_{z^{\prime}}(z^{\prime})=j_{z}(z)+\frac{2 \lambda-1}{2} \frac{\partial_{z}^{2} z^{\prime}}{\partial_{z} z^{\prime}}
 \end{equation}
-The additional term has the same origin as the one with $c$ in the transformation (\ref{2.4.26}) of $T$. On a curved worldsheet it makes the curvature a source of ghost number, so the $bc$ theory also has a background charge, $\propto2\lambda-1$. In Chapter \ref{cha:6} it determines how many $c$ fields a non-zero amplitude must contain.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The single contractions of $T(z)$ with $:\mathrel{bc}:(0)$ were found above. In the double contractions both fields of $T(z)$ are contracted with $b(0)$ and $c(0)$:
+		\begin{equation*}
+			(1-\lambda)\,\langle\partial b(z)c(0)\rangle\langle c(z)b(0)\rangle-\lambda\,\langle b(z)c(0)\rangle\langle\partial c(z)b(0)\rangle
+			=-\frac{1-\lambda}{z^{3}}+\frac{\lambda}{z^{3}}=\frac{2\lambda-1}{z^{3}} \:.
+		\end{equation*}
+		Since $j=-:\mathrel{bc}:$,
+		\begin{equation*}
+			T(z)\,j(0)\sim\frac{1-2\lambda}{z^{3}}+\frac{1}{z^{2}}\,j(0)+\frac{1}{z}\,\partial j(0) \:.
+		\end{equation*}
+		As for $T$, $\epsilon^{-1}\delta j(0)=-\operatorname{Res}_{z\to0}v(z)\,T(z)\,j(0)$. The poles of order 3, 2 and 1 take the terms $\frac{z^{2}}{2}\partial^{2}v$, $z\,\partial v$ and $v$ of the Taylor series of $v$, so
+		\begin{equation*}
+			\epsilon^{-1}\delta j=-\frac{1-2\lambda}{2}\,\partial^{2}v-j\,\partial v-v\,\partial j \:,
+		\end{equation*}
+		which is \eqref{2.5.16}.
+	\end{proof}
+\end{tcolorbox}
+\noindent The additional term has the same origin as the one with $c$ in the transformation (\ref{2.4.26}) of $T$. On a curved worldsheet it makes the curvature a source of ghost number, so the $bc$ theory also has a background charge, $\propto2\lambda-1$. In Chapter \ref{cha:6} it determines how many $c$ fields a non-zero amplitude must contain.
 
 If $b$ and $c$ have equal weights, $h_{b}=h_{c}=\frac{1}{2}$, the central charge is $c=1$. Here we usually use the notation $b\to \psi,c \to \bar{\psi}$. Two fields of the same weight can be combined linearly into fields that are again tensors. In this case the $bc$ CFT can therefore be split into two in a conformally invariant way,
 \begin{subequations} \label{2.5.18}
@@ -1096,7 +1235,7 @@ If $b$ and $c$ have equal weights, $h_{b}=h_{c}=\frac{1}{2}$, the central charge
 \end{subequations}
 Each $\psi$ theory has central charge 1/2.
 
-The $bc$ theory with $\lambda=2$, with weights $(h_{b}, h_{c})=(2,-1)$, will arise from gauge-fixing the Polyakov string as Faddeev-Popov ghosts in the next chapter. Its central charge is $-26$, and this number is the origin of $D=26$: the $D$ scalars $X^\mu$ cancel it only in 26 dimensions. In more general string theories in Volume II, the $\psi$ theory will appear more widely.
+The $bc$ theory with $\lambda=2$, with weights $(h_{b}, h_{c})=(2,-1)$, will arise from gauge-fixing the Polyakov string as Faddeev-Popov ghosts in the next chapter. Its central charge is $-26$, and this number is the origin of $D=26$: the $D$ scalars $X^\mu$ cancel it only in 26 dimensions. The $\psi$ theory returns in the superstring, where it describes the partners of the $X^\mu$ (chapter~\hyperref[cha:10]{\ref*{cha:10}}).
 
 
 \subsection*{$\beta\gamma$ CFT}
@@ -1313,6 +1452,28 @@ The $z_2$ contour integral then gives the Virasoro algebra:
 	\left[L_{m}, L_{n}\right]=(m-n) L_{m+n}+\frac{c}{12}\left(m^{3}-m\right) \delta_{m,-n}
 \end{equation}
 The $\tilde{L}_{m}$ satisfy the same algebra with central charge $\tilde{c}$. The first term on the right is the algebra of the infinitesimal transformations with $v(z)\propto z^{m+1}$. The second is a number and commutes with every $L_m$, which explains the name central charge. It comes from the $\partial_z^3v$ term in the transformation (\ref{2.4.24}) of $T$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In \eqref{2.6.14} take $j_{1}=j_{m}$ and $j_{2}=j_{n}$, with the OPE \eqref{2.4.25} of $T(z_{1})T(z_{2})$. The other factor is expanded around $z_{2}$,
+		\begin{equation*}
+			z_{1}^{m+1}=\sum_{p=0}^{\infty}\frac{\partial^{p}z_{2}^{m+1}}{p!}\,z_{12}^{p} \:,\qquad
+			\operatorname*{Res}_{z_{1}\to z_{2}}\frac{z_{1}^{m+1}}{z_{12}^{k}}=\frac{\partial^{k-1}z_{2}^{m+1}}{(k-1)!} \:,
+		\end{equation*}
+		since only the term $p=k-1$ leaves $z_{12}^{-1}$. The poles of order $4$, $2$ and $1$ give
+		\begin{equation*}
+			\operatorname*{Res}_{z_{1}\to z_{2}}j_{m}(z_{1})\,j_{n}(z_{2})
+			=\frac{c}{2}\,\frac{(m+1)m(m-1)}{6}\,z_{2}^{m+n-1}+2(m+1)\,z_{2}^{m+n+1}T+z_{2}^{m+n+2}\,\partial T \:,
+		\end{equation*}
+		where $T=T(z_{2})$. With the product rule
+		\begin{equation*}
+			z_{2}^{m+n+2}\,\partial T=\partial\bigl(z_{2}^{m+n+2}T\bigr)-(m+n+2)\,z_{2}^{m+n+1}T
+		\end{equation*}
+		the coefficient of $z_{2}^{m+n+1}T$ is $2(m+1)-(m+n+2)=m-n$. In the $z_{2}$ integral the total derivative gives zero because $T$ is single-valued, $\oint\frac{\dif z_{2}}{2\pi\mi}z_{2}^{m+n-1}=\delta_{m,-n}$, and $\oint\frac{\dif z_{2}}{2\pi\mi}z_{2}^{m+n+1}T=L_{m+n}$ by \eqref{2.6.6}. Therefore
+		\begin{equation*}
+			\left[L_{m},L_{n}\right]=(m-n)L_{m+n}+\frac{c}{12}\left(m^{3}-m\right)\delta_{m,-n} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 Thus any CFT has infinitely many conserved charges, the Virasoro generators, which act in the Hilbert space and satisfy the algebra (\ref{2.6.19}). We consider a few simple properties first. Generally we work with eigenstates of $L_{0}$ and $\tilde{L}_{0}$, which by (\ref{2.6.10}) are the states of definite energy on the cylinder. The generator $L_{0}$ satisfies
 \begin{equation}
@@ -1403,6 +1564,21 @@ In the first line, the contour is a semicircle centered at the origin. In the se
 \begin{equation}
 	\left[L_{m}, L_{n}\right]=(m-n) L_{m+n}+\frac{c}{12}\left(m^{3}-m\right) \delta_{m,-n} \:.
 \end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		On the semicircle $C$, $z=r\me^{\mi\theta}$ with $0\leq\theta\leq\pi$. In the second term set $u=\bar{z}=r\me^{-\mi\theta}$, which runs from $r$ to $-r$ through the lower half plane, where $T_{\bar{z}\bar{z}}(\bar{z})=T_{zz}(u)$ by the definition of $T_{zz}$ there. Then
+		\begin{equation*}
+			-\int_{C}\dif\bar{z}\:\bar{z}^{m+1}T_{\bar{z}\bar{z}}
+			=-\int_{r\to-r,\ \text{lower}}\dif u\:u^{m+1}T_{zz}(u)
+			=\int_{-r\to r,\ \text{lower}}\dif u\:u^{m+1}T_{zz}(u) \:.
+		\end{equation*}
+		The upper semicircle from $r$ to $-r$ and the lower one from $-r$ to $r$ make one counterclockwise circle, and $T_{zz}$ is continuous at $z=\pm r$ by \eqref{2.6.26}. So
+		\begin{equation*}
+			L_{m}=\frac{1}{2\pi\mi}\oint\dif z\:z^{m+1}T_{zz}(z) \:,
+		\end{equation*}
+		and by Cauchy's theorem it does not depend on $r$.
+	\end{proof}
+\end{tcolorbox}
 
 \section{\texorpdfstring{Mode expansions}{2.7 Mode expansions}} \label{sec:2.7}
 
@@ -1448,7 +1624,11 @@ The other commutators are zero.
 		\end{align*}
 		At (1), the OPE $\partial X^\mu(z_1)\partial X^\nu(z_2)\sim-\frac{1}{2}\alpha'\eta^{\mu\nu}z_{12}^{-2}$ was used. At (2), $\operatorname{Res}_{z_1\to z_2}z_{12}^{-2}z_1^m=\partial z_2^m$. At (3), only the power $z_2^{-1}$ contributes.
 
-		For the momentum, (\ref{2.6.15}) and (\ref{2.6.17}) with the current (\ref{2.3.13}) give
+		For the momentum, the current (\ref{2.3.13}) has the OPE
+		\begin{equation*}
+			j^{\nu}(z_1)\,X^{\mu}(z_2,\bar{z}_2)\sim\frac{\mi}{\alpha'}\Bigl(-\frac{\alpha'}{2}\,\frac{\eta^{\mu\nu}}{z_{12}}\Bigr) \:,
+		\end{equation*}
+		a simple pole with residue $-\frac{\mi}{2}\eta^{\mu\nu}$, and $\tilde{\jmath}^{\nu}$ has the same residue in $\bar{z}_{12}$. By (\ref{2.6.15}) and (\ref{2.6.17}),
 		\begin{equation*}
 			[p^\nu,X^\mu(z,\bar z)]=2\cdot\frac{\mi}{\alpha'}\Bigl(-\frac{\alpha'}{2}\eta^{\mu\nu}\Bigr)=-\mi\eta^{\mu\nu} \:,
 		\end{equation*}
@@ -1546,6 +1726,23 @@ Precisely, if $\lambda$ is an integer, they are just Laurent expansions. The hal
 	\label{2.7.17}
 \end{equation}
 These operators also anti-commute with other Grassmann numbers.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		By \eqref{2.7.16} the modes are the contour integrals
+		\begin{equation*}
+			b_{m}=\oint\frac{\dif z}{2\pi\mi}\,z^{m+\lambda-1}\,b(z) \:,\qquad
+			c_{n}=\oint\frac{\dif z}{2\pi\mi}\,z^{n-\lambda}\,c(z) \:.
+		\end{equation*}
+		In the contour argument \eqref{2.6.14} the two anticommuting currents change sign when they are exchanged, so it gives the anticommutator:
+		\begin{equation*}
+			\{b_{m},c_{n}\}
+			=\oint\frac{\dif z_{2}}{2\pi\mi}\,\operatorname*{Res}_{z_{1}\to z_{2}}\frac{z_{1}^{m+\lambda-1}z_{2}^{n-\lambda}}{z_{12}}
+			\eqs{1}\oint\frac{\dif z_{2}}{2\pi\mi}\,z_{2}^{m+n-1}
+			=\delta_{m,-n} \:.
+		\end{equation*}
+		At (1), the pole is simple, and the residue is the numerator at $z_{1}=z_{2}$.
+	\end{proof}
+\end{tcolorbox}
 
 First examine the states annihilated by all $n>0$ operators. In contrast to $\alpha_0^\mu$, which is the momentum, the zero modes $b_0$ and $c_0$ are a pair of lowering and raising operators: $\{b_0,c_0\}=1$ and $b_0^2=c_0^2=0$, as for a spin $\frac{1}{2}$. They commute with $L_0$, so they connect states of the same energy. The oscillator algebra of $b_0$ and $c_0$ therefore generates two ground states $\lvert\downarrow\rangle$ and $\lvert\uparrow\rangle$, with the properties
 \begin{subequations} \label{2.7.18}
@@ -1621,7 +1818,12 @@ This depends on the value of the ordering constant $-\frac{1}{2}$ in (\ref{2.7.2
 			j_w=-\mi z\,j_z+\mi\,\frac{2\lambda-1}{2} \:,\qquad
 			N^{\rm g}=\oint\frac{\dif z}{2\pi\mi}\,j_z+\frac{1}{2}-\lambda \:.
 		\end{equation*}
-		The total constant is $(\lambda-1)+(\frac{1}{2}-\lambda)=-\frac{1}{2}$ for every $\lambda$, which is the constant in (\ref{2.7.22}).
+		Here $\dif w=\mi\,\dif z/z$, and $w$ from $0$ to $2\pi$ takes $z$ once clockwise around the origin, so
+		\begin{equation*}
+			-\frac{1}{2\pi\mi}\int_{0}^{2\pi}\dif w\:j_w
+			=\oint\frac{\dif z}{2\pi\mi}\Bigl(j_z-\frac{2\lambda-1}{2z}\Bigr) \:,
+		\end{equation*}
+		with $z$ counterclockwise on the right. The added term is a simple pole with residue $\frac{1}{2}-\lambda$. The total constant is $(\lambda-1)+(\frac{1}{2}-\lambda)=-\frac{1}{2}$ for every $\lambda$, which is the constant in (\ref{2.7.22}).
 	\end{proof}
 \end{tcolorbox}
 
@@ -1777,7 +1979,21 @@ The translation of the raising operators is straightforward,
 		\label{2.8.12b}
 	\end{align}
 \end{subequations}
-From (\ref{2.8.11}), $\lvert\downarrow\rangle=c_1|1\rangle$, and by (\ref{2.8.12b}) with $m=-1$ this ground state corresponds to the operator $c(0)$. Its weight is $-1$, lower than that of the identity.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		By \eqref{2.7.16} with $\lambda=2$,
+		\begin{equation*}
+			b_{-m}=\oint\frac{\dif z}{2\pi\mi}\,\frac{b(z)}{z^{m-1}} \:,\qquad
+			c_{-m}=\oint\frac{\dif z}{2\pi\mi}\,\frac{c(z)}{z^{m+2}} \:,
+		\end{equation*}
+		and with nothing else at the origin $b$ and $c$ are Taylor series, $b(z)=\sum_{k\geq0}\frac{z^{k}}{k!}\partial^{k}b(0)$. For $b_{-m}$ with $m\geq2$ the pole has order $m-1$, and the term $k=m-2$ gives the residue. For $c_{-m}$ with $m\geq-1$ the pole has order $m+2$, and the term is $k=m+1$:
+		\begin{equation*}
+			b_{-m}\to\frac{\partial^{m-2}b(0)}{(m-2)!} \:,\qquad c_{-m}\to\frac{\partial^{m+1}c(0)}{(m+1)!} \:.
+		\end{equation*}
+		For $m\leq1$ in $b_{-m}$ and $m\leq-2$ in $c_{-m}$ the integrand is holomorphic and the integral vanishes, which is \eqref{2.8.10}.
+	\end{proof}
+\end{tcolorbox}
+\noindent From (\ref{2.8.11}), $\lvert\downarrow\rangle=c_1|1\rangle$, and by (\ref{2.8.12b}) with $m=-1$ this ground state corresponds to the operator $c(0)$. Its weight is $-1$, lower than that of the identity.
 
 The ghost numbers of a state and of its operator are different. The state $\lvert 1\rangle=b_{-1}\lvert \downarrow\rangle$ has ghost number $-\frac{3}{2}$ and is mapped to the identity operator with ghost number 0, while $\lvert \downarrow\rangle$ has ghost number $-\frac{1}{2}$ and is mapped to the operator $c$ with ghost number 1. The difference is $\frac{3}{2}$ in both cases and comes from the non-tensor property (\ref{2.5.17}) of the ghost number current,
 \begin{equation}
@@ -1927,7 +2143,12 @@ where the dependence on $z$ and $\bar{z}$ is determined by the conformal weights
 \begin{equation}
 	|\Psi_{ij}(z,\bar{z})\rangle = \sum_k C_{ij}^k(z,\bar{z}) |\mathcal{A}_k\rangle
 \end{equation}
-	For an operator $\mathcal{A}_i$ of weight $h_i$, the commutator with $L_0$ is, by (\ref{2.6.15}) and (\ref{2.4.14}),
+	For an operator $\mathcal{A}_i$ of weight $h_i$, the commutator with $L_0$ is, by (\ref{2.6.15}) with the current $z_1T(z_1)$, the residue of the OPE (\ref{2.4.11}) at $z_1=z$. With $z_1=z+(z_1-z)$,
+\begin{equation*}
+	\operatorname*{Res}_{z_1\to z}\bigl[z+(z_1-z)\bigr]\sum_{n=0}^{\infty}\frac{\mathcal{A}_i^{(n)}(z,\bar z)}{(z_1-z)^{n+1}}
+	=z\,\mathcal{A}_i^{(0)}+\mathcal{A}_i^{(1)} \:,
+\end{equation*}
+	since the terms with $n\geq2$ have no simple pole. With $\mathcal{A}^{(0)}=\partial\mathcal{A}$ and $\mathcal{A}^{(1)}=h\mathcal{A}$ from (\ref{2.4.14}),
 \begin{equation}
 	[L_0, \mathcal{A}_i(z,\bar{z})] = (z \partial_z + h_i) \mathcal{A}_i(z,\bar{z})
 \end{equation}
@@ -2222,3 +2443,5 @@ The idea of adding up zero-point energies is nevertheless intuitive and easy to 
 	\item Steps 1 and 2 give the normal-ordering constant for the generator $T_0$ in the $w$ frame, where $T_0$ is defined by (\ref{2.6.8}). For $L_0$, we must add the non-tensor correction $\frac{1}{24} c$.
 \end{enumerate}
 For a free boson the modes are integers, so steps 1 and 2 give half of the sum (\ref{2.9.19}) at $\theta=0$, which is $-\frac{1}{24}$. This is exactly canceled by the correction of step 3 with $c=1$, and $a^X=0$. For the ghosts, the two sets of anticommuting modes give $\frac{2}{24}$, and $c=-26$ gives $-\frac{26}{24}$, so the constant is $-1$.
+
+\input{chapters/exercises2}

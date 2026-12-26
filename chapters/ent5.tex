@@ -1,0 +1,336 @@
+\section{Chaos at the Horizon} \label{sec:ent.5}
+
+A system that has mixed a diary with all its states has lost track of it in a particular way: a small change at the start has turned into a change of everything later. In classical mechanics this sensitivity is measured by the derivative of a position $X(t)$ with respect to its initial value, at fixed initial momentum $P$. This derivative is the Poisson bracket with $P$, and for a chaotic system it grows exponentially,
+\begin{equation*}
+	\frac{\partial X(t)}{\partial X(0)}=\{X(t),P\}\sim\me^{\gamma t} \:.
+\end{equation*}
+The smallest example is the inverted oscillator $H=\tfrac12(P^2-\gamma^2X^2)$, whose solution $X(t)=X\cosh\gamma t+(P/\gamma)\sinh\gamma t$ gives $\{X(t),P\}=\cosh\gamma t$.
+
+In quantum mechanics the bracket becomes a commutator, for the oscillator $[X(t),P]=\mi\cosh\gamma t$. For a thermal system we replace $X(t)$ and $P$ by two hermitian operators $W(t)$ and $V=V(0)$, square their commutator and take the thermal average $\langle\dots\rangle$,
+\begin{equation}
+	C(t)=-\bigl\langle[W(t),V]^2\bigr\rangle=\underbrace{\langle WVVW\rangle+\langle VWWV\rangle}_{\mathclap{\text{norms of states}}}-\langle WVWV\rangle-\langle VWVW\rangle \:, \label{ent.5.1}
+\end{equation}
+where $W$ on the right stands for $W(t)$. The rate $\lambda_{\rm L}$ in $C(t)\propto\me^{\lambda_{\rm L}t}$ is called the \textbf{Lyapunov exponent}. For the oscillator $C=\cosh^2\gamma t$, and $\lambda_{\rm L}=2\gamma$. In a system with many degrees of freedom each of the two norms factorizes into $\langle VV\rangle\langle WW\rangle$ once $t$ is large compared with $1/T$. In the other two terms the operators stand in an order that takes the time from $0$ to $t$ and back twice. Keeping the order of the third term of \eqref{ent.5.1}, we define
+\begin{equation*}
+	F(t)=\langle W(t)\,V\,W(t)\,V\rangle \:,
+\end{equation*}
+the \textbf{out-of-time-order correlator} (OTOC), in terms of which $C(t)\simeq2\,\langle VV\rangle\langle WW\rangle-2\operatorname{Re}F(t)$.\footnote{A. I. Larkin and Y. N. Ovchinnikov, Sov. Phys. JETP 28 (1969) 1200.} The commutator is therefore small as long as $F$ is close to $\langle VV\rangle\langle WW\rangle$, and it grows as $F$ decreases. This growth of a small perturbation is the \textbf{butterfly effect}.
+
+The two-point function $\langle V(t)\,V\rangle$ does not show it. It can decay within a time of order $1/T$ whether the system is chaotic or not. In a two-dimensional conformal field theory on a line, for example, conformal invariance fixes its modulus to $\bigl(\pi T/\sinh\pi Tt\bigr)^{2\Delta}$, up to a constant, for an operator of dimension $\Delta$, in a free theory as in a strongly coupled one. The commutator needs much longer to become of order one in a large system, and this time is the scrambling time $t_*$.
+
+\subsection*{The Shock Wave}
+
+On the gravity side we take the black hole of section~\hyperref[sec:ent.2]{\ref*{sec:ent.2}} with its two outside regions, the \textbf{two-sided black hole}. It is the \textbf{holographic dual} of two copies of the gauge theory, the boundary theory, in the thermofield double state \eqref{15.6.1}. Writing the metric \eqref{15.6.18} in the coordinates $w_\pm$ of \eqref{15.6.20} gives a form that covers the whole spacetime, the bulk,
+\begin{equation}
+	\dif s^2=\frac{4L^2\,\dif w_+\,\dif w_-}{(1-w_+w_-)^2}+\frac{r^2}{L^2}\,\dif x^2 \:, \qquad r=r_0\,\frac{1+w_+w_-}{1-w_+w_-} \:. \label{ent.5.2}
+\end{equation}
+One outside region has $w_\pm>0$ and the other one $w_\pm<0$. The horizons are at $w_+w_-=0$ and the two boundaries at $w_+w_-=1$.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		On the side with $w_\pm=\me^{-2\pi T(\sigma\mp t)}$ we have $w_+w_-=\me^{-4\pi T\sigma}$, and differentiating $w_\pm$ gives
+		\begin{equation*}
+			\dif w_+\,\dif w_-=(2\pi T)^2\,w_+w_-\,(\dif\sigma^2-\dif t^2) \:, \qquad \frac{(1-w_+w_-)^2}{4\,w_+w_-}=\sinh^22\pi T\sigma \:.
+		\end{equation*}
+		Inserting these two relations in \eqref{ent.5.2} returns the two sides of \eqref{15.6.18},
+		\begin{equation*}
+			\frac{4L^2\,\dif w_+\dif w_-}{(1-w_+w_-)^2}=\Bigl(\frac{2\pi TL}{\sinh2\pi T\sigma}\Bigr)^2(\dif\sigma^2-\dif t^2) \:, \qquad r=r_0\coth2\pi T\sigma \:.
+		\end{equation*}
+		The expressions \eqref{ent.5.2} remain smooth at $w_+w_-=0$.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent Close to the horizon, where $w_\pm$ are small, \eqref{ent.5.2} is $4L^2\,\dif w_+\dif w_-+(r_0/L)^2\,\dif x^2$, which is flat space in light-cone coordinates. A shift of the time $t$ multiplies $w_+$ by a factor and divides $w_-$ by the same factor. It is a Lorentz boost, and the outside region is Rindler space.
+
+Now let a quantum of energy $E$ leave the boundary with $w_\pm<0$ at the early time $t=-t_w$, spread evenly over the circle. It falls towards the horizon on the light ray $w_-=-\me^{-2\pi Tt_w}$. Boosting the conserved energy $E$ of this ray to the rest frame of an observer who crosses the horizon at $t=0$ gives for the energy that this observer measures
+\begin{equation}
+	E_{\rm obs}=\frac{E}{4\pi TL}\,\me^{2\pi Tt_w} \:, \label{ent.5.3}
+\end{equation}
+which for a large $t_w$ is enormous, however small $E$ is.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		On this side $w_\pm=-\me^{-2\pi T(\sigma\pm t)}$, so the time translation is generated by the Killing vector $\xi=2\pi T\,(w_-\partial_--w_+\partial_+)$. The momentum of the quantum has only the component $p^+=\dif w_+/\dif\lambda$ for an affine parameter $\lambda$. Inserting $\xi$ and $p^+$ in the conserved energy $E=-g_{\mu\nu}p^\mu\xi^\nu$, with $g_{+-}=2L^2$ at the horizon and $w_-=-\me^{-2\pi Tt_w}$, we have
+		\begin{equation*}
+			E=-g_{+-}\,p^+\xi^-=4\pi TL^2\,\me^{-2\pi Tt_w}\,p^+ \:.
+		\end{equation*}
+		The observer at rest at $w_\pm=0$ has the velocity $U^+=-U^-=1/2L$, with time running towards $w_+>0$. Contracting the same momentum with $U$ and eliminating $p^+$ with the last relation gives
+		\begin{equation*}
+			E_{\rm obs}=-g_{+-}\,p^+U^-=L\,p^+=\frac{E}{4\pi TL}\,\me^{2\pi Tt_w} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The gravitational field of so much energy cannot be neglected. On one side of the path of the quantum the spacetime is the black hole with the mass $M$, and on the other side, once the quantum is under way, that with the mass $M+E$. We take $E/M\to0$ and $t_w\to\infty$, so that the path approaches the horizon $w_-=0$. A point of this horizon has the coordinate $w_+$ seen from the side with the mass $M$ and $\tilde w_+$ seen from the other side. Requiring the circle to have the same length on both sides of the path relates the two by\footnote{T. Dray and G. 't Hooft, Nucl. Phys. B253 (1985) 173; S. H. Shenker and D. Stanford, JHEP 03 (2014) 067.}
+\begin{equation}
+	\tilde w_+=w_++\alpha \:, \qquad \alpha=\frac{E}{4M}\,\me^{2\pi Tt_w} \:. \label{ent.5.4}
+\end{equation}
+The two solutions are thus shifted against each other along the horizon. This geometry is called a \textbf{shock wave} (Figure~\ref{fig:ent.5a}).
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The path is $w_-=-w_{\rm s}$ with $w_{\rm s}=\me^{-2\pi Tt_w}$. Behind it the radius of the horizon is $\tilde r_0=r_0\,(1+E/M)^{1/2}$, by \eqref{15.6.14} with $r_0=2\pi TL^2$. The time $t$ at the boundary is the same for both solutions, which fixes $\tilde w_-=-w_{\rm s}$ up to terms that vanish in the limit. The circle has the length $2\pi Rr/L$, so continuity of $r$ from \eqref{ent.5.2} across the path requires
+		\begin{equation*}
+			\tilde r_0\,\frac{1-w_{\rm s}\tilde w_+}{1+w_{\rm s}\tilde w_+}=r_0\,\frac{1-w_{\rm s}w_+}{1+w_{\rm s}w_+} \:.
+		\end{equation*}
+		Expanding to first order in $w_{\rm s}$, using $\tilde r_0\simeq r_0\,(1+E/2M)$ and solving for $\tilde w_+$ gives
+		\begin{equation*}
+			\tilde w_+=w_++\frac{\tilde r_0-r_0}{2\,w_{\rm s}\,r_0}=w_++\frac{E}{4M}\,\me^{2\pi Tt_w} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.9\textwidth]{figure/fig_ent_5a.pdf}
+	\caption{The two-sided black hole, with light rays at $45^\circ$. (a) A quantum (red) leaves one boundary at the time $-t_w$. (b) For large $t_w$ it runs along the horizon $w_-=0$, and the two halves are shifted against each other. The horizons $w_+=0$ (dashed) miss each other by the shift $\alpha$, and the geodesic (blue) between the two boundaries at $t=0$ becomes longer. The shift is drawn schematically.}
+	\label{fig:ent.5a}
+\end{figure}
+
+The shift changes the geometry appreciably when $\alpha$ reaches one. Setting $\alpha=1$ in \eqref{ent.5.4}, with $M=TS_{\rm BH}/2$ from \eqref{15.6.14} and $E\sim T$ for a single quantum of the thermal radiation, we find that this happens for $t_w$ equal to
+\begin{equation}
+	t_*\simeq\frac1{2\pi T}\,\ln S_{\rm BH} \:. \label{ent.5.5}
+\end{equation}
+This is the scrambling time of the black hole. It has the logarithm of \eqref{15.6.26} and of the estimate of Hayden and Preskill.
+
+To see what the shift does to the boundary theory, we measure the correlation between the two copies with an operator $V$ on each boundary at $t=0$, denoted $V_L$ on the side of the quantum and $V_R$ on the other. Let $W$ create the quantum at $-t_w$. Writing the state \eqref{15.6.1} as the matrix $\rho^{1/2}$ between the two copies, with $\rho=\me^{-\mathcal H/T}/Z$, turns the correlator in the perturbed state into an out-of-time-order correlator of one copy,
+\begin{equation}
+	\langle\Psi\rvert\,W^\dagger V_LW\,V_R\,\lvert\Psi\rangle=\operatorname{Tr}\bigl(\rho^{1/2}\,W^\dagger VW\,\rho^{1/2}\,V\bigr) \:. \label{ent.5.6}
+\end{equation}
+Here $W=W(-t_w)$, and the two operators $V$ are separated by half a period of the imaginary time.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The operator $V_R$ is the transpose of $V$ on the second copy, ${}^*\langle m\rvert V_R\lvert n\rangle^*=\langle n\rvert V\lvert m\rangle$. With $Q=W^\dagger VW$ on the first copy, expanding both states by \eqref{15.6.1} gives
+		\begin{align*}
+			\langle\Psi\rvert\,Q\,V_R\,\lvert\Psi\rangle&=\frac1Z\sum_{m,n}\me^{-(E_m+E_n)/2T}\,\langle m\rvert Q\lvert n\rangle\,\langle n\rvert V\lvert m\rangle\\
+			&=\operatorname{Tr}\bigl(\rho^{1/2}\,Q\,\rho^{1/2}\,V\bigr) \:. \qedhere
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent For a heavy bulk field, $\Delta\simeq mL\gg1$, the correlator $\langle V_LV_R\rangle$ is $\me^{-\Delta d/L}$ up to a constant, where $d$ is the length of the geodesic in the bulk that joins the two boundary points. In the shock wave the geodesic runs through a point of the shifted horizon. Extremizing the sum of its two pieces over the position of this point gives, between the times $t_L$ and $t_R$ at the same $x$ and with a cutoff at a large $r$,
+\begin{equation}
+	\frac dL=2\ln\frac{2r}{r_0}+2\ln\Bigl[\cosh\pi T(t_L+t_R)+\frac\alpha2\,\me^{\pi T(t_L-t_R)}\Bigr] \:. \label{ent.5.7}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		$\mathrm{AdS}_3$ is the surface $-Y_0^2-Y_1^2+Y_2^2+Y_3^2=-L^2$ in flat space, and the geodesic distance of two of its points is given by $\cosh(d/L)=(Y_0Y_0'+Y_1Y_1'-Y_2Y_2'-Y_3Y_3')/L^2$. The metric \eqref{ent.5.2} is induced on this surface by the embedding
+		\begin{equation*}
+			\frac{(Y_0,Y_2)}L=\frac{(w_+-w_-,\;w_++w_-)}{1-w_+w_-} \:, \qquad \frac{(Y_1,Y_3)}L=\frac r{r_0}\Bigl(\cosh\frac{r_0x}{L^2},\;\sinh\frac{r_0x}{L^2}\Bigr) \:.
+		\end{equation*}
+		We set $x=0$, $\tau_{L,R}=2\pi Tt_{L,R}$ and $b_r=(r^2/r_0^2-1)^{1/2}$. A point on the horizon $w_-=0$ with the coordinate $w$ has $Y/L=(w,1,w,0)$. The point on the right boundary has $(b_r\sinh\tau_R,\;r/r_0,\;b_r\cosh\tau_R,\;0)$, and on the left boundary the sign of $Y_2$ is opposite. By \eqref{ent.5.4} the left side sees the point on the horizon at $w+\alpha$. Inserting these points in the distance formula gives for the two pieces
+		\begin{equation*}
+			\cosh\frac{d_L}L=\frac r{r_0}+b_r\,\me^{\tau_L}\,(w+\alpha) \:, \qquad \cosh\frac{d_R}L=\frac r{r_0}-b_r\,\me^{-\tau_R}\,w \:.
+		\end{equation*}
+		Expanding both for large $r$ and adding them, we have
+		\begin{equation*}
+			\frac{d_L+d_R}L=2\ln\frac{2r}{r_0}+\ln\bigl[\bigl(1+(w+\alpha)\,\me^{\tau_L}\bigr)\bigl(1-w\,\me^{-\tau_R}\bigr)\bigr] \:.
+		\end{equation*}
+		The derivative with respect to $w$ vanishes at $w=(\me^{\tau_R}-\me^{-\tau_L}-\alpha)/2$. Inserting this value in the argument of the logarithm turns it into a square,
+		\begin{equation*}
+			\bigl(1+(w+\alpha)\,\me^{\tau_L}\bigr)\bigl(1-w\,\me^{-\tau_R}\bigr)=\Bigl[\cosh\frac{\tau_L+\tau_R}2+\frac\alpha2\,\me^{(\tau_L-\tau_R)/2}\Bigr]^2 \:,
+		\end{equation*}
+		which gives \eqref{ent.5.7}.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent Inserting \eqref{ent.5.7} at $t_L=t_R=0$ in $\me^{-\Delta d/L}$, dividing by the value $\langle V_LV_R\rangle$ at $\alpha=0$ and expanding for small $\alpha$, we find for the correlator $\langle V_LV_R\rangle_W$ in the perturbed state
+\begin{equation}
+	\frac{\langle V_LV_R\rangle_W}{\langle V_LV_R\rangle}=\Bigl(1+\frac\alpha2\Bigr)^{-2\Delta}\simeq1-\frac{\Delta E}{4M}\,\me^{2\pi Tt_w} \:. \label{ent.5.8}
+\end{equation}
+Here $t_w$ is the time between the operators $W$ and $V$. Comparing the deviation from the factorized value with $\me^{\lambda_{\rm L}t_w}$, we read off
+\begin{equation}
+	\lambda_{\rm L}=2\pi T \:. \label{ent.5.9}
+\end{equation}
+The exponent depends neither on $E$ nor on $\Delta$. It is the boost factor of the horizon in \eqref{ent.5.3}, and gravity couples to the energy. For $t_w\gg t_*$ the correlator goes to zero: the quantum has destroyed the correlations between the two copies, although it leaves the two-point functions within one copy as they were.
+
+\subsection*{The Chaos Bound}
+
+In a system with many degrees of freedom the growth of the OTOC has an upper bound. The reason is that a thermal correlator is analytic in the time, the property that also leads to the KMS condition \eqref{15.4.32}. To avoid singularities we separate the four operators of the OTOC, and the two of each two-point function, by equal distances on the circle of imaginary time, inserting powers of $\rho$ between them,
+\begin{equation}
+	\begin{split}
+		F(s)&=\operatorname{Tr}\bigl[\rho^{1/4}\,W(s)\,\rho^{1/4}\,V\,\rho^{1/4}\,W(s)\,\rho^{1/4}\,V\bigr] \:,\\
+		F_{\rm d}&=\operatorname{Tr}\bigl[\rho^{1/2}V\rho^{1/2}V\bigr]\,\operatorname{Tr}\bigl[\rho^{1/2}W\rho^{1/2}W\bigr] \:.
+	\end{split} \label{ent.5.10}
+\end{equation}
+This is the \textbf{regulated thermal correlator} and its factorized value, with $s=t+\mi\tau$. The function $F(s)$ is analytic in the strip $\lvert\tau\rvert<1/4T$ and real for $\tau=0$. The bound holds for the exponent of this correlator. In the SYK model below, the OTOC without the powers of $\rho$ grows with the same exponent, while in a weakly coupled scalar field theory the exponent depends on how $\rho$ is distributed.\footnote{A. Romero-Berm\'udez, K. Schalm and V. Scopelliti, arXiv:1903.09595.}
+
+We assume that the number of degrees of freedom is so large that $t_*$ is much longer than $1/T$, and that time-ordered correlators factorize after a time $t_0$ of a few $1/T$. This factorization gives $\lvert F\rvert\le F_{\rm d}$, up to small errors, on the two long sides of the half strip $t>t_0$, $\lvert\tau\rvert\le1/4T$. On its short side $t=t_0$ the correlator is still close to $F_{\rm d}$, because $t_0\ll t_*$. Inside the half strip $F$ is bounded, again by the Cauchy--Schwarz inequality, and an analytic function that is bounded in this region takes its largest modulus on the boundary, so that $f(s)=F(t_0+s)/F_{\rm d}$ maps the half strip into the unit disk.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Inserting $W(s)=\me^{\mi\mathcal Hs}\,W\,\me^{-\mi\mathcal Hs}$ and $\rho=\me^{-\mathcal H/T}/Z$ in the combination that appears twice in \eqref{ent.5.10} gives
+		\begin{equation*}
+			\rho^{1/4}\,W(t+\mi\tau)\,\rho^{1/4}=Z^{-1/2}\,\me^{-\mathcal H(1/4T+\tau)}\,W(t)\,\me^{-\mathcal H(1/4T-\tau)} \:,
+		\end{equation*}
+		where both exponentials suppress high energies if $\lvert\tau\rvert<1/4T$. For real $s$ the hermitian conjugate of the operator under the trace in \eqref{ent.5.10} is the same product in the opposite order, which by cyclicity has the trace $F$. So $F$ is real. At the edge $\tau=-1/4T$ we have $W(s)=\rho^{-1/4}\,W(t)\,\rho^{1/4}$, and inserting this in \eqref{ent.5.10} gives
+		\begin{equation*}
+			F=\operatorname{Tr}B^2 \:, \qquad B=\rho^{1/4}\,V\,W(t)\,\rho^{1/4} \:.
+		\end{equation*}
+		The Cauchy--Schwarz inequality for the trace of the product $BB$ then gives
+		\begin{equation*}
+			\lvert\operatorname{Tr}B^2\rvert\le\operatorname{Tr}B^\dagger B=\operatorname{Tr}\bigl[\rho^{1/2}\,W(t)\,V\,\rho^{1/2}\,V\,W(t)\bigr] \:.
+		\end{equation*}
+		In this correlator the two $V$ and the two $W$ are neighbours, and by the assumption it equals $F_{\rm d}$ for $t\ge t_0$. The edge $\tau=1/4T$ is its complex conjugate.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The function $\sinh2\pi Ts$ takes the half strip to a half plane, and a M\"obius map takes the half plane to the unit disk. Composing the two,
+\begin{equation}
+	u=\sinh2\pi Ts \:, \qquad z=\frac{u-1}{u+1} \:, \label{ent.5.11}
+\end{equation}
+makes $f$ an analytic map of the disk into itself (Figure~\ref{fig:ent.5b}). By the Schwarz--Pick lemma such a map does not increase distances in the hyperbolic metric,
+\begin{equation*}
+	\frac{\lvert\dif f\rvert}{1-\lvert f\rvert^2}\le\frac{\lvert\dif z\rvert}{1-\lvert z\rvert^2} \:.
+\end{equation*}
+Evaluating this inequality on the real axis, where $f$ is real, with \eqref{ent.5.11}, we have
+\begin{equation}
+	\frac{\lvert\dif f/\dif t\rvert}{1-f^2}\le\pi T\coth2\pi Tt \:. \label{ent.5.12}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		At $\tau=\pm1/4T$ and at $t=0$ the function $u$ is imaginary, so $\lvert z\rvert=1$, and inside the half strip $\operatorname{Re}u>0$, so $\lvert z\rvert<1$. For the lemma, we move a point $z_1$ and its image $f(z_1)$ to the origin with the M\"obius maps
+		\begin{equation*}
+			\zeta=\frac{z-z_1}{1-z_1^*z} \:, \qquad k(\zeta)=\frac{f-f(z_1)}{1-f(z_1)^*f} \:.
+		\end{equation*}
+		Then $k$ maps the disk into itself with $k(0)=0$. The function $k(\zeta)/\zeta$ is analytic, and on the circle $\lvert\zeta\rvert=r_1$ it is at most $1/r_1$, hence also inside. For $r_1\to1$ this gives $\lvert k'(0)\rvert\le1$. Differentiating $k$ at the origin by the chain rule turns this bound into
+		\begin{equation*}
+			\lvert k'(0)\rvert=\lvert f'(z_1)\rvert\,\frac{1-\lvert z_1\rvert^2}{1-\lvert f(z_1)\rvert^2}\le1 \:.
+		\end{equation*}
+		Differentiating \eqref{ent.5.11} at real $s=t$, where $u$ and $z$ are real, gives
+		\begin{equation*}
+			\frac{\dif z}{1-z^2}=\frac{2\,\dif u/(u+1)^2}{4u/(u+1)^2}=\frac{\dif u}{2u}=\pi T\coth2\pi Tt\;\dif t \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.94\textwidth]{figure/fig_ent_5b.pdf}
+	\caption{(a) The operators of \eqref{ent.5.10} on the circle of imaginary time, a quarter period apart. (b) The half strip in which $F$ is analytic, with the bound $\lvert F\rvert\le F_{\rm d}$ on its boundary. (c) Its image \eqref{ent.5.11} is the unit disk.}
+	\label{fig:ent.5b}
+\end{figure}
+
+\noindent Before the scrambling time $F$ is close to $F_{\rm d}$. Inserting $1-f=a\,\me^{\lambda_{\rm L}t}$ with a small constant $a$ in \eqref{ent.5.12}, where $1+f\simeq2$, makes the left-hand side $\lambda_{\rm L}/2$, and for $t\gg1/T$ we obtain
+\begin{equation}
+	\lambda_{\rm L}\le2\pi T \:. \label{ent.5.13}
+\end{equation}
+This is the \textbf{chaos bound} of Maldacena, Shenker and Stanford.\footnote{J. Maldacena, S. H. Shenker and D. Stanford, JHEP 08 (2016) 106.} In units with $\hbar$ and the Boltzmann constant $k_{\rm B}$ it reads $\lambda_{\rm L}\le2\pi k_{\rm B}T/\hbar$, so it does not restrict a classical system. The black hole reaches it by \eqref{ent.5.9}, and is said to show \textbf{maximal chaos}.
+
+\subsection*{The Sachdev--Ye--Kitaev Model}
+
+There is a system without gravity in its definition that reaches the bound and can be solved. It consists of $N$ \textbf{Majorana fermions}, hermitian operators $\psi_i$ with $\{\psi_i,\psi_j\}=\delta_{ij}$. For $N=2$ they are the $2\times2$ matrices $\psi_1=\sigma^1/\sqrt2$, $\psi_2=\sigma^2/\sqrt2$. For $N=4$ tensor products of Pauli matrices satisfy the same relations,
+\begin{equation*}
+	\psi_{1,2}=\frac{\sigma^{1,2}\otimes\mathbf 1}{\sqrt2} \:, \qquad \psi_{3,4}=\frac{\sigma^3\otimes\sigma^{1,2}}{\sqrt2} \:, \qquad \psi_1\psi_2\psi_3\psi_4=-\tfrac14\,\sigma^3\otimes\sigma^3 \:.
+\end{equation*}
+In general they are the Dirac matrices of $N$ Euclidean dimensions, and there are $2^{N/2}$ states. In the \textbf{Sachdev--Ye--Kitaev (SYK) model} every set of four fermions interacts with its own coupling,
+\begin{equation}
+	H=\sum_{i<j<k<l}J_{ijkl}\,\psi_i\psi_j\psi_k\psi_l \:, \qquad \overline{J_{ijkl}^2}=\frac{3!\,J^2}{N^3} \:, \label{ent.5.14}
+\end{equation}
+where the couplings are independent Gaussian random numbers with zero mean and the bar is the \textbf{disorder average}.\footnote{S. Sachdev and J. Ye, Phys. Rev. Lett. 70 (1993) 3339; A. Kitaev, \emph{A simple model of quantum holography}, talks at KITP, 2015; J. Maldacena and D. Stanford, Phys. Rev. D94 (2016) 106002.} More generally $q$ fermions interact at a time, for even $q$, with a factor $\mi^{q/2}$ in $H$ and the variance $(q-1)!\,J^2/N^{q-1}$.
+
+The object to calculate is the Euclidean two-point function $G(\tau)=\frac1N\sum_i\langle T\psi_i(\tau)\,\psi_i(0)\rangle$, which without interaction is $\tfrac12\operatorname{sgn}\tau$. For large $N$ the only diagrams that survive the disorder average are the \textbf{melonic diagrams}, obtained by inserting the diagram of Figure~\ref{fig:ent.5c}(a) into its own lines again and again. Summing them amounts to drawing the lines of this diagram with the full $G$ and iterating it with the free propagator (Figure~\ref{fig:ent.5c}(b)), which gives the \textbf{Schwinger--Dyson equations}
+\begin{equation}
+	\frac1{G(\omega)}=-\mi\omega-\Sigma(\omega) \:, \qquad \Sigma(\tau)=J^2\,G(\tau)^{q-1} \:, \label{ent.5.15}
+\end{equation}
+where $\Sigma$ is the self-energy. The first is written for frequencies and the second for times.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For $q=4$ the fermion $\psi_i$ enters \eqref{ent.5.14} together with three others. The second order in $H$ contains $J_{ijkl}J_{ij'k'l'}$, whose average vanishes unless $\{j',k',l'\}=\{j,k,l\}$. The three internal fermions then propagate with $G(\tau)$ each, and summing over their labels with the variance from \eqref{ent.5.14} gives
+		\begin{equation*}
+			\Sigma(\tau)=\underbrace{\frac{N^3}{3!}}_{\text{choices of }j,k,l}\cdot\underbrace{\frac{3!\,J^2}{N^3}}_{\text{average}}\,G(\tau)^3=J^2\,G(\tau)^3 \:.
+		\end{equation*}
+		The powers of $N$ cancel. A diagram in which the averaged couplings force further indices to be equal has fewer sums and is suppressed by powers of $1/N$.
+	\end{proof}
+\end{tcolorbox}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.82\textwidth]{figure/fig_ent_5c.pdf}
+	\caption{(a) The self-energy for $q=4$. The dashed line is the disorder average over the couplings at the two vertices. (b) The equation for the full propagator (thick line).}
+	\label{fig:ent.5c}
+\end{figure}
+
+\noindent The same equations follow as the saddle point of a path integral over the \textbf{bilocal fields} $G(\tau,\tau')$ and $\Sigma(\tau,\tau')$, whose action is proportional to $N$. The number of fermions thus plays the part that $1/G_{\rm N}$ plays in gravity. For large $q$ the equations have a solution in closed form. Expanding both equations in \eqref{ent.5.15} to first order in $1/q$, with $\mathcal J^2=qJ^2/2^{q-1}$ fixed and $G=\tfrac12\operatorname{sgn}\tau\,[1+g(\tau)/q+\dots]$, turns them into the Liouville equation for $0<\tau<1/T$,
+\begin{equation}
+	\partial_\tau^2g=2\mathcal J^2\,\me^{g} \:, \qquad g(0)=g(1/T)=0 \:. \label{ent.5.16}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The free propagator is $G_0(\omega)=\mi/\omega$, and we write $G=G_0+\delta G$ with $\delta G(\tau)=\operatorname{sgn}\tau\,g(\tau)/2q$. Expanding $1/G$ to first order in $\delta G$ and using the first equation in \eqref{ent.5.15}, we have
+		\begin{equation*}
+			\frac1{G(\omega)}=\frac1{G_0}-\frac{\delta G}{G_0^2}=-\mi\omega+\omega^2\,\delta G(\omega) \:.
+		\end{equation*}
+		Comparison with the first equation in \eqref{ent.5.15} shows that $\Sigma(\omega)=-\omega^2\,\delta G(\omega)$, that is $\Sigma(\tau)=\partial_\tau^2\,\delta G$. Equating this with the second equation in \eqref{ent.5.15}, where $(1+g/q)^{q-1}\simeq\me^g$ for large $q$, gives
+		\begin{equation*}
+			\partial_\tau^2\bigl(\operatorname{sgn}\tau\,g\bigr)=\frac{2qJ^2}{2^{q-1}}\,\operatorname{sgn}\tau\,\me^g=2\mathcal J^2\,\operatorname{sgn}\tau\,\me^g \:.
+		\end{equation*}
+		At short times the fermions are free, $g(0)=0$. Since $\psi_i$ is antiperiodic in $\tau$, $G(1/T-\tau)=G(\tau)$, and hence $g(1/T)=0$.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent Integrating \eqref{ent.5.16} twice with these boundary conditions gives a solution with one parameter $v$ between 0 and 1,
+\begin{equation}
+	\me^{g(\tau)}=\biggl[\frac{\cos\frac{\pi v}2}{\cos\pi v\,(\frac12-T\tau)}\biggr]^2 \:, \qquad \frac{\pi v}{\cos(\pi v/2)}=\frac{\mathcal J}T \:. \label{ent.5.17}
+\end{equation}
+Weak coupling, $\mathcal J\ll T$, has $v\simeq\mathcal J/\pi T$, and at strong coupling $v\simeq1-2T/\mathcal J$.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The solution is symmetric about $\tau=1/2T$, where $\partial_\tau g=0$ and $g=g_{\rm m}$. Multiplying \eqref{ent.5.16} by $\partial_\tau g$ and integrating from this point gives
+		\begin{equation*}
+			(\partial_\tau g)^2=4\mathcal J^2\,\bigl(\me^g-\me^{g_{\rm m}}\bigr) \:.
+		\end{equation*}
+		Changing the variable to $\eta=\me^{-g/2}$, with the value $\eta_{\rm m}$ in the middle, turns this into the energy of a harmonic oscillator,
+		\begin{equation*}
+			(\partial_\tau\eta)^2+\frac{\mathcal J^2}{\eta_{\rm m}^2}\,\eta^2=\mathcal J^2 \:.
+		\end{equation*}
+		Solving the oscillator equation with its maximum $\eta_{\rm m}$ at $\tau=1/2T$ gives
+		\begin{equation*}
+			\eta(\tau)=\eta_{\rm m}\cos\Bigl[\frac{\mathcal J}{\eta_{\rm m}}\Bigl(\tau-\frac1{2T}\Bigr)\Bigr] \:.
+		\end{equation*}
+		We call $\mathcal J/\eta_{\rm m}=\pi vT$. The condition $\eta(0)=1$ is then $(\mathcal J/\pi vT)\cos(\pi v/2)=1$, and $\me^g=\eta^{-2}$ is \eqref{ent.5.17}.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The out-of-time-order correlator of the fermions is a constant plus a term of order $1/N$. The growing part $F(t_1,t_2)$ of this term is a sum of ladder diagrams in real time, so large that adding one more rung reproduces it,
+\begin{equation}
+	F(t_1,t_2)=\int\dif t_3\,\dif t_4\,\underbrace{G_{\rm R}(t_1-t_3)\,G_{\rm R}(t_2-t_4)\,(q-1)J^2\,G_{lr}(t_3-t_4)^{q-2}}_{\mathclap{\text{retarded kernel}}}\,F(t_3,t_4) \:. \label{ent.5.18}
+\end{equation}
+The \textbf{retarded kernel}, the ladder kernel in real time, has two retarded propagators, $G_{\rm R}(t)=\theta(t)\,\langle\{\psi(t),\psi(0)\}\rangle$, which carry the perturbation forward in time, and a rung made of $q-2$ \textbf{Wightman functions} $G_{lr}(t)=G(1/2T+\mi t)$, which connect points half a period apart. At large $q$ the retarded propagator is the free one, $\theta(t)$. Differentiating \eqref{ent.5.18} with respect to $t_1$ and $t_2$, inserting $G_{lr}$ from \eqref{ent.5.17} and making the ansatz $F=\me^{\lambda_{\rm L}(t_1+t_2)/2}\,\mathsf f(t_1-t_2)$, we obtain with $y=\pi vT\,(t_1-t_2)$ a Schr\"odinger equation with the P\"oschl--Teller potential,
+\begin{equation}
+	\Bigl[-\partial_y^2-\frac2{\cosh^2y}\Bigr]\mathsf f=-\Bigl(\frac{\lambda_{\rm L}}{2\pi vT}\Bigr)^2\mathsf f \:. \label{ent.5.19}
+\end{equation}
+It has one bound state, $\mathsf f=1/\cosh y$ with the eigenvalue $-1$. Inserting this eigenvalue on the right of \eqref{ent.5.19} gives
+\begin{equation}
+	\lambda_{\rm L}=2\pi vT \:. \label{ent.5.20}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Since $G_{\rm R}=\theta$, the integrals in \eqref{ent.5.18} run up to $t_1$ and $t_2$, and differentiating both sides gives, with $t_{12}=t_1-t_2$,
+		\begin{equation*}
+			\partial_{t_1}\partial_{t_2}F=(q-1)J^2\,G_{lr}(t_{12})^{q-2}\,F \:.
+		\end{equation*}
+		For large $q$ the coefficient is $qJ^2\,2^{2-q}\,\me^{g}=2\mathcal J^2\me^g$ at $\tau=1/2T+\mi t_{12}$, where $\cos\pi v(\frac12-T\tau)=\cosh\pi vTt_{12}$. Using \eqref{ent.5.17} for $\me^g$ and for $\mathcal J$, we have
+		\begin{equation*}
+			(q-1)J^2\,G_{lr}^{q-2}=\frac{2\mathcal J^2\cos^2(\pi v/2)}{\cosh^2y}=\frac{2\,(\pi vT)^2}{\cosh^2y} \:.
+		\end{equation*}
+		On the ansatz $\partial_{t_1}\partial_{t_2}$ acts as $\lambda_{\rm L}^2/4-\partial_{t_{12}}^2=\lambda_{\rm L}^2/4-(\pi vT)^2\,\partial_y^2$, which gives \eqref{ent.5.19}. Factorizing its operator with $A=\partial_y+\tanh y$ and $A^\dagger=-\partial_y+\tanh y$, we find
+		\begin{equation*}
+			A^\dagger A-1=-\partial_y^2-\frac2{\cosh^2y} \:, \qquad AA^\dagger-1=-\partial_y^2 \:.
+		\end{equation*}
+		$A^\dagger A$ and $AA^\dagger$ have the same nonzero eigenvalues, which for $AA^\dagger$ are at least 1. A negative eigenvalue of \eqref{ent.5.19} therefore belongs to $A\mathsf f=0$, that is $\mathsf f=1/\cosh y$ with the eigenvalue $-1$.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent At weak coupling $\lambda_{\rm L}\simeq2\mathcal J$, which does not depend on the temperature, and at strong coupling $\lambda_{\rm L}\simeq2\pi T\,(1-2T/\mathcal J)$. At low temperature the model thus reaches the bound \eqref{ent.5.13}. It needs interactions: for $q=2$ the Hamiltonian is quadratic, the fermions are free, and nothing grows.
+
+The reason lies in a symmetry that appears at low energies. There the term $-\mi\omega$ in \eqref{ent.5.15} can be neglected, and the equations that remain are invariant under every reparametrization $\tau\to h(\tau)$ with $G\to[h'(\tau)\,h'(\tau')]^{1/q}\,G(h(\tau),h(\tau'))$. Their solution $G\propto\operatorname{sgn}\tau/\lvert\tau\rvert^{2/q}$ keeps only the subgroup $\mathrm{SL}(2,\mathbb R)$. The other reparametrizations would cost no action if the symmetry were exact. The neglected term gives them a small one, proportional to $N/\mathcal J$ times the integral of the \textbf{Schwarzian} derivative $h'''/h'-\tfrac32(h''/h')^2$ at zero temperature, with $\tan\pi Th$ in the place of $h$ at the temperature $T$, and the fluctuations of this \textbf{soft mode} give the growth with $\lambda_{\rm L}=2\pi T$. The two-dimensional gravity of section~\hyperref[sec:ent.3]{\ref*{sec:ent.3}} has the same pattern of symmetry breaking, and the same action for the shape of its boundary.
+
+A theory whose holographic dual is Einstein gravity shows maximal chaos, whatever its dimension and the operators. At weak coupling the exponent is far below the bound, as $2\mathcal J\ll2\pi T$ in the model, and in string theory the finite length of the strings lowers it below $2\pi T$ by terms of order $\alpha'/L^2$.\footnote{See section 3 of the paper of Maldacena, Shenker and Stanford.} The bound alone does not single out the theories with such a dual. The products of two fermions in the SYK model have the dimensions $2/q+1+2m$ up to corrections, one operator for every $m=1,2,\dots$, which is a tower of light fields like that of a string whose length is comparable with the radius of the bulk. A description by a few fields needs, besides maximal chaos, large dimensions for all single-trace operators that are not dual to the fields of supergravity, as \eqref{15.2.22} predicts for the $\mathcal N=4$ theory at large $\lambda$. By the correspondence that theory meets both conditions, and string theory on other compact spaces offers further candidates.

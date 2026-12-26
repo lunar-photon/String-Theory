@@ -1,0 +1,264 @@
+\section{The Interior as a Quantum Error-Correcting Code} \label{sec:ent.4}
+
+The radiation of an old black hole can describe fields in its interior, although the two are far apart. Something of this kind happens already in AdS space without a black hole, where one field in the middle can be described by several different parts of the boundary. We divide the boundary circle of $\mathrm{AdS}_3$ at a fixed time into three equal arcs $A$, $B$ and $C$. With $\alpha=60^\circ$ in \eqref{19.2.11}, the RT surface $\gamma_A$, here a geodesic, stays at $\varrho\ge L/\sqrt3$, so the center is not in the entanglement wedge $W_A$, and by symmetry it is not in $W_B$ or $W_C$ either. For two of the arcs together, $AB$, the RT surface is $\gamma_C$, and $W_{AB}$ is everything that $W_C$ leaves over, including the center (Figure~\ref{fig:ent.4a}). A field $\phi$ at the center can therefore be written in terms of the operators in $AB$, by the entanglement wedge reconstruction of section~\hyperref[sec:15.6]{\ref*{sec:15.6}}, and just as well in terms of those in $BC$ or in $CA$.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.98\textwidth]{figure/fig_ent_4a.pdf}
+	\caption{Space at fixed time in $\mathrm{AdS}_3$, with the boundary divided into three equal arcs. (a) The field $\phi$ at the center lies in none of the shaded entanglement wedges $W_A$, $W_B$, $W_C$. (b) It lies in $W_{AB}$ (shaded), and likewise in $W_{BC}$ and $W_{CA}$. (c) With a large black hole in the middle, $\gamma_{AB}$ and $\gamma_C$ (dashed) are different curves, and the horizon is in neither $W_{AB}$ nor $W_C$.}
+	\label{fig:ent.4a}
+\end{figure}
+
+Suppose that these three descriptions were one and the same operator. Made of operators in $AB$, it commutes with every operator in $C$, and for the same reason with every operator in $A$ and in $B$. An operator that commutes with everything at all points of the boundary is a multiple of the identity, which a field is not. The three operators, $\phi_{AB}$, $\phi_{BC}$ and $\phi_{CA}$, must therefore be different, although each of them acts as the same field $\phi$.
+
+\subsection*{Three Spins}
+
+The smallest system in which this happens has three spins, each with three states $\lvert0\rangle$, $\lvert1\rangle$, $\lvert2\rangle$, called qutrits. They stand for the gauge theory on the three arcs. In all that follows the labels of these states are added modulo 3. Of the $27$ states of the three spins we keep three,\footnote{R. Cleve, D. Gottesman and H.-K. Lo, Phys. Rev. Lett. 83 (1999) 648. It became a model of the correspondence with A. Almheiri, X. Dong and D. Harlow, JHEP 04 (2015) 163.}
+\begin{equation}
+	\begin{aligned}
+		\lvert\tilde0\rangle&=\tfrac1{\sqrt3}\bigl(\lvert000\rangle+\lvert111\rangle+\lvert222\rangle\bigr) \:,\\
+		\lvert\tilde1\rangle&=\tfrac1{\sqrt3}\bigl(\lvert012\rangle+\lvert120\rangle+\lvert201\rangle\bigr) \:,\\
+		\lvert\tilde2\rangle&=\tfrac1{\sqrt3}\bigl(\lvert021\rangle+\lvert102\rangle+\lvert210\rangle\bigr) \:,
+	\end{aligned}
+	\qquad\text{or}\qquad \lvert\tilde\imath\rangle=\frac1{\sqrt3}\sum_{j=0}^2\lvert j,\,j+i,\,j+2i\rangle \:. \label{ent.4.1}
+\end{equation}
+The space that they span is the \textbf{code subspace}. It has the size of a single spin, and an encoded state $\lvert\tilde\psi\rangle=\sum_ia_i\lvert\tilde\imath\rangle$ carries the information of the state $\sum_ia_i\lvert i\rangle$, spread over three spins. The three states \eqref{ent.4.1} play the role of the vacuum and of the states with a particle at the center.
+
+No single spin knows anything about this information, since tracing over the other two leaves each of them with the density matrix
+\begin{equation}
+	\rho_1=\rho_2=\rho_3=\tfrac13\,\mathbf 1 \label{ent.4.2}
+\end{equation}
+for every encoded state.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The trace over the spins 2 and 3 of $\lvert\tilde\psi\rangle\langle\tilde\psi\rvert$ is
+		\begin{equation*}
+			\rho_1=\frac13\sum_{i,i'}a_i\,a_{i'}^*\sum_{j,j'}\lvert j\rangle\langle j'\rvert\;\delta_{j+i,\,j'+i'}\,\delta_{j+2i,\,j'+2i'} \:.
+		\end{equation*}
+		The difference of the two conditions is $i=i'$, and then $j=j'$, so
+		\begin{equation*}
+			\rho_1=\frac13\sum_i\lvert a_i\rvert^2\sum_j\lvert j\rangle\langle j\rvert=\frac13\,\mathbf 1 \:.
+		\end{equation*}
+		A cyclic permutation of the three spins maps each of the states \eqref{ent.4.1} to itself, so $\rho_2$ and $\rho_3$ are the same.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent Any two spins together, however, contain all of it. There is a unitary operator $U_{12}$ on the first two spins alone which collects the encoded state in the first spin,
+\begin{equation}
+	U_{12}\,\lvert a,b\rangle=\lvert b-a,\,2b-a\rangle \quad\Longrightarrow\quad (U_{12}\otimes\mathbf 1)\,\lvert\tilde\imath\rangle=\lvert i\rangle_1\otimes\lvert\chi\rangle_{23} \:, \qquad \lvert\chi\rangle=\frac1{\sqrt3}\sum_j\lvert jj\rangle \:. \label{ent.4.3}
+\end{equation}
+What remains in the second and third spin, $\lvert\chi\rangle$, is the same entangled pair for every $i$.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The map only reorders the nine basis states, since $(c,d)=(b-a,2b-a)$ can be solved for $b=d-c$ and $a=d-2c$. It is therefore unitary. On a term of \eqref{ent.4.1} we have $a=j$ and $b=j+i$, so $b-a=i$ and $2b-a=j+2i$. The third spin also has the label $j+2i$. Inserting these labels into the map $U_{12}$ of \eqref{ent.4.3} gives
+		\begin{equation*}
+			(U_{12}\otimes\mathbf 1)\,\lvert\tilde\imath\rangle=\frac1{\sqrt3}\sum_j\lvert i,\,j+2i,\,j+2i\rangle=\lvert i\rangle_1\otimes\frac1{\sqrt3}\sum_{m}\lvert mm\rangle_{23} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent Because \eqref{ent.4.1} does not change under a cyclic permutation, operators $U_{23}$ and $U_{31}$ exist as well. The information survives the loss of any one spin, and a code with this property is called a \textbf{quantum error-correcting code} that corrects the erasure of a spin.
+
+The same holds for operators. Let $O$ be an operator on one spin, $O\lvert i\rangle=\sum_kO_{ki}\lvert k\rangle$. Its counterpart on the code subspace, $\tilde O\lvert\tilde\imath\rangle=\sum_kO_{ki}\lvert\tilde k\rangle$, is called a \textbf{logical operator}, and by \eqref{ent.4.3} it can be realized on the first two spins alone, as $O_{12}=U_{12}^\dagger\,(O\otimes\mathbf 1)\,U_{12}$, or on either of the other pairs. All operators on one spin are combinations of products of powers of two, $Z\lvert a\rangle=\omega^a\lvert a\rangle$ with $\omega=\me^{2\pi\mi/3}$ and $X\lvert a\rangle=\lvert a+1\rangle$. Evaluating $U_{12}^\dagger\,(O\otimes\mathbf 1)\,U_{12}$ for these two gives the simple realizations
+\begin{equation}
+	Z_{12}=Z_1^2Z_2 \:, \quad Z_{23}=Z_2^2Z_3 \:, \qquad X_{12}=X_1X_2^2 \:, \quad X_{23}=X_2X_3^2 \:, \label{ent.4.4}
+\end{equation}
+and the pair 31 follows by the same cyclic step.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Acting on a term of \eqref{ent.4.1} and using $\omega^3=1$, we find
+		\begin{align*}
+			Z_1^2Z_2\,\lvert j,\,j+i,\,j+2i\rangle&=\omega^{2j+(j+i)}\lvert j,\,j+i,\,j+2i\rangle=\omega^i\,\lvert j,\,j+i,\,j+2i\rangle \:,\\
+			Z_2^2Z_3\,\lvert j,\,j+i,\,j+2i\rangle&=\omega^{2(j+i)+(j+2i)}\lvert j,\,j+i,\,j+2i\rangle=\omega^i\,\lvert j,\,j+i,\,j+2i\rangle \:,
+		\end{align*}
+		so both give $\omega^i\lvert\tilde\imath\rangle$. The shifts in \eqref{ent.4.4} act on the same term as
+		\begin{align*}
+			X_1X_2^2\,\lvert j,\,j+i,\,j+2i\rangle&=\lvert j+1,\,j+i+2,\,j+2i\rangle=\lvert m,\,m+i+1,\,m+2i+2\rangle \:,\\
+			X_2X_3^2\,\lvert j,\,j+i,\,j+2i\rangle&=\lvert j,\,j+i+1,\,j+2i+2\rangle \:,
+		\end{align*}
+		with $m=j+1$ in the first line. The sum over $j$ is in both cases the state with $i+1$, so both take $\lvert\tilde\imath\rangle$ to the next state.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent On the $27$ states $Z_{12}$ and $Z_{23}$ are different operators. On $\lvert100\rangle$, for example, $Z_{12}$ gives the factor $\omega^2$ and $Z_{23}$ the factor $1$. Comparing the two pairs in \eqref{ent.4.4} shows, however, that they differ only by operators that do nothing on the code subspace,
+\begin{equation}
+	Z_{12}=Z_{23}\,(Z_1Z_2Z_3)^2 \:, \qquad X_{12}=X_{23}\,(X_1X_2X_3) \:, \qquad Z_1Z_2Z_3\,\lvert\tilde\imath\rangle=X_1X_2X_3\,\lvert\tilde\imath\rangle=\lvert\tilde\imath\rangle \:. \label{ent.4.5}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Operators on different spins commute, and $Z^3=X^3=1$. Multiplying $Z_{23}$ and $X_{23}$ of \eqref{ent.4.4} by these products and reducing the powers, we find
+		\begin{align*}
+			Z_2^2Z_3\cdot Z_1^2Z_2^2Z_3^2&=Z_1^2Z_2^4Z_3^3=Z_1^2Z_2 \:, \qquad X_2X_3^2\cdot X_1X_2X_3=X_1X_2^2X_3^3=X_1X_2^2 \:.
+		\end{align*}
+		On a term of \eqref{ent.4.1} the product of the three $Z$ gives $\omega^{3j+3i}=1$. The product of the three $X$ raises all labels by one, which replaces $j$ by $j+1$ in the sum and leaves $\lvert\tilde\imath\rangle$ unchanged.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent This resolves the puzzle of the three arcs. There is no operator that is made of each of the three pairs of spins. There are three different operators, which agree on the code subspace, and this is enough for the field to commute there with everything at the boundary. For an operator $Y_3$ on the third spin we may replace $\tilde O$ by $O_{12}$ on both sides of
+\begin{equation}
+	\langle\tilde k\rvert\,[\tilde O,Y_3]\,\lvert\tilde\imath\rangle=\langle\tilde k\rvert\,[O_{12},Y_3]\,\lvert\tilde\imath\rangle=0 \:, \label{ent.4.6}
+\end{equation}
+and for the other two spins we use $O_{23}$ or $O_{31}$. The state $Y_3\lvert\tilde\imath\rangle$ in general lies outside the code subspace, and there the three realizations differ. A field in AdS space is such a logical operator, and the statements that it commutes with operators at the boundary hold between the states of the code subspace, not as equations for operators. The argument of section~\hyperref[sec:19.2]{\ref*{sec:19.2}} against global symmetries uses the property in the same form.
+
+The loss of a spin can be tested without constructing $U_{12}$. We let a fourth spin $R$, which takes no part in the code, record which encoded state is present. Such a system is called a \textbf{reference system}. We entangle it completely with the code subspace, and a trace over the spins 1 and 2 then gives the density matrix of $R$ and the third spin,
+\begin{equation}
+	\lvert\Phi\rangle=\frac1{\sqrt3}\sum_i\lvert i\rangle_R\,\lvert\tilde\imath\rangle \:, \qquad \rho_{R3}=\tfrac19\,\mathbf 1=\rho_R\otimes\rho_3 \:. \label{ent.4.7}
+\end{equation}
+The third spin is not correlated with the reference system. This \textbf{decoupling condition} is necessary and sufficient in general: a part $F$ of a system can be lost if and only if $\rho_{RF}=\rho_R\otimes\rho_F$, and then a unitary operator on the rest $K$ recovers the encoded state.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		If the state can be recovered, then as in \eqref{ent.4.3} $\lvert\Phi\rangle$ is turned into a product of the pair of $R$ and one part of $K$ with a state of the rest of $K$ and $F$, and $\rho_{RF}$ is a product. Conversely, let $\rho_{RF}=\rho_R\otimes\rho_F$ with $\rho_R=\mathbf 1/d_R$ and $\rho_F=\sum_cp_c\lvert c\rangle\langle c\rvert$. The Schmidt decomposition of the pure state between $RF$ and $K$ is then
+		\begin{equation*}
+			\lvert\Phi\rangle=\sum_{i,c}\sqrt{\frac{p_c}{d_R}}\;\lvert i\rangle_R\,\lvert c\rangle_F\,\lvert v_{ic}\rangle_K \:,
+		\end{equation*}
+		with orthonormal states $\lvert v_{ic}\rangle$. A unitary $U_K$ takes $\lvert v_{ic}\rangle$ to $\lvert i\rangle_{K_1}\lvert w_c\rangle_{K_2}$, where $K_1$ and $K_2$ are two factors of the space of $K$, or of a part of it. Applying $U_K$ to the decomposition, we find
+		\begin{equation*}
+			U_K\lvert\Phi\rangle=\Bigl(\frac1{\sqrt{d_R}}\sum_i\lvert i\rangle_R\lvert i\rangle_{K_1}\Bigr)\Bigl(\sum_c\sqrt{p_c}\,\lvert w_c\rangle_{K_2}\lvert c\rangle_F\Bigr) \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\subsection*{The Area in the Code}
+
+The entropies of the spins have the form of \eqref{15.6.13}. Let the encoded state be mixed, $\tilde\rho=\sum_{ik}\rho_{ik}\lvert\tilde\imath\rangle\langle\tilde k\rvert$, with the entropy $S(\tilde\rho)$. Taking the entropies of the reduced density matrices of two spins and of one, we find
+\begin{equation}
+	S_{12}=\ln3+S(\tilde\rho) \:, \qquad S_3=\ln3 \:. \label{ent.4.8}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		By \eqref{ent.4.3}, $(U_{12}\otimes\mathbf 1)\,\tilde\rho\,(U_{12}^\dagger\otimes\mathbf 1)=\rho_1\otimes\lvert\chi\rangle\langle\chi\rvert_{23}$, where $\rho_1$ has the matrix elements $\rho_{ik}$. The trace over the third spin leaves
+		\begin{equation*}
+			U_{12}\,\rho_{12}\,U_{12}^\dagger=\rho_1\otimes\tfrac13\,\mathbf 1_2 \quad\Longrightarrow\quad S_{12}=S(\tilde\rho)+\ln3 \:,
+		\end{equation*}
+		since a unitary does not change the entropy. The trace over the first two spins leaves $\rho_3=\mathbf 1/3$, and $S_3=\ln3$.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent For the region $AB$, here the spins 1 and 2, the second term of $S_{12}$ is the entropy of the field at the center, which lies in the entanglement wedge $W_{AB}$. For $C$ this term is absent, because the center is not in $W_C$. The first term is the same for both, as it should be, since $AB$ and $C$ have the same RT surface. It takes the place of ${\rm area}(\gamma)/4G_{\rm N}$, and it is the entanglement of the pair $\lvert\chi\rangle$ in \eqref{ent.4.3}, one half of which sits on each side. Without this entanglement there would be no code, for if $\lvert\chi\rangle$ were a product, the third spin would play no part and the first two could not both be dispensable.
+
+Harlow showed that this is a property of every such code.\footnote{D. Harlow, Commun. Math. Phys. 354 (2017) 865.} Let the space of states be a product $\mathcal H_A\otimes\mathcal H_{\bar A}$ of finite dimension with a code subspace, and let $M$ be an algebra of operators on the code subspace, closed under Hermitian conjugation. We write $M'$ for the operators that commute with all of $M$. Then two statements are equivalent. The first is that every operator of $M$ can be realized on $A$, and every operator of $M'$ on $\bar A$, as in \eqref{ent.4.4}. This property is called \textbf{complementary recovery}. The second is that there is an operator $L_A$, the \textbf{area operator}, belonging to both $M$ and $M'$, such that for every state $\tilde\rho$ on the code subspace
+\begin{equation}
+	S(\tilde\rho_A)=\operatorname{Tr}(\tilde\rho\,L_A)+S(\tilde\rho,M) \:, \qquad S(\tilde\rho_{\bar A})=\operatorname{Tr}(\tilde\rho\,L_A)+S(\tilde\rho,M') \:, \label{ent.4.9}
+\end{equation}
+where $S(\tilde\rho,M)$ is the entropy of the state as far as the operators of $M$ can measure it. In gravity $M$ and $M'$ are the fields in $W_A$ and $W_{\bar A}$, $L_A$ is the area of $\gamma_A$ in units of $4G_{\rm N}$, and \eqref{ent.4.9} is \eqref{15.6.13}. For the three spins $L_A=\ln3$, $M$ contains all logical operators and $M'$ only the multiples of the identity. In section~\hyperref[sec:15.6]{\ref*{sec:15.6}} we obtained entanglement wedge reconstruction from the entropy. The theorem shows that the conclusion also runs backwards: the formula for the entropy and the reconstruction of the fields are one property. Tensor networks on a tiling of the disk realize it with many points in the bulk and with curves that behave as geodesics do.\footnote{F. Pastawski, B. Yoshida, D. Harlow and J. Preskill, JHEP 06 (2015) 149.}
+
+A code cannot be made arbitrarily large. Suppose that $d_{\rm code}$ encoded states of three spins could survive the loss of any one of them. With $R$ as in \eqref{ent.4.7}, $\rho_{R3}=\rho_R\otimes\rho_3$ and the purity of the whole give
+\begin{equation*}
+	\ln d_{\rm code}+S_3=S_{R3}=S_{12}\le S_1+S_2 \:.
+\end{equation*}
+Adding this to its two cyclic permutations we find $3\ln d_{\rm code}\le S_1+S_2+S_3\le3\ln3$, so three states are the most. In AdS space the code subspace consists of the vacuum and of states with a few particles on the same geometry, and the logarithm of their number is much smaller than the areas in units of $4G_{\rm N}$, which are of the order of the central charge $c$, or $N^2$ in $\mathrm{AdS}_5$. If we admit states of higher and higher energy, their number grows until most of them are black holes, and then the curves move. For a black hole with $2\pi RT>0.23$ the curve $\gamma_{AB}$ passes on the side of $AB$ and no longer coincides with $\gamma_C$ (Figure~\ref{fig:ent.4a}(c)). The horizon and everything behind it then lie in none of the entanglement wedges $W_{AB}$, $W_{BC}$ and $W_{CA}$, and can no longer be recovered after the loss of a third of the boundary.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		There are two candidates for $\gamma_{AB}$: the geodesic on the side of $AB$, or $\gamma_C$ together with the horizon. By \eqref{15.6.8}, with the lengths $4\pi R/3$ and $2\pi R/3$ of $AB$ and $C$, and with $S_{\rm BH}=c\,2\pi^2RT/3$ from \eqref{15.6.14}, the first is the smaller one if
+		\begin{equation*}
+			\sinh\frac{4\pi^2RT}3<\sinh\frac{2\pi^2RT}3\;\me^{2\pi^2RT} \:.
+		\end{equation*}
+		With $y=\me^{4\pi^2RT/3}$ the right-hand side minus the left is
+		\begin{equation*}
+			\frac{(y-1)(y^2-y-1)}{2y} \:,
+		\end{equation*}
+		which for $y>1$ is positive if $y>(1+\sqrt5)/2$, that is if
+		\begin{equation*}
+			2\pi RT>\frac3{2\pi}\ln\frac{1+\sqrt5}2=0.23 \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The correspondence between the code and AdS space is thus the following.
+\begin{center}
+	\renewcommand{\arraystretch}{1.3}
+	\begin{tabular}{ll}
+		\hline
+		three spins & $\mathrm{AdS}_3$ and its gauge theory\\
+		\hline
+		one spin & the fields on one of the arcs $A$, $B$, $C$\\
+		code subspace & vacuum and states with a few particles\\
+		logical operator $\tilde O$ & field at the center\\
+		$O_{12}$, $O_{23}$, $O_{31}$ & the field written in $AB$, $BC$, $CA$\\
+		$\rho_{R3}=\rho_R\otimes\rho_3$ & the center is not in $W_C$\\
+		$\ln3$ & ${\rm area}(\gamma)/4G_{\rm N}$\\
+		$S(\tilde\rho)$ & entropy of the fields in $W_{AB}$\\
+		the other $24$ states & states with higher energies, among them black holes\\
+		\hline
+	\end{tabular}
+\end{center}
+
+\subsection*{Information from an Old Black Hole}
+
+For an evaporating black hole the two parts of the system are the radiation and the black hole, and the code subspace contains the states of the fields in the interior. After the Page time the island belongs to the radiation, which in the language of the code means that its fields can be recovered after the loss of the gauge theory. The same must then hold for something that is thrown into the black hole. Hayden and Preskill studied this question with a model in which the black hole mixes its states completely, now called the Hayden--Preskill protocol.\footnote{P. Hayden and J. Preskill, JHEP 09 (2007) 120.} A small system $M$ with $d_M$ states, say a diary, is maximally entangled with a reference system $R$. The black hole $B$ with $d_B=\me^{S_{\rm BH}}$ states is old, and we take it to be maximally entangled with the radiation $E$ that it has already emitted. The diary falls in, a unitary $V$ acts on $M$ and $B$ together, and then quanta $D$ with $d_D$ states come out, while a black hole $B'$ with $d_{B'}$ states remains (Figure~\ref{fig:ent.4b}). With $d=d_Md_B=d_Dd_{B'}$ the state is
+\begin{equation}
+	\lvert\Psi\rangle=\frac1{\sqrt d}\sum_{r=1}^{d_M}\sum_{e=1}^{d_B}\lvert r\rangle_R\,\lvert e\rangle_E\;V\lvert r,e\rangle_{MB} \:, \qquad V\colon MB\to B'D \:. \label{ent.4.10}
+\end{equation}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.46\textwidth]{figure/fig_ent_4b.pdf}
+	\caption{Time runs upwards. The diary $M$ is entangled with the reference system $R$, and the old black hole $B$ with its earlier radiation $E$. The unitary $V$ mixes $M$ with $B$, after which the quanta $D$ leave. The shaded lines are what an observer of the radiation holds.}
+	\label{fig:ent.4b}
+\end{figure}
+
+According to the decoupling condition after \eqref{ent.4.7}, the diary can be recovered from the radiation $E$ and $D$ if the remaining black hole $B'$ is not correlated with $R$. Here $\rho_R=\mathbf 1/d_M$, and $\rho_{B'}=\mathbf 1/d_{B'}$ exactly, because $MB$ enters \eqref{ent.4.10} in a completely mixed state. We model the dynamics by a Haar-random unitary $V$ and average over it, as for \eqref{ent.2.1},
+\begin{equation}
+	\int\dif V\operatorname{Tr}\rho_{RB'}^2=\frac1{d^2-1}\Bigl[\frac{d\,d_D-d_{B'}}{d_M}+\frac{(d\,d_{B'}-d_D)\,d_M}d\Bigr] \:. \label{ent.4.11}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We take two copies of the system and write $\mathsf S_X$ for the operator that exchanges the two copies of the factor $X$, so that $\operatorname{Tr}\rho_X^2=\langle\mathsf S_X\rangle$ in the doubled state. Applying this to $X=RB'$ and moving $V$ from the state to the operator gives
+		\begin{equation*}
+			\operatorname{Tr}\rho_{RB'}^2=\langle\mathsf S_R\,G_V\rangle \:, \qquad G_V=(V^\dagger\otimes V^\dagger)\,\mathsf S_{B'}\,(V\otimes V) \:,
+		\end{equation*}
+		where now the expectation value is taken in two copies of the maximally entangled state of $RE$ with $MB$. The average $G=\int\dif V\,G_V$ commutes with $U\otimes U$ for every unitary $U$ on $MB$, since $VU$ is as likely as $V$. The only such operators are combinations of $\mathbf 1$ and $\mathsf S_{MB}$,
+		\begin{equation*}
+			G=a\,\mathbf 1+b\,\mathsf S_{MB} \:.
+		\end{equation*}
+		Two traces fix $a$ and $b$. Since $V\otimes V$ commutes with the exchange of everything, $\mathsf S_{MB}$ becomes $\mathsf S_{B'}\mathsf S_D$ behind $V$. Taking the traces of $G$ and of $G\,\mathsf S_{MB}$, we therefore find
+		\begin{align*}
+			\operatorname{Tr}G&=a\,d^2+b\,d=\operatorname{Tr}\mathsf S_{B'}\cdot\operatorname{Tr}\mathbf 1_{DD}=d_{B'}\,d_D^2 \:,\\
+			\operatorname{Tr}(G\,\mathsf S_{MB})&=a\,d+b\,d^2=\operatorname{Tr}\mathbf 1_{B'B'}\cdot\operatorname{Tr}\mathsf S_D=d_{B'}^2\,d_D \:.
+		\end{align*}
+		With $d=d_{B'}d_D$ the solution is
+		\begin{equation*}
+			a=\frac{d\,d_D-d_{B'}}{d^2-1} \:, \qquad b=\frac{d\,d_{B'}-d_D}{d^2-1} \:.
+		\end{equation*}
+		In the doubled state $\langle\mathsf S_R\rangle=1/d_M$, and $\langle\mathsf S_R\mathsf S_{MB}\rangle$ is the purity of $RMB$, which equals that of $E$, namely $1/d_B=d_M/d$. Inserting these two values into $\langle\mathsf S_R\,G\rangle$ gives
+		\begin{equation*}
+			\int\dif V\operatorname{Tr}\rho_{RB'}^2=\frac a{d_M}+\frac{b\,d_M}d=\frac1{d^2-1}\Bigl[\frac{d\,d_D-d_{B'}}{d_M}+\frac{(d\,d_{B'}-d_D)\,d_M}d\Bigr] \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The product $\rho_R\otimes\rho_{B'}$ has the purity $1/d_Md_{B'}$, and the difference between \eqref{ent.4.11} and this number measures how far $\rho_{RB'}$ is from the product. Applying the Cauchy--Schwarz inequality to the eigenvalues of $\rho_{RB'}-\rho_R\otimes\rho_{B'}$ bounds its \textbf{trace norm},
+\begin{equation}
+	\int\dif V\,\Bigl\lVert\rho_{RB'}-\rho_R\otimes\rho_{B'}\Bigr\rVert_1^2\le\frac{(d_M^2-1)(d_{B'}^2-1)}{d^2-1}\le\frac{d_M^2}{d_D^2} \:, \label{ent.4.12}
+\end{equation}
+where $\lVert X\rVert_1$ is the sum of the absolute values of the eigenvalues of $X$. Two states that are close in this sense give nearly the same result for every measurement. A small right-hand side therefore means that $\lvert\Psi\rangle$ is close to a state with a product $\rho_{RB'}$, for which the decoupling condition gives a unitary operator on $E$ and $D$ that recovers the diary, and this operator does the same for $\lvert\Psi\rangle$ with a small error. The estimate is that of Hayden and Preskill.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Let $\Delta=\rho_{RB'}-\mathbf 1/d_Md_{B'}$. Since $\operatorname{Tr}\rho_{RB'}=1$,
+		\begin{equation*}
+			\operatorname{Tr}\Delta^2=\operatorname{Tr}\rho_{RB'}^2-\frac1{d_Md_{B'}} \:.
+		\end{equation*}
+		We average with \eqref{ent.4.11} and use $d=d_{B'}d_D$,
+		\begin{equation*}
+			\int\dif V\operatorname{Tr}\Delta^2=\frac{(d_M^2-1)(d_{B'}^2-1)}{d_Md_{B'}\,(d^2-1)} \:.
+		\end{equation*}
+		For the $n_\Delta=d_Md_{B'}$ eigenvalues $\lambda_i$ of $\Delta$ the Cauchy--Schwarz inequality gives $\bigl(\sum_i\lvert\lambda_i\rvert\bigr)^2\le n_\Delta\sum_i\lambda_i^2$, so
+		\begin{equation*}
+			\int\dif V\,\lVert\Delta\rVert_1^2\le\frac{(d_M^2-1)(d_{B'}^2-1)}{d^2-1}\le\frac{d_M^2\,d_{B'}^2}{d_{B'}^2\,d_D^2}=\frac{d_M^2}{d_D^2} \:,
+		\end{equation*}
+		where the last step uses $(d_{B'}^2-1)/(d^2-1)\le d_{B'}^2/d^2$. \qedhere
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The diary is therefore recovered as soon as $d_D\gg d_M$. A diary of $k$ two-state quanta has $d_M=2^k$, and after $k+s$ such quanta have come out the right-hand side of \eqref{ent.4.12} is $2^{-2s}$. A few more quanta than the diary contained are enough, however large the black hole is. Its size has dropped out because $E$ is already in the hands of the observer, and the few new quanta complete a code whose larger part was there before. For a young black hole, which is not yet entangled with radiation, this is not so, and Hayden and Preskill found that nothing can then be learned about the diary until about half of the black hole has evaporated.
+
+The average over $V$ assumes that the black hole has mixed the diary with all its states before the quanta $D$ leave. A real black hole needs some time for this, the scrambling time. Hayden and Preskill suggested that it is of the order of $r_{\rm S}\ln(r_{\rm S}/l_{\rm P})$ for the Schwarzschild radius $r_{\rm S}$ and the Planck length $l_{\rm P}$, which like \eqref{15.6.26} grows only with the logarithm of the size. How fast a black hole mixes its states, and what this means in the bulk, is the subject of section~\hyperref[sec:ent.5]{\ref*{sec:ent.5}}.

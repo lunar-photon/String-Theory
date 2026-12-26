@@ -1,0 +1,75 @@
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+
+\begin{exercise}[The vacuum energy of a string without supersymmetry]\label{ex:7.1}
+A closed string theory in $d>2$ flat dimensions has spacetime fermions, so that in \eqref{7.3.8b} the sum is replaced by
+\begin{equation*}
+\Sigma(\tau,\bar\tau)=\sum_{i\in\mathscr H^\perp}(-1)^{\mathbf F_i}q^{h_i-1}\bar q^{\tilde h_i-1}\:,\qquad h_i,\tilde h_i\ge0\:,\qquad h_i-\tilde h_i\in\mathds Z\:,
+\end{equation*}
+where $\mathbf F$ is the spacetime fermion number, and the amplitude is modular invariant. The states with $h=\tilde h$ are physical, and there is no tachyon among them.
+\begin{enumerate}
+\item[(a)] Find how $\Sigma$ transforms under $\tau\to-1/\tau$. Which weights $(h,\tilde h)$ are possible for a term of $\Sigma$ that grows as $\tau_2\to\infty$? Is the vacuum amplitude finite if the integral over $\tau_1$ is done first for $\tau_2>1$?
+\item[(b)] Suppose that
+\begin{equation*}
+\Sigma=\sum_{i,j}M_{ij}\,f_i(\tau)\,\overline{\tilde f_j(\tau)}\:,\qquad f_i=q^{h_i-1}\sum_{n=0}^\infty a_{i,n}q^n\:,\qquad f_i(-1/\tau)=(-\mi\tau)^{1-d/2}\sum_jS_{ij}f_j(\tau)
+\end{equation*}
+with finitely many linearly independent functions $f_i$ and a unitary matrix $S$, and that the same holds for the $\tilde f_j$ with a unitary matrix $\tilde S$. Show that $\Sigma=0$ if it contains no term with $h<1$, and also if it contains no term with $\tilde h<1$. Which states must a theory with a nonzero vacuum energy therefore contain, and are they physical?
+\item[(c)] From here on let $d=4$. In a heterotic string (Chapter~\ref{cha:11}) the graviton is obtained by applying $\alpha_{-1}^i$ to a state with $h=0$ and $\tilde h=1$. Let $N$ be the number of bosons minus the number of fermions with these two weights, and let there be no other term with $h+\tilde h<2$ in $\Sigma$. Express
+\begin{equation*}
+g(\tau_2)=\int_{-1/2}^{1/2}\dif\tau_1\,\Sigma(\tau,\bar\tau)
+\end{equation*}
+through the masses of the physical states. Show that for small $\tau_2$ the neighborhood of $\tau_1=0$ contributes $N\bigl[-\tfrac16(2\pi)^4+(2\pi)^3\tau_2\bigr]$ to $g$, and that the neighborhoods of all rational $\tau_1$ together contribute $-240N+48\pi N\tau_2$.
+\item[(d)] A modular invariant function $H(\tau,\bar\tau)$ that is bounded on $F_0$ satisfies
+\begin{equation*}
+\lim_{\tau_2\to0}\int_{-1/2}^{1/2}\dif\tau_1\,H=\frac3\pi\int_{F_0}\frac{\dif\tau_1\dif\tau_2}{\tau_2^2}\,H\:.
+\end{equation*}
+Show that
+\begin{equation*}
+\int_{F_0}\frac{\dif\tau_1\dif\tau_2}{\tau_2^2}\,\frac{\Sigma}{\tau_2}=\frac\pi3\lim_{\tau_2\to0}\Bigl[\frac{g(\tau_2)+240N}{\tau_2}-48\pi N\Bigr]\:.
+\end{equation*}
+\item[(e)] The numbers $n_{\rm B}(m)$ and $n_{\rm F}(m)$ of bosons and fermions of mass $m$ grow exponentially with $m$. Can $n_{\rm B}(m)-n_{\rm F}(m)$ keep one sign at large $m$ if it is nonzero for infinitely many masses?
+\item[(f)] The first two terms in the expansion of $g$ in $\tau_2$ define regulated values of $\sum_m(n_{\rm B}-n_{\rm F})$ and $\sum_m(n_{\rm B}-n_{\rm F})\,m^2$. Find both, and express the vacuum energy density $\rho_0$ through $N$ and the second one. Compare with the divergences of the sum of the field theory amplitudes \eqref{7.3.9} over the physical states.
+\end{enumerate}
+Dienes showed that bosons and fermions cancel on average over neighboring mass levels in a theory without tachyons, which he called misaligned supersymmetry.\footnote{K. R. Dienes, Nucl. Phys. B429 (1994) 533, arXiv:hep-th/9402006.} Angelantonj, Cardella, Elitzur and Rabinovici related the vacuum energy to the physical states of theories in which no term of $\Sigma$ grows as $\tau_2\to\infty$, and discussed heterotic strings, where such terms appear.\footnote{C. Angelantonj, M. Cardella, S. Elitzur and E. Rabinovici, JHEP 02 (2011) 024, arXiv:1012.5091.} Abel and Dienes wrote the one-loop Higgs mass of a string theory as a supertrace over its physical states.\footnote{S. Abel and K. R. Dienes, Phys. Rev. D104 (2021) 126032, arXiv:2106.04622.}
+\end{exercise}
+
+\begin{exercise}[Is there pure gravity in three dimensions?]\label{ex:7.2}
+Consider a unitary CFT with $c=\tilde c$, a discrete spectrum, a unique state with $L_0=\tilde L_0=0$ and a modular invariant partition function. Let $\Delta=L_0+\tilde L_0$, let $\Delta_1>0$ be its smallest nonzero value, and set
+\begin{equation*}
+Z(\beta)=\operatorname{Tr}\me^{-\beta E}\:,\qquad E=\Delta-\frac{c}{12}\:,
+\end{equation*}
+which is \eqref{7.2.28} at $\tau=\mi\beta/2\pi$ for bosonic states.
+\begin{enumerate}
+\item[(a)] Show that $(\beta\,\partial_\beta)^NZ(\beta)$ vanishes at $\beta=2\pi$ for every odd $N$.
+\item[(b)] Show that $\Delta_1\le c/6+3/2\pi$.
+\item[(c)] A CFT of this kind can be dual to gravity in AdS$_3$ with radius $L$ and Newton constant $G$, where $c=3L/2G$. A particle of mass $m\gg1/L$ at rest is a state with $\Delta\approx mL$, and a black hole without rotation has $ML=\Delta-c/12\ge0$. Which bound does (b) place on the lightest massive state at large $c$, and how does it compare with the lightest black hole?
+\item[(d)] Now let $c=24k$ with a positive integer $k$, and let $Z=Z_k(\tau)\,\overline{Z_k(\tau)}$ with a holomorphic $Z_k$. Pure gravity would mean that the holomorphic states of weight $L_0\le k$ are only the Virasoro descendants of the vacuum. A holomorphic function that is invariant under $SL(2,\mathds Z)$ and has a pole of finite order at $q=0$ is a polynomial in
+\begin{equation*}
+j=32\,\frac{(\vartheta_{00}^8+\vartheta_{01}^8+\vartheta_{10}^8)^3}{(\vartheta_{00}\,\vartheta_{01}\,\vartheta_{10})^8}=q^{-1}+744+196884\,q+21493760\,q^2+\dots\:,
+\end{equation*}
+where $\vartheta_{ab}=\vartheta_{ab}(0,\tau)$. Show that $Z_k$ is unique, and find $Z_1$ and $Z_2$ up to the order $q$.
+\item[(e)] How many holomorphic primary fields of weight $k+1$ are there for $k=1,2$? Compare the logarithm of this number with the entropy $2\pi\sqrt{c\,(L_0-c/24)/6}$ of the corresponding black hole.
+\item[(f)] Which is the smallest $\Delta$ of a primary state that is excited on both sides, $L_0,\tilde L_0>0$, in these theories? Compare with (b) and (c).
+\end{enumerate}
+Hellerman obtained the bound of (b) and sharpened it to $\Delta_1\leq c/6+0.474$ for the lightest primary field when $c>1$, using only unitarity and modular invariance.\footnote{S. Hellerman, JHEP 08 (2011) 130, arXiv:0902.2790.} Witten proposed the theories of (d) as the duals of pure gravity,\footnote{E. Witten, ``Three-dimensional gravity revisited'', arXiv:0706.3359.} and Gaberdiel gave evidence that they do not exist for $k\ge42$.\footnote{M. R. Gaberdiel, JHEP 11 (2007) 087, arXiv:0707.4073.}
+\end{exercise}
+
+\begin{exercise}[The closed string inside an open string loop]\label{ex:7.3}
+Attach open string tachyons, with vertex operators $\me^{\mi k_i\cdot X}$ and $\alpha'k_i^2=1$, to the cylinder of the oriented theory. Some sit at points $\sigma^2_i$ of the boundary $\sigma^1=0$ and carry the total momentum $K$. The others sit on the boundary $\sigma^1=\pi$. The amplitude is proportional to
+\begin{equation*}
+\int_0^\infty\frac{\dif t}{2t}\,(8\pi^2\alpha't)^{-13}\,\eta(\mi t)^{-24}\prod_i\int_0^{2\pi t}\dif\sigma^2_i\;\Bigl\langle\prod_j\me^{\mi k_j\cdot X}\Bigr\rangle \:,
+\end{equation*}
+where the correlator is normalized to one in the absence of vertex operators and each operator is renormalized using the distance along the boundary.
+\begin{enumerate}
+\item[(a)] Find the Green's function between two points on the same boundary and on opposite boundaries, written with theta functions of modulus $\mi/t$. Terms that drop out by momentum conservation may be omitted.
+\item[(b)] Find the leading behaviour of the integrand as $t\to0$ at fixed $x_i=\sigma^2_i/2\pi t$.
+\item[(c)] At which values of $K^2$ can the amplitude have poles, and what do they correspond to?
+\item[(d)] Suppose instead that there are $D$ spacetime dimensions and $D'$ sets of transverse oscillators, with the open string tachyon still at $\alpha'm^2=-1$, so that $(8\pi^2\alpha't)^{-13}\eta(\mi t)^{-24}$ becomes
+\begin{equation*}
+(8\pi^2\alpha't)^{-D/2}\,\me^{2\pi t}\prod_{n=1}^\infty\bigl(1-\me^{-2\pi nt}\bigr)^{-D'}\:.
+\end{equation*}
+Show that the singularities in $K^2$ are poles only if $D=26$ and $D'=24$.
+\item[(e)] Show that the residue of the lowest pole is a product of two factors, one for each boundary. Which amplitude is each factor?
+\end{enumerate}
+The argument of (d) is how the dimension $26$ was first found.\footnote{Parts (a) to (d) extend J. Polchinski, \emph{String Theory}, vol.~1, problems 7.7, 7.8 and 7.11.} The same cylinder without vertex operators, with boundaries on a D-instanton, fixes the normalization of D-instanton amplitudes,\footnote{A. Sen, ``Normalization of D-instanton amplitudes'', arXiv:2101.08566.} and in noncommutative field theory the singularities of nonplanar loops at small momentum can be read as closed string exchange of this kind.\footnote{M. Van Raamsdonk and N. Seiberg, JHEP 03 (2000) 035, arXiv:hep-th/0002186.}
+\end{exercise}

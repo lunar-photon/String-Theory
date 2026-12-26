@@ -1,0 +1,71 @@
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+
+\begin{exercise}[What four tachyons know about the spectrum]\label{ex:6.1}
+The residue of the four-tachyon amplitude at a massive pole is a polynomial in $x=\cos\theta$, where $\theta$ is the scattering angle in the center-of-mass frame. In $D$ spacetime dimensions an intermediate particle of spin $J$ contributes a multiple of the Gegenbauer polynomial $P_J$ of degree $J$, here normalized to leading coefficient 1:
+\begin{equation*}
+P_0=1\:,\quad P_1=x\:,\quad P_{J+1}=x\,P_J-\frac{J(J+D-4)}{(2J+D-5)(2J+D-3)}\,P_{J-1}\:.
+\end{equation*}
+Unitarity requires every coefficient to be non-negative. For the open string the pole of level $N$ is at $\alpha's=N-1$. In (c) to (f) its residue is that of $I(s,t)$, \eqref{6.4.10}, which belongs to one cyclic order of the Chan-Paton factors, with the overall sign that makes the coefficient of $P_N$ positive.
+\begin{enumerate}
+\item[(a)] A state of level 2 has the boundary vertex operator $g\,e_{\mu\nu}\,\bno\dot X^\mu\dot X^\nu\me^{\mi k\cdot X}\bno$, with $\dot X^\mu=\partial_yX^\mu$, $e_{\mu\nu}=e_{\nu\mu}$, $k^\mu e_{\mu\nu}=0$, $e^\mu{}_\mu=0$ and $e_{\mu\nu}e^{\mu\nu}=1$. Find its disk amplitude with two tachyons, without Chan-Paton factors.
+\item[(b)] In $D=26$ these states are the only physical states of level 2 that are not null. Determine $\lvert g\rvert$ in terms of $g_{\mathrm o}$ from unitarity of the four-tachyon amplitude.
+\item[(c)] Expand the residues of the levels $N=3$ and $N=4$ in the $P_J$. For which $D$ is each level consistent with unitarity?
+\item[(d)] Find the representations of $SO(25)$ formed by the open string states of level 3. Which of them can decay into two tachyons, and how is this seen in (c) at $D=26$?
+\item[(e)] Show that the residue of the closed string amplitude \eqref{6.6.4} at $\alpha's=4(N-1)$ is, up to a positive constant, the square of the open string residue of level $N$ at the same $x$. For which $D$ are the closed string levels $N=2$ and $N=3$ consistent with unitarity?
+\item[(f)] Compare (e) with (c). How can a closed string residue have positive coefficients in a dimension in which the open string has states of negative norm?
+\end{enumerate}
+The signs of these coefficients at all levels, for open and closed strings, are studied through contour integral representations of the coefficients.\footnote{N. Arkani-Hamed, L. Eberhardt, Y.-t. Huang and S. Mizera, JHEP 02 (2022) 197, arXiv:2201.11575.}
+\end{exercise}
+
+\begin{exercise}[Closed strings from open strings]\label{ex:6.2}
+For five open string tachyons on the disk set $a_{ij}=2\alpha'k_i\cdot k_j$, put $y_1=0$, $y_4=1$, $y_5\to\infty$, and define for an ordering $\sigma$ of the vertex operators along the boundary
+\begin{equation*}
+A(\sigma)=\int_\sigma\dif y_2\,\dif y_3\prod_{1\leq i<j\leq4}\lvert y_i-y_j\rvert^{a_{ij}}\:,
+\end{equation*}
+where the integral runs over the positions $y_2,y_3$ that have this ordering. The momenta are such that the integrals converge.
+\begin{enumerate}
+\item[(a)] Without evaluating any integral, find a linear relation with complex coefficients between $A(21345)$, $A(12345)$, $A(13245)$ and $A(13425)$.
+\item[(b)] Deduce that
+\begin{equation*}
+\sin(\pi a_{25})\,A(21345)=\sin\pi(a_{23}+a_{24})\,A(12345)+\sin(\pi a_{24})\,A(13245)\:.
+\end{equation*}
+How many of the color-ordered amplitudes are linearly independent?
+\item[(c)] The relation of (a) holds in the same form for the color-ordered amplitudes of massless vectors. Which relations between tree amplitudes of gauge theory follow as $\alpha'\to0$, from its real and imaginary parts at lowest order?
+\item[(d)] Five closed string tachyons with momenta $2k_i$ lead to
+\begin{equation*}
+M=\int\dif^2z_2\,\dif^2z_3\prod_{1\leq i<j\leq4}\lvert z_i-z_j\rvert^{2a_{ij}}\:,
+\end{equation*}
+with $z_1=0$, $z_4=1$. Show that, up to a constant that does not depend on the momenta,
+\begin{equation*}
+M=\sin(\pi a_{12})\sin(\pi a_{34})\,A(12345)\,A(21435)+(2\leftrightarrow3)\:.
+\end{equation*}
+\item[(e)] For massless states, with $s_{ij}=k_i\cdot k_j$ and $A(\sigma)$ now the tree amplitudes of gauge theory, the limit $\alpha'\to0$ of (d) suggests
+\begin{equation*}
+\mathcal M=s_{12}s_{34}\,A(12345)\,A(21435)+s_{13}s_{24}\,A(13245)\,A(31425)\:.
+\end{equation*}
+Show that $\mathcal M$ is unchanged under every exchange of the five particles, and that it has at most simple poles in each $s_{ij}$. Which massless particles of the closed string can it describe?
+\end{enumerate}
+The relations of (c) were conjectured by Bern, Carrasco and Johansson and follow in this way from string theory.\footnote{N. E. J. Bjerrum-Bohr, P. H. Damgaard and P. Vanhove, Phys. Rev. Lett. 103 (2009) 161602, arXiv:0907.1425.} The expression for $\mathcal M$ extends to any number of particles and relates gravity to two copies of gauge theory.\footnote{N. E. J. Bjerrum-Bohr, P. H. Damgaard, T. S\o ndergaard and P. Vanhove, ``The momentum kernel of gauge and gravity theories'', arXiv:1010.3933.}
+\end{exercise}
+
+\begin{exercise}[The decay of a highly excited string]\label{ex:6.3}
+Take the open string in $D=26$ and write $X^\mu=2X_L^\mu$ on the boundary, with $X_L^\mu(z)X_L^\nu(w)\sim-\frac{\alpha'}2\eta^{\mu\nu}\ln(z-w)$ and $\alpha_m^\mu=(2/\alpha')^{1/2}\oint\frac{\dif z}{2\pi}z^m\partial X_L^\mu$. Choose vectors with $k^2=0$, $e\cdot k=0$, $e\cdot e=0$, $e\cdot e^*=1$, and a momentum $p^\mu$ with $\alpha'p^2=1$ and $2\alpha'k\cdot p=1$. The DDF operators are
+\begin{equation*}
+A_{-n}=\Bigl(\frac2{\alpha'}\Bigr)^{1/2}\oint\frac{\dif z}{2\pi}\;e\cdot\partial X_L(z)\,\me^{-2\mi nk\cdot X_L(z)}\:,
+\end{equation*}
+and $A_n$ is the same integral for $e^*$ with $n$ replaced by $-n$. As shown in section~\hyperref[sec:8.2]{8.2}, they commute with all $L_m$ and obey $[A_m,A_n^\dagger]=m\,\delta_{mn}$ for $m,n>0$.
+\begin{enumerate}
+\item[(a)] Write $A_{-1}|0;p\rangle$ and $A_{-2}|0;p\rangle$ in terms of oscillators. Give their momenta and masses.
+\item[(b)] Let $\lvert\psi\rangle=\prod_nA_{-n}^{N_n}\lvert0;p\rangle$, of level $N=\sum_nnN_n$. Find its norm relative to that of $\lvert0;p\rangle$.
+\item[(c)] The disk amplitude of $\lvert\psi\rangle$ with two tachyons of momenta $k_1$ and $k_2$ is, up to a constant, $\langle0;-k_2\rvert\,\bno\me^{\mi k_1\cdot X(y=1)}\bno\,\lvert\psi\rangle$. Show that it is obtained from the oscillator form of $\lvert\psi\rangle$ by replacing every $\alpha_{-m}^\mu$ by $-(2\alpha')^{1/2}k_1^\mu$.
+\item[(d)] Show that the amplitude is a product $\prod_nF_n^{N_n}$ of one factor for each DDF operator, with
+\begin{equation*}
+F_n\propto e\cdot(k_1-a\,p)\,\frac{\Gamma(n+na)}{\Gamma(n)\,\Gamma(1+na)}\:,\qquad a=2\alpha'k\cdot k_1\:.
+\end{equation*}
+What happens to it under $e^\mu\to e^\mu+\lambda k^\mu$?
+\item[(e)] Go to the rest frame of the decaying state, with $e^\mu$ spatial and transverse to the spatial direction of $k^\mu$, and let $\theta$ be the angle between that direction and the momentum of the first outgoing tachyon. Express $a$ and $\lvert e\cdot k_1\rvert$ through $N$ and $\theta$.
+\item[(f)] Compare the dependence on $\theta$ of the decay of $A_{-1}^N\lvert0;p\rangle$ and of $A_{-N}\lvert0;p\rangle$, which have the same mass. For each find the angles at which the amplitude vanishes and describe its shape at large $N$.
+\end{enumerate}
+The irregular dependence of such amplitudes on the state has been read as a sign of chaos,\footnote{D. J. Gross and V. Rosenhaus, JHEP 05 (2021) 048, arXiv:2103.15301.} and the spacings of their peaks have been compared with those of random matrices.\footnote{M. Bianchi, M. Firrotta, J. Sonnenschein and D. Weissman, arXiv:2207.13112.}
+\end{exercise}

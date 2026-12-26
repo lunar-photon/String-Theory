@@ -91,7 +91,7 @@ Physical quantities cannot depend on this choice. We have traded a less symmetri
 
 The action must have the same value for all inertial observers and may depend only on the path itself. The proper time, which a clock moving with the particle shows, has both properties. The simplest Poincaré-invariant action that does not depend on the parameterization is therefore proportional to the proper time along the worldline:
 \begin{equation}
-	S_{\mathrm{pp}}=-m \int \dif\tau\:(-\dot{X}^\mu \dot{X}_\mu)^{1/2}
+	S_{\mathrm{pp}}=-m \int \dif\tau\:(-\dot{X}^\mu \dot{X}_\mu)^{1/2} \label{1:pp}
 \end{equation}
 where $\dot{X}^\mu=\frac{\partial X^\mu}{\partial \tau}$. Under $\tau\to\tau^\prime(\tau)$ we have $\dif\tau^\prime\,(-\partial_{\tau^\prime}X^\mu\partial_{\tau^\prime}X_\mu)^{1/2}=\dif\tau\,(-\partial_\tau X^\mu\partial_\tau X_\mu)^{1/2}$. Other invariants, such as those built from the acceleration, contain more derivatives. The variation of the action is
 \begin{equation}
@@ -99,11 +99,11 @@ where $\dot{X}^\mu=\frac{\partial X^\mu}{\partial \tau}$. Under $\tau\to\tau^\pr
 \end{equation}
 so after an integration by parts
 \begin{equation}
-	\delta S_{\mathrm{pp}}=-m \int \dif\tau\: \dot{u}_\mu \delta X^\mu
+	\delta S_{\mathrm{pp}}=-m \int \dif\tau\: \dot{u}_\mu \delta X^\mu \label{1:ppeom}
 \end{equation}
 where
 \begin{equation}
-	u^\mu=\dot{X}^\mu (-\dot{X}^\nu \dot{X}_\nu)^{-1/2}
+	u^\mu=\dot{X}^\mu (-\dot{X}^\nu \dot{X}_\nu)^{-1/2} \label{1:u}
 \end{equation}
 is the $D$-velocity, normalized to $u^\mu u_\mu=-1$. Thus, the equation of motion $\dot{u}^\mu=0$ describes free motion, a straight line in spacetime.
 
@@ -195,7 +195,7 @@ $S_{\mathrm{pp}}^\prime$ can handle massless particles, whereas $S_{\mathrm{pp}}
 
 A one-dimensional object sweeps out a two-dimensional worldsheet, described by functions $X^\mu(\tau, \sigma)$ of two parameters. At fixed $\tau$, the parameter $\sigma$ labels the points along the string, and $\tau$ labels the stages of its motion. Figure~\ref{fig:1.2a} shows how a grid of constant $\tau$ and $\sigma$ is drawn on the worldsheet by these functions. We still insist that the action depends only on the embedding in spacetime, not on the parameterization. We will see that a consistent relativistic quantum theory requires this. The area of the worldsheet is for a surface what the proper time is for a worldline. The simplest action is therefore the Nambu-Goto action, which is proportional to this area. To express it in terms of $X^\mu$, we introduce the induced metric $h_{ab}$, where $a,b$ range over $(\tau, \sigma)$:
 \begin{equation}
-	h_{ab}\equiv\pdv{X^{\mu}}{x^a}\pdv{X^{\nu}}{x^b}\eta_{\mu\nu}=\partial_a X^\mu\partial_b X_\mu
+	h_{ab}\equiv\pdv{X^{\mu}}{x^a}\pdv{X^{\nu}}{x^b}\eta_{\mu\nu}=\partial_a X^\mu\partial_b X_\mu \label{1:hab}
 \end{equation}
 It gives the spacetime distance between neighboring points of the worldsheet, $\dif s^2=h_{ab}\,\dif x^a\dif x^b$ with $x^a=(\tau,\sigma)$. A small parallelogram with the sides $\partial_\tau X^\mu\dif\tau$ and $\partial_\sigma X^\mu\dif\sigma$ has the area $(-\det h_{ab})^{1/2}\dif\tau\dif\sigma$, where the sign is due to the timelike direction. The Nambu-Goto action is
 \begin{subequations} \label{1.2.9} % 
@@ -206,7 +206,7 @@ It gives the spacetime distance between neighboring points of the worldsheet, $\
 \end{subequations}
 where $M$ represents the worldsheet. The constant $\alpha^\prime$ has the dimension $[\alpha^\prime]=\text{length}^2$, because the action is dimensionless for $\hbar=1$, and $\alpha^{\prime1/2}$ sets the size of a typical string. It is called the Regge slope, a name that comes from the relation between the spin and the mass of string states in Section~\ref{sec:1.3}. The relationship between the string tension $T$ and the Regge slope is:
 \begin{equation}
-	T=\frac{1}{2\pi\alpha^\prime}
+	T=\frac{1}{2\pi\alpha^\prime} \label{1:T}
 \end{equation}
 The tension is the energy per unit length. For a string at rest, stretched over a length $\ell$ along $X^1$, with $\tau=X^0$ and $\sigma=X^1$, the induced metric is $h_{ab}=\operatorname{diag}(-1,1)$ and
 \begin{equation*}
@@ -225,7 +225,7 @@ Now consider the symmetries of this action. The transformations of $X^\mu(\tau, 
 \begin{enumerate}
 	\item Isometry group of flat spacetime ($D$-dimensional Poincaré group): 
 	\begin{equation}
-		X^{\prime \mu}(\tau,\sigma)=\Lambda^{\mu}{}_{\nu} \,X^\nu(\tau,\sigma)+a^\mu.
+		X^{\prime \mu}(\tau,\sigma)=\Lambda^{\mu}{}_{\nu} \,X^\nu(\tau,\sigma)+a^\mu. \label{1:poin}
 	\end{equation} 
 	\item Two-dimensional coordinate invariance (called diffeomorphism invariance, abbreviated as diff): 
 	\begin{equation}
@@ -256,11 +256,11 @@ To see the equivalence with $S_{\mathrm{NG}}$, we eliminate the metric by its eq
 \end{align}
 where we used the variation of a determinant, which follows from $\ln\lvert\gamma\rvert=\operatorname{tr}\ln\lvert\gamma_{ab}\rvert$:
 \begin{equation}
-	\delta\gamma=\gamma \gamma^{ab}\delta\gamma_{ab}=-\gamma \gamma_{ab}\delta\gamma^{ab}
+	\delta\gamma=\gamma \gamma^{ab}\delta\gamma_{ab}=-\gamma \gamma_{ab}\delta\gamma^{ab} \label{1:dgam}
 \end{equation}
 The condition $\delta_\gamma S_{\mathrm{P}}[X,\gamma]=0$ implies:
 \begin{equation}
-	h_{ab}=\tfrac{1}{2}\gamma_{ab}\gamma^{cd}h_{cd}
+	h_{ab}=\tfrac{1}{2}\gamma_{ab}\gamma^{cd}h_{cd} \label{1:gh}
 \end{equation}
 The scalar $\gamma^{cd}h_{cd}$ on the right is still unknown. It drops out if we compare the determinants of the two sides. Since these are $2\times2$ matrices, $h=\det h_{ab}$ satisfies $(-h)^{1/2}=\frac12\gamma^{cd}h_{cd}(-\gamma)^{1/2}$. Dividing both sides by $(-h)^{1/2}$:
 \begin{equation}
@@ -293,7 +293,7 @@ $S_{\mathrm{P}}$ has the following symmetries:
 	\item Two-dimensional Weyl invariance: 
 	\begin{align}
 		X^{\prime \mu}(\tau,\sigma)&=X^{\mu}(\tau,\sigma)  \nonumber \\
-		\gamma^\prime_{ab}(\tau,\sigma)&=\mathrm{exp}[2\omega(\tau,\sigma)]\gamma_{ab}(\tau,\sigma)
+		\gamma^\prime_{ab}(\tau,\sigma)&=\mathrm{exp}[2\omega(\tau,\sigma)]\gamma_{ab}(\tau,\sigma) \label{1:weyl}
 	\end{align}
 \end{enumerate}
 A Weyl transformation changes the lengths near each point of the worldsheet, $\dif s\to\me^{\omega}\dif s$, but not the angles. It is not a change of coordinates, since only the metric changes and the $X^\mu$ do not. The action $S_{\rm P}$ is invariant because $(-\gamma)^{1/2}\to\me^{2\omega}(-\gamma)^{1/2}$ and $\gamma^{ab}\to\me^{-2\omega}\gamma^{ab}$. This happens only in two dimensions. For an object with $p$ spatial dimensions $(-\gamma)^{1/2}\to\me^{(p+1)\omega}(-\gamma)^{1/2}$, so among extended objects the symmetry is special to strings, with $p=1$.
@@ -312,7 +312,7 @@ Weyl invariance, the local scaling of the worldsheet metric, has no counterpart 
 
 The variation of the action with respect to the metric gives the energy-momentum tensor:
 \begin{equation}
-	T^{ab}(\tau,\sigma)=-4\pi(-\gamma)^{-1/2}\frac{\delta}{\delta\gamma_{ab}}S_{\mathrm{P}}=-\frac{1}{\alpha^\prime}\bigl(\partial^a X^\mu \partial^b X_\mu-\tfrac{1}{2}\gamma^{ab}\partial_c X^\mu \partial^c X_\mu\bigr)
+	T^{ab}(\tau,\sigma)=-4\pi(-\gamma)^{-1/2}\frac{\delta}{\delta\gamma_{ab}}S_{\mathrm{P}}=-\frac{1}{\alpha^\prime}\bigl(\partial^a X^\mu \partial^b X_\mu-\tfrac{1}{2}\gamma^{ab}\partial_c X^\mu \partial^c X_\mu\bigr) \label{1:Tab}
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
@@ -389,7 +389,7 @@ The variations at the ends of the string are independent of those in the interio
 		\begin{remark}
 			This boundary condition is invariant under Poincaré transformations:
 			\begin{align*}
-				n^a\partial_{a}X^{\prime\mu}=n^a\partial_{a} (\Lambda^{\mu}{}_{\nu}X^{\nu}+b^{\mu})= \Lambda^{\mu}{}_{\nu}\underbrace{n^a\partial_{a}X^{\nu}}_{=0}=0
+				n^a\partial_{a}X^{\prime\mu}=n^a\partial_{a} (\Lambda^{\mu}{}_{\nu}X^{\nu}+b^{\mu})= \Lambda^{\mu}{}_{\nu}\underbrace{n^a\partial_{a}X^{\nu}}_{\mathclap{=0}}=0
 			\end{align*}
 		\end{remark}
 	\end{tcolorbox}
@@ -536,7 +536,7 @@ In this section we find the spectrum of the open string, and in the next that of
 
 We introduce light-cone coordinates in spacetime,
 \begin{equation}
-	x^{\pm}=2^{-1 / 2}\left(x^{0} \pm x^{1}\right), \quad x^{i},\quad  i=2, \ldots, D-1
+	x^{\pm}=2^{-1 / 2}\left(x^{0} \pm x^{1}\right), \quad x^{i},\quad  i=2, \ldots, D-1 \label{1:xpm}
 \end{equation}
 We write $x^\mu$ for the spacetime coordinates and $X^\mu(\tau, \sigma)$ for the corresponding fields on the worldsheet. In these coordinates the metric is
 \begin{subequations} \label{1.3.2} %
@@ -704,9 +704,9 @@ The gauge condition (\ref{1.3.8c}) can be solved for $\gamma_{\tau\tau}(\tau, \s
 	\begin{proof}
 				We insert the inverse metric into the Polyakov action (\ref{1.2.13}), with $(-\gamma)^{1/2}=1$:
 		\begin{align*}
-			L=-\frac{1}{4 \pi \alpha^{\prime}} \int_{0}^{\ell} \dif\sigma \:\Bigl[-\gamma_{\sigma \sigma}\underbrace{(\partial_\tau X^{\mu} \partial_\tau X_{\mu})}_{(1)} 
-			+2 \gamma_{\tau \sigma}\underbrace{(\partial_{\tau} X^{\mu} \partial_{\sigma} X_{\mu})}_{(2)} 
-			+\gamma_{\sigma \sigma}^{-1}(1-\gamma_{\tau \sigma}^{2}) \underbrace{(\partial_{\sigma} X^{\mu} \partial_{\sigma} X_{\mu})}_{(3)}\Bigr] 
+			L=-\frac{1}{4 \pi \alpha^{\prime}} \int_{0}^{\ell} \dif\sigma \:\Bigl[-\gamma_{\sigma \sigma}\underbrace{(\partial_\tau X^{\mu} \partial_\tau X_{\mu})}_{\mathclap{(1)}} 
+			+2 \gamma_{\tau \sigma}\underbrace{(\partial_{\tau} X^{\mu} \partial_{\sigma} X_{\mu})}_{\mathclap{(2)}} 
+			+\gamma_{\sigma \sigma}^{-1}(1-\gamma_{\tau \sigma}^{2}) \underbrace{(\partial_{\sigma} X^{\mu} \partial_{\sigma} X_{\mu})}_{\mathclap{(3)}}\Bigr] 
 		\end{align*}
 				With $\partial_\tau X^+=1$ and $\partial_\sigma X^+=0$, the three products are
 		\begin{align*}
@@ -782,7 +782,7 @@ This is the Hamiltonian for $D-2$ free fields $X^i$, where $p^+$ is a conserved 
 \end{subequations}
 where $c=\ell/(2 \pi \alpha^{\prime} p^{+})$. They lead to the wave equation
 \begin{equation}
-	\partial_{\tau}^{2} X^{i}=c^{2} \partial_{\sigma}^{2} X^{i}
+	\partial_{\tau}^{2} X^{i}=c^{2} \partial_{\sigma}^{2} X^{i} \label{1:wave}
 \end{equation}
 for waves that travel along the string with the velocity $c$. We will not develop interactions in light-cone gauge, but for them it is useful to choose the length $\ell=2\pi\alpha^\prime p^+$ of each string, so that $c=1$. Since $p^+$ is positive and conserved, the total string length is then also conserved. 
 
@@ -910,7 +910,7 @@ The states (\ref{general-state}) form the Hilbert space $\mathscr{H}_1$ of a sin
 
 The masses of the states follow from the Hamiltonian. Substituting (\ref{1.3.22}) into (\ref{1.3.19}) yields
 \begin{equation}
-	H=\frac{p^{i} p^{i}}{2 p^{+}}+\frac{1}{2 p^{+} \alpha^{\prime}}\left(\sum_{n=1}^{\infty} \alpha_{-n}^{i} \alpha_{n}^{i}+A\right)
+	H=\frac{p^{i} p^{i}}{2 p^{+}}+\frac{1}{2 p^{+} \alpha^{\prime}}\left(\sum_{n=1}^{\infty} \alpha_{-n}^{i} \alpha_{n}^{i}+A\right) \label{1:Hopen}
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
@@ -985,12 +985,12 @@ where $k_\sigma=n\pi/\ell$ is the wave number of the mode. Modes with a waveleng
 	\begin{aligned}
 		A & \rightarrow \frac{D-2}{2} \sum_{n=1}^{\infty} n \exp \left[-\epsilon n\left(\pi / 2 p^{+} \alpha^{\prime} \ell\right)^{1 / 2}\right]\\
 		&=\frac{D-2}{2}\left(\frac{2 \ell p^{+} \alpha^{\prime}}{\epsilon^{2} \pi}-\frac{1}{12}+O(\epsilon)\right)
-	\end{aligned}
+	\end{aligned} \label{1:regA}
 \end{equation}
 
 The first term depends on the cutoff and is $\propto\ell$. In $H$ it is the energy $(D-2)\,\ell/(2\pi\epsilon^2)$, a constant energy per unit length that is the same for all states. It can be canceled by a counterterm $\propto\int \dif^2\sigma(-\gamma)^{1/2}$ in the action. In fact, Weyl invariance requires it to be canceled, because it is $\propto\gamma_{\sigma\sigma}$ and changes under $\gamma_{\sigma\sigma}\to e^{2\omega}\gamma_{\sigma\sigma}$. This leaves only the cutoff-independent second term,
 \begin{equation}
-	A=\frac{2-D}{24}
+	A=\frac{2-D}{24} \label{1:A}
 \end{equation}
 \begin{tcolorbox}
 	\begin{proof}
@@ -1019,7 +1019,7 @@ which falls off as $1/\ell$ at fixed $c$. A local term in the action gives an en
 
 As for the point particle, $p^-=H$, so
 \begin{equation}
-	m^{2}=2 p^{+} H-p^{i} p^{i}=\frac{1}{\alpha^{\prime}}\left(N+\frac{2-D}{24}\right)
+	m^{2}=2 p^{+} H-p^{i} p^{i}=\frac{1}{\alpha^{\prime}}\left(N+\frac{2-D}{24}\right) \label{1:mopen}
 \end{equation}
 where $N$ is the level,
 \begin{equation}
@@ -1048,7 +1048,7 @@ This is a striking and important result. Only when the spacetime dimension is $D
 
 The spin of a general state is less easy to see in this gauge. Light-cone quantization picks out two directions and leaves only the $SO(D-2)$ of the transverse directions manifest. The spin generator for the transverse directions is
 \begin{equation}
-	S^{i j}=-\mi \sum_{n=1}^{\infty} \frac{1}{n}(\alpha_{-n}^{i} \alpha_{n}^{j}-\alpha_{-n}^{j} \alpha_{n}^{i})
+	S^{i j}=-\mi \sum_{n=1}^{\infty} \frac{1}{n}(\alpha_{-n}^{i} \alpha_{n}^{j}-\alpha_{-n}^{j} \alpha_{n}^{i}) \label{1:Sij}
 \end{equation}
 It is antisymmetric in $i, j$, and this together with Lorentz invariance does not allow a zero-point constant in it. For $D>4$, the only constant tensor with two indices that is invariant under the rotations $SO(D-2)$ is $\delta^{ij}$, and it is symmetric.
 \begin{tcolorbox}[breakable]
@@ -1088,7 +1088,7 @@ The higher excited states of the string are massive and form full representation
 
 At level $N$, the maximum eigenvalue of the spin component $S^{23}$ is $N$, obtained with $(\alpha_{-1}^{2}+\mi \alpha_{-1}^{3})^N$. An oscillator with larger $n$ carries the same spin but contributes more to the level. Therefore
 \begin{equation}
-	S^{23} \leq 1+\alpha^{\prime} m^{2}
+	S^{23} \leq 1+\alpha^{\prime} m^{2} \label{1:S23}
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
@@ -1150,7 +1150,7 @@ with canonical commutators
 		\left[x^{-}, p^{+}\right]&=-\mi \\
 		\left[x^{i}, p^{j}\right]&=\mi \delta^{i j} \\
 		\left[\alpha_{m}^{i}, \alpha_{n}^{j}\right]&=m \delta^{i j} \delta_{m,-n} \\
-		\left[\tilde{\alpha}_{m}^{i}, \tilde{\alpha}_{n}^{j}\right]&=m \delta^{i j} \delta_{m,-n} 
+		\left[\tilde{\alpha}_{m}^{i}, \tilde{\alpha}_{n}^{j}\right]&=m \delta^{i j} \delta_{m,-n} \label{1:closedcomm}
 	\end{align}
 \end{subequations}
 
@@ -1166,11 +1166,11 @@ The mass formula is
 		m^{2} &=2 p^{+} H-p^{i} p^{i} \\
 		&=\frac{2}{\alpha^{\prime}}\left[\sum_{n=1}^{\infty}\left(\alpha_{-n}^{i} \alpha_{n}^{i}+\tilde{\alpha}_{-n}^{i} \tilde{\alpha}_{n}^{i}\right)+A+\tilde{A}\right] \\
 		&=\frac{2}{\alpha^{\prime}}(N+\tilde{N}+A+\tilde{A})
-	\end{aligned}
+	\end{aligned} \label{1:mclosed}
 \end{equation}
 The factor $2/\alpha'$ instead of $1/\alpha'$ comes from the doubled frequencies. We have split the level and the zero-point constant into a left-moving and a right-moving part. Summing the zero-point energies of each part as for the open string gives
 \begin{equation}
-	A=\tilde{A}=\frac{2-D}{24}
+	A=\tilde{A}=\frac{2-D}{24} \label{1:Aclosed}
 \end{equation}
 
 The residual gauge freedom, the $\sigma$ translation in (\ref{sigma-translation}), leads to an additional constraint: the physical spectrum consists only of gauge-invariant states. The operator generating $\sigma$ translations is
@@ -1179,11 +1179,11 @@ The residual gauge freedom, the $\sigma$ translation in (\ref{sigma-translation}
 		P &=-\int_{0}^{\ell} \dif \sigma \:\Pi^{i} \partial_{\sigma} X^{i} \\
 		&=-\frac{2 \pi}{\ell}\left[\sum_{n=1}^{\infty}\left(\alpha_{-n}^{i} \alpha_{n}^{i}-\tilde{\alpha}_{-n}^{i} \tilde{\alpha}_{n}^{i}\right)+A-\tilde{A}\right] \\
 		&=-\frac{2 \pi}{\ell}(N-\tilde{N})
-	\end{aligned}
+	\end{aligned} \label{1:P}
 \end{equation}
 This is the momentum of the waves along the string, not a momentum in spacetime. A left-moving quantum of mode number $n$ carries $-2\pi n/\ell$ and a right-moving one $+2\pi n/\ell$. Invariance under all translations of $\sigma$ requires $P=0$ on a state. States must therefore satisfy
 \begin{equation}
-	N=\tilde{N}
+	N=\tilde{N} \label{1:level}
 \end{equation}
 This condition is called level matching. The left-moving and right-moving waves are otherwise independent, but their momenta along the string must cancel, because the position of $\sigma=0$ on the string has no physical meaning.
 
@@ -1300,3 +1300,5 @@ Two other constraints arise when studying interactions. First, it is possible to
 	\item Unoriented bosonic closed and open strings: $G_{\mu\nu}, \Phi$.
 \end{enumerate}
 All of these theories contain the graviton, the dilaton and the tachyon. In Chapter \ref{cha:6} we will study more general open strings, with Chan--Paton degrees of freedom at the endpoints. The massless oriented open strings are then $U(n)$ gauge bosons, and the massless unoriented ones are $SO(n)$ or $Sp(n)$ gauge bosons.
+
+\input{chapters/exercises1}

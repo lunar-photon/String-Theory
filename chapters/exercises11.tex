@@ -1,0 +1,41 @@
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+
+\begin{exercise}[The cosmological constant without supersymmetry]\label{ex:11.1}
+The $SO(16)\times SO(16)$ string of section~\ref{sec:11.3} has no tachyon and no supersymmetry. Let $\tau=\tau_1+\mi\tau_2$ and $Z^{\alpha}{}_{\beta}$ be as in \eqref{11.3.1}. For the left movers define
+\begin{equation*}
+\chi_0,\chi_v=\tfrac12\bigl[(Z^{0}{}_{0})^{8}\pm(Z^{0}{}_{1})^{8}\bigr]\:,\qquad\chi_s=\chi_c=\tfrac12(Z^{1}{}_{0})^{8}\:,
+\end{equation*}
+and for the right movers
+\begin{equation*}
+V_8,O_8=\tfrac12\bigl[(Z^{0}{}_{0})^{4}\mp(Z^{0}{}_{1})^{4}\bigr]^{\ast}\:,\qquad S_8=C_8=\tfrac12\bigl[(Z^{1}{}_{0})^{4}\bigr]^{\ast}\:.
+\end{equation*}
+\begin{enumerate}
+\item[(a)] Write the contribution of the eight sectors and of the transverse bosons to the torus trace, with a minus sign for spacetime fermions, as a function $F(\tau,\bar\tau)$ built from these, and show that $\tau_2^{-4}F$ is modular invariant.
+\item[(b)] With $q=\me^{2\pi\mi\tau}$, expand $F$ up to the terms $q^{1/2}\bar q^{1/2}$. Which terms satisfy level matching, what are the differences $n_B-n_F$ of bosons and fermions at the first two mass levels, and why do the terms with negative powers not signal tachyons?
+\item[(c)] Show that the one-loop vacuum energy per unit volume is
+\begin{equation*}
+\Lambda_0=-\frac{1}{2\,(4\pi^2\alpha')^{5}}\int_{\mathcal F}\frac{\dif\tau_1\,\dif\tau_2}{\tau_2^{6}}\,F\:,
+\end{equation*}
+with $\mathcal F$ the fundamental region, and evaluate the integral numerically. Compare the sign with the one that the massless states alone would give in field theory.
+\item[(d)] Now start from the supersymmetric $E_8\times E_8$ string on a circle and identify $x^9$ with $x^9+2\pi R$ only together with the action of $g=(-1)^{\mathbf F}\gamma$, where $\mathbf F$ is the spacetime fermion number and $\gamma$ is $+1$ on the $\mathbf{120}$ and $-1$ on the $\mathbf{128}$ in each $\mathbf{248}=\mathbf{120}+\mathbf{128}$. Which massless states of the ten-dimensional theory are periodic on the circle? Find the leading behaviour of the nine-dimensional vacuum energy for $R\gg\alpha'^{1/2}$.
+\item[(e)] The contribution of a state of mass $m$ to the vacuum energy of (d) is that of a quantum field. How does it behave for $mR\gg1$, and what must be true of the massless states of a model of this type for $\Lambda$ to be exponentially small? What does the potential of (d) do to the radius?
+\end{enumerate}
+The interpolation between the two ten-dimensional strings, and models with equal numbers of massless bosons and fermions, in which $\Lambda$ is exponentially suppressed, are studied by Abel, Dienes and Mavroudi.\footnote{S. Abel, K. R. Dienes and E. Mavroudi, Phys. Rev. D91 (2015) 126014, arXiv:1502.03087.} The $SO(16)\times SO(16)$ string on a circle has eight points of maximal gauge symmetry without tachyons, all with positive vacuum energy and none of them a minimum.\footnote{B. Fraiman, M. Gra\~na, H. Parra De Freitas and S. Sethi, arXiv:2307.13745.}
+\end{exercise}
+
+\begin{exercise}[Counting heterotic BPS states]\label{ex:11.2}
+Compactify the $E_8\times E_8$ string on a circle of radius $R$ without Wilson lines. A state has the momentum $n$, the winding number $w$ and a charge vector $q^I\in\Gamma_8\times\Gamma_8$, and it is BPS if the supersymmetric side is in its ground state.
+\begin{enumerate}
+\item[(a)] Show that a BPS state has the mass $\lvert k_R\rvert$, comes in a multiplet of 16 states, and that its left-moving oscillator level is fixed by $n$, $w$ and $q^I$. For which signs of $nw$ and which $q^I$ do such states exist?
+\item[(b)] Let $c(n,w)$ be the number of BPS multiplets with given $n$ and $w$, summed over all $q^I$. Show that it depends only on $K=-nw$ and that
+\begin{equation*}
+\sum_K c_K\,q^K=\frac{E_4(q)^2}{\eta(q)^{24}}\:,\qquad E_4=1+240\sum_{k=1}^\infty\frac{k^3q^k}{1-q^k}\:.
+\end{equation*}
+Give $c_{-1}$ and $c_0$.
+\item[(c)] Which of the states counted by $c_{-1}$ and $c_0$ are massless at a generic radius and at $R=\alpha'^{1/2}$? Count the gauge bosons at both radii and name the gauge group.
+\item[(d)] Find $\ln d(K)$ for the multiplets with $q^I=0$ and large $K$, including the term proportional to $\ln K$ and the constant.
+\item[(e)] Find the same for $\ln c_K$. Explain the difference of the two powers of $K$ by counting the charge vectors $q^I$ that contribute.
+\end{enumerate}
+The degeneracies of (d) are the microstates of the small black holes of the heterotic string, whose horizon area vanishes in the two-derivative theory. Dabholkar, Denef, Moore and Pioline compare such degeneracies with the entropy computed from higher derivative terms.\footnote{A. Dabholkar, F. Denef, G. W. Moore and B. Pioline, JHEP 10 (2005) 096, arXiv:hep-th/0507014.} The sum over BPS states also enters one-loop couplings: in $\mathcal N=2$ compactifications the threshold corrections to the gauge couplings are determined by the BPS states.\footnote{J. A. Harvey and G. W. Moore, Nucl. Phys. B463 (1996) 315, arXiv:hep-th/9510182.}
+\end{exercise}

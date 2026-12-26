@@ -7,8 +7,8 @@
 We now study string interactions. In this chapter, we will investigate the lowest-order amplitudes, which come from surfaces with positive Euler number. For these surfaces the expression \eqref{5.3.9} for the $S$-matrix becomes simple. There are no moduli to integrate over, $\mu=0$ by \eqref{5.2.11}, and therefore no insertions of $b$. The matter fields and the ghosts do not interact with each other, so each surface contributes
 \begin{equation*}
 	\me^{-\lambda\chi}\int\prod_{(a,i)\notin f}\dif\sigma_i^a\;
-	\underbrace{\Bigl\langle\,\prod_{i=1}^{n}\hat g(\sigma_i)^{1/2}\,\mathscr{V}_{j_i}(k_i,\sigma_i)\Bigr\rangle}_{\text{scalars, Section \ref{sec:6.2}}}\;
-	\underbrace{\Bigl\langle\prod_{(a,i)\in f}c^a(\hat\sigma_i)\Bigr\rangle}_{\text{ghosts, Section \ref{sec:6.3}}} \:.
+	\underbrace{\Bigl\langle\,\prod_{i=1}^{n}\hat g(\sigma_i)^{1/2}\,\mathscr{V}_{j_i}(k_i,\sigma_i)\Bigr\rangle}_{\mathclap{\text{scalars, Section \ref{sec:6.2}}}}\;
+	\underbrace{\Bigl\langle\prod_{(a,i)\in f}c^a(\hat\sigma_i)\Bigr\rangle}_{\mathclap{\text{ghosts, Section \ref{sec:6.3}}}} \:.
 \end{equation*}
 The conformal Killing group of the surface decides how many coordinates are in the set $f$ of fixed coordinates. We first describe the relevant Riemann surfaces and calculate the required CFT expectation values. Next, we will study scattering amplitudes, first for open strings and then for closed strings. Along the way, we will introduce an important generalization in open string theory, the Chan-Paton factors. At the end of this chapter, we will return to CFT and discuss the general properties of expectation values.
 
@@ -359,8 +359,7 @@ In the expectation value, the first $\partial X^{\mu_1}$ is contracted in turn w
 	\prod_{k=1}^{q}\normal{\bar\partial X^{\nu_k}(\bar z''_k)}
 	\nonumber\\[4pt]
 	&\to\sum_{i=1}^{n}
-	\contraction{}{\partial X^{\mu_1}(z'_1)}{\,}{e^{\mi k_i\cdot X(z_i,\bar z_i)}}
-	\partial X^{\mu_1}(z'_1)e^{\mi k_i\cdot X(z_i,\bar z_i)}
+	\wick[offset=1.5em]{\partial \c1 X^{\mu_1}(z'_1)\,\c1{\me^{\mi k_i\cdot X(z_i,\bar z_i)}}}
 	\normal{
 		\prod_{\substack{l=1\\ l\neq i}}^{n}\bigl[\me^{\mi k_l\cdot X(z_l,\bar z_l)}\bigr]_{\mathrm r}
 		\prod_{j=2}^{p}\partial X^{\mu_j}(z'_j)
@@ -384,8 +383,7 @@ In the expectation value, the first $\partial X^{\mu_1}$ is contracted in turn w
 If we start with $\bar\partial X^{\nu_1}$ instead, the same product is
 \begin{align}
 	&\to\sum_{i=1}^{n}
-	\contraction{}{\bar\partial X^{\nu_1}(\bar z''_1)}{\,}{e^{\mi k_i\cdot X(z_i,\bar z_i)}}
-	\bar\partial X^{\nu_1}(\bar z''_1)e^{\mi k_i\cdot X(z_i,\bar z_i)}
+	\wick[offset=1.5em]{\bar\partial \c1 X^{\nu_1}(\bar z''_1)\,\c1{\me^{\mi k_i\cdot X(z_i,\bar z_i)}}}
 	\normal{
 		\prod_{\substack{l=1\\ l\neq i}}^{n}\bigl[\me^{\mi k_l\cdot X(z_l,\bar z_l)}\bigr]_{\mathrm r}
 		\prod_{j=1}^{p}\partial X^{\mu_j}(z'_j)
@@ -407,20 +405,19 @@ If we start with $\bar\partial X^{\nu_1}$ instead, the same product is
 \end{align}
 The step is repeated until no derivative is left. On the sphere $\partial X$ and $\bar\partial X$ have no contraction with each other at separate points. Contracting $\del X^\mu(z')$ with the vertex operators gives the function $v^\mu$ times the vertex operators themselves:
 		\begin{align}
-			\sum_{i=1}^n \contraction{}{X^\mu(z')}{\,}{e^{i k_i \cdot X(z_i)}}
-			 \partial X^\mu(z') e^{i k_i \cdot X(z_i)}
+			\sum_{i=1}^n \wick[offset=1.5em]{\partial \c1 X^\mu(z')\,\c1{e^{i k_i \cdot X(z_i)}}}
 			&= \sum_{i=1}^n \left( i k_i^\rho \expval{\del X^\mu(z') X_\rho(z_i)} \right) \normal{\prod e^{ik \cdot X}} \nonumber \\
-			&= \underbrace{\sum_{i=1}^n \left( - \frac{i \alpha'}{2} \frac{k_i^\mu}{z' - z_i} \right)}_{v^\mu(z')} \normal{\prod e^{ik \cdot X}}
+			&= \underbrace{\sum_{i=1}^n \left( - \frac{i \alpha'}{2} \frac{k_i^\mu}{z' - z_i} \right)}_{\mathclap{v^\mu(z')}} \normal{\prod e^{ik \cdot X}}
 		\end{align}
 		In the same way $\bar\del X^\mu$ gives $\tilde v^\mu$. The exponentials are still there after such a contraction, so they can be contracted with the remaining derivatives of the same term, and each of these contractions gives another factor $v^{\mu}$ or $\tilde v^{\mu}$. A term in which a derivative is left uncontracted inside a normal-ordered product has zero expectation value, because the derivative contains no zero mode. The contraction of two derivatives is
 		\begin{equation}
-			\wick{ \c1 {\del X^\mu(z_1')} \c1 {\del X^\nu(z_2')} }
+			\wick{ \del \c1 X^\mu(z_1')\, \del \c1 X^\nu(z_2') }
 			= \expval{q^\mu(z_1') q^\nu(z_2')}
 			= -\frac{\alpha'}{2} \frac{\eta^{\mu\nu}}{(z_1' - z_2')^2}
 		\end{equation}
 		and the contraction of two exponentials is
 		\begin{equation}
-			\wick{ \c1 {\normal{e^{i k_i \cdot X(z_i)}}} \c1 {\normal{e^{i k_j \cdot X(z_j)}}} }
+			\wick[offset=1.5em]{ \c1 {\normal{e^{i k_i \cdot X(z_i)}}} \c1 {\normal{e^{i k_j \cdot X(z_j)}}} }
 			= \exp\left( -k_i \cdot k_j \expval{X(z_i) X(z_j)} \right)
 			= |z_i - z_j|^{\alpha' k_i \cdot k_j}
 		\end{equation}
@@ -472,7 +469,7 @@ this method is less direct, because the exponentials are not holomorphic. In fac
 	\begin{proof}
 		The singular terms come from the contraction of $\partial X^\mu(z)$ with each of the exponentials,
 		\begin{equation}
-		\sum_{i=1}^{n}\contraction{}{X^\mu(z)}{\,}{e^{i k_i \cdot X(z_i)}}\partial X^\mu(z) e^{i k_i \cdot X(z_i)}	= \sum_{i=1}^{n}\left( - \frac{i \alpha'}{2} \frac{k_i^\mu}{z - z_i} \right) \normal{\prod_{j=1}^{n} e^{ik_j \cdot X}}
+		\sum_{i=1}^{n}\wick[offset=1.5em]{\partial \c1 X^\mu(z)\,\c1{e^{i k_i \cdot X(z_i)}}}	= \sum_{i=1}^{n}\left( - \frac{i \alpha'}{2} \frac{k_i^\mu}{z - z_i} \right) \normal{\prod_{j=1}^{n} e^{ik_j \cdot X}}
 		\end{equation}
 	\end{proof}
 \end{tcolorbox}
@@ -491,6 +488,27 @@ The same result can be stated in a slightly different way. Consider the contour 
 \end{equation}
 where the contour $C$ encloses all exponential operators. There are two ways to calculate it, shown in Figure~\ref{fig:6.2a}. One is to shrink the contour $C$ until it becomes a small circle around each vertex operator, which picks out the $(z-z_{i})^{-1}$ term from each OPE and gives $\sum_{i=1}^{n} k_{i}^{\mu}$.
 With $j_z^\mu=\frac{\mi}{\alpha^\prime}\partial X^\mu$, the holomorphic and the antiholomorphic part each give $\frac12k_i^\mu$. The other is to expand it until it is a small circle in the $u$ coordinate chart. There is no operator at $u=0$, so the current is holomorphic there and the integral must be zero. This kind of contour deformation is widely used in CFT.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Let $\Pi=\prod_{i}:\mathrel{\me^{\mi k_{i}\cdot X(z_{i},\bar z_{i})}}:$. By the contraction in \eqref{6.2.25} and its complex conjugate, near $z_{i}$
+		\begin{equation*}
+			j^{\mu}_{z}\,\Pi=\frac{\mi}{\alpha^{\prime}}\Bigl(-\frac{\mi\alpha^{\prime}}{2}\Bigr)\frac{k_{i}^{\mu}}{z-z_{i}}\,\Pi+\ldots=\frac{k_{i}^{\mu}}{2(z-z_{i})}\,\Pi+\ldots\:,\qquad
+			j^{\mu}_{\bar z}\,\Pi=\frac{k_{i}^{\mu}}{2(\bar z-\bar z_{i})}\,\Pi+\ldots\:,
+		\end{equation*}
+		where the dots are regular at $z_{i}$. On the small circle $z=z_{i}+\epsilon\,\me^{\mi\theta}$, $0\leq\theta\leq2\pi$,
+		\begin{equation*}
+			\oint\frac{\dif z}{z-z_{i}}=\int_{0}^{2\pi}\mi\,\dif\theta=2\pi\mi\:,\qquad\oint\frac{\dif\bar z}{\bar z-\bar z_{i}}=-2\pi\mi\:,
+		\end{equation*}
+		and the regular terms give nothing for $\epsilon\rightarrow0$. No singularity lies between $C$ and the small circles, so
+		\begin{equation*}
+			\langle p^{\mu}\,\Pi\rangle=\sum_{i}\frac{1}{2\pi\mi}\Bigl[2\pi\mi\,\frac{k_{i}^{\mu}}{2}-(-2\pi\mi)\,\frac{k_{i}^{\mu}}{2}\Bigr]\langle\Pi\rangle=\Bigl(\sum_{i}k_{i}^{\mu}\Bigr)\langle\Pi\rangle\:.
+		\end{equation*}
+		In the other direction we take for $C$ the circle $|z|=R$, which is the circle $|u|=1/R$. The current has weight $(1,0)$ or $(0,1)$, so $\dif z\,j_{z}=\dif u\,j_{u}$, and $j_{u}$ is holomorphic for $|u|\leq1/R$. By Cauchy's theorem $\oint\dif u\,j_{u}=0$, and the same for $j_{\bar u}$. In the variable $z$, the current falls off as $z^{-2}$ on a circle of length $2\pi R$. Therefore
+		\begin{equation*}
+			\Bigl(\sum_{i}k_{i}^{\mu}\Bigr)\langle\Pi\rangle=0\:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 \begin{figure}[!htbp]
 	\begin{center}
 		\includegraphics[width=0.8\textwidth]{figure/fig_6_2a.pdf}\\
@@ -525,13 +543,26 @@ In the electrostatic picture the right side is the force that the other charges 
 	\prod_{i<j}^{n} |z_{i j}|^{\alpha^{\prime} k_{i} \cdot k_{j}} \:, \label{6.2.31}
 \end{equation}
 which is consistent with the first method. For the comparison we must push the curvature to infinity, $\omega(\sigma_{i})=0$, which makes $[]_{\mathrm{r}}=::$.
-\begin{tcolorbox}
-	\begin{remark}
-		That \eqref{6.2.31} satisfies \eqref{6.2.30} follows from
-		\begin{equation}
-			\partial_{z_1} \Bigl[z_{1i}^{\alpha' k_1\cdot k_i/2}\Bigr] = \frac{\alpha'k_1\cdot k_i}{2} \frac{z_{1i}^{\alpha' k_1\cdot k_i/2}}{z_1-z_i}
-		\end{equation}
-	\end{remark}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The contraction of $\partial X^{\mu}(z)$ with the exponential at $z_{1}$ and the Taylor series $\partial X^{\mu}(z)=\partial X^{\mu}(z_{1})+O(z-z_{1})$ give
+		\begin{equation*}
+			\partial X^{\mu}(z):\mathrel{\me^{\mi k_{1}\cdot X(z_{1},\bar z_{1})}}:=-\frac{\mi\alpha^{\prime}}{2}\,\frac{k_{1}^{\mu}}{z-z_{1}}:\mathrel{\me^{\mi k_{1}\cdot X}}:+:\mathrel{\partial X^{\mu}(z_{1})\,\me^{\mi k_{1}\cdot X}}:+\,O(z-z_{1})\:.
+		\end{equation*}
+		Multiplying by $\mi k_{1\mu}$ and using $:\mathrel{\mi k_{1}\cdot\partial X\,\me^{\mi k_{1}\cdot X}}:=\partial_{z_{1}}:\mathrel{\me^{\mi k_{1}\cdot X}}:$ gives \eqref{6.2.29}. Inside the expectation value, the order $(z-z_{1})^{0}$ is therefore $\partial_{z_{1}}A^{n}_{S_{2}}$. The same order of $\mi k_{1\mu}$ times \eqref{6.2.28} is
+		\begin{equation*}
+			\mi k_{1\mu}\Bigl(-\frac{\mi\alpha^{\prime}}{2}\Bigr)A^{n}_{S_{2}}\sum_{i=2}^{n}\frac{k_{i}^{\mu}}{z_{1i}}=\frac{\alpha^{\prime}}{2}A^{n}_{S_{2}}\sum_{i=2}^{n}\frac{k_{1}\cdot k_{i}}{z_{1i}}\:,
+		\end{equation*}
+		and the two are equal, which is \eqref{6.2.30}. It integrates to
+		\begin{equation*}
+			\partial_{z_{1}}\ln A^{n}_{S_{2}}=\sum_{i=2}^{n}\partial_{z_{1}}\ln z_{1i}^{\alpha^{\prime}k_{1}\cdot k_{i}/2}\:,\qquad
+			\partial_{\bar z_{1}}\ln A^{n}_{S_{2}}=\sum_{i=2}^{n}\partial_{\bar z_{1}}\ln\bar z_{1i}^{\,\alpha^{\prime}k_{1}\cdot k_{i}/2}\:,
+		\end{equation*}
+		so $A^{n}_{S_{2}}$ is $\prod_{i\geq2}|z_{1i}|^{\alpha^{\prime}k_{1}\cdot k_{i}}$ times a function independent of $z_{1}$ and $\bar z_{1}$. The same equations hold for every point, and together they give
+		\begin{equation*}
+			A^{n}_{S_{2}}\propto\prod_{i<j}^{n}|z_{ij}|^{\alpha^{\prime}k_{i}\cdot k_{j}}\:.
+		\end{equation*}
+	\end{proof}
 \end{tcolorbox}
 \noindent For two operators, momentum conservation gives $k_2=-k_1$, and \eqref{6.2.31} is $|z_{12}|^{-\alpha^\prime k_1^2}$. With the weight $h=\tilde h=\alpha^\prime k_1^2/4$ of the exponential, this is $|z_{12}|^{-2(h+\tilde h)}$, the form that conformal invariance requires for a two-point function.
 
@@ -769,8 +800,28 @@ and the last term contributes $3$ to the contour integral:
 	\oint_{C} \frac{\dif z}{2 \pi \mi}\, j_{z}=-\oint_{C} \frac{\dif u}{2 \pi \mi}\, j_{u}+3 \to 3 \:. \label{6.3.6}
 \end{equation}
 The minus sign appears because a contour that is counterclockwise around $z=0$ is clockwise around $u=0$. The offset $+3$ is there because $j$ is not a tensor, as its OPE with $T$ contains a $z^{-3}$ term. In the last step, we used holomorphy in the $u$ coordinate chart. The non-zero amplitudes thus have $n_{c}-n_{b}=3$ and similarly $n_{\tilde{c}}-n_{\tilde{b}}=3$, which is consistent with the Riemann-Roch theorem.
-
-From the OPE, the ghost expectation value \eqref{6.3.1} is holomorphic in each variable, and it must be zero when two identical anticommuting fields come together. Therefore, it must be of the form
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $j=-:\mathrel{bc}:\,=\,:\mathrel{cb}:$ and $b(z)\,c(w)\sim c(z)\,b(w)\sim1/(z-w)$, where in each term the two contracted fields stand next to each other,
+		\begin{align*}
+			j(z)\,c(w)&=\,:\mathrel{c(z)\,b(z)}:\,c(w)\sim\frac{c(z)}{z-w}\sim\frac{c(w)}{z-w}\:,\\
+			j(z)\,b(w)&=-:\mathrel{b(z)\,c(z)}:\,b(w)\sim-\frac{b(z)}{z-w}\sim-\frac{b(w)}{z-w}\:.
+		\end{align*}
+		Each pole is simple, with residue $+1$ for a $c$ and $-1$ for a $b$. Shrinking $C$ to a small circle around every field therefore gives
+		\begin{equation*}
+			\oint_{C}\frac{\dif z}{2\pi\mi}\,\langle j(z)\,\ldots\rangle=(n_{c}-n_{b})\,\langle\ldots\rangle\:.
+		\end{equation*}
+		In the other direction, $C$ is a large circle $|z|=R$. Then $u=1/z$ runs clockwise around the small circle $|u|=1/R$, inside which $j_{u}$ is holomorphic, and by \eqref{6.3.6}
+		\begin{equation*}
+			\oint_{C}\frac{\dif z}{2\pi\mi}\,j_{z}=\underbrace{-\oint\frac{\dif u}{2\pi\mi}\,j_{u}}_{\mathclap{0}}+\underbrace{3\oint_{C}\frac{\dif z}{2\pi\mi\,z}}_{\mathclap{3}}\:.
+		\end{equation*}
+		The two results give
+		\begin{equation*}
+			(n_{c}-n_{b}-3)\,\langle\ldots\rangle=0\:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent From the OPE, the ghost expectation value \eqref{6.3.1} is holomorphic in each variable, and it must be zero when two identical anticommuting fields come together. Therefore, it must be of the form
 \begin{equation}
 	z_{12} z_{13} z_{23} \bar{z}_{45} \bar{z}_{46} \bar{z}_{56} F(z_{1}, z_{2}, z_{3})
 	\tilde{F}(\bar{z}_{4}, \bar{z}_{5}, \bar{z}_{6}) \:, \label{6.3.7}
@@ -792,9 +843,9 @@ which has the correct poles, zeros, and behavior at infinity, $z_i^{2}$ for each
 		In the product, near $z_1^\prime=z_k$, the factors that contain $z_k$ or $z_1^\prime$ are
 		\begin{equation*}
 			G_p\to\frac{1}{z_k-z_1^\prime}\,
-			\underbrace{\prod_{i<k}\frac{z_{ik}}{z_i-z_k}}_{1}\,
-			\underbrace{\prod_{i>k}\frac{z_{ki}}{z_i-z_k}}_{(-1)^{p+3-k}}\,
-			\underbrace{\prod_{j=2}^{p}\frac{z_k-z_j^\prime}{z_k-z_j^\prime}}_{1}\;
+			\underbrace{\prod_{i<k}\frac{z_{ik}}{z_i-z_k}}_{\mathclap{1}}\,
+			\underbrace{\prod_{i>k}\frac{z_{ki}}{z_i-z_k}}_{\mathclap{(-1)^{p+3-k}}}\,
+			\underbrace{\prod_{j=2}^{p}\frac{z_k-z_j^\prime}{z_k-z_j^\prime}}_{\mathclap{1}}\;
 			G_{p-1}\Big|_{\text{without }z_k,\,z_1^\prime} \:.
 		\end{equation*}
 		If $W_{p-1}=G_{p-1}$, then $W_p$ and $G_p$ have the same poles in $z_1^\prime$ with the same residues. Their difference is holomorphic in $z_1^\prime$ and goes to zero at infinity, so it is zero. Starting from $W_0=G_0$, this gives $W_p=G_p$ for all $p$. The first case is
@@ -972,6 +1023,23 @@ Each term on the right is the vertex operator of an open string with momentum $k
 	\int_{0}^{1}\dif y\,y^{\alpha^{\prime}(k^{2}+m^{2})-1}=\int_{0}^{\infty}\dif T\,\me^{-\alpha^{\prime}(k^{2}+m^{2})T}=\frac{1}{\alpha^{\prime}(k^{2}+m^{2})}\:,
 \end{equation*}
 which is the propagator of this state. By \eqref{4.3.21} the exponent is $-L_{0}T$, so $T$ is the Euclidean time for which the intermediate string propagates. For $y\rightarrow0$ the disk becomes a long strip, as on the left of figure~\ref{fig:6.4a}.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		On the boundary the contraction is $-2\alpha^{\prime}\eta^{\mu\nu}\ln y$. Contracting the two exponentials,
+		\begin{align*}
+			\bno\me^{\mi k_{2}\cdot X(y)}\bno\,\bno\me^{\mi k_{1}\cdot X(0)}\bno&=\me^{-k_{2}\cdot k_{1}(-2\alpha^{\prime}\ln y)}\,\bno\me^{\mi k_{2}\cdot X(y)+\mi k_{1}\cdot X(0)}\bno\\
+			&=y^{2\alpha^{\prime}k_{1}\cdot k_{2}}\,\bno\me^{\mi k_{2}\cdot X(y)+\mi k_{1}\cdot X(0)}\bno\:.
+		\end{align*}
+		Inside the normal ordering the field is expanded, $X(y)=X(0)+y\dot X+\frac12y^{2}\ddot X+\ldots$, with the derivatives taken at $0$:
+		\begin{equation*}
+			\me^{\mi k_{2}\cdot X(y)+\mi k_{1}\cdot X(0)}=\Bigl\{1+\mi y\,k_{2}\cdot\dot X+y^{2}\Bigl[\frac{\mi}{2}\,k_{2}\cdot\ddot X-\frac12(k_{2}\cdot\dot X)^{2}\Bigr]+\ldots\Bigr\}\,\me^{\mi(k_{1}+k_{2})\cdot X(0)}\:.
+		\end{equation*}
+		The coefficient of $y^{N}$ contains $N$ derivatives, so it is a vertex operator of the level $N$. With $k=k_{1}+k_{2}$, $k_{1}^{2}=k_{2}^{2}=1/\alpha^{\prime}$ and $\alpha^{\prime}m^{2}=N-1$, the total power is
+		\begin{equation*}
+			2\alpha^{\prime}k_{1}\cdot k_{2}+N=\alpha^{\prime}\Bigl(k^{2}-\frac{2}{\alpha^{\prime}}\Bigr)+N=\alpha^{\prime}(k^{2}+m^{2})-1\:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 \begin{figure}[!htbp]
 	\begin{center}
@@ -997,19 +1065,21 @@ The two sides contain different powers of the unknown constant $C_{D_{2}}$, whic
 \begin{equation}
 	C_{D_{2}}=\me^{-\lambda} C_{D_{2}}^{X} C_{D_{2}}^{\mathrm{g}}=\frac{1}{\alpha^{\prime} g_{\mathrm{o}}^{2}} \:. \label{6.4.14}
 \end{equation}
-\begin{tcolorbox}
-	\begin{remark}
-		The singular term on the right side of \eqref{6.4.13} is, with $-k^{2}=s$ from the delta functions,
-		\[
-		\mi \cdot(2 \mi g_{\mathrm{o}}^{3} C_{D_{2}})^{2}(2 \pi)^{26} \alpha^{\prime} 
-		\delta^{26}({\textstyle\sum_{i} k_{i}}) \frac{1}{\alpha^{\prime} s+1} \:,
-		\]
-		while \eqref{6.4.9} with \eqref{6.4.11} for $I(s,t)$ and $I(u,s)$ gives
-		\[
-		2 \cdot 2 \mi g_{\mathrm{o}}^{4} C_{D_{2}}(2 \pi)^{26} \delta^{26}({\textstyle\sum_{i} k_{i}}) \frac{-1}{\alpha^{\prime} s+1}\:.
-		\]
-		Setting the two equal gives \eqref{6.4.14}.
-	\end{remark}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Of the three integrals in \eqref{6.4.9}, $I(s,t)$ and $I(u,s)$ have the pole at $\alpha^{\prime}s=-1$, each with the singular part $-1/(\alpha^{\prime}s+1)$ by \eqref{6.4.11}, so
+		\begin{equation*}
+			S_{D_{2}}(k_{1};k_{2};k_{3};k_{4})\sim-\frac{4\mi g_{\mathrm{o}}^{4}C_{D_{2}}}{\alpha^{\prime}s+1}\,(2\pi)^{26}\delta^{26}({\textstyle\sum_{i}k_{i}})\:.
+		\end{equation*}
+		On the right side of \eqref{6.4.13}, the two three-tachyon amplitudes \eqref{6.4.4} contain $\delta^{26}(k_{1}+k_{2}+k)$ and $\delta^{26}(k_{3}+k_{4}-k)$. The first removes the integral, $k=-k_{1}-k_{2}$ and $-k^{2}=s$, and the second becomes $\delta^{26}(\sum_{i}k_{i})$:
+		\begin{equation*}
+			\mi\,\frac{(2\mi g_{\mathrm{o}}^{3}C_{D_{2}})^{2}}{s+1/\alpha^{\prime}}\,(2\pi)^{26}\delta^{26}({\textstyle\sum_{i}k_{i}})=-\frac{4\mi g_{\mathrm{o}}^{6}C_{D_{2}}^{2}\,\alpha^{\prime}}{\alpha^{\prime}s+1}\,(2\pi)^{26}\delta^{26}({\textstyle\sum_{i}k_{i}})\:.
+		\end{equation*}
+		The two residues are equal if
+		\begin{equation*}
+			C_{D_{2}}=\frac{1}{\alpha^{\prime}g_{\mathrm{o}}^{2}}\:.
+		\end{equation*}
+	\end{proof}
 \end{tcolorbox}
 \noindent The three-tachyon amplitude is then
 \begin{equation}
@@ -1046,7 +1116,17 @@ a polynomial of degree $N$ in $t$. At fixed energy, $t$ is linear in $\cos\theta
 \end{figure}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		At the pole of the level $N$, $\alpha^{\prime}s=N-1$, and \eqref{6.4.27} with $m^{2}=-1/\alpha^{\prime}$ gives
+		The binomial series and the integral near $y=0$ are
+		\begin{gather*}
+			(1-y)^{-\alpha^{\prime}t-2}=\sum_{N=0}^{\infty}\frac{(\alpha^{\prime}t+2)(\alpha^{\prime}t+3)\cdots(\alpha^{\prime}t+N+1)}{N!}\,y^{N}\:,\\
+			\int_{0}^{r}\dif y\,y^{N-\alpha^{\prime}s-2}=\frac{r^{N-1-\alpha^{\prime}s}}{N-1-\alpha^{\prime}s}\:.
+		\end{gather*}
+		The $N$-th term therefore has a simple pole at $\alpha^{\prime}s=N-1$, where $r^{N-1-\alpha^{\prime}s}=1$, and
+		\begin{equation*}
+			I(s,t)=-\frac{1}{\alpha^{\prime}s-N+1}\,\frac{(\alpha^{\prime}t+2)\cdots(\alpha^{\prime}t+N+1)}{N!}+\ldots\:.
+		\end{equation*}
+
+		At this pole, \eqref{6.4.27} with $m^{2}=-1/\alpha^{\prime}$ gives
 		\begin{equation*}
 			\alpha^{\prime}t=-(\alpha^{\prime}s+4)\sin^{2}\frac{\theta}{2}=-\frac{N+3}{2}\,(1-\cos\theta)\:.
 		\end{equation*}
@@ -1054,7 +1134,7 @@ a polynomial of degree $N$ in $t$. At fixed energy, $t$ is linear in $\cos\theta
 		\begin{align*}
 			N=1:&\quad \alpha^{\prime}t+2=2\cos\theta\:,\\
 			N=2:&\quad \frac{(\alpha^{\prime}t+2)(\alpha^{\prime}t+3)}{2}=\frac{25\cos^{2}\theta-1}{8}
-			=\frac{25}{8}\underbrace{\Bigl(\cos^{2}\theta-\frac{1}{D-1}\Bigr)}_{\text{spin }2}+\underbrace{\frac{26-D}{8(D-1)}}_{\text{spin }0}\:.
+			=\frac{25}{8}\underbrace{\Bigl(\cos^{2}\theta-\frac{1}{D-1}\Bigr)}_{\mathclap{\text{spin }2}}+\underbrace{\frac{26-D}{8(D-1)}}_{\mathclap{\text{spin }0}}\:.
 		\end{align*}
 		The first is a vector. For the second, a particle with spin 2 is a symmetric traceless tensor of the $D-1$ space directions. With the unit vectors $\hat n$ and $\hat n^{\prime}$ of the initial and final momenta, its angular dependence is
 		\begin{equation*}
@@ -1287,8 +1367,21 @@ which is the sum over the Chan-Paton wave functions of the intermediate states. 
 	\operatorname{Tr}(A \lambda^{a}) \operatorname{Tr}(B \lambda^{a})=\operatorname{Tr}(A B) \:,  \label{6.5.9}
 \end{equation}
 so the amplitude is still unitary.
-\begin{tcolorbox}
+\begin{tcolorbox}[breakable]
 	\begin{proof}
+		At $\alpha^{\prime}s=-1$ the poles come from the two functions in \eqref{6.5.6} that depend on $s$, each with the singular part $-1/(\alpha^{\prime}s+1)$. Without $(2\pi)^{26}\delta^{26}(\sum_{i}k_{i})$, and with $\operatorname{Tr}(1342)=\operatorname{Tr}(2134)$ and $\operatorname{Tr}(1432)=\operatorname{Tr}(2143)$ by cyclicity, where $\operatorname{Tr}(1234)\equiv\operatorname{Tr}(\lambda^{a_{1}}\lambda^{a_{2}}\lambda^{a_{3}}\lambda^{a_{4}})$,
+		\begin{align*}
+			S_{D_{2}}&\sim-\frac{\mi g_{\mathrm{o}}^{2}}{\alpha^{\prime}(\alpha^{\prime}s+1)}\,\operatorname{Tr}(1243+1342+1234+1432)\\
+			&=-\frac{4\mi g_{\mathrm{o}}^{2}}{\alpha^{\prime}(\alpha^{\prime}s+1)}\;\frac14\operatorname{Tr}\bigl(\{\lambda^{a_{1}},\lambda^{a_{2}}\}\{\lambda^{a_{3}},\lambda^{a_{4}}\}\bigr)\:.
+		\end{align*}
+		On the other side, \eqref{6.5.5} is
+		\begin{equation*}
+			S_{D_{2}}(k_{1},a_{1};k_{2},a_{2};k,a)=\frac{2\mi g_{\mathrm{o}}}{\alpha^{\prime}}(2\pi)^{26}\delta^{26}(k_{1}+k_{2}+k)\;\frac12\operatorname{Tr}\bigl(\{\lambda^{a_{1}},\lambda^{a_{2}}\}\lambda^{a}\bigr)\:,
+		\end{equation*}
+		so the product of the two three-tachyon amplitudes, summed over $a$, is that of \eqref{6.4.13} times
+		\begin{equation*}
+			\frac14\sum_{a}\operatorname{Tr}\bigl(\{\lambda^{a_{1}},\lambda^{a_{2}}\}\lambda^{a}\bigr)\operatorname{Tr}\bigl(\{\lambda^{a_{3}},\lambda^{a_{4}}\}\lambda^{a}\bigr)\:.
+		\end{equation*}
 		The $n^{2}$ matrices $\lambda^{a}$ are orthonormal in the product \eqref{6.5.2}, so any $n\times n$ matrix can be expanded in them, and $\operatorname{Tr}(A\lambda^{a})$ is the component of $A$ along $\lambda^{a}$:
 		\begin{equation*}
 			A=\sum_{a}\operatorname{Tr}(A\lambda^{a})\,\lambda^{a}\quad\Rightarrow\quad
@@ -1641,6 +1734,19 @@ and therefore
 	S_{S_{2}}(k_{1} ; k_{2} ; k_{3})=\frac{8 \pi \mi g_{\mathrm{c}}}{\alpha^{\prime}}(2 \pi)^{26} 
 	\delta^{26}({\textstyle\sum_{i} k_{i}}) \:. \label{6.6.9}
 \end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For $|z_{4}|\rightarrow\infty$ the integrand of \eqref{6.6.5} is $|z_{4}|^{-\alpha^{\prime}(u+t)/2-8}$ up to terms of relative order $1/z_{4}$, and $s+t+u=-16/\alpha^{\prime}$ turns the exponent into $\alpha^{\prime}s/2$. With $\dif^{2}z=2r\,\dif r\,\dif\theta$, for $\alpha^{\prime}s<-4$,
+		\begin{equation*}
+			\int_{|z_{4}|>1/\epsilon}\dif^{2}z_{4}\,|z_{4}|^{\alpha^{\prime}s/2}=4\pi\int_{1/\epsilon}^{\infty}\dif r\,r^{\alpha^{\prime}s/2+1}
+			=-\frac{8\pi}{\alpha^{\prime}s+4}\,\epsilon^{-(\alpha^{\prime}s+4)/2}\:.
+		\end{equation*}
+		This is a simple pole at $\alpha^{\prime}s=-4$ with a residue independent of $\epsilon$. On the other side of \eqref{6.4.13} the propagator is $1/(-k^{2}-m^{2})=1/(s+4/\alpha^{\prime})$, so
+		\begin{equation*}
+			-\frac{8\pi\mi g_{\mathrm{c}}^{4}C_{S_{2}}}{\alpha^{\prime}s+4}=\mi\,\frac{(\mi g_{\mathrm{c}}^{3}C_{S_{2}})^{2}}{s+4/\alpha^{\prime}}=-\frac{\mi\alpha^{\prime}g_{\mathrm{c}}^{6}C_{S_{2}}^{2}}{\alpha^{\prime}s+4}\quad\Rightarrow\quad C_{S_{2}}=\frac{8\pi}{\alpha^{\prime}g_{\mathrm{c}}^{2}}\:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 Like the Veneziano amplitude, the amplitude of four closed string tachyons can be expressed with gamma functions:
 \begin{equation}
@@ -1736,7 +1842,7 @@ where $e_{1 \mu \nu} e_{1}^{\mu \nu}=1$.
 		\end{equation*}
 		At (1), $k_{2}^{\mu}\rightarrow\frac{1}{2}k_{23}^{\mu}$ and $k_{3}^{\mu}\rightarrow-\frac{1}{2}k_{23}^{\mu}$, because $k_{2}+k_{3}=-k_{1}$ and $e_{1\mu\nu}k_{1}^{\mu}=0$. The factor $\bar\partial X^{\nu}(\bar z_{1})$ gives the complex conjugate function, again with the factor $-\mi\alpha^{\prime}/4$. The positions cancel,
 		\begin{equation*}
-			\underbrace{|z_{12}z_{13}z_{23}|^{2}}_{\text{ghosts}}\;\underbrace{|z_{23}|^{-4}}_{\text{exponentials}}\;\frac{|z_{23}|^{2}}{|z_{12}z_{13}|^{2}}=1\:,
+			\underbrace{|z_{12}z_{13}z_{23}|^{2}}_{\mathclap{\text{ghosts}}}\;\underbrace{|z_{23}|^{-4}}_{\mathclap{\text{exponentials}}}\;\frac{|z_{23}|^{2}}{|z_{12}z_{13}|^{2}}=1\:,
 		\end{equation*}
 		and the constants are, with \eqref{6.6.8},
 		\begin{equation*}
@@ -1840,9 +1946,14 @@ where we have now indicated the explicit dependence of the integrals on $\alpha^
 			|z|^{2}\rightarrow z\bar z+\mi\epsilon\:,\qquad |1-z|^{2}\rightarrow(1-z)(1-\bar z)+\mi\epsilon\:.
 		\end{equation*}
 
-		\emph{Range of $z$.} For fixed $z$ the integrand has the branch points $\bar z=-\mi\epsilon/z$ and $\bar z=1+\mi\epsilon/(1-z)$. For $z<0$ both lie above the contour of $\bar z$, and for $z>1$ both lie below it. The contour can then be closed on the other side, and the integral over $\bar z$ is zero. Only $0<z<1$ contributes, where the contour passes between the two points, as in (b).
+		\emph{Range of $z$.} For fixed $z$ the integrand has the branch points $\bar z=-\mi\epsilon/z$ and $\bar z=1+\mi\epsilon/(1-z)$. For $z<0$ both lie above the contour of $\bar z$, and for $z>1$ both lie below it. The contour can then be closed on the other side by a half circle of radius $R$, on which
+		\begin{equation*}
+			\Bigl|\int_{\text{half circle}}\dif\bar z\,\bar z^{\,a-1+n_{1}}(1-\bar z)^{b-1+n_{2}}\Bigr|\sim R^{\,a+b+n_{1}+n_{2}-1}\;\xrightarrow{R\rightarrow\infty}\;0
+		\end{equation*}
+		for $a+b+n_{1}+n_{2}<1$.
+		No singularity is enclosed, and the integral over $\bar z$ is zero. Only $0<z<1$ contributes, where the contour passes between the two points, as in (b).
 
-		\emph{Integral over $\bar z$.} We pull the contour around the cut from $1$ to $\infty$, as in (c). Above the cut $1-\bar z=\me^{-\mi\pi}(\bar z-1)$, and below it $1-\bar z=\me^{\mi\pi}(\bar z-1)$, so
+		\emph{Integral over $\bar z$.} We pull the contour around the cut from $1$ to $\infty$, as in (c). The large circle vanishes as above, and a small circle of radius $\delta$ around $\bar z=1$ contributes $\delta^{\,b+n_{2}}\rightarrow0$ for $b+n_{2}>0$. Above the cut $1-\bar z=\me^{-\mi\pi}(\bar z-1)$, and below it $1-\bar z=\me^{\mi\pi}(\bar z-1)$, so
 		\begin{align*}
 			\int\dif\bar z\,\bar z^{\,a-1+n_{1}}(1-\bar z)^{b-1+n_{2}}
 			&=\bigl[\me^{\mi\pi(b-1+n_{2})}-\me^{-\mi\pi(b-1+n_{2})}\bigr]\int_{1}^{\infty}\dif\bar z\,\bar z^{\,a-1+n_{1}}(\bar z-1)^{b-1+n_{2}}\\
@@ -1901,6 +2012,26 @@ It appears in amplitudes that are integrated over $z_{14}$. When
 	\alpha^{\prime} k_{1} \cdot k_{4}=\frac{\alpha^{\prime}}{2}(k_{1}+k_{4})^{2}-4>-2 \:, \label{6.6.25}
 \end{equation}
 the integral converges at $z_{14} \rightarrow 0$, and it has a pole at $-2$. The coefficient of this pole is the tachyon vertex operator. Therefore, if a pair of tachyons in any amplitude has total momentum $(k_{1}+k_{4})^{2}=4 / \alpha^{\prime}$, there will be a pole, and unitarity requires it to be proportional to the amplitude with one fewer tachyon. Poles in momentum space correspond to long distances in spacetime, so this is a process where two tachyons scatter into one tachyon, which then propagates and interacts with the other particles. If we carry the OPE further, the terms of order $z_{14}$ and $\bar{z}_{14}$ do not produce poles, because the angular integral gives zero. The term of order $z_{14} \bar{z}_{14}$ gives the massless poles, and so on.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The contraction of the exponentials gives $\me^{-k_{1}\cdot k_{4}(-\frac{\alpha^{\prime}}{2}\ln|z_{14}|^{2})}=|z_{14}|^{\alpha^{\prime}k_{1}\cdot k_{4}}$. Inside the normal ordering, $\partial\bar\partial X=0$, so $X(z_{1},\bar z_{1})$ is expanded as
+		\begin{align*}
+			X(z_{1},\bar z_{1})&=X+z_{14}\,\partial X+\bar z_{14}\,\bar\partial X+O(z_{14}^{2},\bar z_{14}^{2})\:,\\
+			\me^{\mi k_{1}\cdot X(z_{1},\bar z_{1})+\mi k_{4}\cdot X}&=\bigl(1+\mi z_{14}\,k_{1}\cdot\partial X\bigr)\bigl(1+\mi\bar z_{14}\,k_{1}\cdot\bar\partial X\bigr)\me^{\mi(k_{1}+k_{4})\cdot X}+\ldots\:,
+		\end{align*}
+		with all fields on the right at $z_{4}$, which is \eqref{6.6.24}. A term $z_{14}^{M}\bar z_{14}^{\tilde M}$, integrated over $|z_{14}|<r$ with $\dif^{2}z=2\rho\,\dif\rho\,\dif\theta$, gives
+		\begin{equation*}
+			\begin{split}
+			\int\dif^{2}z\,|z|^{\alpha^{\prime}k_{1}\cdot k_{4}}z^{M}\bar z^{\tilde M}&=2\int_{0}^{r}\dif\rho\,\rho^{\alpha^{\prime}k_{1}\cdot k_{4}+M+\tilde M+1}\int_{0}^{2\pi}\dif\theta\,\me^{\mi(M-\tilde M)\theta}\\
+			&=4\pi\,\delta_{M\tilde M}\,\frac{r^{\alpha^{\prime}k_{1}\cdot k_{4}+2M+2}}{\alpha^{\prime}k_{1}\cdot k_{4}+2M+2}\:.
+			\end{split}
+		\end{equation*}
+		With $k=k_{1}+k_{4}$ and $k_{1}^{2}=k_{4}^{2}=4/\alpha^{\prime}$, the denominator is $\frac{\alpha^{\prime}}{2}\bigl[k^{2}+\frac{4}{\alpha^{\prime}}(M-1)\bigr]$. For $M=0$ the pole and its coefficient are
+		\begin{equation*}
+			\frac{8\pi}{\alpha^{\prime}(k^{2}-4/\alpha^{\prime})}:\mathrel{\me^{\mi k\cdot X}(z_{4},\bar z_{4})}:\:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 We now look more closely at how local spacetime symmetries are preserved in string amplitudes. The scattering amplitudes that we calculated are all zero if any polarization has the form $e_{\mu}=k_{\mu}$, or $e_{\mu \nu}=\zeta_{\mu} k_{\nu}+k_{\mu} \tilde{\zeta}_{\nu}$ with $k \cdot \zeta=k \cdot \tilde{\zeta}=0$. In \eqref{6.6.14}, for example, $k_{1}\cdot k_{23}=k_{3}^{2}-k_{2}^{2}=0$. This corresponds to the invariance of the action under Yang-Mills, coordinate, and antisymmetric tensor transformations. As discussed in section \ref{sec:3.6}, the vertex operator for a longitudinal polarization is the sum of a total derivative and a term that vanishes by the equations of motion,
 \begin{equation*}
@@ -2102,6 +2233,26 @@ This is a sum over the states on the circle in figure~\ref{fig:6.7a}(b). By \eqr
 	\bar{z}_{2}^{\tilde{h}_{m}-\tilde{h}_{l}-\tilde{h}_{j}} c_{i k m} c^{m}{}_{l j} \:. \label{6.7.18}
 \end{equation}
 Thus the operator product coefficients determine the three-point expectation values and also the four-point expectation values.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The OPE of the two operators on the right is
+		\begin{equation*}
+			\mathscr{A}_{k}(z_{1},\bar z_{1})\,\mathscr{A}_{j}(0,0)=\sum_{l}z_{1}^{h_{l}-h_{k}-h_{j}}\,\bar z_{1}^{\tilde h_{l}-\tilde h_{k}-\tilde h_{j}}\,c^{l}{}_{kj}\,\mathscr{A}_{l}(0,0)\:.
+		\end{equation*}
+		Paired with $\mathscr{A}^{\prime}_{i}(\infty,\infty)$, a term gives $\mathscr{G}_{il}$, which is zero unless $h_{l}=h_{i}$ and $\tilde h_{l}=\tilde h_{i}$. With $c_{ikj}=\mathscr{G}_{il}\,c^{l}{}_{kj}$ this is \eqref{6.7.15},
+		\begin{equation*}
+			\lAngle i|\hat{\mathscr{A}}_{k}(z_{1},\bar z_{1})|j\rangle=z_{1}^{h_{i}-h_{k}-h_{j}}\,\bar z_{1}^{\tilde h_{i}-\tilde h_{k}-\tilde h_{j}}\,c_{ikj}\:.
+		\end{equation*}
+		In the four-point function, \eqref{6.7.17} is inserted between the two operators,
+		\begin{equation*}
+			\lAngle i|\hat{\mathscr{A}}_{k}(z_{1},\bar z_{1})\hat{\mathscr{A}}_{l}(z_{2},\bar z_{2})|j\rangle=\sum_{m,n}\lAngle i|\hat{\mathscr{A}}_{k}(z_{1},\bar z_{1})|m\rangle\,\mathscr{G}^{mn}\,\lAngle n|\hat{\mathscr{A}}_{l}(z_{2},\bar z_{2})|j\rangle\:.
+		\end{equation*}
+		Each matrix element is of the form above. The weights of $n$ equal those of $m$, and $\mathscr{G}^{mn}c_{nlj}=c^{m}{}_{lj}$, so the sum is
+		\begin{equation*}
+			\sum_{m}z_{1}^{h_{i}-h_{k}-h_{m}}\,\bar z_{1}^{\tilde h_{i}-\tilde h_{k}-\tilde h_{m}}\,z_{2}^{h_{m}-h_{l}-h_{j}}\,\bar z_{2}^{\tilde h_{m}-\tilde h_{l}-\tilde h_{j}}\,c_{ikm}\,c^{m}{}_{lj}\:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 For vertex operators of weight $(1,1)$ this expansion contains the unitarity of the tree amplitudes. We set $z_{1}=1$ and integrate over the region $|z_{2}|<1$. The state $m$ contributes $c_{ikm}c^{m}{}_{lj}$ times
 \begin{equation*}
@@ -2244,3 +2395,5 @@ For the $X$ CFT, we see that $K^{X}=\mi C_{S_{2}}^{X}$. For the ghost CFT, the L
 Apart from the factors of $\mi$, which are absent in a unitary CFT, one can set $K=1$ by adding an Euler number term to the action, which multiplies all expectation values on the sphere by the same constant $\me^{-2\lambda}$. In a Hermitian basis of operators the two inner products are then the same, and the difference between them can generally be ignored. However, vertex operators with non-zero momentum cannot be Hermitian, since $\overline{\me^{\mi k\cdot X}}=\me^{-\mi k\cdot X}$.
 
 The above discussion extends directly to open strings, with the sphere replaced by the disk.
+
+\input{chapters/exercises6}

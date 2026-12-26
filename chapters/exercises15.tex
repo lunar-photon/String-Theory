@@ -1,0 +1,39 @@
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+
+\begin{exercise}[An entropy beyond the area law]\label{ex:15.1}
+Take the heterotic string on $T^6$, with $\alpha'=16$, and two of the circles with radii $R$ and $\tilde R$ in string units. A black hole has the momentum $n$ and winding number $w$ on the first circle, and the Kaluza--Klein monopole charge $N$ and H-monopole charge $W$ on the second, all positive. In the string frame, with $S$ the inverse square of the string coupling, the relevant part of the action is
+\begin{align*}
+\frac1{32\pi}\int\dif^4x\,\sqrt{-G}\,S\Bigl[&R_G+S^{-2}(\partial S)^2-R^{-2}(\partial R)^2-\tilde R^{-2}(\partial\tilde R)^2-R^2(F^{(1)})^2-\tilde R^2(F^{(2)})^2\\
+&-R^{-2}(F^{(3)})^2-\tilde R^{-2}(F^{(4)})^2\Bigr]\:,
+\end{align*}
+and the near-horizon fields are $\dif s^2=v_1(-r^2\dif t^2+\dif r^2/r^2)+v_2\,\dif\Omega_2^2$, constant $S$, $R$, $\tilde R$, electric fields $F^{(1)}_{rt}=e_1$, $F^{(3)}_{rt}=e_3$ and magnetic fields $F^{(2)}_{\theta\phi}=N\sin\theta$, $F^{(4)}_{\theta\phi}=W\sin\theta$. Let $f(v_1,v_2,S,R,\tilde R,e_1,e_3)$ be the Lagrangian density integrated over $\theta$ and $\phi$. The entropy is the value of $2\pi(e_1q_1+e_3q_3-f)$ at its stationary point, with $q_1=n/2$ and $q_3=w/2$.
+\begin{enumerate}
+\item[(a)] Find the stationary point and the entropy.
+\item[(b)] Add the Gauss--Bonnet term
+\begin{equation*}
+\Delta\mathcal L=\frac{S}{16\pi}\bigl(R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}-4R_{\mu\nu}R^{\mu\nu}+R_G^2\bigr)\:.
+\end{equation*}
+Show that for constant $S$ it does not change the field equations of the metric, and find the new near-horizon solution and entropy.
+\item[(c)] Set $N=W=0$. Split the entropy into the area term of Einstein's theory in this solution and the term from the Gauss--Bonnet density, and compare with exercise~\ref{ex:11.2}.
+\item[(d)] Which dimensionless quantities of the solution must be small for the string loop expansion and for the derivative expansion? Are they small in (c)?
+\item[(e)] Which part of $\ln d$ in exercise~\ref{ex:11.2}(d) has this computation not produced?
+\end{enumerate}
+Sen computed this entropy function and found that the Gauss--Bonnet term alone gives the entropy of the supersymmetric higher derivative theories.\footnote{A. Sen, JHEP 03 (2006) 008, arXiv:hep-th/0508042.} Kraus and Larsen showed that for a horizon with a factor $\mathrm{AdS}_3$ such corrections follow from the two central charges.\footnote{P. Kraus and F. Larsen, JHEP 09 (2005) 034, arXiv:hep-th/0506176.}
+\end{exercise}
+
+\begin{exercise}[Partial waves]\label{ex:15.2}
+Let the minimal scalar of \eqref{bh.3.13} carry angular momentum, $\varphi=\varphi_j(r)\,Y_j\,\me^{-\mi\omega t}$, with $Y_j$ a harmonic on $S^3$, and keep $r_0,r_{\rm P}\ll r_1,r_5$ and $\omega r_{1,5}\ll1$.
+\begin{enumerate}
+\item[(a)] Write the wave equation. Which mass does the field have on the $\mathrm{AdS}_3$ of \eqref{bh.3.17}, and what are the conformal weights of the operator that it couples to?
+\item[(b)] Solve the equation in the region $r\ll1/\omega$ with only an ingoing wave at the horizon.
+\item[(c)] Match to the solution in flat space and find the absorption cross-section of a plane wave into the partial wave $j$.
+\item[(d)] Compute the Fourier transform of the thermal two-point function of a field of weight $h$,
+\begin{equation*}
+\int_{-\infty}^\infty\dif u\,\me^{-\mi\nu u}\Bigl[\frac{\pi T}{\mi\sinh\pi T(u-\mi0)}\Bigr]^{2h}\:,
+\end{equation*}
+and show that a coupling of $j$ derivatives of $\varphi$ to an operator of the weights of (a) gives the dependence of (c) on $\omega$, $T_{\rm L}$ and $T_{\rm R}$. What does symmetry leave undetermined?
+\item[(e)] For which $j$ do the occupation factors become those of fermions? Find the cross-section for $T_{\rm R}\to0$ at fixed $\omega\ll T_{\rm L}$. Does the extremal black hole absorb?
+\end{enumerate}
+Maldacena and Strominger derived the cross-section and its form as a product of two thermal correlators,\footnote{J. M. Maldacena and A. Strominger, Phys. Rev. D56 (1997) 4975, arXiv:hep-th/9702015.} and Mathur asked which brane model reproduces the dependence on the charges and the volume.\footnote{S. D. Mathur, Nucl. Phys. B514 (1998) 204, arXiv:hep-th/9704156.} The same comparison of an absorption probability with a thermal correlator of weights $(h_{\rm L},h_{\rm R})$ is the evidence that the Kerr black hole is described by a conformal field theory.\footnote{I. Bredberg, T. Hartman, W. Song and A. Strominger, JHEP 04 (2010) 019, arXiv:0907.3477.}
+\end{exercise}

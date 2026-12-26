@@ -1,0 +1,623 @@
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+
+\begin{exercise}[A long string]\label{ex:1.1}
+A string of tension $T=1/2\pi\alpha'$ in $D$ dimensions is stretched along $x^1$ over a length $L\gg\alpha'^{1/2}$. Its transverse positions are $Y^i$, $i=2,\dots,D-1$, and a dot between two of them denotes the sum over $i$.
+\begin{enumerate}
+\item[(a)] Take $X^0=\tau$, $X^1=\sigma$ and $X^i=Y^i(\tau,\sigma)$, and expand the Nambu--Goto action \eqref{1.2.9} to fourth order in $Y^i$.
+\item[(b)] Consider the more general action
+\begin{equation*}
+S=-T\int\dif\tau\,\dif\sigma\,\Bigl[1+\frac12\,\partial_aY\cdot\partial^aY+c_2\,(\partial_aY\cdot\partial^aY)^2+c_3\,(\partial_aY\cdot\partial_bY)(\partial^aY\cdot\partial^bY)\Bigr]\:,
+\end{equation*}
+with indices $a,b$ raised by $\eta^{ab}=\operatorname{diag}(-1,1)$. Show that for $D\geq4$ invariance under rotations in the $(x^1,x^i)$ planes requires $c_2=\frac18$ and $c_3=-\frac14$.
+\item[(c)] Keep only the quadratic term and weight a mode of frequency $\omega$ by $\me^{-\epsilon\omega}$. Find the zero-point energy of a closed string of length $L$, and of a string whose two ends are held fixed a distance $L$ apart. Which part of it can be absorbed in $T$?
+\item[(d)] Now let the direction along the string be a circle of circumference $L$, around which a closed string winds once, with momentum $2\pi n/L$ along the circle. Find its exact energy $E$ when its transverse momentum vanishes, and the condition on $N$, $\tilde N$ and $n$.
+\item[(e)] Find the exact spectrum of the open string whose ends are fixed at two points a distance $L$ apart.
+\item[(f)] Expand the energies of (d), with $n=0$, and of (e) at a given level up to order $L^{-3}$, and compare the lowest ones with (c). For which $L$ do the lowest energies become imaginary, and what does this imply for the expansion in $1/L$?
+\end{enumerate}
+The expansion in $1/L$ applies to the flux tube between a quark and an antiquark as well as to a fundamental string. Aharony and Komargodski showed that for a closed long string its terms up to order $L^{-5}$ do not depend on the microscopic theory,\footnote{O. Aharony and Z. Komargodski, JHEP 05 (2013) 118, arXiv:1302.6257. Parts (d) and (e) extend J. Polchinski, \emph{String Theory}, vol.~1, problems 1.8 and 1.6.} and in lattice $SU(N)$ gauge theory most low states of a closed flux tube lie close to the spectrum of (d).\footnote{A. Athenodorou, B. Bringoltz and M. Teper, JHEP 02 (2011) 030, arXiv:1007.4720.} (\hyperref[sol:1.1]{Solution})
+\end{exercise}
+
+\begin{exercise}[Mesons and glueballs]\label{ex:1.2}
+A meson can be modelled by an open string with a quark at each end, and a glueball by a closed string.
+\begin{enumerate}
+\item[(a)] Show that the ends of an open string with Neumann boundary conditions move at the speed of light.
+\item[(b)] Find the energy $E$ and the angular momentum $J$ of an open string that rotates as a straight rod, and of a closed string that is folded onto itself and rotates in the same way. Express $J$ through $E$ and compare the two.
+\item[(c)] In $D=26$, find the largest value of $S^{23}$ among the closed string states of mass $m$, and the states that reach it. Which of them remain in the unoriented theory?
+\item[(d)] Decompose the closed string states with $N=\tilde N=2$ into irreducible representations of $SO(25)$, and give their dimensions. Which survive in the unoriented theory, and which of them contains the state of (c)?
+\item[(e)] Add to the Nambu--Goto action of the open string, at each end, the action of a particle of mass $m$,
+\begin{equation*}
+-m\int\dif\tau\,(-\dot X^\mu\dot X_\mu)^{1/2}\:.
+\end{equation*}
+For the rod $X^0=\tau$, $X^1+\mi X^2=\sigma\,\me^{\mi\omega\tau}$ with $-d\leq\sigma\leq d$, find the condition on $\omega$ and $d$, and then $E$ and $J$ as functions of the speed $v=\omega d$ of the ends.
+\item[(f)] Find the first correction to the relation between $J$ and $E$ of (b) for $m\ll E$.
+\end{enumerate}
+Sonnenschein and Weissman fitted the trajectories of observed mesons with the expressions of (e) and extracted the masses at the ends and the slope,\footnote{J. Sonnenschein and D. Weissman, JHEP 08 (2014) 013, arXiv:1402.5603. Parts (a) and (d) start from J. Polchinski, \emph{String Theory}, vol.~1, problems 1.2 and 1.4.} and they proposed to tell glueballs from mesons by the slopes found in (b).\footnote{J. Sonnenschein and D. Weissman, JHEP 12 (2015) 011, arXiv:1507.01604.} (\hyperref[sol:1.2]{Solution})
+\end{exercise}
+
+\begin{exercise}[Why strings and not membranes]\label{ex:1.3}
+An object with $p$ spatial dimensions has worldvolume coordinates $\sigma^a=(\tau,\sigma^r)$, $r=1,\dots,p$, and induced metric $h_{ab}=\partial_aX^\mu\partial_bX_\mu$. Consider
+\begin{equation*}
+S_p=-\frac{T_p}{2}\int\dif^{p+1}\sigma\,(-\gamma)^{1/2}\bigl(\gamma^{ab}h_{ab}-\Lambda\bigr)\:,
+\end{equation*}
+where $\gamma_{ab}$ is an independent metric with determinant $\gamma$, and $T_p$ and $\Lambda$ are constants.
+\begin{enumerate}
+\item[(a)] For $p\neq1$, for which $\Lambda$ does the equation of motion of $\gamma_{ab}$ give $\gamma_{ab}=h_{ab}$, and what is then $S_p$? For which $p$ is the action Weyl-invariant when $\Lambda=p-1$?
+\item[(b)] Choose coordinates with $X^+=\tau$ and $h_{0r}=0$. Show that the momentum density $P^+$ does not depend on $\tau$, and that the Hamiltonian is
+\begin{equation*}
+H=\int\dif^p\sigma\,\frac{P^iP^i+T_p^2\det\bigl(\partial_rX^j\partial_sX^j\bigr)}{2P^+}\:.
+\end{equation*}
+Compare with \eqref{1.3.19} for $p=1$.
+\item[(c)] For a membrane, $p=2$, take $P^+=p^+/A$ with $A=\int\dif^2\sigma$. Write $H$ through $\{f,g\}=\partial_1f\,\partial_2g-\partial_2f\,\partial_1g$, and find the constraint on $P^i$ and $X^i$ that the choice of coordinates leaves behind.
+\item[(d)] Find all configurations with vanishing potential energy for $p=1$ and for $p=2$. What can a membrane do at no cost in energy that a string cannot?
+\item[(e)] In quantum mechanics the zero-point energy of the neighbouring modes may close such a direction. A model with two coordinates is $H_{\rm B}=p_1^2+p_2^2+x_1^2x_2^2$. Show that $H_{\rm B}\geq\frac12\bigl(p_1^2+p_2^2+\lvert x_1\rvert+\lvert x_2\rvert\bigr)$. Is the spectrum discrete?
+\item[(f)] With fermions the model becomes $H_{\rm S}=H_{\rm B}+x_1\sigma_1+x_2\sigma_3$, where $\sigma_{1,3}$ are Pauli matrices. Find normalized states that move off to infinity along $x_1=0$ and have $\lVert(H_{\rm S}-E)\psi\rVert$ arbitrarily small for any $E\geq0$. What does this mean for the spectrum of a supersymmetric membrane?
+\end{enumerate}
+The model of (f) was introduced by de Wit, L\"uscher and Nicolai in their study of the spectrum of the supermembrane, and it is still studied numerically.\footnote{P. Buividovich, PoS(LATTICE2022)246, arXiv:2210.05288.} Banks, Fischler, Shenker and Susskind read the continuous spectrum that these authors found as states of several particles, and took the matrix version of the Hamiltonian of (c) as a definition of M-theory.\footnote{T. Banks, W. Fischler, S. H. Shenker and L. Susskind, Phys. Rev. D55 (1997) 5112, arXiv:hep-th/9610043.} (\hyperref[sol:1.3]{Solution})
+\end{exercise}
+
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+
+\paragraph{\hyperref[ex:1.1]{Exercise \ref*{ex:1.1}}.}\label{sol:1.1}
+\begin{enumerate}
+\item[(a)] With $X^0=\tau$ and $X^1=\sigma$, the induced metric \eqref{1:hab} splits into the flat metric $\eta_{ab}=\operatorname{diag}(-1,1)$ and a part $M_{ab}$ from the transverse fields,
+\begin{equation*}
+h_{ab}=\underbrace{-\partial_a\tau\,\partial_b\tau+\partial_a\sigma\,\partial_b\sigma}_{\mathclap{\eta_{ab}}}+\underbrace{\partial_aY^i\,\partial_bY^i}_{\mathclap{M_{ab}}}
+=\begin{pmatrix}-1+M_{\tau\tau}&M_{\tau\sigma}\\ M_{\tau\sigma}&1+M_{\sigma\sigma}\end{pmatrix}\:.
+\end{equation*}
+We expand the determinant,
+\begin{equation*}
+-\det h_{ab}=(1-M_{\tau\tau})(1+M_{\sigma\sigma})+M_{\tau\sigma}^2
+=1+\underbrace{M_{\sigma\sigma}-M_{\tau\tau}}_{\mathclap{\text{second order}}}\;\underbrace{-\,M_{\tau\tau}M_{\sigma\sigma}+M_{\tau\sigma}^2}_{\mathclap{\text{fourth order}}}\:.
+\end{equation*}
+To write this with indices, we raise one index, $M^a{}_b=\eta^{ac}M_{cb}$, and form two traces,
+\begin{align*}
+t_1&=M^a{}_a=M_{\sigma\sigma}-M_{\tau\tau}=\partial_aY\cdot\partial^aY\:,\\
+t_2&=M^a{}_bM^b{}_a=M_{\tau\tau}^2+M_{\sigma\sigma}^2-2M_{\tau\sigma}^2=(\partial_aY\cdot\partial_bY)(\partial^aY\cdot\partial^bY)\:.
+\end{align*}
+Their combination $t_1^2-t_2=-2M_{\tau\tau}M_{\sigma\sigma}+2M_{\tau\sigma}^2$ is twice the fourth-order term, so
+\begin{equation*}
+-\det h_{ab}=1+x\:,\qquad x=t_1+\tfrac12\bigl(t_1^2-t_2\bigr)\:.
+\end{equation*}
+We insert this into $\sqrt{1+x}=1+\frac x2-\frac{x^2}8+\dots$ and keep $x^2=t_1^2$,
+\begin{equation*}
+\sqrt{-\det h_{ab}}=1+\frac{t_1}2+\frac{t_1^2-t_2}4-\frac{t_1^2}8=1+\frac{t_1}{2}+\frac{t_1^2}{8}-\frac{t_2}{4}\:.
+\end{equation*}
+The Nambu--Goto action \eqref{1.2.9}, with $T$ from \eqref{1:T}, is therefore
+\begin{equation*}
+S_{\rm NG}=-T\int\dif\tau\,\dif\sigma\Bigl[1+\tfrac12\,\partial_aY\cdot\partial^aY+\tfrac18\,(\partial_aY\cdot\partial^aY)^2-\tfrac14\,(\partial_aY\cdot\partial_bY)(\partial^aY\cdot\partial^bY)+O(Y^6)\Bigr]\:.
+\end{equation*}
+
+\item[(b)] A rotation by a small angle $\theta$ in the $(x^1,x^2)$ plane is the case $X'^1=X^1-\theta X^2$, $X'^2=X^2+\theta X^1$ of \eqref{1:poin}. On the worldsheet $X^1=\sigma$, so the point $\sigma$ gets the new label $\sigma'=\sigma-\theta\,Y^2(\tau,\sigma)$, and by \eqref{diffeomorphism}
+\begin{equation*}
+Y'^i(\tau,\sigma')=Y^i(\tau,\sigma)+\theta\,\delta^{i2}\sigma\:.
+\end{equation*}
+Expressing the left side at $\sigma$ with a Taylor expansion gives the change of the field,
+\begin{equation*}
+\delta Y^i(\tau,\sigma)=Y'^i(\tau,\sigma)-Y^i(\tau,\sigma)=\theta\,\bigl(\underbrace{\delta^{i2}\sigma}_{\text{no field}}+\underbrace{Y^2\,\partial_\sigma Y^i}_{\text{quadratic in }Y}\bigr)\:.
+\end{equation*}
+The first term lowers the number of fields by one and the second raises it by one. The quadratic term of the Lagrangian therefore changes at first order in $Y$ and at third order. The first-order change is a total derivative,
+\begin{equation*}
+\theta\,\partial^aY^i\,\partial_a(\delta^{i2}\sigma)=\theta\,\partial_\sigma Y^2\:.
+\end{equation*}
+The third-order change comes from the quadratic term with $Y^2\partial_\sigma Y^i$, and from the quartic terms with $\delta^{i2}\sigma$. For the quadratic term,
+\begin{align*}
+\partial^aY^i\,\partial_a\bigl(Y^2\partial_\sigma Y^i\bigr)
+&=(\partial^aY^i\,\partial_aY^2)\,\partial_\sigma Y^i+Y^2\,\partial^aY^i\,\partial_\sigma\partial_aY^i\\
+&\eqs{1}(\partial^aY^i\,\partial_aY^2)\,\partial_\sigma Y^i+\tfrac12\,Y^2\,\partial_\sigma t_1\\
+&\eqs{2}\underbrace{(\partial^aY^i\,\partial_aY^2)\,\partial_\sigma Y^i}_{\mathclap{A}}-\tfrac12\underbrace{t_1\,\partial_\sigma Y^2}_{\mathclap{B}}+\partial_\sigma\bigl(\tfrac12Y^2t_1\bigr)\:.
+\end{align*}
+At (1), $\partial^aY^i\partial_\sigma\partial_aY^i=\frac12\partial_\sigma t_1$. At (2) we integrate by parts in $\sigma$. For the quartic terms we need
+\begin{equation*}
+\delta_0M_{ab}=\theta\,\bigl(\delta_a^\sigma\,\partial_bY^2+\delta_b^\sigma\,\partial_aY^2\bigr)\:,
+\end{equation*}
+which gives
+\begin{align*}
+\delta_0\bigl(c_2\,t_1^2\bigr)&=2c_2\,t_1\,\delta_0t_1=2c_2\,t_1\,\bigl(2\theta\,\partial_\sigma Y^2\bigr)=4c_2\,\theta\,B\:,\\
+\delta_0\bigl(c_3\,M_{ab}M^{ab}\bigr)&=2c_3\,M^{ab}\,\delta_0M_{ab}=4c_3\,\theta\,M^{\sigma b}\,\partial_bY^2=4c_3\,\theta\,A\:.
+\end{align*}
+The sum of the three contributions is
+\begin{equation*}
+\delta\mathcal L_{\text{3rd order}}=\theta\,\Bigl[(1+4c_3)\,A+\bigl(4c_2-\tfrac12\bigr)B\Bigr]+\text{total derivative}\:.
+\end{equation*}
+It remains to see that no combination $\kappa_1A+\kappa_2B$ is a total derivative by itself. A total derivative has no Euler--Lagrange equation. For $D\geq4$ there is a second transverse field. We write $\chi=Y^2$ and $\varphi=Y^3$, take the terms of $\kappa_1A+\kappa_2B$ with one $\chi$ and two $\varphi$,
+\begin{equation*}
+\kappa_1\,(\partial^a\varphi\,\partial_a\chi)\,\partial_\sigma\varphi+\kappa_2\,(\partial\varphi)^2\,\partial_\sigma\chi\:,
+\end{equation*}
+and vary with respect to $\chi$,
+\begin{equation*}
+E_\chi=-\partial_a\bigl(\kappa_1\,\partial^a\varphi\,\partial_\sigma\varphi\bigr)-\partial_\sigma\bigl(\kappa_2\,\partial^a\varphi\,\partial_a\varphi\bigr)
+=-\kappa_1\,(\partial_a\partial^a\varphi)\,\partial_\sigma\varphi-(\kappa_1+2\kappa_2)\,\partial^a\varphi\,\partial_a\partial_\sigma\varphi\:.
+\end{equation*}
+This has to vanish for every $\varphi$. Two choices suffice:
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{cccc}
+\hline
+$\varphi$ & $\partial_a\partial^a\varphi$ & $\partial^a\varphi\,\partial_a\partial_\sigma\varphi$ & $E_\chi$\\
+\hline
+$\tau\sigma$ & $0$ & $-\sigma$ & $(\kappa_1+2\kappa_2)\,\sigma$\\
+$\sigma^2$ & $2$ & $4\sigma$ & $-4\kappa_1\sigma-4(\kappa_1+2\kappa_2)\,\sigma$\\
+\hline
+\end{tabular}
+\end{center}
+Hence $\kappa_1=\kappa_2=0$. Invariance therefore requires $1+4c_3=0$ and $4c_2-\frac12=0$,
+\begin{equation*}
+c_3=-\frac14\:,\qquad c_2=\frac18\:.
+\end{equation*}
+With a single transverse field ($D=3$), $A=B$, and only $c_2+c_3=-\frac18$ is fixed. The symmetry that the choice $X^1=\sigma$ hides thus determines the quartic interaction.
+
+\item[(c)] At quadratic order each of the $D-2$ fields obeys $(-\partial_\tau^2+\partial_\sigma^2)Y=0$, the wave equation \eqref{1:wave} with $c=1$. A mode $\me^{\pm\mi k\sigma}$ or $\sin k\sigma$ has the frequency $\omega=\lvert k\rvert$ and the zero-point energy $\omega/2$. The two boundary conditions allow different $k$:
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{llll}
+\hline
+string & condition & modes & frequencies\\
+\hline
+closed & $Y(\sigma+L)=Y(\sigma)$ & $\me^{2\pi\mi r\sigma/L}$, $r=\pm1,\pm2,\dots$ & $2\pi\lvert r\rvert/L$\\
+fixed ends & $Y(0)=Y(L)=0$ & $\sin(\pi r\sigma/L)$, $r=1,2,\dots$ & $\pi r/L$\\
+\hline
+\end{tabular}
+\end{center}
+The constant mode of the closed string has $\omega=0$. The regulated sum is, as in \eqref{1:regA}, a derivative of a geometric series,
+\begin{equation*}
+\sum_{r=1}^\infty r\,\me^{-ry}=-\frac{\dif}{\dif y}\,\frac{1}{\me^y-1}=\frac{\me^{-y}}{(1-\me^{-y})^2}=\frac{1}{y^2}-\frac1{12}+O(y^2)\:.
+\end{equation*}
+For the closed string each $r\geq1$ occurs twice, for $\pm r$, and $y=2\pi\epsilon/L$,
+\begin{equation*}
+E_{\rm closed}=(D-2)\,\frac{2\pi}{L}\sum_{r=1}^\infty r\,\me^{-2\pi\epsilon r/L}
+=(D-2)\Bigl[\underbrace{\frac{L}{2\pi\epsilon^2}}_{\mathclap{\propto L}}-\underbrace{\frac{\pi}{6L}}_{\mathclap{\text{Casimir}}}\Bigr]\:.
+\end{equation*}
+For fixed ends $y=\pi\epsilon/L$,
+\begin{equation*}
+E_{\rm fixed}=(D-2)\,\frac{\pi}{2L}\sum_{r=1}^\infty r\,\me^{-\pi\epsilon r/L}
+=(D-2)\Bigl[\frac{L}{2\pi\epsilon^2}-\frac{\pi}{24L}\Bigr]\:.
+\end{equation*}
+The total energy is $TL+E$. The divergent term is the same energy per unit length in both cases, so it is absorbed in the tension,
+\begin{equation*}
+TL+(D-2)\,\frac{L}{2\pi\epsilon^2}=T_{\rm ren}L\:,\qquad T_{\rm ren}=T+\frac{D-2}{2\pi\epsilon^2}\:.
+\end{equation*}
+The terms in $1/L$ are not proportional to $L$ and cannot be absorbed in $T$. They are physical.
+
+\item[(d)] We now rename the direction along the string $x^2$, so that it is one of the transverse directions of light-cone gauge \eqref{1.3.8}, and $x^1$ is another direction. The field along the circle winds once,
+\begin{equation*}
+X^2(\tau,\sigma)=\underbrace{\frac{L\sigma}{\ell}}_{\text{winding}}+\underbrace{Y(\tau,\sigma)}_{\text{periodic in }\sigma}\:,
+\end{equation*}
+where $0\leq\sigma\leq\ell$. In the Hamiltonian \eqref{1.3.19} the stretching energy is
+\begin{equation*}
+\int_0^\ell\dif\sigma\,(\partial_\sigma X^2)^2=\frac{L^2}{\ell}+\frac{2L}{\ell}\underbrace{\int_0^\ell\dif\sigma\,\partial_\sigma Y}_{\mathclap{=\,0}}+\int_0^\ell\dif\sigma\,(\partial_\sigma Y)^2\:.
+\end{equation*}
+The last term is the one of an unwound string, which leads to \eqref{1:mclosed}. The first one adds
+\begin{equation*}
+\Delta H=\frac{\ell}{4\pi\alpha'p^+}\,\frac1{2\pi\alpha'}\,\frac{L^2}{\ell}=\frac{T^2L^2}{2p^+}\:.
+\end{equation*}
+The momentum along the circle is $p^2=2\pi n/L$, and the other transverse momenta vanish. With the zero-point constant $-(D-2)/24$ of \eqref{1:Aclosed} from each of the two sets of oscillators,
+\begin{equation*}
+p^-=H=\frac{1}{2p^+}\Bigl[\Bigl(\frac{2\pi n}{L}\Bigr)^2+T^2L^2+\frac{2}{\alpha'}\Bigl(N+\tilde N-\frac{D-2}{12}\Bigr)\Bigr]\:.
+\end{equation*}
+In the frame with $p^1=0$ we have $p^+=p^-=E/\sqrt2$ by \eqref{1:xpm}, so $E^2=2p^+p^-$. With $2/\alpha'=4\pi T$ this gives
+\begin{equation*}
+E^2=(TL)^2+\Bigl(\frac{2\pi n}{L}\Bigr)^2+4\pi T\Bigl(N+\tilde N-\frac{D-2}{12}\Bigr)\:.
+\end{equation*}
+The second condition comes from the generator of $\sigma$ translations \eqref{1:P}, $P=-\int_0^\ell\dif\sigma\,\Pi^i\partial_\sigma X^i$. The winding adds one term,
+\begin{equation*}
+P=\underbrace{-\frac{2\pi}{\ell}(N-\tilde N)}_{\mathclap{\text{oscillators}}}-\frac{L}{\ell}\int_0^\ell\dif\sigma\,\Pi^2
+=-\frac{2\pi}{\ell}(N-\tilde N)-\frac{L}{\ell}\,\frac{2\pi n}{L}
+=-\frac{2\pi}{\ell}\,(N-\tilde N+n)\:.
+\end{equation*}
+A physical state has $P=0$. In place of the level matching \eqref{1:level} this gives
+\begin{equation*}
+\tilde N-N=n\:.
+\end{equation*}
+The momentum $n$ of a wound string is carried by its waves. The formulas are written for general $D$; the light-cone quantum theory is Lorentz invariant for $D=26$.
+
+\item[(e)] We again call the direction from one end to the other $x^2$. Light-cone gauge needs the ends to move freely along $x^1$, so we fix them on two lines along $x^1$, a distance $L$ apart, and set $p^1=0$. The frequencies of the transverse oscillators, and with them the spectrum, are those of ends held at two points. All transverse fields then have fixed ends,
+\begin{equation*}
+X^2=\frac{L\sigma}{\ell}+Y^2\:,\qquad X^i=Y^i\ (i\geq3)\:,\qquad Y^i(\tau,0)=Y^i(\tau,\ell)=0\:,
+\end{equation*}
+and their solutions are standing waves with a sine in place of the cosine of \eqref{1.3.22},
+\begin{equation*}
+Y^i=(2\alpha')^{1/2}\sum_{r\neq0}\frac{\alpha^i_r}{r}\,\me^{-\pi\mi rc\tau/\ell}\sin\frac{\pi r\sigma}{\ell}\:,\qquad c=\frac{\ell}{2\pi\alpha'p^+}\:.
+\end{equation*}
+There is no momentum term. From \eqref{1.3.18}, $2\pi\alpha'\Pi^i=\partial_\tau Y^i/c$, and we obtain
+\begin{gather*}
+2\pi\alpha'\Pi^i=-\mi\,(2\alpha')^{1/2}\,\frac{\pi}{\ell}\sum_{r}\alpha^i_r\,\me^{-\pi\mi rc\tau/\ell}\sin\frac{\pi r\sigma}{\ell}\:,\\
+\partial_\sigma Y^i=(2\alpha')^{1/2}\,\frac{\pi}{\ell}\sum_r\alpha^i_r\,\me^{-\pi\mi rc\tau/\ell}\cos\frac{\pi r\sigma}{\ell}\:.
+\end{gather*}
+The sum of the two squares contains
+\begin{equation*}
+\cos\frac{\pi r\sigma}{\ell}\cos\frac{\pi s\sigma}{\ell}-\sin\frac{\pi r\sigma}{\ell}\sin\frac{\pi s\sigma}{\ell}=\cos\frac{\pi(r+s)\sigma}{\ell}\:,\qquad
+\int_0^\ell\dif\sigma\,\cos\frac{\pi(r+s)\sigma}{\ell}=\ell\,\delta_{r,-s}\:.
+\end{equation*}
+The Hamiltonian \eqref{1.3.19} without the stretching term is therefore
+\begin{align*}
+\frac{\ell}{4\pi\alpha'p^+}\int_0^\ell\dif\sigma\Bigl(2\pi\alpha'\Pi^i\Pi^i+\frac{\partial_\sigma Y^i\partial_\sigma Y^i}{2\pi\alpha'}\Bigr)
+&=\frac1{4\alpha'p^+}\sum_{r\neq0}\alpha^i_{-r}\alpha^i_r\\
+&=\frac{1}{2\alpha'p^+}\Bigl(N-\frac{D-2}{24}\Bigr)\:,
+\end{align*}
+where the last step orders the oscillators with \eqref{1.3.25b} and uses \eqref{1.3.32}, as for the free ends in \eqref{1:mopen}. The stretching term adds $\Delta H=T^2L^2/2p^+$ as in (d). With $1/\alpha'=2\pi T$,
+\begin{equation*}
+E^2=2p^+H=(TL)^2+2\pi T\Bigl(N-\frac{D-2}{24}\Bigr)\:,\qquad N=0,1,2,\dots
+\end{equation*}
+There is no level-matching condition.
+
+\item[(f)] We set $a_N=N-\frac{D-2}{24}$. For the closed string with $n=0$ we have $\tilde N=N$ and $N+\tilde N-\frac{D-2}{12}=2a_N$. Both spectra have the form
+\begin{equation*}
+E=TL\,\sqrt{1+x}=TL\Bigl(1+\frac x2-\frac{x^2}8+\dots\Bigr)\:,\qquad
+x_{\rm closed}=\frac{8\pi a_N}{TL^2}\:,\quad x_{\rm fixed}=\frac{2\pi a_N}{TL^2}\:.
+\end{equation*}
+\begin{center}
+\renewcommand{\arraystretch}{2.2}
+\begin{tabular}{lll}
+\hline
+ & level $N$ & lowest level, $N=0$\\
+\hline
+closed & $TL+\dfrac{4\pi a_N}{L}-\dfrac{8\pi^2a_N^2}{TL^3}$ & $TL-\dfrac{\pi(D-2)}{6L}-\dfrac{\pi^2(D-2)^2}{72\,TL^3}$\\
+fixed ends & $TL+\dfrac{\pi a_N}{L}-\dfrac{\pi^2a_N^2}{2TL^3}$ & $TL-\dfrac{\pi(D-2)}{24L}-\dfrac{\pi^2(D-2)^2}{1152\,TL^3}$\\
+\hline
+\end{tabular}
+\end{center}
+up to terms of order $L^{-5}$. The terms in $1/L$ of the lowest states are the zero-point energies of (c). The energies become imaginary when $x<-1$ for $N=0$:
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{lll}
+\hline
+ & $E^2<0$ for $L<L_{\rm c}$ & $D=26$\\
+\hline
+closed & $L_{\rm c}^2=\dfrac{\pi(D-2)}{3T}=\dfrac{2\pi^2\alpha'(D-2)}{3}$ & $L_{\rm c}=4\pi\sqrt{\alpha'}$\\
+fixed ends & $L_{\rm c}^2=\dfrac{\pi(D-2)}{12T}=\dfrac{\pi^2\alpha'(D-2)}{6}$ & $L_{\rm c}=2\pi\sqrt{\alpha'}$\\
+\hline
+\end{tabular}
+\end{center}
+The function $\sqrt{1-L_{\rm c}^2/L^2}$ has a branch point at $L=L_{\rm c}$. The expansion of the lowest energy in $1/L$ therefore converges only for $L>L_{\rm c}$. It describes a long string and says nothing about $L<L_{\rm c}$, where the lowest state is tachyonic. For an excited level it converges for $\lvert x\rvert<1$, a range that starts at larger $L$ the higher the level.
+\end{enumerate}
+
+\paragraph{\hyperref[ex:1.2]{Exercise \ref*{ex:1.2}}.}\label{sol:1.2}
+\begin{enumerate}
+\item[(a)] We use conformal gauge. The equation of motion of the worldsheet metric, \eqref{vanish:Tab} with \eqref{1:Tab}, then states
+\begin{equation*}
+\partial_\tau X^\mu\,\partial_\sigma X_\mu=0\:,\qquad\partial_\tau X^\mu\partial_\tau X_\mu+\partial_\sigma X^\mu\partial_\sigma X_\mu=0\:.
+\end{equation*}
+The Neumann condition \eqref{Neumann-bound} at an end is $\partial_\sigma X^\mu=0$. The second equation becomes there
+\begin{equation*}
+0=\partial_\tau X^\mu\,\partial_\tau X_\mu=-(\partial_\tau X^0)^2+\partial_\tau X^k\,\partial_\tau X^k\:,\qquad k=1,\dots,D-1\:.
+\end{equation*}
+With the velocity $v^k=\dif X^k/\dif X^0=\partial_\tau X^k/\partial_\tau X^0$, dividing by $(\partial_\tau X^0)^2$ gives
+\begin{equation*}
+v^kv^k=1\:,\qquad\lvert v\rvert=1\:.
+\end{equation*}
+
+\item[(b)] The rod is $X^0=\tau$, $X^1+\mi X^2=\sigma\,\me^{\mi\omega\tau}$ with $-d\leq\sigma\leq d$. Its induced metric \eqref{1:hab} and area element are
+\begin{equation*}
+h_{ab}=\begin{pmatrix}-(1-\omega^2\sigma^2)&0\\0&1\end{pmatrix}\:,\qquad\sqrt{-h}=\sqrt{1-\omega^2\sigma^2}\:.
+\end{equation*}
+The equation of motion of the Nambu--Goto action \eqref{1.2.9} is $\partial_aP^a_\mu=0$ with $P^a_\mu=-T\sqrt{-h}\,h^{ab}\partial_bX_\mu$. For $Z=X^1+\mi X^2$ the components are
+\begin{equation*}
+P^\tau=\frac{T\,\partial_\tau Z}{\sqrt{1-\omega^2\sigma^2}}=\frac{\mi T\omega\sigma\,\me^{\mi\omega\tau}}{\sqrt{1-\omega^2\sigma^2}}\:,\qquad
+P^\sigma=-T\sqrt{1-\omega^2\sigma^2}\,\partial_\sigma Z=-T\sqrt{1-\omega^2\sigma^2}\,\me^{\mi\omega\tau}\:,
+\end{equation*}
+and the equation holds for any $\omega$,
+\begin{equation*}
+\partial_\tau P^\tau+\partial_\sigma P^\sigma=-\frac{T\omega^2\sigma\,\me^{\mi\omega\tau}}{\sqrt{1-\omega^2\sigma^2}}+\frac{T\omega^2\sigma\,\me^{\mi\omega\tau}}{\sqrt{1-\omega^2\sigma^2}}=0\:.
+\end{equation*}
+(The component $\mu=0$ holds because $P^{\tau0}$ is independent of $\tau$ and $P^{\sigma0}=0$.) The Neumann condition $P^\sigma=0$ at $\sigma=\pm d$ gives
+\begin{equation*}
+\omega d=1\:,
+\end{equation*}
+so the ends move at the speed of light, as in (a).
+
+For the energy and the angular momentum, we let the rod turn by an angle $\phi(\tau)$. The Lagrangian of \eqref{1.2.9} is
+\begin{equation*}
+\mathsf L=-T\int_{-d}^d\dif\sigma\,\sqrt{1-\dot\phi^2\sigma^2}\:.
+\end{equation*}
+The momentum conjugate to $\phi$ is $J$, and the Legendre transform is $E$. At $\dot\phi=\omega$,
+\begin{align*}
+J&=\pdv{\mathsf L}{\dot\phi}=T\omega\int_{-d}^d\frac{\sigma^2\,\dif\sigma}{\sqrt{1-\omega^2\sigma^2}}\:,\\
+E&=J\omega-\mathsf L=T\int_{-d}^d\dif\sigma\,\frac{\omega^2\sigma^2+(1-\omega^2\sigma^2)}{\sqrt{1-\omega^2\sigma^2}}=T\int_{-d}^d\frac{\dif\sigma}{\sqrt{1-\omega^2\sigma^2}}\:.
+\end{align*}
+We substitute $\omega\sigma=\sin\xi$, $\dif\sigma=\cos\xi\,\dif\xi/\omega$, with $\xi$ from $-\pi/2$ to $\pi/2$,
+\begin{equation*}
+E=\frac{T}{\omega}\int_{-\pi/2}^{\pi/2}\dif\xi=\frac{\pi T}{\omega}\:,\qquad
+J=\frac{T}{\omega^2}\int_{-\pi/2}^{\pi/2}\sin^2\xi\,\dif\xi=\frac{\pi T}{2\omega^2}\:.
+\end{equation*}
+Eliminating $\omega=\pi T/E$, with \eqref{1:T},
+\begin{equation*}
+J_{\rm open}=\frac{E^2}{2\pi T}=\alpha'E^2\:.
+\end{equation*}
+The folded closed string is $X^1+\mi X^2=d\cos s\,\me^{\mi\tau/d}$, $X^0=\tau$, with $0\leq s<2\pi$ (Figure~\ref{fig:s1.a}). With $\sigma=d\cos s$, the range $0<s<\pi$ covers the rod once and $\pi<s<2\pi$ covers it a second time. In the coordinates $(\tau/d,s)$ it solves the wave equation and both conditions of (a),
+\begin{gather*}
+\lvert\partial_{\tau/d}Z\rvert^2+\lvert\partial_sZ\rvert^2=d^2\cos^2s+d^2\sin^2s=d^2=(\partial_{\tau/d}X^0)^2\:,\\\operatorname{Re}\bigl(\partial_{\tau/d}Z\,\partial_sZ^*\bigr)=\operatorname{Re}\bigl(-\mi d^2\cos s\sin s\bigr)=0\:.
+\end{gather*}
+It consists of two open rods on top of each other, so at the same $\omega$
+\begin{equation*}
+E=\frac{2\pi T}{\omega}\:,\quad J=\frac{\pi T}{\omega^2}\qquad\Longrightarrow\qquad J_{\rm closed}=\frac{E^2}{4\pi T}=\frac{\alpha'}{2}E^2\:.
+\end{equation*}
+The closed string has half the slope: at the same energy it is half as long and has twice the tension.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{figure/fig_s1_a.pdf}
+\caption{Rotating strings. (a) A straight open string with a mass $m$ at each end; the tension provides the centripetal force. (b) A closed string folded onto itself; the two halves lie on top of each other and are drawn apart for visibility. Its fold points move at the speed of light.}\label{fig:s1.a}
+\end{figure}
+
+\item[(c)] By \eqref{1:mclosed} and \eqref{1:level}, a closed string state in $D=26$ has $m^2=4(N-1)/\alpha'$ with $N=\tilde N$. The rotation in the $(x^2,x^3)$ plane acts on the oscillators through the spin \eqref{1:Sij} of each side,
+\begin{equation*}
+S^{23}=-\mi\sum_{n=1}^\infty\frac1n\bigl(\alpha^2_{-n}\alpha^3_n-\alpha^3_{-n}\alpha^2_n\bigr)+(\alpha\to\tilde\alpha)\:.
+\end{equation*}
+The combinations $\beta^\dagger_{n,\pm}=(\alpha^2_{-n}\pm\mi\alpha^3_{-n})/\sqrt2$ are its eigen-oscillators. With $[\alpha^2_1,\alpha^2_{-1}]=1$ from \eqref{1:closedcomm},
+\begin{equation*}
+[S^{23},\alpha^2_{-1}]=\mi\,\alpha^3_{-1}\:,\quad[S^{23},\alpha^3_{-1}]=-\mi\,\alpha^2_{-1}\qquad\Longrightarrow\qquad[S^{23},\beta^\dagger_{1,\pm}]=\pm\beta^\dagger_{1,\pm}\:,
+\end{equation*}
+and likewise for every $n$. Each oscillator thus adds $+1$, $-1$ or $0$ to $S^{23}$, and at least $1$ to the level, which is the argument for \eqref{1:S23}. Therefore
+\begin{equation*}
+S^{23}\leq\text{number of oscillators}\leq N+\tilde N=2N\:.
+\end{equation*}
+Both bounds are reached only if every oscillator is $\beta^\dagger_{1,+}$ or $\tilde\beta^\dagger_{1,+}$,
+\begin{equation*}
+S^{23}_{\max}=2N=\frac{\alpha'}{2}m^2+2\:,\qquad
+\underbrace{(\beta^\dagger_{1,+})^N}_{\mathclap{\text{left}}}\,\underbrace{(\tilde\beta^\dagger_{1,+})^N}_{\mathclap{\text{right}}}\,\lvert0,0;k\rangle\:.
+\end{equation*}
+There is one such state at each level, up to the momentum $k$. The operator $\Omega$ of the transformation \eqref{unoriented-transformation} exchanges $\alpha$ and $\tilde\alpha$ and leaves the ground state invariant. The state is symmetric under this exchange, so it remains in the unoriented theory at every level. The slope $\alpha'/2$ agrees with (b), and the intercept $2$ is a quantum effect.
+
+\item[(d)] At level $2$ one side has, with $i,j=2,\dots,25$,
+\begin{equation*}
+\underbrace{\alpha^i_{-2}}_{\mathclap{24}}\:,\quad\underbrace{\alpha^i_{-1}\alpha^j_{-1}}_{\mathclap{24\cdot25/2=300}}\:,\qquad24+300=324=\underbrace{\frac{25\cdot26}{2}-1}_{\mathclap{\text{symmetric traceless tensor of }SO(25)}}\:.
+\end{equation*}
+These massive states therefore form one tensor $e_{IJ}$, $I,J=1,\dots,25$. The closed string takes one from each side, $e_{IJ}\tilde e_{KL}$, with $324^2=104976$ states. We decompose in two steps.
+
+First, we take out the contraction of one index of $e$ with one of $\tilde e$, the matrix $C_{IK}=e_{IJ}\tilde e_{KJ}$. It has $25^2$ components, which separate as in \eqref{1.4.15},
+\begin{equation*}
+C_{IK}=\underbrace{\tfrac12(C_{IK}+C_{KI})-\tfrac1{25}\delta_{IK}C_{JJ}}_{\mathclap{324}}+\underbrace{\tfrac12(C_{IK}-C_{KI})}_{\mathclap{300}}+\underbrace{\tfrac1{25}\delta_{IK}C_{JJ}}_{\mathclap{1}}\:.
+\end{equation*}
+The exchange $e\leftrightarrow\tilde e$ transposes $C$. Second, the traceless rest has four indices, and the pairs $IJ$, $KL$ can be combined into the Young diagrams with row lengths $[4]$, $[3,1]$ and $[2,2]$. We first count these for symmetric tensors $e$ and $\tilde e$ that keep their traces, with $325$ components each. The dimensions are
+\begin{equation*}
+\underbrace{\tbinom{28}{4}=20475}_{\mathclap{[4]}}\:,\quad\underbrace{\tfrac{25\cdot26\cdot27\cdot24}{8}=52650}_{\mathclap{[3,1]}}\:,\quad\underbrace{\tfrac{25^2(25^2-1)}{12}=32500}_{\mathclap{[2,2]}}\:,\qquad\text{sum }325^2\:.
+\end{equation*}
+From each we subtract its traces, which are tensors with two indices. The totally symmetric $[4]$ has a symmetric trace ($325$), the $[2,2]$ tensor has the symmetries of the Riemann tensor and a symmetric ``Ricci'' trace ($325$), and the $[3,1]$ tensor has a symmetric traceless trace and an antisymmetric one ($324+300$):
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{llrc}
+\hline
+representation & dimension & & $e\leftrightarrow\tilde e$\\
+\hline
+$[4]$ & $20475-325$ & $20150$ & even\\
+$[3,1]$ & $52650-324-300$ & $52026$ & odd\\
+$[2,2]$ & $32500-325$ & $32175$ & even\\
+$[2]$ & symmetric traceless part of $C$ & $324$ & even\\
+$[1,1]$ & antisymmetric part of $C$ & $300$ & odd\\
+$[0]$ & trace of $C$ & $1$ & even\\
+\hline
+total & & $104976$ &\\
+\hline
+\end{tabular}
+\end{center}
+The unoriented theory keeps the even ones,
+\begin{equation*}
+[4]+[2,2]+[2]+[0]\:,\qquad20150+32175+324+1=52650=\frac{324\cdot325}{2}\:.
+\end{equation*}
+The state of (c) at $N=2$ has $S^{23}=4$. With $\zeta_I=(\delta_{I2}+\mi\delta_{I3})/\sqrt2$, which obeys $\zeta_I\zeta_I=0$, it is $e_{IJ}=\tilde e_{IJ}=\zeta_I\zeta_J$. The product $\zeta_I\zeta_J\zeta_K\zeta_L$ is totally symmetric and traceless, so the state lies in $[4]$.
+
+\item[(e)] We vary the string together with the two particle actions \eqref{1:pp}, with the velocity $u^\mu$ of \eqref{1:u}. For a particle, as in \eqref{1:ppeom}, and for the string,
+\begin{align*}
+\delta\Bigl[-m\int\dif\tau\,(-\dot X^\mu\dot X_\mu)^{1/2}\Bigr]&=m\int\dif\tau\,u_\mu\,\delta\dot X^\mu=-m\int\dif\tau\,\dot u_\mu\,\delta X^\mu\:,\\
+\delta S_{\rm string}&=\int\dif\tau\,\Bigl[P^\sigma_\mu\,\delta X^\mu\Bigr]_{\sigma=-d}^{\sigma=d}-\int\dif\tau\,\dif\sigma\,(\partial_aP^a_\mu)\,\delta X^\mu\:.
+\end{align*}
+The bulk equation is as in (b). The terms at the ends give
+\begin{equation*}
+m\,\dot u_\mu=\pm P^\sigma_\mu\qquad\text{at }\sigma=\pm d\:.
+\end{equation*}
+This is the equation of motion of a particle on which the string pulls. For the rod $u^Z=\gamma\,\mi\omega\sigma\,\me^{\mi\omega\tau}$ with $\gamma=(1-v^2)^{-1/2}$ and $v=\omega d$, and $\dot u^Z=\dif u^Z/\dif\tau=-\gamma\omega^2\sigma\,\me^{\mi\omega\tau}$. At $\sigma=d$, with $P^\sigma$ from (b),
+\begin{equation*}
+-m\gamma\,\omega^2d\,\me^{\mi\omega\tau}=-\frac{T}{\gamma}\,\me^{\mi\omega\tau}\qquad\Longrightarrow\qquad\underbrace{m\gamma\,\omega v}_{\text{centripetal force}}=\underbrace{\frac{T}{\gamma}}_{\text{tension}}\:.
+\end{equation*}
+The end $\sigma=-d$ gives the same condition. The energy and angular momentum of the string are the integrals of (b), now with $\omega d=v<1$, and each end adds $m\gamma$ and $m\gamma v\,d$:
+\begin{equation*}
+E=T\int_{-d}^d\frac{\dif\sigma}{\sqrt{1-\omega^2\sigma^2}}+2m\gamma\:,\qquad J=T\omega\int_{-d}^d\frac{\sigma^2\,\dif\sigma}{\sqrt{1-\omega^2\sigma^2}}+2m\gamma vd\:.
+\end{equation*}
+With $\omega\sigma=\sin\xi$ and $\vartheta=\arcsin v$,
+\begin{gather*}
+\int_{-d}^d\frac{\dif\sigma}{\sqrt{1-\omega^2\sigma^2}}=\frac1\omega\int_{-\vartheta}^{\vartheta}\dif\xi=\frac{2\vartheta}{\omega}\:,\\
+\int_{-d}^d\frac{\sigma^2\,\dif\sigma}{\sqrt{1-\omega^2\sigma^2}}=\frac1{\omega^3}\int_{-\vartheta}^{\vartheta}\sin^2\xi\,\dif\xi=\frac{\vartheta-\sin\vartheta\cos\vartheta}{\omega^3}\:.
+\end{gather*}
+The condition gives $\omega=T(1-v^2)/mv$. Inserting it,
+\begin{align*}
+E&=\frac{2m}{1-v^2}\Bigl(v\arcsin v+\sqrt{1-v^2}\Bigr)\:,\\
+J&=\frac{m^2v^2}{T\,(1-v^2)^2}\Bigl(\arcsin v+v\sqrt{1-v^2}\Bigr)\:.
+\end{align*}
+
+\item[(f)] A small mass compared with $E$ means $v\to1$. We set $\varepsilon=\sqrt{1-v^2}$, so that
+\begin{equation*}
+\arcsin v=\arccos\varepsilon=\frac\pi2-\varepsilon-\frac{\varepsilon^3}{6}+\dots\:,\qquad v=1-\frac{\varepsilon^2}{2}+\dots
+\end{equation*}
+and the brackets of (e) become
+\begin{align*}
+v\arcsin v+\varepsilon&=\frac\pi2-\frac\pi4\varepsilon^2+\frac{\varepsilon^3}{3}+\dots\:,\\
+\arcsin v+v\varepsilon&=\frac\pi2-\frac{2\varepsilon^3}{3}+\dots
+\end{align*}
+Therefore
+\begin{equation*}
+E=\frac{\pi m}{\varepsilon^2}\Bigl(1-\frac{\varepsilon^2}2+\frac{2\varepsilon^3}{3\pi}\Bigr)\:,\qquad J=\frac{\pi m^2}{2T\varepsilon^4}\,(1-\varepsilon^2)\Bigl(1-\frac{4\varepsilon^3}{3\pi}\Bigr)\:,
+\end{equation*}
+and in the ratio the terms in $\varepsilon^2$ cancel,
+\begin{equation*}
+\frac{J}{E^2}=\frac{1}{2\pi T}\Bigl(1-\frac{8\varepsilon^3}{3\pi}+\dots\Bigr)\:.
+\end{equation*}
+At leading order $\varepsilon^2=\pi m/E$, so
+\begin{equation*}
+J=\alpha'E^2\Bigl[1-\frac{8\sqrt\pi}{3}\Bigl(\frac mE\Bigr)^{3/2}+\dots\Bigr]\:.
+\end{equation*}
+The first correction has the non-integer power $3/2$; the next one is of order $(m/E)^{5/2}$. Masses at the ends lower $J$ at a given energy and bend the trajectory.
+\end{enumerate}
+
+\paragraph{\hyperref[ex:1.3]{Exercise \ref*{ex:1.3}}.}\label{sol:1.3}
+\begin{enumerate}
+\item[(a)] We vary $\gamma^{ab}$ as in the Polyakov action. By \eqref{1:dgam}, $\delta(-\gamma)^{1/2}=-\frac12(-\gamma)^{1/2}\gamma_{ab}\,\delta\gamma^{ab}$, and
+\begin{equation*}
+\delta S_p=-\frac{T_p}2\int\dif^{p+1}\sigma\,(-\gamma)^{1/2}\,\delta\gamma^{ab}\Bigl[h_{ab}-\tfrac12\gamma_{ab}(\gamma^{cd}h_{cd}-\Lambda)\Bigr]\:.
+\end{equation*}
+The bracket vanishes, and for $p=1$, $\Lambda=0$ this is \eqref{1:gh}. We contract it with $\gamma^{ab}$, where $\gamma^{ab}\gamma_{ab}=p+1$,
+\begin{equation*}
+\gamma^{cd}h_{cd}=\frac{p+1}{2}\,(\gamma^{cd}h_{cd}-\Lambda)\qquad\Longrightarrow\qquad\gamma^{cd}h_{cd}=\frac{p+1}{p-1}\,\Lambda\:,
+\end{equation*}
+and insert the result back,
+\begin{equation*}
+h_{ab}=\frac{\Lambda}{p-1}\,\gamma_{ab}\:.
+\end{equation*}
+So $\gamma_{ab}=h_{ab}$ for $\Lambda=p-1$. Then $\gamma^{ab}h_{ab}=p+1$, the bracket in $S_p$ is $(p+1)-(p-1)=2$, and
+\begin{equation*}
+S_p=-T_p\int\dif^{p+1}\sigma\,(-h)^{1/2}\:,
+\end{equation*}
+the volume of the worldvolume. Under a Weyl transformation \eqref{1:weyl}, here $\gamma_{ab}\to\me^{2\kappa}\gamma_{ab}$, the two terms scale as
+\begin{equation*}
+(-\gamma)^{1/2}\gamma^{ab}h_{ab}\to\me^{(p-1)\kappa}(\dots)\:,\qquad(-\gamma)^{1/2}\Lambda\to\me^{(p+1)\kappa}(\dots)\:.
+\end{equation*}
+Invariance needs $p=1$ and $\Lambda=0$, which agrees with $\Lambda=p-1$. Only the string has a Weyl-invariant action.
+
+\item[(b)] By (a) we may use $S=-T_p\int\dif^{p+1}\sigma\,(-h)^{1/2}$. With the light-cone coordinates \eqref{1:xpm}, the product \eqref{1.3.2} and $X^+=\tau$,
+\begin{equation*}
+h_{ab}=-\partial_aX^+\partial_bX^--\partial_aX^-\partial_bX^++\partial_aX^i\partial_bX^i\:,
+\end{equation*}
+so that
+\begin{equation*}
+h_{00}=-2\dot X^-+\dot X^i\dot X^i\:,\qquad u_r\equiv h_{0r}=-\partial_rX^-+\dot X^i\partial_rX^i\:,\qquad g_{rs}\equiv h_{rs}=\partial_rX^i\partial_sX^i\:.
+\end{equation*}
+We set $u_r=0$ only after we have differentiated the Lagrangian. The determinant of the block matrix is
+\begin{equation*}
+-h=g\,\Delta\:,\qquad g=\det g_{rs}\:,\qquad\Delta=-h_{00}+u_r\,g^{rs}u_s\:,\qquad\mathcal L=-T_p\sqrt{g\,\Delta}\:.
+\end{equation*}
+Since $\Delta=2\dot X^--\dot X^i\dot X^i+u_rg^{rs}u_s$, the momenta at $u_r=0$ are
+\begin{align*}
+\pdv{\mathcal L}{\dot X^-}&=-T_p\sqrt{g/\Delta}\equiv-P^+\:,\\
+P^i=\pdv{\mathcal L}{\dot X^i}&=T_p\sqrt{g/\Delta}\,\dot X^i=P^+\dot X^i\:,\\
+\pdv{\mathcal L}{(\partial_rX^-)}&=T_p\sqrt{g/\Delta}\,g^{rs}u_s=0\:.
+\end{align*}
+$\mathcal L$ contains $X^-$ only through its derivatives, so the equation of motion of $X^-$ is
+\begin{equation*}
+\partial_\tau\pdv{\mathcal L}{\dot X^-}+\partial_r\pdv{\mathcal L}{(\partial_rX^-)}=-\partial_\tau P^+=0\:.
+\end{equation*}
+The Hamiltonian that generates $\tau=X^+$ is
+\begin{align*}
+H&=\int\dif^p\sigma\,\bigl(-P^+\dot X^-+P^i\dot X^i-\mathcal L\bigr)\\
+&\eqs{1}\int\dif^p\sigma\,\Bigl[-\frac{P^+}{2}\bigl(\Delta+\dot X^i\dot X^i\bigr)+P^+\dot X^i\dot X^i+T_p\sqrt{g\,\Delta}\Bigr]\\
+&\eqs{2}\int\dif^p\sigma\,\Bigl[\frac{P^+}{2}\dot X^i\dot X^i-\frac{T_p^2g}{2P^+}+\frac{T_p^2g}{P^+}\Bigr]
+=\int\dif^p\sigma\,\frac{P^iP^i+T_p^2\,g}{2P^+}\:.
+\end{align*}
+At (1) we eliminate $\dot X^-=(\Delta+\dot X^i\dot X^i)/2$. At (2) we use $\sqrt\Delta=T_p\sqrt g/P^+$, from the definition of $P^+$. For $p=1$, $g=\partial_\sigma X^i\partial_\sigma X^i$, $T_1=1/2\pi\alpha'$, $P^+=p^+/\ell$ and $P^i=\Pi^i$,
+\begin{equation*}
+H=\frac{\ell}{2p^+}\int_0^\ell\dif\sigma\,\Bigl(\Pi^i\Pi^i+\frac{\partial_\sigma X^i\partial_\sigma X^i}{(2\pi\alpha')^2}\Bigr)\:,
+\end{equation*}
+which is \eqref{1.3.19}.
+
+\item[(c)] For $p=2$ the determinant is
+\begin{align*}
+g&=(\partial_1X^i\partial_1X^i)(\partial_2X^j\partial_2X^j)-(\partial_1X^i\partial_2X^i)(\partial_1X^j\partial_2X^j)\\
+&\eqs{1}\frac12\sum_{i,j}\bigl(\partial_1X^i\,\partial_2X^j-\partial_2X^i\,\partial_1X^j\bigr)^2=\sum_{i<j}\{X^i,X^j\}^2\:.
+\end{align*}
+At (1), expanding the square gives each of the two products twice. With $P^+=p^+/A$,
+\begin{equation*}
+H=\frac{A}{2p^+}\int\dif^2\sigma\,\Bigl[P^iP^i+T_2^2\sum_{i<j}\{X^i,X^j\}^2\Bigr]\:.
+\end{equation*}
+The condition $h_{0r}=0$ determines $X^-$,
+\begin{equation*}
+\partial_rX^-=\dot X^i\,\partial_rX^i=\frac{A}{p^+}\,P^i\,\partial_rX^i\:.
+\end{equation*}
+A solution exists only if $\partial_1(\partial_2X^-)=\partial_2(\partial_1X^-)$, that is,
+\begin{equation*}
+0=\partial_1\bigl(P^i\partial_2X^i\bigr)-\partial_2\bigl(P^i\partial_1X^i\bigr)=\partial_1P^i\,\partial_2X^i-\partial_2P^i\,\partial_1X^i=\{P^i,X^i\}\:.
+\end{equation*}
+(On a surface with handles the integrals of $P^i\dif X^i$ around the closed loops vanish as well.)
+
+\item[(d)] The potential is a sum of squares, so it vanishes only if each square does.
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{lll}
+\hline
+ & condition & configurations\\
+\hline
+$p=1$ & $\partial_\sigma X^i\,\partial_\sigma X^i=0$ & $X^i=X^i(\tau)$: the string is a point\\
+$p=2$ & $\{X^i,X^j\}=0$ for all $i,j$ & $\partial_1X^i$ and $\partial_2X^i$ parallel as vectors\\
+\hline
+\end{tabular}
+\end{center}
+For $p=2$ the map $\sigma\mapsto X^i$ then has rank at most one everywhere, so locally
+\begin{equation*}
+X^i(\sigma^1,\sigma^2)=Y^i\bigl(f(\sigma^1,\sigma^2)\bigr)
+\end{equation*}
+with arbitrary functions $Y^i$ and $f$. The image is a curve or a network of curves, of any length and shape, with vanishing area. A membrane can therefore grow long thin tubes and spikes at no cost in energy, and two parts joined by such a tube cost as much as two separate ones (Figure~\ref{fig:s1.b}). A string has to pay $T_1$ times every length it adds.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{figure/fig_s1_b.pdf}
+\caption{(a) A membrane with a thin spike and with a thin tube that joins two parts. The area of the spike and the tube goes to zero with their radius, so their potential energy does too, whatever their length. (b) A spike of a string has the energy $2T_1\ell$.}\label{fig:s1.b}
+\end{figure}
+
+\item[(e)] We treat $x_2$ as a number and find the lowest energy in $x_1$. With $p_1=-\mi\partial_1$, $\omega=\lvert x_2\rvert$ and $a=p_1-\mi\omega x_1$,
+\begin{equation*}
+0\leq a^\dagger a=(p_1+\mi\omega x_1)(p_1-\mi\omega x_1)=p_1^2+\omega^2x_1^2-\mi\omega[p_1,x_1]=p_1^2+\omega^2x_1^2-\omega\:.
+\end{equation*}
+Since $a$ contains no derivative in $x_2$, integrating this over $x_2$ gives the operator inequalities
+\begin{equation*}
+p_1^2+x_1^2x_2^2\geq\lvert x_2\rvert\:,\qquad p_2^2+x_1^2x_2^2\geq\lvert x_1\rvert\:,
+\end{equation*}
+the second by exchanging the indices. We split the kinetic and potential terms of $H_{\rm B}$ in halves,
+\begin{equation*}
+H_{\rm B}=\tfrac12(p_1^2+p_2^2)+\tfrac12\underbrace{(p_1^2+x_1^2x_2^2)}_{\mathclap{\geq\lvert x_2\rvert}}+\tfrac12\underbrace{(p_2^2+x_1^2x_2^2)}_{\mathclap{\geq\lvert x_1\rvert}}
+\geq\tfrac12\bigl(p_1^2+p_2^2+\lvert x_1\rvert+\lvert x_2\rvert\bigr)\equiv K\:.
+\end{equation*}
+$K$ is a sum of two one-dimensional Hamiltonians with the potential $\lvert x\rvert/2$, which grows without bound, so their spectra are discrete. The $n$th eigenvalue is the minimum, over all $n$-dimensional spaces of states, of the largest expectation value in the space. Therefore
+\begin{equation*}
+H_{\rm B}\geq K\quad\Longrightarrow\quad E_n(H_{\rm B})\geq E_n(K)\;\xrightarrow[n\to\infty]{}\;\infty\:.
+\end{equation*}
+The spectrum of $H_{\rm B}$ is discrete. The classical potential vanishes along both axes (Figure~\ref{fig:s1.c}), but the valleys get narrower, and the zero-point energy $\lvert x_2\rvert$ of the narrow direction closes them.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.5\textwidth]{figure/fig_s1_c.pdf}
+\caption{Lines of constant potential $x_1^2x_2^2=1,4,9,16$. The valleys run along both axes and narrow outwards. The shaded spot is the wave packet of (f), of width $x_2^{-1/2}$ in $x_1$.}\label{fig:s1.c}
+\end{figure}
+
+\item[(f)] Far out on the positive $x_2$ axis, $x_1$ sees an oscillator of frequency $x_2$ with ground energy $x_2$. The spin term $x_2\sigma_3$ gives $-x_2$ on the state $\lvert{\downarrow}\rangle$ with $\sigma_3=-1$, so the two cancel. This suggests
+\begin{gather*}
+\psi=\underbrace{\chi(x_2)}_{\text{packet moving out}}\;\underbrace{\varphi(x_1,x_2)}_{\text{ground state in }x_1}\;\lvert{\downarrow}\rangle\:,\qquad\\
+\varphi=\Bigl(\frac{x_2}{\pi}\Bigr)^{1/4}\me^{-x_2x_1^2/2}\:,\qquad\chi=\lambda^{-1/2}f\Bigl(\frac{x_2-2\lambda}{\lambda}\Bigr)\me^{\mi\sqrt E\,x_2}\:,
+\end{gather*}
+where $f$ is smooth, vanishes outside $[-1,1]$ and has $\int f^2=1$. Then $\psi$ is normalized and lives on $\lambda\leq x_2\leq3\lambda$. We apply $H_{\rm S}-E=-\partial_1^2-\partial_2^2+x_1^2x_2^2+x_1\sigma_1+x_2\sigma_3-E$. First,
+\begin{equation*}
+(-\partial_1^2+x_1^2x_2^2)\,\varphi=x_2\,\varphi\:,\qquad x_2\sigma_3\,\varphi\lvert{\downarrow}\rangle=-x_2\,\varphi\lvert{\downarrow}\rangle\:.
+\end{equation*}
+These cancel. With $\sigma_1\lvert{\downarrow}\rangle=\lvert{\uparrow}\rangle$ the remainder is
+\begin{equation*}
+(H_{\rm S}-E)\psi=\Bigl[\underbrace{-(\chi''+E\chi)\,\varphi}_{\mathclap{R_1}}\;\underbrace{-\,2\chi'\,\partial_2\varphi}_{\mathclap{R_2}}\;\underbrace{-\,\chi\,\partial_2^2\varphi}_{\mathclap{R_3}}\Bigr]\lvert{\downarrow}\rangle+\underbrace{x_1\chi\varphi}_{\mathclap{R_4}}\,\lvert{\uparrow}\rangle\:.
+\end{equation*}
+The norms in $x_1$ are Gaussian integrals. From $\partial_2\varphi=\bigl(\frac1{4x_2}-\frac{x_1^2}{2}\bigr)\varphi$ and $\int\dif x_1\,\varphi^2(1,x_1^2,x_1^4)=\bigl(1,\frac1{2x_2},\frac{3}{4x_2^2}\bigr)$,
+\begin{equation*}
+\lVert\partial_2\varphi\rVert_{x_1}^2=\frac1{16x_2^2}-\frac1{4x_2}\,\frac{1}{2x_2}+\frac14\,\frac{3}{4x_2^2}=\frac{1}{8x_2^2}\:,
+\end{equation*}
+and in the same way
+\begin{equation*}
+\lVert\partial_2^2\varphi\rVert_{x_1}=\frac{\sqrt{15}}{8x_2^2}\:,\qquad\lVert x_1\varphi\rVert_{x_1}=\frac{1}{\sqrt{2x_2}}\:.
+\end{equation*}
+For $\chi$, two derivatives of the plane wave cancel against $E$,
+\begin{equation*}
+\chi''+E\chi=\lambda^{-1/2}\,\me^{\mi\sqrt E x_2}\Bigl(\frac{f''}{\lambda^2}+2\mi\sqrt E\,\frac{f'}{\lambda}\Bigr)\:.
+\end{equation*}
+With $x_2\geq\lambda$ on the support, the four pieces are bounded by
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{ll}
+\hline
+piece & bound on the norm\\
+\hline
+$R_1$ & $\lVert f''\rVert/\lambda^2+2\sqrt E\,\lVert f'\rVert/\lambda$\\
+$R_2$ & $2\,(\lVert f'\rVert/\lambda+\sqrt E)\,/\,(2\sqrt2\,\lambda)$\\
+$R_3$ & $\sqrt{15}/(8\lambda^2)$\\
+$R_4$ & $1/\sqrt{2\lambda}$\\
+\hline
+\end{tabular}
+\end{center}
+Hence
+\begin{equation*}
+\lVert(H_{\rm S}-E)\psi\rVert\leq\frac{1}{\sqrt{2\lambda}}+O\Bigl(\frac1\lambda\Bigr)\;\xrightarrow[\lambda\to\infty]{}\;0\:.
+\end{equation*}
+The packets with $\lambda=4^k$, $k=1,2,\dots$, do not overlap, so they are orthonormal. Therefore every $E\geq0$ belongs to the continuous spectrum of $H_{\rm S}$. The fermions cancel the zero-point energy that closed the valleys in (e).
+
+For the supersymmetric membrane, where the zero-point energies of bosons and fermions cancel in the same way, this means that the spikes of (d) stay free in quantum mechanics. The spectrum is continuous from zero. A membrane then does not give a discrete tower of particle states, as a string does.
+\end{enumerate}

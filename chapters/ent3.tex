@@ -1,0 +1,315 @@
+\section{Two-Dimensional Gravity and Replica Wormholes} \label{sec:ent.3}
+
+The island formula \eqref{15.6.27} gives an entropy that a unitary evolution allows. Hawking's calculation uses the same metric and the same fields outside the horizon, and its entropy grows without limit. The two differ in what they assume about the interior, and this can be seen in the state of the whole system. We follow a model of Penington, Shenker, Stanford and Yang, in which the calculation can be carried to the end.\footnote{G. Penington, S. H. Shenker, D. Stanford and Z. Yang, JHEP 03 (2022) 205, sections 2 and 6 and appendix D.}
+
+Let the radiation that has already been emitted be in one of $k$ orthogonal states $\lvert i\rangle_{\rm R}$. Its partners behind the horizon are then in a corresponding state, and we write $\lvert\psi_i\rangle_{\rm B}$ for the normalized state of the black hole that contains them. The state of the whole system, and the density matrix of the radiation that the trace over the black hole leaves, are
+\begin{equation}
+	\lvert\Psi\rangle=k^{-1/2}\sum_{i=1}^k\lvert\psi_i\rangle_{\rm B}\,\lvert i\rangle_{\rm R} \:, \qquad \rho_{\rm R}=\operatorname{Tr}_{\rm B}\lvert\Psi\rangle\langle\Psi\rvert=\frac1k\sum_{i,j=1}^k\langle\psi_i\vert\psi_j\rangle\,\lvert j\rangle\langle i\rvert \:. \label{ent.3.1}
+\end{equation}
+For Hawking the partners are quanta of ordinary fields behind the horizon, and two different states of such quanta are orthogonal. Then $\langle\psi_i\vert\psi_j\rangle=\delta_{ij}$, all eigenvalues of $\rho_{\rm R}$ are $1/k$, and $S_{\rm rad}=\ln k$. Each new quantum makes $k$ larger, so this entropy has no upper limit.
+
+But the states $\lvert\psi_i\rangle$ are states of the gauge theory, which has only about $\me^{S_{\rm BH}}$ of them at the energy of the black hole. If $k$ is larger, they cannot all be orthogonal. The smallest example has $k=3$ states in a space of two dimensions. Inserting three unit vectors at angles of $120^\circ$ into \eqref{ent.3.1} gives
+\begin{equation*}
+	\psi_1=\begin{pmatrix}1\\0\end{pmatrix} \:, \quad \psi_{2,3}=\frac12\begin{pmatrix}-1\\\pm\sqrt3\end{pmatrix} \quad\Longrightarrow\quad \rho_{\rm R}=\frac13\begin{pmatrix}1&-\frac12&-\frac12\\-\frac12&1&-\frac12\\-\frac12&-\frac12&1\end{pmatrix} \:, \quad \text{eigenvalues }\ \frac12,\ \frac12,\ 0 \:.
+\end{equation*}
+The entropy is $\ln2$ and not $\ln3$. In a space of $d$ dimensions $\rho_{\rm R}$ has at most $d$ nonzero eigenvalues $p_a$, by \eqref{15.6.3}, and since $\sum_ap_a=1$, squaring \eqref{ent.3.1} and taking the trace gives
+\begin{equation}
+	\operatorname{Tr}\rho_{\rm R}^2=\frac1{k^2}\sum_{i,j}\bigl\lvert\langle\psi_i\vert\psi_j\rangle\bigr\rvert^2=\sum_{a=1}^dp_a^2=\frac1d+\sum_{a=1}^d\Bigl(p_a-\frac1d\Bigr)^2\ge\frac1d \:. \label{ent.3.2}
+\end{equation}
+For $k\gg d$ this requires $\lvert\langle\psi_i\vert\psi_j\rangle\rvert^2\sim1/d$ for a typical pair. The three states above have $\lvert\langle\psi_1\vert\psi_2\rangle\rvert^2=\frac14$.
+
+For a black hole the overlaps have to be of order $\me^{-S_{\rm BH}/2}$, which for the black hole of one solar mass after \eqref{bh.1.7} is $\me^{-5\times10^{76}}$. An error of this size is far too small to be noticed in any single overlap. In the entropy it matters, because the number of pairs in \eqref{ent.3.2} is $k^2$. The size also indicates where to look for the correction. Since $S_{\rm BH}=A_{\rm h}/4G_{\rm N}$, no power of $G_{\rm N}$ is as small as $\me^{-S_{\rm BH}}$, but it is the ratio of the weights $\me^{-I}$ of two saddles. Hawking's calculation uses one, the Hawking saddle, and there should be another.
+
+\subsection*{Gravity in Two Dimensions}
+
+Such saddles are easy to find if space has a single dimension $r$. The $(t,r)$ part of a black hole was sufficient in section~\hyperref[sec:ent.2]{\ref*{sec:ent.2}}, where the size of the circle appeared only as the area \eqref{15.6.19}. We therefore write the three-dimensional metric as $\dif s_3^2=G_{ab}\,\dif x^a\dif x^b+\Phi^2\,\dif x^2$, with $G_{ab}$ and $\Phi$ depending only on the two coordinates $x^a=(\tau,r)$ and $x$ on the circle of length $2\pi R$. In place of $\Phi$ we use the area of the circle in units of $4G_3$, which we call $2\pi\varphi$. The scalar field $\varphi$ is called the \textbf{dilaton}. Integrating the Euclidean action of three-dimensional gravity over $x$ with this form of the metric gives
+\begin{equation}
+	I=-\frac12\int\dif^2x\,G^{1/2}\varphi\Bigl(\mathbf R+\frac2{L^2}\Bigr)-\int\dif s\,\varphi\Bigl(K-\frac1L\Bigr) \:, \qquad 2\pi\varphi=\frac{2\pi R\,\Phi}{4G_3} \:. \label{ent.3.3}
+\end{equation}
+This is the action of \textbf{JT gravity}, named after Jackiw and Teitelboim.\footnote{C. Teitelboim, Phys. Lett. B126 (1983) 41; R. Jackiw, Nucl. Phys. B252 (1985) 343.} The second integral runs along the boundary with the length element $\dif s$. The \textbf{extrinsic curvature} $K$ says how fast the boundary bends, with $K=1/a$ for a circle of radius $a$ in the plane.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We use coordinates in which $n$ is the distance from the boundary, $n<0$ inside,
+		\begin{equation*}
+			\dif s_3^2=h^2\,\dif u^2+\dif n^2+\Phi^2\,\dif x^2 \:, \qquad h=h(n,u) \:, \quad \Phi=\Phi(n,u) \:.
+		\end{equation*}
+		The Christoffel symbols give for the curvature $\mathbf R_3$ in three dimensions and $\mathbf R$ in two
+		\begin{equation*}
+			\mathbf R=-\frac2h\,\partial_n^2h \:, \qquad \mathbf R_3=\mathbf R-\frac2\Phi\,\nabla^2\Phi \:.
+		\end{equation*}
+		For a surface $n={\rm const}$ the extrinsic curvature $K$ is the derivative of the logarithm of its area element,
+		\begin{equation*}
+			K=\partial_n\ln h \:, \qquad K_3=\partial_n\ln(h\Phi)=K+\frac{\partial_n\Phi}\Phi \:.
+		\end{equation*}
+		The action with its boundary terms is
+		\begin{align*}
+			I&=-\frac1{16\pi G_3}\int\dif^3x\,G^{1/2}\Phi\Bigl(\mathbf R_3+\frac2{L^2}\Bigr)-\frac1{8\pi G_3}\int\dif s\,\dif x\,\Phi\Bigl(K_3-\frac1L\Bigr)\\
+			&\eqs{1}-\frac{2\pi R}{16\pi G_3}\int\dif^2x\,G^{1/2}\Bigl[\Phi\Bigl(\mathbf R+\frac2{L^2}\Bigr)-2\nabla^2\Phi\Bigr]-\frac{2\pi R}{8\pi G_3}\int\dif s\,\Bigl[\Phi\Bigl(K-\frac1L\Bigr)+\partial_n\Phi\Bigr]\\
+			&\eqs{2}-\frac12\int\dif^2x\,G^{1/2}\varphi\Bigl(\mathbf R+\frac2{L^2}\Bigr)-\int\dif s\,\varphi\Bigl(K-\frac1L\Bigr) \:.
+		\end{align*}
+		At (1) the integral over $x$ is $2\pi R$. At (2) $\int\dif^2x\,G^{1/2}\nabla^2\Phi=\int\dif s\,\partial_n\Phi$, so the terms with derivatives of $\Phi$ cancel, and $2\pi R\,\Phi/16\pi G_3=\varphi/2$.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The dilaton appears linearly and without a kinetic term. Varying \eqref{ent.3.3} with respect to $\varphi$ therefore fixes the metric completely, and the variation with respect to the metric determines $\varphi$,
+\begin{equation}
+	\mathbf R=-\frac2{L^2} \:, \qquad\qquad \nabla_a\nabla_b\varphi-G_{ab}\nabla^2\varphi+\frac{G_{ab}}{L^2}\,\varphi=0 \:. \label{ent.3.4}
+\end{equation}
+Every solution is a piece of the same space, the hyperbolic plane, and there are no gravitational waves in it. The solution with a horizon is the one of section~\hyperref[sec:ent.2]{\ref*{sec:ent.2}},
+\begin{equation}
+	\dif s^2=\frac{r^2-r_0^2}{L^2}\,\dif\tau^2+\frac{L^2\,\dif r^2}{r^2-r_0^2} \:, \qquad \varphi=\varphi_r\,\frac r{L^2} \:, \qquad r_0=\frac{2\pi L^2}\beta \:, \label{ent.3.5}
+\end{equation}
+where $\beta=1/T$ is the period of $\tau$ for which the plane is smooth at $r=r_0$. The constant $\varphi_r$ is a length. It is given by the boundary condition, as is $\beta$, because with $z=L^2/r$ we have $\varphi\to\varphi_r/z$. For the three-dimensional black hole $\Phi=r/L$, and with $c=3L/2G_3$ this means $\varphi_r=RL/4G_3=cR/6$.
+
+The black holes of section~\hyperref[sec:bh.1]{\ref*{sec:bh.1}} lead to the same theory if their temperature is low. Close to the horizon of a charged black hole with $r_+-r_-\ll r_0$ we set $r=r_0+\delta$ in \eqref{bh.1.12}, where $r_0$ is now the radius for $T=0$ and $r_\pm=r_0\pm\delta_{\rm h}$. To lowest order in $\delta/r_0$
+\begin{equation}
+	f=\Bigl(1-\frac{r_+}r\Bigr)\Bigl(1-\frac{r_-}r\Bigr)\simeq\frac{\delta^2-\delta_{\rm h}^2}{r_0^2} \:, \qquad \frac{4\pi r^2}{4G_{\rm N}}\simeq\frac{\pi r_0^2}{G_{\rm N}}+\frac{2\pi r_0}{G_{\rm N}}\,\delta=S_0+2\pi\varphi \:. \label{ent.3.6}
+\end{equation}
+The metric is \eqref{ent.3.5} with $L=r_0$, with $\delta$ in place of $r$ and $\delta_{\rm h}$ in place of the $r_0$ there, and $\varphi=r_0\delta/G_{\rm N}$, so $\varphi_r=r_0^3/G_{\rm N}$. What is new is the constant $S_0$, the entropy at $T=0$. It appears in the action as a second term,\footnote{The reduction of the four-dimensional action to \eqref{ent.3.3} and \eqref{ent.3.7} is carried out by L. V. Iliesiu and G. J. Turiaci, arXiv:2003.02860, section 2.}
+\begin{equation}
+	-\frac{S_0}{2\pi}\Bigl[\frac12\int\dif^2x\,G^{1/2}\mathbf R+\int\dif s\,K\Bigr]=-S_0\,\chi \:. \label{ent.3.7}
+\end{equation}
+By the Gauss--Bonnet theorem $\chi$ is the Euler number, as for the dilaton on the world-sheet in section~\hyperref[sec:3.2]{3.2}. A flat disk has $\int\dif s\,K=2\pi$ and $\chi=1$. The field equations do not contain this term, but it gives every geometry the weight $\me^{S_0\chi}$, and $S_0$ is large.
+
+The disk \eqref{ent.3.5} has $\chi=1$, and evaluating \eqref{ent.3.3} and \eqref{ent.3.7} on it gives
+\begin{equation}
+	\begin{split}
+		Z(\beta)=\me^{-I}&=\exp\Bigl[S_0+\frac{2\pi^2\varphi_r}\beta\Bigr] \:, \qquad \varphi_{\rm h}=\frac{2\pi\varphi_r}\beta \:,\\
+		E&=\frac{\varphi_{\rm h}^2}{2\varphi_r} \:, \qquad S(E)=S_0+2\pi\varphi_{\rm h} \:.
+	\end{split} \label{ent.3.8}
+\end{equation}
+Here $\varphi_{\rm h}$ is the value of $\varphi$ at the horizon. The entropy is again the area of the horizon in units of $4G_{\rm N}$. For $S_0=0$ and $\varphi_r=cR/6$ the energy and the entropy are those of \eqref{15.6.14}.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Since $\mathbf R=-2/L^2$, only the boundary contributes to \eqref{ent.3.3}. With $f=(r^2-r_0^2)/L^2$ a curve $r={\rm const}$ has $\dif s=f^{1/2}\,\dif\tau$, and $K=\partial_n\ln h$ with $h=f^{1/2}$ and $\dif n=\dif r/f^{1/2}$ gives
+		\begin{equation*}
+			K=f^{1/2}\,\frac{\dif}{\dif r}\ln f^{1/2}=\frac{f'}{2f^{1/2}} \quad\Longrightarrow\quad f^{1/2}\Bigl(K-\frac1L\Bigr)=\frac1{L^2}\Bigl[r-(r^2-r_0^2)^{1/2}\Bigr]\simeq\frac{r_0^2}{2L^2r} \:.
+		\end{equation*}
+		Inserting this into \eqref{ent.3.3}, with the term \eqref{ent.3.7}, gives for $r\to\infty$
+		\begin{equation*}
+			-I=S_0+\int_0^\beta\dif\tau\,\frac{\varphi_rr}{L^2}\cdot\frac{r_0^2}{2L^2r}=S_0+\frac{\beta\varphi_rr_0^2}{2L^4}\eqs{1}S_0+\frac{\beta\varphi_{\rm h}^2}{2\varphi_r}=S_0+\frac{2\pi^2\varphi_r}\beta \:.
+		\end{equation*}
+		At (1) $\varphi_{\rm h}=\varphi_rr_0/L^2=2\pi\varphi_r/\beta$. Differentiating $\ln Z$ with respect to $\beta$ gives the energy and the entropy,
+		\begin{align*}
+			E&=-\frac{\partial\ln Z}{\partial\beta}=\frac{2\pi^2\varphi_r}{\beta^2}=\frac{\varphi_{\rm h}^2}{2\varphi_r} \:,\\
+			S&=\ln Z+\beta E=S_0+\frac{4\pi^2\varphi_r}\beta=S_0+2\pi\varphi_{\rm h} \:. \qedhere
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+
+\subsection*{Overlaps of Two Interiors}
+
+The states $\lvert\psi_i\rangle$ need an interior in which something can be in $k$ different states. The simplest interior ends at a particle of mass $\mu$ behind the horizon, called an end-of-the-world brane, and the $k$ states are internal states of this brane. They take the place of the partners of the radiation. The brane has the action $\mu\int\dif s$ along its worldline. Varying it together with the gravitational action shows that, where space ends on the brane, the fields satisfy
+\begin{equation}
+	K=0 \:, \qquad\qquad \partial_n\varphi=\mu \:. \label{ent.3.9}
+\end{equation}
+The first condition says that the worldline is a geodesic. The second balances the mass of the brane against the change of the area in the direction $n$ that points out of the space.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In the coordinates $\dif s^2=h^2\,\dif u^2+\dif n^2$ with the brane at $n=0$ and the space at $n<0$ we have $G^{1/2}\mathbf R=-2\,\partial_n^2h$ and $\dif s\,K=\dif u\,\partial_nh$. The terms in the action that contain derivatives, and the brane, are
+		\begin{equation*}
+			I=\int\dif u\int_{n<0}\dif n\,\varphi\,\partial_n^2h-\int\dif u\,\varphi\,\partial_nh\,\Big|_{n=0}+\mu\int\dif u\,h\,\Big|_{n=0}+\dots
+		\end{equation*}
+		A variation $\delta\varphi$ at the brane gives $\partial_nh=0$, and thus $K=\partial_n\ln h=0$. For $\delta h$ we integrate the first term by parts twice,
+		\begin{equation*}
+			\int_{n<0}\dif n\,\varphi\,\partial_n^2h=\varphi\,\partial_nh\,\Big|_{n=0}-\partial_n\varphi\,h\,\Big|_{n=0}+\int_{n<0}\dif n\,h\,\partial_n^2\varphi \:.
+		\end{equation*}
+		The first term on the right cancels against the boundary term, and the coefficient of $\delta h$ at $n=0$ is
+		\begin{equation*}
+			-\partial_n\varphi+\mu=0 \quad\Longrightarrow\quad \partial_n\varphi=\mu \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent As in the thermofield double state \eqref{15.6.1}, where $\me^{-E_n/2T}$ is an evolution over half the period of imaginary time, we prepare $\lvert\psi_i\rangle$ by the evolution over the imaginary time $\beta/2$ that starts at a brane in the state $i$. The overlap $\langle\psi_i\vert\psi_j\rangle$ is then a path integral with the boundary condition of Figure~\ref{fig:ent3a}(a). The boundary has the length $\beta$, at one end of it a brane in the state $j$ begins, and at the other end a brane in the state $i$. The saddle is a part of the disk \eqref{ent.3.5}, cut off by a geodesic (Figure~\ref{fig:ent3a}(b)). At $\tau=0$ space extends from the boundary through the horizon to the brane, and in real time the brane falls into the singularity (Figure~\ref{fig:ent3a}(c)).
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.94\textwidth]{figure/fig_ent_3a.pdf}
+	\caption{The overlap $\langle\psi_i\vert\psi_j\rangle$. (a) The boundary condition, a boundary of the length $\beta$ with a brane at each end. (b) The solution, drawn in the hyperbolic plane such that infinity is a circle. The brane is a geodesic, and the red point is the horizon. (c) The same state in real time. Space ends at the brane behind the horizon.}
+	\label{fig:ent3a}
+\end{figure}
+
+Since both ends belong to the same brane and nothing changes its internal state, the path integral is $Z_1\delta_{ij}$, where $Z_1$ is the weight of this geometry. After normalization $\langle\psi_i\vert\psi_j\rangle=\delta_{ij}$. This is Hawking's result, derived from the saddle in Figure~\ref{fig:ent3a}, and every other geometry with these boundary conditions has a smaller $\chi$ and is suppressed by at least $\me^{-2S_0}$.
+
+The entropy, however, contains the squares $\lvert\langle\psi_i\vert\psi_j\rangle\rvert^2=\langle\psi_i\vert\psi_j\rangle\langle\psi_j\vert\psi_i\rangle$, and we can calculate these directly. The boundary condition now consists of two boundaries of the length $\beta$, and the path integral includes every geometry that ends on them. There are two with the topology of disks (Figure~\ref{fig:ent3b}). In the first each boundary has a disk of its own, which requires $i=j$. In the second one disk ends on both boundaries. A brane in the state $i$ leads from the first boundary to the second and another one in the state $j$ leads back, so $i$ and $j$ can be different. Let $Z_n$ be the weight of a disk with $n$ boundaries and $n$ branes in turn. Adding the geometries of Figures~\ref{fig:ent3a} and~\ref{fig:ent3b}, and dividing by $Z_1$ for each overlap, we find
+\begin{equation}
+	\langle\psi_i\vert\psi_j\rangle=\delta_{ij} \:, \qquad\qquad \bigl\lvert\langle\psi_i\vert\psi_j\rangle\bigr\rvert^2=\delta_{ij}+\frac{Z_2}{Z_1^2} \:. \label{ent.3.10}
+\end{equation}
+The square of the first expression is not the second. In the topological term \eqref{ent.3.7} the connected geometry has $\chi=1$ and the two separate disks have $\chi=2$, so the difference is of order $\me^{-S_0}$. It has the size that \eqref{ent.3.2} requires.\footnote{For $i=j$ the extra term means that the norm of $\lvert\psi_i\rangle$ is 1 only up to a fluctuation of the relative size $\me^{-S_0/2}$, which we neglect.}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.8\textwidth]{figure/fig_ent_3b.pdf}
+	\caption{The path integral for $\lvert\langle\psi_i\vert\psi_j\rangle\rvert^2$. (a) Two boundaries of the length $\beta$ (black). The dashed lines join the ends with the same index. (b), (c) The two geometries, with the branes in blue. In $\operatorname{Tr}\rho_{\rm R}^2$ the indices are summed, and each closed line of branes and dashed lines gives a factor $k$.}
+	\label{fig:ent3b}
+\end{figure}
+
+The connected geometry with $n$ boundaries is a saddle as well. All boundaries and branes lie in one hyperbolic plane around a common center, where $\varphi$ has the value $\varphi_{\rm h}$. A boundary of the length $\beta$ takes up the angle $2\pi\beta T=\beta\varphi_{\rm h}/\varphi_r$ by \eqref{ent.3.8}, and each brane takes up an angle $2\theta_0$. Solving \eqref{ent.3.9} for $\theta_0$, which depends on the mass of the brane, and adding the angles up to $2\pi$, we find
+\begin{equation}
+	\cot\theta_0=\frac{\mu L}{\varphi_{\rm h}} \:, \qquad\qquad n\,\Bigl(\frac{\beta\varphi_{\rm h}}{\varphi_r}+2\theta_0\Bigr)=2\pi \:. \label{ent.3.11}
+\end{equation}
+The bracket grows from $0$ to $\infty$ with $\varphi_{\rm h}$, so there is one saddle for every $n$. The value of $\varphi_{\rm h}$ decreases with $n$, and the connected geometry is colder than the separate ones. Evaluating the action on this saddle shows that its weight can be written as a sum over energies,
+\begin{equation}
+	\begin{split}
+		Z_n&\simeq\int\dif E\,\me^{S(E)}\,y(E)^n \:, \qquad y(E)=\me^{-\beta E}\,b(E) \:,\\
+		\ln b&=-2\varphi_{\rm h}\theta_0+\mu L\,\ln(\varphi_{\rm h}^2+\mu^2L^2) \:,
+	\end{split} \label{ent.3.12}
+\end{equation}
+where $\varphi_{\rm h}$ and $\theta_0$ are functions of $E=\varphi_{\rm h}^2/2\varphi_r$, and $b$ is defined up to a constant factor, which drops out of $Z_n/Z_1^n$.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		\emph{The angle.} The period of the disk is now $1/T$, longer than $\beta$, because the branes take up a part of the angle. With $r=r_0\cosh\eta$ and $\theta=2\pi T\tau$ in \eqref{ent.3.5} the disk is
+		\begin{equation*}
+			\dif s^2=L^2(\dif\eta^2+\sinh^2\eta\,\dif\theta^2) \:, \qquad \varphi=\varphi_{\rm h}\cosh\eta \:.
+		\end{equation*}
+		New coordinates $\sigma,\nu$ with $\cosh\eta=\cosh\nu\cosh\sigma$ and $\tan\theta=\tanh\nu/\sinh\sigma$ give
+		\begin{equation*}
+			\dif s^2=L^2(\dif\nu^2+\cosh^2\nu\,\dif\sigma^2) \:, \qquad \varphi=\varphi_{\rm h}\cosh\nu\cosh\sigma \:.
+		\end{equation*}
+		The lines of constant $\sigma$ are geodesics. For the brane at $\sigma$ the condition \eqref{ent.3.9} is
+		\begin{equation*}
+			\mu=\frac1{L\cosh\nu}\,\frac{\partial\varphi}{\partial\sigma}=\frac{\varphi_{\rm h}}L\,\sinh\sigma \:, \qquad \cot\theta_0=\lim_{\nu\to\infty}\frac{\sinh\sigma}{\tanh\nu}=\sinh\sigma=\frac{\mu L}{\varphi_{\rm h}} \:.
+		\end{equation*}
+		\emph{The action.} The brane ends where $\varphi=\varphi_r/\varepsilon$, at $\me^\nu\simeq2\varphi_r/\varepsilon\varphi_{\rm h}\cosh\sigma$. With $\varphi_{\rm h}^2\cosh^2\sigma=\varphi_{\rm h}^2+\mu^2L^2$ its length is
+		\begin{equation*}
+			2L\,\ln\frac{2\varphi_r}{\varepsilon\,\varphi_{\rm h}\cosh\sigma}=2L\,\ln\frac{2\varphi_r}\varepsilon-L\,\ln(\varphi_{\rm h}^2+\mu^2L^2) \:.
+		\end{equation*}
+		On the brane $K=0$. The boundary contributes $\beta\varphi_{\rm h}^2/2\varphi_r=\beta E$ as in the box after \eqref{ent.3.8}. Adding the term $\mu$ times this length for each of the $n$ branes, and dropping terms that do not depend on $\varphi_{\rm h}$, such as those of the corners between boundary and brane, we obtain
+		\begin{equation*}
+			\ln Z_n=S_0+n\beta E+n\mu L\,\ln(\varphi_{\rm h}^2+\mu^2L^2) \:.
+		\end{equation*}
+		\emph{The sum over energies.} With $\dif\ln b/\dif\varphi_{\rm h}=-2\theta_0$ the exponent $S(E)+n\ln y(E)$ is largest where
+		\begin{equation*}
+			\frac{\dif}{\dif\varphi_{\rm h}}\bigl[S_0+2\pi\varphi_{\rm h}+n\ln y\bigr]=2\pi-n\,\Bigl(\frac{\beta\varphi_{\rm h}}{\varphi_r}+2\theta_0\Bigr)=0 \:,
+		\end{equation*}
+		which is \eqref{ent.3.11}. We insert $2\pi\varphi_{\rm h}=n\varphi_{\rm h}(\beta\varphi_{\rm h}/\varphi_r+2\theta_0)=n(2\beta E+2\varphi_{\rm h}\theta_0)$,
+		\begin{equation*}
+			S(E)+n\ln y(E)=S_0+n\beta E+n\mu L\,\ln(\varphi_{\rm h}^2+\mu^2L^2)=\ln Z_n \:, \quad Z_n\simeq\int\dif E\,\me^{S(E)}\,y(E)^n \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent A connected geometry has one center and therefore one energy, common to all its boundaries, and in the integral it is counted once with the $\me^{S(E)}$ states of this energy. The result also holds beyond the classical approximation. With $\varphi_r=L=1$ the exact functions, which we take from the paper cited above, are $S_0+\ln\sinh2\pi\varphi_{\rm h}$ up to a constant for $S$ and $\lvert\Gamma(\mu-\frac12+\mi\varphi_{\rm h})\rvert^2$ up to a constant for $b$.
+
+We now fix the energy of the black hole, up to a small interval that contains $\me^{S_{\rm BH}}$ states. Restricting \eqref{ent.3.12} to this interval leaves a single term,
+\begin{equation}
+	Z_n=\me^{S_{\rm BH}}\,y^n \quad\Longrightarrow\quad \frac{Z_n}{Z_1^n}=\me^{-(n-1)S_{\rm BH}} \:, \label{ent.3.13}
+\end{equation}
+and the details of the brane have disappeared. In $\operatorname{Tr}\rho_{\rm R}^2$ the indices $i$ and $j$ are summed. The separate disks give $k\,Z_1^2$ and the connected one gives $k^2Z_2$. Adding the two, dividing by the normalization $(k\,Z_1)^2$ and using \eqref{ent.3.13}, we find
+\begin{equation}
+	\operatorname{Tr}\rho_{\rm R}^2=\frac{k\,Z_1^2+k^2\,Z_2}{(k\,Z_1)^2}=\frac1k+\me^{-S_{\rm BH}} \:. \label{ent.3.14}
+\end{equation}
+For Haar-random states of a system with the dimensions $k$ and $\me^{S_{\rm BH}}$ the average \eqref{ent.2.1} is the same, up to corrections of the relative order $1/k\,\me^{S_{\rm BH}}$. The first term belongs to the Hawking saddle. For $k\gg\me^{S_{\rm BH}}$ the second term is the larger one, although it is suppressed by $\me^{-S_{\rm BH}}$ in every single overlap, and it saturates the bound \eqref{ent.3.2}.
+
+\subsection*{The Entropy from $n$ Copies}
+
+For the entropy we need all powers of $\rho_{\rm R}$, as in \eqref{15.6.9}. Taking the trace of the $n$th power of \eqref{ent.3.1} gives
+\begin{equation*}
+	\operatorname{Tr}\rho_{\rm R}^n=\frac1{k^n}\sum_{i_1,\dots,i_n}\langle\psi_{i_1}\vert\psi_{i_2}\rangle\langle\psi_{i_2}\vert\psi_{i_3}\rangle\cdots\langle\psi_{i_n}\vert\psi_{i_1}\rangle
+\end{equation*}
+with $n$ boundaries, and Figure~\ref{fig:ent3c} shows some of the geometries that end on them. If all copies are separate, there is one sum over $k$ states, and if all are connected there are $n$. With \eqref{ent.3.13} their contributions are
+\begin{equation}
+	\frac{k\,Z_1^n}{(k\,Z_1)^n}=k^{-(n-1)} \:, \qquad\qquad \frac{k^nZ_n}{(k\,Z_1)^n}=\me^{-(n-1)S_{\rm BH}} \:. \label{ent.3.15}
+\end{equation}
+The first is larger for $k\ll\me^{S_{\rm BH}}$ and the second for $k\gg\me^{S_{\rm BH}}$. By \eqref{15.6.9} they give the entropies $\ln k$ and $S_{\rm BH}$. A geometry that connects the copies is a replica wormhole, and the one that keeps them separate is the Hawking saddle.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.97\textwidth]{figure/fig_ent_3c.pdf}
+	\caption{Geometries for $\operatorname{Tr}\rho_{\rm R}^n$ with $n=5$, drawn as in Figure~\ref{fig:ent3b}, and their contributions. (a) All copies separate. (b) Two copies connected. (c) All copies connected. The copies are related by rotations about the point $\gamma$, and one of them is shaded. (d) The entropy \eqref{ent.3.18} for $S_{\rm BH}=8$. The dashed lines are $\ln k$ and $S_{\rm BH}$.}
+	\label{fig:ent3c}
+\end{figure}
+
+Between the two limits the other geometries contribute as well. For $k,\me^{S_{\rm BH}}\gg1$ it is sufficient to keep the \textbf{planar geometries}, those that can be drawn in the plane without crossings, because a crossing or a handle costs a factor $1/k^2$, $\me^{-2S_{\rm BH}}$ or $1/k\,\me^{S_{\rm BH}}$. If the $n$ copies form $m$ connected parts, \eqref{ent.3.13} gives $\me^{(m-n)S_{\rm BH}}$ and the sums over states give $k^{n+1-m}$. It remains to count the planar geometries, and summing them over $m$ gives
+\begin{equation}
+	\operatorname{Tr}\rho_{\rm R}^n=\sum_{m=1}^n\frac1n\binom nm\binom n{m-1}\,k^{-(m-1)}\,\me^{-(n-m)S_{\rm BH}} \:. \label{ent.3.16}
+\end{equation}
+For $n=3$ this is $k^{-2}+3\,k^{-1}\me^{-S_{\rm BH}}+\me^{-2S_{\rm BH}}$, where the three geometries with $m=2$ connect one of the three pairs.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $D=\me^{S_{\rm BH}}$ and the eigenvalues $p_a$ of $\rho_{\rm R}$ all traces are contained in the \textbf{resolvent} of $\rho_{\rm R}$,
+		\begin{equation*}
+			\mathcal R(p)=\operatorname{Tr}\frac1{p-\rho_{\rm R}}=\sum_a\frac1{p-p_a}=\frac kp+\sum_{n\ge1}\frac{\operatorname{Tr}\rho_{\rm R}^n}{p^{n+1}} \:.
+		\end{equation*}
+		In the series for $\mathcal R_{ij}=[(p-\rho_{\rm R})^{-1}]_{ij}$ let the first copy be connected with $l-1$ others, which contributes $Z_l/(kZ_1)^l=D^{1-l}k^{-l}$. Without crossings the copies between two neighbors in this group are connected only among themselves. Their sum is again $\mathcal R$, once for each of the $l-1$ gaps, and the copies after the last one give $\mathcal R_{ij}$,
+		\begin{equation*}
+			p\,\mathcal R_{ij}=\delta_{ij}+\sum_{l\ge1}\frac{D^{1-l}}{k^l}\,\mathcal R^{l-1}\,\mathcal R_{ij} \quad\Longrightarrow\quad p\,\mathcal R=k+\sum_{l\ge1}\frac{D^{1-l}}{k^l}\,\mathcal R^l=k+\frac{D\,\mathcal R}{kD-\mathcal R} \:.
+		\end{equation*}
+		This is a quadratic equation for $\mathcal R$. It is simpler to solve it for $p$. Setting $\mathcal R=kD\,u$ and solving for $p$ gives
+		\begin{equation*}
+			p(u)=\frac1{Du}+\frac1{k(1-u)} \:.
+		\end{equation*}
+		A large circle around all $p_a$ gives the trace, and $p\to\infty$ is the point $u=0$, where $u\simeq1/Dp$,
+		\begin{equation*}
+			\operatorname{Tr}\rho_{\rm R}^n=\oint\frac{\dif p}{2\pi\mi}\,p^n\,\mathcal R\eqs{1}-\oint\frac{\dif\mathcal R}{2\pi\mi}\,\frac{p^{n+1}}{n+1}\eqs{2}\frac{kD}{n+1}\,\operatorname*{Res}_{u=0}\Bigl[\frac1{Du}+\frac1{k(1-u)}\Bigr]^{n+1} \:.
+		\end{equation*}
+		At (1) we integrated by parts. At (2) the circle runs around $u=0$ in the opposite direction. The term with $(1/Du)^j$ has a pole of order $j$ at $u=0$, and its residue contains the coefficient of $u^{j-1}$ in $(1-u)^{-(n+1-j)}$, which is $\binom{n-1}{j-1}$,
+		\begin{equation*}
+			\operatorname{Tr}\rho_{\rm R}^n=\sum_{j=1}^n\frac1{n+1}\binom{n+1}j\binom{n-1}{j-1}\,D^{1-j}\,k^{j-n}\eqs{3}\sum_{m=1}^n\frac1n\binom nm\binom n{m-1}\,k^{1-m}\,D^{m-n} \:.
+		\end{equation*}
+		At (3) $j=n+1-m$, and $\frac1{n+1}\binom{n+1}j\binom{n-1}{j-1}=\frac1n\binom nj\binom n{j-1}$, which does not change under $j\to n+1-j$.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent For $n\to1$ almost all of these geometries drop out. We take $k<\me^{S_{\rm BH}}$ and order the sum by the number $q=n-m$, starting with all copies separate. The number of geometries with $q=0$ is 1. For $q=1$ one of the $n(n-1)/2$ pairs is connected, and this number is of first order in $n-1$. For other $n$ than integers the sum over $q$ does not end, but it converges. For $q\ge2$ both $\binom n{q}$ and $\binom n{q+1}$ contain a factor $n-1$, so keeping only $q=0$ and $q=1$ in \eqref{ent.3.16} gives
+\begin{equation}
+	\operatorname{Tr}\rho_{\rm R}^n=k^{-(n-1)}\Bigl[1+\frac{n(n-1)}2\,k\,\me^{-S_{\rm BH}}+O\bigl((n-1)^2\bigr)\Bigr] \:. \label{ent.3.17}
+\end{equation}
+For $k>\me^{S_{\rm BH}}$ the expansion starts from the other end, where all copies are connected, and $k$ and $\me^{S_{\rm BH}}$ are exchanged. Inserting \eqref{ent.3.17} and its counterpart into \eqref{15.6.9}, we obtain
+\begin{equation}
+	S_{\rm rad}=\begin{cases}\ln k-\dfrac k{2\,\me^{S_{\rm BH}}} & (k\le\me^{S_{\rm BH}}) \:,\\[2.2ex] S_{\rm BH}-\dfrac{\me^{S_{\rm BH}}}{2k} & (k\ge\me^{S_{\rm BH}}) \:.\end{cases} \label{ent.3.18}
+\end{equation}
+This is Page's entropy \eqref{ent.2.2}. The sum over geometries has given the entropy of a unitary evolution, and it deviates from $\min(\ln k,S_{\rm BH})$ by at most $\frac12$ (Figure~\ref{fig:ent3c}(d)).
+
+The eigenvalues of $\rho_{\rm R}$ show directly how many states there are. Summing all the planar geometries gives for the resolvent $\mathcal R(p)=\operatorname{Tr}(p-\rho_{\rm R})^{-1}$ the quadratic equation
+\begin{equation}
+	p\,\mathcal R^2+\bigl(\me^{S_{\rm BH}}-k-p\,k\,\me^{S_{\rm BH}}\bigr)\mathcal R+k^2\,\me^{S_{\rm BH}}=0 \quad\Longrightarrow\quad \mathcal R\simeq\frac{k-\me^{S_{\rm BH}}}p \label{ent.3.19}
+\end{equation}
+for $p\to0$ and $k>\me^{S_{\rm BH}}$. Each eigenvalue is a pole of $\mathcal R$ with the residue 1, so $k-\me^{S_{\rm BH}}$ eigenvalues are zero. The $k$ states $\lvert\psi_i\rangle$ span a space of only $\me^{S_{\rm BH}}$ dimensions, as the three states did in the plane. The theory of gravity thus knows the number of its states, although $\me^{S_{\rm BH}}$ appeared in \eqref{ent.3.8} only as the weight of a classical solution.
+
+The island formula contains a QES $\gamma$, and in the model it is a point of the connected geometry. The replica symmetry, the cyclic exchange of the copies, rotates Figure~\ref{fig:ent3c}(c) by the angle $2\pi/n$, and only the center stays fixed. If we identify the points related by the rotation, a single copy is left with the angle $2\pi/n$ around the center, which is the space with a cone that led to \eqref{15.6.10}. For $n\to1$ the cone disappears and $\gamma$ is the horizon of the original solution. If all copies are connected, the entropy can be calculated at fixed $\beta$ as well. In \eqref{ent.3.12} the exponent is stationary in $E$, so only the explicit $n$ contributes to the derivative,
+\begin{equation}
+	S_{\rm rad}=-\frac{\partial}{\partial n}\bigl(\ln Z_n-n\ln Z_1\bigr)\Big|_{n=1}=\ln Z_1-\ln y(E)=S(E)=S_0+2\pi\varphi_{\rm h}=\frac{{\rm area}(\gamma)}{4G_{\rm N}} \:. \label{ent.3.20}
+\end{equation}
+
+The entropies $\ln k$ and \eqref{ent.3.20} are the two cases of the island formula \eqref{15.6.27}. Without an island the fields contribute the entanglement of the radiation with the brane, which is $\ln k$. An island $I$ that extends from $\gamma$ to the brane contains the partners of the radiation. Radiation and island are then together in a pure state, $S_{{\rm rad}\,\cup\,I}=0$, and only the area remains. It is stationary at the horizon, since $\varphi=\varphi_{\rm h}\cosh\eta$ at the distance $L\eta$ from it. Taking the smaller of the two values, as \eqref{15.6.27} requires, gives in the limits $k\ll\me^{S_{\rm BH}}$ and $k\gg\me^{S_{\rm BH}}$
+\begin{equation*}
+	S_{\rm rad}=\min\bigl(\ln k\:,\;S_0+2\pi\varphi_{\rm h}\bigr) \:.
+\end{equation*}
+The minimum has its origin in the sum over geometries, where the larger weight dominates for $n>1$.
+
+For the black hole of section~\hyperref[sec:ent.2]{\ref*{sec:ent.2}} there are fields in the place of the brane, and the radiation is in the baths. The $n$ copies of the interior are then connected by a replica wormhole with two fixed points of the replica symmetry, one on each side.\footnote{A. Almheiri, T. Hartman, J. Maldacena, E. Shaghoulian and A. Tajdini, JHEP 05 (2020) 013, and section 4 of the paper by Penington et al.} The fields in this geometry contribute $\operatorname{Tr}\rho_W^n$ for the part $W$ outside the fixed points. For $n\to1$ this adds $S_W$ to the area, and the position of the fixed points makes the generalized entropy stationary, which is \eqref{15.6.17}. The QES now lies at \eqref{15.6.24} and not at the horizon. Explicit solutions are known for $n$ close to 1 and, at high temperature, for some examples with any $n$.
+
+Hawking's calculation therefore does not go wrong in the metric or in the state of the fields near the horizon. It finds the correct overlaps $\delta_{ij}$, up to $\me^{-S_{\rm BH}/2}$, and it calculates the entropy as if they were exact. The path integral for the entropy itself has further saddles, the replica wormholes, and after the Page time they dominate.
+
+\subsection*{One Theory or an Average}
+
+The two results in \eqref{ent.3.10} contradict each other if $\langle\psi_i\vert\psi_j\rangle$ is a number, because then its square is determined. They are consistent if the overlaps are random numbers and the path integral gives their average, which we denote by a bar,
+\begin{equation}
+	\langle\psi_i\vert\psi_j\rangle=\delta_{ij}+\me^{-S_{\rm BH}/2}X_{ij} \:, \qquad \overline{X_{ij}}=0 \:, \qquad \overline{\lvert X_{ij}\rvert^2}=1 \:. \label{ent.3.21}
+\end{equation}
+For JT gravity this interpretation is correct. Saad, Shenker and Stanford found that its path integral without matter agrees, to all orders in $\me^{-S_0}$, with an average over many quantum theories, each with its own Hamiltonian, a random matrix.\footnote{P. Saad, S. H. Shenker and D. Stanford, arXiv:1903.11115.} In the model with the brane, the states $\lvert\psi_i\rangle$ are random as well, and this is why the result agrees with Page's Haar-random states.
+
+String theory on $\mathrm{AdS}_5\times S^5$ does not fit this description. For a given $N$ and a given coupling the gauge theory has a single Hamiltonian, and there is nothing to average over. With two boundaries that are not connected, for example, there are two gauge theories without interaction, and the partition function is a product. A geometry that connects the two boundaries would give
+\begin{equation*}
+	Z(\beta_1,\beta_2)=Z(\beta_1)\,Z(\beta_2)+Z_{\rm conn}(\beta_1,\beta_2) \:,
+\end{equation*}
+which is not a product. This is the \textbf{factorization problem}. Maldacena and Maoz noticed it in 2004, when they found such solutions.\footnote{J. Maldacena and L. Maoz, JHEP 02 (2004) 053.} If such geometries contribute, the complete string theory must contain further contributions that restore the product, and they are not known in general.
+
+The entropy is less sensitive to this question, because it is a sum over many overlaps. In \eqref{ent.3.21} the fluctuations of a single $\lvert X_{ij}\rvert^2$ are as large as its average. For $\operatorname{Tr}\rho_{\rm R}^2$ of a Haar-random state with the dimensions $k$ and $\me^{S_{\rm BH}}$ they are\footnote{The average of $(\operatorname{Tr}\rho_{\rm R}^2)^2$ over all states is a sum over the 24 permutations of four copies, and the variance is $2(k^2-1)(D^2-1)/(kD+1)^2(kD+2)(kD+3)$ with $D=\me^{S_{\rm BH}}$.}
+\begin{equation}
+	\frac{\bigl[\,\overline{(\operatorname{Tr}\rho_{\rm R}^2)^2}-\bigl(\overline{\operatorname{Tr}\rho_{\rm R}^2}\bigr)^2\,\bigr]^{1/2}}{\overline{\operatorname{Tr}\rho_{\rm R}^2}}\simeq\frac{\sqrt2}{k+\me^{S_{\rm BH}}} \:. \label{ent.3.22}
+\end{equation}
+Almost every member of the ensemble thus has the same $\operatorname{Tr}\rho_{\rm R}^2$ as the average, and the same is expected of the entropy. We assume that a single gauge theory behaves like such a typical member. The connected geometries give this entropy, but they do not give the numbers $X_{ij}$ of one theory, and these contain the information about what fell into the black hole.
+
+One conclusion does not depend on the average. For $k>\me^{S_{\rm BH}}$ the states $\lvert\psi_i\rangle$ are linearly dependent, so different states of the interior are not independent states of the black hole. Let an operator $O$ change the state of the interior, $\lvert\psi_j\rangle\to\sum_iO_{ij}\lvert\psi_i\rangle$. If $\sum_jc_j\lvert\psi_j\rangle=0$, a linear operator of the gauge theory also gives zero on this sum, and for a general matrix $O_{ij}$ it cannot produce the change. In the state \eqref{ent.3.1} the radiation can, since relabeling the sum moves $O$ to the second factor,
+\begin{equation*}
+	k^{-1/2}\sum_{i,j}O_{ij}\,\lvert\psi_i\rangle_{\rm B}\,\lvert j\rangle_{\rm R}=\bigl(1\otimes O^T\bigr)\,\lvert\Psi\rangle \:, \qquad O^T\lvert i\rangle_{\rm R}=\sum_jO_{ij}\,\lvert j\rangle_{\rm R} \:.
+\end{equation*}
+For $k\ll\me^{S_{\rm BH}}$ the states $\lvert\psi_i\rangle$ are almost orthogonal, and there is an operator of the gauge theory with the same effect. One change of the interior is then described by two different operators, one on the black hole and one on the radiation. How operators on different parts of a system can describe the same field is a question about codes that correct errors, and section~\hyperref[sec:ent.4]{\ref*{sec:ent.4}} starts from the smallest of them.

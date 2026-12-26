@@ -1,0 +1,56 @@
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+
+\begin{exercise}[An orbifold that rotates only the left-movers]\label{ex:8.1}
+Take the two-torus of section~\ref{sec:8.4} at $\tau=\rho=\me^{2\pi\mi/3}$. The momenta of a state can be written as two complex numbers,
+\begin{equation*}
+l_L=\frac{n_{25}-\tau n_{24}+\bar\rho\,(w^{24}+\tau w^{25})}{(2\tau_2\rho_2)^{1/2}}\:,\qquad
+l_R=\frac{n_{25}-\tau n_{24}+\rho\,(w^{24}+\tau w^{25})}{(2\tau_2\rho_2)^{1/2}}\:,
+\end{equation*}
+and the pairs $(l_L,l_R)$ for all integers $n_m$, $w^m$ form the lattice $\Gamma$.
+\begin{enumerate}
+\item[(a)] Find the massless vector states and show that the gauge group is $SU(3)\times SU(3)$.
+\item[(b)] Show that $(l_L,l_R)\to(\me^{2\pi\mi/3}l_L,l_R)$ maps $\Gamma$ onto itself. Which lattice do the vectors with $l_L=0$ form?
+\item[(c)] Take $k$ copies of this torus, so that $26-2k$ dimensions are noncompact, and let $r$ be the rotation of (b) applied to all $k$ left-moving momenta and oscillators, leaving the states with $l_L=0$ and no left-moving oscillators unchanged. Insert $r$ into the trace over the Hilbert space and apply $\tau\to-1/\tau$. How many twisted ground states are there, and what are their weights?
+\item[(d)] For which $k$ is the orbifold by $r$ consistent?
+\item[(e)] For $k=3$, find the number of massless vectors that come from the left-moving sector, in the untwisted and in the twisted sectors. What is the dimension of the gauge group of the orbifold theory, compared with that before?
+\end{enumerate}
+Rotations that act differently on the two sides are symmetries only at special points of the moduli space, and they have no counterpart as a motion of points of the torus. They are used to build string vacua with few massless scalars.\footnote{Z. K. Baykara, H.-C. Tarazi and C. Vafa, ``The quasicrystalline string landscape'', arXiv:2406.00129.} The points of enhanced gauge symmetry, such as the one of (a), have been classified for the heterotic string on one and two circles.\footnote{A. Font, B. Fraiman, M. Gra\~na, C. A. N\'u\~nez and H. Parra De Freitas, ``Exploring the landscape of heterotic strings on $T^d$'', arXiv:2007.10358.}
+\end{exercise}
+
+\begin{exercise}[From a constant $B$ field to a noncommutative torus]\label{ex:8.2}
+Two directions of a D-brane are compact, $X^a\cong X^a+2\pi R$ with $a=1,2$, with constant $G_{ab}=\gamma\,\delta_{ab}$ and $B_{12}=B$. On the upper half-plane $\sigma^2\ge0$ the action is
+\begin{equation*}
+S=\frac{1}{4\pi\alpha'}\int\dif^2\sigma\,\bigl(G_{ab}\,\delta^{mn}+\mi B_{ab}\,\epsilon^{mn}\bigr)\partial_mX^a\,\partial_nX^b\:,\qquad\epsilon^{12}=1\:,
+\end{equation*}
+and the brane is a D2-brane in these two directions. Let $\rho=R^2(B+\mi\gamma)/\alpha'$, as in \eqref{8.4.37}.
+\begin{enumerate}
+\item[(a)] Find the boundary condition and $\langle X^a(y)X^b(y')\rangle$ for two boundary points $\sigma^1=y,y'$. Show that an open string with momentum $n_a/R$ has $\alpha'm^2=\alpha'\gamma\,n_an_a/R^2(\gamma^2+B^2)+N-1$.
+\item[(b)] Apply $T$-duality to $X^2$. What do $B$ and the D2-brane become? Obtain the momentum part of the mass in (a) from the geometry of the dual description.
+\item[(c)] The boundary operators $U_a=\me^{\mi X^a/R}$ obey $U_1(y+\epsilon)\,U_2(y)=\me^{-2\pi\mi\Theta}\,U_2(y+\epsilon)\,U_1(y)$ for small $\epsilon>0$. Find $\Theta$. Express $\Theta$ and the mass formula through $1/\rho$.
+\item[(d)] Let $\alpha'\to0$ with $R$, $b=B/2\pi\alpha'$ and $\gamma/\alpha^{\prime2}$ fixed. Which open string states keep a finite mass, what is $\Theta$, and what happens to the area of the torus in string units? Which theory describes the brane?
+\item[(e)] Show that the tension, per unit noncompact volume, of $N$ D2-branes on this torus with $M$ units of magnetic flux, $\int\dif^2x\operatorname{Tr}F_{12}=2\pi M$, is proportional to $\lvert N\rho+M\rvert$. $T$-duality acts by $\rho\to\rho'=(a\rho+b')/(c\rho+d)$, with integers obeying $ad-b'c=1$. Which $N'$ and $M'$ describe in the new variables the single D2-brane without flux?
+\item[(f)] Find $\Theta'=\operatorname{Re}(1/\rho')$ in the limit of (d). For $\Theta=p/q$ with coprime integers, show that the theory on the noncommutative torus is equivalent to one on an ordinary torus, and find its gauge group.
+\end{enumerate}
+The limit of (d) is the one of Seiberg and Witten.\footnote{N. Seiberg and E. Witten, JHEP 09 (1999) 032, arXiv:hep-th/9908142.} Connes, Douglas and Schwarz found that Matrix theory can be compactified on a noncommutative torus and that noncommutative tori with different $\Theta$ are related as in (f),\footnote{A. Connes, M. R. Douglas and A. Schwarz, JHEP 02 (1998) 003, arXiv:hep-th/9711162.} and Douglas and Hull derived such a theory from D-branes on a tilted torus.\footnote{M. R. Douglas and C. Hull, JHEP 02 (1998) 008, arXiv:hep-th/9711165.}
+\end{exercise}
+
+\begin{exercise}[What a D-brane looks like to a closed string]\label{ex:8.3}
+A D$p$-brane sits at $x^m=0$, $m=p+1,\dots,25$. Two closed string tachyons with momenta $k_1$ and $k_2$, both counted as incoming, scatter from it at tree level. Split $k_i=(k_{i\parallel},k_{i\perp})$ into components along and transverse to the brane, and let
+\begin{equation*}
+s=-k_{1\parallel}\cdot k_{1\parallel}\:,\qquad t=-(k_1+k_2)^2\:.
+\end{equation*}
+\begin{enumerate}
+\item[(a)] Find $\langle X^\mu(z,\bar z)X^\nu(z',\bar z')\rangle$ on the disk with these boundary conditions. Which components of the momentum are conserved?
+\item[(b)] Show that the amplitude is proportional to $B(-\alpha's-1,\,-\alpha't/4-1)$, where $B$ is the Euler beta function, with a factor that does not depend on the momenta.
+\item[(c)] Where are the poles in $t$ and in $s$, and which intermediate states do they correspond to?
+\item[(d)] Find the residue of the pole at $t=0$ as a function of $s$. Show that the same dependence follows from the graviton and dilaton fields that the brane action \eqref{8.7.2} produces around the brane, acting on a tachyon field with the action
+\begin{equation*}
+S_T=-\frac12\int\dif^{26}x\,(-G)^{1/2}\me^{-2\Phi}\Bigl(G^{\mu\nu}\partial_\mu T\,\partial_\nu T-\frac4{\alpha'}T^2\Bigr)\:,
+\end{equation*}
+with the spacetime action \eqref{3.7.20} for the fields.
+\item[(e)] Find the amplitude for $\alpha's\gg1$ at fixed $t$. How does the transverse size of the brane, as seen by this probe, depend on $s$?
+\item[(f)] Let the scattering angle $\theta$ between $k_{1\perp}$ and $-k_{2\perp}$ be fixed and $s$ large. Find the amplitude to exponential accuracy, away from the poles.
+\end{enumerate}
+Klebanov and Thorlacius used the corresponding amplitudes of the superstring to show that D-branes have a size of the order of the string length,\footnote{I. R. Klebanov and L. Thorlacius, Phys. Lett. B371 (1996) 51, arXiv:hep-th/9510200. The exercise extends J. Polchinski, \emph{String Theory}, vol.~1, problems 8.9 to 8.11.} and Garousi and Myers read off from their massless poles the long range fields of the branes of the superstring.\footnote{M. R. Garousi and R. C. Myers, Nucl. Phys. B475 (1996) 193, arXiv:hep-th/9603194.}
+\end{exercise}

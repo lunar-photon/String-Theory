@@ -1,0 +1,51 @@
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+
+\begin{exercise}[Chiral fields and an anomalous $U(1)$ on the orbifold]\label{ex:17.1}
+Take the $\mathrm{SO}(32)$ heterotic string on the orbifold $T^6/\mathds Z_3$ with the rotation \eqref{17.2.14}. Six of the fermions $\lambda^A$, grouped into three complex ones, are transformed by the corresponding element of $\mathrm{SU}(3)$, as the gauge field equal to the connection requires.\footnote{This extends J. Polchinski, \emph{String Theory}, vol.~2, problem 16.1.}
+\begin{enumerate}
+\item[(a)] Show that the unbroken gauge group is $\mathrm{SO}(26)\times\mathrm{SU}(3)\times\mathrm U(1)$.
+\item[(b)] Find the massless left-handed fermions of the untwisted sector and their representations. Normalize the charge $Q$ of $\mathrm U(1)$ such that the three complex fermions have $Q=1$.
+\item[(c)] Find the massless states of the sector that is twisted by the rotation, at one fixed point.
+\item[(d)] Show that the cubic anomaly of $\mathrm{SU}(3)$ cancels.
+\item[(e)] Let $\operatorname{Tr}$ be the sum over all massless left-handed fermions, and $H$ a generator of the Cartan subalgebra of $\mathrm{SU}(3)$ or of $\mathrm{SO}(26)$ with $\sum H^2=2$ over the states $\mathbf{32}$. Find $\operatorname{Tr}Q$, $\operatorname{Tr}(QH^2)$ and $\operatorname{Tr}Q^3$, and compare them. What do the relations between them allow the mechanism of section~\hyperref[sec:12.2]{\ref*{sec:12.2}} to do, and what happens to the gauge boson of $\mathrm U(1)$?
+\item[(f)] At one loop the auxiliary field of $\mathrm U(1)$ is $D=\xi+\sum_iQ_i\lvert\varphi_i\rvert^2$, with a constant $\xi>0$ proportional to $\operatorname{Tr}Q$. Which fields can make $D$ vanish, and which of them leave $\mathrm{SU}(3)$ unbroken? Compare the charged chiral fields with the index theorem on the smooth space with $\chi=72$ and the gauge field equal to the connection.
+\end{enumerate}
+The $D$-term of an anomalous $\mathrm U(1)$ is discussed in section 18.7 of the same volume. Blowing up the fixed points gives expectation values to fields of this spectrum, and the gauge groups and spectra of the smooth spaces can be matched with those of the orbifold.\footnote{S. Groot Nibbelink, M. Trapletti and M. G. A. Walter, JHEP 03 (2007) 035, arXiv:hep-th/0701227.}
+\end{exercise}
+
+\begin{exercise}[Counting curves on the quintic]\label{ex:17.2}
+Consider the quintics $P=\sum_{i=1}^5z_i^5-5\psi\,z_1z_2z_3z_4z_5=0$ and the transformations $z_i\to\me^{2\pi\mi k_i/5}z_i$ with $\sum_ik_i=0$ mod 5.
+\begin{enumerate}
+\item[(a)] Show that $\psi$ is the only parameter of the shape that is compatible with these transformations. Dividing the quintic by them and resolving the singularities gives a Calabi--Yau space $W$ with $h^{1,1}=101$ and $h^{2,1}=1$. How many independent three-cycles does it have?
+\item[(b)] On the patch $z_5=1$ let $\Omega=-5\psi\,\dif z_1\wedge\dif z_2\wedge\dif z_3/(\partial P/\partial z_4)$. For large $\lvert\psi\rvert$ integrate $\Omega$ over the three-torus $\lvert z_1\rvert=\lvert z_2\rvert=\lvert z_3\rvert=1$, with $z_4$ the root that tends to zero. Show that the result is $(2\pi\mi)^3\omega_0$, with
+\begin{equation*}
+\omega_0=\sum_{n=0}^\infty\frac{(5n)!}{(n!)^5}\,x^n\:,\qquad x=(5\psi)^{-5}\:.
+\end{equation*}
+\item[(c)] Show that $\omega_0$ solves $\theta^4\omega=5x\,(5\theta+1)(5\theta+2)(5\theta+3)(5\theta+4)\,\omega$, with $\theta=x\,\dif/\dif x$. Where does the series stop converging, and what happens to the space there?
+\item[(d)] Find a second solution $\omega_1=\omega_0\ln x+f_1$ with $f_1$ regular at $x=0$. Show that $t=\omega_1/2\pi\mi\,\omega_0$ changes by 1 when $x$ goes once around the origin, and expand $q=\me^{2\pi\mi t}$ through order $x^3$.
+\item[(e)] All periods of $\Omega$ solve the equation of (c). Set $C(x)=\int_W\Omega\wedge\partial_x^3\Omega$. Show that $\int_W\Omega\wedge\partial_x^k\Omega=0$ for $k<3$ and that $C\propto1/x^3(1-5^5x)$. Expand
+\begin{equation*}
+\kappa_{ttt}=\frac{C(x)}{\omega_0^2}\Bigl(\frac{q\,\dif x}{\dif q}\Bigr)^3
+\end{equation*}
+through order $q^2$, with the constant in $C$ chosen such that $\kappa_{ttt}\to5$ for $q\to0$.
+\item[(f)] The space $W$ is the mirror of the quintic. The coupling $\kappa_{ttt}$ of its shape is the coupling of the size of the quintic in Type IIA, where $t$ is the integral of $B+\mi J$ over the basic two-cycle in units of $4\pi^2\alpha'$. Write $\kappa_{ttt}=5+\sum_{k\geq1}n_k\,k^3q^k/(1-q^k)$ and find $n_1$ and $n_2$. What does the number 5 count, and which worldsheets give the powers of $q$?
+\end{enumerate}
+Candelas, de la Ossa, Green and Parkes proposed in this way that the $n_k$ count the holomorphic spheres of degree $k$ on the quintic, as explained by Morrison.\footnote{D. R. Morrison, J. Amer. Math. Soc. 6 (1993) 223, arXiv:alg-geom/9202004.} The behavior near the singular space of (c) is one of the inputs that determine the higher-genus terms of the same theory up to large genus.\footnote{M.-x. Huang, A. Klemm and S. Quackenbush, Lect. Notes Phys. 757 (2009) 45, arXiv:hep-th/0612125.}
+\end{exercise}
+
+\begin{exercise}[A D3-brane when the size breaks supersymmetry]\label{ex:17.3}
+In the theory of section~\hyperref[sec:17.4]{\ref*{sec:17.4}} let $\tau$ and the shapes be fixed by the fluxes, with a constant superpotential $W_0\neq0$ and $D_\tau W=0$. The positions $\varphi^i$ of a D3-brane in $Y$ are complex scalars that enter the K\"ahler potential as
+\begin{equation*}
+K=-3\ln X+K_0\:,\qquad X=-\mi(\rho-\bar\rho)-k(\varphi,\bar\varphi)\:,
+\end{equation*}
+where $k$ is a real function and $K_0$ does not depend on $\rho$ and $\varphi$.
+\begin{enumerate}
+\item[(a)] Show that $V=0$ for all $\rho$ and $\varphi$.
+\item[(b)] Now let there be one field with $k=\lvert\varphi\rvert^2$ and $W=W_0+\mu\varphi^2/2+y\varphi^3/3$. Find $V$, the mass of $\varphi$ at $\varphi=0$, and how it depends on $W_0$ and on the size.
+\item[(c)] A gauge field with the kinetic function $f$ has a gaugino of mass $\lvert F^i\partial_if\rvert/2\operatorname{Im}f$, with $F^i=\kappa_4^2\,\me^{K/2}K^{i\bar\jmath}\,\overline{D_jW}$. Find this mass for the gauge fields on D3-branes and on D7-branes at $\varphi=0$, in units of $m_{3/2}$.
+\item[(d)] The first correction in $\alpha'$ replaces $-3\ln X$ by $-2\ln\bigl(X^{3/2}+\xi/2\bigr)$. For $W=W_0$ and $k=\lvert\varphi\rvert^2$ find the mass of $\varphi$ at a given size, to first order in $\xi$. Relate it to the energy at $\varphi=0$.
+\item[(e)] Suppose that a further term in $V$, which depends on $\operatorname{Im}\rho$ alone, holds the size at a minimum and gives it a mass $M$ much larger than the mass $m$ of $\varphi$ in (b). Before this term is added, how strong is the force that the massless size transmits between two particles of $\varphi$ at rest, compared with gravity? With it, find the rate at which the size decays into $\varphi$ and its antiparticle, and compare with \eqref{17.4.24}.
+\end{enumerate}
+Flux that breaks supersymmetry in this way gives no masses at tree level to the fields on D3-branes,\footnote{O. DeWolfe and S. B. Giddings, Phys. Rev. D67 (2003) 066008, arXiv:hep-th/0208123.} and masses then arise from loops through the anomaly of the rescaling symmetry of supergravity.\footnote{L. Randall and R. Sundrum, Nucl. Phys. B557 (1999) 79, arXiv:hep-th/9810155.} Other moduli usually spoil this separation, and strongly warped regions can restore it.\footnote{S. Kachru, L. McAllister and R. Sundrum, arXiv:hep-th/0703105.}
+\end{exercise}

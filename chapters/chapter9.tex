@@ -48,7 +48,21 @@ where the overline is the Euclidean conjugate \eqref{6.7.28}. The vertex operato
 \end{align}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		On the sphere the matter and ghost path integrals factorize, so
+		\textit{The normalization \eqref{9.1.2} for a massless state.} Take
+		\begin{equation*}
+			\mathscr V=\frac{2g_{\mathrm c,d}}{\alpha'}\,e_{\mu\nu}:\partial X^\mu\bar\partial X^\nu\me^{\mi k\cdot X}: \:,\qquad k^2=0 \:,\qquad k^\mu e_{\mu\nu}=k^\nu e_{\mu\nu}=0 \:,
+		\end{equation*}
+		whose conjugate has $e^*_{\rho\sigma}$ and $-k$. The contractions that survive are
+		\begin{equation*}
+			\partial X^\mu(z)\,\partial X^\rho(0)\sim-\frac{\alpha'}{2}\frac{\eta^{\mu\rho}}{z^2} \:,\qquad \bar\partial X^\nu(\bar z)\,\bar\partial X^\sigma(0)\sim-\frac{\alpha'}{2}\frac{\eta^{\nu\sigma}}{\bar z^2} \:,
+		\end{equation*}
+		while a contraction of $\partial X$ or $\bar\partial X$ with an exponential gives $k^\mu$ or $k^\nu$, which vanishes on $e_{\mu\nu}$, and the two exponentials give $|z|^{-\alpha'k^2}=1$. The most singular term is therefore
+		\begin{equation*}
+			\mathscr V(z,\bar z)\,\overline{\mathscr V}(0,0)=\Bigl(\frac{2g_{\mathrm c,d}}{\alpha'}\Bigr)^{2}\Bigl(-\frac{\alpha'}{2}\Bigr)^{2}\,e_{\mu\nu}e^*_{\rho\sigma}\,\frac{\eta^{\mu\rho}\eta^{\nu\sigma}}{z^2\bar z^2}+\ldots=\frac{g_{\mathrm c,d}^2}{z^2\bar z^2}\,e_{\mu\nu}e^{*\mu\nu}+\ldots \:,
+		\end{equation*}
+		so \eqref{9.1.2} fixes $e_{\mu\nu}e^{*\mu\nu}=1$. For the tachyon \eqref{9.1.1} the exponentials alone give $g_{\mathrm c,d}^2\,|z|^{-\alpha'k^2}=g_{\mathrm c,d}^2|z|^{-4}$ at $k^2=4/\alpha'$.
+
+		\textit{The expectation value \eqref{9.1.3}.} On the sphere the matter and ghost path integrals factorize, so
 		\begin{align*}
 			&\me^{-2\lambda}\Bigl\langle \tilde c c(z_1)\,\tilde c c(z_2)\,\tilde c c(z_3)\,:\me^{\mi k\cdot X}:\Bigr\rangle
 			=\me^{-2\lambda}\bigl\langle \tilde c c(z_1)\,\tilde c c(z_2)\,\tilde c c(z_3)\bigr\rangle_{\mathrm{g}}\,\bigl\langle :\me^{\mi k\cdot X}:\bigr\rangle_X\\
@@ -93,6 +107,22 @@ Then
 	&=0 \label{9.1.8}
 \end{align}
 The two terms are zero because the states 2 and 1 are BRST-invariant, $[\hat{\mathscr V}_2,Q_{\mathrm B}]=0$ and $\lAngle\hat{\mathscr V}_1|Q_{\mathrm B}=0$. In the same way, the amplitude is zero for $\hat{\mathscr{V}}_{2}= \{Q_{\mathrm{B}}, \chi\}$ or $|\hat{\mathscr{V}}_{1}\rangle= Q_{\mathrm{B}}|\chi\rangle$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The split in \eqref{9.1.8} is
+		\begin{equation*}
+			\hat{\mathscr V}_2\,Q_{\mathrm B}|\chi\rangle=\bigl(\hat{\mathscr V}_2Q_{\mathrm B}-Q_{\mathrm B}\hat{\mathscr V}_2\bigr)|\chi\rangle+Q_{\mathrm B}\hat{\mathscr V}_2|\chi\rangle \:.
+		\end{equation*}
+		The commutator $[Q_{\mathrm B},\hat{\mathscr V}_2]$ is the operator of the state $Q_{\mathrm B}|\hat{\mathscr V}_2\rangle$, with $|\hat{\mathscr V}_2\rangle=\tilde c_1c_1|\mathscr V_2\rangle$ and $\mathscr V_2$ a primary field of weight $(h,\tilde h)$. All terms of $Q_{\mathrm B}$ with a lowering mode annihilate this state, and the zero modes give, as for the tachyon \eqref{4.3.24},
+		\begin{equation*}
+			Q_{\mathrm B}\,\tilde c_1c_1|\mathscr V_2\rangle=\bigl[(h-1)\,c_0+(\tilde h-1)\,\tilde c_0\bigr]\,\tilde c_1c_1|\mathscr V_2\rangle=0\quad\text{for }h=\tilde h=1 \:.
+		\end{equation*}
+		In the other term the bra stands for $\hat{\mathscr V}_1$ at infinity. The contour of $Q_{\mathrm B}$ around the origin, deformed into a contour around infinity, is the contour around $u=1/z=0$, where the same argument applies to the state 1. Thus
+		\begin{equation*}
+			\lAngle\hat{\mathscr V}_1|Q_{\mathrm B}=0 \:,\qquad [Q_{\mathrm B},\hat{\mathscr V}_2]=0 \:,\qquad \lAngle\hat{\mathscr V}_1|\hat{\mathscr V}_2\,Q_{\mathrm B}|\chi\rangle=0 \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 It is useful to repeat the argument in the language of path integrals. Suppose that $\mathscr{V}_{3}$ is null,
 \begin{equation}
@@ -157,7 +187,11 @@ The definition is natural, because the conjugation turns $\me^{\mi k \cdot X}$ i
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		Before the contour of $X^0$ is rotated, the integrand of the path integral is real except for the explicit factors $\mi$ in the vertex operators. For this path integral, $\langle\cdots\rangle_{\mathrm E}$, complex conjugation therefore only turns $\hat{\mathscr V}_{i}$ into the $\hat{\mathscr V}_{-i}$ of \eqref{9.1.14}. The rotation of the zero mode of $X^0$ gives one factor $\mi$ in every expectation value on the sphere, $\langle\cdots\rangle=\mi\langle\cdots\rangle_{\mathrm E}$. Then
+		In \eqref{9.1.14} the conjugation \eqref{6.7.28} reverses the order of the ghosts and gives $\overline c=-c$, $\overline{\tilde c}=-\tilde c$ (box after \eqref{6.7.33}), so
+		\begin{equation*}
+			\hat{\mathscr V}_{-i}=-\overline{\tilde cc\,\mathscr V_i}=-(-c)(-\tilde c)\,\overline{\mathscr V_i}=-c\,\tilde c\,\overline{\mathscr V_i}=\tilde c c\,\overline{\mathscr V_i} \:,
+		\end{equation*}
+		where $\overline{\mathscr V_i}$ is $\mathscr V_i$ with $\mi\to-\mi$; for the tachyon $\overline{\me^{\mi k\cdot X}}=\me^{-\mi k\cdot X}$. Before the contour of $X^0$ is rotated, the integrand of the path integral is real except for the explicit factors $\mi$ in the vertex operators. For this path integral, $\langle\cdots\rangle_{\mathrm E}$, complex conjugation therefore only turns $\hat{\mathscr V}_{i}$ into $\hat{\mathscr V}_{-i}$. The rotation of the zero mode of $X^0$ gives one factor $\mi$ in every expectation value on the sphere, $\langle\cdots\rangle=\mi\langle\cdots\rangle_{\mathrm E}$. Then
 		\begin{align*}
 			\bigl\langle \hat{\mathscr V}'_1\hat{\mathscr V}_2\hat{\mathscr V}_3\bigr\rangle_{S_2}
 			&= \mi\bigl\langle \hat{\mathscr V}'_1\hat{\mathscr V}_2\hat{\mathscr V}_3\bigr\rangle_{\mathrm E}
@@ -289,6 +323,16 @@ Elsewhere, the integral is defined as in \eqref{6.6.7}:
 			\eqs{2}\frac{8\pi}{\alpha'}\frac{\delta_{m^2,\tilde m^2}}{k^2+m^2-\mi\epsilon} \:.
 		\end{align*}
 		At (1), the radial integral converges for $a+\tilde a>0$. For the tachyon this is \eqref{9.1.21}. At (2), the function is continued from this region to other values of $k^2$ and passes the pole on the side given by $m^2\to m^2-\mi\epsilon$.
+
+		The residue of the pole comes from the region where $z$ is arbitrarily close to 0, that is, where the operators at $z$ and at 0 meet. Over the disk $|z|<\rho$ alone, with $a=\tilde a$ and $x=k^2+m^2$,
+		\begin{equation*}
+			\int_{|z|<\rho}\dif^2z\,|z|^{2a-2}=4\pi\int_0^\rho\dif r\,r^{2a-1}=\frac{8\pi}{\alpha'x}\,\rho^{\alpha'x/2}=\frac{8\pi}{\alpha'}\,\frac1x+4\pi\ln\rho+O(x) \:.
+		\end{equation*}
+		The residue $8\pi/\alpha'$ does not depend on $\rho$, and the rest of the $z$-plane adds only terms that are regular at $x=0$. With \eqref{9.1.20} and \eqref{9.1.16}, near a level of mass $m$,
+		\begin{equation*}
+			S_{S_2}(1;2;3;4)\simeq\frac{8\pi\,\me^{-2\lambda}}{\alpha'}\,\frac{1}{k^2+m^2}\sum_{i,i'\in m}\lAngle\hat{\mathscr V}_1|\hat{\mathscr V}_2(1,1)\,b_0\tilde b_0|i\rangle\,\mathscr G^{ii'}\lAngle i'|\hat{\mathscr V}_4(1,1)|\hat{\mathscr V}_3\rangle \:,
+		\end{equation*}
+		with $k=k_1+k_2$. For $|z|>1$ the substitution $w=1/z$, $\dif^2z=\dif^2w/|w|^4$, turns $z^{-a-1}\bar z^{-\tilde a-1}$ into $w^{a-1}\bar w^{\tilde a-1}$, the same integral with $k=k_1+k_4$.
 	\end{proof}
 \end{tcolorbox}
 \noindent This can be seen as an analytic continuation from large positive $m^{2}$, with $m^{2}$ kept slightly below the real axis. The Feynman propagator of a field contains the same prescription,
@@ -312,6 +356,19 @@ When \eqref{9.1.20} is integrated as in \eqref{9.1.22}, the amplitude becomes a 
 	\frac{(\alpha^{\prime}t+2)\cdots(\alpha^{\prime}t+N+1)}{N!}\,\frac{1}{N-1-\alpha^{\prime}s}\;\simeq\;\frac{N^{\alpha^\prime t}}{\Gamma(\alpha^\prime t+2)} \:.
 \end{equation*}
 Every term is finite for all $t$, but the sum converges only for $\alpha^\prime t<-1$, and its divergence at $\alpha^\prime t=-1$ is the tachyon pole in the $t$-channel. With a finite number of terms there would be no such pole.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The ratio in the term of level $N$ is a ratio of $\Gamma$-functions, and Stirling's formula gives for large $N$
+		\begin{equation*}
+			\frac{(\alpha't+2)\cdots(\alpha't+N+1)}{N!}=\frac{\Gamma(N+\alpha't+2)}{\Gamma(\alpha't+2)\,\Gamma(N+1)}\simeq\frac{N^{\alpha't+1}}{\Gamma(\alpha't+2)} \:.
+		\end{equation*}
+		With the second factor, $1/N$, the terms fall off as $N^{\alpha't}$. Write $\alpha't=-1-\delta$, so that $\Gamma(\alpha't+2)=\Gamma(1-\delta)\to1$. The tail of the sum beyond a large level $M$ is
+		\begin{equation*}
+			\sum_{N>M}\frac{N^{-1-\delta}}{\Gamma(1-\delta)}\simeq\frac{1}{\Gamma(1-\delta)}\int_M^\infty\dif N\,N^{-1-\delta}=\frac{M^{-\delta}}{\Gamma(1-\delta)\,\delta}=\frac1\delta+\text{finite} \:,\qquad \delta=-\alpha't-1 \:.
+		\end{equation*}
+		The finitely many terms below $M$ are regular in $t$, so the pole $1/(-\alpha't-1)$ comes from the large levels alone, with residue 1.
+	\end{proof}
+\end{tcolorbox}
 
 This property is called \emph{duality}, or \emph{world-sheet duality}. We can think of it as cutting the world-sheet along different curves, so that the sum over intermediate states is done in different ways. A closed curve can divide the four points on the sphere into two pairs in three ways, which are shown in figure~\ref{fig:9.1a}. In field theory the three pictures are three Feynman diagrams, each with poles in one channel only, and they have to be added. In string theory they are three limits $z\to0$, $1$, $\infty$ of one surface, and the integral over $z$ contains all of them. Another example is the cylinder, where the sum over open string states gives the closed string poles (section~\hyperref[sec:7.4]{7.4}).
 
@@ -350,6 +407,19 @@ We now verify that four-point amplitudes are equal for equivalent states. Let $|
 	\end{proof}
 \end{tcolorbox}
 \noindent The commutators \eqref{9.1.23} are total derivatives. This illustrates the general principle \eqref{5.4.6} that a null state couples only through a derivative on the moduli space. The circle $|z|=1$, where the two terms of \eqref{9.1.19} meet, is not a boundary of the moduli space, so surface terms can come only from $z\to0,1,\infty$. We saw an example for the massless vertex operators in Section \ref{sec:6.6}, and as in that example the integral vanishes by the canceled propagator argument. The integral near $z = 0$ is obtained by analytic continuation from large positive $(k_{1} + k_{2})^{2}$. There the surface term is identically zero, so by analyticity it is zero everywhere. The same holds for the other limits of the moduli space.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Take the first term of \eqref{9.1.23} between $\lAngle\hat{\mathscr V}_1|\hat{\mathscr V}_2(1,1)$ and $\hat{\mathscr V}_4(1,1)|\chi\rangle$, for an intermediate state with $L_0=a$, $\tilde L_0=\tilde a$, and integrate over $\epsilon<|z|<1$. The divergence theorem, $\int\dif^2z\,\partial_{\bar z}v=-\mi\oint\dif z\,v$, gives on each circle $z=r\me^{\mi\theta}$, $\dif z=\mi z\,\dif\theta$,
+		\begin{equation*}
+			-\mi\oint\dif z\,z^{a-1}\bar z^{\tilde a}=r^{a+\tilde a}\int_0^{2\pi}\dif\theta\,\me^{\mi(a-\tilde a)\theta}=2\pi\,r^{a+\tilde a}\,\delta_{a,\tilde a} \:,
+		\end{equation*}
+		so that
+		\begin{equation*}
+			\int_{\epsilon<|z|<1}\dif^2z\,\partial_{\bar z}\bigl(z^{a-1}\bar z^{\tilde a}\bigr)=2\pi\,\delta_{a,\tilde a}\bigl(1-\epsilon^{2a}\bigr) \:.
+		\end{equation*}
+		The term at $\epsilon$ vanishes for $\epsilon\to0$ when $a>0$, which holds for all states when $(k_1+k_2)^2$ is large enough. The term at $|z|=1$ cancels against the one from the region $|z|>1$, since the two regions are two operator orderings of one correlator of the path integral, which is smooth on this circle. The term with $\partial_z$ is the same.
+	\end{proof}
+\end{tcolorbox}
 
 For the four-point amplitude on the sphere, the unitarity condition is
 \begin{align}
@@ -458,12 +528,24 @@ The normalization of the basis $|\hat{\mathscr{V}}_{j}(k)\rangle$ follows from t
 \noindent With this normalization, \eqref{9.1.28} follows from the completeness relation \eqref{6.7.17}.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		For each $|\hat{\mathscr V}_j(k)\rangle$ in $\hat{\mathscr H}$, the complete basis also contains $\tilde c_0c_0|\hat{\mathscr V}_j(k)\rangle$. On these states
-		\begin{align*}
-			b_0\tilde b_0\,\tilde c_0c_0|\hat{\mathscr V}_j\rangle&=b_0c_0|\hat{\mathscr V}_j\rangle=|\hat{\mathscr V}_j\rangle \:,&
-			b_0\tilde b_0|\hat{\mathscr V}_j\rangle&=b_0\tilde b_0\,c_0|\hat{\mathscr V}_j\rangle=b_0\tilde b_0\,\tilde c_0|\hat{\mathscr V}_j\rangle=0 \:.
-		\end{align*}
-		By \eqref{9.1.29}, the state $\tilde c_0c_0|\hat{\mathscr V}_j\rangle$ occurs in the unit operator \eqref{6.7.17} together with the bra $\lAngle\overline{\hat{\mathscr V}_j}|$ and the inverse of the constant $8\pi\mi\,\me^{2\lambda}/\alpha'$. The operator $b_0\tilde b_0$ turns it into $|\hat{\mathscr V}_j\rangle$, so
+		For each $|\hat{\mathscr V}_j(k)\rangle$ in $\hat{\mathscr H}$, the complete basis contains the four states
+		\begin{equation*}
+			|1\rangle=|\hat{\mathscr V}_j\rangle \:,\quad |2\rangle=c_0|\hat{\mathscr V}_j\rangle \:,\quad |3\rangle=\tilde c_0|\hat{\mathscr V}_j\rangle \:,\quad |4\rangle=\tilde c_0c_0|\hat{\mathscr V}_j\rangle \:.
+		\end{equation*}
+		An inner product is non-zero only if the two states together contain $\tilde c_0c_0$ once. For one $j$ and one momentum the matrix $\mathscr G_{ii'}=\lAngle i|i'\rangle$ and its inverse are
+		\begin{equation*}
+			\mathscr G_{ii'}=\begin{pmatrix}0&0&0&N\\0&0&M&0\\0&M'&0&0\\N'&0&0&0\end{pmatrix} \:,\qquad
+			\mathscr G^{ii'}=\begin{pmatrix}0&0&0&1/N'\\0&0&1/M'&0\\0&1/M&0&0\\1/N&0&0&0\end{pmatrix} \:,
+		\end{equation*}
+		where $N$ is the constant $8\pi\mi\,\me^{2\lambda}/\alpha'$ of \eqref{9.1.29}. The operator $b_0\tilde b_0$ acts on the four states as
+		\begin{equation*}
+			b_0\tilde b_0|1\rangle=b_0\tilde b_0|2\rangle=b_0\tilde b_0|3\rangle=0 \:,\qquad b_0\tilde b_0\,\tilde c_0c_0|\hat{\mathscr V}_j\rangle=b_0c_0|\hat{\mathscr V}_j\rangle=|\hat{\mathscr V}_j\rangle \:,
+		\end{equation*}
+		so only the row $i=4$ of $\mathscr G^{ii'}$ survives:
+		\begin{equation*}
+			\sum_{i,i'=1}^4b_0\tilde b_0|i\rangle\,\mathscr G^{ii'}\lAngle i'|=\frac1N\,|\hat{\mathscr V}_j\rangle\,\lAngle\overline{\hat{\mathscr V}_j}| \:.
+		\end{equation*}
+		Summed over $j$ and integrated over the momentum,
 		\begin{align*}
 			&\sum_{i,i'}\delta_{m_i^2,\tilde m_i^2}\,\delta(k_i^2+m_i^2)\,b_0\tilde b_0|i\rangle\,\mathscr G^{ii'}\lAngle i'|\\
 			&\qquad= \frac{\alpha'}{8\pi\mi\,\me^{2\lambda}}\int\frac{\dif^dk}{(2\pi)^d}\sum_{j\in\hat{\mathscr H}}\delta(k^2+m_j^2)\,|\hat{\mathscr V}_j(k)\rangle\lAngle\overline{\hat{\mathscr V}_j(k)}|\\
@@ -502,9 +584,43 @@ Then
 			\bigl(\mathscr P+Q_{\mathrm B}\mathscr U+\mathscr UQ_{\mathrm B}\bigr)|a\rangle_{\mathrm N}&=0+Q_{\mathrm B}|a\rangle_{\mathrm U}+0=|a\rangle_{\mathrm N} \:.
 		\end{align*}
 		The operator on the left is therefore the unit operator, $\mathscr{P}+Q_{\mathrm{B}} \mathscr{U}+\mathscr{U} Q_{\mathrm{B}}=1$.
+
+		\textit{The massless open string.} Take a null vector $q$ with $q\cdot k=1$ and transverse $e_{(i)}$, $i=1,\ldots,24$, with $e_{(i)}\cdot k=e_{(i)}\cdot q=0$ and $e_{(i)}^*\cdot e_{(j)}=\delta_{ij}$. By \eqref{4.3.27},
+		\begin{align*}
+			\text{P}:&\quad|i\rangle=e_{(i)}\cdot\alpha_{-1}|0;\mathbf k\rangle \:,\\
+			\text{U}:&\quad|u_1\rangle=q\cdot\alpha_{-1}|0;\mathbf k\rangle \:,\quad |u_2\rangle=b_{-1}|0;\mathbf k\rangle \:,\\
+			\text{N}:&\quad|n_1\rangle=Q_{\mathrm B}|u_1\rangle=(2\alpha')^{1/2}c_{-1}|0;\mathbf k\rangle \:,\quad |n_2\rangle=Q_{\mathrm B}|u_2\rangle=(2\alpha')^{1/2}k\cdot\alpha_{-1}|0;\mathbf k\rangle \:.
+		\end{align*}
+		The reduced inner product \eqref{4.3.26}, $e^*\cdot e'+\beta^*\gamma'+\gamma^*\beta'$, gives in the basis $(u_1,u_2,n_1,n_2,i)$
+		\begin{equation*}
+			\left(\begin{array}{cc|cc|c}
+				0&0&0&(2\alpha')^{1/2}&0\\0&0&(2\alpha')^{1/2}&0&0\\\hline
+				0&(2\alpha')^{1/2}&0&0&0\\(2\alpha')^{1/2}&0&0&0&0\\\hline
+				0&0&0&0&\delta_{ij}
+			\end{array}\right) \:.
+		\end{equation*}
+		The $4\times4$ block has the eigenvalues $\pm(2\alpha')^{1/2}$, each twice, so two of its directions have negative norm. In the same basis, with the blocks ordered as $(u,n,i)$,
+		\begin{equation*}
+			Q_{\mathrm B}=\begin{pmatrix}0&0&0\\1&0&0\\0&0&0\end{pmatrix} \:,\quad \mathscr U=\begin{pmatrix}0&1&0\\0&0&0\\0&0&0\end{pmatrix} \:,\quad \mathscr P=\begin{pmatrix}0&0&0\\0&0&0\\0&0&1_{24}\end{pmatrix} \:,
+		\end{equation*}
+		\begin{equation*}
+			Q_{\mathrm B}\mathscr U=\operatorname{diag}(0,1,0) \:,\qquad \mathscr UQ_{\mathrm B}=\operatorname{diag}(1,0,0) \:,\qquad \mathscr P+Q_{\mathrm B}\mathscr U+\mathscr UQ_{\mathrm B}=\operatorname{diag}(1,1,1_{24})=1 \:. \qedhere
+		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
 \noindent We insert this decomposition into the sum over $\hat{\mathscr H}$ between the two three-point amplitudes. The first term projects onto one state of each cohomology class, which gives the physical spectrum of the unitarity sum. The second and third terms contain $Q_{\mathrm{B}}$. It acts on one of the two three-point amplitudes, for example as $\lAngle\hat{\mathscr V}_1|\hat{\mathscr V}_2(1,1)\,Q_{\mathrm B}=0$, and they are zero by the decoupling of null states \eqref{9.1.8}. This establishes unitarity.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Write $I=\sum_{j}|\hat{\mathscr V}_j\rangle\lAngle\overline{\hat{\mathscr V}_j}|$ for the sum over $\hat{\mathscr H}$ in \eqref{9.1.28} and insert \eqref{9.1.31} on its left:
+		\begin{align*}
+			\lAngle\hat{\mathscr V}_1|\hat{\mathscr V}_2\,I\,\hat{\mathscr V}_3|\hat{\mathscr V}_4\rangle
+			&=\lAngle\hat{\mathscr V}_1|\hat{\mathscr V}_2\,\mathscr P I\,\hat{\mathscr V}_3|\hat{\mathscr V}_4\rangle\\
+			&\quad+\lAngle\hat{\mathscr V}_1|\hat{\mathscr V}_2\,Q_{\mathrm B}\,\mathscr UI\,\hat{\mathscr V}_3|\hat{\mathscr V}_4\rangle
+			+\lAngle\hat{\mathscr V}_1|\hat{\mathscr V}_2\,\mathscr U\,Q_{\mathrm B}I\,\hat{\mathscr V}_3|\hat{\mathscr V}_4\rangle \:.
+		\end{align*}
+		In the second term $\lAngle\hat{\mathscr V}_1|\hat{\mathscr V}_2\,Q_{\mathrm B}=0$. In the third term $Q_{\mathrm B}I=IQ_{\mathrm B}$, since $I$ is the unit operator of $\hat{\mathscr H}$, and then $Q_{\mathrm B}\hat{\mathscr V}_3|\hat{\mathscr V}_4\rangle=0$. Only $\mathscr PI$, the sum over one state per cohomology class, remains.
+	\end{proof}
+\end{tcolorbox}
 
 The argument is very similar to the one in gauge theory that shows amplitudes to be both Lorentz invariant and unitary. The numerator of the covariant photon propagator,
 \begin{equation}
@@ -522,7 +638,11 @@ has one negative eigenvalue, which belongs to an intermediate state of negative 
 			\Pi n&=n-k\,(n\cdot n)-n\,(k\cdot n)=0 \:,&
 			\Pi v&=v \:.
 		\end{align*}
-		The first term of \eqref{9.1.33} therefore projects onto the $d-2$ directions orthogonal to $k$ and $n$. The vectors $k$ and $n$ span a plane with one time direction, so these $d-2$ directions are spacelike and the eigenvalues are $+1$.
+		The first term of \eqref{9.1.33} therefore projects onto the $d-2$ directions orthogonal to $k$ and $n$. The vectors $k$ and $n$ span a plane with one time direction, so these $d-2$ directions are spacelike and the eigenvalues are $+1$. In four dimensions, with $k^\mu=(1,0,0,1)$ and $n^\mu=(-\tfrac12,0,0,\tfrac12)$,
+		\begin{gather*}
+			\eta^{\mu\nu}=\operatorname{diag}(-1,1,1,1) \:,\qquad k^\mu n^\nu+n^\mu k^\nu=\operatorname{diag}(-1,0,0,1) \:,\\
+			\eta^{\mu\nu}-k^\mu n^\nu-n^\mu k^\nu=\operatorname{diag}(0,1,1,0) \:. \qedhere
+		\end{gather*}
 	\end{proof}
 \end{tcolorbox}
 \noindent When $k^{2}=0$, the first term has $d-2$ positive eigenvalues, one for each transverse polarization, and no negative ones. If the photon couples at both ends to conserved currents, $k\cdot J_1=k\cdot J_2=0$, the last two terms are zero, $J_{1\mu}(k^\mu n^\nu+n^\mu k^\nu)J_{2\nu}=0$, and the unitarity relation is satisfied. The decomposition \eqref{9.1.31} is the generalization of \eqref{9.1.33}, with $k^{\mu} \rightarrow|a\rangle_{\mathrm{N}}$ and $n^{\mu} \rightarrow|a\rangle_{\mathrm{U}}$,
@@ -598,8 +718,30 @@ which takes a circle of radius $r$ around $c$ to a circle of radius $r^\prime=|q
 \begin{equation*}
 	6g-6=2(3g-3) \:,
 \end{equation*}which is the number of moduli for $g \geq 2$. For $g=1$, the mapping $\gamma$ is left invariant by the M\"obius transformations $w\to\lambda w$ with $w=(z-U)/(z-V)$ and complex $\lambda$, which have two real parameters, so two real parameters remain.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Cross-multiplying \eqref{9.2.1}, $(z'-U)(z-V)=K(z-U)(z'-V)$, and collecting the terms,
+		\begin{equation*}
+			(1-K)\,zz'+(KU-V)\,z'+(KV-U)\,z+(1-K)\,UV=0 \:.
+		\end{equation*}
+		We divide by $1-K$ and compare with $(z'-c')(z-c)=zz'-c\,z'-c'z+cc'=q$:
+		\begin{equation*}
+			c=\frac{KU-V}{K-1} \:,\qquad c'=\frac{KV-U}{K-1} \:,\qquad q=cc'-UV=-\frac{K(U-V)^2}{(K-1)^2} \:.
+		\end{equation*}
+		Hence $|z-c|=r$ goes to $|z'-c'|=|q|/r$. Each handle has the six real parameters
+		\begin{equation*}
+			\underbrace{c}_{\mathclap{2}}\:,\quad\underbrace{c'}_{\mathclap{2}}\:,\quad\underbrace{rr'=|q|}_{\mathclap{1}}\:,\quad\underbrace{\arg q}_{\mathclap{1}} \:.
+		\end{equation*}
+		A M\"obius transformation $M$ of the sphere replaces every generator $\gamma_a$ by $M\gamma_aM^{-1}$. It takes three fixed points to any three points, which leaves
+		\begin{align*}
+			g=1:&\quad U=0\:,\;V=\infty\:, && \text{modulus }K \:,\\
+			g=2:&\quad U_1=0\:,\;V_1=\infty\:,\;U_2=1\:, && \text{moduli }K_1,\,K_2,\,V_2 \:.
+		\end{align*}
+		At genus 2 this is $3=3g-3$ complex moduli. At genus 1 only $U$ and $V$ are fixed, and the third complex parameter of $M$, $w\to\lambda w$ with $w=(z-U)/(z-V)$, leaves $\gamma$ unchanged: the count is $3g-(3-1)=1$.
+	\end{proof}
+\end{tcolorbox}
 
-The Schottky parametrization shows that the moduli space has natural complex coordinates. The path integral has a specific holomorphy with respect to them, although we have not emphasized this point. For the torus, the oscillators contribute $|\eta(\tau)|^{-48}$ to \eqref{7.3.6}, which is the absolute value squared of a holomorphic function of $\tau$. When a surface is constructed as a coset of the sphere, the Green's function can be obtained by the method of images, that is, by a sum over all images of the sources. On the torus this was the theta function as an infinite product, in which each factor is the contribution of one image. Functional determinants and other quantities of interest can be described in a similar way.
+The Schottky parametrization shows that the moduli space has natural complex coordinates. The path integral has a specific holomorphy with respect to them, although we have not emphasized this point. For the torus, the oscillators contribute $|\eta(\tau)|^{-48}$ to \eqref{7.3.6}, which is the absolute value squared of a holomorphic function of $\tau$. When a surface is constructed as a coset of the sphere, the Green's function can be obtained by the method of images, that is, by a sum over all images of the sources. On the torus this was the theta function as an infinite product \eqref{7.2.38d}, in which each factor is the contribution of one image. Functional determinants and other quantities of interest can be described in a similar way.
 
 \subsection*{Fuchsian Groups}
 
@@ -666,6 +808,19 @@ We count the moduli again. Each of the $2g$ elements of $PSL(2, \mathds{R})$ has
 \begin{equation*}
 	2g\cdot3-3-3=6g-6
 \end{equation*}remain. In this description lengths can be calculated. The shortest curve of the type $A$ has the length $\ell$ with $2\cosh\frac{\ell}{2}=|\operatorname{Tr}A|$, because a M\"obius transformation can bring $A$ to the form $z\to\me^{\ell}z$. The $6g-6$ parameters can be chosen as the lengths and twists of the $3g-3$ tubes into which the surface is cut in figure~\ref{Fig5.2b}.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The curve $A$ is closed and cannot be contracted, and the corresponding matrix has $|\operatorname{Tr}A|>2$. It then has two real eigenvalues, and a change of basis in $PSL(2,\mathds R)$ brings it, up to the overall sign, to
+		\begin{equation*}
+			A=\begin{pmatrix}\me^{\ell/2}&0\\0&\me^{-\ell/2}\end{pmatrix} \:,\qquad z\to\frac{\me^{\ell/2}z+0}{0\cdot z+\me^{-\ell/2}}=\me^{\ell}z \:,\qquad |\operatorname{Tr}A|=2\cosh\frac{\ell}{2} \:.
+		\end{equation*}
+		A closed curve of this class runs in the upper half-plane from a point $z=x+\mi y$ to $\me^\ell z$. With $\dif s=|\dif z|/y$ from \eqref{9.2.3},
+		\begin{equation*}
+			\int\dif s=\int\frac{(\dif x^2+\dif y^2)^{1/2}}{y}\geq\int_{y}^{\me^\ell y}\frac{\dif y'}{y'}=\ell \:,
+		\end{equation*}
+		with equality on the imaginary axis, $x=0$.
+	\end{proof}
+\end{tcolorbox}
 
 The Schottky and the Fuchsian parametrizations look similar, but they have quite different properties. In particular, the complex structure of the moduli space is less obvious in the second, whose parameters are real numbers, and correspondingly the extension to superstrings is not as simple.
 
@@ -711,6 +866,19 @@ then characterizes the complex structure of the surface. For genus 1, $\omega_{z
 	\tau^\prime=(a\tau+b)(c\tau+d)^{-1} \:,
 \end{equation*}
 where $a,b,c,d$ are now $g\times g$ matrices. This is the modular transformation \eqref{5.1.13} for genus $g$. It acts here in a simple way, in contrast to the Schottky description.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The new $A$-periods of the old basis follow from \eqref{9.2.7} and \eqref{9.2.8}:
+		\begin{equation*}
+			\oint_{A_i'}\omega_{zj}\,\dif z=\sum_k\Bigl(c_{ik}\oint_{B_k}+d_{ik}\oint_{A_k}\Bigr)\omega_{zj}\,\dif z=\sum_kc_{ik}\tau_{kj}+d_{ij}=(c\tau+d)_{ij} \:.
+		\end{equation*}
+		The basis normalized on the new cycles is therefore $\omega'_{zj}=\sum_k\omega_{zk}\,[(c\tau+d)^{-1}]_{kj}$, and its $B$-periods are
+		\begin{equation*}
+			\tau'_{ij}=\oint_{B_i'}\omega'_{zj}\,\dif z=\sum_{k}\Bigl[\sum_l\bigl(a_{il}\tau_{lk}+b_{il}\delta_{lk}\bigr)\Bigr](c\tau+d)^{-1}_{kj}=\bigl[(a\tau+b)(c\tau+d)^{-1}\bigr]_{ij} \:.
+		\end{equation*}
+		At genus 1 these are numbers, $\tau'=(a\tau+b)/(c\tau+d)$.
+	\end{proof}
+\end{tcolorbox}
 
 It can be shown that $\tau_{ij}$ is symmetric.
 \begin{tcolorbox}[breakable]
@@ -746,6 +914,16 @@ In section~\ref{sec:7.2} the integer $n$ was a charge that a string carries arou
 which generalizes the factor $\tau_2^{-d/2}$ of the torus. Both expressions converge because $\operatorname{Im}\tau_{ij}$ is positive definite, as $\operatorname{Im}\tau>0$ for the torus.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
+		\textit{The momentum integral.} The left and right movers, $k_{\mathrm L}=k_{\mathrm R}=p_i$, give a factor and its complex conjugate,
+		\begin{equation*}
+			\Bigl|\exp\Bigl(\frac{\pi\mi\alpha'}{2}\sum_{i,j}\tau_{ij}\,p_i\cdot p_j\Bigr)\Bigr|^2=\exp\Bigl(-\pi\alpha'\sum_{i,j}\operatorname{Im}\tau_{ij}\,p_i\cdot p_j\Bigr) \:.
+		\end{equation*}
+		Diagonalizing the real symmetric matrix, $\operatorname{Im}\tau=O^{T}\operatorname{diag}(y_1,\ldots,y_g)\,O$ and $P_i=O_{ij}p_j$, each of the $d$ components is a product of $g$ Gaussian integrals:
+		\begin{equation*}
+			\prod_{i=1}^g\int_{-\infty}^\infty\dif P_i\,\me^{-\pi\alpha'y_iP_i^2}=\prod_{i=1}^g(\alpha'y_i)^{-1/2}=\bigl(\alpha'^g\det\operatorname{Im}\tau\bigr)^{-1/2} \:.
+		\end{equation*}
+
+		\textit{Positivity.} It needs all $y_i>0$.
 		We take a combination $\omega=\sum_ic_i\,\omega_{zi}\,\dif z=f(z)\,\dif z$ with complex numbers $c_i$ that are not all zero. In the relation between integrals and periods used for the symmetry of $\tau_{ij}$, $\alpha=\omega$ and $\beta=\bar\omega$ give
 		\begin{align*}
 			\int_M\omega\wedge\bar\omega&=\sum_k\bigl(c_k\,\overline{(\tau c)_k}-(\tau c)_k\,\bar c_k\bigr)=-2\mi\sum_{i,j}\bar c_i\,(\operatorname{Im}\tau_{ij})\,c_j \:,\\
@@ -792,6 +970,34 @@ The simplest case is the torus, $k=2$. A M\"obius transformation can move three 
 	\tau=\oint_B\frac{\dif z}{y}\bigg/\oint_A\frac{\dif z}{y} \:.
 \end{equation*}
 For $k>2$, the $g=k-1$ Abelian differentials are $z^m\,\dif z/y$ with $m=0,\ldots,g-1$, since those with larger $m$ have poles at $z=\infty$. A field on the surface is a pair of fields on the sphere that are exchanged on a path around $Z_i$. Its expectation values can therefore be calculated on the sphere, with twist operators as in section~\hyperref[sec:8.5]{8.5} at the branch points.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		\textit{Genus 1.} Take
+		\begin{equation*}
+			z'=\frac{(z-Z_1)(Z_2-Z_3)}{(z-Z_3)(Z_2-Z_1)} \:,\qquad \lambda=\frac{(Z_4-Z_1)(Z_2-Z_3)}{(Z_4-Z_3)(Z_2-Z_1)} \:,
+		\end{equation*}
+		which sends $Z_1,Z_2,Z_3,Z_4$ to $0,1,\infty,\lambda$. Each of the factors $z'$, $z'-1$, $z'-\lambda$ has a zero at one of $Z_1,Z_2,Z_4$ and a pole at $Z_3$, so with a constant $C'$
+		\begin{equation*}
+			z'(z'-1)(z'-\lambda)=C'\,\frac{(z-Z_1)(z-Z_2)(z-Z_4)}{(z-Z_3)^3}=C'\,\frac{y^2}{(z-Z_3)^4} \:.
+		\end{equation*}
+		So $y'=C'^{1/2}y/(z-Z_3)^2$ obeys $y'^2=z'(z'-1)(z'-\lambda)$, and $\dif z'/y'$ is a constant times $\dif z/y$.
+
+		\textit{Genus 2.} With six points the same map leaves three parameters,
+		\begin{equation*}
+			y^2=z(z-1)(z-\lambda_1)(z-\lambda_2)(z-\lambda_3) \:,
+		\end{equation*}
+		with one point at $\infty$.
+
+		\textit{The differentials.} Near a branch point $\dif z/y=2\,\dif y/C$ is regular. In the form \eqref{9.2.9}, near $z=1/t\to\infty$ one has $y\simeq\pm t^{-k}$ and
+		\begin{equation*}
+			\frac{z^m\,\dif z}{y}\simeq\mp t^{k-2-m}\,\dif t \:,
+		\end{equation*}
+		regular for $m\leq k-2=g-1$. Genus 1 has $\dif z/y$, genus 2 has $\dif z/y$ and $z\,\dif z/y$. With the matrices of periods $\mathsf A_{im}=\oint_{A_i}z^m\dif z/y$ and $\mathsf B_{im}=\oint_{B_i}z^m\dif z/y$, the basis \eqref{9.2.7} is $\omega_{zj}\,\dif z=\sum_m(z^m\dif z/y)\,(\mathsf A^{-1})_{mj}$, and \eqref{9.2.8} gives
+		\begin{equation*}
+			\tau=\mathsf B\,\mathsf A^{-1} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 The surface \eqref{9.2.9} depends on $2k$ complex parameters $Z_{i}$. Three of them can be removed by M\"obius transformations, which leaves $2k-3=2g-1$ complex parameters. For $g=1,2$ this is the number of moduli, $1$ and $3$. For $g \geq 3$ the number of moduli is larger, $3g-3>2g-1$, and only special surfaces have the form \eqref{9.2.9}. They are called hyperelliptic surfaces.
 
@@ -823,6 +1029,23 @@ The symbols `$\infty$' and `8' distinguish the two sewing processes. They depict
 	z\cong qz \:,\qquad q=\me^{2\pi\mi\tau} \:,
 \end{equation*}
 which is the torus \eqref{7.1.3}. The parameter $q$ is not strictly necessary, because $z_{1}^{\prime}=z_{1} q^{-1/2}$, $z_{2}^{\prime}=z_{2} q^{-1/2}$ and $q^{\prime}=1$ give an equivalent surface. We introduce $q$ in order to vary it with the coordinate patches held fixed.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		On the sphere the two patches are $z_1=z$ and $z_2=1/z'$, where $z$ and $z'$ are the same coordinate at two points that are sewn. The condition \eqref{9.3.1} reads
+		\begin{equation*}
+			z_1z_2=\frac{z}{z'}=q\qquad\Longrightarrow\qquad z=q\,z' \:.
+		\end{equation*}
+		With $\epsilon\to0$, the disks $|z|<|q|^{1/2}$ and $|z_2|<|q|^{1/2}$, that is $|z|>|q|^{-1/2}$, are removed. What remains is the annulus
+		\begin{equation*}
+			|q|^{1/2}\leq|z|\leq|q|^{-1/2}
+		\end{equation*}
+		with its two edges identified by $z\cong qz$. In $w=-\mi\ln z$ and with $q=\me^{2\pi\mi\tau}$,
+		\begin{equation*}
+			z\cong\me^{2\pi\mi}z\;\Rightarrow\;w\cong w+2\pi \:,\qquad z\cong qz\;\Rightarrow\;w\cong w-\mi\ln q=w+2\pi\tau \:.
+		\end{equation*}
+		The sphere with the two points $0$ and $\infty$ has no modulus, and the map $z\to\lambda z$ that fixes them survives on the torus as the translation of $w$. The one complex modulus of the torus is $q$.
+	\end{proof}
+\end{tcolorbox}
 
 \begin{figure}[!htbp]
 	\begin{center}
@@ -835,8 +1058,8 @@ which is the torus \eqref{7.1.3}. The parameter $q$ is not strictly necessary, b
 
 Each sewing contributes one complex modulus. A surface of genus $g$ with $n$ marked points has $3g-3+n$ complex moduli, the $3g-3$ of section~\ref{sec:9.2} and the $n$ positions, if there are at least three points on a sphere or one on a torus. The two points at which we sew disappear, so that
 \begin{align*}
-	\text{`}\infty\text{'}:&\quad \underbrace{(3g_1-3+n_1)}_{M_1}+\underbrace{(3g_2-3+n_2)}_{M_2}+\underbrace{1}_{q}=3g-3+n \:, & g&=g_1+g_2 \:,\ n=n_1+n_2-2 \:,\\
-	\text{`8'}:&\quad \underbrace{(3g_0-3+n_0)}_{M_0}+\underbrace{1}_{q}=3g-3+n \:, & g&=g_0+1 \:,\ n=n_0-2 \:.
+	\text{`}\infty\text{'}:&\quad \underbrace{(3g_1-3+n_1)}_{\mathclap{M_1}}+\underbrace{(3g_2-3+n_2)}_{\mathclap{M_2}}+\underbrace{1}_{\mathclap{q}}=3g-3+n \:, & g&=g_1+g_2 \:,\ n=n_1+n_2-2 \:,\\
+	\text{`8'}:&\quad \underbrace{(3g_0-3+n_0)}_{\mathclap{M_0}}+\underbrace{1}_{\mathclap{q}}=3g-3+n \:, & g&=g_0+1 \:,\ n=n_0-2 \:.
 \end{align*}
 The moduli of the parts together with $q$ can therefore serve as coordinates on the moduli space of $M$.
 
@@ -978,6 +1201,22 @@ where $a$ is an arbitrary constant. For instance, $z\to1-z$ exchanges $z^{(0)}$ 
 which crosses the real axis at $-\frac14(a-a^{-1})^2$ and $\frac14(a+a^{-1})^2$. For $a=3$ these points are $-1.8$ and $2.8$. Permuting the external vertex operators gives the other two regions, the images under $z_4\to1/z_4$ and $z_4\to1-1/z_4$. For $a=3$ the region around $0$ ends at $0.36$ and the region around $1$ begins at $0.64$, so the point $z_4=\frac12$ is missing.
 
 We could try to take a smaller $a$, so that the shaded regions grow, but they will eventually overlap and double-count some surfaces, while other surfaces still will not be produced. Figure~\ref{fig:9.3b} shows this. The regions touch for $\frac14(a+a^{-1})^2=2$, which is $a=1+\sqrt2$. For a smaller $a$ they overlap, but $z_4=\me^{\pm\mi\pi/3}$ is still missing until $a^2=2+\sqrt3$, or $a=1.93$. The regions will never exactly cover the entire plane, so we also need to add an explicit four-point vertex $\mathscr{V}_{0,4}$. It is given by a sphere with 4 marked points, integrated over the non-shaded region of the $z_4$-plane. This does not define $\mathscr{V}_{0,4}$ completely, since there is still a choice of the coordinate at each puncture for each value of $z_{4}$. This choice can always be made so that it connects smoothly at the boundary between the shaded and non-shaded regions.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With the sign found in the box after \eqref{9.3.7}, the edge of the region around $\infty$ is
+		\begin{equation*}
+			z_4=\frac12-\frac{a^2+a^{-2}}{4}\cos\varphi+\mi\,\frac{a^2-a^{-2}}{4}\sin\varphi \:,
+		\end{equation*}
+		an ellipse with center $\frac12$, and the region is its exterior. The permutations give the images under $z_4\to1/z_4$ and $z_4\to1-1/z_4$. On the real axis the region around $\infty$ begins at $X=\frac14(a+a^{-1})^2$, the region around $0$ ends at its image $1/X$, and the region around $1$ begins at $1-1/X$. The last two touch when
+		\begin{equation*}
+			\frac1X=1-\frac1X\quad\Rightarrow\quad X=2\quad\Rightarrow\quad a+a^{-1}=2\sqrt2\quad\Rightarrow\quad a=1+\sqrt2 \:.
+		\end{equation*}
+		The points $z_4=\me^{\pm\mi\pi/3}=\frac12\pm\mi\frac{\sqrt3}{2}$ are unchanged or exchanged by the permutations, and they lie directly above and below the center. They are covered when the vertical semi-axis is not longer than their distance from it,
+		\begin{equation*}
+			\frac{a^2-a^{-2}}{4}\leq\frac{\sqrt3}{2}\quad\Rightarrow\quad a^4-2\sqrt3\,a^2-1\leq0\quad\Rightarrow\quad a^2\leq2+\sqrt3 \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 \begin{figure}[!htbp]
 	\begin{center}
@@ -1039,7 +1278,7 @@ The idea of a minimal area metric can be extended to surfaces with punctures by 
 
 \noindent We can now use this construction to describe $\mathscr{V}_{g, n}$. We take all Riemann surfaces with $n$ punctures for which every internal band has a height less than $2\pi$ in the minimal area metric. We cut the semi-infinite cylinders, leaving a stub of length $\pi$, and glue the usual unit disk with a vertex operator to the end of each stub. With these vertices, the sum of the Feynman diagrams covers the moduli space exactly once. It can be proven that sewing minimal area surfaces again produces minimal area surfaces. Bands with a height less than $2\pi$ are explicitly contained in the vertices, while bands with a height greater than $2\pi$ are produced by the sewing operation on the stubs. The height is then $2\pi$ from the two stubs plus $-\ln |q|$ from the plumbing fixture,
 \begin{equation*}
-	h=\underbrace{\pi+\pi}_{\text{stubs}}+\ln\frac{1}{|q|} \:,\qquad 0<|q|<1\quad\Longleftrightarrow\quad 2\pi<h<\infty \:.
+	h=\underbrace{\pi+\pi}_{\mathclap{\text{stubs}}}+\ln\frac{1}{|q|} \:,\qquad 0<|q|<1\quad\Longleftrightarrow\quad 2\pi<h<\infty \:.
 \end{equation*}
 The minimum length and the maximum height ensure that degenerate surfaces do not appear in the vertices. They arise only when one or more $q$ tend to zero, as claimed. Every divergence of a string amplitude is therefore the divergence of an integral over the length of a tube, and its strength depends on the states that propagate through the tube.
 \section{Sewing and cutting CFTs} \label{sec:9.4}
@@ -1089,6 +1328,26 @@ or
 	\mathsf{G}^{ij} = \mathscr{G}^{ij} \:. \label{9.4.4}
 \end{equation}
 That is, the inner product defined by the two-point function on the sphere is exactly what is needed for sewing. For example, $\lAngle0;k|0;l\rangle\propto\delta^d(k+l)$ in \eqref{6.7.25}. The inverse matrix therefore connects $\me^{\mi k\cdot X}$ on $M_1$ with $\me^{-\mi k\cdot X}$ on $M_2$, and the momentum that leaves one surface enters the other. With $\mathscr A^i=\mathscr G^{ij}\mathscr A_j$ the sum over states has the form shown in Figure~\ref{Fig9.7}.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For the exponentials the matrix \eqref{9.4.3} is labeled by momenta, and a sum over $j$ is $\int\dif^dl/(2\pi)^d$. With $C=C^X_{S_2}$,
+		\begin{equation*}
+			\mathscr G_{lk'}=\mi C\,(2\pi)^d\delta^d(l+k') \:,\qquad \mathsf G^{kl}=\frac{1}{\mi C}\,(2\pi)^d\delta^d(k+l) \:,
+		\end{equation*}
+		since
+		\begin{equation*}
+			\int\frac{\dif^dl}{(2\pi)^d}\,\mathsf G^{kl}\mathscr G_{lk'}=\int\frac{\dif^dl}{(2\pi)^d}\,(2\pi)^{2d}\delta^d(k+l)\,\delta^d(l+k')=(2\pi)^d\delta^d(k-k') \:.
+		\end{equation*}
+		In \eqref{9.4.1} the integral over $l$ sets $l=-k$,
+		\begin{equation*}
+			\langle{}_{\cdots1}{}_{\cdots2}\rangle_M\supset\frac{1}{\mi C}\int\frac{\dif^dk}{(2\pi)^d}\Bigl\langle{}_{\cdots1}\me^{\mi k\cdot X}\Bigr\rangle_{M_1}\Bigl\langle\me^{-\mi k\cdot X}{}_{\cdots2}\Bigr\rangle_{M_2} \:.
+		\end{equation*}
+		At the massless level take $\mathscr A_{ab}=(2/\alpha')\,e^{(a)}_\mu e^{(b)}_\nu\,\partial X^\mu\bar\partial X^\nu\me^{\mi k\cdot X}$ with 24 real polarizations, $e^{(a)}\cdot k=0$ and $e^{(a)}\cdot e^{(b)}=\delta^{ab}$. The contractions of the box after \eqref{9.1.3} give
+		\begin{equation*}
+			\mathscr G_{(ab,k)(cd,l)}=\delta_{ac}\delta_{bd}\,\mi C\,(2\pi)^d\delta^d(k+l) \:,\qquad \mathsf G^{(ab,k)(cd,l)}=\delta^{ac}\delta^{bd}\,\frac{(2\pi)^d\delta^d(k+l)}{\mi C} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 Thus we have derived \eqref{9.4.1} for the case in which $M_{2}$ is a sphere with an arbitrary local operator. Through the state-operator isomorphism, any boundary state can be obtained in this way. Since the path integral is local, the result depends only on the sewing region and not on the rest of the surface, so it holds for any $M_{2}$ and ${}_{\cdots 2}$.
 
@@ -1119,6 +1378,27 @@ where we have taken a basis diagonal with respect to the weights. With $q=\me^{-
 The first factor is the $\me^{-E_nT}$ of quantum mechanics, because $L_0+\tilde L_0$ generates the translation along the tube. The second factor belongs to $L_0-\tilde L_0$, which rotates the tube by the angle $\varphi$.
 
 The amplitude of four closed strings in section~\ref{sec:6.6} was the first example of \eqref{9.4.6}. There $M_1$ and $M_2$ are spheres with two vertex operators each, and $q=z_4$. With $h_j+\tilde h_j=\frac12\alpha^\prime(k^2+m^2)$, the integral over $T$ gives the propagator $1/(k^2+m^2)$, and the integral over $\varphi$ gives $N=\tilde N$. In \eqref{9.1.20} the same sum over states stands between two three-point functions, with the matrix $\mathscr G^{ii^\prime}$. For the open strings of section~\ref{sec:6.4} a strip takes the place of the tube, and its length is the only parameter.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Here $h_j$ includes the ghosts $\tilde cc$ of weight $(-1,-1)$, so a state with momentum $k$ and levels $N,\tilde N$ has $h=N-1+\alpha'k^2/4$, and $b_0\tilde b_0$ comes with the measure $\dif^2q/q\bar q$, as in \eqref{9.1.19}. With $q=\me^{-T+\mi\varphi}$ and $\dif^2q=2\me^{-2T}\dif T\,\dif\varphi$,
+		\begin{equation*}
+			\int_{|q|<1}\frac{\dif^2q}{q\bar q}\,q^{h}\bar q^{\tilde h}=2\int_0^\infty\dif T\,\me^{-(h+\tilde h)T}\int_0^{2\pi}\dif\varphi\,\me^{\mi(h-\tilde h)\varphi}=\frac{4\pi}{h+\tilde h}\,\delta_{h\tilde h}=\frac{8\pi}{\alpha'}\,\frac{\delta_{N\tilde N}}{k^2+m^2} \:,
+		\end{equation*}
+		with $m^2=4(N-1)/\alpha'$. For four tachyons, $k=k_3+k_4$ and $k_i^2=4/\alpha'$, the integrand near $q=0$ is, up to the common constant of \eqref{6.6.3},
+		\begin{equation*}
+			|q|^{\alpha'k_3\cdot k_4}\,|1-q|^{\alpha'k_2\cdot k_4}=|q|^{\alpha'k^2/2-4}\,(1-q)^{\gamma}(1-\bar q)^{\gamma} \:,\qquad\gamma=\frac{\alpha'}{2}k_2\cdot k_4 \:,
+		\end{equation*}
+		and the binomial series is
+		\begin{equation*}
+			\sum_{N,\tilde N}\binom{\gamma}{N}\binom{\gamma}{\tilde N}(-1)^{N+\tilde N}\,q^{\alpha'k^2/4-2+N}\,\bar q^{\alpha'k^2/4-2+\tilde N} \:.
+		\end{equation*}
+		The integral over $\varphi$ keeps $N=\tilde N$, and the integral over $|q|<\rho$ of each term is
+		\begin{equation*}
+			\binom{\gamma}{N}^{2}\frac{8\pi}{\alpha'}\,\frac{\rho^{\alpha'(k^2+m^2)/2}}{k^2+m^2} \:,
+		\end{equation*}
+		a pole at $k^2=-m^2$ with the residue $\frac{8\pi}{\alpha'}\binom{\gamma}{N}^2$. For the tachyon, $N=0$, it is $8\pi/\alpha'$, as in \eqref{6.6.7}; at the massless level it is $8\pi\gamma^2/\alpha'$.
+	\end{proof}
+\end{tcolorbox}
 
 For the `8' operation, the path integrals on $M$ and $M_{0}$ are related in the same way:
 \begin{equation}
@@ -1130,6 +1410,20 @@ For the torus made from a sphere without other operators, the patches $z_1=z$ an
 	\sum_{ij}q^{h_j}\bar q^{\tilde h_j}\,\mathscr G^{ij}\mathscr G_{ji}=\sum_jq^{h_j}\bar q^{\tilde h_j}=\operatorname{Tr}\bigl(q^{L_0}\bar q^{\tilde L_0}\bigr) \:.
 \end{equation*}
 This is the partition function \eqref{7.2.5}. Its additional factor $(q\bar q)^{-c/24}$ comes from the Weyl transformation from $\dif z\,\dif\bar z$ to the flat metric $\dif w\,\dif\bar w$. A tube that returns to the same surface thus gives a trace, as a string that runs around a loop should.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		\textit{The trace.} Take the left-moving states of one free boson at level 2, $\alpha_{-2}|0\rangle$ and $\alpha_{-1}^2|0\rangle$. The commutator $[\alpha_m,\alpha_n]=m\delta_{m,-n}$ gives
+		\begin{equation*}
+			G_{ij}=\begin{pmatrix}2&0\\0&2\end{pmatrix} \:,\qquad G^{ij}=\begin{pmatrix}\frac12&0\\0&\frac12\end{pmatrix} \:,\qquad q^2\sum_{ij}G^{ij}G_{ji}=q^2\operatorname{tr}\begin{pmatrix}1&0\\0&1\end{pmatrix}=2q^2 \:,
+		\end{equation*}
+		which is the term $2q^2$ in $\prod_{n\geq1}(1-q^n)^{-1}=1+q+2q^2+\ldots$. The normalization of the states cancels between $G^{ij}$ and $G_{ji}$.
+
+		\textit{The factor $(q\bar q)^{-c/24}$.} The flat coordinate is $w=-\mi\ln z$, in which $T_{ww}=(\partial_wz)^2T_{zz}+c/24$, and the Hamiltonian \eqref{2.6.10} is $H=L_0+\tilde L_0-(c+\tilde c)/24$. A tube of length $2\pi\tau_2$ with the twist $2\pi\tau_1$, and $\tilde c=c$, therefore gives
+		\begin{equation*}
+			\me^{-2\pi\tau_2H}\,\me^{2\pi\mi\tau_1(L_0-\tilde L_0)}=(q\bar q)^{-c/24}\,q^{L_0}\,\bar q^{\tilde L_0} \:,\qquad q=\me^{2\pi\mi\tau} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 Consider again the boundary of moduli space, given by $q \rightarrow 0$ for one or more handles. We see that the operators of lowest weight control the behavior. The results \eqref{9.4.6} and \eqref{9.4.7} are similar to the OPE. In fact, when $M_{2}$ is a sphere and ${}_{\cdots 2}$ is a pair of vertex operators, \eqref{9.4.6} reduces to the OPE, with $q$ as the distance of the two operators.
 \begin{tcolorbox}[breakable]
@@ -1231,6 +1525,25 @@ On the left the tube connects the pairs $(4,3)$ and $(2,1)$, on the right the pa
 	|z|^{\alpha^\prime k_4\cdot k_3}\,|1-z|^{\alpha^\prime k_4\cdot k_2} \:,
 \end{equation*}
 expanded in powers of $z$ on the left and in powers of $1-z$ on the right. The intermediate states have the momentum $k_4+k_3$ on the left and $k_4+k_2$ on the right. This is the world-sheet duality of section~\ref{sec:9.1}, now as a condition on the coefficients $c_{ikj}$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For $V_i=\me^{\mi k_i\cdot X}$ at $\infty,1,z,0$, \eqref{6.7.24} gives the correlator, up to the constant and the momentum $\delta$-function,
+		\begin{equation*}
+			|z|^{\alpha'k_4\cdot k_3}\,|1-z|^{\alpha'k_4\cdot k_2}=z^{f}\bar z^{f}(1-z)^{g}(1-\bar z)^{g} \:,\qquad f=\frac{\alpha'}{2}k_3\cdot k_4 \:,\quad g=\frac{\alpha'}{2}k_2\cdot k_4 \:.
+		\end{equation*}
+		\textit{Around $z=0$,} for $|z|<1$,
+		\begin{equation*}
+			\sum_{N,\tilde N}(-1)^{N+\tilde N}\binom{g}{N}\binom{g}{\tilde N}\,z^{f+N}\,\bar z^{f+\tilde N} \:.
+		\end{equation*}
+		The powers are $z^{h_m-h_4-h_3}$ with $h_i=\alpha'k_i^2/4$ and $h_m=\alpha'(k_3+k_4)^2/4+N$, since $h_m-h_3-h_4=f+N$.
+
+		\textit{Around $z=1$,} with $z=1-u$ and $|u|<1$,
+		\begin{equation*}
+			|1-u|^{2f}\,|u|^{2g}=\sum_{N,\tilde N}\binom{f}{N}\binom{f}{\tilde N}(-u)^{N}(-\bar u)^{\tilde N}\,|u|^{2g}=\sum_{N,\tilde N}\binom{f}{N}\binom{f}{\tilde N}\,(z-1)^{N}(\bar z-1)^{\tilde N}\,|z-1|^{2g} \:,
+		\end{equation*}
+		which are the powers $(z-1)^{h_m-h_4-h_2}$ with $h_m=\alpha'(k_2+k_4)^2/4+N$. The coefficients $\sum c\,c$ over the states of one level and momentum are thus $(-1)^{N+\tilde N}\binom gN\binom g{\tilde N}$ in one expansion and $\binom fN\binom f{\tilde N}$ in the other.
+	\end{proof}
+\end{tcolorbox}
 
 \begin{figure}[!htbp]
 	\begin{center}
@@ -1294,7 +1607,7 @@ For the CFT this is again a condition on the weights and the coefficients. With 
 \end{tcolorbox}
 \noindent For the unit operator, $c^i{}_{1i}=1$ for every state, and the condition $Z(-1/\tau)=Z(\tau)$ restricts the weights alone. The simplest example is the free boson \eqref{7.2.9}. With $\operatorname{Im}(-1/\tau)=\tau_2/|\tau|^2$ and $|\eta(-1/\tau)|=|\tau|^{1/2}|\eta(\tau)|$,
 \begin{equation*}
-	Z_X(-1/\tau)=(4\pi^2\alpha^\prime\tau_2)^{-1/2}\underbrace{|\tau|}_{\text{momenta}}\;|\eta(\tau)|^{-2}\underbrace{|\tau|^{-1}}_{\text{oscillators}}=Z_X(\tau) \:.
+	Z_X(-1/\tau)=(4\pi^2\alpha^\prime\tau_2)^{-1/2}\underbrace{|\tau|}_{\mathclap{\text{momenta}}}\;|\eta(\tau)|^{-2}\underbrace{|\tau|^{-1}}_{\mathclap{\text{oscillators}}}=Z_X(\tau) \:.
 \end{equation*}
 Neither the momenta nor the oscillators alone would satisfy the condition.
 
@@ -1318,9 +1631,10 @@ and similarly it is $\tilde{b}_{0} / \bar{q}$ for $\bar{q}$.
 	\begin{proof}
 		From $z_1=q/z_2$ at fixed $z_2$, $\partial z_1/\partial q=1/z_2=z_1/q$, so
 		\begin{equation*}
-			\oint\frac{\dif z_1}{2\pi\mi}\,b_{z_1z_1}\frac{\partial z_1}{\partial q}\Bigr|_{z_2}=\frac1q\oint\frac{\dif z_1}{2\pi\mi}\,z_1b(z_1)=\frac{b_0}{q}\:,
+			\oint\frac{\dif z_1}{2\pi\mi}\,b_{z_1z_1}\frac{\partial z_1}{\partial q}\Bigr|_{z_2}=\frac1q\oint\frac{\dif z_1}{2\pi\mi}\,z_1b(z_1)
+			=\frac1q\sum_nb_n\oint\frac{\dif z_1}{2\pi\mi}\,z_1^{-n-1}=\frac{b_0}{q}\:,
 		\end{equation*}
-		as for \eqref{9.1.34}.
+		since only $n=0$ has a simple pole, as for \eqref{9.1.34}.
 	\end{proof}
 \end{tcolorbox}
 \noindent With these insertions and the sewing formula \eqref{9.4.6}, the factor attached to the propagator is
@@ -1372,7 +1686,7 @@ In field theory the ultraviolet divergences come from $\ell\to0$. A surface with
 			&\eqs{2}4\pi\,\delta_{m^2,\tilde m^2}\,\frac{\me^{-\alpha'\ell_0(k^2+m^2)/2}}{\frac{\alpha'}2(k^2+m^2)}
 			=\frac{8\pi\,\delta_{m^2,\tilde m^2}}{\alpha'}\;\frac{\me^{-\alpha'\ell_0(k^2+m^2)/2}}{k^2+m^2} \:.
 		\end{align*}
-		At (1), the lower limit of the $\ell$ integral gives the exponential, and the $\theta$ integral is zero unless the integer $L_0-\tilde L_0$ is zero. At (2), $L_0+\tilde L_0=\frac{\alpha'}2(k^2+m^2)$ for $m^2=\tilde m^2$. For $\ell_0=0$ this is \eqref{9.5.2}.
+		At (1), the lower limit of the $\ell$ integral gives the exponential, and the $\theta$ integral is zero unless the integer $L_0-\tilde L_0$ is zero. At (2), $L_0+\tilde L_0=\frac{\alpha'}2(k^2+m^2)$ for $m^2=\tilde m^2$. The $\ell$ integral converges for $k^2+m^2>0$. The result is continued to other momenta with $m^2\to m^2-\mi\epsilon$, as in \eqref{9.1.22}. At the pole $k^2=-m^2$ the exponential is 1, so the residue $8\pi/\alpha'$ does not depend on $\ell_0$. For $\ell_0=0$ this is \eqref{9.5.2}.
 	\end{proof}
 \end{tcolorbox}
 \noindent The pole and its residue have not changed, but intermediate strings with a large Euclidean momentum or a large mass are exponentially suppressed.\footnote{H. Erbin, \emph{String Field Theory: A Modern Introduction}, Springer (2021), arXiv:2301.01686, section 14.2.4.} This factor is responsible for the good behavior of the loop integrals at short distance. For the vertices of section \ref{sec:9.3}, with a stub of length $\pi$ on each side, $\ell_0=2\pi$.
@@ -1398,10 +1712,14 @@ The interaction contains derivatives of all orders. It averages the field over a
 		\begin{equation*}
 			\frac{\me^{-\ell_0(L_0+\tilde L_0)}}{L_0+\tilde L_0}=\frac2{\alpha'}\;\frac{\me^{-\alpha'\ell_0(k^2+m^2)/2}}{k^2+m^2} \:.
 		\end{equation*}
-		Of the two exponents $\frac12\ell_0(L_0+\tilde L_0)$, one comes from each end of the line.
+		Of the two exponents $\frac12\ell_0(L_0+\tilde L_0)$, one comes from each end of the line. In position space the factor on one end is, for a Euclidean signature and with $a=\alpha'\ell_0/4$, a Gaussian average,
+		\begin{equation*}
+			\me^{a\partial^2}\Phi(x)=\int\frac{\dif^dk}{(2\pi)^d}\,\me^{\mi k\cdot x-ak^2}\,\Phi(k)
+			=\int\frac{\dif^dy}{(4\pi a)^{d/2}}\,\me^{-(x-y)^2/4a}\,\Phi(y) \:,
+		\end{equation*}
+		with $\langle(x^\mu-y^\mu)^2\rangle=2a=\alpha'\ell_0/2$ in each direction. \qedhere
 	\end{proof}
 \end{tcolorbox}
-
 
 The length $\ell_0$ is not a physical cut-off, because no amplitude depends on it. If $\ell_0$ is changed, the exponential in the propagator changes and the vertices compensate for it. Any field theory can be divided in this way, as in Wilson's treatment of the renormalization group, but there the vertices contain the integral down to $\ell=0$ and with it the ultraviolet divergence. In string theory they are integrals over surfaces that are not degenerate, and these are finite.
 
@@ -1419,7 +1737,7 @@ The length $\ell_0$ is not a physical cut-off, because no amplitude depends on i
 		\end{align*}
 		The first two sums are the exchange of the open strings with $m^2=(n-1)/\alpha'$, each with the factor $\me^{-\alpha'\ell_0(k^2+m^2)}$, where $k^2=-s$ or $-t$. The last integral is the four-string vertex. It has no poles, since its range does not reach $y=0$ or $y=1$. If $\ell_0$ grows by $\dif \ell_0$, the sums lose the two strips $y=\me^{-\ell_0}$ and $1-y=\me^{-\ell_0}$ of width $\me^{-\ell_0}\,\dif \ell_0$, and the vertex gains them, so $I(s,t)$ does not depend on $\ell_0$.
 
-		\emph{Loops.} A loop with the Euclidean momentum $k$ contains $\me^{-\alpha'\ell_0k^2/2}$ for each internal line, and the integral over $k$ converges. The sum over the intermediate strings converges as well, since by \eqref{9.8.11} their number grows only as $\me^{4\pi\alpha'^{1/2}m}$, while the suppression is $\me^{-\alpha'\ell_0m^2/2}$. For real energies $k^2\to-\infty$ is possible and the factor grows. The energy integral must therefore run from $-\mi\infty$ to $\mi\infty$, along a contour that passes the poles as the $\mi\epsilon$ requires.\footnote{R. Pius and A. Sen, JHEP 10 (2016) 024.}
+		\emph{Loops.} A loop of closed strings with the Euclidean momentum $k$ contains $\me^{-\alpha'\ell_0k^2/2}$ for each internal line, and the integral over $k$ converges. The sum over the intermediate strings converges as well, since by \eqref{9.8.11} their number grows only as $\me^{4\pi\alpha'^{1/2}m}$, while the suppression is $\me^{-\alpha'\ell_0m^2/2}$. For real energies $k^2\to-\infty$ is possible and the factor grows. The energy integral must therefore run from $-\mi\infty$ to $\mi\infty$, along a contour that passes the poles as the $\mi\epsilon$ requires.\footnote{R. Pius and A. Sen, JHEP 10 (2016) 024.}
 	\end{proof}
 \end{tcolorbox}
 
@@ -1436,6 +1754,21 @@ The amplitude of a null state is therefore an integral over total derivatives, a
 	|q|^{\alpha^{\prime}(k^2+m^2)/2}\;\to\;0\qquad\text{for } k^2+m^2>0 \:.
 \end{equation*}
 By analytic continuation in $k$ it is zero for other momenta as well. This is the canceled propagator argument. It fails if momentum conservation fixes $k^2+m^2=0$, because the factor is then 1 for every $q$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		On a state with the weights $L_0$ and $\tilde L_0$, the angular integral is zero unless $L_0=\tilde L_0$. We set $a=L_0=\alpha'(k^2+m^2)/4$ and integrate one of the two total derivatives over $\varepsilon<|q|<R$, where $|q|=R$ is the edge of the vertex region and $\varepsilon\to0$. By Stokes' theorem \eqref{2.1.9},
+		\begin{align*}
+			\int_{\varepsilon<|q|<R}\dif^2q\;\partial_{\bar q}\bigl(q^{a-1}\bar q^{a}\bigr)
+			&=-\mi\biggl[\oint_{|q|=R}-\oint_{|q|=\varepsilon}\biggr]\dif q\,\frac{|q|^{2a}}{q}
+			=2\pi\bigl(R^{2a}-\varepsilon^{2a}\bigr) \:,
+		\end{align*}
+		since $\oint\dif q/q=2\pi\mi$. The other derivative gives the same. The term with $R$ cancels against the one from the vertex region. The term with $\varepsilon$ vanishes for $a>0$,
+		\begin{equation*}
+			\varepsilon^{2a}=\varepsilon^{\alpha'(k^2+m^2)/2}\to0 \:,
+		\end{equation*}
+		while for $a=0$ it is $-2\pi$ for every $\varepsilon$. \qedhere
+	\end{proof}
+\end{tcolorbox}
 
 The issues of perturbative finiteness and unitarity in string theory thus appear to be well understood. Note again that we have not assumed 26 flat dimensions, but only $d$ flat dimensions and a compact positive-norm CFT with central charge $26-d$. For the bosonic string, of course, any discussion of the unitarity of the S-matrix in flat spacetime is somewhat formal, because flat spacetime is not a solution. There is first the instability due to the tachyon, and second the cosmological constant that is generated by loops.
 
@@ -1470,6 +1803,30 @@ A pole is harmless as long as the momentum $k$ in the cylinder can be varied. Wh
 \end{figure}
 
 The cases $m=n$ and $m=n{-}1$ present special problems. For $m=n$ all vertex operators come together, and momentum conservation makes $k^{\mu}$ zero. For massless states, the pole is then $1/0$, and since momentum conservation forces the amplitude to stay on the pole, analytic continuation does not help. This is a tadpole diagram, as in Section~\ref{sec:7.4}, and the solution is the same: corrections to the background fields. The divergence here is proportional to the torus amplitude with one vertex operator. This amplitude is the source for the massless fields at one loop, in the same way as the disk with one vertex operator in \eqref{7.4.9}. With such a source, a constant metric and a constant dilaton are no longer a solution of the field equations. The expansion around the corrected solution has no divergence.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		By the sewing formula \eqref{9.4.6}, the region where all $n$ operators are close together is
+		\begin{equation*}
+			\sum_{i,j}\int_{|q|<1}\frac{\dif^2q}{q\bar q}\,q^{L_0}\bar q^{\tilde L_0}\,
+			\bigl\langle\mathscr V_1\dots\mathscr V_n\,\mathscr A_i\bigr\rangle_{S_2}\,\mathscr G^{ij}\,\bigl\langle\mathscr A_j\bigr\rangle_{T^2} \:.
+		\end{equation*}
+		The sphere amplitude conserves momentum, so $\mathscr A_i$ carries the momentum $k=-\sum_lk_l=0$. For a massless state, $L_0=\tilde L_0=\alpha'k^2/4=0$, and with $q=\me^{-\ell+\mi\theta}$,
+		\begin{equation*}
+			\int_{\varepsilon<|q|<1}\frac{\dif^2q}{q\bar q}=2\int_0^{2\pi}\dif\theta\int_0^{\ln(1/\varepsilon)}\dif\ell=4\pi\ln\frac1\varepsilon\;\to\;\infty \:.
+		\end{equation*}
+		It multiplies the one-point function $\langle\mathscr A_j\rangle_{T^2}$ on the torus.
+
+		\emph{The source.} A massless scalar with a constant source $\lambda$ has
+		\begin{equation*}
+			S=\int\dif^dx\,\Bigl[\frac12\partial_\mu\phi\,\partial^\mu\phi+\lambda\phi\Bigr] \:,\qquad\partial^2\phi=\lambda \:,
+		\end{equation*}
+		which no constant $\phi$ solves. We expand $\phi=\phi_{\mathrm{cl}}+\phi'$ around a solution $\phi_{\mathrm{cl}}$ and integrate by parts:
+		\begin{equation*}
+			S[\phi]=S[\phi_{\mathrm{cl}}]+\int\dif^dx\,\Bigl[\frac12\partial_\mu\phi'\,\partial^\mu\phi'+\phi'\underbrace{\bigl(\lambda-\partial^2\phi_{\mathrm{cl}}\bigr)}_{\mathclap{0}}\Bigr] \:.
+		\end{equation*}
+		No term is linear in $\phi'$, so there is no tadpole diagram.
+	\end{proof}
+\end{tcolorbox}
 
 The other problematic case is $m=n{-}1$, where all vertex operators except one, $\mathscr{V}_{n}$, come together. Momentum conservation requires that the momentum flowing through the cylinder is $k^{\mu}=-k_{n}^{\mu}$. However, conformal invariance requires $k_{n}^{2}=-m_{n}^{2}$, so for intermediate states with $m_{j}^{2}=m_{n}^{2}$ the momentum is fixed on top of a pole, as shown in Figure~\ref{Fig9.9}, and the intermediate propagator is $1/0$. A divergence occurs whenever the mass of the internal line $j$ is the same as that of the on-shell external particle $n$.
 
@@ -1503,6 +1860,15 @@ The momentum in the handle is zero, so no vector is available for the indices of
 		\begin{equation*}
 			\partial X^\mu\bar\partial X_\mu\int\frac{\dif^2q}{q\bar q}=\partial X^\mu\bar\partial X_\mu\;2\int_0^{2\pi}\dif\theta\int_{a\me^{-\omega}}^1\frac{\dif r}{r}=-4\pi\,\partial X^\mu\bar\partial X_\mu\ln\bigl(a\me^{-\omega}\bigr) \:.
 		\end{equation*}
+		Let $\lambda_{\mathrm h}$ be the coefficient with which the handle operator enters. The path integral on the sphere then contains
+		\begin{equation*}
+			-4\pi\lambda_{\mathrm h}\int\dif^2z\,\bigl(\ln a-\omega\bigr)\,\partial X^\mu\bar\partial X_\mu \:,
+		\end{equation*}
+		and under a Weyl transformation $\omega\to\omega+\delta\omega$ it changes by
+		\begin{equation*}
+			4\pi\lambda_{\mathrm h}\int\dif^2z\,\delta\omega\;\eta_{\mu\nu}\,\partial X^\mu\bar\partial X^\nu \:.
+		\end{equation*}
+		In the $\sigma$-model, the Weyl anomaly \eqref{3.7.12} changes $\ln Z$ by a multiple of $\int\dif^2z\,\delta\omega\,\beta^G_{\mu\nu}\,\partial X^\mu\bar\partial X^\nu$. The handle therefore acts as a shift of $\beta^G_{\mu\nu}$ by a multiple of $\lambda_{\mathrm h}\eta_{\mu\nu}$.
 	\end{proof}
 \end{tcolorbox}
 \noindent The term with $-4\pi\ln a$ is the $1/0$ of the massless propagator, now cut off at a finite length of the tube. The other term is $4\pi\omega\,\partial X^{\mu} \bar{\partial} X_{\mu}$. Thus, there is a new dependence on the Weyl factor of the metric, and it corrects the Weyl anomaly $\beta_{\mu \nu}^{G}$ of the $\sigma$-model, \eqref{3.7.14}, by a term proportional to $\eta_{\mu\nu}$. To obtain a Weyl-invariant theory, the background must satisfy the full loop-corrected condition of Weyl invariance (or equivalently, of BRST invariance). The Weyl anomaly from the shift of the background then cancels the anomaly from the small handle. This is the Fischler-Susskind mechanism.
@@ -1557,7 +1923,7 @@ The product $\lAngle\:|\:\rangle$ is the two-point function on the disk, as in \
 		\end{align*}
 		At (1), $\lAngle Q_{\mathrm B}A|B\rangle=\pm\lAngle A|Q_{\mathrm B}B\rangle$ by a deformation of the contour, and for fields of ghost number 1 the signs are such that the two terms are equal. At (2), $Q_{\mathrm B}$ is moved across again and $Q_{\mathrm B}^2=0$. The first line holds for any $\delta\Psi$, and no state other than zero has a vanishing product with every state, so $\delta S_0=0$ gives
 		\begin{equation*}
-			Q_{\mathrm B}\Psi=0\:.
+			Q_{\mathrm B}\Psi=0\:. \qedhere
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
@@ -1597,21 +1963,54 @@ The first line is the Klein-Gordon equation with $m^2=-1/\alpha^\prime$. The las
 These are Maxwell's equations for a field that satisfies no gauge condition. In Section~\ref{sec:4.3}, we found them in Lorenz gauge, because there the physical states were also annihilated by $b_0$, which means $\beta=0$.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
+		The ghost number is $+1$ for each $c$ and $-1$ for each $b$, and $\Psi_0$ has 1. The terms of \eqref{9.6.7} therefore have
+		\begin{equation*}
+			\begin{array}{c|cccccccc}
+				\text{field}&\varphi&A_\mu&B&C&\varphi^\prime&A^\prime_\mu&B^\prime&C^\prime\\ \hline
+				\text{ghost number}&1&1&0&2&2&2&1&3
+			\end{array}
+		\end{equation*}
+		The modes obey $\{b_m,c_n\}=\delta_{m+n,0}$, with $b_n|0\rangle=0$ for $n\ge-1$ and $c_n|0\rangle=0$ for $n\ge2$. Hence $b_{-1}$ anticommutes with $c_0$, and
+		\begin{equation*}
+			b_{-1}c_0c_1|0;k\rangle=-c_0b_{-1}c_1|0;k\rangle=-c_0|0;k\rangle \:.
+		\end{equation*}
 		On these states only a few terms of the BRST charge contribute,
 		\begin{equation*}
 			Q_{\mathrm B}=c_0L_0+c_1L^{\mathrm m}_{-1}+c_{-1}L^{\mathrm m}_{1}-2\,b_0c_{-1}c_1+\dots\:,\qquad L_0=\alpha^\prime k^2+N-1\:.
 		\end{equation*}
-		The level $N$ is that of the oscillators and ghosts above $\Psi_0$, so $N=1$ for $c_0|0;k\rangle$. The matter modes are $L^{\mathrm m}_{\pm1}=\alpha_0\cdot\alpha_{\pm1}$ with $\alpha_0^\mu=(2\alpha^\prime)^{1/2}k^\mu$. Acting on the three states,
+		The level $N$ is that of the oscillators and ghosts above $\Psi_0$, so $N=1$ for $\alpha^\mu_{-1}c_1|0;k\rangle$ and for $c_0|0;k\rangle$. The matter modes are $L^{\mathrm m}_{\pm1}=\alpha_0\cdot\alpha_{\pm1}$ with $\alpha_0^\mu=(2\alpha^\prime)^{1/2}k^\mu$.
+
+		\emph{Tachyon state.} A second $c_1$ or $b_0c_{-1}c_1c_1$ vanishes, and there is no oscillator for $L^{\mathrm m}_1$ to remove, so only $c_0L_0$ acts:
+		\begin{equation*}
+			Q_{\mathrm B}\,c_1|0;k\rangle=\bigl(\alpha^\prime k^2-1\bigr)c_0c_1|0;k\rangle\:.
+		\end{equation*}
+
+		\emph{Vector state.} Again the terms with a second $c_1$ vanish. In $c_{-1}L^{\mathrm m}_1$,
+		\begin{equation*}
+			L^{\mathrm m}_1\alpha^\mu_{-1}|0;k\rangle=\alpha_{0\nu}[\alpha^\nu_1,\alpha^\mu_{-1}]|0;k\rangle=\alpha_{0\nu}\eta^{\nu\mu}|0;k\rangle=(2\alpha^\prime)^{1/2}k^\mu|0;k\rangle\:,
+		\end{equation*}
+		and therefore
+		\begin{equation*}
+			Q_{\mathrm B}\,\alpha^\mu_{-1}c_1|0;k\rangle=\alpha^\prime k^2\,\alpha^\mu_{-1}c_0c_1|0;k\rangle+(2\alpha^\prime)^{1/2}k^\mu\,c_{-1}c_1|0;k\rangle\:.
+		\end{equation*}
+
+		\emph{Ghost state.} Here $c_0c_0=0$ and $L^{\mathrm m}_1|0;k\rangle=0$. The other two terms are
 		\begin{align*}
-			Q_{\mathrm B}\,c_1|0;k\rangle&=\bigl(\alpha^\prime k^2-1\bigr)c_0c_1|0;k\rangle\:,\\
-			Q_{\mathrm B}\,\alpha^\mu_{-1}c_1|0;k\rangle&\eqs{1}\alpha^\prime k^2\,\alpha^\mu_{-1}c_0c_1|0;k\rangle+(2\alpha^\prime)^{1/2}k^\mu\,c_{-1}c_1|0;k\rangle\:,\\
-			Q_{\mathrm B}\,c_0|0;k\rangle&\eqs{2}-2\,c_{-1}c_1|0;k\rangle-(2\alpha^\prime)^{1/2}k\cdot\alpha_{-1}\,c_0c_1|0;k\rangle\:.
+			c_1L^{\mathrm m}_{-1}\,c_0|0;k\rangle&=c_1c_0\,\alpha_0\cdot\alpha_{-1}|0;k\rangle=-(2\alpha^\prime)^{1/2}k\cdot\alpha_{-1}\,c_0c_1|0;k\rangle\:,\\
+			-2\,b_0c_{-1}c_1\,c_0|0;k\rangle&\eqs{1}-2\,b_0c_0\,c_{-1}c_1|0;k\rangle\eqs{2}-2\,c_{-1}c_1|0;k\rangle\:.
 		\end{align*}
-		At (1), $\alpha_0\cdot\alpha_1$ removes the oscillator. At (2), the first term comes from $b_0c_0|0\rangle=|0\rangle$, and the second from $c_1c_0=-c_0c_1$. The sum with the coefficients $\varphi$, $A_\mu$ and $\beta$ is
+		At (1), $c_0$ was moved through two anticommuting modes. At (2), $b_0c_0=1-c_0b_0$ and $b_0|0;k\rangle=0$.
+
+		The sum of the three states with the coefficients $\varphi$, $A_\mu$ and $\beta$ is
 		\begin{align*}
 			Q_{\mathrm B}\Psi={}&(\alpha^\prime k^2-1)\,\varphi\;c_0c_1|0;k\rangle+\bigl[\alpha^\prime k^2A_\mu-(2\alpha^\prime)^{1/2}k_\mu\beta\bigr]\,\alpha^\mu_{-1}c_0c_1|0;k\rangle\\
 			&+\bigl[(2\alpha^\prime)^{1/2}k\cdot A-2\beta\bigr]\,c_{-1}c_1|0;k\rangle\:.
 		\end{align*}
+		The three states are independent, so each coefficient vanishes. The third one gives $\beta=(\alpha^\prime/2)^{1/2}k\cdot A$, and then the second is
+		\begin{equation*}
+			\alpha^\prime\bigl(k^2A_\mu-k_\mu\,k\cdot A\bigr)=0\quad\xrightarrow{\;k_\mu\to-\mi\partial_\mu\;}\quad\partial^\nu\partial_\nu A_\mu-\partial_\mu\partial^\nu A_\nu=\partial^\nu F_{\nu\mu}=0\:.
+		\end{equation*}
+		Since $b_0\Psi=\beta\,b_0c_0|0;k\rangle=\beta\,|0;k\rangle$, the condition $b_0\Psi=0$ is $\beta=0$, which leaves $k\cdot A=0$ and $k^2A_\mu=0$.
 	\end{proof}
 \end{tcolorbox}
 \noindent The symmetry \eqref{9.6.2} contains the ordinary gauge transformation of $A_{\mu}$. On $\Lambda=\lambda|0;k\rangle$ only $c_0L_0+c_1L^{\mathrm m}_{-1}$ acts, with $L_0=\alpha^\prime k^2$, so
@@ -1627,7 +2026,17 @@ and in position space $\delta A_\mu\propto\partial_\mu\lambda$. The action for $
 if the product on the disk is normalized as $\langle0|c_{-1}c_0c_1|0\rangle=-1/\alpha^\prime$. Thus BRST string field theory gives a very compact extension of spacetime gauge invariance.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		We write $\langle0|c_{-1}c_0c_1|0\rangle=\mathcal K$. The conjugates of the three states in $\Psi$ are $\langle0;-k|c_{-1}$, $\langle0;-k|\alpha^\nu_1c_{-1}$ and $-\langle0;-k|c_0$, and their only nonzero products with the states in $Q_{\mathrm B}\Psi$ are
+		\emph{Gauge variation.} The parameter is $\Lambda=\lambda\,b_{-1}c_1|0;k\rangle=\lambda|0;k\rangle$, at level $N=1$. Its two nonzero terms are
+		\begin{equation*}
+			c_0L_0\,|0;k\rangle=\alpha^\prime k^2\,c_0|0;k\rangle\:,\qquad c_1L^{\mathrm m}_{-1}|0;k\rangle=(2\alpha^\prime)^{1/2}k\cdot\alpha_{-1}\,c_1|0;k\rangle\:.
+		\end{equation*}
+		We compare $\delta\Psi=Q_{\mathrm B}\Lambda$ with $\delta\Psi=[\delta\varphi\,c_1+\delta A_\mu\,\alpha^\mu_{-1}c_1+\delta\beta\,c_0]|0;k\rangle$:
+		\begin{equation*}
+			\delta\varphi=0\:,\qquad\delta A_\mu=(2\alpha^\prime)^{1/2}k_\mu\lambda\:,\qquad\delta\beta=\alpha^\prime k^2\lambda\:.
+		\end{equation*}
+		Then $\delta F_{\mu\nu}\propto(k_\mu k_\nu-k_\nu k_\mu)\lambda=0$, and $(2\alpha^\prime)^{1/2}k\cdot\delta A-2\,\delta\beta=2\alpha^\prime k^2\lambda-2\alpha^\prime k^2\lambda=0$.
+
+		\emph{Action.} We write $\langle0|c_{-1}c_0c_1|0\rangle=\mathcal K$. The conjugates of the three states in $\Psi$ are $\langle0;-k|c_{-1}$, $\langle0;-k|\alpha^\nu_1c_{-1}$ and $-\langle0;-k|c_0$, and their only nonzero products with the states in $Q_{\mathrm B}\Psi$ are
 		\begin{equation*}
 			\langle0|c_{-1}\,c_0c_1|0\rangle=\mathcal K\:,\qquad\langle0|\alpha_1^\nu c_{-1}\,\alpha^\mu_{-1}c_0c_1|0\rangle=\eta^{\mu\nu}\mathcal K\:,\qquad-\langle0|c_0\,c_{-1}c_1|0\rangle=\mathcal K\:.
 		\end{equation*}
@@ -1638,9 +2047,14 @@ if the product on the disk is normalized as $\langle0|c_{-1}c_0c_1|0\rangle=-1/\
 			&\eqs{1}\frac{\mathcal K}2\int\!\frac{\dif^dk}{(2\pi)^d}\Bigl\{\varphi(-k)(\alpha^\prime k^2-1)\varphi(k)+\alpha^\prime\bigl(k^2\eta^{\mu\nu}-k^\mu k^\nu\bigr)A_\mu(-k)A_\nu(k)\Bigr\}\\
 			&\eqs{2}\frac{\mathcal K\alpha^\prime}2\int\dif^dx\,\Bigl[\partial_\mu\varphi\,\partial^\mu\varphi-\frac1{\alpha^\prime}\varphi^2+\frac12F_{\mu\nu}F^{\mu\nu}\Bigr]\:.
 		\end{align*}
-		At (1), $\beta(k)=\frac12(2\alpha^\prime)^{1/2}k\cdot A(k)$ eliminates the auxiliary field. At (2), $k\to-\mi\partial$, and $\frac12F_{\mu\nu}F^{\mu\nu}=\partial_\nu A_\mu\partial^\nu A^\mu-(\partial\cdot A)^2$ up to a total derivative. For $\mathcal K=-1/\alpha^\prime$,
+		At (1), $\beta(k)=\frac12(2\alpha^\prime)^{1/2}k\cdot A(k)$ eliminates the auxiliary field. At (2), $k\to-\mi\partial$, and
+		\begin{align*}
+			\frac12F_{\mu\nu}F^{\mu\nu}&=\frac12(\partial_\mu A_\nu-\partial_\nu A_\mu)(\partial^\mu A^\nu-\partial^\nu A^\mu)=\partial_\nu A_\mu\,\partial^\nu A^\mu-\partial_\nu A_\mu\,\partial^\mu A^\nu\\
+			&=\partial_\nu A_\mu\,\partial^\nu A^\mu-(\partial\cdot A)^2+\text{total derivative}\:.
+		\end{align*}
+		For $\mathcal K=-1/\alpha^\prime$,
 		\begin{equation*}
-			S_0=-\int\dif^dx\,\Bigl[\frac12\partial_\mu\varphi\,\partial^\mu\varphi-\frac1{2\alpha^\prime}\varphi^2+\frac14F_{\mu\nu}F^{\mu\nu}\Bigr]\:.
+			S_0=-\int\dif^dx\,\Bigl[\frac12\partial_\mu\varphi\,\partial^\mu\varphi-\frac1{2\alpha^\prime}\varphi^2+\frac14F_{\mu\nu}F^{\mu\nu}\Bigr]\:. \qedhere
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
@@ -1660,6 +2074,20 @@ Interactions can be included as well. In Yang-Mills theory they follow from a ga
 	\int\Psi&=\int[\dif Y]\:\Psi[Y,Y]\:,
 \end{align*}
 where $Y$ is a half string, and the ghosts are glued in a similar way. These are the product of matrices, $\sum_jM_{ij}N_{jk}$, and the trace, $\sum_jM_{jj}$, with half strings as the indices. The product is therefore associative, but not commutative, and $\int\Psi_1*\Psi_2*\Psi_3$ is invariant under cyclic permutations, as is the order of three open strings along the boundary of the disk.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Both ways of multiplying three fields give the same integral over two half strings $Y$, $Z$:
+		\begin{align*}
+			\bigl((\Psi_1*\Psi_2)*\Psi_3\bigr)[X_L,X_R]&=\int[\dif Z]\int[\dif Y]\:\Psi_1[X_L,Y]\,\Psi_2[Y,Z]\,\Psi_3[Z,X_R]\\
+			&=\bigl(\Psi_1*(\Psi_2*\Psi_3)\bigr)[X_L,X_R]\:.
+		\end{align*}
+		The integral of three fields closes the chain of arguments,
+		\begin{equation*}
+			\int\Psi_1*\Psi_2*\Psi_3=\int[\dif X\,\dif Y\,\dif Z]\:\Psi_1[X,Y]\,\Psi_2[Y,Z]\,\Psi_3[Z,X]=\int\Psi_2*\Psi_3*\Psi_1\:,
+		\end{equation*}
+		since renaming $X\to Z\to Y\to X$ permutes the factors. In $\Psi_2*\Psi_1[X_L,X_R]=\int[\dif Y]\,\Psi_2[X_L,Y]\,\Psi_1[Y,X_R]$ the free arguments belong to the other fields, so it differs from $\Psi_1*\Psi_2$.
+	\end{proof}
+\end{tcolorbox}
 
 \begin{figure}[!htbp]
 	\begin{center}
@@ -1743,7 +2171,12 @@ In Chern-Simons theory $F=0$ has no solutions that propagate. The string field e
 		\begin{equation*}
 			\delta_\Lambda S\eqs{3}(g-3\kappa)\int\Lambda*\bigl(Q_{\mathrm B}\Psi*\Psi-\Psi*Q_{\mathrm B}\Psi\bigr)\:.
 		\end{equation*}
-		At (1), $\int Q_{\mathrm B}(\Psi*\delta\Psi)=0$ moves $Q_{\mathrm B}$ to the other field. At (2), the three terms are equal by the cyclic property. At (3), only the terms of order $g^1$ are left. Those of order $g^0$ are $\int Q_{\mathrm B}(\Lambda*Q_{\mathrm B}\Psi)=0$, and those of order $g^2$ cancel by the cyclic property. The action is invariant for $\kappa=g/3$, which is \eqref{9.6.11}. Polchinski's book prints $2g/3$ in \eqref{9.6.11} and \eqref{9.6.12}. That coefficient belongs to an action without the factor $\frac12$ in the first term, $S=\int\Psi*Q_{\mathrm B}\Psi+\frac{2g}3\int\Psi*\Psi*\Psi$ (K.~Ohmori, hep-th/0102085, eq.~(2.14)).
+		At (1), $\int Q_{\mathrm B}(\Psi*\delta\Psi)=0$ moves $Q_{\mathrm B}$ to the other field. At (2), the three terms are equal by the cyclic property. For $\kappa=g/3$ the two variations add up to $\int\delta\Psi*\mathcal F$. The Bianchi identity follows from $Q_{\mathrm B}^2=0$ and \eqref{9.6.9} with $(-1)^{n_1}=-1$ for $\Psi$:
+		\begin{align*}
+			Q_{\mathrm B}\mathcal F&=g\bigl(Q_{\mathrm B}\Psi*\Psi-\Psi*Q_{\mathrm B}\Psi\bigr)\:,\\
+			g\,(\Psi*\mathcal F-\mathcal F*\Psi)&=g\bigl(\Psi*Q_{\mathrm B}\Psi-Q_{\mathrm B}\Psi*\Psi\bigr)+g^2\bigl(\Psi*\Psi*\Psi-\Psi*\Psi*\Psi\bigr)\:,
+		\end{align*}
+		and the two lines add to zero. At (3), only the terms of order $g^1$ are left. Those of order $g^0$ are $\int Q_{\mathrm B}(\Lambda*Q_{\mathrm B}\Psi)=0$, and those of order $g^2$ cancel by the cyclic property. The action is invariant for $\kappa=g/3$, which is \eqref{9.6.11}. Without the factor $\frac12$ in the first term the coefficient is $\frac{2g}3$, $S=\int\Psi*Q_{\mathrm B}\Psi+\frac{2g}3\int\Psi*\Psi*\Psi$.\footnote{K.~Ohmori, hep-th/0102085, eq.~(2.14).}
 	\end{proof}
 \end{tcolorbox}
 \noindent It is often useful to write the action in CFT form, where $\Psi$ is replaced by a half-disk with the corresponding vertex operator $\mathscr{V}_{\Psi}$:
@@ -1754,6 +2187,19 @@ In Chern-Simons theory $F=0$ has no solutions that propagate. The string field e
 The positions of the vertex operators and the conformal coordinates are not indicated in \eqref{9.6.12}. They are shown in Figure~\ref{Fig9.11}. In the trilinear vertex, a mapping $z^{2 / 3}$ changes the shape of each half-disk, from an angle $\pi$ at the midpoint of the string to the angle $\frac{2\pi}3$, so that three of them form a disk.
 
 This action passes a very important test. The path integral on the disk is nonzero only for insertions with the total ghost number $Q^{g}=3$. The vertex operators of physical states all have ghost number 1, so both terms in \eqref{9.6.12} are nonzero. Since \eqref{9.6.11} is gauge invariant, we expect that for the gauge field it reduces to the non-Abelian Yang-Mills action, and indeed it does. The Chan-Paton factors turn $\Psi$ into a matrix as well, and at long distances the last two terms of \eqref{9.6.8} then contain the commutator $[A_\mu,\lambda]$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With Chan-Paton indices the fields are $A_{\mu,ij}$ and $\lambda_{ij}$, and the product sums over the index on the joined ends, $(\Psi*\Lambda)_{ik}=\sum_j\Psi_{ij}*\Lambda_{jk}$. For momenta much smaller than $\alpha^{\prime-1/2}$, the coefficient of $\alpha^\mu_{-1}c_1|0\rangle$ in the product of the vector state with $\lambda|0\rangle$ is a constant $C$ set by the vertex, and then
+		\begin{equation*}
+			\bigl(\Psi*\Lambda-\Lambda*\Psi\bigr)_{ik}\Big|_{\alpha^\mu_{-1}c_1}=C\sum_j\bigl(A_{\mu,ij}\,\lambda_{jk}-\lambda_{ij}\,A_{\mu,jk}\bigr)=C\,[A_\mu,\lambda]_{ik}\:.
+		\end{equation*}
+		With the first term of \eqref{9.6.8},
+		\begin{equation*}
+			\delta A_\mu=-\mi(2\alpha^\prime)^{1/2}\partial_\mu\lambda+gC\,[A_\mu,\lambda]\:,
+		\end{equation*}
+		the gauge transformation of a Yang-Mills field.
+	\end{proof}
+\end{tcolorbox}
 
 \begin{figure}[!htbp]
 	\begin{center}
@@ -1775,7 +2221,14 @@ To calculate an amplitude from this action, we need the propagator, and as in ga
 			\lAngle\Psi|Q_{\mathrm B}|\Psi\rangle&=\lAngle\Psi|Q_{\mathrm B}(b_0c_0+c_0b_0)|\Psi\rangle\eqs{1}\lAngle\Psi|Q_{\mathrm B}b_0c_0|\Psi\rangle\\
 			&=\lAngle\Psi|(L_0-b_0Q_{\mathrm B})c_0|\Psi\rangle\eqs{2}\lAngle\Psi|c_0L_0|\Psi\rangle\:.
 		\end{align*}
-		At (1), $b_0\Psi=0$. At (2), $\lAngle\Psi|b_0=0$ for the same reason, and $c_0$ commutes with $L_0$.
+		At (1), $b_0\Psi=0$. At (2), $\lAngle\Psi|b_0=0$ for the same reason, and $c_0$ commutes with $L_0$. At the first levels $b_0\Psi=0$ is $\beta=0$, and the terms of $S_0$ with $\beta=0$ are, for $\mathcal K=-1/\alpha^\prime$,
+		\begin{equation*}
+			S_0=-\int\dif^dx\,\Bigl[\frac12\partial_\mu\varphi\,\partial^\mu\varphi-\frac1{2\alpha^\prime}\varphi^2+\frac12\partial_\nu A_\mu\,\partial^\nu A^\mu\Bigr]\:.
+		\end{equation*}
+		For the inverse of $c_0L_0$ on these states,
+		\begin{equation*}
+			b_0L_0^{-1}\,c_0L_0\,\Psi=b_0c_0\Psi=(1-c_0b_0)\Psi=\Psi\:. \qedhere
+		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
 \noindent Since $L_{0} \propto k^{2}+m^{2}$ in components, this is similar to the familiar covariant gauge in electrodynamics. The auxiliary field $\beta$ is zero in this gauge, and the action for $A_\mu$ is that of Feynman gauge, $-\frac12\partial_\nu A_\mu\,\partial^\nu A^\mu$. On states with $b_0\Psi=0$, the inverse of $c_0L_0$ is $b_0L_0^{-1}$, because $b_0c_0\Psi=\Psi$. The propagator
@@ -1790,7 +2243,7 @@ The amplitude of four open strings shows how these rules reproduce the integral 
 \end{equation*}
 For $T=0$ the strip disappears, and four strings meet with their midpoints at one point. The graph in the $t$-channel ends at the same surface. A rotation by one string takes one channel to the other and $y$ to $1-y$, so this surface has $y=\frac12$. The two graphs thus give
 \begin{equation*}
-	\int_0^1\dif y=\underbrace{\int_0^{1/2}\dif y}_{s\text{-channel}}+\underbrace{\int_{1/2}^1\dif y}_{t\text{-channel}}\:,
+	\int_0^1\dif y=\underbrace{\int_0^{1/2}\dif y}_{\mathclap{s\text{-channel}}}+\underbrace{\int_{1/2}^1\dif y}_{\mathclap{t\text{-channel}}}\:,
 \end{equation*}
 and each surface appears exactly once.\footnote{S.~B.~Giddings, Nucl.\ Phys.\ B \textbf{278} (1986) 242.} In the language of Section~\ref{sec:9.5}, the region that would have to be covered by a four-string vertex has shrunk to the point $y=\frac12$.
 
@@ -1816,7 +2269,7 @@ and each surface appears exactly once.\footnote{S.~B.~Giddings, Nucl.\ Phys.\ B 
 		\end{equation*}
 		so the operators at $z_2=\pm\sqrt3$ are at $z_1=\mp\epsilon$ with $\epsilon=\frac4{9\sqrt3}\me^{-T}$. The four operators are at $-\epsilon$, $\epsilon$ and $\pm\sqrt3$. The invariant cross-ratio is
 		\begin{equation*}
-			y=\frac{(2\epsilon)(2\sqrt3)}{(\sqrt3+\epsilon)^2}\approx\frac{4\epsilon}{\sqrt3}=\frac{16}{27}\,\me^{-T}\:.
+			y=\frac{(2\epsilon)(2\sqrt3)}{(\sqrt3+\epsilon)^2}\approx\frac{4\epsilon}{\sqrt3}=\frac{16}{27}\,\me^{-T}\:. \qedhere
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
@@ -1880,7 +2333,7 @@ where
 		\begin{align*}
 			\sum_{n=0}^\infty\frac{(-\lambda)^n}{6^nn!}\int_{-\infty}^\infty\dif y\,y^{3n}\me^{-y^2/2}
 			&\eqs{1}\sum_{k=0}^\infty\frac{\lambda^{2k}}{6^{2k}(2k)!}\,2^{3k+1/2}\,\Gamma\bigl(3k+\tfrac12\bigr)\\
-			&\eqs{2}(2\pi)^{1/2}\sum_{k=0}^\infty\lambda^{2k}\,\underbrace{\frac{2^{k}\,\Gamma(3k+\frac12)}{\pi^{1/2}\,3^{2k}(2k)!}}_{C_{2k}} \:.
+			&\eqs{2}(2\pi)^{1/2}\sum_{k=0}^\infty\lambda^{2k}\,\underbrace{\frac{2^{k}\,\Gamma(3k+\frac12)}{\pi^{1/2}\,3^{2k}(2k)!}}_{\mathclap{C_{2k}}} \:.
 		\end{align*}
 		At (1), the integrals with odd $n$ are zero, and $n=2k$ gives $m=3k$. At (2), $2^{1/2}=(2\pi)^{1/2}/\pi^{1/2}$ and $2^{3k}/6^{2k}=2^k/3^{2k}$ gives \eqref{9.7.3}.
 	\end{proof}
@@ -1893,11 +2346,17 @@ where
 where the approximation holds up to factors of the form $k^{a}$ and $b^{k}$.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		With $\Gamma(x+1)\approx x^x\me^{-x}$, where powers of $x$ are dropped,
+		Stirling's formula is $\Gamma(x+1)\approx(2\pi x)^{1/2}x^x\me^{-x}$. It gives
 		\begin{equation*}
-			C_{2k}\approx\frac{2^k(3k)^{3k}\me^{-3k}}{9^k(2k)^{2k}\me^{-2k}}=\Bigl(\frac{2\cdot27}{9\cdot4}\Bigr)^kk^k\me^{-k}=\Bigl(\frac32\Bigr)^kk^k\me^{-k}\approx\Bigl(\frac32\Bigr)^kk! \:.
+			(2k)!\approx(4\pi k)^{1/2}(2k)^{2k}\me^{-2k}\:,\qquad\Gamma\bigl(3k+\tfrac12\bigr)\approx(2\pi)^{1/2}(3k)^{3k}\me^{-3k}\:,
 		\end{equation*}
-		Up to the factor $b^k$ with $b=\frac32$, this is $C_{2k}\approx k^k\approx k!$.
+		where the second follows from $\Gamma(x+\frac12)\approx x^{-1/2}\Gamma(x+1)$ at $x=3k$. Inserted in \eqref{9.7.3},
+		\begin{align*}
+			C_{2k}&\approx\frac{2^k\,(2\pi)^{1/2}(3k)^{3k}\me^{-3k}}{\pi^{1/2}\,9^k\,(4\pi k)^{1/2}(2k)^{2k}\me^{-2k}}
+			=(2\pi k)^{-1/2}\Bigl(\frac{2\cdot27}{9\cdot4}\Bigr)^kk^k\me^{-k}\\
+			&\eqs{1}\frac1{2\pi k}\Bigl(\frac32\Bigr)^kk!=\frac{(k-1)!}{2\pi}\Bigl(\frac32\Bigr)^k \:.
+		\end{align*}
+		At (1), $k^k\me^{-k}\approx k!/(2\pi k)^{1/2}$. Up to a power of $k$ and the factor $b^k$ with $b=\frac32$, this is $C_{2k}\approx k^k\approx k!$.
 	\end{proof}
 \end{tcolorbox}
 
@@ -1940,6 +2399,16 @@ and $\lambda^2=0.2$, for example, the exact value is $1.0111$. The terms up to $
 	\end{array}
 \end{equation*}
 The best result needs about six terms, and each further calculation makes it worse. Figure~\ref{fig:9.7a}(b) shows the error for three values of the coupling. It is smallest near $k_*=(3/2)^{1/2}/\lambda^2$, and the series cannot come closer to the exact value than about $\me^{-k_*}$. For a smaller coupling more terms are useful and the error is smaller, but it is never zero.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The coefficients are Gaussian moments, $\langle y^{2m}\rangle=(2m-1)!!$. We expand the exponential of $-X-Y$ with $X=\lambda y^3/6$ and $Y=\lambda^2y^4/24$ and keep the even powers of $\lambda$ up to $\lambda^4$:
+		\begin{align*}
+			Z&=\Bigl\langle1-Y+\frac{X^2}{2}+\frac{Y^2}{2}-\frac{X^2Y}{2}+\frac{X^4}{24}\Bigr\rangle+O(\lambda^6)\\
+			&=1+\lambda^2\Bigl(\frac{15}{72}-\frac{3}{24}\Bigr)+\lambda^4\Bigl(\frac{105}{1152}-\frac{945}{1728}+\frac{10395}{31104}\Bigr)+O(\lambda^6)
+			=1+\frac{\lambda^2}{12}-\frac{35\,\lambda^4}{288}+O(\lambda^6) \:. \qedhere
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
 
 \begin{figure}[!htbp]
 	\begin{center}
@@ -1953,6 +2422,35 @@ This is the characteristic behavior of an asymptotic expansion, and it limits th
 	S(-2)=\frac23=\frac1b \quad\Longrightarrow\quad \me^{-k_*}=\me^{-1/b\lambda^2}=\me^{-S(-2)/\lambda^2} \:.
 \end{equation*}
 The smallest term of the series is the tunneling factor. All derivatives of $\me^{-2/3\lambda^2}$ with respect to $\lambda$ are zero at $\lambda=0$, and therefore no order of perturbation theory contains it. With the quartic term there is no barrier. The other stationary points are then complex, $z=\frac12(-3\pm\mi\sqrt{15})$, and $|S|=(3/2)^{1/2}$ determines the best number of terms.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For the cubic action, $S^\prime(z)=z+\frac12z^2=0$ at $z=0$ and $z=-2$, with
+		\begin{equation*}
+			S(-2)=2-\frac86=\frac23 \:,\qquad S^{\prime\prime}(-2)=-1 \:.
+		\end{equation*}
+		The coefficient of $\lambda^{2k}$ is a residue at $\lambda=0$. With the integral over $z$ of \eqref{9.7.1},
+		\begin{equation*}
+			C_{2k}=\oint\frac{\dif\lambda}{2\pi\mi\,\lambda^{2k+1}}\int\frac{\dif z}{(2\pi)^{1/2}\lambda}\,\me^{-S(z)/\lambda^2}
+			=\oint\frac{\dif\lambda}{2\pi\mi}\int\frac{\dif z}{(2\pi)^{1/2}}\exp\Bigl[-\frac{S(z)}{\lambda^2}-(2k+2)\ln\lambda\Bigr] \:.
+		\end{equation*}
+		For large $k$ we look for the point where the exponent is stationary in both variables, on contours deformed to pass through it. In $z$ this is $S^\prime(z)=0$, and we take $z=-2$. In $\lambda$,
+		\begin{equation*}
+			\frac{2S}{\lambda^3}-\frac{2k+2}{\lambda}=0\quad\Longrightarrow\quad\lambda^2=\frac{S}{k+1} \:,
+		\end{equation*}
+		where the exponential of the exponent is
+		\begin{equation*}
+			\me^{-(k+1)}\Bigl(\frac{k+1}{S(-2)}\Bigr)^{k+1}\approx\frac{k!}{S(-2)^k}=\Bigl(\frac32\Bigr)^kk! \:,
+		\end{equation*}
+		up to powers of $k$. This is the growth found from Stirling's formula, with $b=1/S(-2)$.
+
+		With the quartic term, $S(z)=\frac12z^2+\frac16z^3+\frac1{24}z^4$, and
+		\begin{gather*}
+			S^\prime(z)=z\Bigl(1+\frac z2+\frac{z^2}{6}\Bigr)=0\quad\Longrightarrow\quad z=0 \quad\text{or}\quad z=\frac{-3\pm\mi\sqrt{15}}{2} \:,\\
+			\Bigl|S\Bigl(\frac{-3\pm\mi\sqrt{15}}{2}\Bigr)\Bigr|=\Bigl(\frac32\Bigr)^{1/2} \:.
+		\end{gather*}
+		The terms then grow as $k!/|S|^k$, and the smallest one is at $k_*\approx|S|/\lambda^2$.
+	\end{proof}
+\end{tcolorbox}
 
 In string theory, the decomposition of the moduli space into Feynman diagrams makes it possible to derive the same bounds. It has been shown explicitly that the series is of the form \eqref{9.7.5}, with $f_{2 k}$ positive and bounded below by $b^{k}$. This series is therefore divergent, and it is not even Borel summable. Borel summation is a method to assign a value to a divergent series. It writes \eqref{9.7.5} as a Laplace transform of another series that converges better:
 \begin{equation}
@@ -1965,7 +2463,7 @@ Each term is the same as before, because $\int_0^\infty\dif t\,\me^{-t}t^k=k!$. 
 		\begin{equation*}
 			\sum_{k=0}^\infty(t\lambda^2)^kb^k=\frac{1}{1-b\lambda^2t} \:,
 		\end{equation*}
-		with a pole at $t_*=1/b\lambda^2>0$, on the contour of integration. If the contour passes above or below the pole, the results differ by $2\pi\mi$ times the residue,
+		with a pole at $t_*=1/b\lambda^2>0$, on the contour of integration. Near it $1-b\lambda^2t=-b\lambda^2(t-t_*)$, so the integrand $\me^{-t}/(1-b\lambda^2t)$ has the residue $-\me^{-t_*}/b\lambda^2$. If the contour passes above or below the pole, the results differ by $2\pi\mi$ times the residue,
 		\begin{equation*}
 			\Delta=\pm\frac{2\pi\mi}{b\lambda^2}\,\me^{-t_*}=\pm\frac{2\pi\mi}{b\lambda^2}\exp\Bigl(-\frac{1}{b\lambda^2}\Bigr)=\exp[-O(1/\lambda^2)] \:.
 		\end{equation*}
@@ -1980,13 +2478,21 @@ The estimate \eqref{9.7.4} is a lower bound for the closed string theory, which 
 \end{equation}
 The Euler number relates $k$ to the genus. A strip diagram with $k$ loops has $\chi=1-k$, and a surface of genus $g$ with one boundary has $\chi=2-2g-1$, so $k=2g$. The term of genus $g$ is therefore proportional to $g_{\mathrm{c}}^{2 g}$, and its coefficient is of order $(2g)!$.
 \begin{tcolorbox}[breakable]
-	\begin{remark}
-		These diagrams can be counted exactly. A strip diagram with cubic vertices, one boundary and genus $g$ has $4g-2$ vertices and $6g-3$ strips. The number of such diagrams, each divided by the order of its symmetry group, is\footnote{T. R. S. Walsh and A. B. Lehman, J. Combin. Theory B13 (1972) 192.}
+	\begin{proof}
+		A strip diagram with $V$ cubic vertices and $E$ strips that has one boundary and genus $g$ obeys
 		\begin{equation*}
-			N_g=\frac{(6g-4)!}{12^g\,g!\,(3g-2)!} \:,\qquad N_1=\frac16 \:,\qquad N_2=\frac{35}{6} \:,\qquad N_g\approx36^g\,(2g)! \:,
+			3V=2E \:,\qquad V-E=1-2g\quad\Longrightarrow\quad V=4g-2 \:,\quad E=6g-3 \:,
 		\end{equation*}
-		up to a power of $g$ in the last expression. The torus with one boundary has a single diagram, with a symmetry group of order 6. Each diagram is one cell of the moduli space, whose coordinates are the lengths of its strips.
-	\end{remark}
+		and it has $E-V+1=2g$ loops. T.~R.~S. Walsh and A.~B. Lehman (J. Combin. Theory B13 (1972) 192) found the number of such diagrams, each divided by the order of its symmetry group:
+		\begin{equation*}
+			N_g=\frac{(6g-4)!}{12^g\,g!\,(3g-2)!} \:,\qquad N_1=\frac16 \:,\qquad N_2=\frac{35}{6} \:.
+		\end{equation*}
+		The torus with one boundary has a single diagram, with a symmetry group of order 6. Each diagram is one cell of the moduli space, whose coordinates are the lengths of its strips. For large $g$ we use $n!\approx n^n\me^{-n}$ and drop powers of $g$:
+		\begin{equation*}
+			N_g\approx\frac{(6g)^{6g}\,\me^{-6g}}{12^g\,g^g\me^{-g}\,(3g)^{3g}\me^{-3g}}=\Bigl(\frac{6^6}{12\cdot3^3}\Bigr)^gg^{2g}\me^{-2g}=144^g\,g^{2g}\me^{-2g}\:,\qquad(2g)!\approx4^g\,g^{2g}\me^{-2g}\:,
+		\end{equation*}
+		and therefore $N_g\approx36^g\,(2g)!$. \qedhere
+	\end{proof}
 \end{tcolorbox}
 \noindent This is larger than the $g!$ that is typical of field theory, and which is also the lower bound from $\mathscr{V}_{0,3}$ alone. The largest part of the amplitudes at high order must therefore be contained in the vertices $\mathscr{V}_{g, n}$, and it comes from the interior of the moduli space. We expect nonperturbative effects of the order
 \begin{equation}
@@ -1995,9 +2501,10 @@ The Euler number relates $k$ to the genus. A strip diagram with $k$ loops has $\
 \begin{tcolorbox}[breakable]
 	\begin{proof}
 		The terms of \eqref{9.7.8} are $a_k=g_{\mathrm c}^k\,k!\,b^k$, which is the series considered above with $\lambda^2\to g_{\mathrm c}$:
-		\begin{equation*}
-			\frac{a_{k+1}}{a_k}=bg_{\mathrm c}(k+1)\:,\qquad k_*\approx\frac{1}{bg_{\mathrm c}}\:,\qquad a_{k_*}\approx(bg_{\mathrm c}k_*)^{k_*}\me^{-k_*}=\exp\Bigl(-\frac{1}{bg_{\mathrm c}}\Bigr)=\exp[-O(1/g_{\mathrm c})] \:.
-		\end{equation*}
+		\begin{gather*}
+			\frac{a_{k+1}}{a_k}=bg_{\mathrm c}(k+1)\:,\qquad k_*\approx\frac{1}{bg_{\mathrm c}}\:,\\
+			a_{k_*}\approx(bg_{\mathrm c}k_*)^{k_*}\me^{-k_*}=\exp\Bigl(-\frac{1}{bg_{\mathrm c}}\Bigr)=\exp[-O(1/g_{\mathrm c})] \:. \qedhere
+		\end{gather*}
 	\end{proof}
 \end{tcolorbox}
 \noindent which is much larger than the $\exp[-O(1 / g_{\mathrm{c}}^{2})]$ of field theory at weak coupling:
@@ -2040,7 +2547,11 @@ the same as in \eqref{6.6.13}.
 		\begin{equation*}
 			E=-\frac{\alpha'}{4}\Bigl(u\ln|z_4|^2+t\ln|1-z_4|^2\Bigr) \:.
 		\end{equation*}
-		With $s+t+u\approx0$, the condition \eqref{9.8.2} gives
+		Since $\ln|z|^2=\ln z+\ln\bar z$, the derivative at fixed $\bar z_4$ is
+		\begin{equation*}
+			\frac{\partial E}{\partial z_4}=-\frac{\alpha'}{4}\Bigl(\frac{u}{z_4}+\frac{t}{z_4-1}\Bigr) \:,
+		\end{equation*}
+		and $\partial E/\partial\bar z_4$ is its complex conjugate. With $s+t+u\approx0$, the condition \eqref{9.8.2} gives
 		\begin{equation*}
 			u(z_4-1)+tz_4=0\quad\Longrightarrow\quad z_4=\frac{u}{u+t}=-\frac us \:,\qquad 1-z_4=-\frac ts \:.
 		\end{equation*}
@@ -2050,7 +2561,10 @@ the same as in \eqref{6.6.13}.
 			=-\frac{\alpha'}{2}\Bigl(u\ln|u|+t\ln|t|-(u+t)\ln s\Bigr)\\
 			&=-\frac{\alpha'}{2}\Bigl(s\ln s+t\ln|t|+u\ln|u|\Bigr) \:,
 		\end{align*}
-		and $S\approx\me^{E}$ is \eqref{9.8.3}. The Gaussian integral around the saddle point and the imaginary parts of the logarithms for $t,u<0$ affect only the prefactor and the phase.
+		and $S\approx\me^{E}$ is \eqref{9.8.3}. The Gaussian integral around the saddle point and the imaginary parts of the logarithms for $t,u<0$ affect only the prefactor and the phase. With $t=-s\sin^2\frac\theta2$ and $u=-s\cos^2\frac\theta2$ the terms with $\ln s$ cancel:
+		\begin{equation*}
+			s\ln s+t\ln|t|+u\ln|u|=-s\Bigl(\sin^2\frac\theta2\,\ln\sin^2\frac\theta2+\cos^2\frac\theta2\,\ln\cos^2\frac\theta2\Bigr) \:. \qedhere
+		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
 \noindent In terms of the angle, the exponent is proportional to $s$:
@@ -2079,7 +2593,7 @@ where $\sigma_{i}$ are the positions of the vertex operators.
 		\end{equation*}
 		We vary $-S+\int J\cdot X$ with $S=\frac{1}{4\pi\alpha'}\int\dif^2\sigma\,\partial_aX\cdot\partial_aX$. The Green's function of Section \ref{sec:6.2} obeys $-\frac{1}{2\pi\alpha'}\nabla^2G'(\sigma,\sigma')=\delta^2(\sigma-\sigma')$, up to the contribution of the zero mode, which cancels for $\sum_ik_i=0$. Therefore
 		\begin{equation*}
-			\frac{1}{2\pi\alpha'}\nabla^2X^\mu+J^\mu=0\quad\Longrightarrow\quad X_{\mathrm{cl}}^\mu(\sigma)=\int\dif^2\sigma'\,G'(\sigma,\sigma')J^\mu(\sigma')=\mi\sum_ik_i^\mu\,G'(\sigma,\sigma_i) \:.
+			\frac{1}{2\pi\alpha'}\nabla^2X^\mu+J^\mu=0\quad\Longrightarrow\quad X_{\mathrm{cl}}^\mu(\sigma)=\int\dif^2\sigma'\,G'(\sigma,\sigma')J^\mu(\sigma')=\mi\sum_ik_i^\mu\,G'(\sigma,\sigma_i) \:. \qedhere
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
@@ -2115,7 +2629,7 @@ Like the hyperelliptic curve \eqref{9.2.9}, it is a subspace of $S_{2} \times S_
 	\begin{proof}
 		On the surface \eqref{9.8.6}, the projection that takes $(z_1,z_2)$ to $z_1$ covers the sphere $N$ times. Near $a_1$ and $a_2$, $z_2^N\propto(z_1-a_i)$, so all $N$ sheets meet there and $z_2$ is a good coordinate. The same holds at $a_3$ and $a_4$ with $1/z_2$. At $z_1=\infty$ we have $z_2^N=1$, which are $N$ different points without branching. The Riemann-Hurwitz formula for the Euler number then gives
 		\begin{equation*}
-			2-2g=N\cdot2-4(N-1)=4-2N\quad\Longrightarrow\quad g=N-1 \:.
+			2-2g=N\cdot2-4(N-1)=4-2N\quad\Longrightarrow\quad g=N-1 \:. \qedhere
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
@@ -2126,13 +2640,21 @@ Like the hyperelliptic curve \eqref{9.2.9}, it is a subspace of $S_{2} \times S_
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		Let $\hat a_i$ be the point of the surface $M$ above $a_i$. The potential of a unit charge at $\hat a_i$ is invariant under $z_2\to\me^{2\pi\mi/N}z_2$, because this map fixes $\hat a_i$. It is therefore a function of $z_1$ alone. The equation $\nabla^2G'=$ (source) is conformally invariant in two dimensions, so this function is a potential on the $z_1$-sphere. A flux of one unit leaves $\hat a_i$ on $N$ sheets, and each sheet carries $\frac1N$ of it:
+		Let $\hat a_i$ be the point of the surface $M$ above $a_i$, and $w$ a coordinate there with $z_1-a_i\propto w^N$. The map $z_2\to\me^{2\pi\mi/N}z_2$ is the rotation $w\to\me^{\pm2\pi\mi/N}w$. An exponent $E$ that is invariant under it has
+		\begin{equation*}
+			\partial_wE(0)=\me^{\pm2\pi\mi/N}\,\partial_wE(0)\quad\Longrightarrow\quad\partial_wE(0)=0 \qquad(N\geq2) \:,
+		\end{equation*}
+		so the charges at the points $\hat a_i$ are at stationary positions. The potential of a unit charge at $\hat a_i$ is invariant under the same map, because it fixes $\hat a_i$. It is therefore a function of $z_1$ alone. The equation $\nabla^2G'=$ (source) is conformally invariant in two dimensions, so this function is a potential on the $z_1$-sphere. A flux of one unit leaves $\hat a_i$ on $N$ sheets, and each sheet carries $\frac1N$ of it, as the logarithm shows:
+		\begin{equation*}
+			-\frac{\alpha'}{2}\ln|w|^2=-\frac{\alpha'}{2N}\ln|z_1-a_i|^2+\dots
+		\end{equation*}
+		Hence
 		\begin{equation*}
 			G'_M(\hat a_i,\hat a_j)=\frac1N\,G'_{S_2}(a_i,a_j)\quad\Longrightarrow\quad\sum_{i<j}k_i\cdot k_j\,G'_M(\hat a_i,\hat a_j)=\frac{1}{N}\sum_{i<j}k_i\cdot k_j\,G'_{S_2}(a_i,a_j) \:.
 		\end{equation*}
 		Constants from the zero mode drop out by momentum conservation. The exponent is proportional to that of the sphere, so it has the same stationary point $z_4=-u/s$. By \eqref{9.8.3} with $N=g+1$,
 		\begin{equation*}
-			S_g\approx(S_0)^{1/N}=\exp [-\alpha^{\prime}(s \ln s + t \ln t + u \ln u) / 2(g+1)] \:.
+			S_g\approx(S_0)^{1/N}=\exp [-\alpha^{\prime}(s \ln s + t \ln t + u \ln u) / 2(g+1)] \:. \qedhere
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
@@ -2157,7 +2679,7 @@ There is a way to test whether this result is reasonable. In the small-angle reg
 		\end{align*}
 		At (1), $\ln(s+t)=\ln s+t/s+\cdots$. At (2), only the term with the large logarithm $\ln s$ was kept. With \eqref{9.8.7},
 		\begin{equation*}
-			S_g\approx\exp [\alpha^{\prime} t \ln s / 2(g+1)] \:.
+			S_g\approx\exp [\alpha^{\prime} t \ln s / 2(g+1)] \:. \qedhere
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
@@ -2166,6 +2688,18 @@ There is a way to test whether this result is reasonable. In the small-angle reg
 	\sum_{i=1}^{g+1}q_i^2\geq\frac{q^2}{g+1}\quad\Longrightarrow\quad\prod_{i=1}^{g+1}\me^{\alpha^\prime t_i\ln s/2}\leq\exp\Bigl[\frac{\alpha^\prime t\ln s}{2(g+1)}\Bigr] \:,
 \end{equation*}
 with equality for $q_i=q/(g+1)$. This is different from the scattering of particles, where it is most effective to transfer the momentum in a few hard scatterings, because a power of $q_i$ costs little compared with an additional scattering.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $\sum_iq_i=q$ and the sums over $i=1,\dots,g+1$,
+		\begin{equation*}
+			0\leq\sum_i\Bigl(q_i-\frac{q}{g+1}\Bigr)^2=\sum_iq_i^2-\frac{2q\cdot q}{g+1}+\frac{q^2}{g+1}=\sum_iq_i^2-\frac{q^2}{g+1} \:.
+		\end{equation*}
+		Therefore
+		\begin{equation*}
+			\prod_i\me^{\alpha^\prime t_i\ln s/2}=\exp\Bigl[-\frac{\alpha^\prime\ln s}{2}\sum_iq_i^2\Bigr]\leq\exp\Bigl[-\frac{\alpha^\prime q^2\ln s}{2(g+1)}\Bigr]=\exp\Bigl[\frac{\alpha^\prime t\ln s}{2(g+1)}\Bigr] \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 For excited string states, the exponential part of the vertex operator is the same as for the tachyon. The same saddle point dominates, and $X_{\mathrm{cl}}^{\mu}$ is substituted into the rest of the vertex operator. Except for the factor $g+1$, the dominant saddle point is thus the same for all states and all orders. Therefore there are linear relations between the scattering amplitudes of different states, which hold for every genus and so very likely also for the exact amplitudes. In quantum field theory, high-energy scattering usually reveals symmetries that are not obvious at low energy. It has been suggested that the relations found here are of this kind.
 
@@ -2190,7 +2724,7 @@ We examine the quantum fluctuations of a single string, in particular the root-m
 		\end{equation*}
 		In the square, only the products $\alpha_n\alpha_{-n}$ and $\tilde\alpha_n\tilde\alpha_{-n}$ with $n>0$ have an expectation value. Their phases cancel, and their factor is $\mi^2\cdot\frac1n\cdot\frac1{(-n)}=\frac1{n^2}$. With $[\alpha^1_n,\alpha^1_{-n}]=n$,
 		\begin{equation*}
-			\langle0|[X^1(\sigma)-x^1]^2|0\rangle=\frac{\alpha'}{2}\sum_{n=1}^\infty\frac{1}{n^2}\langle0|\alpha_n\alpha_{-n}+\tilde\alpha_n\tilde\alpha_{-n}|0\rangle=\frac{\alpha'}{2}\sum_{n=1}^\infty\frac{2n}{n^2}=\alpha'\sum_{n=1}^\infty\frac1n \:.
+			\langle0|[X^1(\sigma)-x^1]^2|0\rangle=\frac{\alpha'}{2}\sum_{n=1}^\infty\frac{1}{n^2}\langle0|\alpha_n\alpha_{-n}+\tilde\alpha_n\tilde\alpha_{-n}|0\rangle=\frac{\alpha'}{2}\sum_{n=1}^\infty\frac{2n}{n^2}=\alpha'\sum_{n=1}^\infty\frac1n \:. \qedhere
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
@@ -2227,6 +2761,21 @@ where $q^{2}=-t$ is the squared momentum transfer.
 	\me^{-q^2R^2/2}\quad\longrightarrow\quad\me^{-b^2/2R^2} \:,\qquad R^2=\alpha^\prime\ln(\alpha^\prime s) \:,
 \end{equation*}
 where $b$ is the transverse distance between the two strings. From the perspective of one string, the other has a boost of order $\alpha^{\prime} s$. Its time resolution for the internal processes is therefore inversely proportional to this boost, which agrees with the estimate of the size from \eqref{9.8.9}, with $\delta\tau\sim\alpha^{\prime1/2}/\alpha^\prime s$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In the two transverse directions we complete the square in the exponent:
+		\begin{equation*}
+			\int\frac{\dif^2q}{(2\pi)^2}\,\me^{\mi q\cdot b-q^2R^2/2}
+			=\me^{-b^2/2R^2}\int\frac{\dif^2q}{(2\pi)^2}\,\me^{-\frac{R^2}{2}(q-\mi b/R^2)^2}
+			=\frac{\me^{-b^2/2R^2}}{2\pi R^2} \:,
+		\end{equation*}
+		with $R^2=\alpha^\prime\ln(\alpha^\prime s)$ read off from \eqref{9.8.10}. The sum \eqref{9.8.9} cut off at $n\approx\alpha^{\prime1/2}/\delta\tau$ is
+		\begin{equation*}
+			\alpha^\prime\sum_{n=1}^{\alpha^{\prime1/2}/\delta\tau}\frac1n\approx\alpha^\prime\ln\frac{\alpha^{\prime1/2}}{\delta\tau}=\alpha^\prime\ln(\alpha^\prime s) \:,
+		\end{equation*}
+		the same $R^2$.
+	\end{proof}
+\end{tcolorbox}
 
 The square root of the logarithm grows very slowly and is generally not important, but it has been argued that this behavior is very important for strings near a black hole. For an observer who stays outside, a string that falls towards the horizon has a boost that grows without limit. Chapter 14 of Polchinski's book returns from a different perspective to the idea that strings reveal their true nature at high boosts.
 
@@ -2236,23 +2785,31 @@ Another limit in which strings show an interesting behavior is high temperature.
 \begin{equation}
 	\int_{0}^{\infty} \dif m\: n(m) \exp (-\alpha^{\prime} \pi m^{2} \ell) \approx \exp (4 \pi / \ell) \:, \label{9.8.11}
 \end{equation}
+\noindent and this implies $n(m) \approx \exp (4 \pi m \alpha^{\prime 1/2})$.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
 		The 24 transverse oscillators have $c=\tilde c=24$, so by \eqref{7.2.30} their partition function at $\tau=\mi\ell$ is $\exp(4\pi/\ell)$ for $\ell\to0$. Physical states have $h=\tilde h=1+\frac14\alpha'm^2$, and
 		\begin{equation*}
 			\me^{4\pi/\ell}\approx\sum_{\text{states}}\me^{-2\pi\ell(h+\tilde h)}=\me^{-4\pi\ell}\int_0^\infty\dif m\,n(m)\,\me^{-\pi\alpha'm^2\ell}\approx\int_0^\infty\dif m\,n(m)\,\me^{-\alpha'\pi m^2\ell} \:.
 		\end{equation*}
-		The states with $h\neq\tilde h$, which the partition function also contains, do not change the exponent. If one side has $d(N)\approx\me^{4\pi N^{1/2}}$ states at the level $N$, the sum over $N=\tilde N$ is dominated by the maximum of $8\pi N^{1/2}-4\pi\ell N$, which is again $4\pi/\ell$.
-	\end{proof}
-\end{tcolorbox}
-\noindent and this implies $n(m) \approx \exp (4 \pi m \alpha^{\prime 1/2})$.
-\begin{tcolorbox}[breakable]
-	\begin{proof}
-		For $n(m)=\me^{\beta m}$ and small $\ell$, the integral \eqref{9.8.11} comes from the maximum of the exponent at $m=\beta/2\pi\alpha'\ell$:
+		The states with $h\neq\tilde h$, which the partition function also contains, do not change the exponent. For $n(m)=\me^{\beta m}$ and small $\ell$, the integral \eqref{9.8.11} comes from the maximum of the exponent at $m=\beta/2\pi\alpha'\ell$:
 		\begin{equation*}
 			\int_0^\infty\dif m\,\me^{\beta m-\pi\alpha'\ell m^2}\approx\exp\Bigl(\frac{\beta^2}{4\pi\alpha'\ell}\Bigr)=\exp\Bigl(\frac{4\pi}{\ell}\Bigr)\quad\Longrightarrow\quad\beta=4\pi\alpha'^{1/2} \:.
 		\end{equation*}
 		Therefore $n(m)\approx\exp(4\pi m\alpha'^{1/2})$.
+
+		\emph{Count of states.} One side of the closed string has $d(N)$ states at the level $N$, generated by $\prod_{n\ge1}(1-q^n)^{-24}=\sum_Nd(N)\,q^N=q\,\eta^{-24}$. By the residue theorem,
+		\begin{equation*}
+			d(N)=\oint\frac{\dif q}{2\pi\mi\,q^{N+1}}\,\prod_{n=1}^\infty(1-q^n)^{-24} \:.
+		\end{equation*}
+		We put $q=\me^{-2\pi\ell}$. For small $\ell$ the modular transformation \eqref{7.2.44} gives $\eta(\mi\ell)=\ell^{-1/2}\eta(\mi/\ell)\approx\ell^{-1/2}\me^{-\pi/12\ell}$, so the integrand grows as
+		\begin{equation*}
+			\me^{2\pi N\ell+2\pi/\ell} \:.
+		\end{equation*}
+		Its saddle point is at $2\pi N-2\pi/\ell^2=0$, that is, $\ell=N^{-1/2}$, and therefore $d(N)\approx\me^{4\pi N^{1/2}}$. A closed string state has $N=\tilde N$ and $m\approx2(N/\alpha')^{1/2}$, so the number of states is
+		\begin{equation*}
+			d(N)^2\approx\me^{8\pi N^{1/2}}=\me^{4\pi\alpha'^{1/2}m} \:. \qedhere
+		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
 \noindent The thermal partition function of a single string is then
@@ -2265,6 +2822,15 @@ Because of the exponential growth of the density of states, the partition functi
 	T_{\mathrm{H}}=\frac{1}{4 \pi \alpha^{\prime 1/2}} \:. \label{9.8.13}
 \end{equation}
 With \eqref{9.8.13} the integrand of \eqref{9.8.12} is $\exp[(1/T_{\mathrm H}-1/T)\,m]$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For $T<T_{\mathrm H}$ the exponent decreases with $m$, and
+		\begin{equation*}
+			\int_0^\infty\dif m\,\me^{-(1/T-1/T_{\mathrm H})\,m}=\frac{1}{1/T-1/T_{\mathrm H}}=\frac{T\,T_{\mathrm H}}{T_{\mathrm H}-T} \:.
+		\end{equation*}
+		The result has a pole at $T=T_{\mathrm H}$, and above $T_{\mathrm H}$ the integral diverges.
+	\end{proof}
+\end{tcolorbox}
 
 The Hagedorn divergence can be understood as follows. The energy of a long string is proportional to its length, and so is its entropy, which is an extensive quantity. A string of length $L$ has the mass $m=L/2\pi\alpha^\prime$ and the entropy
 \begin{equation*}
@@ -2316,7 +2882,7 @@ This integral runs over the entire region
 		and together
 		\begin{equation*}
 			F(T)=-\int_{R} \frac{\dif \tau \dif \bar{\tau}}{2 \tau_{2}} (4 \pi^{2} \alpha^{\prime} \tau_{2})^{-13}|\eta(\tau)|^{-48} 
-			\sum_{r=1}^{\infty} \exp \biggl(-\frac{r^{2}}{4 \pi T^{2} \alpha^{\prime} \tau_{2}}\biggr) \:.
+			\sum_{r=1}^{\infty} \exp \biggl(-\frac{r^{2}}{4 \pi T^{2} \alpha^{\prime} \tau_{2}}\biggr) \:. \qedhere
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
@@ -2330,12 +2896,42 @@ The term with $r=1$ is the largest one, and by \eqref{9.8.17} it behaves as
 \begin{equation*}
 	|\eta(\mi\tau_2)|^{-48}\exp\biggl(-\frac{1}{4\pi T^2\alpha^\prime\tau_2}\biggr)\approx\exp\biggl[\frac{1}{\tau_2}\biggl(4\pi-\frac{1}{4\pi T^2\alpha^\prime}\biggr)\biggr]=\exp\biggl[\frac{4\pi}{\tau_2}\biggl(1-\frac{T_{\mathrm H}^2}{T^2}\biggr)\biggr] \:.
 \end{equation*}Thus the integral over $\tau$ converges at $T<T_{\mathrm{H}}$ and diverges at $T>T_{\mathrm{H}}$, as the density of states has shown.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		From the product $\eta(\tau)=q^{1/24}\prod_{n\ge1}(1-q^n)$, at $\tau=\mi/\tau_2$,
+		\begin{equation*}
+			\eta(\mi/\tau_2)=\me^{-\pi/12\tau_2}\prod_{n=1}^\infty\bigl(1-\me^{-2\pi n/\tau_2}\bigr)\;\to\;\me^{-\pi/12\tau_2} \:.
+		\end{equation*}
+		With \eqref{9.8.17},
+		\begin{equation*}
+			|\eta(\mi\tau_2)|^{-48}=\tau_2^{24}\,|\eta(\mi/\tau_2)|^{-48}\approx\tau_2^{24}\,\me^{4\pi/\tau_2} \:.
+		\end{equation*}
+		In the term $r$ of \eqref{9.8.15} the exponent is then
+		\begin{equation*}
+			\frac{4\pi}{\tau_2}-\frac{r^2}{4\pi T^2\alpha^\prime\tau_2}=\frac{4\pi}{\tau_2}\Bigl(1-r^2\,\frac{T_{\mathrm H}^2}{T^2}\Bigr) \:,\qquad T_{\mathrm H}^2=\frac{1}{16\pi^2\alpha^\prime} \:,
+		\end{equation*}
+		which is largest for $r=1$. The powers of $\tau_2$ do not change the convergence: if the exponent is negative, the integrand vanishes faster than any power for $\tau_2\to0$, and if it is positive, the integral diverges.
+	\end{proof}
+\end{tcolorbox}
 
 In field theory, the partition function is given by the Euclidean path integral, whose time is periodic with the period $1 / T$. The same is true in string theory. The time direction is then a circle of radius $R=1/2\pi T$, as in the compactifications of section~\ref{sec:8.2}, and a string can wind around it (Figure~\ref{fig:9.8c}(a)). The lightest string with $w=\pm1$ and without oscillators has
 \begin{equation*}
-	m^2=\underbrace{\Bigl(\frac{1}{2\pi\alpha^\prime}\cdot\frac1T\Bigr)^2}_{(\text{tension}\,\cdot\,\text{length})^2}-\frac4{\alpha^\prime}=\frac{4}{\alpha^\prime}\biggl(\frac{T_{\mathrm H}^2}{T^2}-1\biggr) \:.
+	m^2=\underbrace{\Bigl(\frac{1}{2\pi\alpha^\prime}\cdot\frac1T\Bigr)^2}_{\mathclap{(\text{tension}\,\cdot\,\text{length})^2}}-\frac4{\alpha^\prime}=\frac{4}{\alpha^\prime}\biggl(\frac{T_{\mathrm H}^2}{T^2}-1\biggr) \:.
 \end{equation*}
 At high temperature the circle is short, and at $T_{\mathrm H}$ this state becomes massless. For $T>T_{\mathrm H}$ it is a tachyon. The exponent found above is $-\pi\alpha^\prime m^2/\tau_2$ with this $m^2$. It is the propagation of the winding string along a tube of length proportional to $1/\tau_2$. The divergence from infinitely many heavy strings is thus the divergence from a single light string, if the two directions of the torus are exchanged.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		On a circle of radius $R=1/2\pi T$ the mass formula \eqref{8.3.2a} with $N=\tilde N=0$, momentum number $n=0$ and winding number $w=\pm1$ is
+		\begin{equation*}
+			m^2=\frac{R^2}{\alpha^{\prime2}}-\frac{4}{\alpha^\prime}=\frac{1}{4\pi^2\alpha^{\prime2}T^2}-\frac4{\alpha^\prime}=\frac{4}{\alpha^\prime}\Bigl(\frac{1}{16\pi^2\alpha^\prime T^2}-1\Bigr)=\frac{4}{\alpha^\prime}\Bigl(\frac{T_{\mathrm H}^2}{T^2}-1\Bigr) \:.
+		\end{equation*}
+		The exchange $\tau\to-1/\tau$ takes $\tau=\mi\tau_2$ to $\mi/\tau_2$. A state of mass $m$ that runs along this torus has the weight
+		\begin{equation*}
+			(q\bar q)^{\alpha^\prime m^2/4}=\me^{-\pi\alpha^\prime m^2/\tau_2}=\exp\Bigl[\frac{4\pi}{\tau_2}\Bigl(1-\frac{T_{\mathrm H}^2}{T^2}\Bigr)\Bigr] \:,
+		\end{equation*}
+		the exponential found for $r=1$. With $n=\pm1$ and $w=0$ instead, $m^2=1/R^2-4/\alpha^\prime=4\pi^2T^2-4/\alpha^\prime$, which is the other curve of Figure~\ref{fig:9.8c}(b).
+	\end{proof}
+\end{tcolorbox}
 
 \begin{figure}[!htbp]
 	\begin{center}
@@ -2371,7 +2967,7 @@ the thermal part of the free energy \eqref{9.8.15} plus the vacuum part \eqref{7
 	\begin{proof}
 		The partition function of a circle has the same value for $R$ and $\alpha'/R$, and the torus amplitude contains no power of $g_{\mathrm c}$ that could change. With $T'=4T_{\mathrm H}^2/T$,
 		\begin{equation*}
-			\frac{1}{T}\tilde F(T)=\frac{1}{T'}\tilde F(T')=\frac{T}{4T_{\mathrm H}^2}\,\tilde F(4T_{\mathrm H}^2/T) \:.
+			\frac{1}{T}\tilde F(T)=\frac{1}{T'}\tilde F(T')=\frac{T}{4T_{\mathrm H}^2}\,\tilde F(4T_{\mathrm H}^2/T) \:. \qedhere
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
@@ -2421,7 +3017,7 @@ The effective string coupling $\me^{\Phi}$ is a function of $x^{1}$ and diverges
 		\end{equation*}
 		which is \eqref{9.9.2} for $T=\me^{q\cdot x}$. We complete the square and insert \eqref{9.9.1b}:
 		\begin{equation*}
-			(q-V)^2=V^2-\frac{4}{\alpha'}=\frac{26-D}{6\alpha'}-\frac{24}{6\alpha'}=\frac{2-D}{6\alpha'} \:.
+			(q-V)^2=V^2-\frac{4}{\alpha'}=\frac{26-D}{6\alpha'}-\frac{24}{6\alpha'}=\frac{2-D}{6\alpha'} \:. \qedhere
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
@@ -2437,6 +3033,24 @@ For $D \leq 2$, the term ``tachyon'' is actually not appropriate for the ground 
 	-\partial^\mu\partial_\mu\chi+m^2\chi=0 \:,\qquad m^2=V^2-\frac{4}{\alpha^\prime}=\frac{2-D}{6\alpha^\prime} \:.
 \end{equation*}
 This $m^2$ is the right-hand side of \eqref{9.9.3}, so the exponents are real exactly when $\chi$ is not a tachyon. For $D=2$ the field is massless.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For $T=\me^{qx^1}$, \eqref{9.9.2} is the quadratic equation
+		\begin{equation*}
+			q^2-2V_1q+\frac{4}{\alpha^\prime}=0\quad\Longrightarrow\quad q=V_1\pm\Bigl(V_1^2-\frac4{\alpha^\prime}\Bigr)^{1/2} \:,\qquad V_1^2-\frac4{\alpha^\prime}=\frac{26-D}{6\alpha^\prime}-\frac{24}{6\alpha^\prime}=\frac{2-D}{6\alpha^\prime} \:.
+		\end{equation*}
+		For $D>2$ the roots are $V_1\pm\mi|m^2|^{1/2}$, and the solutions are $\me^{V_1x^1}$ times $\cos$ or $\sin$ of $|m^2|^{1/2}x^1$. For $D=2$ both roots equal $V_1=2/\alpha^{\prime1/2}$, and $x^1\me^{V_1x^1}$ is the second solution.
+
+		Now we put $T=\me^{V\cdot x}\chi$, where $V\cdot x=\Phi$. Then
+		\begin{equation*}
+			\partial_\mu T=\me^{V\cdot x}\bigl(\partial_\mu\chi+V_\mu\chi\bigr)\:,\qquad\partial^\mu\partial_\mu T=\me^{V\cdot x}\bigl(\partial^\mu\partial_\mu\chi+2V^\mu\partial_\mu\chi+V^2\chi\bigr) \:,
+		\end{equation*}
+		and in \eqref{9.9.2} the terms with one derivative cancel:
+		\begin{equation*}
+			\me^{V\cdot x}\Bigl[-\partial^\mu\partial_\mu\chi+\Bigl(V^2-\frac4{\alpha^\prime}\Bigr)\chi\Bigr]=0 \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 Additionally, when $D \leq 2$, the real exponential $T(x)=T_{0} \exp (\alpha_{-} x^{1})$ prevents propagation towards large $x^{1}$, where the coupling diverges. To see this, we examine the world-sheet action
 \begin{equation}
@@ -2449,6 +3063,22 @@ At large $x^{1}$, the exponential tachyon dominates the linear dilaton, and the 
 	g_{\max}=\me^{V_1x^1}\Big|_{\rm turning\ point}=\biggl(\frac{\alpha^{\prime2}E^2}{T_0}\biggr)^{V_1/\alpha_-} \:.
 \end{equation*}
 For large $T_0$ the wall is far to the left and perturbation theory is good. This picture, shown in Figure \ref{Fig9.12}, is somewhat novel, but it is worth pursuing as a way to find solvable models. A very similar model, the static model, has played an important role in uncovering the properties of quantum field theory.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Take a string without oscillators, $X^1=X^1(\tau)$, on a flat world-sheet. In Lorentzian world-sheet time the action \eqref{9.9.5} for $X^1$ is
+		\begin{equation*}
+			S=\frac{1}{2\alpha^\prime}\int\dif\tau\,\Bigl[(\dot X^1)^2-T_0\,\me^{\alpha_-X^1}\Bigr] \:.
+		\end{equation*}
+		It does not depend explicitly on $\tau$, so
+		\begin{equation*}
+			(\dot X^1)^2+T_0\,\me^{\alpha_-X^1}=\text{const}=\alpha^{\prime2}E^2 \:.
+		\end{equation*}
+		The constant is fixed far to the left, where the exponential vanishes and $\dot X^1=\alpha^\prime p^1$ with $|p^1|=E$ for the massless field. At the turning point $\dot X^1=0$:
+		\begin{equation*}
+			\me^{\alpha_-x^1}=\frac{\alpha^{\prime2}E^2}{T_0}\quad\Longrightarrow\quad\me^{V_1x^1}=\Bigl(\frac{\alpha^{\prime2}E^2}{T_0}\Bigr)^{V_1/\alpha_-} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 \begin{figure}[!htbp]
 	\begin{center}
@@ -2529,7 +3159,12 @@ all quantities are invariant. The non-critical string thus gains a Weyl invarian
 		\begin{equation*}
 			S_\phi=\frac{a}{24\pi}\int\dif^2\sigma\,\hat g^{1/2}\bigl(\hat g^{ab}\partial_a\phi\partial_b\phi+\hat R\phi\bigr) \:,
 		\end{equation*}
-		with an unknown coefficient $a$. The transformation \eqref{9.9.10} changes $S_\phi$ by $-\frac{a}{24\pi}\int\dif^2\sigma\,\hat g^{1/2}\hat R\,\omega$ to first order in $\omega$, since the terms with $\phi$ cancel. The path integrals over $X^\mu$, $\phi$ and the ghosts have $c=d+1-26$, and their anomaly must cancel this change:
+		with an unknown coefficient $a$. Under \eqref{9.9.10}, $\hat g^{1/2}\hat g^{ab}$ is unchanged and, by \eqref{9.9.8}, $\hat g^{1/2}\hat R\to\hat g^{1/2}(\hat R-2\hat\nabla^2\omega)$. To first order in $\omega$, after an integration by parts,
+		\begin{align*}
+			\delta S_\phi&=\frac{a}{24\pi}\int\dif^2\sigma\,\hat g^{1/2}\Bigl(\underbrace{-2\,\hat g^{ab}\partial_a\phi\,\partial_b\omega}_{\mathclap{\text{kinetic term}}}+\underbrace{2\,\hat g^{ab}\partial_a\phi\,\partial_b\omega-\hat R\,\omega}_{\mathclap{\hat R\phi}}\Bigr)\\
+			&=-\frac{a}{24\pi}\int\dif^2\sigma\,\hat g^{1/2}\hat R\,\omega \:.
+		\end{align*}
+		The path integrals over $X^\mu$, $\phi$ and the ghosts have $c=d+1-26$, and their anomaly must cancel this change:
 		\begin{equation*}
 			\frac{a}{24\pi}+\frac{d+1-26}{24\pi}=0\quad\Longrightarrow\quad a=25-d \:.
 		\end{equation*}
@@ -2537,7 +3172,11 @@ all quantities are invariant. The non-critical string thus gains a Weyl invarian
 		\begin{equation*}
 			S_\phi=\frac{1}{4\pi\alpha'}\int\dif^2\sigma\,\hat g^{1/2}\bigl(\hat g^{ab}\partial_aX^1\partial_bX^1+\alpha'\hat RV_1X^1\bigr) \:,\qquad V_1=\Bigl(\frac{25-d}{6\alpha'}\Bigr)^{1/2} \:,
 		\end{equation*}
-		the action \eqref{9.9.5} with the value \eqref{9.9.1b} for $D=d+1$. The exponential of $\phi$ must have $h=\tilde h=1$, so $\me^{2\phi}$ becomes $\me^{\alpha_-X^1}$ with $\alpha_-$ from \eqref{9.9.4}. For $d\to-\infty$, where the fluctuations of $\phi$ are small, $\alpha_-X^1\to2\phi$. The solution $\alpha_+$ does not have this limit.
+		the action \eqref{9.9.5} with the value \eqref{9.9.1b} for $D=d+1$. The exponential of $\phi$ must have $h=\tilde h=1$, so $\me^{2\phi}$ becomes $\me^{\alpha_-X^1}$ with $\alpha_-$ from \eqref{9.9.4}. With $D=d+1$,
+		\begin{equation*}
+			\alpha_-X^1=\frac{25-d-[(25-d)(1-d)]^{1/2}}{6}\,\phi \:.
+		\end{equation*}
+		For $d\to-\infty$, where the fluctuations of $\phi$ are small, $[(25-d)(1-d)]^{1/2}=13-d+O(1/d)$, so $\alpha_-X^1\to2\phi$. The solution $\alpha_+$ does not have this limit.
 	\end{proof}
 \end{tcolorbox}
 \noindent A non-critical string in $d$ dimensions is therefore a critical string in $D=d+1$ dimensions. The scale of the metric is the additional dimension. The condition $D\leq2$ is $d\leq1$, or $c\leq1$ if the $X^\mu$ are replaced by another CFT. This is the barrier at $c=1$. For $c>1$ the ground state has $m^2<0$, so long thin tubes are enhanced, and the sum over surfaces is dominated by branched tubes and not by smooth surfaces.
@@ -2549,6 +3188,59 @@ In any case, the main point is now close. We can approximate the non-critical st
 	\int\dif M\,\exp\Bigl[-N\operatorname{Tr}\Bigl(\frac12M^2-\frac\kappa3M^3\Bigr)\Bigr]\quad\to\quad N^{V-E+F}\kappa^V=N^{\chi}\kappa^{V} \:.
 \end{equation*}
 A diagram has a factor $N\kappa$ for each of its $V$ vertices, $N^{-1}$ for each of its $E$ propagators, and $N$ for each of its $F$ index loops. Each cubic vertex is the center of a triangle (Figure~\ref{fig:9.9a}(a)). Thus $1/N$ is the string coupling, and $\kappa^V$ is the weight of a surface made of $V$ triangles. For $d=1$ the matrix depends on time, $M(t)$, and $t$ is the coordinate of the embedding. If we take $N \rightarrow \infty$ and adjust the other couplings, there exists (at least for $D \leq 2$) a critical point that is dominated by large smooth surfaces, so that we recover the non-critical string. At a critical value $\kappa_c$ the sum over $V$ diverges, and large $V$ dominate.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The Gaussian integral with $\exp(-\frac N2\sum_{ij}M_{ij}M_{ji})$ and the cubic vertex give
+		\begin{equation*}
+			\langle M_{ij}M_{kl}\rangle=\frac1N\,\delta_{il}\,\delta_{jk} \:,\qquad\frac{N\kappa}{3}\sum_{ijk}M_{ij}M_{jk}M_{ki} \:,
+		\end{equation*}
+		and every closed chain of $\delta$'s is a sum $\sum_i\delta_{ii}=N$. For two vertices, all Wick contractions give $\langle(\operatorname{Tr}M^3)^2\rangle=12+3/N^2$, and so
+		\begin{equation*}
+			\frac12\Bigl(\frac{N\kappa}{3}\Bigr)^2\Bigl(12+\frac3{N^2}\Bigr)=\kappa^2\Bigl(\underbrace{\frac{2}{3}N^2}_{\mathclap{\text{sphere}}}+\underbrace{\frac16}_{\mathclap{\text{torus}}}\Bigr) \:.
+		\end{equation*}
+
+		\emph{Saddle point.} The sum over all $V$ on the sphere follows from the eigenvalues $x_i$ of $M$, whose integration measure contains $\prod_{i<j}(x_i-x_j)^2$. The exponent is
+		\begin{equation*}
+			-N\sum_iU(x_i)+2\sum_{i<j}\ln|x_i-x_j| \:,\qquad U(x)=\frac{x^2}{2}-\frac{\kappa x^3}{3} \:,
+		\end{equation*}
+		of order $N^2$, so for large $N$ it is evaluated where it is stationary, $U^\prime(x_i)=\frac2N\sum_{j\ne i}(x_i-x_j)^{-1}$. Let the eigenvalues fill one interval $[s-2r^{1/2},s+2r^{1/2}]$ with the density $\rho$, and set
+		\begin{equation*}
+			W(z)=\int\dif y\,\frac{\rho(y)}{z-y} \:,\qquad R(z)=\bigl[(z-s)^2-4r\bigr]^{1/2} \:.
+		\end{equation*}
+		The stationarity condition is $W(x+\mi0)+W(x-\mi0)=U^\prime(x)$ on the interval, where $R(x+\mi0)=-R(x-\mi0)$. So $W/R$ jumps by $U^\prime/R(x+\mi0)$ and falls off as $1/z^2$, and Cauchy's theorem gives, with a contour around the interval,
+		\begin{equation*}
+			\frac{W(z)}{R(z)}=\frac12\oint\frac{\dif w}{2\pi\mi}\,\frac{U^\prime(w)}{(z-w)\,R(w)} \:.
+		\end{equation*}
+		We deform the contour to infinity. It passes the pole at $w=z$, and on the large circle only the term $1/w$ of the integrand contributes:
+		\begin{equation*}
+			W(z)=\frac12\Bigl[U^\prime(z)-(1-\kappa s-\kappa z)\,R(z)\Bigr] \:.
+		\end{equation*}
+		The condition $W\to1/z$ at large $z$ fixes the interval:
+		\begin{equation*}
+			r=\frac{1}{1-2\sigma} \:,\qquad\sigma(1-\sigma)(1-2\sigma)=2\kappa^2 \:,\qquad\sigma\equiv\kappa s \:,
+		\end{equation*}
+		and the jump of $W$ is the density,
+		\begin{equation*}
+			\rho(x)=\frac{1}{2\pi}\,(1-\sigma-\kappa x)\,\bigl[4r-(x-s)^2\bigr]^{1/2} \:.
+		\end{equation*}
+
+		\emph{Critical point.} The left side of the condition for $\sigma$ has its maximum at $\sigma_c$, so there is no solution beyond $\kappa_c$:
+		\begin{equation*}
+			1-6\sigma_c+6\sigma_c^2=0\quad\Longrightarrow\quad\sigma_c=\frac{3-3^{1/2}}{6} \:,\qquad\kappa_c^2=\frac{1}{12\cdot3^{1/2}} \:.
+		\end{equation*}
+		There the zero of $1-\sigma-\kappa x$ reaches the end of the interval, and $\rho$ vanishes as the power $3/2$. Near $\kappa_c$, $\sigma_c-\sigma\propto(\kappa_c-\kappa)^{1/2}$. Since $\partial_\kappa\ln Z=\frac{N^2}{3}\int\rho\,x^3\dif x$, and the expansion of this integral has no term linear in $\sigma_c-\sigma$, the leading term $F_0$ of $\ln Z/N^2$ is
+		\begin{equation*}
+			F_0=\text{analytic}+\text{const}\cdot(\kappa_c-\kappa)^{5/2}+\dots\:,
+		\end{equation*}
+		so the number of surfaces with $V$ triangles grows as $\kappa_c^{-V}V^{-7/2}$.
+
+		\emph{Double scaling.} The surfaces of genus $g$ behave as $N^{2-2g}(\kappa_c-\kappa)^{5(2-2g)/4}$.\footnote{E. Br\'ezin and V. Kazakov, Phys. Lett. B236 (1990) 144; M. Douglas and S. Shenker, Nucl. Phys. B335 (1990) 635; D. Gross and A. Migdal, Phys. Rev. Lett. 64 (1990) 127.} All genera then survive if $N\to\infty$ and $\kappa\to\kappa_c$ with
+		\begin{equation*}
+			x=N(\kappa_c-\kappa)^{5/4}
+		\end{equation*}
+		fixed, and $1/x$ is the string coupling.
+	\end{proof}
+\end{tcolorbox}
 
 \begin{figure}[!htbp]
 	\begin{center}
@@ -2574,3 +3266,18 @@ Furthermore, the matrix model is solvable (at least for $D \leq 2$) by diagonali
 \noindent In the ground state the fermions fill the potential up to the Fermi level. The only excitations at large $N$ are waves on the surface of the Fermi sea. They are one field in the two dimensions $x$ and $t$, the massless field $\chi$ of the string in $D=2$.
 
 We leave the details to the references. In any case, for $D>2$ or in supersymmetric theories, these methods have not yet been found to be useful. However, we mention an important lesson from these models. The $(2g)!$ behavior of perturbation theory was originally seen in explicit matrix models, and from this it was argued that it holds for all string theories. In matrix models, the corresponding $\exp [O(-1 / g_{\mathrm{c}})]$ effects include the tunneling of fermions in the space of eigenvalues. One eigenvalue tunnels with the amplitude $\me^{-O(N)}=\me^{-O(1/g_{\mathrm c})}$, whereas a process that involves all $N^2$ matrix elements would give $\me^{-O(N^2)}$, as in field theory. Whether this is related to the $\exp [O(-1 / g_{\mathrm{c}})]$ effects in higher dimensional string theories is still unclear.\footnote{The single eigenvalue has since been identified with an unstable D0-brane of the two-dimensional string. J. McGreevy and H. Verlinde, JHEP 12 (2003) 054, hep-th/0304224.}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		An eigenvalue at the Fermi level $\varepsilon_{\mathrm F}$ obeys
+		\begin{equation*}
+			-\frac{1}{2N^2}\,\psi^{\prime\prime}+U(x)\,\psi=\varepsilon_{\mathrm F}\,\psi \:.
+		\end{equation*}
+		Under the barrier, $U>\varepsilon_{\mathrm F}$, we set $\psi=\me^{-Nf(x)}$. Then $\psi^{\prime\prime}=(N^2f^{\prime2}-Nf^{\prime\prime})\,\psi$, and at leading order in $1/N$
+		\begin{equation*}
+			f^{\prime2}=2\,(U-\varepsilon_{\mathrm F})\quad\Longrightarrow\quad\frac{\psi(x_2)}{\psi(x_1)}\approx\exp\Bigl[-N\int_{x_1}^{x_2}\dif x\,\bigl(2U-2\varepsilon_{\mathrm F}\bigr)^{1/2}\Bigr] \:,
+		\end{equation*}
+		where $x_1$ and $x_2$ are the two ends of the barrier. This is the factor $\me^{-O(N)}$ for one eigenvalue. If all $N$ eigenvalues cross, the factors multiply to $\me^{-O(N^2)}$.
+	\end{proof}
+\end{tcolorbox}
+
+\input{chapters/exercises9}

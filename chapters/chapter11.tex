@@ -146,19 +146,28 @@ Up to total derivatives this is the free action \eqref{10.1.5} for two dimension
 Under $j$, the field $\psi$ has the charge $+1$ and $\overline{\psi}$ the charge $-1$. There are also the corresponding antiholomorphic currents, so this $Z\psi\tilde{\psi}$ CFT has $(2,2)$ superconformal symmetry.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		With one contraction in $jj$, the terms add to $\frac1z(\overline{\psi}\psi+\psi\overline{\psi})=0$, and only the double contraction remains:
+		With $\psi(z)\overline{\psi}(0)\sim\overline{\psi}(z)\psi(0)\sim z^{-1}$ and $\partial Z(z)\partial\overline{Z}(0)\sim-z^{-2}$, the current $j=-\overline{\psi}\psi$ has
+		\begin{align*}
+			j(z)j(0)&\sim\underbrace{\frac{1}{z^{2}}}_{\mathclap{\text{two contractions}}}+\underbrace{\frac1z\,\overline{\psi}(z)\psi(0)+\frac1z\,\psi(z)\overline{\psi}(0)}_{\mathclap{\text{one contraction}}}\:,\\
+			j(z)\psi(0)&=-\overline{\psi}\psi(z)\,\psi(0)\sim\frac1z\,\psi(z)\:,\qquad j(z)\overline{\psi}(0)\sim-\frac1z\,\overline{\psi}(z)\:.
+		\end{align*}
+		In $j\psi$, the contraction of $\overline{\psi}$ with $\psi(0)$ passes $\psi(z)$, which costs a sign. With one contraction in $jj$, the terms add to $\frac1z(\overline{\psi}\psi+\psi\overline{\psi})(0)=0$ up to regular terms, and only the double contraction remains:
 		\begin{align*}
 			j(z)j(0)&\sim\frac{1}{z^{2}}=\frac{c}{3z^2} \quad\Longrightarrow\quad c=3 \:,\\
 			j(z)\psi(0)&\sim\frac{1}{z}\psi(0)\:,\quad j(z)\overline{\psi}(0)\sim-\frac{1}{z}\overline{\psi}(0) \quad\Longrightarrow\quad j(z)T_{F}^{\pm}(0)\sim\pm\frac{1}{z}T_{F}^{\pm}(0)\:.
 		\end{align*}
-		The fields $\psi$ and $\partial Z$ have the weights $\frac12$ and $1$, so $T_{F}^{\pm}$ are primary fields of weight $\frac32$. In $T_B(z)j(0)$, the two double contractions $\frac12(-z^{-3}+z^{-3})$ cancel, so $j$ is a primary field of weight 1. The product $T_{F}^{+}T_{F}^{+}$ contains no contraction, since $\psi\psi\sim\partial\overline{Z}\partial\overline{Z}\sim0$. The last product is
+		The fields $\psi$ and $\partial Z$ have the weights $\frac12$ and $1$, so $T_{F}^{\pm}$ are primary fields of weight $\frac32$. In $T_B(z)j(0)$, the two double contractions are
+			\begin{equation*}
+				\underbrace{\tfrac12\,\overline{\psi}\partial\psi(z)\,\overline{\psi}\psi(0)}_{\mathclap{=\,-1/(2z^{3})}}+\underbrace{\tfrac12\,\psi\partial\overline{\psi}(z)\,\overline{\psi}\psi(0)}_{\mathclap{=\,+1/(2z^{3})}}=0\:,
+			\end{equation*}
+			so $j$ is a primary field of weight 1. The product $T_{F}^{+}T_{F}^{+}$ contains no contraction, since $\psi\psi\sim\partial\overline{Z}\partial\overline{Z}\sim0$. The last product is
 		\begin{align*}
 			T_{F}^{+}(z)T_{F}^{-}(0)&=-2\,\psi(z)\overline{\psi}(0)\;\partial\overline{Z}(z)\partial Z(0)\\
 			&\eqs{1}\frac{2}{z^{3}}+\frac{2}{z^{2}}:\!\psi(z)\overline{\psi}(0)\!:-\,\frac{2}{z}\,\partial\overline{Z}\partial Z(0)+\cdots\\
 			&\eqs{2}\frac{2}{z^{3}}+\frac{2}{z^{2}}\,\psi\overline{\psi}(0)+\frac{1}{z}\Bigl[2\,\partial\psi\,\overline{\psi}-2\,\partial\overline{Z}\partial Z\Bigr](0)+\cdots\\
 			&\eqs{3}\frac{2c}{3z^{3}}+\frac{2}{z^{2}}j(0)+\frac{2}{z}T_{B}(0)+\frac1z\partial j(0)+\cdots\:.
 		\end{align*}
-		At (1), the terms are the double contraction, the contraction of $\partial\overline{Z}\partial Z$ and that of $\psi\overline{\psi}$. At (2), $\psi(z)=\psi(0)+z\,\partial\psi(0)+\cdots$. At (3), $c=3$, $j=-\overline{\psi}\psi=\psi\overline{\psi}$ and
+		At (1), the terms are the double contraction $-2\cdot z^{-1}\cdot(-z^{-2})$, the contraction of $\partial\overline{Z}\partial Z$, which is $-z^{-2}$, and that of $\psi\overline{\psi}$, which is $z^{-1}$. At (2), $\psi(z)=\psi(0)+z\,\partial\psi(0)+\cdots$. At (3), $c=3$, $j=-\overline{\psi}\psi=\psi\overline{\psi}$ and
 		\begin{equation*}
 			2T_{B}+\partial j=-2\,\partial\overline{Z}\partial Z-\overline{\psi}\partial\psi-\psi\partial\overline{\psi}+\partial\psi\,\overline{\psi}+\psi\partial\overline{\psi}
 			=-2\,\partial\overline{Z}\partial Z+2\,\partial\psi\,\overline{\psi}\:.
@@ -205,8 +214,8 @@ The two sides of the string then contain
 \end{center}
 \noindent On each side the central charges of the matter and the ghosts add up to zero,
 \begin{equation*}
-	c=\underbrace{10}_{X^\mu_L}+\underbrace{16}_{\lambda^A}\underbrace{-\,26}_{b,\,c}=0 \:,\qquad\qquad
-	\tilde c=\underbrace{10}_{X^\mu_R}+\underbrace{5}_{\tilde\psi^\mu}\underbrace{-\,26}_{\tilde b,\,\tilde c}\underbrace{+\,11}_{\tilde\beta,\,\tilde\gamma}=0 \:.
+	c=\underbrace{10}_{\mathclap{X^\mu_L}}+\underbrace{16}_{\mathclap{\lambda^A}}\underbrace{-\,26}_{\mathclap{b,\,c}}=0 \:,\qquad\qquad
+	\tilde c=\underbrace{10}_{\mathclap{X^\mu_R}}+\underbrace{5}_{\mathclap{\tilde\psi^\mu}}\underbrace{-\,26}_{\mathclap{\tilde b,\,\tilde c}}\underbrace{+\,11}_{\mathclap{\tilde\beta,\,\tilde\gamma}}=0 \:.
 \end{equation*}
 These are two conditions, because the $L_n$ and the $\tilde L_n$ are two separate algebras. The $L_n$ generate a gauge symmetry, so they must not change anything physical. Their algebra contains the central term,
 \begin{equation*}
@@ -243,12 +252,12 @@ The central charge therefore gives a number of dimensions only after we have sai
 
 The two sides are thus not strings in two different spacetimes. In the bosonic string all 26 units of the left-moving central charge are dimensions of spacetime. In the heterotic string only ten of them are,
 \begin{equation*}
-	\text{bosonic:}\quad 26=\underbrace{26}_{\substack{X^\mu_L\text{, with }X^\mu_R\\[1pt] \mu=0,\dots,25}} \:,\qquad\qquad
+	\text{bosonic:}\quad 26=\underbrace{26}_{\mathclap{\substack{X^\mu_L\text{, with }X^\mu_R\\[1pt] \mu=0,\dots,25}}} \:,\qquad\qquad
 	\text{heterotic:}\quad 26=\underbrace{10}_{\substack{X^\mu_L\text{, with }X^\mu_R\\[1pt] \mu=0,\dots,9}}+\underbrace{16}_{\substack{\text{only left-moving}\\[1pt] K=1,\dots,16}} \:.
 \end{equation*}
 To see what the missing right-moving part changes, we let the string move. The part of $X^\mu$ without oscillations is
 \begin{equation*}
-	X^\mu=\underbrace{\frac{\alpha'}{2}k^\mu(\sigma^0-\sigma^1)}_{X^\mu_L}+\underbrace{\frac{\alpha'}{2}k^\mu(\sigma^0+\sigma^1)}_{X^\mu_R}=\alpha' k^\mu\sigma^0 \:.
+	X^\mu=\underbrace{\frac{\alpha'}{2}k^\mu(\sigma^0-\sigma^1)}_{\mathclap{X^\mu_L}}+\underbrace{\frac{\alpha'}{2}k^\mu(\sigma^0+\sigma^1)}_{\mathclap{X^\mu_R}}=\alpha' k^\mu\sigma^0 \:.
 \end{equation*}
 Since $k^\mu_L=k^\mu_R=k^\mu$, the dependence on $\sigma^1$ cancels. All points of the string move together, and $k^\mu$ can have any value. This is motion through space, as in Figure~\ref{fig:11.2p}(a), and $X^\mu$ is a coordinate of spacetime.
 
@@ -267,7 +276,15 @@ and $H^K$ has only the left-moving part. The index $\mu=0,\dots,9$ is a spacetim
 \begin{equation*}
 	H^K=q_K(\sigma^0-\sigma^1) \:,\qquad H^K(\sigma^1+2\pi)=H^K(\sigma^1)-2\pi q_K \:.
 \end{equation*}
-Now nothing cancels the dependence on $\sigma^1$, and the two ends in Figure~\ref{fig:11.2p}(b) differ by $2\pi q_K$. If $H^K$ were the coordinate of an infinite dimension, the string would not close unless $q_K=0$, so it could not move there. But $H^K$ appears in $\me^{\pm\mi H^K}$ and is an angle, and the string closes for discrete values of $q_K$. A discrete conserved number that does not describe motion through space is a charge. In the Kaluza-Klein theory of section~\ref{sec:8.1} the momentum on a circle becomes an electric charge in the same way. The heterotic string has sixteen such charges, and they belong to its gauge group.
+Now nothing cancels the dependence on $\sigma^1$, and the two ends in Figure~\ref{fig:11.2p}(b) differ by $2\pi q_K$. If $H^K$ were the coordinate of an infinite dimension, the string would not close unless $q_K=0$, so it could not move there. But $H^K$ appears in $\me^{\pm\mi H^K}$ and is an angle, and the string closes for discrete values of $q_K$. A discrete conserved number that does not describe motion through space is a charge. The Kaluza-Klein theory of section~\ref{sec:8.1} shows which symmetry it belongs to. There the Killing vector $\partial_d$ of the circle generates the isometry $x^d\to x^d+\lambda$. When $\lambda$ depends on $x^\mu$, this is a gauge transformation, and the momentum on the circle is the charge. Here the shifts of $H^K$ generate gauge transformations in the same way,
+\begin{equation*}
+	H^K\to H^K+\lambda^K \:,\qquad \me^{\mi\sum_K q_KH^K}\to\me^{\mi\sum_K q_K\lambda^K}\,\me^{\mi\sum_K q_KH^K} \:.
+\end{equation*}
+There are two differences. A circle gives two gauge fields, from $G_{\mu d}$ and from $B_{\mu d}$, because the left- and right-moving parts can be shifted separately, while $H^K$ has only one part and gives one. Moreover, the sixteen shifts commute and generate only $U(1)^{16}$. The gauge groups $SO(32)$ and $E_8\times E_8$ both have the dimension
+\begin{equation*}
+	496=\underbrace{16}_{\text{shifts of }H^K}+\underbrace{480}_{\me^{\mi\sum_K q_KH^K},\;\sum_K q_K^2=2} \:.
+\end{equation*}
+The other 480 gauge bosons are charged states of the string itself, and no isometry generates them.
 
 The ten paired fields therefore tell us where the string is, and the sixteen unpaired ones which charge it carries.
 
@@ -338,7 +355,7 @@ for any $\mathbf{s}\in\mathbf{16}$, where $l$ equals $-1$ in the NS sector and $
 		In bosonized form, the right-moving part of a vertex operator is $\me^{l\tilde{\phi}}\me^{\mi\mathbf{s}'\cdot\tilde{\mathbf{H}}}$ with derivatives of the fields, which change the powers of $\bar z$ only by integers. We write the calculation without the tildes, with $\phi\phi\sim-\ln z$ and $H^{a}H^{b}\sim-\delta^{ab}\ln z$:
 		\begin{equation*}
 			\mathscr{V}_{\mathbf{s}}(z)\,\me^{l\phi}\me^{\mi\mathbf{s}'\cdot\mathbf{H}}(0)
-			=\underbrace{\me^{-\phi/2}(z)\,\me^{l\phi}(0)}_{\propto\; z^{l/2}}\;\underbrace{\me^{\mi\mathbf{s}\cdot\mathbf{H}}(z)\,\me^{\mi\mathbf{s}'\cdot\mathbf{H}}(0)}_{\propto\; z^{\mathbf{s}\cdot\mathbf{s}'}}
+			=\underbrace{\me^{-\phi/2}(z)\,\me^{l\phi}(0)}_{\mathclap{\propto\; z^{l/2}}}\;\underbrace{\me^{\mi\mathbf{s}\cdot\mathbf{H}}(z)\,\me^{\mi\mathbf{s}'\cdot\mathbf{H}}(0)}_{\mathclap{\propto\; z^{\mathbf{s}\cdot\mathbf{s}'}}}
 			\propto z^{\mathbf{s}\cdot\mathbf{s}'+l/2} \:.
 		\end{equation*}
 		The product returns to itself when $z$ goes once around $0$ if
@@ -429,8 +446,8 @@ We now look for the lightest states. In light-cone gauge the energy of either si
 	\begin{proof}
 		A periodic boson has the zero-point energy $-\frac{1}{24}$, an antiperiodic fermion $-\frac{1}{48}$ and a periodic fermion $+\frac{1}{24}$ (box after \eqref{10.2.13}). The left-moving side has 8 transverse bosons and the 32 $\lambda^{A}$:
 		\begin{equation*}
-			\text{NS}:\ \underbrace{8\bigl(-\tfrac{1}{24}\bigr)}_{X^{i}}+\underbrace{32\bigl(-\tfrac{1}{48}\bigr)}_{\lambda^{A}}=-\tfrac{1}{3}-\tfrac{2}{3}=-1\:,\qquad
-			\text{R}:\ \underbrace{8\bigl(-\tfrac{1}{24}\bigr)}_{X^{i}}+\underbrace{32\bigl(+\tfrac{1}{24}\bigr)}_{\lambda^{A}}=-\tfrac{1}{3}+\tfrac{4}{3}=+1\:.
+			\text{NS}:\ \underbrace{8\bigl(-\tfrac{1}{24}\bigr)}_{\mathclap{X^{i}}}+\underbrace{32\bigl(-\tfrac{1}{48}\bigr)}_{\mathclap{\lambda^{A}}}=-\tfrac{1}{3}-\tfrac{2}{3}=-1\:,\qquad
+			\text{R}:\ \underbrace{8\bigl(-\tfrac{1}{24}\bigr)}_{\mathclap{X^{i}}}+\underbrace{32\bigl(+\tfrac{1}{24}\bigr)}_{\mathclap{\lambda^{A}}}=-\tfrac{1}{3}+\tfrac{4}{3}=+1\:.
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
@@ -477,11 +494,11 @@ At the massless level, the product
 	(\mathbf{8}_{v},\mathbf{1})\times (\mathbf{8}_{v}+\mathbf{8}) =
 	(\mathbf{1},\mathbf{1})+(\mathbf{28},\mathbf{1})+(\mathbf{35},\mathbf{1})+(\mathbf{56},\mathbf{1})+(\mathbf{8}^{\prime},\mathbf{1})\label{11.2.17}
 \end{equation}
-is the supergravity multiplet of the Type I string. The $SO(8)$ products are those of Table \ref{tab:10.3}. The bosons from $\mathbf{8}_{v}\times\mathbf{8}_{v}$ are the dilaton, the antisymmetric tensor and the graviton, and the fermions from $\mathbf{8}_{v}\times\mathbf{8}$ are the gravitino $\mathbf{56}$ and the dilatino $\mathbf{8}^{\prime}$. There is only one gravitino, because only the right-moving side has spinors, and spacetime supersymmetry is $N=1$. The product
+is the supergravity multiplet of the Type I string. The $SO(8)$ products are those of Table \ref{tab:10.3}. The bosons from $\mathbf{8}_{v}\times\mathbf{8}_{v}$ are the dilaton, the antisymmetric tensor and the graviton, and the fermions from $\mathbf{8}_{v}\times\mathbf{8}$ are the gravitino $\mathbf{56}$ and the dilatino $\mathbf{8}^{\prime}$. There is only one gravitino, because only the right-moving side has spinors, and spacetime supersymmetry is $\mathcal N=1$. The product
 \begin{equation}
 	(\mathbf{1},\mathbf{496})\times (\mathbf{8}_{v}+\mathbf{8}) = (\mathbf{8}_{v},\mathbf{496}) + (\mathbf{8},\mathbf{496})\label{11.2.18}
 \end{equation}
-is an $N=1$ gauge multiplet in the adjoint representation of $SO(32)$, which is therefore the gauge symmetry in spacetime. The vertex operator $\lambda^{A}\lambda^{B}\,\me^{-\tilde\phi}\tilde{\psi}^{\mu}\,\me^{\mi k\cdot X}$ of a gauge boson shows how a symmetry of the world-sheet becomes a gauge symmetry. The left-moving factor is a current of weight $(1,0)$ and carries the charge, and the right-moving factor carries the polarization. In this way every $(1,0)$ current of the $\lambda^A$ that the projection keeps gives a massless gauge boson.
+is an $\mathcal N=1$ gauge multiplet in the adjoint representation of $SO(32)$, which is therefore the gauge symmetry in spacetime. The vertex operator $\lambda^{A}\lambda^{B}\,\me^{-\tilde\phi}\tilde{\psi}^{\mu}\,\me^{\mi k\cdot X}$ of a gauge boson shows how a symmetry of the world-sheet becomes a gauge symmetry. The left-moving factor is a current of weight $(1,0)$ and carries the charge, and the right-moving factor carries the polarization. In this way every $(1,0)$ current of the $\lambda^A$ that the projection keeps gives a massless gauge boson.
 
 This massless spectrum is exactly the same as that of the Type I theory with open and closed strings and the gauge group $SO(32)$. The massive spectra of the two theories, however, are different, because the charge is in a different place on the string (Figure~\ref{fig:11.2b}). In open strings, the gauge quantum numbers are carried by an $SO(32)$ vector at each endpoint, so even at the massive levels there are no representations higher than the second-rank tensors of the gauge group. The perturbative heterotic string has no such endpoints. At the end of an open string a left-moving wave is reflected into a right-moving one,
 \begin{equation*}
@@ -613,13 +630,13 @@ For $n$ fermions the weight would be $n/16$, so only a group of 16 has a spin fi
 		\end{align*}
 		The first are the products $\lambda^{K\pm}\lambda^{L\pm}$ with $K\neq L$, whose charges are the roots (\ref{11.4.16}) of $SO(16)$, and the $\mi\partial H^{K}$ are the products $\lambda^{K+}\lambda^{K-}$. In the OPE of $\me^{\mi\alpha\cdot H}$, where $\alpha$ is such a root, with a spin current, $\alpha\cdot q$ is $0$ or $\pm1$, and the singular case $\alpha\cdot q=-1$ gives the spin current with the charges $\alpha+q$. No other currents arise. The signs of the products require the cocycles \eqref{10.4.28}. The currents of each group therefore form an algebra with
 		\begin{equation*}
-			\underbrace{120}_{\lambda^A\lambda^B}+\underbrace{128}_{\me^{\mi q\cdot H}}=248=\operatorname{dim}(E_{8})
+			\underbrace{120}_{\mathclap{\lambda^A\lambda^B}}+\underbrace{128}_{\mathclap{\me^{\mi q\cdot H}}}=248=\operatorname{dim}(E_{8})
 		\end{equation*}
 		generators.
 	\end{proof}
 \end{tcolorbox}
 
-The massless spectrum consists of the $d=10$, $N=1$ supergravity multiplet and an $E_{8}\times E_{8}$ gauge multiplet. The $SO(8)_{\text{spin}}\times E_{8}\times E_{8}$ quantum numbers of the massless fields are
+The massless spectrum consists of the $d=10$, $\mathcal N=1$ supergravity multiplet and an $E_{8}\times E_{8}$ gauge multiplet. The $SO(8)_{\text{spin}}\times E_{8}\times E_{8}$ quantum numbers of the massless fields are
 \begin{align}
 	&\quad (\mathbf{1},\mathbf{1},\mathbf{1})+(\mathbf{28},\mathbf{1},\mathbf{1})+(\mathbf{35},\mathbf{1},\mathbf{1})
 	+(\mathbf{56},\mathbf{1},\mathbf{1})+(\mathbf{8}^{\prime},\mathbf{1},\mathbf{1})  \nonumber \\
@@ -784,7 +801,7 @@ The construction can be continued by dividing the $\lambda^{A}$ into groups of 8
 
 		In the untwisted sector, $\lambda^{A}_{-1/2}\lambda^{B}_{-1/2}\lvert0\rangle$ is invariant if $A$ and $B$ have the same digits $d_{1},\dots,d_{n}$. There are $2^{n}$ blocks with $2^{5-n}$ values of the index each. The group has $2^{n}-1$ elements $h\neq1$, and each of them inverts 16 $\lambda^{A}$. These have $2^{8}$ R ground states with $L_{0}=0$, and the $n$ projections leave $2^{8-n}$ of them. In total
 		\begin{align*}
-			\dim G&=\underbrace{2^{n}\cdot\tfrac12\,2^{5-n}\bigl(2^{5-n}-1\bigr)}_{\text{untwisted}}+\underbrace{(2^{n}-1)\,2^{8-n}}_{\text{twisted}}\\
+			\dim G&=\underbrace{2^{n}\cdot\tfrac12\,2^{5-n}\bigl(2^{5-n}-1\bigr)}_{\mathclap{\text{untwisted}}}+\underbrace{(2^{n}-1)\,2^{8-n}}_{\mathclap{\text{twisted}}}\\
 			&=2^{9-n}-16+2^{8}-2^{8-n}=240+2^{8-n}\:. \qedhere
 		\end{align*}
 	\end{proof}
@@ -820,7 +837,7 @@ At one loop, anomalous phases appear only in the transformation $\tau\to\tau+1$,
 	\begin{proof}
 		Each of the eight $X^{i}$ contributes $-\frac1{24}$, each R fermion $+\frac{1}{24}$ and each NS fermion $-\frac{1}{48}$:
 		\begin{equation*}
-			-\frac{8}{24}+\frac{k}{24}-\frac{32-k}{48}=-\frac{16+32}{48}+k\Bigl(\underbrace{\frac{1}{24}+\frac1{48}}_{1/16}\Bigr)=-1+\frac{k}{16}\:.
+			-\frac{8}{24}+\frac{k}{24}-\frac{32-k}{48}=-\frac{16+32}{48}+k\Bigl(\underbrace{\frac{1}{24}+\frac1{48}}_{\mathclap{1/16}}\Bigr)=-1+\frac{k}{16}\:.
 		\end{equation*}
 		The $\frac1{16}$ is the weight of the operator that changes the periodicity of one real fermion.
 	\end{proof}
@@ -1320,7 +1337,7 @@ For $E_{8}$ this is $240/8=30$.
 		\end{align*}
 		For two lengths, the long and the short roots contribute separately,
 		\begin{equation*}
-			h(g)=\frac{1}{2\operatorname{rank}(g)}\Bigl(\underbrace{2\,n_{\text{long}}}_{\text{long}}+\underbrace{\alpha^{2}_{\text{short}}\,n_{\text{short}}}_{\text{short}}\Bigr)\:.
+			h(g)=\frac{1}{2\operatorname{rank}(g)}\Bigl(\underbrace{2\,n_{\text{long}}}_{\mathclap{\text{long}}}+\underbrace{\alpha^{2}_{\text{short}}\,n_{\text{short}}}_{\mathclap{\text{short}}}\Bigr)\:.
 		\end{equation*}
 		The roots \eqref{11.4.17} of $SO(2k+1)$ have $\alpha^{2}=1$. For $Sp(k)$, after division by $2^{1/2}$, the $2k$ roots \eqref{11.4.18} are long, and the $2k(k-1)$ roots of the type \eqref{11.4.16} have $\alpha^{2}=1$. $F_{4}$ has 24 long roots and 24 short roots with $\alpha^{2}=1$, and $G_{2}$ has 6 long roots and 6 short roots with $\alpha^{2}=\frac23$:
 		\begin{align*}
@@ -1375,8 +1392,8 @@ An entry $(\mathbf{a},\mathbf{b})$ gives the representations of the two groups, 
 		\end{align*}
 		We collect the 248 states by their representation of $SU(3)$:
 		\begin{align*}
-			\mathbf{248}&\to\mathbf{8}+\underbrace{\bigl[\mathbf{45}_{0}+\mathbf{16}_{-3}+\overline{\mathbf{16}}_{3}+\mathbf{1}_{0}\bigr]}_{\mathbf{78}}
-			+\mathbf{3}\otimes\underbrace{\bigl[\mathbf{1}_{4}+\mathbf{10}_{-2}+\mathbf{16}_{1}\bigr]}_{\mathbf{27}}+\bar{\mathbf{3}}\otimes\overline{\mathbf{27}}\\
+			\mathbf{248}&\to\mathbf{8}+\underbrace{\bigl[\mathbf{45}_{0}+\mathbf{16}_{-3}+\overline{\mathbf{16}}_{3}+\mathbf{1}_{0}\bigr]}_{\mathclap{\mathbf{78}}}
+			+\mathbf{3}\otimes\underbrace{\bigl[\mathbf{1}_{4}+\mathbf{10}_{-2}+\mathbf{16}_{1}\bigr]}_{\mathclap{\mathbf{27}}}+\bar{\mathbf{3}}\otimes\overline{\mathbf{27}}\\
 			&=(\mathbf{8},\mathbf{1})+(\mathbf{1},\mathbf{78})+(\mathbf{3},\mathbf{27})+(\bar{\mathbf{3}},\overline{\mathbf{27}})\:.
 		\end{align*}
 		The two brackets are the first two lines of Table~\ref{tab:11.4}.
@@ -1479,7 +1496,7 @@ In grand unification, exactly one $SU(3)\times SU(2)\times U(1)$ generation of q
 		With the lines of Table~\ref{tab:11.4} for $SU(5)$, this is
 		\begin{align*}
 			\mathbf{27} &\to \underbrace{(\mathbf{3},\mathbf{2})_{1} + (\bar{\mathbf{3}},\mathbf{1})_{-4}
-			+(\mathbf{1},\mathbf{1})_{6}}_{\mathbf{10}} + \underbrace{(\bar{\mathbf{3}},\mathbf{1})_{2}+(\mathbf{1},\mathbf{2})_{-3}}_{\bar{\mathbf{5}}} + [\mathbf{1}_{0}] \\
+			+(\mathbf{1},\mathbf{1})_{6}}_{\mathclap{\mathbf{10}}} + \underbrace{(\bar{\mathbf{3}},\mathbf{1})_{2}+(\mathbf{1},\mathbf{2})_{-3}}_{\mathclap{\bar{\mathbf{5}}}} + [\mathbf{1}_{0}] \\
 			&\quad +[(\bar{\mathbf{3}},\mathbf{1})_{2}+(\mathbf{3},\mathbf{1})_{-2}]
 			+[(\mathbf{1},\mathbf{2})_{-3}+(\mathbf{1},\mathbf{2})_{3}] + [\mathbf{1}_{0}] \:. \qedhere
 		\end{align*}
@@ -1531,7 +1548,7 @@ thus satisfy a closed algebra
 		\begin{equation*}
 			j_{m}^{a} = \oint_{0}\frac{\dif z}{2\pi\mi}\: j^{a}(z)z^{m} \:,
 		\end{equation*}
-		the commutator is a contour of $z$ around $w$, as in \eqref{2.6.14}:
+		the commutator is a contour of $z$ around $w$, as in \eqref{2.6.14}. With $z^m=w^m+mw^{m-1}(z-w)+\cdots$, the double pole has the residue $mw^{m-1}$ and the simple pole $w^m$:
 		\begin{align*}
 			[j_{m}^{a},j_{n}^{b}] &= \frac{1}{(2\pi\mi)^{2}}\oint_{0} \dif w\: w^{n} \oint_{w}\dif z\: z^{m}
 			\biggl\{\frac{k^{ab}}{(z-w)^{2}}+\frac{\mi c\indices{^a^b_c}}{z-w}j^{c}(w) \biggr\} \\
@@ -1552,7 +1569,7 @@ That is, the $m=0$ modes form the Lie algebra $g$, and
 The two terms of the OPE have different meanings. The simple pole gives the structure constants, and it alone would give the algebra of $g$-transformations whose parameter depends on $z$, since $[z^{m}T^{a},z^{n}T^{b}]=\mi f\indices{^a^b_c}\,z^{m+n}T^{c}$. The double pole adds a number to this algebra. It is familiar from the circle, where $j=\mi(2/\alpha^{\prime})^{1/2}\partial X$ has the modes $j_{m}=\alpha_{m}$. With the currents \eqref{8.3.12} at $R=\alpha^{\prime1/2}$ next to it,
 \begin{align*}
 	U(1):&\quad [\alpha_{m},\alpha_{n}]=m\,\delta_{m,-n} \:,\\
-	SU(2):&\quad [j^{i}_{m},j^{j}_{n}]=\underbrace{\tfrac12\,m\,\delta^{ij}\delta_{m,-n}}_{\text{oscillators}}+\underbrace{\mi\epsilon^{ijk}j^{k}_{m+n}}_{\text{charges}} \:.
+	SU(2):&\quad [j^{i}_{m},j^{j}_{n}]=\underbrace{\tfrac12\,m\,\delta^{ij}\delta_{m,-n}}_{\mathclap{\text{oscillators}}}+\underbrace{\mi\epsilon^{ijk}j^{k}_{m+n}}_{\mathclap{\text{charges}}} \:.
 \end{align*}
 The modes of a nonabelian current are thus oscillators that are themselves charged.
 
@@ -1586,7 +1603,7 @@ where $\hat{k}$ is some constant. Algebra (\ref{11.5.3}) has various names: \emp
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		With $L_{m}=\oint\frac{\dif z}{2\pi\mi}z^{m+1}T_{B}(z)$ and the OPE of a tensor of weight 1,
+		With $L_{m}=\oint\frac{\dif z}{2\pi\mi}z^{m+1}T_{B}(z)$, the OPE of a tensor of weight 1 and $z^{m+1}=w^{m+1}+(m+1)w^m(z-w)+\cdots$ for the residue of the double pole,
 		\begin{align*}
 			[L_{m},j^{a}_{n}]&=\oint_{0}\frac{\dif w}{2\pi\mi}\,w^{n}\oint_{w}\frac{\dif z}{2\pi\mi}\,z^{m+1}\Bigl[\frac{j^{a}(w)}{(z-w)^{2}}+\frac{\partial j^{a}(w)}{z-w}\Bigr]\\
 			&=\oint_{0}\frac{\dif w}{2\pi\mi}\Bigl[(m+1)w^{m+n}j^{a}(w)+w^{m+n+1}\partial j^{a}(w)\Bigr]\\
@@ -1642,7 +1659,7 @@ also satisfy the $SU(2)$ algebra. The first is the usual center-of-mass Lie alge
 \end{tcolorbox}
 \noindent The multiplets of the pseudospin are finite too, because $E_{1}^{\alpha}$ lowers $L_{0}$ by 1 and $L_{0}\geq0$. Since the eigenvalues of $2J^{3}$ in $SU(2)$ must be integers, $2\hat{k}/\alpha^{2}$ must also be an integer:
 \begin{equation*}
-	\underbrace{\frac{2(\alpha\cdot H_{0}+\hat{k})}{\alpha^{2}}}_{\text{integer}}-\underbrace{\frac{2\,\alpha\cdot H_{0}}{\alpha^{2}}}_{\text{integer}}=\frac{2\hat{k}}{\alpha^{2}}\in\mathds{Z} \:.
+	\underbrace{\frac{2(\alpha\cdot H_{0}+\hat{k})}{\alpha^{2}}}_{\mathclap{\text{integer}}}-\underbrace{\frac{2\,\alpha\cdot H_{0}}{\alpha^{2}}}_{\mathclap{\text{integer}}}=\frac{2\hat{k}}{\alpha^{2}}\in\mathds{Z} \:.
 \end{equation*}If $\alpha$ is taken to be the long root (denoted as $\psi$) in the algebra, this condition is the strongest. Thus the \emph{level}
 \begin{equation}
 	k=\frac{2\hat{k}}{\psi^{2}} \label{11.5.13}
@@ -1779,20 +1796,24 @@ We have used the current-current OPE to determine the singularity as $z_{3}$ app
 \end{align}
 Here $h(g)$ is the dual Coxeter number \eqref{11.4.22} of Table~\ref{tab:11.3}. The two parts of the coefficient have a simple origin. The state of the current $j^{c}$ is $j^{c}_{-1}\lvert1\rangle$, and of $(:\!jj\!:)_{0}$ only two terms act on it,
 \begin{equation*}
-	(:\!jj\!:)_{0}\,j^{c}_{-1}\lvert1\rangle=\bigl(\underbrace{2j^{a}_{-1}j^{a}_{1}}_{2\hat{k}}+\underbrace{j^{a}_{0}j^{a}_{0}}_{Q_{g}}\bigr)\,j^{c}_{-1}\lvert1\rangle \:,\qquad Q_{g}=h(g)\psi^{2} \:.
+	(:\!jj\!:)_{0}\,j^{c}_{-1}\lvert1\rangle=\bigl(\underbrace{2j^{a}_{-1}j^{a}_{1}}_{\mathclap{2\hat{k}}}+\underbrace{j^{a}_{0}j^{a}_{0}}_{\mathclap{Q_{g}}}\bigr)\,j^{c}_{-1}\lvert1\rangle \:,\qquad Q_{g}=h(g)\psi^{2} \:.
 \end{equation*}
 The first term counts the oscillator, as for a $U(1)$ current. The second is the Casimir \eqref{11.4.7} of the adjoint representation, and it is present because a nonabelian current is itself charged.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		The state $j^{c}_{-1}\lvert1\rangle$ has the weight 1, so only the modes $(:\!jj\!:)_{m}$ with $m\leq1$ can act on it. Since $j^{a}_{n}\lvert1\rangle=0$ for $n\geq0$,
+		By \eqref{11.5.18}, $:\!jj(z_1)\!:$ is the term of order $z_{21}^{0}$ in $j^a(z_1)j^a(z_2)$ after the pole $\hat k\dim(g)/z_{12}^2$ is subtracted, so we take this term in \eqref{11.5.19}. The two double poles give
+		\begin{equation*}
+			\frac{\hat{k}}{z_{31}^{2}}j^{c}(z_{2})+\frac{\hat{k}}{z_{32}^{2}}j^{c}(z_{1})=\frac{2\hat{k}}{z_{31}^{2}}j^{c}(z_{1})+O(z_{21})\:.
+		\end{equation*}
+		In the two other terms, $a$ and $d$ are summed and $f^{cad}=-f^{cda}$, so we exchange their names in the second one,
 		\begin{align*}
-			(:\!jj\!:)_{1}\,j^{c}_{-1}\lvert1\rangle&=2j^{a}_{0}j^{a}_{1}\,j^{c}_{-1}\lvert1\rangle=2\hat{k}\,j^{c}_{0}\lvert1\rangle=0 \:,\\
-			(:\!jj\!:)_{0}\,j^{c}_{-1}\lvert1\rangle&=\bigl(2j^{a}_{-1}j^{a}_{1}+j^{a}_{0}j^{a}_{0}\bigr)j^{c}_{-1}\lvert1\rangle=\bigl(2\hat{k}+Q_{g}\bigr)j^{c}_{-1}\lvert1\rangle \:,\\
-			(:\!jj\!:)_{-1}\,j^{c}_{-1}\lvert1\rangle&=2\bigl(j^{a}_{-2}j^{a}_{1}+j^{a}_{-1}j^{a}_{0}\bigr)j^{c}_{-1}\lvert1\rangle
-			=2\hat{k}\,j^{c}_{-2}\lvert1\rangle+2\mi f^{acd}j^{a}_{-1}j^{d}_{-1}\lvert1\rangle\\
-			&\eqs{1}2\hat{k}\,j^{c}_{-2}\lvert1\rangle-f^{acd}f^{ade}j^{e}_{-2}\lvert1\rangle\eqs{2}\bigl(2\hat{k}+Q_{g}\bigr)j^{c}_{-2}\lvert1\rangle \:.
+			&\mi f^{cad}\Bigl[\frac{j^{d}(z_{1})j^{a}(z_{2})}{z_{31}}+\frac{j^{a}(z_{1})j^{d}(z_{2})}{z_{32}}\Bigr]\\
+			&\qquad=\mi f^{cad}\,j^{d}(z_{1})j^{a}(z_{2})\Bigl(\frac{1}{z_{31}}-\frac{1}{z_{32}}\Bigr)\\
+			&\qquad=\mi f^{cad}\,\frac{z_{12}}{z_{31}z_{32}}\,j^{d}(z_{1})j^{a}(z_{2})\\
+			&\qquad\eqs{1}-\frac{f^{cad}f^{dae}}{z_{31}^{2}}\,j^{e}(z_{1})+O(z_{21})
+			=\frac{f^{cad}f^{ead}}{z_{13}^{2}}\,j^{e}(z_{1})+O(z_{21})\:.
 		\end{align*}
-		At (1), $f^{acd}$ is antisymmetric in $a,d$, so $2j^{a}_{-1}j^{d}_{-1}\to[j^{a}_{-1},j^{d}_{-1}]=\mi f^{ade}j^{e}_{-2}$. At (2), $-f^{acd}f^{ade}=f^{cda}f^{eda}=Q_{g}\delta^{ce}$ by \eqref{11.4.22}. The state $j^{c}_{-2}\lvert1\rangle$ belongs to $\partial j^{c}$, and $2\hat{k}+Q_{g}=(k+h(g))\psi^{2}$. The mode $m$ comes with $z_{13}^{-m-2}$, so the singular terms are
+		At (1), only the simple pole $\mi f^{dae}j^e(z_2)/z_{12}$ of $j^dj^a$ survives the factor $z_{12}$, since the double pole is proportional to $\delta^{ad}$ and $f^{caa}=0$. With $f^{cad}f^{ead}=h(g)\psi^2\delta^{ce}$, $2\hat k=k\psi^2$ and $j^c(z_1)=j^c(z_3)+z_{13}\,\partial j^c(z_3)+\cdots$, the sum is
 		\begin{equation*}
 			:\!jj(z_{1})\!:j^{c}(z_{3})\sim(k+h(g))\psi^{2}\biggl[\frac{1}{z_{13}^{2}}j^{c}(z_{3})+\frac{1}{z_{13}}\partial j^{c}(z_{3})\biggr] \:. \qedhere
 		\end{equation*}
@@ -1825,17 +1846,20 @@ where
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		The state of the operator $T_{B}^{\mathrm{s}}$ is
+		We take the term of order $z_{21}^0$ in \eqref{11.5.23}. Let $u=z_{31}$ and $e=z_{21}$, so that $z_{32}=u-e$, and let
 		\begin{equation*}
-			L^{\mathrm{s}}_{-2}\lvert1\rangle=\frac{1}{(k+h(g))\psi^{2}}\,j^{a}_{-1}j^{a}_{-1}\lvert1\rangle \:,
+			j^a(z_1)j^a(z_2)=\frac{K}{e^2}+N(z_2)-e\,M(z_2)+\cdots\:,\qquad K=\hat k\dim(g)\:,\qquad N=\,:\!jj\!:\:.
 		\end{equation*}
-		and the poles of $T_{B}^{\mathrm{s}}T_{B}^{\mathrm{s}}$ come from the modes $L^{\mathrm{s}}_{m}$ with $-1\leq m\leq2$ acting on it. By \eqref{11.5.22}, $T_{B}^{\mathrm{s}}$ satisfies \eqref{11.5.8}. With $[L^{\mathrm{s}}_{m},j^{a}_{-1}]=j^{a}_{m-1}$ and $L^{\mathrm{s}}_{m}\lvert1\rangle=0$ for $m\geq-1$,
-		\begin{align*}
-			L^{\mathrm{s}}_{0}L^{\mathrm{s}}_{-2}\lvert1\rangle&=2L^{\mathrm{s}}_{-2}\lvert1\rangle \:,\qquad
-			L^{\mathrm{s}}_{1}L^{\mathrm{s}}_{-2}\lvert1\rangle=\frac{\bigl(j^{a}_{0}j^{a}_{-1}+j^{a}_{-1}j^{a}_{0}\bigr)\lvert1\rangle}{(k+h(g))\psi^{2}}=0 \:,\\
-			L^{\mathrm{s}}_{2}L^{\mathrm{s}}_{-2}\lvert1\rangle&=\frac{\bigl(j^{a}_{1}j^{a}_{-1}+j^{a}_{-1}j^{a}_{1}\bigr)\lvert1\rangle}{(k+h(g))\psi^{2}}=\frac{\hat{k}\operatorname{dim}(g)}{(k+h(g))\psi^{2}}\,\lvert1\rangle \:,
-		\end{align*}
-		while $L^{\mathrm{s}}_{-1}$ gives $\partial T_{B}^{\mathrm{s}}$. The last line is the coefficient $\frac12c^{g,k}$ of $z_{13}^{-4}$ in \eqref{11.5.24}, so with $2\hat{k}=k\psi^{2}$,
+		The derivatives in \eqref{11.5.23} are $\partial_{z_1}$ and $\partial_{z_2}$ of this expansion. The terms with $K$ are
+		\begin{equation*}
+			K\Bigl[\frac{1}{e^{2}}\Bigl(\frac1{u^{2}}+\frac1{(u-e)^{2}}\Bigr)+\frac{2}{e^{3}}\Bigl(\frac1u-\frac1{u-e}\Bigr)\Bigr]\eqs{1}\frac{K}{u^{4}}+O(e)\:,
+		\end{equation*}
+		and those with $N$ and $M$ are
+		\begin{equation*}
+			N(z_2)\Bigl(\frac1{u^2}+\frac1{(u-e)^2}\Bigr)+\frac{M}{u}+\frac{\partial N-M}{u-e}\;\to\;\frac{2N(z_1)}{z_{13}^{2}}-\frac{\partial N(z_1)}{z_{13}}
+			\eqs{2}\frac{2N(z_3)}{z_{13}^{2}}+\frac{\partial N(z_3)}{z_{13}}+\cdots\:.
+		\end{equation*}
+		At (1), $(u-e)^{-2}=u^{-2}+2eu^{-3}+3e^2u^{-4}+\cdots$ and $u^{-1}-(u-e)^{-1}=-eu^{-2}-e^2u^{-3}-e^3u^{-4}-\cdots$, so the orders $e^{-2}$ and $e^{-1}$ cancel. At (2), $N(z_1)=N(z_3)+z_{13}\,\partial N(z_3)+\cdots$. Two factors $1/(k+h(g))\psi^2$, one of them already in \eqref{11.5.23}, turn $N$ into $T^{\mathrm s}_B$. The coefficient of $z_{13}^{-4}$ is $\frac12c^{g,k}=K/(k+h(g))\psi^2$, so with $2\hat{k}=k\psi^{2}$,
 		\begin{equation*}
 			c^{g,k}=\frac{2\hat{k}\operatorname{dim}(g)}{(k+h(g))\psi^{2}}=\frac{k\operatorname{dim}(g)}{k+h(g)} \:. \qedhere
 		\end{equation*}
@@ -2309,7 +2333,7 @@ The number of moduli follows from the dimensions of the $SO$ groups,
 \end{tcolorbox}
 \noindent As in the bosonic string, the moduli can be interpreted as background fields of a ten-dimensional gauge theory. The compact components of the metric and of the antisymmetric tensor together give $(10-d)^{2}$ parameters, as before. In addition there can be Wilson lines, that is, constant backgrounds of the gauge field $A_{m}$. As discussed in chapter~\hyperref[cha:8]{8}, the potential $\operatorname{Tr}([A_{m},A_{n}]^{2})$ vanishes along the flat directions, where the fields of different directions commute. They can then be chosen in a $U(1)^{16}$ subgroup, which gives $16(10-d)$ parameters $A_{m}^{I}$. The total agrees with \eqref{11.6.16},
 \begin{equation*}
-	\underbrace{(10-d)^{2}}_{G_{mn},\,B_{mn}}+\underbrace{16(10-d)}_{A_{m}^{I}}=(26-d)(10-d) \:.
+	\underbrace{(10-d)^{2}}_{\mathclap{G_{mn},\,B_{mn}}}+\underbrace{16(10-d)}_{\mathclap{A_{m}^{I}}}=(26-d)(10-d) \:.
 \end{equation*}
 
 In chapter~\hyperref[cha:8]{8} we quantized strings in the background of an antisymmetric tensor and of an open string Wilson line. The calculation is similar here, and we only give the result. We compactify $x^{m}\cong x^{m}+2\pi R$ with constant backgrounds $G_{mn}$, $B_{mn}$ and $A_{m}^{I}$. Canonical quantization then gives
@@ -2328,8 +2352,10 @@ where $n_{m}$ and $w^{m}$ are integers and $q^{I}$ is a point of $\Gamma_{16}$ o
 \end{align*}When the gauge field is zero, the result reduces to the bosonic result \eqref{8.4.7}{}, apart from the sign convention of $B_{mn}$. The term linear in $A_{m}^{I}$ in $k_{Lm}$ and $k_{Rm}$ comes from the effect of the Wilson line on the periodicity, as in \eqref{8.6.7}. The term linear in $A_{m}^{I}$ in $k_{L}^{I}$ has another origin. If a string winds around a compact dimension, the Wilson line changes the periodicity of the fermions of the current algebra, and the vertex operator \eqref{10.3.25} shows that this shifts the momentum.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		The fermion $\lambda^{K+}=2^{-1/2}(\lambda^{2K-1}+\mi\lambda^{2K})\cong\me^{\mi H^{K}}$ has the charge $+1$ under the $K$th $U(1)$. By \eqref{8.6.7} a field of this charge depends on $x^{m}$ as $\me^{\mi x^{m}(n_{m}/R-A_{m}^{K})}$ with an integer $n_{m}$. On a string with the winding numbers $w^{m}$, the closed path $z\to\me^{2\pi\mi}z$ is $\sigma^{1}\to\sigma^{1}-2\pi$ and leads from $x^{m}$ to $x^{m}-2\pi Rw^{m}$. In the NS sector the fermion therefore satisfies
+		The fermion $\lambda^{K+}=2^{-1/2}(\lambda^{2K-1}+\mi\lambda^{2K})\cong\me^{\mi H^{K}}$ has the charge $+1$ under the $K$th $U(1)$. By \eqref{8.6.7} a state of this charge has the momentum $k_m=n_{m}/R-A_{m}^{K}$ with an integer $n_{m}$, and its vertex operator contains $\lambda^{K+}\,\me^{\mi k_mX^m}$. On a string with the winding numbers $w^{m}$, the closed path $z\to\me^{2\pi\mi}z$ leads from $X^{m}$ to $X^{m}+2\pi Rw^{m}$, as after \eqref{8.2.18}. In the NS sector the product must return to itself,
 		\begin{equation*}
+			\lambda^{K+}(\me^{2\pi\mi}z)\,\me^{2\pi\mi\,Rw^{m}k_m}=\lambda^{K+}(z)
+			\qquad\Longrightarrow\qquad
 			\lambda^{K+}(\me^{2\pi\mi}z)=\me^{2\pi\mi\,w^{m}RA_{m}^{K}}\,\lambda^{K+}(z) \:.
 		\end{equation*}
 		With $l^{I}$ for the 16 momenta $l_{L}^{I}$ of the string state, the OPE gives
@@ -2380,7 +2406,38 @@ In each $E_{8}$ the states with integer charges, from the root lattice of $SO(16
 	SO(32)&:\quad \mathbf{496}\to(\mathbf{120},\mathbf{1})+(\mathbf{1},\mathbf{120})+(\mathbf{16},\mathbf{16}) \:,\\
 	E_{8}\times E_{8}&:\quad (\mathbf{248},\mathbf{1})+(\mathbf{1},\mathbf{248})\to(\mathbf{120},\mathbf{1})+(\mathbf{1},\mathbf{120})+(\mathbf{128},\mathbf{1})+(\mathbf{1},\mathbf{128}) \:.
 \end{align*}
-The Wilson lines give a mass to the vectors $(\mathbf{16},\mathbf{16})$ of the first theory and to the spinors $(\mathbf{128},\mathbf{1})+(\mathbf{1},\mathbf{128})$ of the second, so at first sight the two spectra are different.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		\textit{The $SO(32)$ theory.} The gauge bosons are the entries of an antisymmetric $32\times32$ matrix $M^{AB}$, with $M\to OMO^{T}$ under $SO(32)$. We cut it into blocks of 16 rows and columns, and take $O$ in $SO(16)\times SO(16)$:
+		\begin{equation*}
+			\begin{pmatrix}O_{1}&0\\0&O_{2}\end{pmatrix}
+			\begin{pmatrix}X&Y\\-Y^{T}&Z\end{pmatrix}
+			\begin{pmatrix}O_{1}^{T}&0\\0&O_{2}^{T}\end{pmatrix}
+			=\begin{pmatrix}O_{1}XO_{1}^{T}&O_{1}YO_{2}^{T}\\-(O_{1}YO_{2}^{T})^{T}&O_{2}ZO_{2}^{T}\end{pmatrix} \:.
+		\end{equation*}
+		The blocks do not mix. $X$ and $Z$ are antisymmetric, and $Y$ has no symmetry, because its two indices take different values:
+		\begin{equation*}
+			\mathbf{496}\;\to\;\underbrace{(\mathbf{120},\mathbf{1})}_{\mathclap{X:\;\tbinom{16}{2}}}+\underbrace{(\mathbf{1},\mathbf{120})}_{\mathclap{Z:\;\tbinom{16}{2}}}+\underbrace{(\mathbf{16},\mathbf{16})}_{\mathclap{Y:\;16^2}} \:,\qquad \tbinom{32}{2}=2\tbinom{16}{2}+16^2 \:.
+		\end{equation*}
+		The Wilson line \eqref{11.6.18} gives the phase $\me^{\pm\mi\pi}=-1$ to the first 16 values of $A$ and $1$ to the others, so around the circle
+		\begin{equation*}
+			\begin{pmatrix}X&Y\\-Y^{T}&Z\end{pmatrix}\;\to\;
+			\begin{pmatrix}-1&0\\0&1\end{pmatrix}
+			\begin{pmatrix}X&Y\\-Y^{T}&Z\end{pmatrix}
+			\begin{pmatrix}-1&0\\0&1\end{pmatrix}
+			=\begin{pmatrix}X&-Y\\Y^{T}&Z\end{pmatrix} \:.
+		\end{equation*}
+		\textit{The $E_{8}\times E_{8}$ theory.} Each $\mathbf{248}$ consists of the 120 generators of $SO(16)$ and the $2^{7}=128$ components of a spinor. In terms of the charges, the 120 are 8 states with $q=0$ and $4\binom82=112$ with two entries $\pm1$, and the 128 are $q=(\pm\frac12,\dots,\pm\frac12)$ with an even number of minus signs. The Wilson line \eqref{11.6.19} gives the phase
+		\begin{equation*}
+			\me^{2\pi\mi q^{1}}=\begin{cases}+1\:,&\mathbf{120}\:,\\-1\:,&\mathbf{128}\:,\end{cases}
+		\end{equation*}
+		and the same with $q^{9}$ for the second $E_{8}$. In both theories the 240 gauge bosons of $SO(16)\times SO(16)$ stay periodic and the other 256 become antiperiodic,
+		\begin{equation*}
+			496=240+256 \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The Wilson lines give a mass to the vectors $(\mathbf{16},\mathbf{16})$ of the first theory and to the spinors $(\mathbf{128},\mathbf{1})+(\mathbf{1},\mathbf{128})$ of the second, so at first sight the two spectra are different.
 
 To see the connection, we first look only at the states that are neutral under $SO(16)\times SO(16)$, that is, those with $k_{L}^{I}=0$. Because of the shift of $k_{L}^{I}$ they appear in both theories only for even $w=2m$. The two neutral spectra are
 \begin{equation}
@@ -2463,7 +2520,7 @@ because a weight of $\mathbf{8}_{v}$ is $\pm1$ in one of the four planes and 0 i
 		\end{align*}
 	\end{proof}
 \end{tcolorbox}
-\noindent These states contain one graviton with helicity $\pm2$ and 4 gravitinos with helicity $\pm\frac{3}{2}$. Toroidal compactification does not break any supersymmetry. A supercharge has 4 components in 4 dimensions, so the 16 supersymmetries become $N=4$ supersymmetry in $d=4$. The four gravitinos form a spinor of the internal $SO(6)\cong SU(4)$. The 128 states form the supergravity multiplet of this symmetry and 6 vector multiplets,
+\noindent These states contain one graviton with helicity $\pm2$ and 4 gravitinos with helicity $\pm\frac{3}{2}$. Toroidal compactification does not break any supersymmetry. A supercharge has 4 components in 4 dimensions, so the 16 supersymmetries become $\mathcal N=4$ supersymmetry in $d=4$. The four gravitinos form a spinor of the internal $SO(6)\cong SU(4)$. The 128 states form the supergravity multiplet of this symmetry and 6 vector multiplets,
 \begin{align*}
 	\text{supergravity multiplet}&:\quad \pm2,\,\pm\tfrac{3}{2}^{4},\,\pm1^{6},\,\pm\tfrac{1}{2}^{4},\,0^{2} \:,\\
 	\text{vector multiplet}&:\quad \pm1,\,\pm\tfrac{1}{2}^{4},\,0^{6} \:.
@@ -2512,9 +2569,9 @@ The action needs more care. Inserting the solution for $H_{\mu\nu\rho}$ into the
 	\end{proof}
 \end{tcolorbox}
 
-In ten dimensions, the only fields with gauge charges are the gauge fields and gauginos. They reduce to an $N=4$ vector multiplet, which contains a gauge field, 4 Weyl spinors and 6 scalars, all in the adjoint representation. At a general point the 16 multiplets of $U(1)^{16}$ join the 6 above, and the scalars of these 22 multiplets are the $22\cdot6=132$ moduli of \eqref{11.6.16}. For enhanced gauge symmetries that are not present in ten dimensions, supersymmetry still gives the same $N=4$ vector multiplet.
+In ten dimensions, the only fields with gauge charges are the gauge fields and gauginos. They reduce to an $\mathcal N=4$ vector multiplet, which contains a gauge field, 4 Weyl spinors and 6 scalars, all in the adjoint representation. At a general point the 16 multiplets of $U(1)^{16}$ join the 6 above, and the scalars of these 22 multiplets are the $22\cdot6=132$ moduli of \eqref{11.6.16}. For enhanced gauge symmetries that are not present in ten dimensions, supersymmetry still gives the same $\mathcal N=4$ vector multiplet.
 
-Compactification with $N=4$ supersymmetry cannot give the Standard Model, because the fermions must be in the adjoint representation of the gauge group. The adjoint representation is real, so by section~\ref{sec:11.4} left-handed and right-handed fermions would have the same charges, while the weak interactions act only on the left-handed ones. One gravitino is good, but 4 gravitinos are too many, as section 16.2 of Polchinski's book explains in detail. The same chapter shows that a relatively simple orbifold compactification reduces the symmetry to $N=1$ and gives a relatively realistic spectrum. Compactification on a curved space is another possibility.
+Compactification with $\mathcal N=4$ supersymmetry cannot give the Standard Model, because the fermions must be in the adjoint representation of the gauge group. The adjoint representation is real, so by section~\ref{sec:11.4} left-handed and right-handed fermions would have the same charges, while the weak interactions act only on the left-handed ones. One gravitino is good, but 4 gravitinos are too many, as section 16.2 of Polchinski's book explains in detail. The same chapter shows that a relatively simple orbifold compactification reduces the symmetry to $N=1$ and gives a relatively realistic spectrum. Compactification on a curved space is another possibility.
 
 \subsection*{Supersymmetry and BPS states}
 
@@ -2645,3 +2702,5 @@ with the integral along the world-line of the string{}, that is, along the curve
 In ten-dimensional non-compact spacetime the charge \eqref{11.6.31} is zero for a finite closed string{}, because $\oint\dif X^{M}=0$. It is non-zero for an infinitely long string, which is, for example, the limit of a wound string for $R\to\infty$. It is often useful to consider such a macroscopic string. Its total mass and total charge are clearly infinite, but the values per unit length are finite. In a compactification, the combination $P_{m}-Q_{m}$ is the right-moving gauge charge. The left-moving charges do not appear in the supersymmetry algebra.
 
 A natural question is whether the algebra \eqref{11.6.32} is now complete, and in fact it is not. Take a compactification to four dimensions at a general point in moduli space, where the gauge group is broken to $U(1)^{28}$. In grand unified theories, where the $U(1)$ of the Standard Model is embedded in a simple group, there are always magnetic monopoles, which arise from the quantization of topologically non-trivial classical solutions. String theory is not an ordinary grand unified theory, but it also has magnetic monopoles. Compactification of the heterotic string gives three kinds of gauge symmetries, those of the ten-dimensional gauge group, the Kaluza-Klein symmetries and the symmetries of the antisymmetric tensor{}, with $16+6+6=28$ gauge fields. Each kind has a corresponding monopole solution: the 't Hooft-Polyakov monopole, the Kaluza-Klein monopole and the $H$-monopole{}, which is a magnetic charge for the fields $B_{\mu m}$. Since the $T$-duality group $O(22,6,\mathds{Z})$ exchanges the various electric charges, it must also exchange the monopoles. The monopole charges appear in the supersymmetry algebra, and here it is again the right-moving charges that appear. The low-energy supergravity theory has a symmetry that exchanges electric and magnetic charges, so both must appear in the supersymmetry algebra in a symmetric way. We will discuss similar central charge terms at length in chapter~\hyperref[cha:13]{13}.
+
+\input{chapters/exercises11}

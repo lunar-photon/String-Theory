@@ -18,8 +18,8 @@ while the other $x^{\mu}$ for $\mu=0,\ldots,3$ are non-compact. This is toroidal
 \begin{equation*}
 	G_{MN}=
 	\left(\begin{array}{c|c}
-		\underbrace{G_{\mu\nu}}_{\text{metric}} & \underbrace{G_{\mu4}}_{\text{vector}}\\[14pt] \hline
-		\rule{0pt}{14pt}G_{4\nu} & \underbrace{G_{44}}_{\text{scalar}}
+		\underbrace{G_{\mu\nu}}_{\mathclap{\text{metric}}} & \underbrace{G_{\mu4}}_{\mathclap{\text{vector}}}\\[14pt] \hline
+		\rule{0pt}{14pt}G_{4\nu} & \underbrace{G_{44}}_{\mathclap{\text{scalar}}}
 	\end{array}\right) \:.
 \end{equation*}
 The names follow from the symmetry that is left. Because $x^4$ is periodic, only the 4-dimensional Lorentz transformations $x^{\prime\mu}=\Lambda^\mu{}_\nu x^\nu$ remain, and they do not act on the index 4,
@@ -35,7 +35,8 @@ We examine this for the more general case of $D=d+1$ spacetime dimensions, where
 	\dif s^{2}=G_{M N}^{D} \dif x^{M} \dif x^{N}=G_{\mu \nu} \dif x^{\mu} \dif x^{\nu}+G_{d d}(\dif x^{d}+A_{\mu} \dif x^{\mu})^{2} \:. \label{8.1.2}
 \end{equation}
 \begin{tcolorbox}[breakable]
-	\begin{remark}
+	\begin{proof}
+		Capital indices run over $M,N=0,\ldots,d$, Greek indices over $\mu,\nu=0,\ldots,d-1$, and the index $d$ is the compact direction. Expanding the square,
 		\begin{align*}
 			ds^2 &= G_{\mu\nu} \, dx^\mu dx^\nu + G_{dd} \left( dx^d dx^d + 2A_\mu dx^\mu dx^d + A_\mu A_\nu dx^\mu dx^\nu \right)\notag\\
 			&= (G_{\mu\nu} + G_{dd} A_\mu A_\nu) \, dx^\mu dx^\nu + 2 G_{dd} A_\mu \, dx^\mu dx^d + G_{dd} \, dx^d dx^d\\
@@ -51,7 +52,22 @@ We examine this for the more general case of $D=d+1$ spacetime dimensions, where
 				{\color{gray}d} & G_{dd} A_\mu & G_{dd} \cr
 			}
 		\end{equation*}
-	\end{remark}
+		With $A^\mu=G^{\mu\nu}A_\nu$, where $G^{\mu\nu}$ is the inverse of $G_{\mu\nu}$, the inverse of this matrix is
+		\begin{equation*}
+			G_D^{\mu\nu}=G^{\mu\nu} \:,\qquad G_D^{\mu d}=-A^\mu \:,\qquad G_D^{dd}=\frac1{G_{dd}}+A_\rho A^\rho \:,
+		\end{equation*}
+		since the four blocks of the product are
+		\begin{align*}
+			G^D_{\mu N}G_D^{N\rho}&=(G_{\mu\nu}+G_{dd}A_\mu A_\nu)G^{\nu\rho}-G_{dd}A_\mu A^\rho=\delta_\mu{}^\rho \:,\\
+			G^D_{\mu N}G_D^{Nd}&=-(G_{\mu\nu}+G_{dd}A_\mu A_\nu)A^\nu+G_{dd}A_\mu\Bigl(\frac1{G_{dd}}+A_\rho A^\rho\Bigr)=0 \:,\\
+			G^D_{dN}G_D^{N\rho}&=G_{dd}A_\nu G^{\nu\rho}-G_{dd}A^\rho=0 \:,\\
+			G^D_{dN}G_D^{Nd}&=-G_{dd}A_\nu A^\nu+G_{dd}\Bigl(\frac1{G_{dd}}+A_\rho A^\rho\Bigr)=1 \:.
+		\end{align*}
+		In the determinant we subtract $A_\mu$ times the last row from the row $\mu$, which leaves $(G_{\mu\nu},0)$ there, so
+		\begin{equation*}
+			G_D\equiv\det G^D_{MN}=G_{dd}\,\det G_{\mu\nu} \:.
+		\end{equation*}
+	\end{proof}
 \end{tcolorbox}
 \noindent Here $G_{M N}^{D}$ is the metric of the entire $D$-dimensional spacetime. Its non-compact components are not equal to $G_{\mu\nu}$, $G_{\mu \nu} \neq G_{\mu \nu}^{D} $, and in the $d$-dimensional action we raise and lower indices with $G_{\mu \nu} $. For now, we allow $G_{\mu \nu}, G_{d d}$ and $A_{\mu}$ to depend only on the non-compact coordinates $x^{\mu}$. Then \eqref{8.1.2} is the most general metric that is invariant under translations of $x^{d}$, because it contains as many functions as $G^D_{MN}$ has components, $\frac12d(d+1)+d+1=\frac12D(D+1)$.
 
@@ -103,7 +119,7 @@ For $A_\mu\neq0$, the momentum couples the modes to the gauge field, and \eqref{
 \end{equation*}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		With $G_{dd}=1$, the metric \eqref{8.1.2} and its inverse are
+		With $G_{dd}=1$, the metric \eqref{8.1.2} and its inverse, from the box below \eqref{8.1.2}, are
 		\begin{align*}
 			G^D_{MN} &=
 			\begin{pmatrix}
@@ -130,7 +146,11 @@ For $A_\mu\neq0$, the momentum couples the modes to the gauge field, and \eqref{
 			&= (\mathcal{D}_\mu \phi_n)^*\, \mathcal{D}^\mu \phi_n
 			+ p^2_d\,\phi_n^*\phi_n \:.
 		\end{align*}
-		The variation with respect to $\phi_n^*$ gives, with $p_d=n/R$,
+		The determinant is $\det G_{\mu\nu}$, so the action is $-\int\dif^Dx\,(-\det G_{\mu\nu})^{1/2}\bigl[(\mathcal D_\mu\phi_n)^*\mathcal D^\mu\phi_n+p_d^2\phi_n^*\phi_n\bigr]$. Its variation, integrated by parts, is
+		\begin{equation*}
+			\delta_{\phi^*}S=\int\dif^Dx\,(-\det G_{\mu\nu})^{1/2}\,\delta\phi_n^*\,\bigl(\mathcal D_\mu\mathcal D^\mu-p_d^2\bigr)\phi_n \:,
+		\end{equation*}
+		where $\mathcal D_\mu$ includes the Christoffel symbol of $G_{\mu\nu}$ on a vector. It vanishes for all $\delta\phi_n^*$ if, with $p_d=n/R$,
 		\begin{equation*}
 			\mathcal D_\mu\mathcal D^\mu\phi_n=\frac{n^2}{R^2}\,\phi_n \:.
 		\end{equation*}
@@ -143,7 +163,53 @@ At low energies only the massless fields remain, which are $G_{\mu\nu}$, $A_\mu$
 \end{equation}
 where $\bm{R}$ is constructed with $G_{M N}^{D}$, and $\bm{R}_{d}$ is constructed with $G_{\mu \nu} $.\begin{tcolorbox}[breakable]
 	\begin{proof}
-			With $y=x^d$ and $g_{\mu\nu}=G_{\mu\nu}$, the metric \eqref{8.1.2} is
+		\textit{Components.} Here $G_{dd}=\me^{2\sigma}$ and $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$. Both sides of \eqref{8.1.8} are scalars under $x^\mu$ reparameterizations and \eqref{8.1.3}, so it is enough to verify it at one point $x_0$, in coordinates chosen for that point. We take $\partial_\rho G_{\mu\nu}(x_0)=0$ (normal coordinates). In \eqref{8.1.4} we take $\lambda$ with $\partial_\mu\lambda(x_0)=A_\mu(x_0)$ and $\partial_\mu\partial_\nu\lambda(x_0)=\frac12(\partial_\mu A_\nu+\partial_\nu A_\mu)(x_0)$, so that
+		\begin{equation*}
+			A_\mu(x_0)=0 \:,\qquad \partial_\mu A_\nu(x_0)=\frac12F_{\mu\nu}(x_0) \:.
+		\end{equation*}
+		A term with two undifferentiated factors of $A$ therefore vanishes at $x_0$ together with its first derivative, and we drop it. Since nothing depends on $x^d$, the Christoffel symbols with lower first index, $\Gamma_{M,NP}=\frac12(\partial_NG^D_{MP}+\partial_PG^D_{MN}-\partial_MG^D_{NP})$, are
+		\begin{align*}
+			\Gamma_{\rho,dd}&=-\frac12\partial_\rho\me^{2\sigma} \:,\qquad \Gamma_{d,\mu d}=\frac12\partial_\mu\me^{2\sigma} \:,\qquad\Gamma_{d,dd}=0 \:,\\
+			\Gamma_{\rho,\mu d}&=\frac12\me^{2\sigma}F_{\mu\rho}+\frac12\bigl(A_\rho\partial_\mu-A_\mu\partial_\rho\bigr)\me^{2\sigma} \:,\\
+			\Gamma_{d,\mu\nu}&=\frac12\bigl[\partial_\mu(\me^{2\sigma}A_\nu)+\partial_\nu(\me^{2\sigma}A_\mu)\bigr] \:,\\
+			\Gamma_{\rho,\mu\nu}&=\gamma_{\rho,\mu\nu}+\frac12\me^{2\sigma}\bigl[A_\mu F_{\nu\rho}+A_\nu F_{\mu\rho}+A_\rho(\partial_\mu A_\nu+\partial_\nu A_\mu)\bigr] \:,
+		\end{align*}
+		where $\gamma$ is the Christoffel symbol of $G_{\mu\nu}$. We raise the first index with the inverse metric of the box below \eqref{8.1.2}, with $F_\mu{}^\lambda=G^{\lambda\rho}F_{\mu\rho}$:
+		\begin{align*}
+			\Gamma^\lambda_{dd}&=-\me^{2\sigma}\partial^\lambda\sigma \:,&
+			\Gamma^\lambda_{\mu d}&=\frac12\me^{2\sigma}F_\mu{}^\lambda-\frac12A_\mu\partial^\lambda\me^{2\sigma} \:,\\
+			\Gamma^d_{dd}&=\me^{2\sigma}A^\rho\partial_\rho\sigma \:,&
+			\Gamma^d_{\mu d}&=\partial_\mu\sigma-\frac12\me^{2\sigma}A^\rho F_{\mu\rho} \:,\\
+			\Gamma^\lambda_{\mu\nu}&=\gamma^\lambda_{\mu\nu}+\frac12\me^{2\sigma}(A_\mu F_\nu{}^\lambda+A_\nu F_\mu{}^\lambda) \:,&
+			\Gamma^d_{\mu\nu}&=\frac12(\nabla_\mu A_\nu+\nabla_\nu A_\mu)+A_\nu\partial_\mu\sigma+A_\mu\partial_\nu\sigma \:.
+		\end{align*}
+		In $\Gamma^\lambda_{\mu\nu}$ the terms $A^\lambda(\partial_\mu A_\nu+\partial_\nu A_\mu)$ from the two parts of the inverse metric cancel. The Ricci tensor is
+		\begin{equation*}
+			\bm R_{NP}=\partial_M\Gamma^M_{NP}-\partial_P\Gamma^M_{MN}+\Gamma^M_{MQ}\Gamma^Q_{NP}-\Gamma^M_{PQ}\Gamma^Q_{MN} \:,\qquad \Gamma^M_{M\mu}=\gamma^\lambda_{\lambda\mu}+\partial_\mu\sigma \:,\quad\Gamma^M_{Md}=0 \:,
+		\end{equation*}
+		where the trace is $\partial_\mu\ln(-G_D)^{1/2}$. At $x_0$, $\Gamma^\lambda_{\mu\nu}$, $\Gamma^d_{\mu\nu}$ and $\Gamma^d_{dd}$ vanish, while $\Gamma^\lambda_{\mu d}=\frac12\me^{2\sigma}F_\mu{}^\lambda$ and $\Gamma^d_{\mu d}=\partial_\mu\sigma$. With $F_\rho{}^\lambda F_\lambda{}^\rho=-F_{\mu\nu}F^{\mu\nu}$,
+		\begin{align*}
+			\bm R_{dd}&=\partial_\lambda\Gamma^\lambda_{dd}+\Gamma^M_{M\lambda}\Gamma^\lambda_{dd}-\Gamma^\lambda_{d\rho}\Gamma^\rho_{\lambda d}-2\,\Gamma^\lambda_{dd}\Gamma^d_{\lambda d}\\
+			&=-\frac12\nabla^2\me^{2\sigma}-\me^{2\sigma}(\partial\sigma)^2+\frac14\me^{4\sigma}F_{\mu\nu}F^{\mu\nu}+2\,\me^{2\sigma}(\partial\sigma)^2\\
+			&\eqs{1}-\me^{\sigma}\nabla^2\me^\sigma+\frac14\me^{4\sigma}F_{\mu\nu}F^{\mu\nu} \:.
+		\end{align*}
+		At (1), $\frac12\nabla^2\me^{2\sigma}=\me^\sigma\nabla^2\me^\sigma+\me^{2\sigma}(\partial\sigma)^2$. In $\bm R_{\mu\nu}$ the only products of Christoffel symbols at $x_0$ are $-\Gamma^d_{\nu d}\Gamma^d_{d\mu}$, and
+		\begin{align*}
+			\partial_\lambda\Gamma^\lambda_{\mu\nu}&=\partial_\lambda\gamma^\lambda_{\mu\nu}+\frac14\me^{2\sigma}(F_{\lambda\mu}F_\nu{}^\lambda+F_{\lambda\nu}F_\mu{}^\lambda)=\partial_\lambda\gamma^\lambda_{\mu\nu}-\frac12\me^{2\sigma}F_{\mu\lambda}F_\nu{}^\lambda \:,\\
+			\bm R_{\mu\nu}&=\partial_\lambda\Gamma^\lambda_{\mu\nu}-\partial_\nu(\gamma^\lambda_{\lambda\mu}+\partial_\mu\sigma)-\partial_\mu\sigma\,\partial_\nu\sigma\\
+			&=(\bm R_d)_{\mu\nu}-\nabla_\mu\partial_\nu\sigma-\partial_\mu\sigma\,\partial_\nu\sigma-\frac12\me^{2\sigma}F_{\mu\lambda}F_\nu{}^\lambda \:.
+		\end{align*}
+		At $x_0$ the inverse metric is block diagonal, so $\bm R=G^{\mu\nu}\bm R_{\mu\nu}+\me^{-2\sigma}\bm R_{dd}$ with
+		\begin{align*}
+			G^{\mu\nu}\bm R_{\mu\nu}&=\bm R_d-\underbrace{\bigl[\nabla^2\sigma+(\partial\sigma)^2\bigr]}_{\mathclap{\me^{-\sigma}\nabla^2\me^\sigma}}-\frac12\me^{2\sigma}F_{\mu\nu}F^{\mu\nu} \:,\\
+			\me^{-2\sigma}\bm R_{dd}&=-\me^{-\sigma}\nabla^2\me^\sigma+\frac14\me^{2\sigma}F_{\mu\nu}F^{\mu\nu} \:.
+		\end{align*}
+		The sum is
+		\begin{equation*}
+			\bm R=\bm R_d-2\me^{-\sigma}\nabla^2\me^\sigma-\frac14\me^{2\sigma}F_{\mu\nu}F^{\mu\nu} \:.
+		\end{equation*}
+
+		\textit{With forms and an orthonormal frame.} With $y=x^d$ and $g_{\mu\nu}=G_{\mu\nu}$, the metric \eqref{8.1.2} is
 			\begin{equation}
 				ds_D^2 = g_{\mu\nu}(x) \, dx^\mu dx^\nu + e^{2\sigma(x)} \big( dy + A_\mu(x) \, dx^\mu \big)^2
 			\end{equation}
@@ -231,12 +297,8 @@ where $\bm{R}$ is constructed with $G_{M N}^{D}$, and $\bm{R}_{d}$ is constructe
 			\begin{equation}
 				\hat{\Omega}^a_{\ b} = \omega^a_{\ b} - \frac{1}{2} e^\sigma F^a_{\ b} E^{\hat{d}} \implies \hat{\Omega}_{ab} = \omega_{ab} - \frac{1}{2} e^\sigma F_{ab} E^{\hat{d}}
 			\end{equation}
-	\end{proof}
-\end{tcolorbox}
-\noindent The connection contains the field strength $F_{ab}$, so the curvature contains $F$ to second order, even if the $d$-dimensional metric is flat.
-\begin{tcolorbox}[breakable]
-	\begin{proof}
-			The curvature 2-forms $\hat{\Theta}_{AB}$ follow from Cartan's second structure equation,
+
+			The connection contains the field strength $F_{ab}$, so the curvature contains $F$ to second order, even if the $d$-dimensional metric is flat. The curvature 2-forms $\hat{\Theta}_{AB}$ follow from Cartan's second structure equation,
 			\begin{equation}
 				\hat{\Theta}_{AB} = d\hat{\Omega}_{AB} + \hat{\Omega}_{AC} \wedge \hat{\Omega}^C_{\ B}
 			\end{equation}
@@ -301,12 +363,8 @@ where $\bm{R}$ is constructed with $G_{M N}^{D}$, and $\bm{R}_{d}$ is constructe
 			\begin{equation} \label{eq:Rmixed}
 				\hat{R}_{a\hat{d}b\hat{d}} = -\nabla_b \nabla_a \sigma - \partial_a \sigma \partial_b \sigma + \frac{1}{4} e^{2\sigma} F_{ac} F_b^{\ c}
 			\end{equation}
-	\end{proof}
-\end{tcolorbox}
-\noindent The trace needs only these two components, because $\hat R_{\hat d\hat d\hat d\hat d}=0$ and $\eta^{a\hat d}=0$.
-\begin{tcolorbox}[breakable]
-	\begin{proof}
-			The $D$-dimensional Ricci scalar is the trace of the Riemann tensor over all indices,
+
+			The trace needs only these two components, because $\hat R_{\hat d\hat d\hat d\hat d}=0$ and $\eta^{a\hat d}=0$. The $D$-dimensional Ricci scalar is the trace of the Riemann tensor over all indices,
 			\begin{equation}
 				\hat{R} = \eta^{ac}\eta^{bd} \hat{R}_{abcd} + 2 \eta^{ab} \hat{R}_{a\hat{d}b\hat{d}}= \hat{R}^{(d)} + 2 \eta^{ab}\eta^{\hat{d}\hat{d}} \hat{R}_{a\hat{d}b\hat{d}} \equiv \hat{R}^{(d)} + 2 \hat{R}_{a\hat{d}}^{\ \ \ \ a\hat{d}}
 			\end{equation}
@@ -360,7 +418,7 @@ where $\bm{R}$ is constructed with $G_{M N}^{D}$, and $\bm{R}_{d}$ is constructe
 which gives the kinetic terms for all massless fields. Here $G_{d}$ is the determinant of $G_{\mu \nu}$, and $\Phi_{d}=\Phi-\sigma / 2$ is the effective $d$-dimensional dilaton.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		The determinant of \eqref{8.1.2} is $G_D=\me^{2\sigma}G_d$, so $(-G_D)^{1/2}=\me^\sigma(-G_d)^{1/2}$, and $\int\dif x^d=2\pi R$. In the term of \eqref{8.1.8} with $\nabla^2\me^\sigma$ we integrate by parts:
+		The determinant of \eqref{8.1.2} is $G_D=\me^{2\sigma}G_d$, so $(-G_D)^{1/2}=\me^\sigma(-G_d)^{1/2}$, and $\int\dif x^d=2\pi R$. Since $\partial_d\Phi=0$, the inverse metric gives $G_D^{MN}\partial_M\Phi\,\partial_N\Phi=G^{\mu\nu}\partial_\mu\Phi\,\partial_\nu\Phi$. In the term of \eqref{8.1.8} with $\nabla^2\me^\sigma$ we integrate by parts:
 		\begin{align*}
 			-2\int\dif^dx\,(-G_d)^{1/2}\,\me^{-2\Phi+\sigma}\,\me^{-\sigma}\nabla^2\me^\sigma
 			&=2\int\dif^dx\,(-G_d)^{1/2}\,\partial_\mu\me^{-2\Phi}\,\partial^\mu\me^\sigma\\
@@ -379,6 +437,20 @@ which gives the kinetic terms for all massless fields. Here $G_{d}$ is the deter
 	\end{proof}
 \end{tcolorbox}
 \noindent The last term is the Maxwell action, obtained from gravity alone. There is no term without derivatives, because a circle has no curvature, whatever its size. The apparently wrong sign of the dilaton kinetic term has no physical meaning, because the dilaton mixes with the trace of the metric. The Weyl transformation \eqref{3.7.25} removes this mixing, and the kinetic term then has the correct sign.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We apply \eqref{3.7.22} to \eqref{8.1.9} in $d$ dimensions, with $\tilde G_{\mu\nu}=\me^{2\omega}G_{\mu\nu}$, $\omega=-2\tilde\Phi/(d-2)$ and $\tilde\Phi=\Phi_d-\Phi_0$. A term with $k$ inverse metrics acquires the factor
+		\begin{align*}
+			(-G_d)^{1/2}\,\me^{-2\Phi_d}\,(G^{\cdot\cdot})^k&=(-\tilde G_d)^{1/2}\,\me^{-2\Phi_0}\,\me^{-d\omega-2\tilde\Phi+2k\omega}\,(\tilde G^{\cdot\cdot})^k\\
+			&=(-\tilde G_d)^{1/2}\,\me^{-2\Phi_0}\,\me^{2(k-1)\omega}\,(\tilde G^{\cdot\cdot})^k \:.
+		\end{align*}
+		The kinetic term of $\sigma$ has $k=1$, and $F_{\mu\nu}F^{\mu\nu}$ has $k=2$. The curvature and the dilaton combine as in the box below \eqref{3.7.25}, so
+		\begin{equation*}
+			\bm S_1=\frac1{2\kappa_d^2}\int\dif^dx\,(-\tilde G_d)^{1/2}\Bigl[\tilde{\bm R}_d-\partial_\mu\sigma\,\tilde\partial^\mu\sigma-\frac4{d-2}\,\partial_\mu\tilde\Phi\,\tilde\partial^\mu\tilde\Phi-\frac14\me^{2\sigma-4\tilde\Phi/(d-2)}\,F_{\mu\nu}\tilde F^{\mu\nu}\Bigr] \:,
+		\end{equation*}
+		where $1/2\kappa_d^2=\pi R\,\me^{-2\Phi_0}/\kappa_0^2$, and $\tilde\partial^\mu$ and $\tilde F^{\mu\nu}$ have their indices raised with $\tilde G^{\mu\nu}$. The kinetic term of $\tilde\Phi$ now has the same sign as that of $\sigma$.
+	\end{proof}
+\end{tcolorbox}
 
 The field equations do not determine the radius of the compact dimension. A flat metric and a constant dilaton are a solution for any values of $\Phi$ and $\sigma $. The length of the circle is $2\pi\rho$ with $\rho=R\me^\sigma$, so solutions with different $R$ and $\sigma$ but the same $\rho$ are physically equivalent. In other words, $\Phi$ and $\sigma$ have no potential, so these fields must be massless, much like Goldstone bosons. Their different values label degenerate configurations (or states of the quantum theory), and a state in which the fields vary slowly has energy only from the gradient. The difference from the Goldstone phenomenon is that no symmetry relates the degenerate states to each other, and the masses $|n|/\rho$, for example, are different for each radius.
 
@@ -427,6 +499,10 @@ where $2 \pi \rho$ is the volume of the compact dimension.
 		\begin{equation*}
 			\frac1{\kappa_d^2}=\frac{2\pi R\,\me^{\sigma-2\Phi}}{\kappa_0^2}=\frac{2\pi\rho}{\kappa^2} \:.
 		\end{equation*}
+		For $d=4$ the gravitational coupling is $\kappa_4^2=8\pi G_{\mathrm N}=8\pi\ell_{\mathrm P}^2$, as in \eqref{3.7.26}, and $g_4^2=4\pi\alpha$. Then \eqref{8.1.11} gives
+		\begin{equation*}
+			\rho=\frac{\sqrt2\,\kappa_4}{g_4}=\frac{2\,\ell_{\mathrm P}}{\sqrt\alpha}\approx23\,\ell_{\mathrm P} \:.
+		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
 \noindent On a larger circle, gravity is weaker in $d$ dimensions, because the field of a mass spreads over the circle. By \eqref{8.1.11}, the masses of the tower are
@@ -464,26 +540,32 @@ Here we have defined
 		\sqrt{-G_D} e^{-2\Phi} = (e^\sigma \sqrt{-G_d}) (e^{-2\Phi_d} e^{-\sigma}) = \sqrt{-G_d} e^{-2\Phi_d} \, .
 	\end{equation}
 	
-	The inverse metric $\tilde{G}^{MN}$ has the components $\tilde{G}^{\mu\nu} = G^{\mu\nu}$, $\tilde{G}^{\mu d} = -A^\mu$, and $\tilde{G}^{dd} = e^{-2\sigma} + A_\alpha A^\alpha$. Since $\partial_d = 0$ on the fields and $H_{MNL}$ is totally antisymmetric, the non-zero components are $H_{\mu\nu\lambda}$ and $H_{d\mu\nu} = \partial_\mu B_{\nu d} - \partial_\nu B_{\mu d}$. We insert them into $H_D^2 = H_{MNL} H_{PQR} \tilde{G}^{MP} \tilde{G}^{NQ} \tilde{G}^{LR}$ and order the terms by the number of indices $d$. The last term below has one index $d$ on each $H$, contracted with two factors of $\tilde G^{\mu d}$:
+	The inverse metric $\tilde{G}^{MN}$ has the components $\tilde{G}^{\mu\nu} = G^{\mu\nu}$, $\tilde{G}^{\mu d} = -A^\mu$, and $\tilde{G}^{dd} = e^{-2\sigma} + A_\alpha A^\alpha$. Since $\partial_d = 0$ on the fields and $H_{MNL}$ is totally antisymmetric, the non-zero components are
+	\begin{equation*}
+		H_{\mu\nu\lambda}=\partial_\mu B_{\nu\lambda}+\partial_\nu B_{\lambda\mu}+\partial_\lambda B_{\mu\nu} \:,\qquad H_{d\mu\nu} = \partial_\mu B_{\nu d} - \partial_\nu B_{\mu d} \:.
+	\end{equation*}
+	The inverse metric factorizes into triangular and diagonal matrices,
+	\begin{equation*}
+		\tilde G^{MN}=\underbrace{\begin{pmatrix}\delta^\mu{}_\kappa&0\\-A_\kappa&1\end{pmatrix}}_{\mathclap{L^M{}_a}}
+		\begin{pmatrix}G^{\kappa\lambda}&0\\0&\me^{-2\sigma}\end{pmatrix}
+		\underbrace{\begin{pmatrix}\delta^\nu{}_\lambda&-A_\lambda\\0&1\end{pmatrix}}_{\mathclap{(L^T)_b{}^N}} \:,\qquad
+		L^M{}_\mu=\delta^M_\mu-A_\mu\delta^M_d \:,\quad L^M{}_d=\delta^M_d \:.
+	\end{equation*}
+	We give the matrices $L$ to the three indices of $H$, $\hat H_{abc}=L^M{}_a L^N{}_b L^L{}_c H_{MNL}$, so that $H_D^2$ is the contraction of $\hat H$ with itself by the block diagonal matrix in the middle. A term of $\hat H$ with two factors of $A$ contains $H_{dd\,\cdot}=0$. Hence $\hat H_{d\mu\nu}=H_{d\mu\nu}$, and
+	\begin{align*}
+		\hat H_{\mu\nu\lambda}&=H_{\mu\nu\lambda}-A_\mu H_{d\nu\lambda}-A_\nu H_{\mu d\lambda}-A_\lambda H_{\mu\nu d}\\
+		&=H_{\mu\nu\lambda}-A_\mu H_{d\nu\lambda}-A_\nu H_{d\lambda\mu}-A_\lambda H_{d\mu\nu}=\tilde H_{\mu\nu\lambda} \:,
+	\end{align*}
+	which is \eqref{8.1.14}. The index $d$ can take any of the three places of $\hat H_{abc}$, so
+	\begin{equation*}
+		H_D^2 = \tilde{H}_{\mu\nu\lambda} \tilde{H}^{\mu\nu\lambda} + 3 e^{-2\sigma} H_{d\mu\nu} H_d^{\mu\nu} \, .
+	\end{equation*}
+	In terms of $H_{\mu\nu\lambda}$, with indices raised by $G^{\mu\nu}$, the same expression is
 	\begin{equation}
 		H_D^2 = H_{\mu\nu\lambda} H^{\mu\nu\lambda} - 6 A^\lambda H_{\mu\nu\lambda} H_d^{\mu\nu} + 3 (e^{-2\sigma} + A^2) H_{d\mu\nu} H_d^{\mu\nu} - 6 A^\mu A^\nu H_{d\mu\lambda} H_{d\nu}^{\ \ \lambda} \, .
 		\label{eq:raw_kinetic}
 	\end{equation}
-	
-	The field strength \eqref{8.1.14} is
-	\begin{equation}
-		\tilde{H}_{\mu\nu\lambda} = H_{\mu\nu\lambda} - 3 A_{[\mu} H_{d|\nu\lambda]} = H_{\mu\nu\lambda} - A_\mu H_{d\nu\lambda} - A_\nu H_{d\lambda\mu} - A_\lambda H_{d\mu\nu} \, .
-	\end{equation}
-	Its square contains the same terms with $A_\mu$:
-	\begin{equation}
-		\tilde{H}_{\mu\nu\lambda} \tilde{H}^{\mu\nu\lambda} = H_{\mu\nu\lambda} H^{\mu\nu\lambda} - 6 A^\lambda H_{\mu\nu\lambda} H_d^{\mu\nu} + 3 A^2 H_{d\mu\nu} H_d^{\mu\nu} - 6 A^\mu A^\nu H_{d\mu\lambda} H_{d\nu}^{\ \ \lambda} \, .
-	\end{equation}
-	
-	The difference from \eqref{eq:raw_kinetic} is only the term with $e^{-2\sigma}$, so
-	\begin{equation}
-		H_D^2 = \tilde{H}_{\mu\nu\lambda} \tilde{H}^{\mu\nu\lambda} + 3 e^{-2\sigma} H_{d\mu\nu} H_d^{\mu\nu} \, .
-	\end{equation}
-	
+
 	With $\int_0^{2\pi R} dx^d = 2\pi R$, the action is
 	\begin{align}
 		S_2 &= -\frac{1}{24\kappa_0^2} \int d^D x \sqrt{-G_D} e^{-2\Phi} H_{MNL} H^{MNL} \nonumber \\
@@ -502,18 +584,47 @@ The Chern-Simons term is needed because the translation of $x^d$ in \eqref{8.1.3
 	B_{\nu \lambda}^{\prime}=B_{\nu \lambda}-\lambda H_{d \nu \lambda} \:. \label{8.1.15}
 \end{equation}
 \begin{tcolorbox}[breakable]
-	\begin{remark}
-		The inverse metric, whose off-diagonal components are the source of the Chern-Simons term, is
+	\begin{proof}
+		The inverse metric, whose off-diagonal components are the source of the Chern-Simons term, is by the box below \eqref{8.1.2}
 		\begin{equation}
 		g^{MN}=\begin{bmatrix}
 			g^{\mu \nu} & -A^{\mu} \\
 			-A^{\nu} & g_{\mu \nu} A^{\mu} A^{\nu}+\me^{-2 \sigma}
 		\end{bmatrix}	 \:. \tag{8.1.16}\label{8.1.16}
 		\end{equation}
-	\end{remark}
+		For the invariance we write $A'_\mu=B_{d\mu}$, so that $H_{d\mu\nu}=-(\partial_\mu A'_\nu-\partial_\nu A'_\mu)$. Under \eqref{8.1.3} we have $\partial x^d/\partial x'^\mu=-\partial_\mu\lambda$, and the tensor law $B'_{MN}=\partial'_Mx^P\,\partial'_Nx^Q\,B_{PQ}$ gives
+		\begin{equation*}
+			B'_{d\mu}=B_{d\mu} \:,\qquad B'_{\mu\nu}=B_{\mu\nu}-\partial_\mu\lambda\,B_{d\nu}+\partial_\nu\lambda\,B_{d\mu} \:.
+		\end{equation*}
+		We follow this by \eqref{3.7.7} with $\zeta_\nu=\lambda B_{d\nu}$, $\zeta_d=0$, which leaves $B_{d\mu}$ unchanged and adds $\partial_\mu(\lambda B_{d\nu})-\partial_\nu(\lambda B_{d\mu})$ to $B'_{\mu\nu}$. The sum is
+		\begin{equation*}
+			B_{\mu\nu}+\lambda\,(\partial_\mu B_{d\nu}-\partial_\nu B_{d\mu})=B_{\mu\nu}-\lambda H_{d\mu\nu} \:,
+		\end{equation*}
+		which is \eqref{8.1.15}. The field strength $H_{d\mu\nu}$ does not change. Its cyclic derivative $\partial_\mu H_{d\nu\lambda}+\text{cyclic}$ vanishes, because $H_{d\mu\nu}$ is a curl, so
+		\begin{align*}
+			H'_{\mu\nu\lambda}&=H_{\mu\nu\lambda}-\bigl[\partial_\mu(\lambda H_{d\nu\lambda})+\text{cyclic}\bigr]
+			=H_{\mu\nu\lambda}-\bigl[\partial_\mu\lambda\,H_{d\nu\lambda}+\text{cyclic}\bigr] \:,\\
+			\tilde H'_{\mu\nu\lambda}&=H'_{\mu\nu\lambda}-\bigl[(A_\mu-\partial_\mu\lambda)H_{d\nu\lambda}+\text{cyclic}\bigr]
+			=H_{\mu\nu\lambda}-\bigl[A_\mu H_{d\nu\lambda}+\text{cyclic}\bigr]=\tilde H_{\mu\nu\lambda} \:.
+		\end{align*}
+		With forms, let $H_{d\textit{2}}=\frac12H_{d\mu\nu}\,\dif x^\mu\wedge\dif x^\nu$, so that $\dif H_{d\textit{2}}=0$ and $\tilde H_{\textit{3}}=\dif B_{\textit{2}}-A_{\textit{1}}\wedge H_{d\textit{2}}$. Then
+		\begin{equation*}
+			\tilde H'_{\textit{3}}=\dif(B_{\textit{2}}-\lambda H_{d\textit{2}})-(A_{\textit{1}}-\dif\lambda)\wedge H_{d\textit{2}}=\tilde H_{\textit{3}} \:.
+		\end{equation*}
+	\end{proof}
 \end{tcolorbox}
 
 Unlike in the Kaluza-Klein case, $B_{M N}$ has no minimal coupling to other fields, so in field theory no field carries charge under the antisymmetric tensor gauge symmetry. In string theory this is different. The worldsheet action \eqref{3.7.6} contains $B_{MN}$ itself and not only its field strength. A string that is wound around $x^d$ looks like a particle in $d$ dimensions, and it couples to $B_{d\mu}$ as a charged particle couples to its gauge field.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Take a flat worldsheet with $\epsilon^{12}=1$ and a string wound $w$ times that moves rigidly, $X^d=wR\sigma^1$ and $X^\mu=X^\mu(\sigma^2)$. In the $B$ term of \eqref{3.7.6} $\partial_1X^M$ is non-zero for $M=d$ and $\partial_2X^N$ for $N=\mu$, so $B_{\mu\nu}$ drops out:
+		\begin{align*}
+			\epsilon^{ab}B_{MN}\,\partial_aX^M\partial_bX^N&=2B_{MN}\,\partial_1X^M\partial_2X^N=2wR\,B_{d\mu}\,\partial_2X^\mu \:,\\
+			\frac{\mi}{4\pi\alpha'}\int_0^{2\pi}\dif\sigma^1\int\dif\sigma^2\:2wR\,B_{d\mu}\,\partial_2X^\mu&=\mi\,\frac{wR}{\alpha'}\int B_{d\mu}\,\dif X^\mu \:.
+		\end{align*}
+		This is the term in the action of a particle whose charge under $B_{d\mu}$ has the magnitude $|w|R/\alpha'=2\pi R|w|\cdot1/2\pi\alpha'$, the length of the string times its tension.
+	\end{proof}
+\end{tcolorbox}
 
 \section{\texorpdfstring{Toroidal Compactification in CFT}{8.2 Toroidal Compactification in CFT}} \label{sec:8.2}
 
@@ -560,12 +671,19 @@ The total Noether momentum is
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		In \eqref{8.2.4} only $m=0$ has a residue. With $\oint\dif z/z=2\pi\mi$ and $\oint\dif\bar z/\bar z=-2\pi\mi$,
+		On a circle $z=r\me^{\mi\theta}$, traversed counterclockwise, $\oint\dif z\,z^{-m-1}=\mi r^{-m}\int_0^{2\pi}\dif\theta\,\me^{-\mi m\theta}=2\pi\mi\,\delta_{m,0}$. The only term of the sum in \eqref{8.2.4} with a residue is therefore $m=0$,
 		\begin{equation*}
-			\oint\dif z\:\partial X=2\pi\Bigl(\frac{\alpha'}2\Bigr)^{1/2}\alpha_0 \:,\qquad
+			\oint\dif z\:\partial X=-\mi\Bigl(\frac{\alpha'}2\Bigr)^{1/2}\sum_m\alpha_m\oint\frac{\dif z}{z^{m+1}}=2\pi\Bigl(\frac{\alpha'}2\Bigr)^{1/2}\alpha_0 \:,
+		\end{equation*}
+		and likewise, with $\oint\dif\bar z\,\bar z^{-m-1}=-2\pi\mi\,\delta_{m,0}$,
+		\begin{equation*}
 			\oint\dif\bar z\:\bar\partial X=-2\pi\Bigl(\frac{\alpha'}2\Bigr)^{1/2}\tilde\alpha_0 \:.
 		\end{equation*}
-		The sum and the difference are
+		Multiplying \eqref{8.2.4} by $z^m$ before the integration picks out the other modes in the same way,
+		\begin{equation*}
+			\alpha_m=\Bigl(\frac2{\alpha'}\Bigr)^{1/2}\oint\frac{\dif z}{2\pi}\:z^m\,\partial X(z) \:.
+		\end{equation*}
+		The change of $X$ once around the string is $\oint\dif X$. For the momentum, the translation current \eqref{2.3.13} has the components $j=\mi\partial X/\alpha'$ and $\tilde\jmath=\mi\bar\partial X/\alpha'$, and its charge, normalized as in \eqref{2.3.10}, is $p=\oint(j\,\dif z-\tilde\jmath\,\dif\bar z)/2\pi\mi$. The sum and the difference of the two integrals are
 		\begin{align*}
 			\oint(\dif z\:\partial X+\dif\bar z\:\bar\partial X)&=2\pi\Bigl(\frac{\alpha'}2\Bigr)^{1/2}(\alpha_0-\tilde\alpha_0) \:,\\
 			\frac1{2\pi\alpha'}\oint(\dif z\:\partial X-\dif\bar z\:\bar\partial X)&=(2\alpha')^{-1/2}(\alpha_0+\tilde\alpha_0) \:.
@@ -585,8 +703,20 @@ The Virasoro generators are
 	\begin{align}
 		L_{0}&=\frac{\alpha^{\prime} p_{L}^{2}}{4}+\sum_{n=1}^{\infty} \alpha_{-n} \alpha_{n} \:, \label{8.2.8a} \\
 		\tilde{L}_{0}&=\frac{\alpha^{\prime} p_{R}^{2}}{4}+\sum_{n=1}^{\infty} \tilde{\alpha}_{-n} \tilde{\alpha}_{n} \:. \label{8.2.8b}
-	\end{align}		 				
+	\end{align}
 \end{subequations}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We insert \eqref{8.2.4} into $T(z)=-(1/\alpha')\typecolon\partial X\partial X\typecolon$ and take the Laurent coefficient:
+		\begin{align*}
+			T(z)&=\frac12\sum_{m,k}\frac{\typecolon\alpha_m\alpha_k\typecolon}{z^{m+k+2}} \:,\\
+			L_0&=\oint\frac{\dif z}{2\pi\mi}\,z\,T(z)=\frac12\sum_{m,k}\typecolon\alpha_m\alpha_k\typecolon\oint\frac{\dif z}{2\pi\mi}\,\frac1{z^{m+k+1}}\\
+			&=\frac12\sum_m\typecolon\alpha_m\alpha_{-m}\typecolon
+			=\frac{\alpha_0^2}2+\sum_{n=1}^\infty\alpha_{-n}\alpha_n \:.
+		\end{align*}
+		The residue is non-zero only for $k=-m$. By \eqref{8.2.7a}, $\alpha_0^2/2=\alpha'p_L^2/4$, and $\tilde L_0$ follows in the same way from $\bar\partial X$ and \eqref{8.2.7b}.
+	\end{proof}
+\end{tcolorbox}
 
 Let $N$ and $\tilde N$ be the levels of the oscillators. The sum and the difference of the generators are
 \begin{align*}
@@ -604,6 +734,24 @@ The partition function for $X$ is
 	&\quad =|\eta(\tau)|^{-2} \sum_{n, w=-\infty}^{\infty} q^{\alpha^{\prime} p_{L}^{2} / 4} \bar{q}^{\alpha^{\prime} p_{R}^{2} / 4} \nonumber \\
 	&\quad =|\eta(\tau)|^{-2} \sum_{n, w=-\infty}^{\infty} \exp \left[-\pi \tau_{2}\left(\frac{\alpha^{\prime} n^{2}}{R^{2}}+\frac{w^{2} R^{2}}{\alpha^{\prime}}\right)+2 \pi \mi \tau_{1} n w\right] \:. \label{8.2.9}
 \end{align}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		A state is built on $|0;n,w\rangle$ with $N_m$ oscillators $\alpha_{-m}$ and $\tilde N_m$ oscillators $\tilde\alpha_{-m}$ for each $m\ge1$, and it has $\sum\alpha_{-m}\alpha_m=\sum_mmN_m$. The trace over one mode is a geometric series,
+		\begin{equation*}
+			(q\bar q)^{-1/24}\prod_{m=1}^\infty\sum_{N_m=0}^\infty q^{mN_m}\sum_{\tilde N_m=0}^\infty\bar q^{m\tilde N_m}
+			=\biggl|q^{1/24}\prod_{m=1}^\infty(1-q^m)\biggr|^{-2}=|\eta(\tau)|^{-2} \:.
+		\end{equation*}
+		The zero modes in \eqref{8.2.8} give, with $q=\me^{2\pi\mi\tau}$ and $\tau=\tau_1+\mi\tau_2$,
+		\begin{equation*}
+			q^{\alpha'p_L^2/4}\bar q^{\alpha'p_R^2/4}=\exp\Bigl[\frac{\pi\mi\alpha'\tau_1}2(p_L^2-p_R^2)-\frac{\pi\alpha'\tau_2}2(p_L^2+p_R^2)\Bigr] \:,
+		\end{equation*}
+		and by \eqref{8.2.7}
+		\begin{equation*}
+			p_L^2-p_R^2=\frac{4nw}{\alpha'} \:,\qquad p_L^2+p_R^2=2\Bigl(\frac{n^2}{R^2}+\frac{w^2R^2}{\alpha'^2}\Bigr) \:.
+		\end{equation*}
+		The product of the oscillator and zero mode factors, summed over $n$ and $w$, is the last line of \eqref{8.2.9}.
+	\end{proof}
+\end{tcolorbox}
 The oscillators contribute the same as in the non-compact case, while the momentum integral is replaced by a sum over $n$ and $w$. Modular invariance under $\tau\to-1/\tau$ is not manifest. The trace contains the winding number in the space direction of the torus, but in the time direction it contains the momentum. The resummation of Section~\ref{sec:7.2} replaces the momentum $n$ by a winding number $m$ in the time direction. For a Gaussian it is the Poisson resummation formula
 \begin{equation}
 	\sum_{n=-\infty}^{\infty} \exp (-\pi a n^{2}+2 \pi \mi b n)=a^{-1 / 2} 
@@ -657,7 +805,11 @@ The oscillators contribute the same as in the non-compact case, while the moment
 \noindent Here $Z_{X}(\tau)$ is the modular invariant expression \eqref{7.2.9} for the non-compact theory. The sum is invariant under $\tau \rightarrow \tau+1$ if we change the summation variables by $m\to m+w$, and under $\tau \rightarrow-1 / \tau$ if we change them by $m\to-w$ and $w\to m$.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-	Under \( \tau \to -1/\tau \) we have \( \tau_1 \to -\tau_1/|\tau|^2 \) and \( \tau_2 \to \tau_2/|\tau|^2 \), so
+	Under $\tau\to\tau+1$ we have $\tau_2\to\tau_2$, and the substitution $m=m'+w$ gives
+	\begin{equation*}
+		|m-w(\tau+1)|=|m'-w\tau| \:,
+	\end{equation*}
+	so each term of the sum is replaced by another one, and $(m',w)$ again runs over all pairs of integers. Under \( \tau \to -1/\tau \) we have \( \tau_1 \to -\tau_1/|\tau|^2 \) and \( \tau_2 \to \tau_2/|\tau|^2 \), so
 	\begin{align*}
 		\sum_{m,w} \exp\left(-\frac{\pi R^2}{\alpha'} \frac{|m-w\tau|^2}{\tau_2}\right) 
 		&\to \sum_{m,w} \exp\left(-\frac{\pi R^2}{\alpha'} \frac{|m+w/\tau|^2}{\tau_2/|\tau|^2}\right) \\
@@ -685,6 +837,24 @@ plus a quantum part with periodic boundary conditions. The cross term in the act
 	=\frac{1}{4\pi\alpha'}\cdot4\pi^2\tau_2\cdot\frac{R^2|m-w\tau|^2}{\tau_2^2}
 	=\frac{\pi R^2|m-w\tau|^2}{\alpha'\tau_2} \:.
 \end{equation*}This is the exponent in \eqref{8.2.11}. The Gaussian path integral over the quantum part is the same as in the non-compact case. Its zero mode is the position of the torus on the circle, which gives the factor $2\pi R$. A modular transformation only exchanges and relabels the two periodicities, which is a change of the summation variables $m$ and $w$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Write $X=X_{\rm cl}+\chi$, where $\chi$ is periodic in both directions of the torus. Integrating the cross term by parts,
+		\begin{align*}
+			\int\dif^2\sigma\,\partial_aX\,\partial_aX
+			&=\int\dif^2\sigma\,\partial_aX_{\rm cl}\partial_aX_{\rm cl}
+			+2\int\dif^2\sigma\,\partial_a(\chi\,\partial_aX_{\rm cl})\\
+			&\qquad-2\int\dif^2\sigma\,\chi\,\partial^2X_{\rm cl}
+			+\int\dif^2\sigma\,\partial_a\chi\,\partial_a\chi \:.
+		\end{align*}
+		The second term vanishes by periodicity, and the third because $X_{\rm cl}$ in \eqref{8.2.13} is linear in $\sigma^a$. The torus has coordinate area $4\pi^2\tau_2$, and $\partial_aX_{\rm cl}\partial_aX_{\rm cl}=w^2R^2+(m-w\tau_1)^2R^2/\tau_2^2=R^2|m-w\tau|^2/\tau_2^2$. We split $\chi=x_0+\chi'$ into its average $x_0$, which runs once over the circle, and the rest. The path integral is then
+		\begin{equation*}
+			\sum_{m,w}\me^{-S[X_{\rm cl}]}\int_0^{2\pi R}\dif x_0\int[\dif\chi']\,\me^{-S[\chi']}
+			=2\pi R\,Z_X(\tau)\sum_{m,w}\exp\Bigl(-\frac{\pi R^2|m-w\tau|^2}{\alpha'\tau_2}\Bigr) \:,
+		\end{equation*}
+		because the integral over $\chi'$ is that of a non-compact spatial dimension, whose result \eqref{7.2.8} is $Z_X$ per unit length.
+	\end{proof}
+\end{tcolorbox}
 \begin{figure}[!htbp]
 	\begin{center}
 		\includegraphics[width=0.9\textwidth]{figure/fig_8_2a.pdf}\\
@@ -742,6 +912,31 @@ Branch cuts appear in various expressions. This is not surprising, because \text
 	=\exp [2 \pi \mi(n w^{\prime}+w n^{\prime})]=1 \:. \label{8.2.20}
 \end{equation}
 The phase is 1 because both the momentum and the winding number are integers. This is what the string amplitudes need to be well-defined, since the positions $z_i$ are integrated over the whole worldsheet and the integrand must have a unique value at each point.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The contraction of $X_L(z)$ with the exponential follows from \eqref{8.2.17a}, and likewise for $X_R$:
+		\begin{equation*}
+			X(z,\bar z)\,\mathscr V_{k_Lk_R}(z_2,\bar z_2)\sim-\frac{\mi\alpha'}2\bigl(k_L\ln(z-z_2)+k_R\ln(\bar z-\bar z_2)\bigr)\mathscr V_{k_Lk_R}(z_2,\bar z_2) \:.
+		\end{equation*}
+		Once counterclockwise around $z_2$, $\ln(z-z_2)$ increases by $2\pi\mi$ and $\ln(\bar z-\bar z_2)$ by $-2\pi\mi$, so the coefficient of $\mathscr V$ changes by
+		\begin{equation*}
+			-\frac{\mi\alpha'}2\,2\pi\mi\,(k_L-k_R)=\pi\alpha'(k_L-k_R)=2\pi Rw \:.
+		\end{equation*}
+		For two exponentials, all contractions between them exponentiate:
+		\begin{align*}
+			\mathscr V_{k_Lk_R}(z_1,\bar z_1)\,\mathscr V_{k'_Lk'_R}(z_2,\bar z_2)
+			&=\exp\Bigl[-k_Lk'_L\,\langle X_L(z_1)X_L(z_2)\rangle-k_Rk'_R\,\langle X_R(\bar z_1)X_R(\bar z_2)\rangle\Bigr]\\
+			&\qquad\times\typecolon\me^{\mi k\cdot X(z_1,\bar z_1)+\mi k'\cdot X(z_2,\bar z_2)}\typecolon\\
+			&\eqs{1}z_{12}^{\alpha'k_Lk'_L/2}\,\bar z_{12}^{\alpha'k_Rk'_R/2}\,\bigl[\mathscr V_{(k+k')_L(k+k')_R}(z_2,\bar z_2)+O(z_{12},\bar z_{12})\bigr] \:.
+		\end{align*}
+		Here $k\cdot X\equiv k_LX_L+k_RX_R$. At (1), \eqref{8.2.17a} was inserted and the exponent at $z_1$ expanded around $z_2$. When $z_1$ goes around $z_2$, $z_{12}^a\to\me^{2\pi\mi a}z_{12}^a$ and $\bar z_{12}^b\to\me^{-2\pi\mi b}\bar z_{12}^b$, so the phase is
+		\begin{equation*}
+			\exp\bigl[\pi\mi\alpha'(k_Lk'_L-k_Rk'_R)\bigr] \:,\qquad
+			k_Lk'_L-k_Rk'_R=\frac{2(nw'+wn')}{\alpha'} \:,
+		\end{equation*}
+		which is \eqref{8.2.20}.
+	\end{proof}
+\end{tcolorbox}
 
 \subsection*{A Technicality}
 
@@ -798,6 +993,12 @@ The two contributions cancel for $X=X_L+X_R$, as they must for a local field at 
 			&\eqs{3}(-1)^{nw^{\prime}+wn^{\prime}}\,\mathscr E_{k^{\prime}}(z_2)\,\mathscr E_k(z_1) \:.
 		\end{align*}
 		At (1), $A$ is the exponent $\mi k_LX_L+\mi k_RX_R$ at $z_1$ and $B$ the exponent of the other operator at $z_2$. At (2), \eqref{8.2.21} and the relation for $X_R$ were used. At (3), $k_Lk_L^{\prime}-k_Rk_R^{\prime}=2(nw^{\prime}+wn^{\prime})/\alpha^{\prime}$, as in \eqref{8.2.20}. For $\sigma^1_1<\sigma^1_2$ the exponent has the opposite sign, which gives the same result.
+
+		For the pair with $(n,w)=(1,0)$ and $(n',w')=(0,1)$ we have $k_Lk'_L=-k_Rk'_R=1/\alpha'$, and the exponent at (1) is
+		\begin{equation*}
+			-\frac1{\alpha'}\,\frac{\pi\mi\alpha'}2\,s+\frac1{\alpha'}\Bigl(-\frac{\pi\mi\alpha'}2\,s\Bigr)=-\pi\mi s \:,\qquad s=\operatorname{sign}(\sigma^1_1-\sigma^1_2) \:,
+		\end{equation*}
+		so $\mathscr E_k(z_1)\,\mathscr E_{k'}(z_2)=-\mathscr E_{k'}(z_2)\,\mathscr E_k(z_1)$: these two local operators fail to commute.
 	\end{proof}
 \end{tcolorbox}
 \noindent For odd $n w^{\prime}+w n^{\prime}$ the operators thus anticommute instead of commuting. The invisible branch cut of \eqref{8.2.20} is separated into two visible ones.
@@ -812,7 +1013,11 @@ With \eqref{8.2.7} and the operator $\hat n=Rp$, whose eigenvalue is the momentu
 \begin{equation*}
 	\exp\bigl[\pi\mi(k_L-k_R)(p_L+p_R)\alpha^{\prime}/4\bigr] = \me^{\pi\mi wRp} = (-1)^{w\hat n} \:.
 \end{equation*}
-For the pair above, $\mathscr V'$ has the factor $(-1)^{\hat n}$ and $\mathscr V$ has none. The operator $\mathscr V$ increases $\hat n$ by 1, so exchanging it with $(-1)^{\hat n}$ gives a second minus sign, and the two operators commute. In general, when $\mathscr{V}_{k_{L} k_{R}}$ and $\mathscr{V}_{k_{L}^{\prime} k_{R}^{\prime}}$ are commuted past each other, the additional factors, called \emph{cocycles}, give the additional phase
+For the pair above, $\mathscr V=\mathscr E$ and $\mathscr V'=(-1)^{\hat n}\mathscr E'$. Since $\mathscr E$ increases $\hat n$ by 1, $\mathscr E\,(-1)^{\hat n}=-(-1)^{\hat n}\mathscr E$, which gives a second minus sign:
+\begin{equation*}
+	\mathscr V\mathscr V'=\mathscr E\,(-1)^{\hat n}\mathscr E'=-(-1)^{\hat n}\mathscr E\mathscr E'=(-1)^{\hat n}\mathscr E'\mathscr E=\mathscr V'\mathscr V \:.
+\end{equation*}
+In general, when $\mathscr{V}_{k_{L} k_{R}}$ and $\mathscr{V}_{k_{L}^{\prime} k_{R}^{\prime}}$ are commuted past each other, the additional factors, called \emph{cocycles}, give the additional phase
 \begin{align}
 	\exp \Bigl\{\pi \mi\Bigl[(k_{L}-k_{R})(k_{L}^{\prime}+k_{R}^{\prime})-(k_{L}^{\prime}-k_{R}^{\prime})(k_{L}+k_{R})\Bigr] 
 	\alpha^{\prime} / 4\Bigr\}\quad &  \nonumber \\
@@ -847,6 +1052,23 @@ and the $2 \pi \delta(\sum k)$ from the non-compact integral over $x_{0}$ become
 	2 \pi R \delta_{\Sigma_{i} n_{i}, 0} \delta_{\Sigma_{i} w_{i}, 0} \:. \label{8.2.25}
 \end{equation}
 Momentum and winding number are both conserved. The exact expression \eqref{8.2.22} gives some additional signs. The amplitude with four vertex operators can then be calculated in the same way as the Virasoro-Shapiro amplitude.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The contractions \eqref{8.2.17} between every pair of exponentials give
+		\begin{equation*}
+			\Bigl\langle\prod_{i=1}^n\mathscr V_{k_{Li}k_{Ri}}(z_i,\bar z_i)\Bigr\rangle\propto\prod_{i<j}z_{ij}^{\alpha'k_{Li}k_{Lj}/2}\,\bar z_{ij}^{\alpha'k_{Ri}k_{Rj}/2} \:,
+		\end{equation*}
+		which for $k_L=k_R=k$ is $|z_{ij}|^{\alpha'k_ik_j}$, as in \eqref{6.2.18}. Near an operator, $\partial X(z)\,\mathscr V_i\sim-\mi\alpha'k_{Li}\mathscr V_i/2(z-z_i)$. No operator sits at infinity, so $\partial X$, of weight $(1,0)$, falls off there as $z^{-2}$, and the contour integral around all the operators can be shrunk to zero on the other side of the sphere:
+		\begin{equation*}
+			0=\oint_\infty\frac{\dif z}{2\pi\mi}\,\bigl\langle\partial X(z)\prod_i\mathscr V_i\bigr\rangle=-\frac{\mi\alpha'}2\sum_ik_{Li}\,\bigl\langle\prod_i\mathscr V_i\bigr\rangle \:.
+		\end{equation*}
+		With $\bar\partial X$ we get the same for $k_R$. A non-zero correlator therefore has $\sum k_{Li}=\sum k_{Ri}=0$, and by \eqref{8.2.7}
+		\begin{equation*}
+			\sum_i(k_{Li}+k_{Ri})=\frac2R\sum_in_i=0 \:,\qquad\sum_i(k_{Li}-k_{Ri})=\frac{2R}{\alpha'}\sum_iw_i=0 \:.
+		\end{equation*}
+		The integral over the constant mode gives the normalization, $\int_0^{2\pi R}\dif x_0\,\me^{\mi x_0\sum n_i/R}=2\pi R\,\delta_{\sum n_i,0}$.
+	\end{proof}
+\end{tcolorbox}
 
 \subsection*{DDF Operators}
 
@@ -862,6 +1084,24 @@ but the factor $z^n$ prevents the integrand from being a $(1,0)$ field. We repla
 \begin{equation*}
 	\me^{\mi nk_0X^+(z)}\sim z^{\alpha'nk_0p^+/2}=z^n\qquad\text{for}\qquad k_0=\frac2{\alpha'p^+} \:.
 \end{equation*}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For a primary field of weight $(1,0)$, $T(z)\,V(w)\sim V(w)/(z-w)^2+\partial V(w)/(z-w)$. With $z^{m+1}=w^{m+1}+(m+1)w^m(z-w)+\ldots$, the residue at $z=w$ is
+		\begin{equation*}
+			[L_m,V(w)]=\oint_w\frac{\dif z}{2\pi\mi}\,z^{m+1}T(z)\,V(w)=w^{m+1}\partial V+(m+1)w^mV=\partial_w\bigl(w^{m+1}V(w)\bigr) \:.
+		\end{equation*}
+		It is a total derivative, so for a single-valued $V$
+		\begin{equation*}
+			\Bigl[L_m,\oint\frac{\dif w}{2\pi}\,V(w)\Bigr]=0 \:.
+		\end{equation*}
+		The field $V=\partial X^i$ is of this kind, and the factor $w^n$ is not differentiated by $L_m$. An integration by parts gives
+		\begin{align*}
+			[L_m,\alpha^i_n]&=\Bigl(\frac2{\alpha'}\Bigr)^{1/2}\oint\frac{\dif w}{2\pi}\,w^n\,\partial_w\bigl(w^{m+1}\partial X^i\bigr)\\
+			&=-n\Bigl(\frac2{\alpha'}\Bigr)^{1/2}\oint\frac{\dif w}{2\pi}\,w^{m+n}\,\partial X^i=-n\,\alpha^i_{m+n} \:,
+		\end{align*}
+		and with $n\to-n$ this is $[L_m,\alpha^i_{-n}]=n\,\alpha^i_{m-n}$.
+	\end{proof}
+\end{tcolorbox}
 
 We work with the light-cone coordinates $X^{\pm}=2^{-1 / 2}(X^{0} \pm X^{1})$, whose holomorphic parts have the OPE (we drop the subscript $L$)
 \begin{equation}
@@ -875,6 +1115,7 @@ We work with the light-cone coordinates $X^{\pm}=2^{-1 / 2}(X^{0} \pm X^{1})$, w
 			= 2^{-1}\left(\frac{\alpha^{\prime}}{2} \ln z_{12}+\frac{\alpha^{\prime}}{2}\ln z_{12}\right)\notag\\
 			&=\frac{\alpha^{\prime}}{2} \ln z_{12} \:. \tag{8.2.27}\label{8.2.27}
 		\end{align}
+		In $X^+X^+$ and $X^-X^-$ the two logarithms enter with opposite signs and cancel.
 	\end{proof}
 \end{tcolorbox}
 \stepcounter{equation}
@@ -887,6 +1128,24 @@ is a $(1,0)$ primary field, where $i$ is a transverse index. The OPE of two of t
 	V^{i}(n k_{0}, z) V^{j}(m k_{0}, 0) &\sim-\frac{\delta^{i j}}{z^{2}} \me^{\mi(n+m) k_{0} X^{+}(0)}  \nonumber \\
 	&\quad -\frac{\mi n k_{0} \delta^{i j}}{z} \partial X^{+}(0) \me^{\mi(n+m) k_{0} X^{+}(0)} \:. \label{8.2.29}
 \end{align}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The energy-momentum tensor is $T=-(1/\alpha')\typecolon\partial X^\mu\partial X_\mu\typecolon$, and $V^i$ has two factors with which it can be contracted. A contraction of one $\partial X$ in $T$ with $\partial X^i$, and of no other, gives
+		\begin{equation*}
+			\frac{\partial X^i(z)}{z^2}=\frac{\partial X^i(0)}{z^2}+\frac{\partial^2X^i(0)}z+\ldots \:,
+		\end{equation*}
+		and a contraction of one $\partial X$ with the exponential alone gives $(1/z)\,\partial\,\me^{\mi nk_0X^+(0)}$. Contracting both $\partial X$ in $T$ would give a $z^{-3}$ term proportional to $k_0$ in the direction $i$, or a $z^{-2}$ term proportional to $X^+X^+$, and both vanish. Hence
+		\begin{equation*}
+			T(z)\,V^i(nk_0,0)\sim\frac{V^i(nk_0,0)}{z^2}+\frac{\partial V^i(nk_0,0)}z \:,
+		\end{equation*}
+		which is the OPE of a $(1,0)$ primary field. In the product of two such operators, the only non-vanishing contraction is $\partial X^i(z)\,\partial X^j(0)\sim-\alpha'\delta^{ij}/2z^2$, by \eqref{8.2.26}, and the factor $2/\alpha'$ from \eqref{8.2.28} cancels $\alpha'/2$:
+		\begin{align*}
+			V^i(nk_0,z)\,V^j(mk_0,0)&\sim-\frac{\delta^{ij}}{z^2}\,\me^{\mi nk_0X^+(z)}\,\me^{\mi mk_0X^+(0)}\\
+			&=-\frac{\delta^{ij}}{z^2}\Bigl[1+\mi nk_0z\,\partial X^+(0)+O(z^2)\Bigr]\me^{\mi(n+m)k_0X^+(0)} \:,
+		\end{align*}
+		and the two singular terms are \eqref{8.2.29}.
+	\end{proof}
+\end{tcolorbox}
 The DDF operators are defined by
 \begin{equation}
 	A_{n}^{i}=\oint \frac{\dif z}{2 \pi} \, V^{i}(n k_{0}, z) \:. \label{8.2.30}
@@ -898,7 +1157,11 @@ The residue of the $z^{-1}$ term in the OPE \eqref{8.2.29} is a total derivative
 
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		In the commutator, the contour of $z$ encloses the point $y$ of the second operator:
+		In the commutator, the contour of $z$ encloses the point $y$ of the second operator. By \eqref{8.2.29}, the expansion around this pole is
+		\begin{equation*}
+			V^i(mk_0,z)\,V^j(nk_0,y)=-\delta^{ij}\,\frac{\me^{\mi(m+n)k_0X^+(y)}}{(z-y)^2}-\mi mk_0\,\delta^{ij}\,\frac{\partial X^+(y)\,\me^{\mi(m+n)k_0X^+(y)}}{z-y}+\text{regular} \:,
+		\end{equation*}
+		where the numerators do not depend on $z$. Therefore
 		\begin{align*}
 			[A_m^i,A_n^j]&=\oint\frac{\dif y}{2\pi}\oint_y\frac{\dif z}{2\pi}\:V^i(mk_0,z)\,V^j(nk_0,y)\\
 			&\eqs{1}mk_0\,\delta^{ij}\oint\frac{\dif y}{2\pi}\:\partial X^+(y)\,\me^{\mi(m+n)k_0X^+(y)}\\
@@ -1028,12 +1291,35 @@ The three-point amplitude for one gauge boson and two tachyons with non-zero com
 	\end{proof}
 \end{tcolorbox}
 \noindent In the second line, we have taken the gauge boson momentum $k_{1} \rightarrow 0$, which defines the gauge coupling. The two gauge bosons couple to $k_{L 2}^{25} \pm k_{R 2}^{25}$, that is, to the compact momentum, $2n/R$, and to the winding number, $2wR/\alpha^\prime$. This is what we expect. If we also consider the amplitude with a graviton in place of the gauge boson, we recover the relations \eqref{8.1.11} and \eqref{8.1.12} between the couplings, which we found from the effective action.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We take $G_{25,25}=1$, so that $\rho=R$. The graviton vertex operator is $(2g_{\mathrm c,25}/\alpha')\,e_{\mu\nu}:\mathrel{\partial X^\mu\bar\partial X^\nu\me^{\mi k\cdot X}}:$, so \eqref{6.6.14} in 25 dimensions, with $g_{\mathrm c}'=2g_{\mathrm c,25}/\alpha'$ and $k_{23}\to2k_2$, is
+		\begin{equation*}
+			-\frac{\pi\mi\alpha'}2\,\frac{2g_{\mathrm c,25}}{\alpha'}\,4\,e_{\mu\nu}k_2^\mu k_2^\nu(2\pi)^{25}\delta^{25}
+			=-2\mi\,(2\pi g_{\mathrm c,25})\,e_{\mu\nu}k_2^\mu k_2^\nu(2\pi)^{25}\delta^{25} \:.
+		\end{equation*}
+		The gravitational coupling is therefore $\kappa_{25}=2\pi g_{\mathrm c,25}$, as in \eqref{6.6.18}. With $g_{\mathrm c,25}=g_{\mathrm c}(2\pi R)^{-1/2}$ and $\kappa=2\pi g_{\mathrm c}$,
+		\begin{equation*}
+			\frac1{\kappa_{25}^2}=\frac{2\pi R}{\kappa^2} \:,
+		\end{equation*}
+		which is \eqref{8.1.12}. For the vector with the upper sign, $k_{L2}^{25}+k_{R2}^{25}=2n/R$. With a unit polarization $f_\mu$ along $k_2^\mu$, \eqref{8.3.7} is
+		\begin{equation*}
+			-2^{3/2}\pi\mi g_{\mathrm c,25}\,\frac{2n}R\,f\cdot k_2\,(2\pi)^{25}\delta^{25}
+			=-2\mi\,\frac{2^{1/2}\kappa_{25}}R\,n\,f\cdot k_2\,(2\pi)^{25}\delta^{25} \:.
+		\end{equation*}
+		A canonically normalized vector with the coupling $g_{25}$ and a scalar of charge $n$ give $-2\mi g_{25}n\,f\cdot k_2(2\pi)^{25}\delta^{25}$, so
+		\begin{equation*}
+			g_{25}^2=\frac{2\kappa_{25}^2}{R^2} \:,
+		\end{equation*}
+		which is \eqref{8.1.11}.
+	\end{proof}
+\end{tcolorbox}
 
 \subsection*{Enhanced Gauge Symmetry}
 
 Thus far, everything is almost exactly as in a field theory with one compact dimension. The 26-dimensional graviton yields the 25-dimensional graviton, a vector and a modulus, which are the blocks $G_{\mu\nu}$, $A_\mu$ and $G_{25,25}$ of the metric \eqref{8.1.2}. A massless graviton in $D$ dimensions has $\frac12D(D-3)$ polarizations and a massless vector has $D-2$, so no state is lost in the split,
 \begin{equation*}
-	\underbrace{\tfrac12\cdot26\cdot23}_{\substack{\text{graviton}\\D=26}}=299=\underbrace{\tfrac12\cdot25\cdot22}_{\substack{\text{graviton}\\D=25}}+\underbrace{\;23\;}_{\text{vector}}+\underbrace{\;1\;}_{\text{modulus}} \:.
+	\underbrace{\tfrac12\cdot26\cdot23}_{\mathclap{\substack{\text{graviton}\\D=26}}}=299=\underbrace{\tfrac12\cdot25\cdot22}_{\mathclap{\substack{\text{graviton}\\D=25}}}+\underbrace{\;23\;}_{\mathclap{\text{vector}}}+\underbrace{\;1\;}_{\mathclap{\text{modulus}}} \:.
 \end{equation*}
 The only string effect is that winding states carry the $B_{\mu, 25}$ charge.
 
@@ -1049,7 +1335,28 @@ as well as
 \begin{equation}
 	n=\pm 2,\: w=N=\tilde{N}=0\:, \quad w=\pm 2, \: n=N=\tilde{N}=0 \:. \label{8.3.10}
 \end{equation}
-The states \eqref{8.3.9} have one unit of momentum and one unit of winding, and at any radius their mass is
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		At $R=\alpha^{\prime1/2}$ the momenta \eqref{8.2.7} are $k_{L,R}^{25}=(n\pm w)\,\alpha^{\prime-1/2}$. With $m^2=0$, \eqref{8.3.1} becomes
+		\begin{equation*}
+			0=(k_L^{25})^2+\frac4{\alpha'}(N-1)=\frac1{\alpha'}\bigl[(n+w)^2+4N-4\bigr] \:,\qquad
+			0=\frac1{\alpha'}\bigl[(n-w)^2+4\tilde N-4\bigr] \:.
+		\end{equation*}
+		The levels are non-negative integers and the squares are not negative, so each level is 0 or 1. Level 1 needs a vanishing square, and level 0 needs the square 4:
+		\begin{equation*}
+			\renewcommand{\arraystretch}{1.25}
+			\begin{array}{cc|cc|l}
+				N&\tilde N&n+w&n-w&(n,w)\\ \hline
+				1&1&0&0&(0,0)\\
+				0&1&\pm2&0&\pm(1,1)\\
+				1&0&0&\pm2&\pm(1,-1)\\
+				0&0&\pm2&\pm2&(\pm2,0),\ (0,\pm2)
+			\end{array}
+		\end{equation*}
+		In each line $nw+N-\tilde N=0$, as \eqref{8.3.2b} requires.
+	\end{proof}
+\end{tcolorbox}
+\noindent The states \eqref{8.3.9} have one unit of momentum and one unit of winding, and at any radius their mass is
 \begin{equation*}
 	m^2=\underbrace{\frac{1}{R^2}}_{\text{momentum}}+\underbrace{\frac{R^2}{\alpha^{\prime2}}}_{\text{winding}}-\underbrace{\frac{2}{\alpha^\prime}}_{\substack{\text{zero-point energy}\\\text{and one oscillator}}}
 	=\biggl(\frac1R-\frac{R}{\alpha^\prime}\biggr)^2 \:.
@@ -1085,6 +1392,21 @@ The states \eqref{8.3.9} include four new gauge bosons, with vertex operators
 	: \mathrel{ \partial X^{\mu} \me^{\mi k \cdot X} \exp [\pm 2 \mi \alpha^{\prime-1 / 2} X_{R}^{25}]}: \:. \label{8.3.11}
 \end{equation}
 The exact definition of the exponential operators is the same as in the previous section. These states have internal momentum and winding number, so they carry the Kaluza-Klein charge and the charge of the antisymmetric tensor. The only consistent theory of charged massless vectors is a non-Abelian gauge theory, so the new gauge bosons must combine with the old ones into a non-Abelian theory. The $W^\pm$ bosons are an example. They are charged vectors, and together with a neutral one they are the three gauge fields of $SU(2)$. The field strength $F^i=\dif A^i+\frac12\epsilon^{ijk}A^j\wedge A^k$ contains the coupling of $A^3$ to the charged fields $A^1\mp\mi A^2$, and this coupling fixes their charges as $\pm1$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In components the field strength is $F^i_{\mu\nu}=\partial_\mu A^i_\nu-\partial_\nu A^i_\mu+\epsilon^{ijk}A^j_\mu A^k_\nu$, so
+		\begin{align*}
+			F^1_{\mu\nu}&=\partial_\mu A^1_\nu-\partial_\nu A^1_\mu+A^2_\mu A^3_\nu-A^2_\nu A^3_\mu \:,\\
+			F^2_{\mu\nu}&=\partial_\mu A^2_\nu-\partial_\nu A^2_\mu+A^3_\mu A^1_\nu-A^3_\nu A^1_\mu \:.
+		\end{align*}
+		With $W_\mu=A^1_\mu-\mi A^2_\mu$, the combination $F^1-\mi F^2$ is
+		\begin{align*}
+			F^1_{\mu\nu}-\mi F^2_{\mu\nu}&=\partial_\mu W_\nu-\partial_\nu W_\mu-\mi A^3_\mu\bigl(A^1_\nu-\mi A^2_\nu\bigr)+\mi A^3_\nu\bigl(A^1_\mu-\mi A^2_\mu\bigr)\\
+			&=D_\mu W_\nu-D_\nu W_\mu \:,\qquad D_\mu=\partial_\mu-\mi A^3_\mu \:.
+		\end{align*}
+		The complex conjugate, $A^1+\mi A^2$, has $D_\mu=\partial_\mu+\mi A^3_\mu$. In forms the first relation is $F^1-\mi F^2=\dif W-\mi A^3\wedge W$.
+	\end{proof}
+\end{tcolorbox}
 
 To find the group here, we count the charges. It is convenient to use $\partial X^{25} \bar{\partial} X^{\mu}$ and $\partial X^{\mu} \bar{\partial} X^{25}$ for the previous vectors. The first one couples to $k_{L}^{25}$. Under it, the first pair of states in \eqref{8.3.11} carries the charges $\pm 1$ in units of $2\alpha^{\prime-1/2}$, while the second pair is neutral. The second one couples in the same way to $k_{R}^{25}$ and so to the other pair. At this radius the two charges of a string are
 \begin{equation*}
@@ -1146,7 +1468,24 @@ which is the algebra of angular momentum, and $Q^3=\frac12\alpha^{\prime1/2}p_L^
 		[j_{m}^{i}, j_{n}^{j}] &= \frac{m}{2} \delta_{m,-n} \delta^{i j}+ \mi \epsilon^{i j k} j_{m+n}^{k} \:, \label{8.3.14b}
 	\end{align}
 \end{subequations}
-which is called a current algebra, affine Lie algebra, or Kac-Moody algebra. The charges are $Q^i=j^i_0$. The first term comes from the double pole, since the residue of $z_1^m/2z_{12}^2$ is $\frac m2z_2^{m-1}$. We will encounter such algebras frequently from Chapter~\hyperref[cha:11]{11} on. There it will be shown that the coefficient of $z^{-2}$ is quantized, and that the value in \eqref{8.3.13} is the minimum. So this is called a level 1 $SU(2)$ current algebra.
+which is called a current algebra, affine Lie algebra, or Kac-Moody algebra. The charges are $Q^i=j^i_0$. We will encounter such algebras frequently from Chapter~\hyperref[cha:11]{11} on. There it will be shown that the coefficient of $z^{-2}$ is quantized, and that the value in \eqref{8.3.13} is the minimum. So this is called a level 1 $SU(2)$ current algebra.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The Laurent coefficients of \eqref{8.3.14a} are $j^i_m=\oint\frac{\dif z}{2\pi\mi}\,z^mj^i(z)$. By \eqref{2.6.14}, with the OPE \eqref{8.3.13} at the separation $z_{12}$,
+		\begin{equation*}
+			[j^i_m,j^j_n]=\oint\frac{\dif z_2}{2\pi\mi}\,z_2^n\,\underset{z_1\to z_2}{\operatorname{Res}}\,z_1^m\biggl[\frac{\delta^{ij}}{2z_{12}^2}+\frac{\mi\epsilon^{ijk}}{z_{12}}\,j^k(z_2)\biggr] \:.
+		\end{equation*}
+		With $z_1^m=z_2^m+m z_2^{m-1}z_{12}+\dots$, the double pole has the residue $\frac m2\delta^{ij}z_2^{m-1}$ and the simple pole $\mi\epsilon^{ijk}z_2^mj^k(z_2)$:
+		\begin{align*}
+			[j^i_m,j^j_n]&=\frac m2\,\delta^{ij}\oint\frac{\dif z_2}{2\pi\mi}\,z_2^{m+n-1}+\mi\epsilon^{ijk}\oint\frac{\dif z_2}{2\pi\mi}\,z_2^{m+n}j^k(z_2)\\
+			&=\frac m2\,\delta_{m,-n}\delta^{ij}+\mi\epsilon^{ijk}j^k_{m+n} \:.
+		\end{align*}
+		At $m=n=0$ this is $[Q^i,Q^j]=\mi\epsilon^{ijk}Q^k$. From \eqref{8.3.12c} and \eqref{8.2.4}, $Q^3$ is the residue
+		\begin{equation*}
+			Q^3=\oint\frac{\dif z}{2\pi\mi}\,\frac{\mi\,\partial X_L^{25}}{\alpha^{\prime1/2}}=\frac{\alpha_0}{2^{1/2}}=\tfrac12\alpha^{\prime1/2}p_L^{25} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 This $S U(2) \times S U(2)$ symmetry is the first sign that string theory sees spacetime geometry in a way that is completely different from field theory, where only a $U(1) \times U(1)$ symmetry is evident at any radius. The currents $j^{3}$ and $j^{1,2}$ have very different origins, as oscillator excitations and as winding-momentum excitations. Their expressions in terms of $X^{25}$ are also very different, but in their action on the string spectrum they are related to each other by symmetry. The extra vectors are massless because the energy of internal momentum and winding is canceled by the negative zero-point energy. This suggests that such states exist only in theories with tachyons, but Chapter~\hyperref[cha:11]{11} will show that this is not so.
 
@@ -1165,7 +1504,17 @@ and the two agree at $\rho=\alpha^{\prime1/2}$. At the $S U(2) \times S U(2)$ ra
 The $SU(2)$ coupling is defined with the charges $\frac12(n\pm w)$ instead of $n$ and $w$, and in this normalization it is $g_{SU(2),25}^2=4\kappa_{25}^2/\alpha^\prime$.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		The two vector fields $\tilde A_\mu$ and $\tilde A_\mu^\prime$ that couple to $n$ and $w$ have the same coupling $g_{25}$ at $\rho=\alpha^{\prime1/2}$. A string couples to
+		The Kaluza-Klein coupling is \eqref{8.1.11}. A string with winding number $w$ has the charge $wR/\alpha'$ in $B_{25,\mu}$, so the field that couples to $w$ is $\tilde A'_\mu=(R/\alpha')B_{25,\mu}$, with $H_{25\mu\nu}H_{25}{}^{\mu\nu}=(\alpha'/R)^2\tilde F'_{\mu\nu}\tilde F'^{\mu\nu}$. The last term of \eqref{8.1.13}, with $d=25$, is then
+		\begin{equation*}
+			-\frac{\pi R}{4\kappa_0^2}\,\me^{-2\Phi_{25}-2\sigma}H_{25\mu\nu}H_{25}{}^{\mu\nu}
+			=-\frac{\pi\alpha'^2\me^{-2\Phi_{25}-2\sigma}}{4\kappa_0^2R}\,\tilde F'_{\mu\nu}\tilde F'^{\mu\nu}
+			\equiv-\frac1{4g_{25}'^2}\,\tilde F'_{\mu\nu}\tilde F'^{\mu\nu} \:.
+		\end{equation*}
+		With $\kappa_{25}^2=\kappa_0^2\me^{2\Phi_{25}}/2\pi R$ from \eqref{8.1.9} and $\rho=R\me^\sigma$,
+		\begin{equation*}
+			g_{25}'^2=\frac{\kappa_0^2\,\me^{2\Phi_{25}}\,\me^{2\sigma}R}{\pi\alpha'^2}=\frac{2\kappa_{25}^2\,\rho^2}{\alpha'^2} \:.
+		\end{equation*}
+		The two vector fields $\tilde A_\mu$ and $\tilde A_\mu^\prime$ that couple to $n$ and $w$ therefore have the same coupling $g_{25}$ at $\rho=\alpha^{\prime1/2}$, $g_{25}^2=2\kappa_{25}^2/\alpha'$. A string couples to
 		\begin{equation*}
 			n\tilde A_\mu+w\tilde A_\mu^\prime=\tfrac12(n+w)\,A_\mu^3+\tfrac12(n-w)\,\tilde A_\mu^3 \:,\qquad A^3=\tilde A+\tilde A^\prime\:,\quad \tilde A^3=\tilde A-\tilde A^\prime \:.
 		\end{equation*}
@@ -1223,9 +1572,17 @@ In particular, the modulus of the radius is $j^{3} \tilde{\jmath}^{3}$, since $j
 			\bm S=\int\dif^{25}x\,\Bigl[-\frac{1}{2\kappa_{25}^2}D_\mu M_{ij}D^\mu M_{ij}-\frac{1}{4g_{SU(2),25}^2}\bigl(F^i_{\mu\nu}F^{i\mu\nu}+\tilde F^i_{\mu\nu}\tilde F^{i\mu\nu}\bigr)\Bigr] \:,\\
 			D_\mu M_{ij}=\partial_\mu M_{ij}+\epsilon_{ikl}A^k_\mu M_{lj}+\epsilon_{jkl}\tilde A^k_\mu M_{il} \:.
 		\end{gather*}
-		For constant $M_{33}=\sigma$ and all other components zero,
+		In matrix form, $D_\mu M=\partial_\mu M+\mathcal A_\mu M+M\tilde{\mathcal A}_\mu^T$ with $(\mathcal A_\mu)_{il}=\epsilon_{ikl}A^k_\mu$. For constant $M_{33}=\sigma$ and all other components zero,
+		\begin{align*}
+			D_\mu M&=\underbrace{\begin{pmatrix}0&-A^3&A^2\\A^3&0&-A^1\\-A^2&A^1&0\end{pmatrix}_{\!\mu}}_{\mathclap{\mathcal A_\mu}}
+			\begin{pmatrix}0&0&0\\0&0&0\\0&0&\sigma\end{pmatrix}
+			+\begin{pmatrix}0&0&0\\0&0&0\\0&0&\sigma\end{pmatrix}
+			\underbrace{\begin{pmatrix}0&\tilde A^3&-\tilde A^2\\-\tilde A^3&0&\tilde A^1\\\tilde A^2&-\tilde A^1&0\end{pmatrix}_{\!\mu}}_{\mathclap{\tilde{\mathcal A}_\mu^T}}\\
+			&=\sigma\begin{pmatrix}0&0&A^2\\0&0&-A^1\\\tilde A^2&-\tilde A^1&0\end{pmatrix}_{\!\mu} ,
+		\end{align*}
+		and the sum of the squares of the entries is
 		\begin{equation*}
-			D_\mu M_{13}=\sigma A^2_\mu\:,\quad D_\mu M_{23}=-\sigma A^1_\mu\:,\quad D_\mu M_{31}=\sigma\tilde A^2_\mu\:,\quad D_\mu M_{32}=-\sigma\tilde A^1_\mu \:.
+			D_\mu M_{ij}D^\mu M_{ij}=\sigma^2\bigl(A^1_\mu A^{1\mu}+A^2_\mu A^{2\mu}+\tilde A^1_\mu\tilde A^{1\mu}+\tilde A^2_\mu\tilde A^{2\mu}\bigr) \:.
 		\end{equation*}
 		The fields $A^3$ and $\tilde A^3$ do not appear and stay massless. For $A^1$, $A^2$, $\tilde A^1$ and $\tilde A^2$ we compare with the action $-\frac{1}{4g^2}F_{\mu\nu}F^{\mu\nu}-\frac{m^2}{2g^2}A_\mu A^\mu$ of a massive vector:
 		\begin{equation*}
@@ -1245,6 +1602,22 @@ We label the spacetime fields that correspond to these nine scalars as $M_{i j}$
 	\bigl\langle j^i(z_1)j^j(z_2)j^k(z_3)\bigr\rangle=\frac{\mi\epsilon^{ijk}}{2z_{12}z_{13}z_{23}} \:,
 \end{equation*}
 and the right-moving currents give the factor $\epsilon^{i^\prime j^\prime k^\prime}$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		As a function of $z_1$, $\langle j^i(z_1)j^j(z_2)j^k(z_3)\rangle$ is meromorphic and falls off as $z_1^{-2}$, so it is the sum of its singular parts at $z_2$ and $z_3$, given by \eqref{8.3.13}. The double poles multiply $\langle j\rangle=0$, and $\langle j^l(z_2)j^k(z_3)\rangle=\delta^{lk}/2z_{23}^2$:
+		\begin{align*}
+			\bigl\langle j^i(z_1)j^j(z_2)j^k(z_3)\bigr\rangle
+			&=\frac{\mi\epsilon^{ijl}}{z_{12}}\,\frac{\delta^{lk}}{2z_{23}^2}+\frac{\mi\epsilon^{ikl}}{z_{13}}\,\frac{\delta^{jl}}{2z_{23}^2}
+			=\frac{\mi\epsilon^{ijk}}{2z_{23}^2}\Bigl(\frac1{z_{12}}-\frac1{z_{13}}\Bigr)
+			=\frac{\mi\epsilon^{ijk}}{2z_{12}z_{13}z_{23}} \:.
+		\end{align*}
+		At zero momentum, the three vertex operators \eqref{8.3.21} on the sphere, with the ghosts, give an amplitude proportional to
+		\begin{equation*}
+			\underbrace{|z_{12}z_{13}z_{23}|^2}_{\mathclap{\text{ghosts}}}\cdot\frac{\mi\epsilon^{ijk}}{2z_{12}z_{13}z_{23}}\cdot\frac{\mi\epsilon^{i'j'k'}}{2\bar z_{12}\bar z_{13}\bar z_{23}}
+			=-\tfrac14\,\epsilon^{ijk}\epsilon^{i'j'k'} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 The term can also be seen in the spectrum. With $M_{33}\neq0$, a cubic potential gives other components of $M_{ij}$ a mass $m^2$ that is linear in $M_{33}$, and the states \eqref{8.3.10} have such a mass, $m^2\approx\mp8\alpha^{\prime-3/2}(R-\alpha^{\prime1/2})$, with the upper sign for $n=\pm2$ and the lower sign for $w=\pm2$. This fixes the constant,
 \begin{equation*}
@@ -1284,6 +1657,19 @@ The first condition comes from the factor $\me^{-2\Phi_{25}}$ in the action \eqr
 	M_{11} M_{22} M_{33}=M_{11} M_{22}=M_{11} M_{33}=M_{22} M_{33}=0 \:. \label{8.3.24}
 \end{equation}
 Therefore, only one diagonal component can be non-zero. By an $S U(2) \times S U(2)$ rotation, we can take this component to be $M_{33}$. So we have not constructed any physically new string background.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		A rotation in each $SU(2)$ acts on the matrix as $M\to OM\tilde O^T$ with $O,\tilde O\in SO(3)$, which brings any real $M$ to the form $\operatorname{diag}(M_{11},M_{22},M_{33})$. The derivative of the determinant is the cofactor,
+		\begin{equation*}
+			\frac{\partial\det M}{\partial M_{ij}}=\tfrac12\epsilon_{ikl}\epsilon_{jmn}M_{km}M_{ln} \:,
+		\end{equation*}
+		and for a diagonal $M$
+		\begin{equation*}
+			\frac{\partial\det M}{\partial M}=\begin{pmatrix}M_{22}M_{33}&0&0\\0&M_{11}M_{33}&0\\0&0&M_{11}M_{22}\end{pmatrix} .
+		\end{equation*}
+		With $\det M=M_{11}M_{22}M_{33}$, \eqref{8.3.23} is \eqref{8.3.24}. If two of the diagonal entries were non-zero, their product would be a non-vanishing cofactor.
+	\end{proof}
+\end{tcolorbox}
 
 A continuous family of static background solutions is called a flat direction. There are nine massless scalars here, which are reduced to three diagonal fields by the $3+3$ parameters of the $S U(2) \times S U(2)$ rotations, but there is only one flat direction, if gauge-equivalent directions are not counted. Of course, we have only determined the cubic term of the potential, and in general the cubic term can be zero while higher-order terms are not. To show that a direction is exactly flat, one needs a special argument. Here the argument is that we can construct a free CFT for any value of $R$. Note that if we consider $j^{1} \tilde{\jmath}^{1}$ or $j^{2} \tilde{\jmath}^{2}$ as the modulus, the worldsheet action looks very complicated, with sines and cosines of $X^{25}$. The worldsheet theory is nevertheless solvable, because it is equivalent to the free theory obtained by varying $R$.
 
@@ -1320,6 +1706,20 @@ The field $X^{\prime 25}$ has the same OPEs and energy-momentum tensor as $X^{25
 	:\mathrel{\me^{\mi k_LX_L^{25}+\mi k_RX_R^{25}}}:\;=\;:\mathrel{\me^{\mi k_LX_L^{25}+\mi(-k_R)X_R^{\prime25}}}: \:.
 \end{equation*}
 The string with $(n,w)$ at the radius $R$ is the string with $(w,n)$ at the radius $R^\prime$. The amplitudes contain $k_{Ri}k_{Rj}$, as in \eqref{8.2.24}, and do not change either. Note that $X^{\prime 25}(z,\bar z)$ is nonlocal on the worldsheet when expressed in terms of $X^{25}(z,\bar z)$, since $X_{L}^{25}$ and $X_{R}^{25}$ are not local operators separately.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		At $R'=\alpha'/R$ with $n'=w$ and $w'=n$, the momenta \eqref{8.2.7} are
+		\begin{equation*}
+			\frac{n'}{R'}\pm\frac{w'R'}{\alpha'}=\frac{wR}{\alpha'}\pm\frac nR \:,
+		\end{equation*}
+		that is, $k_L'=k_L$ and $k_R'=-k_R$, which is \eqref{8.3.27}. Since $X'^{25}=X_L^{25}-X_R^{25}$, each sign of $X_R$ appears twice in its OPE and in its energy-momentum tensor:
+		\begin{align*}
+			X'^{25}(z,\bar z)X'^{25}(0,0)&\sim-\frac{\alpha'}2\ln z+(-1)^2\Bigl(-\frac{\alpha'}2\ln\bar z\Bigr)=-\frac{\alpha'}2\ln|z|^2 \:,\\
+			\tilde T(\bar z)=-\frac1{\alpha'}:\mathrel{\bar\partial X'^{25}\bar\partial X'^{25}}:&=-\frac{(-1)^2}{\alpha'}:\mathrel{\bar\partial X_R^{25}\bar\partial X_R^{25}}: \:,\qquad
+			T(z)=-\frac1{\alpha'}:\mathrel{\partial X_L^{25}\partial X_L^{25}}: \:.
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
 
 This equivalence is called $T$-duality. That the limits $R \rightarrow 0$ and $R \rightarrow \infty$ are physically the same is completely unlike the behavior of point particles, and it is another sign that strings see geometry very differently at short distances. The space of inequivalent theories is the half-line $R \geq \alpha^{\prime 1 / 2}$. We could also take the range $0 \leq R \leq \alpha^{\prime 1 / 2}$, but the larger radius is the more natural choice. The momentum continuum is more familiar to us than the winding continuum, and questions of locality are clearer in the picture of larger $R$. Therefore, the smallest radius is the self-dual radius:
 \begin{equation}
@@ -1463,6 +1863,20 @@ For $k=1$ and $G_{25,25}=1$, we have $v_{L,R}=\alpha'n/R\pm wR$, and this is the
 	&=4 \alpha^{\prime}(n_{m} w^{m}+N-\tilde{N}) \:. \label{8.4.10}
 \end{align}
 The background drops out of the second line, because $B_{mn}w^mw^n=0$. It could not appear there, since $N-\tilde N$ is an integer and cannot follow a continuous change of $G_{mn}$ and $B_{mn}$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $H$ the zero-mode energy \eqref{8.4.8}, $\frac12\alpha'm^2=H+N+\tilde N-2$. The vectors \eqref{8.4.9b} give
+		\begin{align*}
+			G_{mn}(v_L^mv_L^n+v_R^mv_R^n)&=2\,G_{mn}(v^mv^n+w^mw^nR^2) \:,\\
+			G_{mn}(v_L^mv_L^n-v_R^mv_R^n)&=4\,G_{mn}v^mw^nR=4\,v_mw^mR \:.
+		\end{align*}
+		The first line turns $H$ into $\frac1{4\alpha'}G_{mn}(v_L^mv_L^n+v_R^mv_R^n)$, which gives \eqref{8.4.9a}. Into the second we insert \eqref{8.4.7}:
+		\begin{equation*}
+			4\,v_mw^mR=4\Bigl(\alpha'\frac{n_m}R-B_{mn}w^nR\Bigr)w^mR=4\alpha'n_mw^m-4R^2\underbrace{B_{mn}w^mw^n}_{\mathclap{=0}} \:.
+		\end{equation*}
+		Adding $4\alpha'(N-\tilde N)$ gives \eqref{8.4.10}.
+	\end{proof}
+\end{tcolorbox}
 
 We now consider the torus path integral for the partition function. The antisymmetric tensor term is locally a total derivative, so it depends only on the topology of the configuration. We consider the configuration
 \begin{equation}
@@ -1481,7 +1895,11 @@ where $b_{m n}=B_{m n} R^{2} / \alpha^{\prime}$. With the Poisson resummation fo
 The prefactor contains the volume of the torus $T^k$.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		The number $w$ in \eqref{8.2.7} is minus the winding number of \eqref{8.2.3} and \eqref{8.4.4}, so the zero modes give $L_0-\tilde L_0=-n_mw_1^m$. By \eqref{8.4.7}, $v_m=(\alpha'/R)(n_m-b_{mn}w_1^n)$. The oscillators contribute $|\eta(\tau)|^{-2k}$, and the zero modes
+		On the configuration \eqref{8.4.11}, with $\partial_aX^m=w_a^mR$ constant, the $B$ term of \eqref{3.7.6} is
+		\begin{equation*}
+			\frac{\mi}{4\pi\alpha'}\,(2\pi)^2R^2\,B_{mn}(w_1^mw_2^n-w_2^mw_1^n)=\frac{2\pi\mi R^2}{\alpha'}\,B_{mn}w_1^mw_2^n=2\pi\mi\,b_{mn}w_1^mw_2^n \:,
+		\end{equation*}
+		which is \eqref{8.4.12}. In the Hamiltonian form, the number $w$ in \eqref{8.2.7} is minus the winding number of \eqref{8.2.3} and \eqref{8.4.4}, so the zero modes give $L_0-\tilde L_0=-n_mw_1^m$. By \eqref{8.4.7}, $v_m=(\alpha'/R)(n_m-b_{mn}w_1^n)$. The oscillators contribute $|\eta(\tau)|^{-2k}$, and the zero modes
 		\begin{align*}
 			&\sum_{n_m,\,w_1^m}\exp\Bigl[-\frac{\pi\tau_2}{\alpha'}\bigl(G^{mn}v_mv_n+R^2G_{mn}w_1^mw_1^n\bigr)-2\pi\mi\tau_1n_mw_1^m\Bigr]\\
 			&\quad\eqs{1}\sum_{w_1^m,\,w_2^m}\int\dif^kn\:\exp\Bigl[-\frac{\pi\tau_2}{\alpha'}\bigl(G^{mn}v_mv_n+R^2G_{mn}w_1^mw_1^n\bigr)+2\pi\mi n_m(w_2^m-\tau_1w_1^m)\Bigr]\\
@@ -1490,7 +1908,13 @@ The prefactor contains the volume of the torus $T^k$.
 			&\quad\eqs{3}\Bigl(\frac{R^2}{\alpha'\tau_2}\Bigr)^{k/2}(\det G)^{1/2}\\
 			&\qquad\qquad\times\sum_{w_1^m,\,w_2^m}\exp\Bigl[-\frac{\pi R^2}{\alpha'\tau_2}\,G_{mn}(w_2^m-\tau w_1^m)(w_2^n-\bar\tau w_1^n)-2\pi\mi b_{mn}w_1^mw_2^n\Bigr] \:.
 		\end{align*}
-		At (1), the resummation formula of Section~\ref{sec:7.2} was used for each $n_m$. At (2), $n_m=y_m+b_{mn}w_1^n$, and $b_{mn}w_1^mw_1^n=0$. At (3), we integrated the Gaussian. With $|\eta(\tau)|^{-2}=(4\pi^2\alpha'\tau_2)^{1/2}Z_X(\tau)$ from \eqref{7.2.9},
+		At (1), the resummation formula of Section~\ref{sec:7.2} was used for each $n_m$. At (2), $n_m=y_m+b_{mn}w_1^n$, and $b_{mn}w_1^mw_1^n=0$. At (3), we integrated the Gaussian,
+		\begin{align*}
+			\int\dif^ky\:\exp\Bigl[-\frac{\pi\alpha'\tau_2}{R^2}G^{mn}y_my_n+2\pi\mi y_mu^m\Bigr]
+			&=\Bigl(\frac{R^2}{\alpha'\tau_2}\Bigr)^{k/2}(\det G)^{1/2}\exp\Bigl[-\frac{\pi R^2}{\alpha'\tau_2}G_{mn}u^mu^n\Bigr] \:,\\
+			u^m&=w_2^m-\tau_1w_1^m \:,
+		\end{align*}
+		and used $(w_2-\tau_1w_1)^2+\tau_2^2w_1^2=(w_2-\tau w_1)\cdot(w_2-\bar\tau w_1)$, with the products taken with $G_{mn}$. With $|\eta(\tau)|^{-2}=(4\pi^2\alpha'\tau_2)^{1/2}Z_X(\tau)$ from \eqref{7.2.9},
 		\begin{align*}
 			&(q\bar q)^{-k/24}\operatorname{Tr}\Bigl(q^{L_0}\bar q^{\tilde L_0}\Bigr)
 			=(2\pi R)^k(\det G)^{1/2}Z_X(\tau)^k\\
@@ -1564,14 +1988,19 @@ Modular invariance also constrains $\Gamma $. We found in Section~\hyperref[sec:
 \begin{equation}
 	l \vysmwhtcircle l \in 2 \mathds{Z} \quad \forall l \in \Gamma \:. \label{8.4.19}
 \end{equation}
-\begin{tcolorbox}
-	\begin{remark}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
 		The zero modes contribute
 		\begin{equation}
 			L_0-\tilde{L}_0-(N-\tilde{N})=\frac{\alpha^{\prime}}{4}(k_{r L} k_{r L}-k_{r R} k_{r R})
 			=\frac{1}{2}(l_{rL}l_{r L}-l_{r R} l_{rR})=\frac{1}{2} l \vysmwhtcircle l \:. \tag{8.4.20}\label{8.4.20}
 		\end{equation}
-	\end{remark}
+		A state enters the partition function with the factor
+		\begin{equation*}
+			q^{L_0}\bar q^{\tilde L_0}=\me^{2\pi\mi\tau_1(L_0-\tilde L_0)}\,\me^{-2\pi\tau_2(L_0+\tilde L_0)} \:,
+		\end{equation*}
+		which under $\tau_1\to\tau_1+1$ acquires $\me^{2\pi\mi(L_0-\tilde L_0)}=\me^{\pi\mi\,l\vysmwhtcircle l}$, because $N-\tilde N$ is an integer. This phase is 1 for every $l$ if and only if \eqref{8.4.19} holds.
+	\end{proof}
 \end{tcolorbox}
 \stepcounter{equation}
 \noindent A lattice with this property is called even. The condition \eqref{8.4.19} actually implies \eqref{8.4.17}, because the OPE closes, which means that $l+l^{\prime}$ is also in $\Gamma$:
@@ -1642,6 +2071,19 @@ because $V_{\Gamma}=V_{\Gamma^{*}}^{-1}$, so that $V_{\Gamma}=1$ if \eqref{8.4.2
 \end{tcolorbox}
 
 The winding states of one circle show why both conditions are needed. If we kept only the states with even $w$, the lattice would still be even and the theory invariant under $\tau\to\tau+1$. Its unit cell, however, has $V_\Gamma=2$, and its dual also contains the points with half-integer $n$, so the partition function changes under $\tau\to-1/\tau$. A self-dual lattice is complete: every $l$ whose vertex operator is single-valued with respect to all others belongs to the spectrum.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $w$ even, a basis is $(n,w)=(1,0)$ and $(0,2)$, or $e_1=(1/r,1/r)$ and $e_2=(r,-r)$ in the components $(l_L,l_R)$. Then
+		\begin{equation*}
+			\begin{pmatrix}e_1\vysmwhtcircle e_1&e_1\vysmwhtcircle e_2\\e_2\vysmwhtcircle e_1&e_2\vysmwhtcircle e_2\end{pmatrix}=\begin{pmatrix}0&2\\2&0\end{pmatrix} ,\qquad
+			V_\Gamma=\Bigl|\det\begin{pmatrix}1/r&1/r\\r&-r\end{pmatrix}\Bigr|=2 \:,
+		\end{equation*}
+		so the lattice is even. A point $l'$ with $(n',w')$ is in $\Gamma^*$ if
+		\begin{equation*}
+			l'\vysmwhtcircle e_1=w'\in\mathds Z \:,\qquad l'\vysmwhtcircle e_2=2n'\in\mathds Z \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 The consistency conditions can be summarized in one requirement. $\Gamma$ must be an \emph{even self-dual lattice} with signature $(k, k)$, where even refers to the property \eqref{8.4.19} and self-dual to \eqref{8.4.25}.
 
@@ -1664,6 +2106,23 @@ where the winding number is now called $m$ and $r=R(2 / \alpha^{\prime})^{1 / 2}
 	l_{L}^{\prime}=l_{L} \cosh \lambda+l_{R} \sinh \lambda\:, \quad l_{R}^{\prime}=l_{L} \sinh \lambda+l_{R} \cosh \lambda \label{8.4.28}
 \end{equation}
 turns the lattice into the one with $r^{\prime}=r \me^{-\lambda}$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The matrix of \eqref{8.4.28} preserves $\eta=\operatorname{diag}(1,-1)$,
+		\begin{equation*}
+			\underbrace{\begin{pmatrix}\cosh\lambda&\sinh\lambda\\\sinh\lambda&\cosh\lambda\end{pmatrix}}_{\mathclap{\Lambda^T}}
+			\begin{pmatrix}1&0\\0&-1\end{pmatrix}
+			\underbrace{\begin{pmatrix}\cosh\lambda&\sinh\lambda\\\sinh\lambda&\cosh\lambda\end{pmatrix}}_{\mathclap{\Lambda}}
+			=\begin{pmatrix}1&0\\0&-1\end{pmatrix} ,
+		\end{equation*}
+		and acts on the point \eqref{8.4.27} with the integers $(n,m)$ as
+		\begin{equation*}
+			\Lambda\begin{pmatrix}\frac nr+\frac{mr}2\\[2pt]\frac nr-\frac{mr}2\end{pmatrix}
+			=\begin{pmatrix}\frac nr\me^{\lambda}+\frac{mr}2\me^{-\lambda}\\[2pt]\frac nr\me^{\lambda}-\frac{mr}2\me^{-\lambda}\end{pmatrix} .
+		\end{equation*}
+		This is the point with the same integers at the radius $r'=r\me^{-\lambda}$.
+	\end{proof}
+\end{tcolorbox}
 
 A change of the radius is thus a boost, and in Figure~\ref{fig:8.4b} it moves each point along its hyperbola $l_L^2-l_R^2=2nw$. The masses depend on $l_L^2+l_R^2$ and change. At $r=\sqrt2$, the points $\pm(1,1)$ have $l_R=0$ and $l_L^2=2$, and those with $nw=-1$ have $l_L=0$ and $l_R^2=2$. These are the additional gauge bosons \eqref{8.3.9}. After a boost, $l_R$ is non-zero for $\pm(1,1)$, and \eqref{8.4.15} with $N=0$ and $\tilde N=1$ gives
 \begin{equation*}
@@ -1707,6 +2166,18 @@ Compared with the compactification of one dimension, the $T$-duality symmetry is
 	\begin{pmatrix}n\\w\end{pmatrix}\to\pm\begin{pmatrix}0&1\\1&0\end{pmatrix}\begin{pmatrix}n\\w\end{pmatrix} .
 \end{equation*}
 They are the reflection $X\to-X$ and $T$-duality.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Let $n'=an+bw$ and $w'=cn+dw$ with integers $a,b,c,d$. Then
+		\begin{equation*}
+			n'w'=ac\,n^2+(ad+bc)\,nw+bd\,w^2 \:,
+		\end{equation*}
+		and $n'w'=nw$ for all $n,w$ requires $ac=0$, $bd=0$ and $ad+bc=1$. For $a\neq0$ these give $c=0$, $ad=1$ and then $b=0$, and for $a=0$ they give $bc=1$ and then $d=0$:
+		\begin{equation*}
+			\begin{pmatrix}a&b\\c&d\end{pmatrix}=\pm\begin{pmatrix}1&0\\0&1\end{pmatrix}\quad\text{or}\quad\pm\begin{pmatrix}0&1\\1&0\end{pmatrix} .
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 If $\Lambda^{\prime \prime}$ belongs to this subgroup, then $\Lambda \Gamma_{0}$ and $\Lambda \Lambda^{\prime \prime} \Gamma_{0}$ are obviously the same lattice. In summary, we have the equivalence relations
 \begin{subequations} \label{8.4.31}
@@ -1736,6 +2207,32 @@ where the $N_{m n}$ are integers. From the canonical result \eqref{8.4.7} or the
 	R\to\alpha'/R\ \text{on one axis}:&\qquad w'^m=n_m \:,\quad n_m'=w^m\quad\text{for this }m \:.
 \end{align*}
 Each of them leaves $n_mw^m$ unchanged, the second one because $N_{mn}w^mw^n=0$. The shift has no counterpart for $k=1$. Together, these transformations generate the entire $T$-duality group.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We collect the integers as $N=(n_m;w^m)$ and use $k\times k$ blocks. Then
+		\begin{equation*}
+			2n_mw^m=N^T\hat\eta N \:,\qquad \hat\eta=\begin{pmatrix}0&1\\1&0\end{pmatrix} ,\qquad N\to MN \quad\text{with}\quad M^T\hat\eta M=\hat\eta \:.
+		\end{equation*}
+		The three transformations are
+		\begin{equation*}
+			M_L=\begin{pmatrix}(L^{-1})^T&0\\0&L\end{pmatrix} ,\qquad
+			M_N=\begin{pmatrix}1&N_{mn}\\0&1\end{pmatrix} ,\qquad
+			M_T=\begin{pmatrix}1-P&P\\P&1-P\end{pmatrix} ,
+		\end{equation*}
+		where $P$ is the diagonal matrix with a 1 for the dualized axis. For the shift,
+		\begin{equation*}
+			M_N^T\hat\eta M_N=\begin{pmatrix}1&0\\N_{mn}^T&1\end{pmatrix}\begin{pmatrix}0&1\\1&N_{mn}\end{pmatrix}
+			=\begin{pmatrix}0&1\\1&N_{mn}+N_{mn}^T\end{pmatrix}=\hat\eta \:,
+		\end{equation*}
+		because $N_{mn}$ is antisymmetric, and $M_L$ and $M_T$ are checked in the same way. For $k=2$, with $N=(n_{24},n_{25};w^{24},w^{25})$, examples are $x'^{24}=x^{24}-x^{25}$, the shift $b_{24,25}\to b_{24,25}+1$, and $T$-duality on $X^{24}$:
+		\begin{equation*}
+			M_L=\begin{pmatrix}1&0&0&0\\1&1&0&0\\0&0&1&-1\\0&0&0&1\end{pmatrix} ,\quad
+			M_N=\begin{pmatrix}1&0&0&1\\0&1&-1&0\\0&0&1&0\\0&0&0&1\end{pmatrix} ,\quad
+			M_T=\begin{pmatrix}0&0&1&0\\0&1&0&0\\1&0&0&0\\0&0&0&1\end{pmatrix} .
+		\end{equation*}
+		With real $L$ and a real antisymmetric $N_{mn}$, the matrices $M_L$ and $M_N$ belong to $O(k,k,\mathds R)$.
+	\end{proof}
+\end{tcolorbox}
 
 For a general $\Lambda$, there are no $\Lambda_{1}$ and $\Lambda_2$ in the two groups of the denominator with $\Lambda_{1} \Lambda \Lambda_{2}=\Lambda$, so no $T$-duality leaves the point fixed. At some special $\Lambda$, solutions of $\Lambda_{1} \Lambda \Lambda_{2}=\Lambda$ exist, and these are fixed points of the $T$-duality element $\Lambda_{2}$. In the one-dimensional case, the lattice of Figure~\ref{fig:8.4b}(a) is its own mirror image, so $r=\sqrt2$ is such a point, and it is also the point of enhanced gauge symmetry. In higher-dimensional cases, larger gauge groups than products of $SU(2)$ appear at different points, which we discuss further in Chapter~\hyperref[cha:11]{11}.
 
@@ -1853,6 +2350,23 @@ where $V$ is the volume of the compact 2-torus.
 	\end{array}
 \end{equation*}
 The coordinate transformation \eqref{8.4.33} acts on the spacetime 2-torus just as the modular group acts on the worldsheet 2-torus. It generates $P S L(2, \mathds{Z})$ on $\tau$ and leaves $\rho$ unchanged. The antisymmetric tensor shift \eqref{8.4.34} is $\rho \rightarrow \rho+N_{24,25}$ with $\tau$ unchanged. Simultaneous $T$-duality on $X^{24}$ and $X^{25}$ gives $\rho \rightarrow-1 / \rho$ and leaves $\tau$ unchanged, if it is combined with the rotation in the table. The exchange $n_m\leftrightarrow w^m$ alone gives $(-1/\tau,-1/\rho)$, because the dual coordinates carry the inverse metric. The latter two transformations generate $P S L(2, \mathds{Z})$ on $\rho$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Let $P(\tau,\rho;n,w)=n_{25}-\tau n_{24}+\rho\,(w^{24}+\tau w^{25})$, so that $l_R^2=|P(\tau,\rho)|^2/2\tau_2\rho_2$ and $l_L^2=|P(\tau,\bar\rho)|^2/2\tau_2\rho_2$. A transformation with new integers $(n',w')$ leaves the spectrum unchanged if $P(\tau',\rho';n',w')=c\,P(\tau,\rho;n,w)$ and $\tau'_2\rho'_2=|c|^2\tau_2\rho_2$. With the integers of the table,
+		\begin{align*}
+			\tau+1:\qquad& n_{25}+n_{24}-(\tau+1)n_{24}+\rho\,\bigl[w^{24}-w^{25}+(\tau+1)w^{25}\bigr]=P \:,\\
+			-1/\tau:\qquad& n_{24}-\frac{n_{25}}\tau-\rho\,\Bigl(w^{25}+\frac{w^{24}}\tau\Bigr)=-\frac P\tau \:,\qquad \tau_2'=\frac{\tau_2}{|\tau|^2} \:,\\
+			\rho+1:\qquad& n_{25}-w^{24}-\tau(n_{24}+w^{25})+(\rho+1)(w^{24}+\tau w^{25})=P \:,\\
+			-1/\rho:\qquad& w^{24}+\tau w^{25}-\frac1\rho\,(-n_{25}+\tau n_{24})=\frac P\rho \:,\qquad \rho_2'=\frac{\rho_2}{|\rho|^2} \:,\\
+			\tau\leftrightarrow\rho:\qquad& n_{25}+\rho w^{24}+\tau\,(-n_{24}+\rho w^{25})=P \:,\\
+			(-\bar\tau,-\bar\rho):\qquad& n_{25}-\bar\tau n_{24}+\bar\rho\,(w^{24}+\bar\tau w^{25})=\bar P \:.
+		\end{align*}
+		The same substitutions with $\bar\rho$ in place of $\rho$ give the statement for $l_L^2$. The exchange $n_m\leftrightarrow w^m$ with $(-1/\tau,-1/\rho)$ gives $c=1/\tau\rho$:
+		\begin{equation*}
+			w^{25}+\frac{w^{24}}\tau-\frac1\rho\Bigl(n_{24}-\frac{n_{25}}\tau\Bigr)=\frac P{\tau\rho} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 Additionally, $T$-duality on $X^{24}$ yields $(\tau, \rho) \rightarrow(\rho, \tau)$. For a rectangular torus with the radii $R_{24}$ and $R_{25}$ and $B_{mn}=0$, we have
 \begin{equation*}
@@ -1864,7 +2378,26 @@ and $R_{24}\to\alpha'/R_{24}$ exchanges the two. $T$-duality on one circle there
 \end{equation}
 The product is semidirect, because the last two transformations of the table do not commute with the two groups $PSL(2,\mathds Z)$. A further equivalence comes from worldsheet parity $(\tau, \rho) \rightarrow(\tau,-\bar{\rho}) $, which flips the sign of the $\vysmwhtcircle$ product because it exchanges $l_L$ and $l_R$.
 
-The moduli space is thus the product of two torus moduli spaces, up to some discrete equivalences. At the fixed point $\tau=\rho=\me^{2\pi\mi/3}$, where $b_{24,25}=-\frac12$, six points of the lattice have $(l_L^2,l_R^2)=(2,0)$ and six have $(0,2)$. With the four vectors that exist for all moduli, they give the $8+8$ gauge bosons of $SU(3)\times SU(3)$. The kinetic term is proportional to
+The moduli space is thus the product of two torus moduli spaces, up to some discrete equivalences. At the fixed point $\tau=\rho=\me^{2\pi\mi/3}$, where $b_{24,25}=-\frac12$, six points of the lattice have $(l_L^2,l_R^2)=(2,0)$ and six have $(0,2)$. With the four vectors that exist for all moduli, they give the $8+8$ gauge bosons of $SU(3)\times SU(3)$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		At $\tau=\rho=\omega\equiv\me^{2\pi\mi/3}$ we have $\tau_2\rho_2=\frac34$ and $\omega^2=-1-\omega$. The massless vectors with one oscillator and internal momentum have $(l_L^2,l_R^2)=(2,0)$ or $(0,2)$. The condition $l_R=0$ is
+		\begin{align*}
+			0&=n_{25}-\omega n_{24}+\omega\,(w^{24}+\omega w^{25})=n_{25}-w^{25}+\omega\,(w^{24}-w^{25}-n_{24})\\
+			&\Rightarrow\quad n_{25}=w^{25}\:,\qquad w^{24}=n_{24}+w^{25} \:.
+		\end{align*}
+		With $a=n_{24}$ and $b=w^{25}$, and $\bar\rho=\omega^2$,
+		\begin{equation*}
+			l_L^2=\frac{|n_{25}-\omega n_{24}+\omega^2(w^{24}+\omega w^{25})|^2}{3/2}=\frac{|(b-a)-\omega\,(2a+b)|^2}{3/2}=2\,(a^2+ab+b^2) \:.
+		\end{equation*}
+		So $l_L^2=2$ for the six solutions of $a^2+ab+b^2=1$,
+		\begin{equation*}
+			(a,b)=\pm(1,0)\:,\quad\pm(0,1)\:,\quad\pm(1,-1) \:.
+		\end{equation*}
+		The six points with $(l_L^2,l_R^2)=(0,2)$ follow from $l_L=0$ in the same way. Each side has six charged and two neutral vectors, which are the $8$ of $SU(3)$.
+	\end{proof}
+\end{tcolorbox}
+\noindent The kinetic term is proportional to
 \begin{equation}
 	\frac{\partial_{\mu} \tau \partial^{\mu} \bar{\tau}}{\tau_{2}^{2}}
 	+\frac{\partial_{\mu} \rho \partial^{\mu} \bar{\rho}}{\rho_{2}^{2}} \:. \label{8.4.40}
@@ -1926,12 +2459,8 @@ The moduli space is thus the product of two torus moduli spaces, up to some disc
 			S_{K_1} = 2\rho_2^{-2}\partial_\mu \rho_2\partial^\mu \rho_2 
 			+ \operatorname{tr}\left((\mathfrak{G}^{-1}\partial_\mu \mathfrak{G})(\mathfrak{G}^{-1}\partial^\mu \mathfrak{G})\right)
 		\end{equation}
-	\end{proof}
-\end{tcolorbox}
-\noindent The first term is the change of the area at fixed shape, and the trace is the change of the shape at fixed area.
-\begin{tcolorbox}[breakable]
-	\begin{proof}
-		The matrix \(\mathfrak{G}\) and its inverse are
+
+		\emph{The shape.} The term $2\rho_2^{-2}\partial_\mu\rho_2\partial^\mu\rho_2$ is the change of the area at fixed shape, and the trace is the change of the shape at fixed area. The matrix \(\mathfrak{G}\) and its inverse are
 		\begin{equation}
 			\mathfrak{G} = \frac{1}{\tau_2} \begin{pmatrix} 1 & \tau_1 \\ \tau_1 & |\tau|^2 \end{pmatrix}, \qquad
 			\mathfrak{G}^{-1} = \frac{1}{\tau_2} \begin{pmatrix} |\tau|^2 & -\tau_1 \\ -\tau_1 & 1 \end{pmatrix}
@@ -1984,12 +2513,8 @@ The moduli space is thus the product of two torus moduli spaces, up to some disc
 			S_{K_1} = 2 \rho_2^{-2} \partial_\mu \rho_2 \partial^\mu \rho_2 
 			+ 2 \tau_2^{-2} \partial_\mu \tau \partial^\mu \bar{\tau}
 		\end{equation}
-	\end{proof}
-\end{tcolorbox}
-\noindent The missing derivatives of $\rho_1$ come from the antisymmetric tensor.
-\begin{tcolorbox}[breakable]
-	\begin{proof}
-		The second part of the kinetic term is
+
+		\emph{The antisymmetric tensor.} It supplies the missing derivatives of $\rho_1$. The second part of the kinetic term is
 		\begin{equation}
 			S_{K_2} = G^{mn} G^{pq} \partial_\mu B_{mp} \partial^\mu B_{nq}
 		\end{equation}
@@ -2053,6 +2578,18 @@ This is the same as the previous result \eqref{8.4.32}. In particular, just as $
 	l\vysmwhtcircle l=2n_mw^m=2\det W \:,\qquad W=\begin{pmatrix}n_{25}&-n_{24}\\ w^{24}&w^{25}\end{pmatrix} ,
 \end{equation*}
 and $\det W$ is invariant under $W\to AWB$ with $A,B\in SL(2,\mathds R)$. The matrix $A$ belongs to the group that acts on $\rho$, and $B$ to the one that acts on $\tau$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The integers of the table give
+		\begin{align*}
+			\tau+1:&\quad W'=\begin{pmatrix}n_{25}+n_{24}&-n_{24}\\ w^{24}-w^{25}&w^{25}\end{pmatrix}=W\begin{pmatrix}1&0\\-1&1\end{pmatrix} , &
+			-1/\tau:&\quad W'=W\begin{pmatrix}0&1\\-1&0\end{pmatrix} ,\\
+			\rho+1:&\quad W'=\begin{pmatrix}n_{25}-w^{24}&-n_{24}-w^{25}\\ w^{24}&w^{25}\end{pmatrix}=\begin{pmatrix}1&-1\\0&1\end{pmatrix}W \:, &
+			-1/\rho:&\quad W'=\begin{pmatrix}0&1\\-1&0\end{pmatrix}W \:.
+		\end{align*}
+		Matrices that act from the left and from the right commute, $(AW)B=A(WB)$, and $\det(AWB)=\det W$ because $\det A=\det B=1$.
+	\end{proof}
+\end{tcolorbox}
 
 
 
@@ -2111,6 +2648,27 @@ because every oscillator $\alpha^{25}_{-m}$ or $\tilde\alpha^{25}_{-m}$ changes 
 	\frac{1}{\sqrt2}\Bigl(|N, \tilde{N} ; k^{\mu}, n, w \rangle+(-1)^{\sum_{m}(N_{m}^{25}+\tilde{N}_{m}^{25})}|N, \tilde{N} ; k^{\mu}, -n, -w \rangle\Bigr) \:.
 \end{equation*}
 For $w=0$ and without oscillators in the direction 25, the wave function is $\cos(nX^{25}/R)$. This is a standing wave on the segment, whose derivative is zero at both ends.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		A state with $N_m$ quanta of $\alpha^{25}_{-m}$ and $\tilde N_m$ quanta of $\tilde\alpha^{25}_{-m}$ is a product of these oscillators on $|0;k,n,w\rangle$. Since $rX^{25}r^{-1}=-X^{25}$, we have $r\alpha^{25}_{m}r^{-1}=-\alpha^{25}_{m}$, $r\tilde\alpha^{25}_{m}r^{-1}=-\tilde\alpha^{25}_{m}$ and $r|0;k,n,w\rangle=|0;k,-n,-w\rangle$, so
+		\begin{align*}
+			&r\prod_m(\alpha^{25}_{-m})^{N_m}(\tilde\alpha^{25}_{-m})^{\tilde N_m}|0;k,n,w\rangle\\
+			&\qquad=\prod_m(r\alpha^{25}_{-m}r^{-1})^{N_m}(r\tilde\alpha^{25}_{-m}r^{-1})^{\tilde N_m}\,r|0;k,n,w\rangle\\
+			&\qquad=(-1)^{\sum_m(N_m+\tilde N_m)}\prod_m(\alpha^{25}_{-m})^{N_m}(\tilde\alpha^{25}_{-m})^{\tilde N_m}|0;k,-n,-w\rangle \:,
+		\end{align*}
+		which is \eqref{8.5.5}. Because $r^2=1$, the combination $|\psi\rangle+r|\psi\rangle$ is invariant for every $|\psi\rangle$. Without oscillators and with $w=0$, the wave functions of $\pm n$ are $\me^{\pm\mi nx^{25}/R}$, and
+		\begin{gather*}
+			\frac{1}{\sqrt2}\bigl(\me^{\mi nx^{25}/R}+\me^{-\mi nx^{25}/R}\bigr)=\sqrt2\cos\frac{nx^{25}}R \:,\\
+			\partial_{25}\cos\frac{nx^{25}}R=-\frac nR\sin\frac{nx^{25}}R=0\quad\text{at }x^{25}=0,\,\pi R \:.
+		\end{gather*}
+		At level one with $n=w=0$, each index 25 gives one factor $-1$:
+		\begin{align*}
+			r\,\alpha^{\mu}_{-1}\tilde\alpha^{25}_{-1}|0;k\rangle&=-\alpha^{\mu}_{-1}\tilde\alpha^{25}_{-1}|0;k\rangle \:, &
+			r\,\alpha^{25}_{-1}\tilde\alpha^{25}_{-1}|0;k\rangle&=(-1)^2\,\alpha^{25}_{-1}\tilde\alpha^{25}_{-1}|0;k\rangle \:.
+		\end{align*}
+		A translation $x^{25}\to x^{25}+\chi(x^\mu)$ is compatible with the identification only if it commutes with $r$, but $-(x^{25}+\chi)\neq-x^{25}+\chi$ for a general function $\chi$.
+	\end{proof}
+\end{tcolorbox}
 
 For a general $R$, massless states have $n=w=0$, so the projection only requires that the number of excitations in the 25th dimension is even. This is how it acts on the lightest states:
 
@@ -2143,6 +2701,26 @@ There are also twisted strings around the other fixed point:
 	X^{25}(\sigma^{1}+2 \pi)=2 \pi R-X^{25}(\sigma^{1}) \:. \label{8.5.7}
 \end{equation}
 The field is transformed by $tr$ if we go once around the string. The mode expansion differs from the one above only by an additional constant term $\pi R$. All other fixed points $n \pi R$ are images under $t$ transformations, because $t$ takes $n\pi R$ to $(n+2)\pi R$. There is thus one twisted sector for each of the two fixed points of the circle (Figure~\ref{fig:8.5b}(b)).
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The equation of motion $\partial\bar\partial X^{25}=0$ makes $\partial X^{25}$ holomorphic, with the Laurent series
+		\begin{equation*}
+			\partial X^{25}(z)=-\mi\Bigl(\frac{\alpha^\prime}2\Bigr)^{1/2}\sum_\nu\alpha^{25}_\nu\,z^{-\nu-1} \:.
+		\end{equation*}
+		On the cylinder, $z=\me^{-\mi w}$ with $w=\sigma^1+\mi\sigma^2$, so
+		\begin{equation*}
+			\partial_wX^{25}=-\mi z\,\partial X^{25}=-\Bigl(\frac{\alpha^\prime}2\Bigr)^{1/2}\sum_\nu\alpha^{25}_\nu\,\me^{\mi\nu w} \:.
+		\end{equation*}
+		Under $w\to w+2\pi$ each term is multiplied by $\me^{2\pi\mi\nu}$, and \eqref{8.5.4} requires $\me^{2\pi\mi\nu}=-1$, that is, $\nu=m+\frac12$. The same holds for $\bar\partial X^{25}$. There is no $\nu=0$, so integration gives no logarithm,
+		\begin{equation*}
+			X^{25}=x^{25}+\mi\Bigl(\frac{\alpha^\prime}2\Bigr)^{1/2}\sum_\nu\frac1\nu\bigl(\alpha^{25}_\nu z^{-\nu}+\tilde\alpha^{25}_\nu\bar z^{-\nu}\bigr)=x^{25}+Y \:,
+		\end{equation*}
+		where $Y$ changes sign around the string. Then $X^{25}(\sigma^1+2\pi)=x^{25}-Y$, while \eqref{8.5.4} requires $-x^{25}-Y$, so $x^{25}=0$. For \eqref{8.5.7} the condition is
+		\begin{equation*}
+			x^{25}-Y=2\pi R-x^{25}-Y\quad\Rightarrow\quad x^{25}=\pi R \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 To find the masses of the twisted states, we need their zero-point energy. According to section~\hyperref[sec:2.9]{2.9}, the zero-point energy of $X^{25}$ shifts from $-\frac{1}{24}$ for a periodic boson to $\frac{1}{48}$ for an antiperiodic boson, a net increase of $+\frac{1}{16}$. These are the values of \eqref{2.9.19},
 \begin{equation*}
@@ -2151,21 +2729,58 @@ To find the masses of the twisted states, we need their zero-point energy. Accor
 For $L_0$ we add $\frac1{24}c$ with $c=1$, which gives $0$ for the periodic boson and $\frac1{48}+\frac1{24}=\frac1{16}$ for the antiperiodic one. The operator that creates the twisted ground state therefore has the weights $h=\tilde h=\frac1{16}$. The energy-momentum tensor confirms this without a divergent sum.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		We write $|T\rangle$ for the twisted ground state, with $\langle T|T\rangle=1$. The derivative of \eqref{8.5.6} is $\partial X=-\mi(\alpha^\prime/2)^{1/2}\sum_m\alpha_{m+1/2}\,z^{-m-3/2}$, and for $|z|>|w|$
+		\emph{Mode sum.} With $[\alpha_\nu,\alpha_{\nu^\prime}]=\nu\,\delta_{\nu+\nu^\prime,0}$, normal ordering one chirality of one real boson gives
+		\begin{equation*}
+			\frac12\sum_{\nu\neq0}\alpha_{-\nu}\alpha_\nu=\sum_{\nu>0}\alpha_{-\nu}\alpha_\nu+\frac12\sum_{\nu>0}\nu \:.
+		\end{equation*}
+		For $\nu=m-\theta$, $m=1,2,\ldots$, the constant follows from \eqref{2.9.19},
+		\begin{equation*}
+			\frac12\sum_{m=1}^{\infty}(m-\theta)=\frac1{48}-\frac{(2\theta-1)^2}{16}
+			=\begin{cases}-\frac1{24}\,, & \theta=0\quad\text{(periodic)},\\[2pt] +\frac1{48}\,, & \theta=\frac12\quad\text{(antiperiodic)}.\end{cases}
+		\end{equation*}
+		Adding $\frac c{24}=\frac1{24}$ gives $h=0$ and $h=\frac1{48}+\frac1{24}=\frac1{16}$.
+
+		\emph{OPE with the twist state.} We write $|T\rangle$ for the twisted ground state, with $\langle T|T\rangle=1$ and $\alpha_{m+1/2}|T\rangle=0$ for $m\ge0$. The derivative of \eqref{8.5.6} is $\partial X=-\mi(\alpha^\prime/2)^{1/2}\sum_m\alpha_{m+1/2}\,z^{-m-3/2}$, and for $|z|>|w|$
 		\begin{align*}
 			\langle T|\partial X(z)\,\partial X(w)|T\rangle
-			&\eqs{1}-\frac{\alpha^\prime}{2}\sum_{m=0}^{\infty}\Bigl(m+\frac12\Bigr)z^{-m-3/2}\,w^{m-1/2}
-			=-\frac{\alpha^\prime}{2}\,\frac{\frac12\bigl[(z/w)^{1/2}+(w/z)^{1/2}\bigr]}{(z-w)^2}\\
+			&\eqs{1}-\frac{\alpha^\prime}{2}\sum_{m=0}^{\infty}\Bigl(m+\frac12\Bigr)z^{-m-3/2}\,w^{m-1/2}\\
+				&=-\frac{\alpha^\prime}{2}\,z^{-3/2}w^{-1/2}\sum_{m=0}^\infty\Bigl(m+\frac12\Bigr)x^m\\
+				&=-\frac{\alpha^\prime}{2}\,z^{-3/2}w^{-1/2}\biggl[\frac{x}{(1-x)^2}+\frac{1}{2(1-x)}\biggr]\\
+				&=-\frac{\alpha^\prime}{2}\,z^{-3/2}w^{-1/2}\,\frac{1+x}{2(1-x)^2}\\
+				&=-\frac{\alpha^\prime}{2}\,\frac{\frac12\bigl[(z/w)^{1/2}+(w/z)^{1/2}\bigr]}{(z-w)^2}\\
 			&\eqs{2}-\frac{\alpha^\prime}{2}\biggl[\frac1{(z-w)^2}+\frac1{8w^2}+O(z-w)\biggr] \:.
 		\end{align*}
-		At (1), $[\alpha_{m+1/2},\alpha_{-m-1/2}]=m+\frac12$. At (2), we expanded in $z-w$. The first term is the singularity of the OPE, which the normal ordering in $T=-\frac1{\alpha^\prime}{:}\partial X\partial X{:}$ removes, so
+		At (1), $[\alpha_{m+1/2},\alpha_{-m-1/2}]=m+\frac12$, and below $x=w/z$. At (2), we set $z=w(1+u)$ and used $(1+u)^{1/2}+(1+u)^{-1/2}=2+\frac{u^2}4+O(u^3)$. The first term is the singularity of the OPE, which the normal ordering in $T=-\frac1{\alpha^\prime}{:}\partial X\partial X{:}$ removes, so
 		\begin{equation*}
 			\langle T|T(w)|T\rangle=-\frac1{\alpha^\prime}\Bigl(-\frac{\alpha^\prime}{2}\Bigr)\frac1{8w^2}=\frac{1}{16\,w^2} \:.
 		\end{equation*}
-		In a state of weight $h$ this expectation value is $h/w^2$, and the same holds for $\tilde T$, so
+		Since $T(w)=\sum_nL_nw^{-n-2}$ and only $L_0$ has an expectation value, in a state of weight $h$ this is $h/w^2$. The same holds for $\tilde T$, so
+			\begin{equation*}
+				h=\tilde h=\frac1{16} \:.
+			\end{equation*}
+
+		\emph{General twist.} For two real coordinates rotated by an angle $2\pi\theta$, $0<\theta<1$, the field $Z=(X_1+\mi X_2)/\sqrt2$ obeys $Z(\sigma^1+2\pi)=\me^{2\pi\mi\theta}Z(\sigma^1)$. Then
 		\begin{equation*}
-			h=\tilde h=\frac1{16} \:.
+			\partial Z=-\mi\Bigl(\frac{\alpha^\prime}2\Bigr)^{1/2}\sum_{m}\beta_{m+\theta}\,z^{-m-\theta-1} \:,\qquad
+			\partial\bar Z=-\mi\Bigl(\frac{\alpha^\prime}2\Bigr)^{1/2}\sum_{m}\gamma_{m-\theta}\,z^{-m+\theta-1} \:,
 		\end{equation*}
+		with $[\beta_{m+\theta},\gamma_{n-\theta}]=(m+\theta)\delta_{m+n,0}$. The twist state is annihilated by $\beta_{m+\theta}$ for $m\ge0$ and by $\gamma_{m-\theta}$ for $m\ge1$, so with $x=w/z$
+		\begin{align*}
+			&\langle T|\partial Z(z)\,\partial\bar Z(w)|T\rangle\\
+			&\qquad=-\frac{\alpha^\prime}2\,z^{-\theta-1}w^{\theta-1}\sum_{m=0}^{\infty}(m+\theta)\,x^m
+			=-\frac{\alpha^\prime}2\,z^{-\theta-1}w^{\theta-1}\,\frac{\theta+(1-\theta)x}{(1-x)^2}\\
+			&\qquad=-\frac{\alpha^\prime}2\,\frac{(z/w)^{1-\theta}\,[\theta+(1-\theta)w/z]}{(z-w)^2}\\
+			&\qquad=-\frac{\alpha^\prime}2\biggl[\frac1{(z-w)^2}+\frac{\theta(1-\theta)}{2w^2}+O(z-w)\biggr] \:.
+		\end{align*}
+		With $T=-\frac2{\alpha^\prime}{:}\partial Z\partial\bar Z{:}$,
+		\begin{equation*}
+			\langle T|T(w)|T\rangle=\frac{\theta(1-\theta)}{2w^2}\quad\Rightarrow\quad h=\frac{\theta(1-\theta)}2 \:.
+		\end{equation*}
+		The mode sum gives the same, since the frequencies are $m-\theta$ and $m-(1-\theta)$ and $c=2$:
+		\begin{equation*}
+			2\biggl[\frac1{48}-\frac{(2\theta-1)^2}{16}\biggr]+\frac2{24}=\frac{\theta(1-\theta)}2 \:.
+		\end{equation*}
+		At $\theta=\frac12$ this is $\frac18=2\cdot\frac1{16}$.
 	\end{proof}
 \end{tcolorbox}
 \noindent The constant $-1$ in the mass-shell condition of the untwisted string is thus replaced by $-1+\frac1{16}$. In the twisted sectors, the mass-shell condition is
@@ -2176,8 +2791,48 @@ Additionally, the contribution of the oscillators in the 25th dimension to the l
 \begin{equation*}
 	m^2=-\frac{15}{4\alpha^\prime}\quad(N=0) \:,\qquad m^2=-\frac{7}{4\alpha^\prime}\quad(N=\tfrac12) \:,\qquad m^2=+\frac{1}{4\alpha^\prime}\quad(N=1) \:.
 \end{equation*}Massless twisted states do not exist. The extension to the more general case \eqref{8.5.2} is straightforward, with the zero-point energy increased by $\frac{k}{16}$. Although there are singularities in spacetime, the quantization is completely consistent.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		A physical state satisfies $(L_0+E_0)|\psi\rangle=0$ and the same with $\tilde L_0$, where $L_0=\frac{\alpha^\prime}4p^\mu p_\mu+N$ and $E_0$ is the zero-point energy of the 24 transverse coordinates:
+		\begin{equation*}
+			E_0=\underbrace{24\Bigl(-\frac1{24}\Bigr)=-1}_{\mathclap{\text{untwisted}}} \:,\qquad
+			E_0=\underbrace{23\Bigl(-\frac1{24}\Bigr)+\frac1{48}=-\frac{15}{16}}_{\mathclap{\text{twisted}}} \:.
+		\end{equation*}
+		With $m^2=-p^\mu p_\mu$ this is \eqref{8.5.8}. With $N_m$ quanta in the mode $m-\frac12$ of $X^{25}$ and $K=\sum_mN_m$,
+		\begin{equation*}
+			N=\text{integer}+\sum_{m=1}^{\infty}\Bigl(m-\frac12\Bigr)N_m=\text{integer}+\frac K2 \:,\qquad
+			N-\tilde N=\text{integer}+\frac{K-\tilde K}2 \:,
+		\end{equation*}
+		so $N=\tilde N$ requires $K-\tilde K$, and hence $K+\tilde K$, to be even, which is $(-1)^{K+\tilde K}=+1$. Then
+		\begin{center}
+			\renewcommand{\arraystretch}{1.35}
+			\begin{tabular}{llc}
+				\hline
+				$N=\tilde N$ & example & $\alpha^\prime m^2=4(N-\frac{15}{16})$\\
+				\hline
+				$0$ & $|T\rangle$ & $-\frac{15}4$\\
+				$\frac12$ & $\alpha^{25}_{-1/2}\tilde\alpha^{25}_{-1/2}|T\rangle$ & $-\frac74$\\
+				$1$ & $\alpha^{\mu}_{-1}\tilde\alpha^{\nu}_{-1}|T\rangle$ & $+\frac14$\\
+				\hline
+			\end{tabular}
+		\end{center}
+		For $k$ inverted coordinates,
+		\begin{equation*}
+			E_0=(24-k)\Bigl(-\frac1{24}\Bigr)+\frac k{48}=-1+\frac k{16} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 A difficulty of orbifolds is that the vertex operators of twisted states are not as simple as those of winding states. There is no explicit formula like the exponential of a free field. If $z$ goes once around such an operator, $X^{25}(z,\bar z)$ changes its sign, as $z^{1/2}$ does around $z=0$. For two twisted strings and any number of untwisted strings, tree-level amplitudes can be written in the operator form $\langle T|\mathscr{V}_{U} \mathscr{V}_{U} \ldots|T\rangle$, where only untwisted vertex operators are used. For four or more twisted state vertex operators, two methods are available. (Their number must be even for the path integral to be meaningful, since each line across which the field changes its sign connects two of them.) One is the stress tensor method, which we used in section~\hyperref[sec:7.2]{7.2} to calculate the partition function. The other is to go to the covering space, on which $X^{25}$ is single-valued, and to calculate the path integral there. For a sphere with $2g+2$ twisted state vertex operators, the covering space is a surface of genus $g$. With four of them it is the torus, on which $[(z-z_1)(z-z_2)(z-z_3)(z-z_4)]^{1/2}$ is single-valued.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Let $y^2=\prod_{i=1}^{2g+2}(z-z_i)$. Around one point $z_i$ the root $y$ changes sign, and around a circle that encloses all of them it gets $(-1)^{2g+2}=1$, so there is no branch point at infinity. The covering surface therefore consists of two copies of the sphere, joined at $2g+2$ points which count once each, and its Euler number is
+		\begin{equation*}
+			\chi=2\cdot2-(2g+2)=2-2g \:,
+		\end{equation*}
+		that of a surface of genus $g$. Four points give $g=1$.
+	\end{proof}
+\end{tcolorbox}
 
 The tree-level couplings of untwisted states are simple. On the sphere, if all external states are untwisted, twisting and projection do not enter the calculation at all, and the amplitude is the same as in the untwisted theory. Every closed curve on the sphere can then be contracted to a point or to untwisted operators, so $X^{25}$ never returns as $-X^{25}$. For example, the low-energy effective action of the massless untwisted fields is the same as we obtained in toroidal compactification, only without the vector fields. This property is often useful in analyzing the physics of orbifold theories. It is called the \emph{inheritance principle}.
 
@@ -2202,7 +2857,28 @@ where the number of twisted sectors gives a factor of 2, which cancels the $\fra
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		With $|q|=(q\bar q)^{1/2}$ and the product forms \eqref{7.2.38} and \eqref{7.2.43}, we have
+		\emph{Untwisted sector.} The states are $\prod_m(\alpha_{-m})^{N_m}(\tilde\alpha_{-m})^{\tilde N_m}|0;n,w\rangle$ with $\alpha=\alpha^{25}$, and by \eqref{8.5.5}
+		\begin{equation*}
+			\langle\psi|r|\psi\rangle=(-1)^{\sum_m(N_m+\tilde N_m)}\,\delta_{n0}\delta_{w0} \:.
+		\end{equation*}
+		Then each mode is a geometric series,
+		\begin{multline*}
+			(q\bar q)^{-1/24}\operatorname{Tr}_U\bigl(r\,q^{L_0}\bar q^{\tilde L_0}\bigr)\\
+			=(q\bar q)^{-1/24}\prod_{m=1}^\infty\sum_{N=0}^\infty(-q^m)^N\sum_{\tilde N=0}^\infty(-\bar q^m)^{\tilde N}
+			=(q\bar q)^{-1/24}\prod_{m=1}^{\infty}|1+q^m|^{-2} \:,
+		\end{multline*}
+		and the trace of 1 is $Z_{\rm tor}$ of \eqref{8.2.9}. Half their sum is \eqref{8.5.10}.
+
+		\emph{Twisted sectors.} Each fixed point $i=1,2$ has the oscillators $\alpha_{-m+1/2}$, $\tilde\alpha_{-m+1/2}$ on $|T_i\rangle$, with $r|T_i\rangle=|T_i\rangle$, and the ground state weight gives $(q\bar q)^{\frac1{16}-\frac1{24}}=(q\bar q)^{1/48}$. Hence
+		\begin{align*}
+			(q\bar q)^{-1/24}\operatorname{Tr}_{T_i}\bigl(q^{L_0}\bar q^{\tilde L_0}\bigr)&=(q\bar q)^{1/48}\prod_{m=1}^\infty\biggl|\sum_{N=0}^\infty q^{(m-1/2)N}\biggr|^2
+			=(q\bar q)^{1/48}\prod_{m=1}^\infty|1-q^{m-1/2}|^{-2} \:,\\
+			(q\bar q)^{-1/24}\operatorname{Tr}_{T_i}\bigl(r\,q^{L_0}\bar q^{\tilde L_0}\bigr)&=(q\bar q)^{1/48}\prod_{m=1}^\infty\biggl|\sum_{N=0}^\infty(-q^{m-1/2})^{N}\biggr|^2
+			=(q\bar q)^{1/48}\prod_{m=1}^\infty|1+q^{m-1/2}|^{-2} \:,
+		\end{align*}
+		where $L_0$ includes the ground state weight on the left. With $\frac12(1+r)$ and the sum over $i=1,2$ this is \eqref{8.5.11}.
+
+		\emph{Theta functions.} With $|q|=(q\bar q)^{1/2}$ and the product forms \eqref{7.2.38} and \eqref{7.2.43}, we have
 		\begin{align*}
 			\left|\frac{\eta(\tau)}{\vartheta_{10}(0,\tau)}\right|
 			&=\left|\frac{q^{1/24}\prod_m(1-q^m)}{2q^{1/8}\prod_m(1-q^m)(1+q^m)^2}\right|
@@ -2226,6 +2902,29 @@ The first term is known to be modular invariant, and the sum of the last three t
 	\end{align}
 \end{subequations}
 For example, the $\vartheta_{10}$ term comes from the untwisted sector with $r$ in the trace. The field is then periodic in the spatial direction and antiperiodic in the time direction, because $r$ acts on it before the two ends of the cylinder are glued. The $\vartheta_{01}$ term is the term with 1 in the trace of the twisted sectors, which has the opposite boundary conditions. The two are exchanged under $\tau \rightarrow-1/\tau$, which exchanges the two directions of the torus. Figure~\ref{fig:8.5c} shows all sectors, labeled by the transformation in the spatial and in the time direction. Thus, the twisted sectors are necessary for modular invariance. The trace with $r$ in the untwisted sector is not invariant alone, and $\tau\to-1/\tau$ turns it into a trace over strings that close only up to $r$. Even the number of twisted sectors is fixed. The coefficient $1$ of $|\eta/\vartheta_{01}|$ is the $\frac12$ of the projection operator times the number of fixed points.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For $\tau\to\tau+1$, we insert \eqref{7.2.39} and \eqref{7.2.44a}, whose phases drop out of the modulus:
+		\begin{align*}
+			\biggl|\frac{\eta}{\vartheta_{10}}\biggr|&\to\biggl|\frac{\me^{\mi\pi/12}\,\eta}{\me^{\mi\pi/4}\,\vartheta_{10}}\biggr|=\biggl|\frac{\eta}{\vartheta_{10}}\biggr| \:, &
+			\biggl|\frac{\eta}{\vartheta_{01}}\biggr|&\to\biggl|\frac{\eta}{\vartheta_{00}}\biggr| \:, &
+			\biggl|\frac{\eta}{\vartheta_{00}}\biggr|&\to\biggl|\frac{\eta}{\vartheta_{01}}\biggr| \:.
+		\end{align*}
+		For $\tau\to-1/\tau$, \eqref{7.2.40} and \eqref{7.2.44b} give the same factor $(-\mi\tau)^{1/2}$ above and below, so
+		\begin{align*}
+			\biggl|\frac{\eta}{\vartheta_{10}}\biggr|&\to\biggl|\frac{\eta}{\vartheta_{01}}\biggr| \:, &
+			\biggl|\frac{\eta}{\vartheta_{01}}\biggr|&\to\biggl|\frac{\eta}{\vartheta_{10}}\biggr| \:, &
+			\biggl|\frac{\eta}{\vartheta_{00}}\biggr|&\to\biggl|\frac{\eta}{\vartheta_{00}}\biggr| \:.
+		\end{align*}
+		Both transformations only permute the three terms. In terms of traces,
+		\begin{multline*}
+			\underbrace{\tfrac12(q\bar q)^{-1/24}\operatorname{Tr}_U\bigl(r\,q^{L_0}\bar q^{\tilde L_0}\bigr)}_{\mathclap{|\eta/\vartheta_{10}|}}
+			\;\xrightarrow{\;\tau\to-1/\tau\;}\;\\
+			\underbrace{(q\bar q)^{1/48}\prod_{m=1}^\infty|1-q^{m-1/2}|^{-2}}_{\mathclap{|\eta/\vartheta_{01}|}}
+			=\frac12\sum_{i=1}^{2}(q\bar q)^{-1/24}\operatorname{Tr}_{T_i}\bigl(q^{L_0}\bar q^{\tilde L_0}\bigr) \:.
+		\end{multline*}
+	\end{proof}
+\end{tcolorbox}
 
 \begin{figure}[!htbp]
 	\begin{center}
@@ -2255,13 +2954,26 @@ For the circle twisted by $r$, the four terms are those of Figure~\ref{fig:8.5c}
 \end{equation*}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		On the torus with modulus $\tau$ and $w=\sigma^1+\mi\sigma^2$, the fields of the sector $(h_1,h_2)$ satisfy
+		\emph{Smallest case $H=\{1,r\}$.} Since $r^2=1$, the operator $P=\frac12(1+r)$ obeys $rP=P$ and $P^2=P$, so it projects onto $r=+1$. With the traces of the sector $h_1$ including $(q\bar q)^{-1/24}$,
+		\begin{equation*}
+			Z=\sum_{h_1=1,r}\operatorname{Tr}_{h_1}\bigl(P\,q^{L_0}\bar q^{\tilde L_0}\bigr)
+			=\frac12\bigl(Z_{1,1}+Z_{1,r}+Z_{r,1}+Z_{r,r}\bigr) \:,
+		\end{equation*}
+		and by \eqref{8.5.12} and the box below it
+		\begin{equation*}
+			\frac12Z_{1,1}=\frac12Z_{\rm tor} \:,\quad
+			\frac12Z_{1,r}=\biggl|\frac{\eta}{\vartheta_{10}}\biggr| \:,\quad
+			\frac12Z_{r,1}=\biggl|\frac{\eta}{\vartheta_{01}}\biggr| \:,\quad
+			\frac12Z_{r,r}=\biggl|\frac{\eta}{\vartheta_{00}}\biggr| \:.
+		\end{equation*}
+
+		\emph{Modular transformations.} On the torus with modulus $\tau$ and $w=\sigma^1+\mi\sigma^2$, the fields of the sector $(h_1,h_2)$ satisfy
 		\begin{equation*}
 			\phi(w+2\pi)=h_1\cdot\phi(w) \:,\qquad \phi(w+2\pi\tau)=h_2\cdot\phi(w) \:.
 		\end{equation*}
 		The same torus has the modulus $\tau+1$ if we choose $2\pi$ and $2\pi(\tau+1)$ as its periods. For commuting $h_1$ and $h_2$,
 		\begin{equation*}
-			\phi\bigl(w+2\pi(\tau+1)\bigr)=h_1h_2\cdot\phi(w) \:.
+			\phi\bigl(w+2\pi\tau+2\pi\bigr)=h_1\cdot\phi(w+2\pi\tau)=h_1h_2\cdot\phi(w) \:.
 		\end{equation*}
 		With the periods $2\pi\tau$ and $-2\pi$, and the coordinate $w^\prime=w/\tau$, it has the modulus $-1/\tau$:
 		\begin{align*}
@@ -2287,7 +2999,12 @@ where $n^\prime=n/k$ and $w^\prime=kw+j$ take all integer values. The $k^2$ term
 \end{equation*}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		In the sector $(s^j,s^l)$ the numbers $w$ and $m$ of \eqref{8.2.12} are replaced by $w+j/k$ and $m+l/k$. With \eqref{8.2.11},
+		\emph{Spectrum.} On a state of momentum $p=n/R$ the shift is $s=\me^{2\pi\mi Rp/k}=\me^{2\pi\mi n/k}$, and the projector is
+		\begin{equation*}
+			\frac1k\sum_{l=0}^{k-1}s^l=\frac1k\sum_{l=0}^{k-1}\me^{2\pi\mi nl/k}=\begin{cases}1\,, & n\in k\mathds{Z},\\ 0\,, & \text{otherwise.}\end{cases}
+		\end{equation*}
+
+		\emph{Partition function.} In the sector $(s^j,s^l)$ the numbers $w$ and $m$ of \eqref{8.2.12} are replaced by $w+j/k$ and $m+l/k$. With \eqref{8.2.11},
 		\begin{align*}
 			\frac1k\sum_{j,l=0}^{k-1}Z_{s^j,s^l}(R,\tau)
 			&=\frac{2\pi R}{k}\,Z_X(\tau)\sum_{j,l=0}^{k-1}\;\sum_{m,w=-\infty}^{\infty}\exp\biggl(-\frac{\pi R^2\,\bigl|m+\frac lk-\bigl(w+\frac jk\bigr)\tau\bigr|^2}{\alpha^\prime\tau_2}\biggr)\\
@@ -2313,6 +3030,21 @@ where
 	h_{1}^{\prime}=h_{2} h_{1} h_{2}^{-1} \label{8.5.19}
 \end{equation}
 So the diagonal elements of $\hat{h}_{2}$ are zero. The operator $\hat h_2$ takes each state $|\psi\rangle$ of the sector $h_1$ to a state of the sector $h_1^\prime$. For $h_1^\prime\neq h_1$ these are strings that close in different ways, so the two states are orthogonal, $\langle\psi|\hat h_2|\psi\rangle=0$, and the sector $h_1$ does not contribute to the trace with $\hat h_2$. We also see that the sectors twisted by $h_{1}$ and $h_{1}^{\prime}$ are not independent, since they are related through the projection onto $h_{2}$-invariant states. Therefore, the independent twisted sectors correspond one-to-one with the conjugacy classes of $H$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The point $w+2\pi+2\pi\tau$ is reached by the two periods in either order,
+		\begin{align*}
+			\phi\bigl((w+2\pi\tau)+2\pi\bigr)&=h_1\cdot\phi(w+2\pi\tau)=h_1h_2\cdot\phi(w) \:,\\
+			\phi\bigl((w+2\pi)+2\pi\tau\bigr)&=h_2\cdot\phi(w+2\pi)=h_2h_1\cdot\phi(w) \:,
+		\end{align*}
+		so a field exists only if $h_1h_2=h_2h_1$. In the operator form, for $\phi^\prime$ of \eqref{8.5.17},
+		\begin{equation*}
+			\phi^\prime(\sigma^1+2\pi)=h_2\cdot\phi(\sigma^1+2\pi)=h_2h_1\cdot\phi(\sigma^1)
+			=h_2h_1h_2^{-1}\cdot\phi^\prime(\sigma^1) \:.
+		\end{equation*}
+		Writing $\mathcal{H}_{h}$ for the states of the sector twisted by $h$, we have $\hat h_2\,\mathcal{H}_{h_1}=\mathcal{H}_{h_1^\prime}$, and hence $\langle\psi|\hat h_2|\psi\rangle=0$ for $\psi\in\mathcal{H}_{h_1}$ unless $h_1^\prime=h_1$.
+	\end{proof}
+\end{tcolorbox}
 
 The group \eqref{8.5.3} is an example. We obtain $S^1/\mathds{Z}_2$ directly from the line if we twist by all elements $t^m$ and $t^mr$. From $rt\,r=t^{-1}$ we have
 \begin{equation*}
@@ -2335,6 +3067,21 @@ and the conjugacy classes are the sectors found above:
 \end{center}
 
 \noindent On the line, the translation $t$ takes a string at the fixed point $m\pi R$ to the fixed point $(m+2)\pi R$. It has no diagonal elements there, and the invariant state is the sum over all these images.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		On a point $x$ of the line, $tx=x+2\pi R$ and $rx=-x$, so
+		\begin{align*}
+			r\,t\,r^{-1}x&=-(-x+2\pi R)=t^{-1}x \:,\\
+			t\,(t^mr)\,t^{-1}x&=2\pi R(m+1)-(x-2\pi R)=t^{m+2}r\,x \:,\\
+			r\,(t^mr)\,r^{-1}x&=-(2\pi Rm+x)=t^{-m}r\,x \:.
+		\end{align*}
+		The first gives $r\,t^w\,r^{-1}=(r\,t\,r^{-1})^w=t^{-w}$. The other two change $m$ by an even number, so the parity of $m$ labels the class. Let $|m\rangle$ be a given oscillator state of the string at $X^{25}=m\pi R$, even under $r$. Then $\hat t\,|m\rangle=|m+2\rangle$, so
+		\begin{equation*}
+			\langle m|\hat t\,|m\rangle=0 \:,\qquad
+			\hat t\sum_{j=-\infty}^{\infty}|m+2j\rangle=\sum_{j=-\infty}^{\infty}|m+2j+2\rangle=\sum_{j=-\infty}^{\infty}|m+2j\rangle \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 Twisting can be regarded as the gauging of the discrete group $H$. This is not obvious, because the parameter of a discrete gauge symmetry must be constant, and in particular there is no corresponding gauge field. The key point is that on a worldsheet with non-trivial closed paths, only gauge-invariant quantities need to be periodic. The periodicity of the fields can thus differ by an $H$ transformation. Gauging a discrete symmetry adds new sectors to the path integral and correspondingly projects onto invariant states, which is just the twisting construction. One can also gauge continuous worldsheet symmetries to produce new CFTs, as discussed in chapter 15 of Polchinski's book. For general twisted theories, the inheritance principle still holds.
 
@@ -2356,7 +3103,21 @@ and similarly for the right-movers. These rotations are clearly equivalent under
 This can also be shown with theta function identities.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		Both theories are $R=\alpha^{\prime1/2}$ twisted by a group of two elements, so we compare the terms with $r^\prime$ or $r$ in the trace. On a state with momentum $n/R$, the shift is $r^\prime=\me^{\mi\pi\alpha^{\prime1/2}p}=(-1)^n$, and with $a=\frac12(n+w)$, $b=\frac12(n-w)$,
+		\emph{The two rotations.} The shift $X^{25}\to X^{25}+\pi\alpha^{\prime1/2}$ moves $X_L^{25}$ by $\frac12\pi\alpha^{\prime1/2}$ and hence the argument $2\alpha^{\prime-1/2}X_L^{25}$ in \eqref{8.3.12} by $\pi$, while $r$ reverses its sign:
+		\begin{align*}
+			r^\prime:&\quad\cos\to-\cos \:,\ \ \sin\to-\sin \:,\ \ \partial X_L\to\partial X_L \:, & R^\prime&=\operatorname{diag}(-1,-1,1) \:,\\
+			r:&\quad\cos\to\cos \:,\ \ \sin\to-\sin \:,\ \ \partial X_L\to-\partial X_L \:, & R&=\operatorname{diag}(1,-1,-1) \:.
+		\end{align*}
+		The rotation by $\frac12\pi$ around the 2-axis takes the 3-axis to the 1-axis, and
+		\begin{equation*}
+			\underbrace{\begin{pmatrix}0&0&1\\0&1&0\\-1&0&0\end{pmatrix}}_{\mathclap{O}}
+			\begin{pmatrix}-1&0&0\\0&-1&0\\0&0&1\end{pmatrix}
+			\underbrace{\begin{pmatrix}0&0&-1\\0&1&0\\1&0&0\end{pmatrix}}_{\mathclap{O^{-1}}}
+			=\begin{pmatrix}1&0&0\\0&-1&0\\0&0&-1\end{pmatrix} \:,
+		\end{equation*}
+		that is, $OR^\prime O^{-1}=R$, on the right-movers as on the left-movers.
+
+		\emph{Theta functions.} Both theories are $R=\alpha^{\prime1/2}$ twisted by a group of two elements, so we compare the terms with $r^\prime$ or $r$ in the trace. On a state with momentum $n/R$, the shift is $r^\prime=\me^{\mi\pi\alpha^{\prime1/2}p}=(-1)^n$, and with $a=\frac12(n+w)$, $b=\frac12(n-w)$,
 		\begin{align*}
 			Z_{1,r^\prime}&=|\eta(\tau)|^{-2}\sum_{n,w}(-1)^n\,q^{(n+w)^2/4}\,\bar q^{(n-w)^2/4}
 			\eqs{1}|\eta(\tau)|^{-2}\biggl|\sum_{a=-\infty}^{\infty}(-1)^a\,q^{a^2}\biggr|^2\\
@@ -2388,6 +3149,19 @@ The low-energy physics near the intersection of the toroidal and orbifold branch
 \end{equation*}The scalar field $M_{i j}$ can still be diagonalized through $U(1) \times U(1)$ rotations, and the potential is flat only when no more than one diagonal element is non-zero. However, the modulus $M_{33}$ cannot be rotated to $M_{11}$ or $M_{22}$ now, so these directions are physically different. The modulus $M_{33}$ preserves $U(1) \times U(1)$ and corresponds to moving along the toroidal branch. The modulus $M_{11}$ or $M_{22}$ breaks the gauge symmetry and corresponds to moving along the orbifold branch.
 
 Since the modulus $M_{11}$ is charged, its sign reversal is a gauge transformation, so the line of physically different orbifolds ends at the point where the branches meet. The modulus $M_{33}$ is neutral, and its two signs are different theories, the circles with $R>2\alpha^{\prime1/2}$ and $R<2\alpha^{\prime1/2}$. We cannot vary the two moduli simultaneously, because their linear combination is not a flat direction. For $M_{33}\neq0$ and $M_{11}\neq0$, we have $\partial U/\partial M_{22}\propto M_{11}M_{33}\neq0$. It is quite remarkable that string theory on an orbifold can be equivalent to string theory on a circle. This shows once more that strings perceive spacetime geometry in a way that is not completely identical to ours.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Under $r^\prime$ we have $j^i\to\epsilon_ij^i$ and $\tilde\jmath^i\to\epsilon_i\tilde\jmath^i$ with $\epsilon=(-1,-1,1)$, so $j^i\tilde\jmath^j$ gets $\epsilon_i\epsilon_j$, which is $+1$ only for $i,j\in\{1,2\}$ and for $i=j=3$. The rotations around the 3-axes, with $2\times2$ matrices $O(\alpha)$ and $O(\beta)$, act on the block $M_2$ of $M_{ij}$ with $i,j\in\{1,2\}$ as $O(\alpha)M_2O(\beta)^T$ and leave $M_{33}$ unchanged, so
+		\begin{equation*}
+			M_2=O(\alpha)\begin{pmatrix}a&0\\0&b\end{pmatrix}O(\beta)^T \:,\qquad M_{33}=c \:,\qquad U\propto abc \:.
+		\end{equation*}
+		The conditions \eqref{8.3.23} are
+		\begin{equation*}
+			abc=0 \:,\qquad \partial_aU\propto bc=0 \:,\qquad\partial_bU\propto ac=0 \:,\qquad\partial_cU\propto ab=0 \:,
+		\end{equation*}
+		so at most one of $a$, $b$, $c$ is non-zero. A rotation by $\alpha=\pi$, $O(\pi)=-1$, takes $\operatorname{diag}(a,0)$ to $\operatorname{diag}(-a,0)$, while no element of $U(1)\times U(1)$ changes $c$.
+	\end{proof}
+\end{tcolorbox}
 
 Moving along the toroidal branch, there will be extra massless states at integer multiples of the $SU(2)$ radius, $R=k \alpha^{\prime 1/2}$. These states have $(n, w)=(\pm 2 k, 0)$, for which $m^2=n^2/R^2-4/\alpha^\prime=0$. At $k=2$ the winding states $(0,\pm1)$ with $m^2=R^2/\alpha^{\prime2}-4/\alpha^\prime=0$ are massless too. Together they are the four scalars $j^i\tilde\jmath^j$ with $i,j\in\{1,2\}$ found above. We can think of these points as being obtained in the following way. In the $T$-dual description they have $R=\alpha^{\prime 1/2} / k$, and they are again obtained by twisting the $S U(2) \times S U(2)$ theory, now with the $\mathds{Z}_{k}$ symmetry
 \begin{equation}
@@ -2399,12 +3173,44 @@ This multiplies $j^{1}+\mi j^{2}$ and $\tilde{\jmath}^{1}+\mi \tilde{\jmath}^{2}
 	j^{1} \tilde{\jmath}^{2}-j^{2} \tilde{\jmath}^{1} \:. \label{8.5.23}
 \end{equation}
 The first of these changes the radius of the torus, so it is always a flat direction. However, the flatness condition \eqref{8.3.23} for the potential is not met in the directions $M_{11}=M_{22}$ or $M_{12}=-M_{21}$, where $M_{11}M_{22}-M_{12}M_{21}=M_{11}^2+M_{12}^2$ cannot be zero. No other branches therefore emerge from these points.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Let $j^\pm=j^1\pm\mi j^2={:}\me^{\pm2\mi\alpha^{\prime-1/2}X_L^{25}}{:}$. The shift \eqref{8.5.22} moves $X_L^{25}$ by $\pi\alpha^{\prime1/2}/k$, so $j^\pm\to\me^{\pm2\pi\mi/k}j^\pm$ and $j^3\to j^3$, and the same for $\tilde\jmath$. The phases are
+		\begin{center}
+			\renewcommand{\arraystretch}{1.35}
+			\begin{tabular}{lccc}
+				\hline
+				operators & $j^\pm\tilde\jmath^\pm$ & $j^\pm\tilde\jmath^3$, $j^3\tilde\jmath^\pm$ & $j^\pm\tilde\jmath^\mp$, $j^3\tilde\jmath^3$\\
+				phase & $\me^{\pm4\pi\mi/k}$ & $\me^{\pm2\pi\mi/k}$ & $1$\\
+				\hline
+			\end{tabular}
+		\end{center}
+		so for $k\ge3$ only the last column is invariant. In terms of $j^{1,2}$,
+		\begin{equation*}
+			\tfrac12\bigl(j^+\tilde\jmath^-+j^-\tilde\jmath^+\bigr)=j^1\tilde\jmath^1+j^2\tilde\jmath^2 \:,\qquad
+			\tfrac\mi2\bigl(j^+\tilde\jmath^--j^-\tilde\jmath^+\bigr)=j^1\tilde\jmath^2-j^2\tilde\jmath^1 \:.
+		\end{equation*}
+		With the coefficients $a$, $b$, $c$ of the three operators in \eqref{8.5.23},
+		\begin{equation*}
+			M=\begin{pmatrix}a&b&0\\-b&a&0\\0&0&c\end{pmatrix} \:,\qquad \det M=c\,(a^2+b^2) \:,\qquad
+			\frac{\partial\det M}{\partial c}=a^2+b^2=0\ \Rightarrow\ a=b=0 \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 The shift \eqref{8.5.22} generates a $\mathds{Z}_{k}$ subgroup of $S U(2) \times S U(2)$. Let us examine twisting with other subgroups, the finite groups of rotations in three dimensions. The dihedral group $\mathbf{D}_{k}$ consists of the shift \eqref{8.5.22} and the reflection $X^{25} \rightarrow-X^{25}$, which gives the orbifold at radius $k \alpha^{\prime 1/2}$. The other three discrete subgroups are the tetrahedral group, the octahedral group, and the icosahedral group. They remove all moduli from the CFT, so the twisted CFT is an isolated point, not a member of a continuous family. The modulus $j^3\tilde\jmath^3$ singles out an axis. The rotations of $\mathds{Z}_k$ and $\mathbf{D}_k$ leave such an axis in place or reverse it, but the symmetries of a tetrahedron, an octahedron or an icosahedron leave no axis in place. Unlike the $\mathds{Z}_{k}$ and $\mathbf{D}_{k}$ twistings, which can be defined at all radii, these discrete subgroups contain $S U(2)$ elements that exist only at the critical radius $R=\alpha^{\prime 1/2}$, so the radius cannot vary after twisting. String theory with such a compactified space will only have one scalar, the dilaton.
 \begin{tcolorbox}[breakable]
-	\begin{remark}
-		The last sentence counts the scalars without a potential. The combination $j^1\tilde\jmath^1+j^2\tilde\jmath^2+j^3\tilde\jmath^3$ is invariant under every rotation that acts in the same way on the left-movers and the right-movers, so it survives the twisting with any of these groups and gives one more massless scalar, $M_{ij}=a\,\delta_{ij}$. It is not a modulus, because its potential is proportional to $\operatorname{det}M=a^3$, and \eqref{8.3.23} requires $a=0$.
-	\end{remark}
+	\begin{proof}
+		The twisted theory keeps the scalars $M_{ij}j^i\tilde\jmath^j$ with $M=OMO^T$ for every rotation $O$ of the group, which acts alike on left-movers and right-movers. The tetrahedral group contains $D_1=\operatorname{diag}(1,-1,-1)$, $D_2=\operatorname{diag}(-1,1,-1)$ and the cyclic permutation $C$ of the three axes. Now
+		\begin{equation*}
+			(D_1MD_1^T)_{12}=-M_{12} \:,\qquad (D_1MD_1^T)_{13}=-M_{13} \:,\qquad (D_2MD_2^T)_{23}=-M_{23} \:,
+		\end{equation*}
+		and the same for the transposed elements, so $M$ is diagonal. Then $C\operatorname{diag}(a_1,a_2,a_3)C^T=\operatorname{diag}(a_2,a_3,a_1)$ gives $M_{ij}=a\,\delta_{ij}$. The octahedral and icosahedral groups contain the tetrahedral group, and $O\,\delta\,O^T=\delta$, so all three keep this scalar. Its potential is proportional to $\det M=a^3$, and \eqref{8.3.23} gives
+		\begin{equation*}
+			\frac{\partial\det M}{\partial M_{ij}}=a^2\delta_{ij}=0\quad\Rightarrow\quad a=0 \:,
+		\end{equation*}
+		so it is not a modulus.
+	\end{proof}
 \end{tcolorbox}
 
 These are all known $c=1$ CFTs, and thus they give all known 25-dimensional bosonic string backgrounds.
@@ -2424,6 +3230,24 @@ where $\theta$ is a constant. Locally, this is pure gauge. The field strength is
 	W_{q}=\exp \biggl(\mi q \oint \dif x^{25}\: A_{25}\biggr)=\exp (-\mi q \theta) \:. \label{8.6.2}
 \end{equation}
 A gauge transformation with a periodic parameter, $\Lambda=\me^{-\mi jx^{25}/R}$ with integer $j$, changes $\theta$ to $\theta+2\pi j$. For integer $q$ this does not change $W_q$, so $\theta$ is an angle.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Under $\Lambda=\me^{\mi\lambda}$, a field of charge $q$ and the gauge field transform as
+		\begin{equation*}
+			\psi\to\Lambda^q\psi \:,\qquad A_{25}\to A_{25}-\mi\Lambda^{-1}\partial_{25}\Lambda=A_{25}+\partial_{25}\lambda \:.
+		\end{equation*}
+		For \eqref{8.6.1},
+		\begin{equation*}
+			-\mi\Lambda^{-1}\partial_{25}\Lambda=-\mi\Bigl(-\frac{\mi\theta}{2\pi R}\Bigr)=-\frac{\theta}{2\pi R} \:,\qquad
+			\oint\dif x^{25}A_{25}=-\frac{\theta}{2\pi R}\cdot2\pi R=-\theta \:.
+		\end{equation*}
+		The periodic parameter $\lambda=-jx^{25}/R$ gives
+		\begin{equation*}
+			A_{25}\to-\frac{\theta}{2\pi R}-\frac jR=-\frac{\theta+2\pi j}{2\pi R} \:,\qquad
+			W_q\to\me^{-\mi q\theta}\,\me^{-2\pi\mi jq}=W_q \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 First, consider a point particle with charge $q$. Its gauge-fixed action is
 \begin{equation}
@@ -2452,7 +3276,16 @@ The Hamiltonian that annihilates physical states is
 			p_M&=\frac{\partial L_{\rm M}}{\partial v^M}=-\frac{\partial L}{\partial v^M}=v_M+qA_M \:,\\
 			H&=p_Mv^M-L_{\rm M}=\frac12v^Mv_M+\frac{m^2}2 \:.
 		\end{align*}
-		In the non-compact directions $A_\mu=0$ and $v_\mu=p_\mu$, so
+		In components, with $A_\mu=0$ and $A_{25}=-\theta/2\pi R$,
+		\begin{equation*}
+			L_{\rm M}=\frac12v^\mu v_\mu+\frac12v_{25}^2-\frac{m^2}2-\frac{q\theta}{2\pi R}v^{25} \:,\qquad
+			p_\mu=v_\mu \:,\qquad p_{25}=v_{25}-\frac{q\theta}{2\pi R} \:.
+		\end{equation*}
+		A wave function $\me^{\mi p_{25}x^{25}}$ is periodic if $\me^{2\pi\mi p_{25}R}=1$, that is, $p_{25}=l/R$, and then
+		\begin{equation*}
+			v_{25}=\frac lR+\frac{q\theta}{2\pi R}=\frac{2\pi l+q\theta}{2\pi R} \:.
+		\end{equation*}
+		Therefore
 		\begin{equation*}
 			H=\frac12\bigl(p_\mu p^\mu+v_{25}^2+m^2\bigr) \:.
 		\end{equation*}
@@ -2469,6 +3302,23 @@ The same spectrum can be obtained in the field description. Note that $v_{25}$ i
 	v_{25}=p_{25}=\frac{2 \pi l+q \theta}{2 \pi R}\:, \label{8.6.7}
 \end{equation}
 the same result for the gauge-invariant momentum $v_{25}$ as before. The effect of $\theta$ is therefore either in the Hamiltonian or in the boundary condition, and only their combination $W_q$ has a meaning.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The gauge transformation with $\Lambda^{-1}$ gives
+		\begin{equation*}
+			A_{25}^\prime=A_{25}+\mi\Lambda^{-1}\partial_{25}\Lambda=0 \:,\qquad
+			\psi^\prime=\Lambda^{-q}\psi=\me^{\mi q\theta x^{25}/2\pi R}\,\psi \:.
+		\end{equation*}
+		Since $\psi$ is periodic, $\psi^\prime(x^{25}+2\pi R)=\me^{\mi q\theta}\,\psi^\prime(x^{25})$. A plane wave $\psi^\prime=\me^{\mi p_{25}x^{25}}$ satisfies this if
+		\begin{equation*}
+			\me^{2\pi\mi p_{25}R}=\me^{\mi q\theta}\quad\Rightarrow\quad p_{25}=\frac{2\pi l+q\theta}{2\pi R} \:.
+		\end{equation*}
+		In the original gauge the same number is the eigenvalue of $-\mi\partial_{25}-qA_{25}$:
+		\begin{equation*}
+			(-\mi\partial_{25}-qA_{25})\,\Lambda^q\psi^\prime=\Lambda^q(-\mi\partial_{25})\psi^\prime=p_{25}\,\psi \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 Now we return to strings and introduce $U(n)$ Chan-Paton factors. A general constant $A_{25}$ can be diagonalized by a gauge transformation:
 \begin{equation}
@@ -2486,6 +3336,24 @@ Then the open string spectrum is
 	m^{2}=\frac{(2 \pi l-\theta_{j}+\theta_{i})^{2}}{4 \pi^{2} R^{2}}+\frac{1}{\alpha^{\prime}}(N-1) \:. \label{8.6.10}
 \end{equation}
 Only differences of the $\theta_i$ appear, because a string is neutral under the $U(1)$ that acts on both ends alike.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For $U(2)$, the commutator of $A_{25}=-\frac1{2\pi R}\operatorname{diag}(\theta_1,\theta_2)$ with a general $\lambda$ is
+		\begin{align*}
+			[A_{25},\lambda]&=-\frac1{2\pi R}\left[\begin{pmatrix}\theta_1\lambda_{11}&\theta_1\lambda_{12}\\\theta_2\lambda_{21}&\theta_2\lambda_{22}\end{pmatrix}
+			-\begin{pmatrix}\theta_1\lambda_{11}&\theta_2\lambda_{12}\\\theta_1\lambda_{21}&\theta_2\lambda_{22}\end{pmatrix}\right]\\
+			&=-\frac1{2\pi R}\begin{pmatrix}0&(\theta_1-\theta_2)\lambda_{12}\\(\theta_2-\theta_1)\lambda_{21}&0\end{pmatrix} \:.
+		\end{align*}
+		A particle of charge $q$ has $qA_{25}=-q\theta/2\pi R$, so the entry $ij$ has $q\theta\to\theta_i-\theta_j$, and \eqref{8.6.5} gives
+		\begin{equation*}
+			(v_{25})_{ij}=\frac1{2\pi R}\begin{pmatrix}2\pi l&2\pi l+\theta_1-\theta_2\\2\pi l+\theta_2-\theta_1&2\pi l\end{pmatrix}_{ij} \:.
+		\end{equation*}
+		The mass-shell condition of the open string, $\alpha^\prime(p_\mu p^\mu+v_{25}^2)+N-1=0$, then gives \eqref{8.6.10} entry by entry. At $N=1$ and $l=0$,
+		\begin{equation*}
+			m^2_{ij}=\frac{(\theta_1-\theta_2)^2}{4\pi^2R^2}\begin{pmatrix}0&1\\1&0\end{pmatrix}_{ij} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 We now examine the gauge bosons, which have $l=0$ and $N=1$, so
 \begin{equation}
@@ -2529,6 +3397,23 @@ Readers can fill in the details of the low-energy effective action. Note that if
 	\operatorname{Tr}\Bigl([A_{m}, A_{n}]^{2}\Bigr) \:. \label{8.6.13}
 \end{equation}
 This comes from the field strength in the 26-dimensional Yang-Mills action. The commutator of two Hermitian matrices is anti-Hermitian, so $-\operatorname{Tr}([A_m,A_n]^2)\geq0$, and the energy has its minimum at $[A_m,A_n]=0$. In static solutions, the gauge fields in different directions are thus forced to commute, and they can be diagonalized simultaneously. There are $kn$ moduli from the gauge fields, and $k^{2}$ moduli from the metric and the antisymmetric tensor.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For constant fields and orthonormal compact coordinates $F_{mn}=-\mi[A_m,A_n]$, so the potential from \eqref{6.5.16} is
+		\begin{equation*}
+			V=\frac14\sum_{m,n}\operatorname{Tr}(F_{mn}F_{mn})=-\frac14\sum_{m,n}\operatorname{Tr}\bigl([A_m,A_n]^2\bigr) \:.
+		\end{equation*}
+		With $C=[A_m,A_n]$ and Hermitian $A_m$,
+		\begin{equation*}
+			C^\dagger=[A_n,A_m]=-C \:,\qquad -\operatorname{Tr}(C^2)=\operatorname{Tr}(C^\dagger C)=\sum_{i,j}|C_{ij}|^2\ge0 \:,
+		\end{equation*}
+		so $V=0$ only if all $[A_m,A_n]=0$. Then $A_m=\operatorname{diag}(a_{m1},\ldots,a_{mn})$ in a common basis, with $kn$ constants. The symmetric $G_{mn}$ and antisymmetric $B_{mn}$ have
+		\begin{equation*}
+			\frac{k(k+1)}2+\frac{k(k-1)}2=k^2
+		\end{equation*}
+		components.
+	\end{proof}
+\end{tcolorbox}
 
 \subsection*{$T$-duality}
 
@@ -2555,7 +3440,13 @@ where $n$ is the normal direction to the boundary, and $t$ is the tangent direct
 		The boundaries $\sigma^1=0,\pi$ have the normal direction $n=1$ and the tangent direction $t=2$, so
 		\begin{equation*}
 			\partial_nX^{25}=-\mi\,\partial_tX^{\prime25} \:.
+			\end{equation*}
+		On the boundary $\sigma^1=0$ we have $w=\mi\sigma^2$ and $\bar w=-\mi\sigma^2$, and the Neumann condition reads $\partial_wX_L^{25}(\mi\sigma^2)+\partial_{\bar w}X_R^{25}(-\mi\sigma^2)=0$. Then
+		\begin{equation*}
+			\frac{\dif}{\dif\sigma^2}X^{\prime25}(0,\sigma^2)=\frac{\dif}{\dif\sigma^2}\bigl[X_L^{25}(\mi\sigma^2)-X_R^{25}(-\mi\sigma^2)\bigr]
+			=\mi\,\bigl(\partial_wX_L^{25}+\partial_{\bar w}X_R^{25}\bigr)=0 \:,
 		\end{equation*}
+		so $X^{\prime25}(0,\sigma^2)$ is a constant, and likewise at $\sigma^1=\pi$.
 	\end{proof}
 \end{tcolorbox}
 \noindent Neumann boundary conditions in the original coordinate become Dirichlet boundary conditions in the dual coordinate,
@@ -2583,7 +3474,13 @@ Let us first examine compactification without Wilson lines. Then all endpoints a
 		With $v^{25}=l/R$ and $R^\prime=\alpha^\prime/R$,
 		\begin{equation*}
 			X^{\prime25}(\pi)-X^{\prime25}(0)=-\frac{2\pi\alpha^\prime l}R=-2\pi lR^\prime \:.
+			\end{equation*}
+		For ends on two different strings, let $\gamma$ be a path on the connected worldsheet from one boundary point to another. Then
+		\begin{equation*}
+			\int_\gamma\dif X^{\prime25}=\int_\gamma\bigl(\partial_1X^{\prime25}\dif\sigma^1+\partial_2X^{\prime25}\dif\sigma^2\bigr)
+			=-\mi\int_\gamma\bigl(\partial_2X^{25}\dif\sigma^1-\partial_1X^{25}\dif\sigma^2\bigr)=-2\pi\alpha^\prime P_\gamma \:,
 		\end{equation*}
+		where $P_\gamma$ is the momentum in the direction 25 that flows across $\gamma$. This current is conserved and does not cross a Neumann boundary, so $P_\gamma$ is the total momentum of the external states on one side of $\gamma$, a sum of multiples of $1/R$. The two ends therefore differ by a multiple of $2\pi\alpha^\prime/R=2\pi R^\prime$.
 	\end{proof}
 \end{tcolorbox}
 \noindent The total change of $X^{\prime 25}$ between the two endpoints is an integer multiple of the period $2 \pi R^{\prime}$ of the dual dimension, so the endpoints lie on the same hyperplane in the periodic $T$-dual space. The momentum number $l$ has become a winding number. A string with fixed ends can wind around the dual circle, and it cannot unwind. For two different open strings, we consider the connected worldsheet that results if they exchange a graviton. The argument of \eqref{8.6.16} applies to a path on it between any two endpoints, so all string endpoints lie on the same hyperplane, as shown in Figure \ref{Fig8.3}. The endpoints move freely in the other 24 spatial dimensions.
@@ -2671,6 +3568,13 @@ This state has a simple and important interpretation in the $T$-dual theory. It 
 \end{equation*}which is a curved hyperplane (Figure~\ref{fig:8.7a}). The quanta of the field $A_{25,ii}$ correspond to small oscillations of the hyperplane.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
+		Let $a=0,\dots,24$ label the directions of the hyperplane. Both ends are on brane $i$, so there is no momentum along $X^{\prime25}$, and $k^\mu=(k^a,0)$. The states \eqref{8.7.1} and their vertex operators combine into
+		\begin{equation*}
+			(\zeta_a\alpha^a_{-1}+\zeta_{25}\alpha^{25}_{-1})|k;ii\rangle\:,\qquad
+			\mathscr V=(\mi\,\zeta_a\partial_tX^a+\zeta_{25}\,\partial_nX^{\prime25})\,\me^{\mi k_aX^a} \:.
+		\end{equation*}
+		The condition from $L_0$ is $k_ak^a=0$, the one from $L_1$ is $k^a\zeta_a=0$, and the null state $L_{-1}|k;ii\rangle$ gives $\zeta_a\cong\zeta_a+\gamma k_a$ for any number $\gamma$. None of them involves $\zeta_{25}$. A Lorentz transformation of the hyperplane takes $\zeta_a$ to $\Lambda_a{}^b\zeta_b$ and leaves $\zeta_{25}$ unchanged. Thus $\zeta_a$ is a gauge field with $25-2=23$ states, and $\zeta_{25}$ is a scalar.
+
 		By the same steps as for \eqref{8.6.15}, $\partial_tX^{25}=\mi\,\partial_nX^{\prime25}$. The boundary term of the worldsheet action, which is written in \eqref{8.7.6} below, is therefore for the component $A_{25}$
 		\begin{equation*}
 			\mi\oint\dif t\,A_{25}(X^\mu)\,\partial_tX^{25}=-\oint\dif t\,A_{25}(X^\mu)\,\partial_nX^{\prime25} \:.
@@ -2744,6 +3648,13 @@ where $\xi^a(\tau)$ is the path of the end on the brane. The brane obeys a wave 
 			\tau_p\,\partial_a\partial^aX^m(\xi)&=-\frac{1}{2\pi\alpha'}\int\dif\tau\;\partial_\sigma X^m(\tau,0)\,\delta^{p+1}\bigl(\xi-\xi(\tau)\bigr) \:.
 		\end{align*}
 		The first line is the Neumann condition along the tangent directions of the bent brane. With the gauge field at the end of the string it becomes the mixed condition \eqref{13.6.10}.
+
+		In the second line, $\partial_a\partial^a=-\partial_t^2+\nabla^2$. The integral $\int\dif^p\xi$ removes $\nabla^2X^m$ and the $p$ spatial delta functions, and leaves
+		\begin{equation*}
+			-\frac{\dif P^m}{\dif t}=-\frac1{2\pi\alpha'}\int\dif\tau\;\partial_\sigma X^m\,\delta\bigl(t-X^0(\tau,0)\bigr)
+			=-\frac1{2\pi\alpha'}\,\frac{\partial_\sigma X^m}{\partial_\tau X^0}\Big\rvert_{\sigma=0} \:,
+		\end{equation*}
+		for $\partial_\tau X^0>0$.
 	\end{proof}
 \end{tcolorbox}
 \noindent This is the conservation of momentum. We integrate over the $p$ space directions of a brane that is undisturbed far away. With $t=\xi^0$ and the momentum $P^m=\tau_p\int\dif^p\xi\,\partial_tX^m$ of the brane, the wave equation becomes
@@ -2777,6 +3688,24 @@ All features of \eqref{8.7.2} can be understood from general reasoning. We first
 	=-T_p\me^{-\Phi}\int\dif^{p+1}\xi\,\Bigl(1+\frac12\,\partial_aX^m\partial^aX^m+\dots\Bigr) \:.
 \end{equation*}
 The first term is the rest energy of the brane, and the second one is the kinetic term of the $25-p$ massless scalars. The constant $\tau_p$ in the wave equation of the brane is therefore the tension $T_p\,\me^{-\Phi}$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $X^a=\xi^a$, the induced metric \eqref{8.7.3} is
+		\begin{equation*}
+			G_{ab}=\eta_{\mu\nu}\,\partial_aX^\mu\partial_bX^\nu=\eta_{ab}+\partial_aX^m\partial_bX^m \:.
+		\end{equation*}
+		For $p=2$ and one bent direction $X^{25}=f(\xi)$, with $f_a=\partial_af$,
+		\begin{equation*}
+			\det G_{ab}=\det\begin{pmatrix}-1+f_0^2&f_0f_1&f_0f_2\\f_0f_1&1+f_1^2&f_1f_2\\f_0f_2&f_1f_2&1+f_2^2\end{pmatrix}
+			=-(1-f_0^2+f_1^2+f_2^2)=-(1+\partial_af\,\partial^af) \:.
+		\end{equation*}
+		For $p=0$ and $v^m=\dif X^m/\dif\xi^0$, we have $(-G_{00})^{1/2}=(1-v^mv^m)^{1/2}$, as for a relativistic particle. For $p=1$, $(-\det G_{ab})^{1/2}$ is the area element of \eqref{1.2.9}. For any $p$ and any number of bent directions, let $M^a{}_b=\eta^{ac}\partial_cX^m\partial_bX^m$. Then
+		\begin{align*}
+			-\det G_{ab}&=\det(1+M)=1+\operatorname{tr}M+O(M^2)=1+\partial_aX^m\partial^aX^m+O\bigl((\partial X)^4\bigr) \:,\\
+			(-\det G_{ab})^{1/2}&=1+\frac12\,\partial_aX^m\partial^aX^m+O\bigl((\partial X)^4\bigr) \:.
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
 
 The dependence on the dilaton $\me^{-\Phi} \propto g_{\mathrm{c}}^{-1}$ appears because this is an open string tree-level action. The self-interactions of the open string fields, and their couplings to the closed string fields, first arise from the disk. Its Euler number is $\chi=1$, and a worldsheet has the weight $\me^{-\chi\Phi}$. The sphere has $\chi=2$, which gives the factor $\me^{-2\Phi}$ of the closed string action \eqref{3.7.20}.
 
@@ -2815,6 +3744,22 @@ Any D-brane can be boosted to align it with the coordinate axes and then rotated
 \begin{equation*}
 	\det(\delta_{ab}+2\pi\alpha^\prime F_{ab})=\prod_i\det\begin{pmatrix}1&f_i\\-f_i&1\end{pmatrix}=\prod_i(1+f_i^2)\:,\qquad f_i=2\pi\alpha^\prime F_{2i-1,2i} \:.
 \end{equation*}This determinant form of the action for the gauge field is called the Born-Infeld action. It was originally proposed, without success, to solve the problem of the short-distance divergences of quantum electrodynamics.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		A rotation $R$ of the spatial coordinates takes the matrix $f_{ab}=2\pi\alpha^\prime F_{ab}$ to $R^{\rm T}fR$, and $\det(1+R^{\rm T}fR)=\det\bigl[R^{\rm T}(1+f)R\bigr]=\det(1+f)$. For three spatial directions,
+		\begin{equation*}
+			\det\begin{pmatrix}1&f_{12}&f_{13}\\-f_{12}&1&f_{23}\\-f_{13}&-f_{23}&1\end{pmatrix}=1+f_{12}^2+f_{13}^2+f_{23}^2 \:.
+		\end{equation*}
+		Rotating the vector $(f_{23},-f_{13},f_{12})$ into the third axis leaves a single plane, with $f_1^2=f_{12}^2+f_{13}^2+f_{23}^2$. With a time direction and two spatial ones, $f_{01}=e_1$, $f_{02}=e_2$, $f_{12}=b$,
+		\begin{equation*}
+			-\det\begin{pmatrix}-1&e_1&e_2\\-e_1&1&b\\-e_2&-b&1\end{pmatrix}=1-e_1^2-e_2^2+b^2 \:.
+		\end{equation*}
+		For $p=1$, with any induced metric, $B_{ab}$ and $\mathcal F=B_{01}+2\pi\alpha^\prime F_{01}$,
+		\begin{equation*}
+			-\det\begin{pmatrix}G_{00}&G_{01}+\mathcal F\\G_{01}-\mathcal F&G_{11}\end{pmatrix}=-(G_{00}G_{11}-G_{01}^2)-\mathcal F^2 \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 The intention of Born and Infeld was that the electric field should have a maximal value, and the $T$-dual brane shows why it has one. For an electric field $F_{02}$ in the gauge $A_2=X^0F_{02}$, the dual brane has the position $X^{\prime2}=-2\pi\alpha^\prime X^0F_{02}$, so it moves with the velocity $v=-2\pi\alpha^\prime F_{02}$ (Figure~\ref{fig:8.7b}(c)). The determinant is the factor of a relativistic particle,
 \begin{equation*}
@@ -2835,7 +3780,7 @@ We can use the same argument for all components of the field strength. For $T$-d
 		At (1), adding $\partial_aX^{\prime m}$ times the row $m$ to the row $a$ removes the upper right block. The first two terms are the induced metric \eqref{8.7.3} of a brane with $X^a=\xi^a$ and $X^m=X^{\prime m}(\xi)$. The integral over the $X^m$ gives $\prod_m2\pi R_m$, and the dilaton changes by \eqref{8.3.31} for each direction:
 		\begin{align*}
 			\bm S_{25}&=-T_{25}\,\me^{-\Phi}\prod_{m}2\pi R_m\int\dif^{p+1}\xi\:\bigl[-\det(G_{ab}+2\pi\alpha^\prime F_{ab})\bigr]^{1/2}\\
-			&=-\underbrace{T_{25}\,(2\pi\alpha^{\prime1/2})^{25-p}}_{T_p}\int\dif^{p+1}\xi\:\me^{-\Phi^\prime}\bigl[-\det(G_{ab}+2\pi\alpha^\prime F_{ab})\bigr]^{1/2}=\bm S_p \:.
+			&=-\underbrace{T_{25}\,(2\pi\alpha^{\prime1/2})^{25-p}}_{\mathclap{T_p}}\int\dif^{p+1}\xi\:\me^{-\Phi^\prime}\bigl[-\det(G_{ab}+2\pi\alpha^\prime F_{ab})\bigr]^{1/2}=\bm S_p \:.
 		\end{align*}
 	\end{proof}
 \end{tcolorbox}
@@ -3128,7 +4073,14 @@ where the hat indicates that an index was raised with the flat metric $\eta^{\mu
 			&\eqs{1}-\frac14\,\partial_\lambda h_{\mu\nu}\partial^\lambda h^{\mu\nu}+\frac12\,\partial^\mu h_{\mu\nu}\,\partial_\lambda h^{\lambda\nu}-\frac12\,F^\nu\partial_\nu h\\
 			&\eqs{2}-\frac14\,\partial_\lambda h_{\mu\nu}\partial^\lambda h^{\mu\nu}+\frac18\,\partial_\lambda h\,\partial^\lambda h+\frac12\,F_\nu F^\nu \:.
 		\end{align*}
-		At (1), the first two terms are $\Gamma^\lambda_{\mu\sigma}\Gamma^{\sigma\mu}{}_\lambda$, where the derivatives in $\partial_\sigma h_{\lambda\mu}\,\partial^\lambda h^{\sigma\mu}$ were exchanged by two partial integrations. At (2), we inserted $\partial^\mu h_{\mu\nu}=F_\nu+\frac12\partial_\nu h$, and the terms $F^\nu\partial_\nu h$ cancel.
+		At (1), the last two terms come from $-\eta^{\mu\nu}\Gamma^\lambda_{\mu\nu}\Gamma^\sigma_{\lambda\sigma}$. For the product $\Gamma^\lambda_{\mu\sigma}\Gamma^{\sigma\mu}{}_\lambda$, let $S_{\mu\lambda\sigma}=\partial_\mu h_{\lambda\sigma}$, symmetric in $\lambda\sigma$, and $A_{\mu\lambda\sigma}=\partial_\sigma h_{\lambda\mu}-\partial_\lambda h_{\mu\sigma}$, antisymmetric in $\lambda\sigma$. Then
+		\begin{align*}
+			\Gamma^\lambda_{\mu\sigma}\Gamma^{\sigma\mu}{}_\lambda
+			&=\frac14\,(S_{\mu\lambda\sigma}+A_{\mu\lambda\sigma})(S^{\mu\lambda\sigma}-A^{\mu\lambda\sigma})
+			=\frac14\,\bigl(S_{\mu\lambda\sigma}S^{\mu\lambda\sigma}-A_{\mu\lambda\sigma}A^{\mu\lambda\sigma}\bigr)\\
+			&=-\frac14\,\partial_\mu h_{\lambda\sigma}\,\partial^\mu h^{\lambda\sigma}+\frac12\,\partial_\sigma h_{\lambda\mu}\,\partial^\lambda h^{\sigma\mu} \:,
+		\end{align*}
+		and two partial integrations turn $\partial_\sigma h_{\lambda\mu}\,\partial^\lambda h^{\sigma\mu}$ into $\partial^\lambda h_{\lambda\mu}\,\partial_\sigma h^{\sigma\mu}$. At (2), we inserted $\partial^\mu h_{\mu\nu}=F_\nu+\frac12\partial_\nu h$, and the terms $F^\nu\partial_\nu h$ cancel.
 
 		With the prefactor $1/2\kappa^2$, the last term is $+F_\nu F^\nu/4\kappa^2$, and the gauge fixing term removes it. The dilaton contributes $-\frac1{12\kappa^2}\partial_\mu\tilde\Phi\partial^\mu\tilde\Phi$, so
 		\begin{equation*}
@@ -3159,7 +4111,7 @@ For later reference, we have given these for general $D$.
 		The inverse of the bracket has the same structure, $I+a\,\eta\eta$, with a number $a$. With $\eta_{\alpha\beta}\eta^{\alpha\beta}=D$, the product is
 		\begin{align*}
 			&\Bigl(I_{\mu\nu,\alpha\beta}-\frac12\,\eta_{\mu\nu}\eta_{\alpha\beta}\Bigr)\Bigl(I^{\alpha\beta}{}_{,\sigma\rho}+a\,\eta^{\alpha\beta}\eta_{\sigma\rho}\Bigr)\\
-			&\qquad=I_{\mu\nu,\sigma\rho}+\underbrace{\Bigl(a-\frac12-\frac{aD}2\Bigr)}_{0\ \text{for}\ a=-1/(D-2)}\eta_{\mu\nu}\eta_{\sigma\rho} \:.
+			&\qquad=I_{\mu\nu,\sigma\rho}+\underbrace{\Bigl(a-\frac12-\frac{aD}2\Bigr)}_{\mathclap{0\ \text{for}\ a=-1/(D-2)}}\eta_{\mu\nu}\eta_{\sigma\rho} \:.
 		\end{align*}
 		The product of two of the unit matrices is again $I$, because it acts on a tensor that is already symmetric. The propagator is $-4\mi\kappa^2/k^2$ times this inverse:
 		\begin{align*}
@@ -3176,7 +4128,7 @@ For later reference, we have given these for general $D$.
 Note that $h_{\mu \nu}$ is traced here only over the directions tangent to the D-brane. We have taken $\xi$ as Cartesian coordinates with metric $\delta_{ab}$.
 \begin{tcolorbox}[breakable]
 	\begin{remark}
-		With $h_{\mu\nu}=\tilde G_{\mu\nu}-\eta_{\mu\nu}$, the expansion $(-\det\tilde G_{ab})^{1/2}=1+\frac12h^a{}_a+\dots$ of \eqref{8.7.20} gives $+\frac12h^a{}_a$, while Polchinski prints $-\frac12h_{aa}$. The sign has no influence on \eqref{8.7.25}, because the action \eqref{8.7.22} does not mix $h_{\mu\nu}$ with $\tilde\Phi$, and each exchange contains the coupling twice.
+		With $h_{\mu\nu}=\tilde G_{\mu\nu}-\eta_{\mu\nu}$, the expansion $(-\det\tilde G_{ab})^{1/2}=1+\frac12h^a{}_a+\dots$ of \eqref{8.7.20} gives $+\frac12h^a{}_a$, with $h^a{}_a=\eta^{ab}h_{ab}=-h_{00}+h_{11}+\dots+h_{pp}$, while Polchinski prints $-\frac12h_{aa}$. The sign has no influence on \eqref{8.7.25}, because the action \eqref{8.7.22} does not mix $h_{\mu\nu}$ with $\tilde\Phi$, and each exchange contains the coupling twice.
 	\end{remark}
 \end{tcolorbox}
 \noindent Each brane is a source for the two fields, with a strength proportional to $\tau_p$, and the momentum $k_\perp$ of the exchanged particle is orthogonal to the branes, since a brane is invariant under translations along itself. From the Feynman diagram we read off
@@ -3197,12 +4149,21 @@ Note that $h_{\mu \nu}$ is traced here only over the directions tangent to the D
 			\langle\tilde\Phi\tilde\Phi\rangle&=-\frac{6\mi\kappa^2}{k_\perp^2} \:,\\
 			\eta^{ab}\eta^{cd}\langle h_{ab}h_{cd}\rangle&=-\frac{2\mi\kappa^2}{k_\perp^2}\Bigl[(p+1)+(p+1)-\frac1{12}(p+1)^2\Bigr] \:.
 		\end{align*}
+		The three traces in the second line are
+		\begin{equation*}
+			\eta^{ab}\eta^{cd}\Bigl(\underbrace{\eta_{ac}\eta_{bd}}_{\mathclap{p+1}}+\underbrace{\eta_{ad}\eta_{bc}}_{\mathclap{p+1}}-\frac1{12}\underbrace{\eta_{ab}\eta_{cd}}_{\mathclap{(p+1)^2}}\Bigr) \:.
+		\end{equation*}
 		This gives the first line of \eqref{8.7.25}. In the sum, the dependence on $p$ cancels:
 		\begin{equation*}
-			\underbrace{\frac{(p-11)^2}{24}}_{\text{dilaton}}+\underbrace{\frac{24(p+1)-(p+1)^2}{24}}_{\text{graviton}}
+			\underbrace{\frac{(p-11)^2}{24}}_{\mathclap{\text{dilaton}}}+\underbrace{\frac{24(p+1)-(p+1)^2}{24}}_{\mathclap{\text{graviton}}}
 			=\frac{p^2-22p+121+24p+24-p^2-2p-1}{24}=6 \:,
 		\end{equation*}
-		so that $\mathscr A=6\mi\kappa^2\tau_p^2V_{p+1}/k_\perp^2$.
+		so that $\mathscr A=6\mi\kappa^2\tau_p^2V_{p+1}/k_\perp^2$. With $1/k_\perp^2\to G_{25-p}(y)$, equating this with \eqref{8.7.18} gives
+		\begin{equation*}
+			6\mi\kappa^2\tau_p^2\,V_{p+1}\,G_{25-p}=\mi V_{p+1}\frac{24\pi}{2^{10}}(4\pi^2\alpha^\prime)^{11-p}\,G_{25-p}
+			\qquad\Rightarrow\qquad
+			\tau_p^2=\frac{\pi}{256\,\kappa^2}(4\pi^2\alpha^\prime)^{11-p} \:.
+		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
 \noindent In position space, $1/k_\perp^2$ is the Green's function $G_{25-p}(y)$. Comparison with \eqref{8.7.18} gives
@@ -3223,13 +4184,17 @@ As an application, consider a state with $n$ 25-branes, which is the same as an 
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		With $f_{\mu\nu}=2\pi\alpha^\prime F_{\mu\nu}$ and $\det M=\exp\operatorname{tr}\ln M$, where $\operatorname{tr}$ is over the spacetime indices,
+		With $f_{\mu\nu}=2\pi\alpha^\prime F_{\mu\nu}$ and $\det M=\exp\operatorname{tr}\ln M$, where $\operatorname{tr}$ is over the spacetime indices, we need
+		\begin{equation*}
+			\operatorname{tr}\ln(1+\eta^{-1}f)=\underbrace{f^\mu{}_\mu}_{\mathclap{0}}-\frac12\,f^\mu{}_\nu f^\nu{}_\mu+\dots=\frac12\,f_{\mu\nu}f^{\mu\nu}+\dots
+		\end{equation*}
+		Therefore
 		\begin{align*}
 			[-\det(\eta+f)]^{1/2}&=\exp\Bigl[\frac12\operatorname{tr}\ln(1+\eta^{-1}f)\Bigr]
 			\eqs{1}\exp\Bigl[-\frac14\,f^\mu{}_\nu f^\nu{}_\mu+O(f^4)\Bigr]\\
 			&=1+\frac14\,f_{\mu\nu}f^{\mu\nu}+O(f^4) \:.
 		\end{align*}
-		At (1), the linear term $\frac12f^\mu{}_\mu$ is zero, because $f_{\mu\nu}$ is antisymmetric. The term of second order in \eqref{8.7.12} is therefore
+		At (1), the linear term is zero, and $f^\mu{}_\nu f^\nu{}_\mu=-f_{\mu\nu}f^{\mu\nu}$, because $f_{\mu\nu}$ is antisymmetric. The term of second order in \eqref{8.7.12} is therefore
 		\begin{equation*}
 			\bm S_{25}\supset-\int\dif^{26}x\:\frac{\tau_{25}}4\,(2\pi\alpha^\prime)^2\operatorname{Tr}(F_{\mu\nu}F^{\mu\nu}) \:.
 		\end{equation*}
@@ -3279,7 +4244,18 @@ An orientifold is very similar to an orbifold. We divide the string wave functio
 where $(x^{\mu}, x^{m})^{\prime} = (x^{\mu},-x^{m})$. There is one negative sign for each index $m, n$, and another negative sign for $B_{M N}$. For an orbifold the signs are the same, except that the last one is absent.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		We write the reflection as $x^{\prime M}=\varepsilon_Mx^M$ with $\varepsilon_\mu=1$ and $\varepsilon_m=-1$. The transformation \eqref{8.8.2} takes the string $X^M(\sigma^1,\sigma^2)$ to $\varepsilon_MX^M(-\sigma^1,\sigma^2)$, so $\partial_1X^M\to-\varepsilon_M\partial_1X^M$ and $\partial_2X^M\to\varepsilon_M\partial_2X^M$. The action \eqref{3.7.6} in conformal gauge contains the two terms
+		We write the reflection as $x^{\prime M}=\varepsilon_Mx^M$ with $\varepsilon_\mu=1$ and $\varepsilon_m=-1$. A massless closed string state with the wave function $e_{MN}(x)$ is
+		\begin{equation*}
+			|e\rangle=\int\dif^{26}x\:e_{MN}(x)\,\alpha^M_{-1}\tilde\alpha^N_{-1}|0;x\rangle \:,
+		\end{equation*}
+		where the symmetric part of $e_{MN}$ contains the metric and the antisymmetric part is $B_{MN}$. The operation \eqref{8.8.2} exchanges $\alpha$ and $\tilde\alpha$, reflects each index and moves $x$ to $x^\prime$:
+		\begin{align*}
+			\Omega\,\alpha^M_{-1}\tilde\alpha^N_{-1}|0;x\rangle&=\varepsilon_M\varepsilon_N\,\alpha^N_{-1}\tilde\alpha^M_{-1}|0;x^\prime\rangle \:,\\
+			\Omega\,|e\rangle&\eqs{1}\int\dif^{26}x\:\varepsilon_M\varepsilon_N\,e_{NM}(x^\prime)\,\alpha^M_{-1}\tilde\alpha^N_{-1}|0;x\rangle \:.
+		\end{align*}
+		At (1), we renamed $M\leftrightarrow N$ and $x\leftrightarrow x^\prime$. Then $\Omega=+1$ requires $e_{MN}(x^\prime)=\varepsilon_M\varepsilon_N\,e_{NM}(x)$. The transposition changes the sign of $B_{MN}$ and not that of the metric.
+
+		The same signs follow from the action. The transformation \eqref{8.8.2} takes the string $X^M(\sigma^1,\sigma^2)$ to $\varepsilon_MX^M(-\sigma^1,\sigma^2)$, so $\partial_1X^M\to-\varepsilon_M\partial_1X^M$ and $\partial_2X^M\to\varepsilon_M\partial_2X^M$. The action \eqref{3.7.6} in conformal gauge contains the two terms
 		\begin{align*}
 			G_{MN}(X)\,\partial_aX^M\partial_aX^N&\;\to\;\varepsilon_M\varepsilon_N\,G_{MN}(X^\prime)\,\partial_aX^M\partial_aX^N \:,\\
 			2\mi B_{MN}(X)\,\partial_1X^M\partial_2X^N&\;\to\;-2\mi\,\varepsilon_M\varepsilon_N\,B_{MN}(X^\prime)\,\partial_1X^M\partial_2X^N \:.
@@ -3289,6 +4265,12 @@ where $(x^{\mu}, x^{m})^{\prime} = (x^{\mu},-x^{m})$. There is one negative sign
 			G_{MN}(x^\prime)=\varepsilon_M\varepsilon_N\,G_{MN}(x)\:,\qquad B_{MN}(x^\prime)=-\varepsilon_M\varepsilon_N\,B_{MN}(x) \:.
 		\end{equation*}
 		For $MN=\mu\nu$, $\mu n$ and $mn$ these are the three lines of \eqref{8.8.3}.
+
+		For $x^\prime\neq x$, the invariant combination
+		\begin{equation*}
+			\alpha^M_{-1}\tilde\alpha^N_{-1}|0;x\rangle+\varepsilon_M\varepsilon_N\,\alpha^N_{-1}\tilde\alpha^M_{-1}|0;x^\prime\rangle
+		\end{equation*}
+		exists for every $M$ and $N$, so there is one state for each state of the oriented string at $x$. The two points coincide on the torus if $x^{\prime m}=-x^m=x^m-2\pi R^\prime_m l$ with an integer $l$, that is, for $x^m\in\{0,\pi R^\prime_m\}$. With $k=25-p$ compact directions, this gives $2^k$ fixed planes, and on them only the states with $e_{MN}=\varepsilon_M\varepsilon_N\,e_{NM}$ remain.
 	\end{proof}
 \end{tcolorbox}
 \noindent In other words, the $T$-dual spacetime is the torus $T^{k}$ modulo the $\mathds{Z}_{2}$ reflection in the $k$ compact dimensions, just as in the orbifold construction. For example, if there is only one periodic dimension, the dual spacetime is the segment $0 \leq x^{25} \leq \pi R^{\prime}$, with orientifold fixed planes at the ends.
@@ -3311,6 +4293,19 @@ One difference between the orientifold and the orbifold constructions is that th
 \end{figure}
 
 It follows that the orientifold plane cannot be dynamical. Unlike in the case of the D-brane, there are no string modes tied to the orientifold plane that would represent fluctuations of its shape, no analogue of the state \eqref{8.7.1b}. Our heuristic argument that a gravitational wave forces a D-brane to oscillate does not apply to the orientifold plane. The identifications \eqref{8.8.3} become boundary conditions at the fixed plane, such that the incident and the reflected waves cancel. For example, $G_{\mu n}(0)=-G_{\mu n}(0)=0$. For the D-brane, the reflected wave is of higher order in the string coupling.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Take one compact direction and a wave with the momentum $k_a$ along the plane and $k$ normal to it, $k_ak^a+k^2=0$. The sum of the incident and the reflected wave is
+		\begin{equation*}
+			G_{\mu 25}(x)=\me^{\mi k_ax^a}\bigl(C\,\me^{\mi kx^{25}}+D\,\me^{-\mi kx^{25}}\bigr) \:.
+		\end{equation*}
+		The condition \eqref{8.8.3b}, $G_{\mu25}(x^a,-x^{25})=-G_{\mu25}(x^a,x^{25})$, requires $D=-C$, so
+		\begin{equation*}
+			G_{\mu25}=2\mi C\,\me^{\mi k_ax^a}\sin kx^{25}\:,\qquad G_{\mu25}\big\rvert_{x^{25}=0}=0 \:.
+		\end{equation*}
+		For the even components, such as $G_{\mu\nu}$, \eqref{8.8.3a} gives $D=C$. The field is then proportional to $\cos kx^{25}$, and $\partial_{25}G_{\mu\nu}=0$ at the plane.
+	\end{proof}
+\end{tcolorbox}
 
 In drawing oriented strings, we use arrows to indicate the direction. In the unoriented theory, we can either omit the arrows or take a linear combination of the two directions. The latter picture is more consistent with the idea of gauging a discrete symmetry, and it is more general. In an orientifold, the parity operation is accompanied by a spacetime transformation, so we cannot simply forget the arrows.
 
@@ -3346,7 +4341,16 @@ Figure~\ref{fig:8.8b} shows the three cases for $r=2$.
 			\lambda=-M\lambda^{\rm T}M\:,\quad M=\begin{pmatrix}0&1\\1&0\end{pmatrix}\qquad\Rightarrow\qquad
 			\lambda=\begin{pmatrix}A&B\\B^\dagger&-A^{\rm T}\end{pmatrix}\:,\quad B^{\rm T}=-B \:,
 		\end{equation*}
-		where $\lambda$ and $A$ are Hermitian. In a basis with $M=1$ this is the condition $\lambda^{\rm T}=-\lambda$ of $SO(2r)$. The element $A_{ij}$ belongs to a string between the branes $i$ and $j$, and $B_{ij}$ to one between the brane $i$ and the image $j^\prime$. The lower blocks are the images of these strings. The lengths are
+		where $\lambda$ and $A$ are Hermitian. In a basis with $M=1$ this is the condition $\lambda^{\rm T}=-\lambda$ of $SO(2r)$. For $r=1$, $B^{\rm T}=-B$ gives $B=0$ and $\lambda=\operatorname{diag}(a,-a)$. With
+		\begin{equation*}
+			U=\frac1{\sqrt2}\begin{pmatrix}1&\mi\\1&-\mi\end{pmatrix}\:,\qquad U^{\rm T}MU=1\:,\qquad
+			U^\dagger\lambda\,U=\begin{pmatrix}0&\mi a\\-\mi a&0\end{pmatrix} \:,
+		\end{equation*}
+		this is the generator of $SO(2)=U(1)$. For $r=2$,
+		\begin{equation*}
+			\lambda=\left(\begin{array}{cc|cc}a_{11}&a_{12}&0&\beta\\a_{12}^*&a_{22}&-\beta&0\\\hline0&-\beta^*&-a_{11}&-a_{12}^*\\\beta^*&0&-a_{12}&-a_{22}\end{array}\right) \:,
+		\end{equation*}
+		with four real parameters in $A$ and two in $\beta$, the six generators of $SO(4)$. In general, the element $A_{ij}$ belongs to a string between the branes $i$ and $j$, and $B_{ij}$ to one between the brane $i$ and the image $j^\prime$. The lower blocks are the images of these strings. The lengths are
 		\begin{equation*}
 			|A_{ij}\rangle:\ |\theta_i-\theta_j|\,R^\prime\:,\qquad |B_{ij}\rangle:\ |\theta_i+\theta_j|\,R^\prime \:.
 		\end{equation*}
@@ -3389,10 +4393,12 @@ The same tension follows directly from the force between one plane and one D-bra
 		\begin{equation*}
 			Z_{M_2}=2\mi V_{p+1}\int_0^\infty\frac{\dif t}{4t}\,(8\pi^2\alpha^\prime t)^{-(p+1)/2}\,\me^{-t(2y)^2/2\pi\alpha^\prime}\,\vartheta_{00}(0,2\mi t)^{-12}\,\eta(2\mi t)^{-12} \:.
 		\end{equation*}
-		For $t\to0$, the transformation of section~\hyperref[sec:7.4]{7.4} gives
-		\begin{equation*}
-			\vartheta_{00}(0,2\mi t)^{-12}\,\eta(2\mi t)^{-12}=(2t)^{12}\bigl[\me^{\pi/2t}-24+\cdots\bigr] \:.
-		\end{equation*}
+		For $t\to0$, we use $\vartheta_{00}(0,\mi s)=s^{-1/2}\vartheta_{00}(0,\mi/s)$ and $\eta(\mi s)=s^{-1/2}\eta(\mi/s)$ with $s=2t$, and $q=\me^{-\pi/2t}$:
+		\begin{align*}
+			\vartheta_{00}(0,2\mi t)^{-12}\,\eta(2\mi t)^{-12}&=(2t)^{12}\,\vartheta_{00}(0,\mi/2t)^{-12}\,\eta(\mi/2t)^{-12}\\
+			&=(2t)^{12}\,q^{-1}(1+2q+\cdots)^{-12}(1+O(q^2))\\
+			&=(2t)^{12}\bigl[\me^{\pi/2t}-24+\cdots\bigr] \:.
+		\end{align*}
 		The massless term differs from that of \eqref{8.7.17} by the factor $\frac24\cdot2^{12}\cdot(-1)=-2^{11}$ and by the distance $2y$. By \eqref{8.7.25}, with $G_k(y)\propto|y|^{2-k}$ and $k=25-p$,
 		\begin{equation*}
 			Z_{M_2}\to-2^{11}\cdot6\mi\kappa^2\tau_p^2\,V_{p+1}\,G_k(2y)=-2^{13-k}\cdot6\mi\kappa^2\tau_p^2\,V_{p+1}\,G_k(y) \:.
@@ -3406,3 +4412,5 @@ The same tension follows directly from the force between one plane and one D-bra
 \end{tcolorbox}
 
 Although an orientifold has no direct analogue of the twisted sectors, there is a sense in which the twisted states are open strings. We prefer not to emphasize this, because the analogy is not complete. Gauging $\Omega$ does not by itself introduce worldsheet boundaries. However, there is a definite physical sense in which it is natural to add open strings to an orientifold theory, namely to cancel the dilaton tadpole. This cancellation will play an important role in the superstring, where it requires the gauge group $SO(32)$ (Section~\hyperref[sec:10.8]{10.8}).
+
+\input{chapters/exercises8}

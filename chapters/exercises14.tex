@@ -1,0 +1,49 @@
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+
+\begin{exercise}[S-duality from six dimensions]\label{ex:14.1}
+The action of the gauge field on $N$ coincident D4-branes in the Type IIA string is
+\begin{equation*}
+S=-\frac1{4g_4^2}\int\dif^5x\,\operatorname{Tr}F_{\mu\nu}F^{\mu\nu}\:,\qquad F=\dif A-\mi A\wedge A\:,
+\end{equation*}
+with the trace in the $N\times N$ representation.
+\begin{enumerate}
+\item[(a)] Find $g_4^2$ in terms of the radius $R_{10}=g\alpha'^{1/2}$ of the eleventh dimension. A field configuration that is an instanton in the four spatial directions is a particle. Find its mass for instanton number $n$, and say what it is in M-theory.
+\item[(b)] The D4-branes are M5-branes wrapped on $x^{10}$. One M5-brane carries a two-form whose field strength $H$ is self-dual in six dimensions. Put it on a torus with the metric $\dif s^2=L^2\lvert\dif x+\tau\,\dif y\rvert^2$, $x$ and $y$ of period $2\pi$, and keep $H=F_x\wedge\dif x+F_y\wedge\dif y$ with four-dimensional two-forms $F_x$, $F_y$ independent of $x$ and $y$. Show that there is one Maxwell field, and find its coupling and theta angle.
+\item[(c)] Now compactify the D4-branes on a circle of radius $R_9$ and compute the four-dimensional coupling from $g_4^2$. For which $\tau$ does it agree with (b)?
+\item[(d)] Two M5-branes a distance $d$ apart are joined by M2-branes, which appear as strings in six dimensions. Find the masses of these strings for $L=R_{10}$, wound $p$ times around the $x$ circle and $q$ times around the $y$ circle, and compare with \eqref{14.1.13}. Which states of the gauge theory have $q\neq0$?
+\item[(e)] Which statement about the four-dimensional theory has become a statement about the geometry of the torus, and what has been assumed?
+\end{enumerate}
+Verlinde derived the duality of the Maxwell theory from a self-dual field in six dimensions on a torus,\footnote{E. Verlinde, Nucl. Phys. B455 (1995) 211, arXiv:hep-th/9506011.} and Douglas argued that five-dimensional super-Yang--Mills theory, with the instantons of (a) as the Kaluza--Klein states, is the six-dimensional theory on a circle.\footnote{M. R. Douglas, JHEP 02 (2011) 011, arXiv:1012.2880.}
+\end{exercise}
+
+\begin{exercise}[The $R^4$ coupling and the eleventh dimension]\label{ex:14.2}
+The scattering of four gravitons in supergravity has a one-loop term proportional to a fixed contraction $R^4$ of four curvature tensors. For eleven-dimensional supergravity on a torus $T^n$, with coordinates of period $2\pi$, metric $g_{ab}$ and units $\ell_{11}=\alpha'^{1/2}=1$, the loop gives the term $\int\dif^{11-n}x\,\sqrt{-G}\,C\,R^4$ in the action, up to a constant that does not depend on $n$, with
+\begin{equation*}
+C=(4\pi)^{n/2}\sum_{l\in\mathbb Z^n}\int_0^\infty\dif t\;t^{(n-5)/2}\,\me^{-t\,p_l^2}\:,\qquad p_l^2=g^{ab}l_al_b\:.
+\end{equation*}
+\begin{enumerate}
+\item[(a)] Rewrite $C$ as a sum over the winding numbers $w^a$ of the loop. Which term diverges? Call the divergent integral $I$; in M-theory it has a finite value that the loop does not determine.
+\item[(b)] Take $n=1$ with a circle of radius $r_{10}=g^{2/3}$. Express the coupling in the string frame of the Type IIA string. Which orders of string perturbation theory appear?
+\item[(c)] Take $n=2$, a torus with the periods $2\pi r_{10}$ and $2\pi r_{10}\tau$, $\tau=\tau_1+\mi\tau_2$. Use \eqref{14.2.15} to convert to the Type IIB string, with coupling $g_{\rm B}$, in Einstein frame, and take the limit in which the ninth dimension of the IIB theory becomes large. Compare with \eqref{14.1.9}.
+\item[(d)] The one-loop coupling of the Type II string on a circle is unchanged under T-duality, which exchanges IIA and IIB. Use this to find $I$.
+\item[(e)] Show that the remaining terms of the sum in (c) are
+\begin{equation*}
+8\pi\,\tau_2^{1/2}\sum_{m\neq0}\sum_{k\geq1}\Bigl\lvert\frac mk\Bigr\rvert\,\me^{2\pi\mi mk\tau_1}\,K_1\bigl(2\pi\tau_2\lvert mk\rvert\bigr)\:,
+\end{equation*}
+and identify their weight at small $g_{\rm B}=1/\tau_2$. What are $m$ and $k$ on the IIA side?
+\item[(f)] Let $\Lambda$ be the curvature scale at which the $R^4$ term is as large as the Einstein term. Find $\Lambda$ in units of the ten-dimensional Planck mass at weak and at strong coupling in the IIA and the IIB theory, and name the scale that it reaches in each case.
+\end{enumerate}
+The loop computation is due to Green, Gutperle and Vanhove.\footnote{M. B. Green, M. Gutperle and P. Vanhove, Phys. Lett. B409 (1997) 177, arXiv:hep-th/9706175.} That the coefficient of $R^4$ measures the scale at which gravity becomes strongly coupled, the species scale of chapter~\ref{cha:19}, in eight or more dimensions with maximal supersymmetry, is argued by van de Heisteeg, Vafa, Wiesner and Wu.\footnote{D. van de Heisteeg, C. Vafa, M. Wiesner and D. H. Wu, arXiv:2310.07213.}
+\end{exercise}
+
+\begin{exercise}[Two walls and Newton's constant]\label{ex:14.3}
+In the Ho\v rava--Witten description of the $E_8\times E_8$ string (section~\ref{sec:14.3}) each end of the interval carries one $E_8$, and the anomaly $Y_4X_8/768$ of \eqref{12.2.28} must be canceled between the two walls and the bulk.
+\begin{enumerate}
+\item[(a)] Show that the anomaly polynomial is a sum $\hat I(F_1)+\hat I(F_2)$ in which each term contains the gauge field of one wall only, and express $\hat I(F_i)$ through $I_{4,i}=\tfrac12\operatorname{tr}R^2-\tfrac1{30}\operatorname{Tr}_{\rm a}F_i^2$.
+\item[(b)] The four-form field strength of the bulk has the magnetic source $\dif F_4\propto\sum_i\delta(x^{10}-x_i)\,I_{4,i}\wedge\dif x^{10}$. Compactify on K3 times the interval, with instanton numbers $n_i$ in the two $E_8$, normalized so that the standard embedding of the spin connection has $n_1=24$, $n_2=0$. What follows for $n_1+n_2$, and what is the flux of $F_4$ through K3 between the walls?
+\item[(c)] Compactify to four dimensions on a six-dimensional space of volume $V=M^{-6}$, with $\alpha_U=g_{\rm YM}^2/4\pi V$ the gauge coupling on one wall and $G_{\rm N}=\kappa^2/8\pi V$. In the perturbative heterotic string express $G_{\rm N}$ through $\alpha_U$ and $\alpha'$, and find the lower bound on $G_{\rm N}$ that follows from $g\lesssim1$.
+\item[(d)] Express $G_{\rm N}$ through $\alpha_U$, $M$ and the length $L$ of the interval. The flux of (b) makes the volume of the six-dimensional space change linearly along the interval, by an amount of order $(n_1-12)\,\kappa_{11}^{2/3}V^{1/3}L$. How long can the interval be, and what is now the lower bound on $G_{\rm N}$? When is there none?
+\end{enumerate}
+Witten found that the strong coupling of the heterotic string lowers the bound on $G_{\rm N}$ by the power of $\alpha_U$ that follows from (c) and (d), which brings it close to the measured value.\footnote{E. Witten, Nucl. Phys. B471 (1996) 135, arXiv:hep-th/9602070.} The cancellation of the anomaly on each wall separately fixes the gauge group of a boundary to $E_8$.\footnote{P. Ho\v rava and E. Witten, Nucl. Phys. B475 (1996) 94, arXiv:hep-th/9603142.}
+\end{exercise}

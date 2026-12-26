@@ -1,0 +1,48 @@
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+
+\begin{exercise}[Seven-branes and why there are twenty-four]\label{ex:12.1}
+In the type IIB action \eqref{12.1.31} set the 3-forms and the 5-form to zero. Let $\tau$ depend only on two transverse directions, $z=x^8+\mi x^9$, and take the Einstein-frame metric
+\begin{equation*}
+\dif s^2=\eta_{\mu\nu}\dif x^\mu\dif x^\nu+\me^{\phi(z,\bar z)}\dif z\,\dif\bar z\:,\qquad\mu,\nu=0,\dots,7\:.
+\end{equation*}
+\begin{enumerate}
+\item[(a)] Show that every holomorphic $\tau(z)$ solves the field equation of $\tau$, and find the general $\phi$ that then solves Einstein's equations.
+\item[(b)] Find the energy per unit volume along the seven spatial directions $\mu$ in terms of the image of the $z$-plane in the $\tau$ upper half-plane. What is it if $\tau$ covers a fundamental domain of $SL(2,\mathds Z)$ once?
+\item[(c)] A D7-brane at $z=0$ is a magnetic source of $C_0$, so that $C_0\to C_0+1$ around it. Find $\tau(z)$ near the brane, and say where this solution stops making sense.
+\item[(d)] Now identify values of $\tau$ related by $SL(2,\mathds Z)$. Construct $\me^{\phi}$ for branes at $z_1,\dots,z_N$, so that it is invariant under $SL(2,\mathds Z)$ and has neither a power-law zero nor a power-law singularity at any brane. You may use the Dedekind function $\eta(\tau)$.
+\item[(e)] Find the geometry far from all $N$ branes. For which $N$ does the $z$-plane close up into a sphere?
+\item[(f)] Let $\tau$ be constant and large in its imaginary part, with the branes in four equal groups at four points. Describe the geometry. At each point sits an O7-plane with D7-branes that cancel its R--R charge. How many D7-branes are there, and how many of the branes counted in (e) does the O7-plane itself represent?
+\end{enumerate}
+Part (e) is the starting point of F-theory, in which $\tau$ is the shape of a torus fibred over the sphere.\footnote{C. Vafa, Nucl. Phys. B469 (1996) 403, arXiv:hep-th/9602022.} The configuration of (f) relates F-theory to an orientifold, and its deformation shows that an O7-plane splits into two seven-branes at finite coupling.\footnote{A. Sen, Nucl. Phys. B475 (1996) 562, arXiv:hep-th/9605150.}
+\end{exercise}
+
+\begin{exercise}[Anomalies with branes and anti-branes]\label{ex:12.2}
+The type I theory with $n$ D9-branes and $m$ anti-D9-branes has the closed-string fields of the type I string and the gauge group $SO(n)\times SO(m)$. Its massless fermions from open strings are Majorana--Weyl spinors: one in the $\mathbf 8$ in the adjoint of $SO(n)$, one in the $\mathbf 8$ in the symmetric tensor of $SO(m)$, and one in the $\mathbf 8'$ in the bifundamental $(\mathbf n,\mathbf m)$. Let $F_1$ and $F_2$ be the field strengths of the two factors.
+\begin{enumerate}
+\item[(a)] What does the cancellation of the pure gravitational anomaly require of $n$ and $m$?
+\item[(b)] Express $\operatorname{Tr}(F^2)$, $\operatorname{Tr}(F^4)$ and $\operatorname{Tr}(F^6)$, summed over all these fermions with a sign for the chirality, in terms of vector traces of $F_1$ and $F_2$.
+\item[(c)] Show that the anomaly polynomial factorizes, and find the two factors.
+\item[(d)] Find the Green--Schwarz coupling, the gauge transformation of $B_2$ and the invariant field strength, in the form of \eqref{12.2.22} and \eqref{12.2.25}.
+\item[(e)] Let $F_1$ be block diagonal, with one $m\times m$ block equal to $F_2$ and a remaining block $F'$. What is the anomaly polynomial? Interpret the result.
+\item[(f)] A second theory has $USp(n)\times USp(m)$, with the $\mathbf 8$ fermions in the symmetric tensor of $USp(n)$ and the antisymmetric tensor of $USp(m)$, the $\mathbf 8'$ in $(\mathbf n,\mathbf m)$, and $m-n=32$. Does it factorize?
+\end{enumerate}
+These spectra are anomaly free, and the theory with $n=0$ in (f) has no supersymmetry and no tachyon.\footnote{S. Sugimoto, Prog. Theor. Phys. 102 (1999) 685, arXiv:hep-th/9905159.} The identification seen in (e), of configurations that differ by brane--antibrane pairs, leads to the classification of D-brane charges by K-theory.\footnote{E. Witten, JHEP 12 (1998) 019, arXiv:hep-th/9810188.}
+\end{exercise}
+
+\begin{exercise}[Two gravitons at high energy]\label{ex:12.3}
+Consider the type II four-graviton amplitude of section~\hyperref[sec:12.4]{12.4}, with $K_{\mathrm c}$ of \eqref{12.4.31}, for incoming gravitons 1 and 2 and outgoing gravitons 3 and 4. Take the polarizations transverse to all momenta, and normalized so that $K_{\mathrm c}$ describes scattering without change of polarization.
+\begin{enumerate}
+\item[(a)] Find the amplitude for $s\gg\lvert t\rvert$ and $\alpha's\gg1$, with $s$ just above the real axis. How does it grow with $s$ at fixed $t$, and what is its phase?
+\item[(b)] Let $\mathcal M$ be the amplitude of (a) divided by $\mi$, and define the phase shift at impact parameter $b$ by
+\begin{equation*}
+\delta(s,b)=\frac1{2s}\int\frac{\dif^8q}{(2\pi)^8}\,\me^{\mi q\cdot b}\,\mathcal M(s,t=-q^2)\:.
+\end{equation*}
+Find $\delta$ in the supergravity limit. What is its sign, and what does a phase $\me^{\mi\delta}$ of this sign mean for the motion of one graviton past the other?
+\item[(c)] Keep the dependence of the amplitude on $\ln s$, and approximate the remaining dependence on $\alpha't$ by its value at small $\alpha't$. Find $\delta(s,b)$ in closed form.
+\item[(d)] Find the limits of $\delta$ for large and small $b$ and the scale between them. Is $\delta$ finite at $b=0$? Find the sign and size of $\operatorname{Im}\delta$ at $b=0$, and say what it describes.
+\item[(e)] Find the highest spin of the states exchanged at the pole $\alpha's=4n$, and relate it to the exponent of (a).
+\item[(f)] Find the behaviour of the amplitude at large $s$ and fixed scattering angle, away from the poles, to exponential accuracy.
+\end{enumerate}
+Modified graviton couplings on their own can violate causality, and in string theory the massive states seen in (a) remove the problem.\footnote{X. O. Camanho, J. D. Edelstein, J. Maldacena and A. Zhiboedov, arXiv:1407.5597.} In a black hole background the same high-energy amplitude shows how strings slow down the growth of chaos and spread it over a larger region.\footnote{S. H. Shenker and D. Stanford, ``Stringy effects in scrambling'', arXiv:1412.6087.}
+\end{exercise}

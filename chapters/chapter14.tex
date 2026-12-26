@@ -27,8 +27,48 @@ so $g\to1/g$ exchanges $\tau_{\rm F1}\leftrightarrow\tau_{\rm D1}$, as Figure~\r
 \end{figure}
 
 For $g\gg1$ the D-string is light in Planck units, and its length scale is $\tau_{\rm D1}^{-1/2}\sim g^{1/4}\ell_{\rm P}\gg\ell_{\rm P}$. When the energy is raised, the oscillations of the D-string are therefore excited long before gravity becomes strong, at the energy $E\sim\tau_{\rm D1}^{1/2}$, where the strength of the gravitational interaction is only $\kappa^2E^8\sim1/g^2$. The F-string plays the same role for $g\ll1$, so at both ends of the range of the dilaton an infinite tower of string states becomes light compared with the Planck mass, but the two towers belong to different strings. Light strings with weak gravity are what string perturbation theory describes. At $g\gg1$ these light strings are D-strings, and the question is which string theory has the D-string as its fundamental string.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		By \eqref{13.3.22} and the definition of $\ell_{\rm P}$,
+		\begin{equation*}
+			\kappa^2=\frac12(2\pi)^7g^2\alpha'^4=\frac12(2\pi)^7\ell_{\rm P}^8 \quad\Longrightarrow\quad \ell_{\rm P}=g^{1/4}\alpha'^{1/2} \:.
+		\end{equation*}
+		The metric $G_{\mu\nu}=\me^{\Phi/2}G_{{\rm E}\mu\nu}$ measures a length that is fixed in the Einstein metric as $g^{1/4}$ times that length, so $\ell_{\rm P}$ does not change with $g$ in $G_{\rm E}$. Multiplying the tensions by $\ell_{\rm P}^2=g^{1/2}\alpha'$,
+		\begin{equation*}
+			\tau_{\rm F1}\,\ell_{\rm P}^2=\frac{g^{1/2}\alpha'}{2\pi\alpha'}=\frac{g^{1/2}}{2\pi} \:, \qquad
+			\tau_{\rm D1}\,\ell_{\rm P}^2=\frac{g^{1/2}\alpha'}{2\pi\alpha'g}=\frac{g^{-1/2}}{2\pi} \:.
+		\end{equation*}
+		At $g=10$ the two numbers are $0.50$ and $0.050$, and at $g=\frac1{10}$ they are $0.050$ and $0.50$. The oscillations of the D-string have the energy $E=\tau_{\rm D1}^{1/2}=g^{-1/4}/(2\pi)^{1/2}\ell_{\rm P}$, at which
+		\begin{equation*}
+			\kappa^2E^8=\frac12(2\pi)^7\ell_{\rm P}^8\,\frac{g^{-2}}{(2\pi)^4\ell_{\rm P}^8}=\frac{4\pi^3}{g^2} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 A string theory is recognized by the massless modes that travel along its fundamental string. On a long D-string at rest the massless modes are those of the open strings, which are its eight transverse positions and the 16 fermions $\lambda$, the goldstinos of the broken supersymmetries. The open strings also give a gauge field, but it has no physical polarizations in two dimensions. For the fermions the Dirac equation $(\Gamma^0\partial_0+\Gamma^1\partial_1)\lambda=0$ relates the direction of motion to the eigenvalue $\Gamma^0\Gamma^1=\pm1$. Since the ten-dimensional chirality of $\lambda$ is fixed, this sign also determines the chirality under the rotations $\mathrm{SO}(8)$ of the transverse directions, so the eight components that move to the left form the spinor $\mathbf8$, and the eight that move to the right form the other spinor $\mathbf8'$. The F-string has eight transverse positions as well, and its fermions are likewise the goldstinos of the supersymmetries that it breaks. By \eqref{13.6.1} with $(p,q)=(1,0)$ these are the components of $Q$ with $\Gamma^0\Gamma^1=+1$ and the components of $\tilde Q$ with $\Gamma^0\Gamma^1=-1$. In the Type IIB theory $Q$ and $\tilde Q$ have the same chirality in ten dimensions, so the opposite signs of $\Gamma^0\Gamma^1$ again give a left-moving $\mathbf8$ and a right-moving $\mathbf8'$. In the Type IIA theory the chiralities are opposite, and both sets would be in the same spinor $\mathbf8$. The D-string therefore has the massless modes of the fundamental string of Type IIB.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We multiply the Dirac equation by $\Gamma^0$ and use $(\Gamma^0)^2=-1$,
+		\begin{equation*}
+			\Gamma^0\bigl(\Gamma^0\partial_0+\Gamma^1\partial_1\bigr)\lambda=-\partial_0\lambda+\Gamma^0\Gamma^1\partial_1\lambda=0 \:.
+		\end{equation*}
+		Since $(\Gamma^0\Gamma^1)^2=1$, we have $\Gamma^0\Gamma^1\lambda=\eta\lambda$ with $\eta=\pm1$, and then $(\partial_0-\eta\,\partial_1)\lambda=0$, so $\lambda$ depends only on $x^1+\eta x^0$. The chirality matrix factorizes,
+		\begin{equation*}
+			\Gamma_{11}=\Gamma^0\Gamma^1\,\Gamma_{(8)} \:, \qquad \Gamma_{(8)}=\Gamma^2\Gamma^3\cdots\Gamma^9 \:, \qquad (\Gamma_{(8)})^2=1 \:,
+		\end{equation*}
+		where $\Gamma_{(8)}$ is the chirality matrix of $\mathrm{SO}(8)$. For $\Gamma_{11}\lambda=\chi\lambda$ it follows that $\Gamma_{(8)}\lambda=\chi\eta\lambda$.
+
+		For the F-string the diagonal blocks of \eqref{13.6.1} with $(p,q)=(1,0)$ and $M=L_1/2\pi\alpha'$ are
+		\begin{equation*}
+			\tfrac12\{Q,Q^\dagger\}=M\,(1+\Gamma^0\Gamma^1) \:, \qquad \tfrac12\{\tilde Q,\tilde Q^\dagger\}=M\,(1-\Gamma^0\Gamma^1) \:.
+		\end{equation*}
+		The broken supersymmetries, with a nonzero right-hand side, are the eight components of $Q$ with $\eta=+1$ and the eight of $\tilde Q$ with $\eta=-1$. With the chiralities $\chi$ of $Q$ and $\tilde\chi$ of $\tilde Q$ the two sets have the $\mathrm{SO}(8)$ chiralities
+		\begin{equation*}
+			\chi\eta=\chi \:, \qquad \tilde\chi\,\eta=-\tilde\chi \:,
+		\end{equation*}
+		opposite in the Type IIB theory, $\tilde\chi=\chi$, and equal in the Type IIA theory, $\tilde\chi=-\chi$. \qedhere
+	\end{proof}
+\end{tcolorbox}
 
 This suggests that the Type IIB theory at $g\gg1$ is again a Type IIB theory, now with the D-string as its fundamental string and the old F-string as its D-string. The coupling of the new description follows from the definition \eqref{13.3.21} of $g$ as the ratio of the two tensions,
 \begin{equation}
@@ -41,6 +81,27 @@ If the two descriptions are equivalent, the exchange must also be a symmetry of 
 	\Phi'=-\Phi \:, \qquad G'_{\mu\nu}=\me^{-\Phi}G_{\mu\nu} \:, \qquad B'_{\textit 2}=C_{\textit 2} \:, \qquad C'_{\textit 2}=-B_{\textit 2} \:, \qquad C'_{\textit 4}=C_{\textit 4} \:. \label{14.1.3}
 \end{equation}
 The first relation is \eqref{14.1.2}. The third says that the new F-string, which couples to $B'_{\textit 2}$, is the string that couples to $C_{\textit 2}$ in the old description, the D-string. The second, the change of the metric, is a change of units, since the Einstein metric is the same in both descriptions. With $G'_{\mu\nu}=G_{\mu\nu}/g$ a tension, which has units of $\text{length}^{-2}$, changes as $\tau'=g\,\tau$, so $\tau'_{\rm D1}=g\cdot1/2\pi\alpha'g=1/2\pi\alpha'$. Each description thus has the same $\alpha'$ in the metric of its own fundamental string.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For $a=d=0$ and $c=-b=1$ the matrix in \eqref{12.1.32b} acts on the two field strengths as
+		\begin{equation*}
+			\begin{bmatrix}H'_{\textit 3}\\F'_{\textit 3}\end{bmatrix}
+			=\begin{bmatrix}0&1\\-1&0\end{bmatrix}\begin{bmatrix}H_{\textit 3}\\F_{\textit 3}\end{bmatrix}
+			=\begin{bmatrix}F_{\textit 3}\\-H_{\textit 3}\end{bmatrix}
+			\quad\Longrightarrow\quad B'_{\textit 2}=C_{\textit 2} \:, \quad C'_{\textit 2}=-B_{\textit 2} \:.
+		\end{equation*}
+		With $C_{\textit 0}=0$ we have $\tau=\mi\me^{-\Phi}$ and $\tau'=-1/\tau=\mi\me^{\Phi}$, so $C'_{\textit 0}=0$ and $\Phi'=-\Phi$. By \eqref{12.1.32c} the Einstein metric is unchanged,
+		\begin{equation*}
+			\me^{-\Phi'/2}G'_{\mu\nu}=\me^{-\Phi/2}G_{\mu\nu}\quad\Longrightarrow\quad G'_{\mu\nu}=\me^{(\Phi'-\Phi)/2}G_{\mu\nu}=\me^{-\Phi}G_{\mu\nu} \:,
+		\end{equation*}
+		and in \eqref{12.1.27b}, with $\tilde F'_{\textit 5}=\tilde F_{\textit 5}$,
+		\begin{equation*}
+			-\frac12C'_{\textit 2}\wedge H'_{\textit 3}+\frac12B'_{\textit 2}\wedge F'_{\textit 3}
+			=\frac12B_{\textit 2}\wedge F_{\textit 3}-\frac12C_{\textit 2}\wedge H_{\textit 3}
+			\quad\Longrightarrow\quad C'_{\textit 4}=C_{\textit 4} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 \subsection*{Integer Charges}
 
@@ -51,18 +112,24 @@ The exchange \eqref{14.1.3} is one element of the group $SL(2,\mathds{R})$, but 
 and for general real $a$, $b$, $c$, $d$ the F-string would be taken to a string with fractional charges.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		By \eqref{12.1.32b} the new potentials are $B'_{\textit 2}=dB_{\textit 2}+cC_{\textit 2}$ and $C'_{\textit 2}=bB_{\textit 2}+aC_{\textit 2}$, so
+		By \eqref{12.1.32b} the coupling is the same in the old and the new fields if
 		\begin{equation*}
-			p'B'_{\textit 2}+q'C'_{\textit 2}=(dp'+bq')\,B_{\textit 2}+(cp'+aq')\,C_{\textit 2}=pB_{\textit 2}+qC_{\textit 2} \:.
+			\begin{bmatrix}p'&q'\end{bmatrix}\begin{bmatrix}B'_{\textit 2}\\C'_{\textit 2}\end{bmatrix}
+			=\begin{bmatrix}p'&q'\end{bmatrix}\begin{bmatrix}d&c\\b&a\end{bmatrix}\begin{bmatrix}B_{\textit 2}\\C_{\textit 2}\end{bmatrix}
+			=\begin{bmatrix}p&q\end{bmatrix}\begin{bmatrix}B_{\textit 2}\\C_{\textit 2}\end{bmatrix} \:.
 		\end{equation*}
-		The coefficients of $B_{\textit 2}$ and $C_{\textit 2}$ give two equations for $p'$ and $q'$. With $ad-bc=1$ their solution is
+		With $ad-bc=1$, multiplying $\begin{bmatrix}p&q\end{bmatrix}$ from the right by the inverse matrix gives
 		\begin{equation*}
-			\begin{aligned}
-				p&=dp'+bq'\\
-				q&=cp'+aq'
-			\end{aligned}
-			\quad\Longrightarrow\quad p'=ap-bq \:, \qquad q'=-cp+dq \:.
+			\begin{bmatrix}p'&q'\end{bmatrix}=\begin{bmatrix}p&q\end{bmatrix}\begin{bmatrix}a&-c\\-b&d\end{bmatrix}
+			\quad\Longleftrightarrow\quad
+			\begin{bmatrix}p'\\q'\end{bmatrix}=\begin{bmatrix}a&-b\\-c&d\end{bmatrix}\begin{bmatrix}p\\q\end{bmatrix} \:.
 		\end{equation*}
+		For the exchange, $a=d=0$ and $c=-b=1$, and for the shift, $a=b=d=1$ and $c=0$,
+		\begin{equation*}
+			\text{exchange:}\ \begin{bmatrix}p'\\q'\end{bmatrix}=\begin{bmatrix}q\\-p\end{bmatrix} \:, \qquad
+			\text{shift:}\ \begin{bmatrix}p'\\q'\end{bmatrix}=\begin{bmatrix}p-q\\q\end{bmatrix} \:, \quad \tau'=\tau+1 \:.
+		\end{equation*}
+		Under the exchange the F-string $(1,0)$ becomes $(0,-1)$ and the D-string $(0,1)$ becomes $(1,0)$. A general element takes the F-string to $(a,-c)$. To reach the charges $(2,3)$ we set $a=2$ and $c=-3$, and $ad-bc=2d+3b=1$ is solved by $b=1$, $d=-1$, that is, by $\tau'=(2\tau+1)/(-3\tau-1)$.
 	\end{proof}
 \end{tcolorbox}
 
@@ -82,7 +149,7 @@ The tensions \eqref{13.6.3} of these strings do not yet show what the second gen
 	\begin{proof}
 		The transformation \eqref{12.1.32} with $a=d=1$ and $c=0$ is $C_{\textit 0}\to C_{\textit 0}+b$, $C_{\textit 2}\to C_{\textit 2}+bB_{\textit 2}$. The terms with $B_{\textit 2}$ must cancel in the coupling of a D-string, so it contains $C_{\textit 2}-C_{\textit 0}(B_{\textit 2}+2\pi\alpha'F_{\textit 2})$. The sign agrees with \eqref{12.1.27a}, whereas \eqref{13.3.18} is written with the opposite sign of $B_{\textit 2}$ and $F_{\textit 2}$. The remaining change $-2\pi\alpha'bF_{\textit 2}$ is a total derivative. It takes the integer $p\to p-b$, so $b$ must be an integer.
 
-		For constant $C_{\textit 0}$ the Lagrangian is therefore that of the box before \eqref{13.6.8} with one more term. With $x=2\pi\alpha'\dot A_1$ and in units of $1/2\pi\alpha'$,
+		For constant $C_{\textit 0}$ the Lagrangian is therefore that of the box before \eqref{13.6.8} with one more term. In the gauge $A_0=0$ the field strength is $F_{01}=\dot A_1$, and $p$ is conjugate to $A_1$, an integer on a circle as in the box after \eqref{13.6.7p}. With $x=2\pi\alpha'\dot A_1$ and in units of $1/2\pi\alpha'$,
 		\begin{align*}
 			\mathcal L&=-\frac1g(1-x^2)^{1/2}-C_{\textit 0}\,x \:, \qquad p=\frac{\partial\mathcal L}{\partial x}=\frac{x}{g(1-x^2)^{1/2}}-C_{\textit 0} \:,\\
 			\mathcal H&=px-\mathcal L=\frac{1}{g(1-x^2)^{1/2}}\eqs{1}\Bigl[(p+C_{\textit 0})^2+\frac1{g^2}\Bigr]^{1/2} \:.
@@ -95,6 +162,13 @@ The tensions \eqref{13.6.3} of these strings do not yet show what the second gen
 		\begin{equation*}
 			\tau_{(p,q)}=\frac{\mathcal H}{2\pi\alpha'}=\frac{1}{2\pi\alpha'}\Bigl[(p+qC_{\textit 0})^2+\frac{q^2}{g^2}\Bigr]^{1/2}=\frac{\lvert p+q\tau\rvert}{2\pi\alpha'} \:.
 		\end{equation*}
+
+		This is the BPS bound if the charge per unit length of $B_{\textit 2}$ in the algebra \eqref{13.2.9} is the kinetic part of the flux, which we assume. Then $p$ is replaced by $p+qC_{\textit 0}$ in the matrix of \eqref{13.6.1},
+		\begin{equation*}
+			K=\begin{bmatrix}p+qC_{\textit 0}&q/g\\q/g&-(p+qC_{\textit 0})\end{bmatrix} \:, \qquad
+			K^2=\Bigl[(p+qC_{\textit 0})^2+\frac{q^2}{g^2}\Bigr]\begin{bmatrix}1&0\\0&1\end{bmatrix} \:,
+		\end{equation*}
+		so $K$ has the eigenvalues $\pm\lvert p+q\tau\rvert$, and as in \eqref{13.6.3} the mass per unit length is at least $\lvert p+q\tau\rvert/2\pi\alpha'$.
 	\end{proof}
 \end{tcolorbox}
 \noindent Under $C_{\textit 0}\to C_{\textit 0}+1$ the tensions change as $\tau_{(p,q)}\to\tau_{(p+q,q)}$. The D-string $(0,1)$ gets the tension of the $(1,1)$ string, and the $(-1,1)$ string takes the place of the D-string. The shift thus permutes the strings, and the set of all tensions is the same as before. Closed string perturbation theory alone would allow any shift as a symmetry, because only the gradient of $C_{\textit 0}$ appears in it, but the strings with D-string charge reduce this symmetry to integer shifts. The same follows from the D-instanton, whose action is $2\pi/g$ by \eqref{13.3.23} with $p=-1$ and whose amplitude contains the factor $\me^{2\pi\mi\tau}$, which only integer shifts leave invariant.
@@ -105,14 +179,24 @@ The tension \eqref{14.1.6} also shows which description to use at a given $\tau$
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		With $\tau'$ from \eqref{12.1.32a},
+		With $\tau'$ from \eqref{12.1.32a}, the numerator of $p'+q'\tau'$ is
 		\begin{equation*}
-			p'+q'\tau'=\frac{(ap-bq)(c\tau+d)+(-cp+dq)(a\tau+b)}{c\tau+d}=\frac{p+q\tau}{c\tau+d} \:, \qquad g'=\frac{1}{\operatorname{Im}\tau'}=g\,\lvert c\tau+d\rvert^2 \:.
+			(ap-bq)(c\tau+d)+(-cp+dq)(a\tau+b)=(ad-bc)\,p+(ad-bc)\,q\tau=p+q\tau \:,
+		\end{equation*}
+		so
+		\begin{equation*}
+			p'+q'\tau'=\frac{p+q\tau}{c\tau+d} \:, \qquad g'=\frac{1}{\operatorname{Im}\tau'}=g\,\lvert c\tau+d\rvert^2 \:.
 		\end{equation*}
 		The product $g^{1/2}\lvert p+q\tau\rvert$ is therefore invariant. With $\ell_{\rm P}^2=g^{1/2}\alpha'$ it determines the tension \eqref{14.1.6} in Planck units, and for $(p',q')=(1,0)$ it is equal to $g'^{1/2}$:
 		\begin{equation*}
 			\tau_{(p,q)}\,\ell_{\rm P}^2=\frac{g^{1/2}\lvert p+q\tau\rvert}{2\pi}=\frac{g'^{1/2}}{2\pi} \quad\Longrightarrow\quad g'=g\,\lvert p+q\tau\rvert^2 \:.
 		\end{equation*}
+		As an example let $\tau=\frac12+\mi/g$ and $(p,q)=(-1,2)$, for which $p+q\tau=2\mi/g$. The element with $a=d=-1$, $b=0$ and $c=2$ gives by \eqref{14.1.4}
+		\begin{equation*}
+			\begin{bmatrix}p'\\q'\end{bmatrix}=\begin{bmatrix}-1&0\\-2&-1\end{bmatrix}\begin{bmatrix}-1\\2\end{bmatrix}=\begin{bmatrix}1\\0\end{bmatrix} \:, \qquad
+			\tau'=\frac{-\tau}{2\tau-1}=-\frac12+\frac{\mi g}{4} \:,
+		\end{equation*}
+		so this string is the F-string of a description with $g'=4/g=g\,\lvert p+q\tau\rvert^2$.
 	\end{proof}
 \end{tcolorbox}
 \noindent At a given $\tau$ the coupling $g'$ of a description grows with the tension of its fundamental string, so the lightest string belongs to the description with the smallest coupling. For $C_{\textit 0}=0$ and $g\gg1$ this is the D-string with $g'=1/g$, while for $C_{\textit 0}=\frac12$ it is the $(-1,2)$ string with $g'=4/g$. Figure~\ref{fig:14.2} shows the lightest string for each $\tau$. Its coupling cannot be arbitrarily large, because a transformation in $SL(2,\mathds{Z})$ brings any $\tau$ to the fundamental region $F_0$ of section~\ref{sec:5.1}, with $\lvert\operatorname{Re}\tau\rvert\leq\frac12$ and $\lvert\tau\rvert\geq1$, where the F-string is the lightest. In this region $1/g=\operatorname{Im}\tau\geq\sqrt3/2$, so there is always a description with
@@ -123,9 +207,9 @@ The tension \eqref{14.1.6} also shows which description to use at a given $\tau$
 	\begin{proof}
 		For $\lvert\operatorname{Re}\tau\rvert\leq\frac12$ and $\lvert\tau\rvert\geq1$,
 		\begin{equation*}
-			\lvert p+q\tau\rvert^2=p^2+2pq\operatorname{Re}\tau+q^2\lvert\tau\rvert^2\geq p^2-\lvert pq\rvert+q^2\geq1
+			\lvert p+q\tau\rvert^2=p^2+2pq\operatorname{Re}\tau+q^2\lvert\tau\rvert^2\geq p^2-\lvert pq\rvert+q^2=\Bigl(\lvert p\rvert-\frac{\lvert q\rvert}2\Bigr)^2+\frac34q^2\geq1 \:,
 		\end{equation*}
-		for integers that are not both zero. No string is lighter than the F-string, for which $\lvert p+q\tau\rvert^2=1$. Its coupling is
+		since the integer $p^2-\lvert pq\rvert+q^2$ is positive for integers that are not both zero. No string is lighter than the F-string, for which $\lvert p+q\tau\rvert^2=1$. Its coupling is
 		\begin{equation*}
 			g'=\frac{1}{\operatorname{Im}\tau}=\bigl(\lvert\tau\rvert^2-(\operatorname{Re}\tau)^2\bigr)^{-1/2}\leq\Bigl(1-\frac14\Bigr)^{-1/2}=\frac{2}{\sqrt3} \:.
 		\end{equation*}
@@ -150,6 +234,35 @@ With the tension \eqref{14.1.7} this is $f=\sum(2\pi\tau_{(p,q)}\ell_{\rm P}^2)^
 	q\neq0:\qquad&g^{-3/2}\sum_{q\neq0}\int_{-\infty}^\infty\frac{\dif p}{(p^2+q^2/g^2)^{3/2}}=g^{-3/2}\sum_{q\neq0}\frac{2g^2}{q^2}=\frac{2\pi^2}{3}\,g^{1/2} \:.
 \end{align*}
 The second coefficient agrees with the one-loop amplitude, although only supersymmetry, the symmetry $SL(2,\mathds{Z})$ and the tree-level term are needed to find it. The remaining terms carry the factors $\me^{2\pi\mi n\tau}$ of D-instantons with integer $n$ and their conjugates, and there is no contribution from two or more loops. In this quantity the symmetry between weak and strong coupling thus appears only when the effects that perturbation theory misses are included.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		\emph{Dilaton factors.} In $G_{\mu\nu}=\me^{\Phi/2}G_{{\rm E}\mu\nu}$ with constant $\Phi$, $(-G)^{1/2}$ has $\me^{5\Phi/2}$ and each of the four curvatures $\me^{-\Phi/2}$, so
+		\begin{equation*}
+			\text{tree:}\ \ \me^{\frac52\Phi-2\Phi-2\Phi}=g^{-3/2} \:, \qquad \text{one loop:}\ \ \me^{\frac52\Phi-2\Phi}=g^{1/2} \:.
+		\end{equation*}
+		\emph{Invariance.} By the box after \eqref{14.1.7}, $g'^{1/2}\lvert p'+q'\tau'\rvert=g^{1/2}\lvert p+q\tau\rvert$. The map \eqref{14.1.4} from $(p,q)$ to $(p',q')$ has an integer inverse, so the sum over all $(p',q')$ at $\tau'$ is the sum over all $(p,q)$ at $\tau$, and $f(\tau')=f(\tau)$.
+
+		\emph{Expansion.} The terms with $q=0$ give $2\zeta(3)\,g^{-3/2}$. For $q\neq0$ let $h(p)=(p^2+a^2)^{-3/2}$ with $a=\lvert q\rvert/g$. Poisson resummation gives
+		\begin{equation*}
+			\sum_ph(p+qC_{\textit 0})=\sum_m\me^{2\pi\mi mqC_{\textit 0}}\,\hat h(m) \:, \qquad \hat h(m)=\int_{-\infty}^\infty\dif p\,\me^{-2\pi\mi mp}h(p) \:.
+		\end{equation*}
+		With $x^{-3/2}=\frac2{\sqrt\pi}\int_0^\infty\dif t\,t^{1/2}\me^{-tx}$ the integral over $p$ is Gaussian, $\int\dif p\,\me^{-tp^2-2\pi\mi mp}=(\pi/t)^{1/2}\me^{-\pi^2m^2/t}$, so
+		\begin{equation*}
+			\hat h(m)=2\int_0^\infty\dif t\,\exp\Bigl(-ta^2-\frac{\pi^2m^2}{t}\Bigr) \:.
+		\end{equation*}
+		For $m=0$ it is $2/a^2=2g^2/q^2$, and these terms add up to
+		\begin{equation*}
+			g^{-3/2}\sum_{q\neq0}\frac{2g^2}{q^2}=4\zeta(2)\,g^{1/2}=\frac{2\pi^2}{3}\,g^{1/2} \:.
+		\end{equation*}
+		For $m\neq0$ and $g\to0$ we expand the exponent around its saddle point $t_0=\pi\lvert m\rvert/a$,
+		\begin{equation*}
+			\hat h(m)\simeq\frac{2\pi\lvert m\rvert^{1/2}}{a^{3/2}}\,\me^{-2\pi\lvert m\rvert a} \:, \qquad
+			\me^{2\pi\mi mqC_{\textit 0}}\,\me^{-2\pi\lvert mq\rvert/g}=
+			\begin{cases}\me^{2\pi\mi n\tau}&n=mq>0 \:,\\ \me^{2\pi\mi n\bar\tau}&n=mq<0 \:.\end{cases}
+		\end{equation*}
+		No other powers of $g$ without such a factor occur. \qedhere
+	\end{proof}
+\end{tcolorbox}
 
 \subsection*{The Gauge Theory on D3-Branes}
 
@@ -168,21 +281,43 @@ an exchange of weak and strong coupling in a four-dimensional theory without gra
 What the exchange does to the fields can be seen on a single brane, where the gauge field is free. Without charges, Maxwell's equations keep their form when electric and magnetic fields are exchanged, and the potential of the dual field has the coupling $-1/\tau$. For the free field $\tau\to-1/\tau$ is thus a derived result, namely electric--magnetic duality.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		With $g_{\rm D3}^2=2\pi g$ and $\frac12F_{\mu\nu}F^{\mu\nu}\,\dif^4x=F_{\textit 2}\wedge*F_{\textit 2}$ the action of a single brane is
+		\emph{The action.} By \eqref{13.3.23} and \eqref{13.3.7}, $\mu_3=1/(2\pi)^3\alpha'^2$, and the term with $C_{\textit 0}$ in \eqref{13.3.18} has the coefficient
 		\begin{equation*}
-			S=\frac{1}{4\pi}\int\Bigl(C_{\textit 0}\,F_{\textit 2}\wedge F_{\textit 2}-\frac1g\,F_{\textit 2}\wedge*F_{\textit 2}\Bigr)\eqs{1}\frac{1}{4\pi}\int\bigl(\bar\tau\,F_+\wedge F_++\tau\,F_-\wedge F_-\bigr) \:.
+			\mu_3\,\frac{(2\pi\alpha')^2}{2}\,C_{\textit 0}=\frac{C_{\textit 0}}{4\pi}\quad\text{in front of }\int F_{\textit 2}\wedge F_{\textit 2} \:.
 		\end{equation*}
-		At (1), $F_{\textit 2}=F_++F_-$ with $*F_\pm=\pm\mi F_\pm$. This is possible because $**=-1$ on two-forms in four dimensions with one time direction, and $F_+\wedge F_-=0$.
-
-		We treat $F_{\textit 2}$ as an independent field and add the term $\frac{1}{2\pi}\int F_{\textit 2}\wedge\dif\tilde A$. The integral over $\tilde A$ gives $\dif F_{\textit 2}=0$, so $F_{\textit 2}=\dif A$, and we return to the original action. We can instead eliminate $F_{\textit 2}$ first. With $\tilde F=\dif\tilde A$, its field equations are
+		With $(*F)_{\mu\nu}=\frac12\epsilon_{\mu\nu}{}^{\rho\sigma}F_{\rho\sigma}$ we have $F_{\textit 2}\wedge F_{\textit 2}=-\frac12F_{\mu\nu}(*F)^{\mu\nu}\dif^4x$. The Maxwell term \eqref{13.3.25} has $g_{\rm D3}^2=2\pi g$, so for a single brane
+		\begin{equation*}
+			S=\frac1{4\pi}\int\dif^4x\,\Bigl[-\frac1{2g}F_{\mu\nu}F^{\mu\nu}-\frac{C_{\textit 0}}2F_{\mu\nu}(*F)^{\mu\nu}\Bigr] \:.
+		\end{equation*}
+		\emph{Self-dual parts.} Since $(**F)_{\mu\nu}=-F_{\mu\nu}$, the combinations $F_{\pm\mu\nu}=\frac12\bigl[F_{\mu\nu}\mp\mi(*F)_{\mu\nu}\bigr]$ obey $*F_\pm=\pm\mi F_\pm$, and
+		\begin{equation*}
+			F_{+\mu\nu}F_-^{\mu\nu}=0 \:, \qquad F_{\mu\nu}F^{\mu\nu}=F_+^2+F_-^2 \:, \qquad F_{\mu\nu}(*F)^{\mu\nu}=\mi\,(F_+^2-F_-^2) \:,
+		\end{equation*}
+		with $F_\pm^2=F_{\pm\mu\nu}F_\pm^{\mu\nu}$. Therefore
+		\begin{equation*}
+			S=-\frac{\mi}{8\pi}\int\dif^4x\,\bigl(\bar\tau F_+^2-\tau F_-^2\bigr) \:.
+		\end{equation*}
+		\emph{The dual field.} We treat $F_{\mu\nu}$ as an independent field and add, with $\tilde F_{\mu\nu}=\partial_\mu\tilde A_\nu-\partial_\nu\tilde A_\mu$,
+		\begin{equation*}
+			\frac1{2\pi}\int F_{\textit 2}\wedge\dif\tilde A=-\frac1{4\pi}\int\dif^4x\,F_{\mu\nu}(*\tilde F)^{\mu\nu}=-\frac{\mi}{4\pi}\int\dif^4x\,\bigl(F_+\cdot\tilde F_+-F_-\cdot\tilde F_-\bigr) \:.
+		\end{equation*}
+		The integral over $\tilde A$ gives $\epsilon^{\mu\nu\rho\sigma}\partial_\nu F_{\rho\sigma}=0$, so $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$, and we return to the original action. We can instead eliminate $F_{\mu\nu}$ first. The variations of $F_+$ and $F_-$ give
 		\begin{equation*}
 			\bar\tau F_++\tilde F_+=0 \:, \qquad \tau F_-+\tilde F_-=0 \:.
 		\end{equation*}
-		For $C_{\textit 0}=0$ they are $\tilde F=\frac1g*F_{\textit 2}$, which exchanges electric and magnetic fields. Inserting the solutions,
+		For $C_{\textit 0}=0$ they are $\tilde F_{\mu\nu}=\frac1g(*F)_{\mu\nu}$. With $E_i=F_{i0}$ and $B_i=\frac12\epsilon_{ijk}F_{jk}$ this reads $\tilde E_i=-B_i/g$ and $\tilde B_i=E_i/g$, which exchanges electric and magnetic fields. Inserting the solutions,
 		\begin{equation*}
-			S\eqs{2}\frac{1}{4\pi}\int\Bigl(-\frac{1}{\bar\tau}\,\tilde F_+\wedge\tilde F_+-\frac1\tau\,\tilde F_-\wedge\tilde F_-\Bigr)=\frac{1}{4\pi}\int\bigl(\bar\tau'\,\tilde F_+\wedge\tilde F_++\tau'\,\tilde F_-\wedge\tilde F_-\bigr) \:, \qquad \tau'=-\frac1\tau \:.
+			\bar\tau F_+^2+2F_+\cdot\tilde F_+=\Bigl(\frac1{\bar\tau}-\frac2{\bar\tau}\Bigr)\tilde F_+^2=-\frac1{\bar\tau}\tilde F_+^2 \:,
 		\end{equation*}
-		At (2), $\bar\tau F_+\wedge F_++2F_+\wedge\tilde F_+=\bigl(\frac{1}{\bar\tau}-\frac{2}{\bar\tau}\bigr)\tilde F_+\wedge\tilde F_+$, and likewise for $F_-$ with $\tau$.
+		and likewise for $F_-$ with $\tau$, so
+		\begin{equation*}
+			S=-\frac{\mi}{8\pi}\int\dif^4x\,\bigl(\bar\tau'\tilde F_+^2-\tau'\tilde F_-^2\bigr) \:, \qquad \tau'=-\frac1\tau \:.
+		\end{equation*}
+		In forms, the three steps are
+		\begin{align*}
+			S&=\frac{1}{4\pi}\int\Bigl(C_{\textit 0}\,F_{\textit 2}\wedge F_{\textit 2}-\frac1g\,F_{\textit 2}\wedge*F_{\textit 2}\Bigr)=\frac{1}{4\pi}\int\bigl(\bar\tau\,F_+\wedge F_++\tau\,F_-\wedge F_-\bigr) \:,\\
+			S&=\frac{1}{4\pi}\int\bigl(\bar\tau'\,\tilde F_+\wedge\tilde F_++\tau'\,\tilde F_-\wedge\tilde F_-\bigr) \:.
+		\end{align*}
 	\end{proof}
 \end{tcolorbox}
 \noindent When charges are present, the exchange must also take electric charges to magnetic ones. The charges on the brane are the ends of strings. The end of an F-string is a unit electric charge on the brane. A D-string can also end there, because it is the image of the F-string and the D3-brane is its own image. As in Figure~\ref{fig:13.5}, the charge of the string cannot disappear at its end, and now it is the charge for $C_{\textit 2}$ that the field on the brane has to carry. This field couples to $C_{\textit 2}$ through the term $2\pi\alpha'\mu_3\int C_{\textit 2}\wedge F_{\textit 2}$ in \eqref{13.3.18}, so its flux through a sphere around the end of the D-string is
@@ -196,6 +331,30 @@ The electric and the magnetic charge become particles with a finite mass when th
 	m_{(p,q)}=\tau_{(p,q)}\,\lvert x_a-x_b\rvert=m_W\,\lvert p+q\tau\rvert \:. \label{14.1.13}
 \end{equation}
 For $\theta=0$ the D-string gives a monopole of mass $m_W/g=4\pi m_W/g_{\rm YM}^2$. A state with both charges is called a dyon. Its electric charge is $p+q\theta/2\pi$, a relation that Witten found for monopoles in gauge theories with a theta angle.\footnote{E. Witten, Phys. Lett. B86 (1979) 283. In the soft photon theorem the two charges also appear in one complex combination, $e^2Q+2\pi\mi M$ (\notesFlat, sec.~2.6). With $e^2=g_{\rm D3}^2=2\pi g$, $Q=p+qC_{\textit 0}$ and $M=q$ this combination is $2\pi g\,(p+q\tau)$.}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		\emph{The end of a D-string.} Under $\delta C_{\textit 2}=\dif\lambda_{\textit 1}$ the coupling on the D3-brane changes by
+		\begin{equation*}
+			\delta S=2\pi\alpha'\mu_3\int\dif\lambda_{\textit 1}\wedge F_{\textit 2}=2\pi\alpha'\mu_3\int\lambda_{\textit 1}\wedge\dif F_{\textit 2} \:.
+		\end{equation*}
+		If the worldline of the end carries the flux $\int_{S^2}F_{\textit 2}=\Phi_{\rm m}$, the right-hand side is $2\pi\alpha'\mu_3\Phi_{\rm m}\int\lambda_{\textit 1}$ along this line. The coupling $\mu_1\int C_{\textit 2}$ of the D-string that ends there changes by $-\mu_1\int\lambda_{\textit 1}$ for this orientation, and the sum vanishes for
+		\begin{equation*}
+			\Phi_{\rm m}=\frac{\mu_1}{2\pi\alpha'\mu_3}=\frac{1/2\pi\alpha'}{2\pi\alpha'/(2\pi)^3\alpha'^2}=2\pi \:.
+		\end{equation*}
+		\emph{Mass and charges.} The stretched string has the mass
+		\begin{equation*}
+			m_{(p,q)}=\frac{\lvert p+q\tau\rvert}{2\pi\alpha'}\,\lvert x_a-x_b\rvert=m_W\,\lvert p+q\tau\rvert \:.
+		\end{equation*}
+		In the action of the box after \eqref{14.1.11}, static fields have the Lagrangian $\frac1{4\pi}\bigl[(E^2-B^2)/g-2C_{\textit 0}\,E_iB_i\bigr]$ with $E_i=\partial_iA_0$. A particle at the origin with $p$ units of electric charge adds $p\,A_0\,\delta^3(x)$, and the variation of $A_0$ gives
+		\begin{equation*}
+			\partial_i\Bigl(\frac{E_i}g-C_{\textit 0}B_i\Bigr)=2\pi p\,\delta^3(x) \:.
+		\end{equation*}
+		With the magnetic charge $q$, $\partial_iB_i=2\pi q\,\delta^3(x)$, this is
+		\begin{equation*}
+			\partial_iE_i=2\pi g\,(p+qC_{\textit 0})\,\delta^3(x)=g_{\rm D3}^2\Bigl(p+q\,\frac{\theta}{2\pi}\Bigr)\delta^3(x) \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 \begin{figure}[htbp]
 	\centering
@@ -220,10 +379,20 @@ The bound is saturated for $B_i=D_i\phi$, and a solution of this equation exists
 		\begin{equation*}
 			\phi=\frac{\phi_a+\phi_b}2+\frac{h(r)}2\,n_a\sigma^a \:, \qquad A_i=\epsilon_{iaj}\,n_j\,\frac{1-K(r)}{2r}\,\sigma^a \:, \qquad n_i=\frac{x_i}r \:.
 		\end{equation*}
-		Along $n$ and across it,
+		With $\partial_in_a=(\delta_{ia}-n_in_a)/r$ and $\sigma_i^\perp=\sigma^i-n_in_a\sigma^a$,
+		\begin{equation*}
+			\partial_i\phi=\frac{h'}2\,n_i\,n_a\sigma^a+\frac{h}{2r}\,\sigma_i^\perp \:, \qquad
+			\mi[A_i,\phi]=-\frac{(1-K)h}{2r}\,\epsilon_{iaj}\epsilon_{abc}\,n_jn_b\sigma^c=-\frac{(1-K)h}{2r}\,\sigma_i^\perp \:,
+		\end{equation*}
+		since $[\sigma^a,\sigma^b]=2\mi\epsilon_{abc}\sigma^c$. For the magnetic field $B_i=\frac12\epsilon_{ijk}F_{jk}$ we write $A_i=-f\,(x\times\sigma)_i$ with $f=(1-K)/2r^2$, and then
+		\begin{align*}
+			\epsilon_{ijk}\partial_jA_k&=2f\,\sigma^i+rf'\,\sigma_i^\perp=2f\,n_i\,n_a\sigma^a+(2f+rf')\,\sigma_i^\perp \:,\\
+			\frac{\mi}2\epsilon_{ijk}[A_j,A_k]&=-2r^2f^2\,n_i\,n_a\sigma^a \:,
+		\end{align*}
+		with $2f-2r^2f^2=(1-K^2)/2r^2$ and $2f+rf'=-K'/2r$. Along $n$ and across it,
 		\begin{align*}
 			n_iB_i&=\frac{1-K^2}{2r^2}\,n_a\sigma^a \:, & n_iD_i\phi&=\frac{h'}2\,n_a\sigma^a \:,\\
-			B_i^{\perp}&=-\frac{K'}{2r}\,\sigma_i^{\perp} \:, & D_i^{\perp}\phi&=\frac{Kh}{2r}\,\sigma_i^{\perp} \:, \qquad \sigma_i^\perp=\sigma^i-n_in_a\sigma^a \:,
+			B_i^{\perp}&=-\frac{K'}{2r}\,\sigma_i^{\perp} \:, & D_i^{\perp}\phi&=\frac{Kh}{2r}\,\sigma_i^{\perp} \:,
 		\end{align*}
 		so $B_i=D_i\phi$ is the pair of equations
 		\begin{equation*}
@@ -260,6 +429,19 @@ Tensions of objects with different $p$ have different dimensions, so we compare 
 	\text{D0:}\ g^{-3/4} \:, \qquad \text{D2, NS5:}\ g^{-1/12} \:, \qquad \text{D4:}\ g^{1/20} \:, \qquad \text{D6:}\ g^{3/28} \:, \qquad \text{F1:}\ g^{1/4} \:.
 \end{equation*}
 As Figure~\ref{fig:14.4} shows, the lightest object of the Type IIA theory at $g\gg1$ is a particle, the D0-brane, and not a string.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With \eqref{13.3.23} and $\ell_{\rm P}=g^{1/4}\alpha'^{1/2}$,
+		\begin{equation*}
+			\tau_p\,\ell_{\rm P}^{p+1}=\frac{g^{(p+1)/4}\,\alpha'^{(p+1)/2}}{g\,(2\pi)^p\,\alpha'^{(p+1)/2}}=\frac{g^{(p-3)/4}}{(2\pi)^p} \:.
+		\end{equation*}
+		A $p$-brane tension has the dimension of $\text{length}^{-(p+1)}$, so without the factors of $2\pi$ the exponent of $g$ in $\tau^{1/(p+1)}\ell_{\rm P}$ is
+		\begin{equation*}
+			\frac{p-3}{4(p+1)}=-\frac34,\ -\frac1{12},\ \frac1{20},\ \frac3{28}\quad(p=0,2,4,6) \:, \qquad \text{NS5:}\ \frac{-1/2}{6}=-\frac1{12} \:, \qquad \text{F1:}\ \frac{1/2}{2}=\frac14 \:.
+		\end{equation*}
+		At $g=100$, for example, $g^{-3/4}=0.032$ for the D0-brane, $g^{-1/12}=0.68$ for the D2-brane and the NS5-brane, $g^{1/20}=1.3$, $g^{3/28}=1.6$ and $g^{1/4}=3.2$. \qedhere
+	\end{proof}
+\end{tcolorbox}
 
 \begin{figure}[htbp]
 	\centering
@@ -301,7 +483,7 @@ The number of states also tells which massless fields these are. In eleven dimen
 		\end{equation*}
 		The numbers of states agree for every $J$, and the same holds for rotations in all four planes together. With both signs of $J$ the three rows contain
 		\begin{equation*}
-			\underbrace{2\,(1+7)+28}_{\text{metric}}+\underbrace{2\cdot21+42}_{\text{3-form}}+\underbrace{2\,(8+56)}_{\text{gravitino}}=44+84+128=2^8 \:.
+			\underbrace{2\,(1+7)+28}_{\mathclap{\text{metric}}}+\underbrace{2\cdot21+42}_{\mathclap{\text{3-form}}}+\underbrace{2\,(8+56)}_{\mathclap{\text{gravitino}}}=44+84+128=2^8 \:.
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
@@ -324,12 +506,46 @@ The period of the coordinate does not contain $g$. The coupling enters through t
 	2\pi R_{10}=\me^{\Phi/3}\oint\dif s_{11}=\me^{\Phi/3}\,\me^{2\Phi/3}\,2\pi\alpha'^{1/2}=2\pi g\alpha'^{1/2} \:,
 \end{equation*}
 in agreement with \eqref{14.2.3}. In chapter~\hyperref[cha:12]{12} the exponents in \eqref{14.2.4} were fixed by the form of the tree-level string action, and here they reproduce the mass of the D0-brane.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		By the box after \eqref{12.1.5}, with $G_{\mu\nu}$ replaced by $\me^{-2\Phi/3}G_{\mu\nu}$, $\sigma=2\Phi/3$ and $A_\mu=C_\mu$, the inverse of the metric \eqref{14.2.4} is
+		\begin{equation*}
+			G_{11}^{MN}=\begin{bmatrix}\me^{2\Phi/3}G^{\mu\nu}&-\me^{2\Phi/3}C^\mu\\-\me^{2\Phi/3}C^\nu&\me^{-4\Phi/3}+\me^{2\Phi/3}C_\rho C^\rho\end{bmatrix} \:.
+		\end{equation*}
+		Let $x^{10}$ have the period $2\pi R_x$, and consider a massless field with one momentum, $\phi=\phi_n(x^\mu)\,\me^{\mi nx^{10}/R_x}$. Then
+		\begin{equation*}
+			G_{11}^{MN}\partial_M\phi^*\partial_N\phi=\me^{2\Phi/3}G^{\mu\nu}\Bigl[\Bigl(\partial_\mu-\frac{\mi n}{R_x}C_\mu\Bigr)\phi_n\Bigr]^*\Bigl(\partial_\nu-\frac{\mi n}{R_x}C_\nu\Bigr)\phi_n+\me^{-4\Phi/3}\frac{n^2}{R_x^2}\lvert\phi_n\rvert^2 \:.
+		\end{equation*}
+		The charge under $C_\mu$ is therefore $n/R_x$, and the mass in the metric $G_{\mu\nu}$ is
+		\begin{equation*}
+			m^2=\me^{-4\Phi/3-2\Phi/3}\,\frac{n^2}{R_x^2}=\frac{n^2}{g^2R_x^2} \:.
+		\end{equation*}
+		By \eqref{13.3.7} and $\kappa_{10}^2=\frac12(2\pi)^7\alpha'^4$ the D0-brane charge is $\mu_0=\alpha'^{-1/2}$, so $n/R_x=n\mu_0$ requires $R_x=\alpha'^{1/2}$, and
+		\begin{equation*}
+			m=\frac{\lvert n\rvert}{g\alpha'^{1/2}}=\lvert n\rvert\,\tau_0 \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 The supersymmetry algebra leads to the same conclusion. When only momentum and D0-brane charge are present, \eqref{13.2.9} can be written in terms of $\hat Q=Q+\tilde Q$ as
 \begin{equation*}
 	\{\hat Q_\alpha,\overline{\hat Q}_\beta\}=-2\bigl(P_\mu\Gamma^\mu+n\tau_0\,\Gamma_{11}\bigr)_{\alpha\beta} \:.
 \end{equation*}
 This is the supersymmetry algebra in eleven dimensions, because the chirality matrix $\Gamma_{11}$ of ten dimensions has the properties of a further $\Gamma$-matrix. The momentum in it is $p_{10}=n\tau_0=n/R_{10}$, for which the circle is measured with the metric of the strings and not by the period of the coordinate $x^{10}$. The BPS condition $M=\lvert n\rvert\tau_0$ is then the condition $P^MP_M=0$ for a massless particle in eleven dimensions.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		In ten dimensions $Q=\frac12(1+\Gamma_{11})\hat Q$ and $\tilde Q=\frac12(1-\Gamma_{11})\hat Q$. With $P_\pm=\frac12(1\pm\Gamma_{11})$, \eqref{13.2.9} without winding and \eqref{13.6.15} with $Z=n\tau_0$ give
+		\begin{align*}
+			\{Q,\overline Q\}&=-2P_+P_\mu\Gamma^\mu \:, & \{\tilde Q,\overline{\tilde Q}\}&=-2P_-P_\mu\Gamma^\mu \:,\\
+			\{Q,\overline{\tilde Q}\}&=2n\tau_0(\Gamma^0)^2P_+=-2n\tau_0P_+ \:, & \{\tilde Q,\overline Q\}&=+2n\tau_0P_- \:.
+		\end{align*}
+		The sum of the four, with $P_++P_-=1$ and $P_+-P_-=\Gamma_{11}$, is
+		\begin{equation*}
+			\{\hat Q,\overline{\hat Q}\}=-2\bigl(P_\mu\Gamma^\mu+n\tau_0\,\Gamma_{11}\bigr)=-2P_M\Gamma^M \:, \qquad \Gamma^{10}=\Gamma_{11} \:, \quad P_{10}=n\tau_0 \:.
+		\end{equation*}
+		Since $\Gamma_{11}$ anticommutes with $\Gamma^\mu$, $(P_M\Gamma^M)^2=P_MP^M=-M^2+n^2\tau_0^2$ at rest. The right-hand side has a zero eigenvalue only if this vanishes, that is, for $M=\lvert n\rvert\tau_0$. \qedhere
+	\end{proof}
+\end{tcolorbox}
 
 With the radius of the circle known, the strength of gravity in eleven dimensions follows from the reduction,
 \begin{equation}
@@ -340,6 +556,21 @@ where $\ell_{11}$ is the Planck length in eleven dimensions.\footnote{Many paper
 	g=\Bigl(\frac{R_{10}}{\ell_{11}}\Bigr)^{3/2} \:, \qquad \alpha'=\frac{\ell_{11}^3}{R_{10}} \:. \label{14.2.6}
 \end{equation}
 For $g\gg1$ the two lengths are far apart, and there is a wide range of energies $1/R_{10}\ll E\ll1/\ell_{11}$, in which the momentum along the circle is practically continuous and gravity is still weak, $\kappa_{11}^2E^9\ll1$. The physics in this range is that of eleven-dimensional supergravity. In chapter~\hyperref[cha:12]{12} this theory was only a means to find the Type IIA action, and now it is the low energy theory at large coupling.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $2\pi R_{10}=2\pi g\alpha'^{1/2}$ and $\kappa^2$ from \eqref{13.3.22},
+		\begin{equation*}
+			\kappa_{11}^2=2\pi g\alpha'^{1/2}\cdot\frac12(2\pi)^7g^2\alpha'^4=\frac12(2\pi)^8g^3\alpha'^{9/2}\equiv\frac12(2\pi)^8\ell_{11}^9
+			\quad\Longrightarrow\quad \ell_{11}=g^{1/3}\alpha'^{1/2} \:.
+		\end{equation*}
+		We now solve $R_{10}=g\alpha'^{1/2}$ and $\ell_{11}=g^{1/3}\alpha'^{1/2}$ for $g$ and $\alpha'$. Their ratio is free of $\alpha'$,
+		\begin{equation*}
+			\frac{R_{10}}{\ell_{11}}=g^{2/3} \quad\Longrightarrow\quad g=\Bigl(\frac{R_{10}}{\ell_{11}}\Bigr)^{3/2} \:, \qquad
+			\alpha'^{1/2}=\frac{R_{10}}{g}=\frac{\ell_{11}^{3/2}}{R_{10}^{1/2}} \quad\Longrightarrow\quad \alpha'=\frac{\ell_{11}^3}{R_{10}} \:.
+		\end{equation*}
+		These are lengths measured with $G_{\mu\nu}$. Since $\dif s=\me^{\Phi/3}\dif s_{11}$ by \eqref{14.2.4}, the Planck length in the metric $\dif s_{11}^2$ is $g^{-1/3}\ell_{11}=\alpha'^{1/2}$. \qedhere
+	\end{proof}
+\end{tcolorbox}
 
 At small $g$ the same formulas explain why the eleventh dimension does not appear in string perturbation theory. An expansion in $g$ at fixed $\alpha'$ is an expansion around $R_{10}=0$. The masses of all states with $p_{10}\neq0$ are of order $1/g\alpha'^{1/2}$ and diverge there, so these states are absent at every order. Only the fields that do not depend on $x^{10}$ remain, and for this reason dimensional reduction gave the complete massless spectrum of the Type IIA string.
 
@@ -381,6 +612,38 @@ so the condition for the F-string and the NS5-brane is the one for the M2-brane 
 	\int_{S^4}F_{\textit 4}=2\kappa_{11}^2\tau_{\rm M5}\,n=(2\pi\ell_{11})^3n \:,
 \end{equation*}
 where $n$ is the number of M5-branes inside the sphere. The same quantum applies to a four-dimensional surface in a compact space, whose flux needs no brane as its source.\footnote{On some curved spaces the integers are shifted by $\frac12$: E. Witten, J. Geom. Phys. 22 (1997) 1.}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		\emph{The induced metrics.} For a brane at a point of the circle, $G_{(11)ab}=\me^{-2\Phi/3}G_{ab}$. For a wrapped brane the last world-volume coordinate is $x^{10}$, and
+		\begin{equation*}
+			G_{(11)}=\det\begin{bmatrix}\me^{-2\Phi/3}G_{\alpha\beta}&0\\0&\me^{4\Phi/3}\end{bmatrix} \:,
+		\end{equation*}
+		where $\alpha,\beta$ run over the remaining $p+1$ directions, and $G=\det G_{\alpha\beta}$. For the M2-brane and the M5-brane the two positions therefore give
+		\begin{center}
+			\renewcommand{\arraystretch}{1.4}
+			\begin{tabular}{lcc}
+				\hline
+				$(-G_{(11)})^{1/2}/(-G)^{1/2}$ & at a point & wrapped \\ \hline
+				M2 & $\me^{-3\Phi/3}=\me^{-\Phi}$ & $\me^{-2\Phi/3}\me^{2\Phi/3}=1$ \\
+				M5 & $\me^{-6\Phi/3}=\me^{-2\Phi}$ & $\me^{-5\Phi/3}\me^{2\Phi/3}=\me^{-\Phi}$ \\ \hline
+			\end{tabular}
+		\end{center}
+		The wrapped M2-brane also has the integral $\int\dif x^{10}=2\pi\alpha'^{1/2}$, and $2\pi\alpha'^{1/2}\mu_2=1/2\pi\alpha'$.
+
+		\emph{Tensions.} With \eqref{13.3.23} for the D4-brane and \eqref{14.2.6},
+		\begin{equation*}
+			\frac{\tau_4}{2\pi R_{10}}=\frac{1}{g(2\pi)^4\alpha'^{5/2}\cdot2\pi g\alpha'^{1/2}}=\frac{1}{(2\pi)^5g^2\alpha'^3}=\frac1{(2\pi)^5\ell_{11}^6} \:,
+		\end{equation*}
+		which is also $\tau_{\rm NS5}$ in \eqref{14.1.5}.
+
+		\emph{Dirac's condition.} With \eqref{14.2.5}, \eqref{14.2.7} and \eqref{14.2.9},
+		\begin{equation*}
+			2\kappa_{11}^2\,\tau_{\rm M2}\,\tau_{\rm M5}=\frac{(2\pi)^8\ell_{11}^9}{(2\pi)^2\ell_{11}^3\,(2\pi)^5\ell_{11}^6}=2\pi \:, \qquad
+			2\kappa_{11}^2\,\tau_{\rm M5}=\frac{(2\pi)^8\ell_{11}^9}{(2\pi)^5\ell_{11}^6}=(2\pi\ell_{11})^3 \:,
+		\end{equation*}
+		and $\kappa_{11}^2=2\pi R_{10}\kappa^2$ with $\tau_{\rm M2}=\tau_{\rm F1}/2\pi R_{10}$ turns the first product into $2\kappa^2\tau_{\rm F1}\tau_{\rm NS5}$. \qedhere
+	\end{proof}
+\end{tcolorbox}
 
 One property of the D2-brane seems to contradict its origin as a membrane. A membrane in eleven dimensions has eight transverse positions, whereas the D2-brane has seven and a gauge field. In $2+1$ dimensions, however, a gauge field has a single polarization, and it can be replaced by a scalar $\phi$, as the gauge field of the D3-brane was replaced by its dual in section~\ref{sec:14.1}. Because the magnetic flux on the brane is quantized, $\int F_{\textit 2}=2\pi n$, the scalar is periodic, $\phi\cong\phi+2\pi$, like a position on a circle. In terms of $X^{10}=R_{10}\phi$ the D2-brane action is
 \begin{equation}
@@ -449,6 +712,31 @@ It is called the \textbf{Kaluza--Klein monopole}.\footnote{R. D. Sorkin, Phys. R
 	\dif\rho^2+\rho^2\cdot\frac14\bigl[\dif\Omega_2^2+(\dif\psi+\cos\theta\,\dif\varphi)^2\bigr]=\dif\rho^2+\rho^2\dif\Omega_3^2 \:,
 \end{equation*}
 where the unit three-sphere is written in Euler angles. This is the metric of flat four-dimensional space, so the space at $r=0$ is smooth. In ten dimensions, however, the size of the circle is the dilaton, $\me^\Phi=gV^{-3/4}\to0$, and the metric $G_{\mu\nu}$ is singular at the D6-brane. The singularity comes from the reduction to ten dimensions, which is not justified close to the brane, because there the radius of the circle is equal to the distance $\rho$ over which it changes.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		\emph{The field equations.} The metric \eqref{14.2.13} has the form $V\,\dif y^i\dif y^i+V^{-1}(\dif x^{10}+A_i\dif y^i)^2$ with $A_\varphi\,\dif\varphi=\frac{R_{10}}2\cos\theta\,\dif\varphi$, and it is Ricci-flat if $\nabla\times\vec A=\pm\nabla V$. Here
+		\begin{equation*}
+			(\nabla\times\vec A)_r=\frac{1}{r^2\sin\theta}\,\partial_\theta\Bigl(\frac{R_{10}}2\cos\theta\Bigr)=-\frac{R_{10}}{2r^2}=\partial_rV \:, \qquad \nabla^2V=0\quad(r\neq0) \:.
+		\end{equation*}
+		\emph{The flux.} The field strength of the Kaluza--Klein field is $F_{\textit 2}=-\frac{R_{10}}2\sin\theta\,\dif\theta\wedge\dif\varphi$, so $\lvert\int_{S^2}F_{\textit 2}\rvert=2\pi R_{10}$.
+
+		\emph{Near the origin.} For $r\to0$, $V\simeq R_{10}/2r$. With $\rho^2=2R_{10}r$, that is, $\rho\,\dif\rho=R_{10}\dif r$,
+		\begin{equation*}
+			V\dif r^2=\frac{R_{10}}{2r}\frac{\rho^2\dif\rho^2}{R_{10}^2}=\dif\rho^2 \:, \qquad Vr^2\dif\Omega_2^2=\frac{R_{10}r}{2}\dif\Omega_2^2=\frac{\rho^2}4\dif\Omega_2^2 \:,
+		\end{equation*}
+		and with $\dif x^{10}=R_{10}\dif\psi/2$
+		\begin{equation*}
+			\frac1V\Bigl(\dif x^{10}+\frac{R_{10}}2\cos\theta\,\dif\varphi\Bigr)^2=\frac{2r}{R_{10}}\frac{R_{10}^2}{4}(\dif\psi+\cos\theta\,\dif\varphi)^2=\frac{\rho^2}4(\dif\psi+\cos\theta\,\dif\varphi)^2 \:.
+		\end{equation*}
+		The radius of the circle is $V^{-1/2}R_{10}\simeq\rho$, and by \eqref{14.2.4} $\me^{4\Phi/3}\propto V^{-1}$, so $\me^\Phi=gV^{-3/4}$.
+
+		\emph{The tension.} With \eqref{14.2.5}
+		\begin{equation*}
+			\frac{(2\pi R_{10})^2}{2\kappa_{11}^2}=\frac{(2\pi g\alpha'^{1/2})^2}{(2\pi)^8g^3\alpha'^{9/2}}=\frac{1}{g\,(2\pi)^6\alpha'^{7/2}} \:,
+		\end{equation*}
+		which is $\tau_6$ in \eqref{13.3.23}. \qedhere
+	\end{proof}
+\end{tcolorbox}
 
 The D6-brane completes Table~\ref{tab:14.1}, which collects the origin of the strings and branes in eleven dimensions. All tensions in it follow from $\ell_{11}$ and $R_{10}$, and they agree with the values that were found in ten dimensions from open strings, closed strings and field equations.\footnote{The D8-brane does not appear in the table. It separates regions with different constants $M$ in the massive supergravity \eqref{12.1.24}, and this theory does not follow from the reduction of eleven-dimensional supergravity on a circle.}
 
@@ -516,6 +804,18 @@ which is the tension \eqref{14.1.6} of the $(p,q)$ string. In section~\hyperref[
 			&\eqs{2}2\pi R_{10}\Bigl[(p+qC_{\textit 0})^2+\frac{q^2}{g'^2}\Bigr]^{1/2}=2\pi R_{10}\lvert p+q\tau\rvert \:.
 		\end{align*}
 		At (1), $\me^\Phi\alpha'^{1/2}=R_{10}$ and $C_9R_9=\alpha'^{1/2}C_{\textit 0}$. At (2), $R_9/R_{10}=1/g'$.
+
+		\emph{Choice of sides.} In the complex coordinate $z=x^{10}+\mi x^9$ of lengths measured with $G_{\mu\nu}$ the sides of the torus are $2\pi R_{10}$ and $2\pi R_{10}\tau$. The sides $2\pi R_{10}(c\tau+d)$ and $2\pi R_{10}(a\tau+b)$ with integers and $ad-bc=1$ span the same lattice. Their ratio is $\tau'$ of \eqref{12.1.32a}, and by the box after \eqref{14.1.7}
+		\begin{equation*}
+			2\pi R_{10}\bigl[p'(c\tau+d)+q'(a\tau+b)\bigr]=2\pi R_{10}(p+q\tau) \:,
+		\end{equation*}
+		so a closed line has the charges $(p',q')$ of \eqref{14.1.4} with respect to the new sides.
+
+		\emph{The rotation by $90^\circ$.} For $x'^{10}=x^9$ and $x'^9=-x^{10}$ the 3-form has the components
+		\begin{equation*}
+			\begin{bmatrix}A'_{\mu\nu\,10}\\A'_{\mu\nu\,9}\end{bmatrix}=\begin{bmatrix}0&1\\-1&0\end{bmatrix}\begin{bmatrix}A_{\mu\nu\,10}\\A_{\mu\nu\,9}\end{bmatrix} \:.
+		\end{equation*}
+		Here $A_{\mu\nu10}$ is $B_{\mu\nu}$, and we identify $A_{\mu\nu9}$, with a choice of its sign, with $C_{\mu\nu}$ of the Type IIB string. The rotation is then $B'_{\textit 2}=C_{\textit 2}$ and $C'_{\textit 2}=-B_{\textit 2}$, as in \eqref{14.1.3}.
 	\end{proof}
 \end{tcolorbox}
 
@@ -546,7 +846,7 @@ The symmetry of the Type IIB string thus has a geometric origin. It follows from
 \begin{equation}
 	(2\pi R_9)(2\pi R_{10})\,\tau_{\rm M5}=\frac{1}{g'(2\pi)^3\alpha'^2} \:. \label{14.2.18}
 \end{equation}
-A brane that covers the whole torus does not depend on the choice of the sides, and this is why the D3-brane is invariant under $SL(2,\mathds{Z})$. The coupling \eqref{14.1.10} of the gauge theory on it is the shape of the torus, and the exchange of electric and magnetic charge in \eqref{14.1.11} is the exchange of $x^9$ and $x^{10}$.
+Here $\alpha'=\ell_{11}^3/R_{10}$ and $g'=R_{10}/R_9$ by \eqref{14.2.6} and \eqref{14.2.15}. A brane that covers the whole torus does not depend on the choice of the sides, and this is why the D3-brane is invariant under $SL(2,\mathds{Z})$. The coupling \eqref{14.1.10} of the gauge theory on it is the shape of the torus, and the exchange of electric and magnetic charge in \eqref{14.1.11} is the exchange of $x^9$ and $x^{10}$.
 
 Both Type II strings and eleven-dimensional supergravity thus appear as limits of one theory, distinguished by the size and the shape of the compact space. On a circle or a torus all 32 supercharges of the theory survive, but the Type I string and the two heterotic strings have only 16. If they are limits of the same theory as well, their compact dimensions cannot be a circle or a torus, and the space must be one that breaks half of the supersymmetry.
 
@@ -571,10 +871,55 @@ so the NS sector has no massless states. In the R sector the energy is zero, and
 	\text{left-moving:}\ \ X^m,\ \lambda^A \:, \qquad\qquad \text{right-moving:}\ \ X^m,\ S^a \:, \label{14.3.1}
 \end{equation}
 where $S^a$ are the goldstinos and $m,a=1,\dots,8$. The central charges are $8+16=24$ on the left and $8+4=12$ on the right, and this is the world-sheet of a heterotic string in the light-cone gauge. On the left, the 32 fermions are those of \eqref{11.2.3}, with the gauge group $\mathrm{SO}(32)$ of the D9-branes as their symmetry. On the right, chapter~\hyperref[cha:11]{11} used fermions $\tilde\psi$ in the vector representation instead of the spinor $S^a$, but the ground states are the same. The eight zero modes of $S^a$ act on $2^4=16$ states, which form $\mathbf8_v+\mathbf8$, the right-moving ground states of Table~\ref{tab:11.2}.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		\emph{Supercharges.} The D-string along $x^1$ preserves $Q+\beta_\perp\tilde Q$ of \eqref{13.4.1}, and the Type I theory keeps the 16 combinations $\epsilon^{\rm T}(Q+\tilde Q)$. These are preserved if $\epsilon^{\rm T}\beta_\perp=\epsilon^{\rm T}$, where
+		\begin{equation*}
+			\beta_\perp=(\Gamma^2\Gamma_{11})\cdots(\Gamma^9\Gamma_{11})=\Gamma^2\cdots\Gamma^9=\Gamma^0\Gamma^1\,\Gamma_{11} \:.
+		\end{equation*}
+		On spinors of a given $\Gamma_{11}$ this is $\pm\Gamma^0\Gamma^1$, so the eight preserved components have one eigenvalue $\eta$ of $\Gamma^0\Gamma^1$ and the eight broken ones the other. For quanta on the string with the energy $P^0$ above its mass and the momentum $P^1$, a preserved supercharge has
+		\begin{equation*}
+			\{Q,Q^\dagger\}=2\,(P^0-\eta P^1) \:,
+		\end{equation*}
+		which vanishes for $P^1=\eta P^0$. The orientation of the D-string, which is a choice, makes these the left-moving quanta, so $\eta=-1$. The goldstinos, and the positions that the preserved supercharges relate to them, move the opposite way, to the right.
+
+		\emph{The 1-1 strings.} By \eqref{6.5.19} $\Omega$ multiplies the state $\alpha_{-1}^a\lvert0\rangle$ of the gauge field $A_a$ along the brane by $-1$. A transverse direction has one more sign, from $X_R\to-X_R$ in \eqref{8.8.1}, so the states of $X^m$ are even. The fields that remain are $X^m$, not $A_a$.
+
+		\emph{The 1-9 strings.} The NS zero-point energy $\frac12$ is positive. In the R sector the zero modes are $\psi_0^0$ and $\psi_0^1$, with $\{\psi_0^\mu,\psi_0^\nu\}=\eta^{\mu\nu}$, so that $\Gamma^\mu=\sqrt2\,\psi_0^\mu$ and
+		\begin{equation*}
+			\Gamma^0\Gamma^1=2\,\psi_0^0\psi_0^1 \:, \qquad (\Gamma^0\Gamma^1)^2=1 \:.
+		\end{equation*}
+		There are two states, with the eigenvalues $\pm1$, and the GSO projection keeps one.
+
+		\emph{Counting.} A boson has $c=1$ and a real fermion $c=\frac12$, so
+		\begin{equation*}
+			c_{\rm left}=8+32\cdot\tfrac12=24 \:, \qquad c_{\rm right}=8+8\cdot\tfrac12=12 \:.
+		\end{equation*}
+		The zero modes of $S^a$ satisfy $\{S_0^a,S_0^b\}=\delta^{ab}$, a Clifford algebra of rank 8, whose representation has $2^4=16=8+8$ states. \qedhere
+	\end{proof}
+\end{tcolorbox}
 
 Besides these modes the heterotic string needs the sum over both periodicities \eqref{11.2.9} of the $\lambda^A$ and the projection \eqref{11.2.10}. In chapter~\hyperref[cha:11]{11} they were required by modular invariance, and on the D-string they come from the gauge symmetry. The projection $\Omega=1$ removes the gauge field, but it leaves the phases $\pm1$ of the group $\mathrm U(1)$. Since one end of a 1-9 string is on the D-string, the phase $-1$ acts as $\lambda^A\to-\lambda^A$. A closed D-string can have the holonomy $+1$ or $-1$ in this group $\mathds Z_2$, which makes the $\lambda^A$ periodic or antiperiodic. The projection follows from the same group, because the physical states are invariant under the constant gauge transformation, which is the condition $\exp(\pi\mi F)=1$.
 
 In the periodic sector the projection leaves states that Type I perturbation theory does not contain. The zero modes satisfy $\{\lambda^A_0,\lambda^B_0\}=\delta^{AB}$ and act on $2^{16}$ states, two spinors of $\mathrm{SO}(32)$ with $2^{15}$ states each, and the projection keeps one of the two. No number of open strings gives such a spinor, because each of their ends is a vector of $\mathrm{SO}(32)$ and each string has two ends. In the heterotic theory these states are at the first massive level, with the mass $2/\alpha'^{1/2}$ at small coupling. They are not on a BPS bound, but the lightest of them is stable, since no lighter states can carry away the spinor charge. This argument holds at every coupling, so if the D-string is a heterotic string, the particle must also exist in the Type I theory at small $g$. Sen found it there as a bound state of a D-string and an anti-D-string, whose mass is of order $1/g\alpha'^{1/2}$. If both are wound on a circle, one of them has the holonomy $-1$. The tachyon field of the open strings between them is then antiperiodic, and for $R\to\infty$ the state is a kink of this field.\footnote{A. Sen, JHEP 09 (1998) 023.}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		\emph{The group $\mathds Z_2$.} A gauge transformation $h=\pm1$ on the D-string multiplies the field of a 1-9 string by $h$ and that of a 1-1 string by $h^2=1$, so $\lambda^A\to h\lambda^A$. On a circle the holonomy $W=\pm1$ gives
+		\begin{equation*}
+			\lambda^A(\sigma+2\pi)=W\lambda^A(\sigma) \:,
+		\end{equation*}
+		the two periodicities \eqref{11.2.9}. A physical state is invariant under $h=-1$, which multiplies it by $(-1)$ for every $\lambda$ excitation, that is, by $\exp(\pi\mi F)$, so $\exp(\pi\mi F)=1$.
+
+		\emph{The periodic sector.} The combinations $\sqrt2\,\lambda_0^A$ satisfy the Clifford algebra of $\mathrm{SO}(32)$, whose representation has $2^{16}=2^{15}+2^{15}$ states. A vector has the weights $\pm e_K$, $K=1,\dots,16$, and sums of them have integer entries, whereas every entry of a spinor weight is $\pm\frac12$. The left-moving zero-point energy, with eight periodic bosons and 32 periodic fermions, is
+		\begin{equation*}
+			8\Bigl(-\frac1{24}\Bigr)+32\Bigl(\frac1{24}\Bigr)=1 \:, \qquad \frac{\alpha'm^2}{4}=N+1 \quad\Longrightarrow\quad m=\frac{2}{\alpha'^{1/2}}\quad(N=0) \:.
+		\end{equation*}
+		\emph{The pair.} The tachyon $T$ between a D-string with the holonomy $W_1=-1$ and an anti-D-string with $W_2=+1$ carries one charge of each, so
+		\begin{equation*}
+			T(x+2\pi R)=W_1W_2\,T(x)=-T(x) \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
 
 The modes and the projection are those of the heterotic string, and the tension provides a quantitative test. For a heterotic string the tension can be written with \eqref{12.3.37} in terms of the two couplings that are measured at low energies,
 \begin{equation}
@@ -609,6 +954,21 @@ If the two strings are the same, the low energy theories must agree as well. The
 	g_{\rm I}=\frac1{g_{\rm h}} \:, \label{14.3.4}
 \end{equation}
 where $g_{\rm I}=\tau_{\rm F1}/\tau_{\rm D1}$ as in \eqref{13.3.21}. The change of the metric that accompanies it is a change of units, as in \eqref{14.1.3}. In the metric $G_{\rm h}=g_{\rm h}G_{\rm I}$ the D-string has the tension $(1/g_{\rm h})\cdot1/2\pi\alpha'g_{\rm I}=1/2\pi\alpha'$ of a fundamental string, and $C_{\textit 2}$, to which it couples, is the $B_{\textit 2}$ of the heterotic theory. The magnetic source of $C_{\textit 2}$, the D5-brane, becomes the NS5-brane of the heterotic string, since $\tau_{\rm D5}\ell_{\rm P}^6\propto g_{\rm I}^{1/2}=g_{\rm h}^{-1/2}$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		By \eqref{12.1.41a} $G_{{\rm h}\mu\nu}=\me^{\Phi_{\rm h}}G_{{\rm I}\mu\nu}$, so a length measured with $G_{\rm h}$ is $g_{\rm h}^{1/2}$ times the length measured with $G_{\rm I}$, and a $p$-brane tension, of dimension $\text{length}^{-(p+1)}$, is
+		\begin{equation*}
+			\tau_p^{\rm(h)}=g_{\rm h}^{-(p+1)/2}\,\tau_p^{\rm(I)} \:.
+		\end{equation*}
+		With the Type I tensions \eqref{13.3.23} at $g_{\rm I}=1/g_{\rm h}$,
+		\begin{align*}
+			\text{F1:}&\qquad\frac{1}{g_{\rm h}}\cdot\frac{1}{2\pi\alpha'} \:,\\
+			\text{D1:}&\qquad\frac1{g_{\rm h}}\cdot\frac{g_{\rm h}}{2\pi\alpha'}=\frac1{2\pi\alpha'} \:,\\
+			\text{D5:}&\qquad\frac{1}{g_{\rm h}^3}\cdot\frac{g_{\rm h}}{(2\pi)^5\alpha'^3}=\frac{1}{g_{\rm h}^2(2\pi)^5\alpha'^3} \:.
+		\end{align*}
+		The D-string has the tension of a heterotic fundamental string, and the D5-brane that of the NS5-brane \eqref{14.1.5} at the coupling $g_{\rm h}$. The tension $1/2\pi\alpha'g_{\rm h}$ of the Type I F-string is large at small $g_{\rm h}$. \qedhere
+	\end{proof}
+\end{tcolorbox}
 
 We conclude that the Type I string at $g_{\rm I}\gg1$ is the heterotic $\mathrm{SO}(32)$ string at small coupling, and that this heterotic string at $g_{\rm h}\gg1$ is the Type I string.\footnote{The equivalence was proposed by E. Witten, Nucl. Phys. B443 (1995) 85. A. Dabholkar, Phys. Lett. B357 (1995) 307, and C. M. Hull, Phys. Lett. B357 (1995) 545, found the heterotic string as a solution of the Type I field equations. The modes of the D-string are from J. Polchinski and E. Witten, Nucl. Phys. B460 (1996) 525.} A theory of oriented closed strings and one with open and unoriented strings are thus two expansions of the same theory. Like the S-duality of Type IIB, this has not been proved. The agreement of the actions alone would be weak evidence, because 16 supercharges and the gauge group determine the action. Stronger tests are the modes \eqref{14.3.1}, the projection and the tension, which do not follow from the action.
 
@@ -620,22 +980,26 @@ A compact space with a single dimension is either a circle or an interval, which
 \begin{equation}
 	G_{\mu\nu},\ G_{10\,10},\ A_{\mu\nu10}:\ \mathbf{35}+\mathbf1+\mathbf{28} \:, \qquad \psi_\mu,\ \psi_{10}:\ \mathbf{56}+\mathbf8' \:. \label{14.3.5}
 \end{equation}
-These are the fields \eqref{11.2.17} of $N=1$ supergravity in ten dimensions, the graviton, the dilaton, $B_{\textit 2}$ and their partners. The potentials $C_{\textit 1}$ and $C_{\textit 3}$ of the Type IIA string change sign under the reflection and are absent, as in the heterotic string.
+These are the fields \eqref{11.2.17} of $\mathcal N=1$ supergravity in ten dimensions, the graviton, the dilaton, $B_{\textit 2}$ and their partners. The potentials $C_{\textit 1}$ and $C_{\textit 3}$ of the Type IIA string change sign under the reflection and are absent, as in the heterotic string.
 
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		Under the reflection a component with an odd number of indices 10 changes its sign, and $A_{\textit 3}$ has one more sign,
+		In the term $\int\dif^{11}x\,\epsilon^{M_1\cdots M_{11}}A_{M_1M_2M_3}F_{M_4\cdots M_7}F_{M_8\cdots M_{11}}$ of \eqref{12.1.1} exactly one index of $A_{\textit 3}F_{\textit 4}F_{\textit 4}$ is 10, so under $x^{10}\to-x^{10}$ the components give one sign $-1$. It is cancelled only if $A_{\textit 3}$ has one more sign, which appears three times, $(-1)\cdot(-1)^3=+1$. A component therefore changes its sign for an odd number of indices 10, and a component of $A_{\textit 3}$ once more,
 		\begin{equation*}
 			\text{even:}\ \ G_{\mu\nu},\ G_{10\,10},\ A_{\mu\nu10} \:, \qquad \text{odd:}\ \ G_{\mu10},\ A_{\mu\nu\rho} \:.
 		\end{equation*}
-		With $\epsilon\to\Gamma^{10}\epsilon$, the vector $\bar\epsilon\,\Gamma^M\epsilon$ is invariant for $M=\mu$ and changes sign for $M=10$. The invariant supercharges have $\Gamma^{10}\epsilon=\epsilon$, and $\delta\psi_M=D_M\epsilon+\dots$ requires
+		With $\epsilon\to\Gamma^{10}\epsilon$ we have $\bar\epsilon=\epsilon^\dagger\Gamma^0\to-\bar\epsilon\,\Gamma^{10}$, so
+		\begin{equation*}
+			\bar\epsilon\,\Gamma^M\epsilon\to-\bar\epsilon\,\Gamma^{10}\Gamma^M\Gamma^{10}\epsilon=\begin{cases}+\bar\epsilon\,\Gamma^\mu\epsilon&M=\mu \:,\\-\bar\epsilon\,\Gamma^{10}\epsilon&M=10 \:,\end{cases}
+		\end{equation*}
+		as a vector under the reflection must. The invariant supercharges have $\Gamma^{10}\epsilon=\epsilon$, and $\delta\psi_M=D_M\epsilon+\dots$ requires
 		\begin{equation*}
 			\Gamma^{10}\psi_\mu=\psi_\mu \:, \qquad \Gamma^{10}\psi_{10}=-\psi_{10} \:.
 		\end{equation*}
-		For momenta along the ten-dimensional spacetime the group $\mathrm{SO}(9)$ of section~\ref{sec:14.2} is reduced to $\mathrm{SO}(8)$, and
+		For momenta along the ten-dimensional spacetime the group $\mathrm{SO}(9)$ of section~\ref{sec:14.2} is reduced to $\mathrm{SO}(8)$, and, as in section~\hyperref[sec:12.1]{12.1},
 		\begin{equation*}
 			\begin{aligned}
-				\text{metric:}\quad&\mathbf{44}=(\mathbf{35}+\mathbf1)+\mathbf8_v \:, \qquad \text{3-form:}\quad\mathbf{84}=\mathbf{28}+\mathbf{56}_v \:,\\
+				\text{metric:}\quad&\mathbf{44}=(\mathbf{35}+\mathbf1)+\mathbf8_v \:, \qquad \text{3-form:}\quad\mathbf{84}=\mathbf{28}+\mathbf{56}_t \:,\\
 				\text{gravitino:}\quad&\mathbf{128}=(\mathbf{56}+\mathbf8')+(\mathbf{56}'+\mathbf8) \:.
 			\end{aligned}
 		\end{equation*}
@@ -681,6 +1045,24 @@ and $L$ has cancelled. The Planck length remains as the only length on the bound
 	g_4^2=\frac{g_{\rm YM}^2}V \:, \qquad \kappa_4^2=\frac{\kappa_{11}^2}{VL} \:,
 \end{equation*}
 and a long interval makes gravity weak without changing the gauge forces, as long as $A_{\textit 3}$ disturbs the compact space only little.\footnote{If the interval is too long, the coupling of one $E_8$ becomes large: E. Witten, Nucl. Phys. B471 (1996) 135.} The gauge fields of a realistic model and gravity can thus fill spaces of different volume.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $\tau_{\rm M2}=1/(2\pi)^2\ell_{11}^3$ the tension \eqref{14.3.7} fixes $\ell_{11}$ in terms of $L$,
+		\begin{equation*}
+			\frac{1}{2\pi\alpha'}=\frac{L}{(2\pi)^2\ell_{11}^3} \quad\Longrightarrow\quad \ell_{11}^3=\frac{L\alpha'}{2\pi} \:, \qquad
+			\kappa^2=\frac{\kappa_{11}^2}{L}=\frac{(2\pi)^8}{2L}\,\frac{L^3\alpha'^3}{(2\pi)^3}=\frac12(2\pi)^5L^2\alpha'^3 \:.
+		\end{equation*}
+		Since $\kappa^2\propto g^2\alpha'^4$, we have $L\propto g\alpha'^{1/2}$ and $(L/\ell_{11})^3=2\pi L^2/\alpha'\propto g^2$. For $L=\pi R_{10}$,
+		\begin{equation*}
+			\kappa^2=\frac12(2\pi)^5\pi^2R_{10}^2\alpha'^3=\frac18(2\pi)^7R_{10}^2\alpha'^3 \:,
+		\end{equation*}
+		which is $\frac18(2\pi)^7g^2\alpha'^4$ for $R_{10}=g\alpha'^{1/2}$. On a boundary,
+		\begin{equation*}
+			g_{\rm YM}^2=8\pi\kappa_{11}^2\tau_{\rm M2}=8\pi\,\frac{(2\pi)^8\ell_{11}^9}{2}\,\frac{1}{(2\pi)^2\ell_{11}^3}=4\pi(2\pi\ell_{11})^6 \:,
+		\end{equation*}
+		and $(4\pi\kappa_{11}^2)^{2/3}=\bigl[(2\pi)^9\ell_{11}^9\bigr]^{2/3}=(2\pi\ell_{11})^6$. \qedhere
+	\end{proof}
+\end{tcolorbox}
 
 The connection with the Type I string provides a test of the eleventh dimension itself. We compactify $x^9$ on a circle of radius $R_9$ with the holonomy \eqref{11.6.19}, which breaks $E_8\times E_8$ to $\mathrm{SO}(16)\times\mathrm{SO}(16)$. T-duality then leads to the $\mathrm{SO}(32)$ heterotic string, \eqref{14.3.4} to the Type I string, and a second T-duality to the Type I$'$ string. This last theory is the Type IIA string on an interval between two O8-planes, and the holonomy places eight of the 16 D8-branes on each of them. The D8-branes cancel the charge $-8$ of each plane, so the dilaton is constant between them. For $R_9\gg\ell_{11}$ the coupling of this Type IIA string is large, and by section~\ref{sec:14.2} it has an eleventh dimension, which is a circle. After the three dualities the lengths of the interval and of this circle are
 \begin{equation}
@@ -690,7 +1072,13 @@ The circle has the radius $R_9$, so the eleventh dimension of the Type IIA strin
 
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		For $\alpha'=1$ and without factors of 2 and $\pi$, T-duality is $R\to1/R$ and $g\to g/R$ by \eqref{8.3.30} and \eqref{8.3.31}. At \eqref{14.3.4} the unit of length changes, $g\to1/g$ and $R\to g^{-1/2}R$. With the coupling $g$ and the radius $R_9$ of the $E_8\times E_8$ string, the three dualities give
+		For $\alpha'=1$ and without factors of 2 and $\pi$, T-duality is $R\to1/R$ and $g\to g/R$ by \eqref{8.3.30} and \eqref{8.3.31}. At \eqref{14.3.4} the unit of length changes, $g\to1/g$ and $R\to g^{-1/2}R$. With the coupling $g$ and the radius $R_9$ of the $E_8\times E_8$ string, the three dualities are
+		\begin{align*}
+			\text{T:}&\qquad(g,\,R_9)\to\Bigl(\frac g{R_9},\,\frac1{R_9}\Bigr) \:,\\
+			\text{S:}&\qquad\Bigl(\frac g{R_9},\,\frac1{R_9}\Bigr)\to\Bigl(\frac{R_9}g,\,\Bigl(\frac g{R_9}\Bigr)^{-1/2}\frac1{R_9}\Bigr)=\Bigl(\frac{R_9}g,\,(gR_9)^{-1/2}\Bigr) \:,\\
+			\text{T:}&\qquad\Bigl(\frac{R_9}g,\,(gR_9)^{-1/2}\Bigr)\to\Bigl(\frac{R_9}g\,(gR_9)^{1/2},\,(gR_9)^{1/2}\Bigr) \:,
+		\end{align*}
+		that is,
 		\begin{center}
 			\renewcommand{\arraystretch}{1.3}
 			\begin{tabular}{l|cccc}
@@ -708,11 +1096,30 @@ The circle has the radius $R_9$, so the eleventh dimension of the Type IIA strin
 	\end{proof}
 \end{tcolorbox}
 
-The same dualities also show how $E_8$ arises, without any use of the anomaly. The open strings on the D8-branes give only the gauge fields of $\mathrm{SO}(16)\times\mathrm{SO}(16)$. The others come from D0-branes, whose charge is the momentum along the circle, as in section~\ref{sec:14.2}. A single D0-brane on an O8-plane has the mass $\frac12\tau_0$, and its strings to the eight D8-branes and their images have $\#\mathrm{ND}=8$, like the 1-9 strings. As there, they give real fermionic zero modes, 16 in all, which act on $2^8$ states, the two spinors $\mathbf{128}+\mathbf{128}'$ of $\mathrm{SO}(16)$, of which the gauge group $\mathds Z_2$ of the D0-brane keeps one. Because of the mass $\frac12\tau_0$, these states have the momentum $1/2R_9$ in eleven dimensions, and this is the value that $E_8$ requires. Its adjoint representation is $\mathbf{248}=\mathbf{120}+\mathbf{128}$, and the holonomy changes the sign of the $\mathbf{128}$, whose momenta are therefore
+The same dualities also show how $E_8$ arises, without any use of the anomaly. The open strings on the D8-branes give only the gauge fields of $\mathrm{SO}(16)\times\mathrm{SO}(16)$. The others come from D0-branes, whose charge is the momentum along the circle, as in section~\ref{sec:14.2}. A single D0-brane on an O8-plane has the mass $\frac12\tau_0$, and its strings to the eight D8-branes and their images have $\#\mathrm{ND}=8$, like the 1-9 strings. As there, they give real fermionic zero modes, 16 in all, which act on $2^8$ states, the two spinors $\mathbf{128}+\mathbf{128}'$ of $\mathrm{SO}(16)$, of which the gauge group $\mathds Z_2$ of the D0-brane keeps one. Because of the mass $\frac12\tau_0$, these states have the momentum $1/2R_9$ in eleven dimensions, and this is the value that $E_8$ requires. Its adjoint representation is $\mathbf{248}=\mathbf{120}+\mathbf{128}$ by \eqref{B.4.3}, and the holonomy changes the sign of the $\mathbf{128}$, whose momenta are therefore
 \begin{equation*}
 	p_9=\frac{n+\frac12}{R_9} \:, \qquad n\in\mathds Z \:.
 \end{equation*}
 The D0-branes thus supply exactly the gauge fields that $\mathrm{SO}(16)\times\mathrm{SO}(16)$ lacks.\footnote{Bound states of several D0-branes give the higher momenta. Their existence follows from the dualities, because they are strings of the $\mathrm{SO}(32)$ theory wound on the circle: S. Kachru and E. Silverstein, Phys. Lett. B396 (1997) 70.}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		\emph{Zero modes.} The strings from the D0-brane to the eight D8-branes and their images carry an index $A=1,\dots,16$ of $\mathrm{SO}(16)$, and each gives one real zero mode $\chi^A$,
+		\begin{equation*}
+			\{\chi^A,\chi^B\}=\delta^{AB} \:, \qquad \dim=2^{16/2}=2^8=128+128' \:.
+		\end{equation*}
+		Their weights are $\frac12(\pm1,\dots,\pm1)$ with eight entries, and the gauge transformation $-1$ of the D0-brane, $\chi^A\to-\chi^A$, keeps the states of one chirality.
+
+		\emph{Momentum.} The circle has the radius $R_{10}=g'\alpha'^{1/2}$ of \eqref{14.2.3}, here $R_9$, so $\tau_0=1/g'\alpha'^{1/2}=1/R_9$, and
+		\begin{equation*}
+			p_9=\frac12\tau_0=\frac1{2R_9} \:.
+		\end{equation*}
+		A field that the holonomy \eqref{11.6.19} makes antiperiodic has
+		\begin{equation*}
+			\phi(x^9+2\pi R_9)=-\phi(x^9) \quad\Longrightarrow\quad \me^{2\pi\mi p_9R_9}=-1 \quad\Longrightarrow\quad p_9=\frac{n+\frac12}{R_9} \:,
+		\end{equation*}
+		and $n=0$ is the single D0-brane. \qedhere
+	\end{proof}
+\end{tcolorbox}
 
 \subsection*{One Theory}
 
@@ -746,3 +1153,5 @@ The evidence that one theory lies behind all these limits is of the kind used th
 These tests concern theories with at least 16 supercharges, and for a world with four large dimensions much less is known. The dualities show that different compactifications can be the same, but not which one is realized. As long as 16 supercharges remain and there is no flux, the massless scalars have no potential and every size and coupling is allowed, whereas no massless scalar has been observed. The scalars therefore need a potential, which is possible with four supercharges or none. This potential vanishes for $g\to0$, where the interactions vanish, and for an infinitely large compact space, which is flat. A minimum that fixes the fields is therefore expected away from the limits, where the corrections to our approximations are difficult to control, unless a large integer such as the number of flux quanta helps.\footnote{M. Dine and N. Seiberg, Phys. Lett. B162 (1985) 299.} How many such minima exist, and whether one of them has the small positive vacuum energy that is observed, are open questions.
 
 The BPS argument has another use, for which these questions need not be answered. The mass of a BPS state does not leave the bound when $g$ changes, and its short multiplet can disappear only together with other short multiplets, by forming a long one. The argument can be applied to many D-branes on top of each other, which at small $g$ are a system of open strings whose states can be counted. When $g$ grows, the same mass and the same charges have a strong gravitational field and form a black hole, whose entropy can then be compared with the number of states.
+
+\input{chapters/exercises14}

@@ -1,0 +1,49 @@
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+
+\begin{exercise}[The anti-D3-brane and the size of the three-sphere]\label{ex:18.1}
+In the throat with the fluxes \eqref{18.3.27} the warp factor changes the kinetic term of the shape $\varepsilon$. For $\lvert\varepsilon\rvert\ll1$ it is proportional to $gn^2\,\lvert\partial\varepsilon\rvert^2/\lvert\varepsilon\rvert^{4/3}$, with a constant of proportionality that does not depend on the fluxes. At fixed $\tau$ and size $t=\operatorname{Im}\rho$ the energy of the flux in the throat and the energy of $p$ anti-D3-branes at its end are
+\begin{equation*}
+V_{\rm flux}=\frac C{t^3}\,\frac{\lvert\varepsilon\rvert^{4/3}}{4\pi c_1}\,\Bigl\lvert\ln\varepsilon+\frac{2\pi k}{gn}\Bigr\rvert^2\:,\qquad V_{\rm anti}=\frac C{t^3}\,\frac{c_2\,p}{gn^2}\,\lvert\varepsilon\rvert^{4/3}\:,
+\end{equation*}
+where $C>0$ is independent of $\varepsilon$, $c_1\approx1.18$ and $c_2\approx1.75$.
+\begin{enumerate}
+\item[(a)] Find the minimum of $V_{\rm flux}$. Show that there the mass of $\varepsilon$ is proportional to $\me^{A_{\min}}$ of \eqref{18.3.29}. How would the mass depend on $\lvert\varepsilon\rvert$ if the coefficient of $\lvert\partial\varepsilon\rvert^2$ were constant?
+\item[(b)] Add the anti-D3-branes. Show that $V_{\rm flux}+V_{\rm anti}$ has a local minimum at $\varepsilon\neq0$ only if $gn^2\geq64\pi c_1c_2\,p/9$.
+\item[(c)] When the minimum exists, by what factors at most do the anti-branes change $\lvert\varepsilon\rvert$ and $\me^{A_{\min}}$? Where does $\varepsilon$ go when it does not exist?
+\item[(d)] Find the smallest $N_{\rm flux}=nk$, as a multiple of $p$, for which the minimum exists and $\me^{A_{\min}}\leq10^{-4}$. Compare with the largest $N_{\rm flux}$ that the torus orientifold of section~\hyperref[sec:18.3]{\ref*{sec:18.3}} allows.
+\item[(e)] Take $p=1$ and $g=1/10$. The radius of the three-sphere at the end of the throat is of order $(gn\alpha')^{1/2}$. How large is it for the smallest $n$ allowed, and which approximation does this number put in question?
+\end{enumerate}
+Bena, Dudas, Gra\~na and L\"ust found that an anti-D3-brane can destroy the throat that it was meant to use.\footnote{I. Bena, E. Dudas, M. Gra\~na and S. L\"ust, Fortsch. Phys. 67 (2019) 1800100, arXiv:1809.06861.} Whether the potential above keeps all the effects of the warped geometry that matter here is debated (section~\hyperref[sec:18.4]{\ref*{sec:18.4}}).
+\end{exercise}
+
+\begin{exercise}[Two condensates and the scale of inflation]\label{ex:18.2}
+Let gauginos condense on two stacks of D7-branes, so that with $K$ of section~\hyperref[sec:18.4]{\ref*{sec:18.4}}
+\begin{equation*}
+W=W_0+A\,\me^{2\pi\mi\rho/N_1}+B\,\me^{2\pi\mi\rho/N_2}\:.
+\end{equation*}
+\begin{enumerate}
+\item[(a)] Suppose that $W=\partial_\rho W=0$ at a point $\rho_0$ with $t_0=\operatorname{Im}\rho_0$. Show that $\rho_0$ is a supersymmetric stationary point of $V$ with $V=0$, and that both real scalars in $\rho$ have there the mass $m^2=\tfrac29\kappa_4^4\,t_0\,\lvert\partial_\rho^2W(\rho_0)\rvert^2$.
+\item[(b)] Take $N_1=100$, $N_2=99$, $A=\kappa_4^{-3}$, $B=-1.03\,\kappa_4^{-3}$. Find $t_0$, the value of $W_0$ for which such a point exists, and $m$ in GeV, with $\kappa_4^{-1}=2.4\times10^{18}\,\mathrm{GeV}$.
+\item[(c)] Change this $W_0$ by a small amount $\delta$. Show that there is a supersymmetric vacuum near $t_0$ with $V=-3m_{3/2}^2/\kappa_4^2$ and $m_{3/2}\simeq\kappa_4^2\lvert\delta\rvert/(2t_0)^{3/2}$. Which $D$ in a term $D/t^2$, as in \eqref{18.4.14}, raises its energy to zero?
+\item[(d)] For $\delta=0$ find a second supersymmetric vacuum, near $t=107$. Can the vacuum with $V=0$ decay into it?
+\item[(e)] During inflation the potential contains a further term $E/t^2$, where $E$ is the energy of the inflaton. Find the largest Hubble rate $H$, in GeV, at which the size stays stabilized when $\delta=0$. What is it for $m_{3/2}=1\,\mathrm{TeV}$, and with what relative accuracy must $W_0$ then be chosen?
+\end{enumerate}
+In the model with one condensate the barrier that protects the vacuum is about as high as $\lvert V_{\min}\rvert$, so that $H\lesssim m_{3/2}$. Kallosh and Linde pointed this out and proposed the second condensate.\footnote{R. Kallosh and A. Linde, JHEP 12 (2004) 004, hep-th/0411011.}
+\end{exercise}
+
+\begin{exercise}[Counting bubbles]\label{ex:18.3}
+Consider two de Sitter vacua $A$ and $B$ with Hubble rates $H_A>H_B$. Each can decay into the other, and each can decay into a vacuum of negative energy of its own, $Z_A$ and $Z_B$, which does not decay further. Measure time by $t=\ln a$, and let $f_j(t)$ be the fraction of the comoving volume in vacuum $j$. The probability per unit $t$ that a comoving observer in the de Sitter vacuum $j$ goes to vacuum $i$ is $w_{ij}=4\pi\Gamma_{j\to i}/3H_j^4$.
+\begin{enumerate}
+\item[(a)] Find the equations for the $f_j$. Show that at late times all the comoving volume is in $Z_A$ and $Z_B$, while the physical volume that still inflates grows as $\me^{(3-q)t}$. What is $q$?
+\item[(b)] Express $w_{AB}/w_{BA}$ through $H_A$, $H_B$ and the de Sitter entropies.
+\item[(c)] Find the comoving fractions that end in $Z_A$ and in $Z_B$ when the initial region is in $A$, and when it is in $B$.
+\item[(d)] Count bubbles instead of volume. A bubble that forms at time $t$ in the vacuum $\alpha=A,B$ grows to the comoving radius $H_\alpha^{-1}\me^{-t}$. Count all bubbles with a comoving radius larger than $\epsilon$ and let $\epsilon\to0$. With $f_\alpha\simeq s_\alpha\,\me^{-qt}$, show that the numbers of bubbles of type $j$ are in proportion to
+\begin{equation*}
+p_j\propto\sum_\alpha H_\alpha^{q}\,w_{j\alpha}\,s_\alpha\:,
+\end{equation*}
+and that the $p_j$ do not depend on the initial state.
+\item[(e)] Let $B$ be much more stable than $A$. Find $p_{Z_A}/p_{Z_B}$ to leading order in $w_{AB}$. In a landscape as dense as that of section~\hyperref[sec:18.2]{\ref*{sec:18.2}}, two vacua with nearly the same cosmological constant can have parents like $A$ and $B$. Are all values of $\Lambda_4$ in a small interval then equally probable?
+\end{enumerate}
+Garriga, Schwartz-Perlov, Vilenkin and Winitzki proposed this way of counting, one of several answers to the measure problem.\footnote{J. Garriga, D. Schwartz-Perlov, A. Vilenkin and S. Winitzki, hep-th/0509184.} Schwartz-Perlov and Vilenkin applied it to the Bousso--Polchinski model and found a distribution of $\Lambda_4$ that is far from flat.\footnote{D. Schwartz-Perlov and A. Vilenkin, hep-th/0601162.}
+\end{exercise}

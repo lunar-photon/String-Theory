@@ -1,0 +1,35 @@
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+
+\begin{exercise}[Strings in two dimensions]\label{ex:4.1}
+Take the open string whose matter CFT is the linear dilaton in $D$ flat dimensions, with a real spacelike vector $V^\mu$ and $c^{\mathrm m}=D+6\alpha'V\cdot V=26$. The Virasoro generators are
+\begin{equation*}
+L_m^{\mathrm m}=\frac12\sum_{n=-\infty}^{\infty}\typecolon\alpha_{m-n}^\mu\alpha_{\mu n}\typecolon+\mi\Bigl(\frac{\alpha'}2\Bigr)^{1/2}(m+1)V^\mu\alpha_{\mu m}\:,\qquad\alpha_0^\mu=(2\alpha')^{1/2}p^\mu\:,
+\end{equation*}
+and physical states obey \eqref{4.1.5} with $A=-1$. The momentum may be complex, $p^\mu=q^\mu+\mi r^\mu$, and $\alpha_n^{\mu\dagger}=\alpha_{-n}^\mu$ for $n\neq0$.
+\begin{enumerate}
+\item[(a)] For which $r^\mu$ is the eigenvalue of $L_0^{\mathrm m}$ real for every $q^\mu$ and every level? With this $r^\mu$, give $m^2\equiv-q\cdot q$ at level $N$. For which $D$ is the ground state massless?
+\item[(b)] With the same $r^\mu$, find the physical states and the null states at the first level. How many states remain, and what is the sign of their norm?
+\item[(c)] Now take $D=2$, with $V^\mu$ along the spatial direction, and let $p^\mu$ be any complex momentum. At which momenta is there a physical state at the first level that is not null?
+\item[(d)] Return to general $D$ and to the BRST quantization. Show that the argument of section~\hyperref[sec:4.4]{4.4}, which removes the excitations $\alpha^\pm$, $b$ and $c$ from the cohomology at level $N$, still applies if $P^+_m\neq0$ for all $0<\lvert m\rvert\leq N$, or $P^-_m\neq0$ for all such $m$, where
+\begin{equation*}
+P_m^\mu=p^\mu+\frac{\mi}{2}(m+1)V^\mu\:.
+\end{equation*}
+Here $V^\mu$ lies in the plane of the directions that form the $\pm$ components.
+\item[(e)] For $D=2$, set $x=\alpha'^{1/2}p^0$ and $w=\alpha'^{1/2}p^1+\mi$, with the spatial axis oriented such that $\alpha'^{1/2}V^1=2$. Find all on-shell momenta at level $N$ at which the condition of (d) fails. Show by a direct computation that at $N=2$ each of them carries one state of the old covariant quantization, and that other momenta of this level carry none.
+\item[(f)] Describe the physical spectrum of this theory. Label the momenta of (e) with $\operatorname{Im}w>0$ by $j$ and $m$, where $w=\mi j$ and $x=\mi m$. Which values of $m$ occur for a given $j$, and at which level does each occur?
+\end{enumerate}
+With a potential added that keeps the strings out of the region of strong coupling, this background is the $c=1$ string, whose one massless field and its scattering are compared with a matrix model.\footnote{B. Balthazar, V. A. Rodriguez and X. Yin, ``The $c=1$ string theory S-matrix revisited'', arXiv:1705.07151.} The algebra $w_{1+\infty}$ carried by the states of (f) reappears among the soft gravitons of four-dimensional gravity.\footnote{A. Strominger, arXiv:2105.14346.}
+\end{exercise}
+
+\begin{exercise}[Massless states and zero momentum]\label{ex:4.2}
+Take the closed string in $D=26$ flat spacetime at the level $N=\tilde N=1$ with the conditions \eqref{4.3.29}, and in (a) and (b) with $k^2=0$, $k^\mu\neq0$. The ghost number $g$ is the number of $c$ and $\tilde c$ excitations minus the number of $b$ and $\tilde b$ excitations.\footnote{Parts (a) and (b) contain the first level of J. Polchinski, \emph{String Theory}, vol.~1, problem 4.5.}
+\begin{enumerate}
+\item[(a)] Write the most general state with $g=0$. It contains a tensor $e_{\mu\nu}$, the coefficient of $\alpha_{-1}^\mu\tilde\alpha_{-1}^\nu$, and further constants. Find the conditions for it to be BRST invariant.
+\item[(b)] Find the BRST exact states with $g=0$ and count the cohomology. Give the gauge transformations of the symmetric and antisymmetric parts of $e_{\mu\nu}$. Find a combination of $e^\mu{}_\mu$ and the further constants that no gauge transformation changes. Which field does it describe?
+\item[(c)] For the open string, let $h_{N,g}$ be the number of states at level $N$ and ghost number $g$ that obey \eqref{4.3.19} and \eqref{4.3.20}. Find $\sum_{N,g}h_{N,g}\,q^Ny^g$. Using only $Q_{\mathrm B}^2=0$, find the value of $\sum_g(-1)^g\dim\mathscr H_{N,g}$ for the cohomology $\mathscr H_{N,g}$.
+\item[(d)] Now set $k^\mu=0$, keeping the conditions on the states. Find the cohomology at every ghost number, for the open string at level 1 and for the closed string at $N=\tilde N=1$. Check the result against (c).
+\item[(e)] Which of the classes with $g=-1$ in (d) are limits of the gauge parameters of (b)? What do these parameters do to the massless fields, and which transformations of the fields and of spacetime do they describe?
+\end{enumerate}
+For the open strings on a D-instanton, which carry no momentum, the states of (d) are the whole massless level, and their meaning is needed to normalize the instanton amplitude.\footnote{A. Sen, ``Normalization of D-instanton amplitudes'', arXiv:2101.08566.}
+\end{exercise}

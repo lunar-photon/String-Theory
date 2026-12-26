@@ -281,7 +281,7 @@ The ghosts are included here in their ground state $\lvert\downarrow\rangle$, wh
 
 Now we can apply the mnemonic for the zero-point energy at the end of Chapter \ref{cha:2}. The ghosts always cancel the $\mu=0,1$ oscillators, because they have the same periodicity but opposite statistics:
 \begin{equation*}
-	\underbrace{26\Bigl(-\frac{1}{24}\Bigr)}_{X^{\mu}}+\underbrace{2\Bigl(+\frac{1}{24}\Bigr)}_{b,\,c}=24\Bigl(-\frac{1}{24}\Bigr)=-1 \:.
+	\underbrace{26\Bigl(-\frac{1}{24}\Bigr)}_{\mathclap{X^{\mu}}}+\underbrace{2\Bigl(+\frac{1}{24}\Bigr)}_{\mathclap{b,\,c}}=24\Bigl(-\frac{1}{24}\Bigr)=-1 \:.
 \end{equation*}
 Thus, the rule is that $A$ is given by the zero-point energy of the transverse oscillators. This is the same rule as in light-cone coordinates, which here gives $A=24\bigl(-\frac{1}{24}\bigr)=-1$. Incidentally, for counting physical states (not their precise form), one can always ignore the ghosts and the $\mu=0,1$ oscillators and count transverse excitations as in the light-cone gauge.
 
@@ -681,6 +681,17 @@ The simple poles reflect the BRST transformations of these fields.
 			&\eqs{3}\frac{3}{z^{3}}+\frac{j^{\mathrm{g}}(0)}{z^{2}}+\frac{T^{\mathrm{m}}(0)+T^{\mathrm{g}}(0)}{z} \:.
 		\end{align*}
 		At (1), the second term contracts $\partial c$ in $:\!bc\,\partial c\!:$, with $\partial(1/z)=-1/z^{2}$. The third contracts $c$, which first has to be moved past $\partial c$ and changes sign. The last is $\frac{3}{2}\partial^{2}(1/z)$. At (2), we expanded $:\!bc\!:(z)=:\!bc\!:(0)+z\,\partial(:\!bc\!:)(0)+\dots$ At (3), $j^{\mathrm{g}}=-:\!bc\!:$, and \eqref{2.5.11a} with $\lambda=2$ is $T^{\mathrm{g}}=-:\!(\partial b)c\!:-2:\!b\,\partial c\!:$. The matter and ghost parts of the constraint thus come from different terms of the current.
+
+		In the second OPE only $b$ in $:\!bc\,\partial c\!:$ contracts with $c(0)$. Moving $c(0)$ past $\partial c$ and $c$ gives no sign, so
+		\begin{equation*}
+			j_{\mathrm{B}}(z)\,c(0)\sim\frac{:\!c\,\partial c\!:(z)}{z}\sim\frac{c\,\partial c(0)}{z} \:.
+		\end{equation*}
+		In the third only $T^{\mathrm{m}}$ contracts, with $\mathcal{O}^{\mathrm{m}}$, and $c(z)=c(0)+z\,\partial c(0)+\dots$:
+		\begin{equation*}
+			j_{\mathrm{B}}(z)\,\mathcal{O}^{\mathrm{m}}(0)\sim c(z)\Bigl[\frac{h}{z^{2}}\,\mathcal{O}^{\mathrm{m}}(0)+\frac{1}{z}\,\partial\mathcal{O}^{\mathrm{m}}(0)\Bigr]
+			\sim\frac{h}{z^{2}}\,c\,\mathcal{O}^{\mathrm{m}}+\frac{1}{z}\bigl[h(\partial c)\,\mathcal{O}^{\mathrm{m}}+c\,\partial\mathcal{O}^{\mathrm{m}}\bigr] \:,
+		\end{equation*}
+		with the operators on the right at $0$.
 	\end{proof}
 \end{tcolorbox}
 
@@ -729,7 +740,13 @@ In terms of the modes of the ghost fields,
 In the cubic term, operators that do not anticommute stand next to each other when $c_{m}$ and $b_{-m}$ appear together. A different order changes this term by a number times $c_{0}$, and this is where the constant $a^{\mathrm{B}}$ comes from.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		With $b(z)=\sum_{m}b_{m}z^{-m-2}$ and $c(z)=\sum_{m}c_{m}z^{1-m}$, the charge of $:\!bc\,\partial c\!:$ is
+		With $T^{\mathrm{m}}(z)=\sum_{n}L_{n}^{\mathrm{m}}z^{-n-2}$, $b(z)=\sum_{m}b_{m}z^{-m-2}$ and $c(z)=\sum_{m}c_{m}z^{1-m}$, the matter term of the charge is
+		\begin{equation*}
+			\oint\frac{\dif z}{2\pi\mi}\,c\,T^{\mathrm{m}}
+			=\sum_{m,n=-\infty}^{\infty}c_{m}L_{n}^{\mathrm{m}}\oint\frac{\dif z}{2\pi\mi}\,z^{-m-n-1}
+			=\sum_{m=-\infty}^{\infty}c_{m}L_{-m}^{\mathrm{m}} \:,
+		\end{equation*}
+		and $\frac{3}{2}\partial^{2}c$ is a total derivative, with integral zero. In $:\!bc\,\partial c\!:$, the term with $b_{-p}$, $c_{m}$ and $(1-n)\,c_{n}$ from $\partial c$ comes with $z^{p-2}\,z^{1-m}\,z^{-n}$, which is $z^{-1}$ for $p=m+n$. So the charge of $:\!bc\,\partial c\!:$ is
 		\begin{align*}
 			\oint\frac{\dif z}{2\pi\mi}:\!bc\,\partial c\!:
 			&=\sum_{m,n=-\infty}^{\infty}(1-n)\,b_{-m-n}c_{m}c_{n}
@@ -780,7 +797,58 @@ This requires some calculation, with care for the signs from anticommutators. On
 
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		The holomorphic current $j_{\mathrm{B}}$ and the antiholomorphic $\tilde{\jmath}_{\mathrm{B}}$ have no singular terms with each other, so we compute the holomorphic part of $\{Q_{\mathrm{B}},Q_{\mathrm{B}}\}$. The antiholomorphic part has the same form with $\tilde c_m$. From \eqref{4.3.10},
+		\textit{The OPE \eqref{4.3.10}.} Write $j_{\mathrm{B}}=c\,T^{\mathrm{m}}+J+\frac{3}{2}\partial^{2}c$ with $J=\;:\!bc\,\partial c\!:$. Fields without an argument are at $0$. In the matter term the two $c$'s do not contract, and $T^{\mathrm{m}}T^{\mathrm{m}}$ is \eqref{2.4.25}:
+		\begin{equation*}
+			c\,T^{\mathrm{m}}(z)\,c\,T^{\mathrm{m}}(0)\sim c(z)\,c(0)\Bigl[\frac{c^{\mathrm{m}}}{2z^{4}}+\frac{2}{z^{2}}\,T^{\mathrm{m}}+\frac{1}{z}\,\partial T^{\mathrm{m}}\Bigr] \:,
+		\end{equation*}
+		where
+		\begin{equation*}
+			c(z)\,c(0)=-z\,c\,\partial c-\frac{z^{2}}{2}\,c\,\partial^{2}c-\frac{z^{3}}{6}\,c\,\partial^{3}c+\dots \:,
+		\end{equation*}
+		so it is
+		\begin{equation*}
+			-\frac{c^{\mathrm{m}}}{2z^{3}}\,c\,\partial c-\frac{c^{\mathrm{m}}}{4z^{2}}\,c\,\partial^{2}c-\frac{c^{\mathrm{m}}}{12z}\,c\,\partial^{3}c-\frac{2}{z}\,c\,\partial c\,T^{\mathrm{m}} \:.
+		\end{equation*}
+		In the two cross terms with $J$ the only contraction is between $b$ in $J$ and the $c$ of $c\,T^{\mathrm{m}}$, as in $j_{\mathrm{B}}(z)c(0)$ above. Each of the two gives $c\,\partial c\,T^{\mathrm{m}}/z$, and together they cancel the last term. There is no contraction between $\partial^{2}c$ and $c\,T^{\mathrm{m}}$, nor between $\partial^{2}c$ and $\partial^{2}c$.
+
+		Next, $J$ with $\frac{3}{2}\partial^{2}c$. From $b(z)c(0)\sim1/z$ we get $b(z)\,\partial^{2}c(0)\sim2/z^{3}$, so
+		\begin{equation*}
+			J(z)\,\tfrac{3}{2}\partial^{2}c(0)\sim\frac{3}{z^{3}}\,c\,\partial c(z) \:,\qquad
+			\tfrac{3}{2}\partial^{2}c(z)\,J(0)\sim\frac{3}{z^{3}}\,c\,\partial c \:.
+		\end{equation*}
+		Expanding $c\,\partial c(z)$ with $\partial(c\,\partial c)=c\,\partial^{2}c$ and $\partial^{2}(c\,\partial c)=\partial c\,\partial^{2}c+c\,\partial^{3}c$, the sum of the two is
+		\begin{equation*}
+			\frac{6}{z^{3}}\,c\,\partial c+\frac{3}{z^{2}}\,c\,\partial^{2}c+\frac{3}{2z}\bigl(c\,\partial^{3}c+\partial c\,\partial^{2}c\bigr) \:.
+		\end{equation*}
+		Finally $J(z)J(0)$. A single contraction leaves a product of fields that, expanded in $z$, has $c$ or $\partial c$ twice in every term that would be singular, so these terms are zero. In a double contraction $b(z)$ contracts with $c(0)$ or $\partial c(0)$, and $c(z)$ or $\partial c(z)$ with $b(0)$. We do the second one first,
+		\begin{equation*}
+			J(z)\,b(0)\sim-\frac{:\!b\,\partial c\!:(z)}{z}-\frac{:\!bc\!:(z)}{z^{2}} \:,
+		\end{equation*}
+		and then contract the remaining $b(z)$ with $c\,\partial c(0)$, which replaces $b(z)\,c\,\partial c(0)$ by $\partial c(0)/z-c(0)/z^{2}$:
+		\begin{equation*}
+			J(z)J(0)\sim\frac{\partial c(z)\,\partial c}{z^{2}}-\frac{\partial c(z)\,c}{z^{3}}+\frac{c(z)\,\partial c}{z^{3}}-\frac{c(z)\,c}{z^{4}} \:.
+		\end{equation*}
+		We expand $c(z)=c+z\,\partial c+\frac{z^{2}}{2}\partial^{2}c+\frac{z^{3}}{6}\partial^{3}c$ in each term and keep the poles:
+		\begin{align*}
+			\frac{\partial c(z)\,\partial c}{z^{2}}&\sim-\frac{\partial c\,\partial^{2}c}{z} \:,&
+			-\frac{\partial c(z)\,c}{z^{3}}&\sim\frac{c\,\partial c}{z^{3}}+\frac{c\,\partial^{2}c}{z^{2}}+\frac{c\,\partial^{3}c}{2z} \:,\\
+			\frac{c(z)\,\partial c}{z^{3}}&\sim\frac{c\,\partial c}{z^{3}}-\frac{\partial c\,\partial^{2}c}{2z} \:,&
+			-\frac{c(z)\,c}{z^{4}}&\sim\frac{c\,\partial c}{z^{3}}+\frac{c\,\partial^{2}c}{2z^{2}}+\frac{c\,\partial^{3}c}{6z} \:.
+		\end{align*}
+		The sum is
+		\begin{equation*}
+			J(z)J(0)\sim\frac{3}{z^{3}}\,c\,\partial c+\frac{3}{2z^{2}}\,c\,\partial^{2}c+\frac{1}{z}\Bigl(\frac{2}{3}\,c\,\partial^{3}c-\frac{3}{2}\,\partial c\,\partial^{2}c\Bigr) \:.
+		\end{equation*}
+		The ghost terms together are
+		\begin{equation*}
+			\frac{9}{z^{3}}\,c\,\partial c+\frac{9}{2z^{2}}\,c\,\partial^{2}c+\frac{13}{6z}\,c\,\partial^{3}c \:,
+		\end{equation*}
+		where $\partial c\,\partial^{2}c$ has canceled. Adding the matter terms, with $\frac{13}{6}=\frac{26}{12}$, gives
+		\begin{equation*}
+			j_{\mathrm{B}}(z)\,j_{\mathrm{B}}(0)\sim-\frac{c^{\mathrm{m}}-18}{2z^{3}}\,c\,\partial c-\frac{c^{\mathrm{m}}-18}{4z^{2}}\,c\,\partial^{2}c-\frac{c^{\mathrm{m}}-26}{12z}\,c\,\partial^{3}c \:.
+		\end{equation*}
+
+		\textit{The anticommutator.} The holomorphic current $j_{\mathrm{B}}$ and the antiholomorphic $\tilde{\jmath}_{\mathrm{B}}$ have no singular terms with each other, so we compute the holomorphic part of $\{Q_{\mathrm{B}},Q_{\mathrm{B}}\}$. The antiholomorphic part has the same form with $\tilde c_m$. From \eqref{4.3.10},
 		\begin{align*}
 			\{Q_{\mathrm{B}},Q_{\mathrm{B}}\}
 			&\eqs{1} \oint\frac{\dif z_2}{2\pi\mi}\operatorname{Res}_{z_1\to z_2}j_{\mathrm{B}}(z_1)j_{\mathrm{B}}(z_2)
@@ -799,6 +867,29 @@ We note one more OPE,
 T(z) j_{\mathrm{B}}(0) \sim \frac{c^{\mathrm{m}}-26}{2 z^{4}} c(0)+\frac{1}{z^{2}} j_{\mathrm{B}}(0)+\frac{1}{z} \partial j_{\mathrm{B}}(0)
 \end{equation}
 which implies that $j_{\mathrm{B}}$ is a tensor only when $c^{\mathrm{m}}=26$. It is then a field of weight 1, whose contour integral \eqref{4.3.5} does not depend on the choice of the conformal coordinate.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Here $T=T^{\mathrm{m}}+T^{\mathrm{g}}$, with $T^{\mathrm{g}}=-:\!(\partial b)c\!:-2:\!b\,\partial c\!:$, and $J=\;:\!bc\,\partial c\!:$. Fields on the right are at $0$. Under $T^{\mathrm{g}}$ the field $c$ has weight $-1$, $T^{\mathrm{g}}(z)c(0)\sim-c/z^{2}+\partial c/z$.
+
+		\textit{The term $c\,T^{\mathrm{m}}$.} $T^{\mathrm{m}}$ contracts with $T^{\mathrm{m}}$ and $T^{\mathrm{g}}$ with $c$:
+		\begin{align*}
+			T(z)\,cT^{\mathrm{m}}(0)&\sim c\,\Bigl[\frac{c^{\mathrm{m}}}{2z^{4}}+\frac{2}{z^{2}}\,T^{\mathrm{m}}+\frac{1}{z}\,\partial T^{\mathrm{m}}\Bigr]+\Bigl[-\frac{c}{z^{2}}+\frac{\partial c}{z}\Bigr]T^{\mathrm{m}}\\
+			&=\frac{c^{\mathrm{m}}}{2z^{4}}\,c+\frac{1}{z^{2}}\,cT^{\mathrm{m}}+\frac{1}{z}\,\partial(cT^{\mathrm{m}}) \:.
+		\end{align*}
+		\textit{The term $\frac{3}{2}\partial^{2}c$.} We differentiate $T^{\mathrm{g}}(z)c(w)$ twice with respect to $w$ and set $w=0$:
+		\begin{equation*}
+			T^{\mathrm{g}}(z)\,\tfrac{3}{2}\partial^{2}c(0)\sim-\frac{9c}{z^{4}}-\frac{3\,\partial c}{z^{3}}+\frac{3\,\partial^{2}c}{2z^{2}}+\frac{3\,\partial^{3}c}{2z} \:.
+		\end{equation*}
+		\textit{The term $J$.} Single contractions use $T^{\mathrm{g}}b\sim2b/z^{2}+\partial b/z$, the OPE of $c$ above and its derivative $T^{\mathrm{g}}\partial c\sim-2c/z^{3}+\partial^{2}c/z$. The weights add to $2-1+0=1$, and the term $c/z^{3}$ drops out because it leaves $c$ twice, so they give $J/z^{2}+\partial J/z$. In a double contraction both fields of $T^{\mathrm{g}}$ contract with two fields of $J(0)$: its $c$ or $\partial c$ with $b(0)$, its $b$ or $\partial b$ with $c(0)$ or $\partial c(0)$,
+		\begin{align*}
+			-:\!(\partial b)c\!:(z)\,J(0)&\to-\frac{1}{z}\Bigl(-\frac{\partial c}{z^{2}}+\frac{2c}{z^{3}}\Bigr)=\frac{\partial c}{z^{3}}-\frac{2c}{z^{4}} \:,\\
+			-2:\!b\,\partial c\!:(z)\,J(0)&\to-2\Bigl(-\frac{1}{z^{2}}\Bigr)\Bigl(\frac{\partial c}{z}-\frac{c}{z^{2}}\Bigr)=\frac{2\,\partial c}{z^{3}}-\frac{2c}{z^{4}} \:.
+		\end{align*}
+		So $T^{\mathrm{g}}(z)J(0)\sim-4c/z^{4}+3\,\partial c/z^{3}+J/z^{2}+\partial J/z$.
+
+		\textit{Sum.} The coefficient of $c/z^{4}$ is $\frac{1}{2}c^{\mathrm{m}}-9-4=\frac{1}{2}(c^{\mathrm{m}}-26)$, the poles $\partial c/z^{3}$ cancel, $-3+3=0$, and the rest is $j_{\mathrm{B}}/z^{2}+\partial j_{\mathrm{B}}/z$.
+	\end{proof}
+\end{tcolorbox}
 
 The form of $Q_{\mathrm{B}}$ is not special to the string. The missing equation of motion says that $T_{ab}$ vanishes, and $T_{ab}$ generates the conformal transformations, the part of the local symmetry group that the gauge choice does not fix. This is a general result. When gauge conditions fix the symmetry completely, the missing equations of motion hold trivially by gauge invariance. When a residual symmetry group is left unfixed, the missing equations of motion instead require its generators to be zero. They must be zero in the sense of matrix elements \eqref{4.1.2}, or more generally in the BRST sense. We write $G_{I}$ for the generators of the residual symmetry group and call them \emph{constraints}. For the string, these are $L_{m}$ and $\tilde{L}_{m}$. They form the algebra
 \begin{equation}\label{4.3.12}
@@ -1118,8 +1209,8 @@ S+U \equiv\{Q_{\mathrm{B}}, R\} \:. \label{4.4.18}
 If the two steps still work with $S+U$, the cohomology of $Q_{\mathrm{B}}$ is the kernel of $S+U$, and we only have to compare two kernels:
 \begin{equation*}
 	\mathscr{H}_{\mathrm{BRST}}
-	\underbrace{\;\cong\;}_{\eqref{4.4.16},\,\eqref{4.4.17}}\ker(S+U)
-	\underbrace{\;\cong\;}_{\eqref{4.4.19}}\ker S
+	\underbrace{\;\cong\;}_{\mathclap{\eqref{4.4.16},\,\eqref{4.4.17}}}\ker(S+U)
+	\underbrace{\;\cong\;}_{\mathclap{\eqref{4.4.19}}}\ker S
 	=\mathscr{H}^{\perp} \:.
 \end{equation*}
 We begin with the second relation.
@@ -1226,5 +1317,21 @@ Finally, we must show that the mapping is onto, so that every $Q_{\mathrm{B}}$ e
 The full power of the BRST method is needed to understand the general structure of string amplitudes. However, for many practical purposes it is a great simplification to work with states of the form $|\psi,\downarrow\rangle$, so it is useful to know that every BRST class contains at least one state without ghost excitations. We call these OCQ-type states.
 
 The OCQ physical state condition \eqref{4.1.5} requires physical states to be highest weight states with $L_{0}=1$. The corresponding vertex operators are tensor fields $\mathscr{V}^{\mathrm{m}}$ of weight 1 constructed from the matter fields. Including the ghost state $\lvert\downarrow\rangle$, which by Section \ref{sec:2.8} corresponds to the operator $c$, the complete vertex operator is $c \mathscr{V}^{\mathrm{m}}$. The weight of $c$ is $-1$, so the total weight is $0$, in agreement with $L_{0}=0$ in \eqref{4.3.20}. For closed strings, the complete vertex operator is $\tilde{c} c \mathscr{V}^{\mathrm{m}}$, where $\mathscr{V}^{\mathrm{m}}$ is a $(1,1)$ tensor. The matter part of the vertex operator is identical to that found in the Polyakov formalism in Section \ref{sec:3.6}. The ghost part has a simple interpretation, which we will meet in the next chapter.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Let $\mathscr{V}^{\mathrm{m}}$ be a matter operator and $L_{n}^{\mathrm{m}}\cdot$ its modes \eqref{2.9.5}, so that $T^{\mathrm{m}}(z)\mathscr{V}^{\mathrm{m}}(0)=\sum_{n}z^{-n-2}L_{n}^{\mathrm{m}}\cdot\mathscr{V}^{\mathrm{m}}$. The holomorphic part of $Q_{\mathrm{B}}$ acts on $c\mathscr{V}^{\mathrm{m}}(0)$ by the residue of $j_{\mathrm{B}}$, \eqref{2.6.15}. In the matter term
+		\begin{equation*}
+			c(z)\,c(0)=-\sum_{k=1}^{\infty}\frac{z^{k}}{k!}\,c\,\partial^{k}c(0) \:,
+		\end{equation*}
+		so the simple pole of $cT^{\mathrm{m}}(z)\,c\mathscr{V}^{\mathrm{m}}(0)$ comes from $k=n+1$. The ghost term $J$ contracts only with $c(0)$, which gives $c\,\partial c\,\mathscr{V}^{\mathrm{m}}/z$, and $\partial^{2}c$ does not contract. Therefore
+		\begin{equation*}
+			\operatorname*{Res}_{z\to0}j_{\mathrm{B}}(z)\,c\mathscr{V}^{\mathrm{m}}(0)
+			=c\,\partial c\,(1-L_{0}^{\mathrm{m}})\cdot\mathscr{V}^{\mathrm{m}}-\sum_{n=1}^{\infty}\frac{c\,\partial^{n+1}c}{(n+1)!}\,L_{n}^{\mathrm{m}}\cdot\mathscr{V}^{\mathrm{m}} \:.
+		\end{equation*}
+		The ghost products with different $n$ are independent, so this vanishes exactly when $L_{n}^{\mathrm{m}}\cdot\mathscr{V}^{\mathrm{m}}=0$ for $n\geq1$ and $L_{0}^{\mathrm{m}}\cdot\mathscr{V}^{\mathrm{m}}=\mathscr{V}^{\mathrm{m}}$. These are the conditions \eqref{4.1.5} with $A=-1$. For the closed string the same holds for $\tilde{c}$ and $\tilde{L}_{n}^{\mathrm{m}}$.
+	\end{proof}
+\end{tcolorbox}
 
 Equation \eqref{4.4.19} defines an OCQ physical state in each cohomology class. For the special case of flat spacetime, this state can be constructed more explicitly with the Del Giudice-Di Vecchia-Fubini (DDF) operators. These require further development of vertex operator techniques, so we defer them to Chapter \ref{cha:8}.
+
+\input{chapters/exercises4}

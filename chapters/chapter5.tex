@@ -154,7 +154,7 @@ We can also think about this as a change of coordinates on a fixed torus. The tr
 \end{equation}
 turns the $\sigma$ metric \eqref{5.1.9} into a metric of the same form in $\sigma^{\prime}$, but with modulus $\tau^{\prime}$:
 \begin{equation*}
-	\sigma^{1}+\tau\sigma^{2}=(c\tau+d)\,\sigma^{\prime1}+(a\tau+b)\,\sigma^{\prime2}\qquad\Rightarrow\qquad ds^{2}=\underbrace{|c\tau+d|^{2}}_{\text{Weyl}}\,\left|d\sigma^{\prime1}+\tau^{\prime}d\sigma^{\prime2}\right|^{2}\:.
+	\sigma^{1}+\tau\sigma^{2}=(c\tau+d)\,\sigma^{\prime1}+(a\tau+b)\,\sigma^{\prime2}\qquad\Rightarrow\qquad ds^{2}=\underbrace{|c\tau+d|^{2}}_{\mathclap{\text{Weyl}}}\,\left|d\sigma^{\prime1}+\tau^{\prime}d\sigma^{\prime2}\right|^{2}\:.
 \end{equation*}
 A Weyl transformation removes the constant factor. This is a diffeomorphism of the torus. Since $a d-b c=1$, the inverse matrix also has integer entries, and so the mapping is one-to-one and preserves the periodicity \eqref{5.1.8}. However, it cannot be built up from infinitesimal transformations starting from the identity. It is a so-called large coordinate transformation. Curve $A$ in the coordinates $\sigma$, which consists of the points $(\sigma^{1},\sigma^{2})=(s,0)$ with $0\leq s\leq2\pi$, has $(\sigma^{\prime1},\sigma^{\prime2})=(as,-cs)$. It therefore maps to a curve in $\sigma^{\prime}$ that runs $a$ times along the $A^{\prime}$ direction and $-c$ times along the $B^{\prime}$ direction. These winding numbers are integers, so they cannot change under a continuous deformation of the coordinates that starts from the identity. For $T$ this can be seen directly. We cut the torus along $A$, rotate one edge by a full turn, and join the edges again. Every point of the edge returns to its place, but a curve along $B$ now also winds once around $A$.
 
@@ -326,7 +326,7 @@ On a torus, the coordinate $w$ covers the whole surface, and both kinds of solut
 		We change $\tau\to\tau+\delta\tau$ in the metric \eqref{5.1.9}. With $dw=d\sigma^{1}+\tau d\sigma^{2}$ we have $d\sigma^{2}=(dw-d\bar w)/(2i\operatorname{Im}\tau)$, so
 		\begin{align*}
 			\delta(dw\,d\bar w)&=\delta\tau\,d\sigma^{2}\,d\bar w+\delta\bar\tau\,dw\,d\sigma^{2}\\
-			&=\underbrace{\frac{\delta\bar\tau}{2i\operatorname{Im}\tau}}_{\delta^{\prime}g_{ww}}dw^{2}+\underbrace{\left(-\frac{\delta\tau}{2i\operatorname{Im}\tau}\right)}_{\delta^{\prime}g_{\bar w\bar w}}d\bar w^{2}+\underbrace{\frac{\delta\operatorname{Im}\tau}{\operatorname{Im}\tau}\,dw\,d\bar w}_{\text{Weyl}}\:.
+			&=\underbrace{\frac{\delta\bar\tau}{2i\operatorname{Im}\tau}}_{\mathclap{\delta^{\prime}g_{ww}}}dw^{2}+\underbrace{\left(-\frac{\delta\tau}{2i\operatorname{Im}\tau}\right)}_{\mathclap{\delta^{\prime}g_{\bar w\bar w}}}d\bar w^{2}+\underbrace{\frac{\delta\operatorname{Im}\tau}{\operatorname{Im}\tau}\,dw\,d\bar w}_{\mathclap{\text{Weyl}}}\:.
 		\end{align*}
 		The last term is the change of the area, which a Weyl transformation removes. The other two are the traceless part, and their coefficients are constants, as \eqref{5.2.8} requires.
 
@@ -374,7 +374,7 @@ is strictly positive for $R>0$ unless $\delta^{\prime}g=0$.
 		For a traceless symmetric tensor $u_{ab}$ we write $D_{a}=\nabla^{c}u_{ac}=-(P_{1}^{T}u)_{a}$. In two dimensions the antisymmetric part of $\nabla_{a}u_{bc}$ in $a$ and $b$ has only two components, so it is determined by its trace $D_{a}$. Acting with $\nabla^{a}$ on this relation gives
 		\begin{align*}
 			\nabla_{a}u_{bc}-\nabla_{b}u_{ac}&=g_{ac}D_{b}-g_{bc}D_{a}\\
-			\Rightarrow\qquad \nabla^{2}u_{bc}-\underbrace{\nabla^{a}\nabla_{b}u_{ac}}_{\nabla_{b}D_{c}\,+\,R\,u_{bc}}&=\nabla_{c}D_{b}-g_{bc}\nabla\cdot D\:.
+			\Rightarrow\qquad \nabla^{2}u_{bc}-\underbrace{\nabla^{a}\nabla_{b}u_{ac}}_{\mathclap{\nabla_{b}D_{c}\,+\,R\,u_{bc}}}&=\nabla_{c}D_{b}-g_{bc}\nabla\cdot D\:.
 		\end{align*}
 		Each of the two indices of $u_{ac}$ contributes $\frac{1}{2}R\,u_{bc}$ to the commutator. Therefore
 		\begin{align*}
@@ -499,7 +499,7 @@ The plane of section~\hyperref[sec:3.3]{3.3} already shows the form of the answe
 The Jacobian is the determinant of the $2\times2$ matrix with the columns $n$ and $re$. As in section~\hyperref[sec:3.3]{3.3}, we write it as an integral over anticommuting variables, with $b_1,b_2$ for the two components of $\delta x^i$, $c$ for $\delta\theta$ and $\xi$ for $\delta r$. Up to the sign,
 \begin{equation*}
 	\int d^{2}b\,dc\,d\xi\:e^{\,r\,(b\cdot e)\,c+(b\cdot n)\,\xi}
-	=\int d^{2}b\,dc\:\underbrace{(b\cdot n)}_{\text{from }\delta r}\,e^{\,r\,(b\cdot e)\,c}=r\:.
+	=\int d^{2}b\,dc\:\underbrace{(b\cdot n)}_{\mathclap{\text{from }\delta r}}\,e^{\,r\,(b\cdot e)\,c}=r\:.
 \end{equation*}
 There are two variables $b_i$ but only one $c$, and $b\cdot n$ does not appear in the exponent that belongs to the rotations. Without the insertion of $b\cdot n$ the integral would be zero. In the same way, each modulus of the metric will supply an insertion of the ghost field $b_{ab}$. A conformal Killing vector is the opposite case. It is a component of $c^a$ that does not appear in the ghost action, because it does not change the shape of the metric, and it is supplied by the condition that a vertex operator is fixed. We therefore expect $\mu$ insertions of $b$ and $\kappa$ insertions of $c$.
 
@@ -1060,9 +1060,9 @@ On the torus the two forms of the $b$ insertion can be compared. A point with fi
 \end{equation*}
 In the second description, the transition function between the lower and the upper edge of the parallelogram is $w\rightarrow w+2\pi\tau$, and its derivative is $2\pi$. For the constant zero mode of $b_{ww}$ the two forms give
 \begin{equation*}
-	\frac{1}{2\pi}\,\frac{i}{2\operatorname{Im}\tau}\,b_{ww}\underbrace{\int d^2w}_{2(2\pi)^2\operatorname{Im}\tau}
+	\frac{1}{2\pi}\,\frac{i}{2\operatorname{Im}\tau}\,b_{ww}\underbrace{\int d^2w}_{\mathclap{2(2\pi)^2\operatorname{Im}\tau}}
 	=2\pi i\,b_{ww}
-	=\frac{1}{2\pi i}\,\underbrace{2\pi}_{\partial w/\partial\tau}\,b_{ww}\underbrace{\int dw}_{-2\pi}\:,
+	=\frac{1}{2\pi i}\,\underbrace{2\pi}_{\mathclap{\partial w/\partial\tau}}\,b_{ww}\underbrace{\int dw}_{\mathclap{-2\pi}}\:,
 \end{equation*}
 where a counterclockwise contour runs along the upper edge from right to left. This is the insertion for $d\tau$ in the torus amplitude \eqref{7.3.2}. Figure~\ref{Fig5.4a} shows the two descriptions.
 
@@ -1110,3 +1110,21 @@ Equation \eqref{5.4.19} shows that the hatted vertex operators, those with $\til
 	b_{-1} \tilde{b}_{-1} \cdot \tilde{c} c \mathscr{V}_{\mathrm{m}}=\mathscr{V}_{\mathrm{m}}
 \end{equation}
 which leaves the integrated form of the vertex operator. The reason is the OPE $b(z)c(0)\sim1/z$, whose residue is 1. We derived \eqref{5.4.19} from the Polyakov path integral, so the vertex operators appear in the OCQ form, but now we can use any BRST-invariant vertex operator.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The modes around the vertex operator are, with both circles counterclockwise in $z$,
+		\begin{equation*}
+			b_{-1}=\oint\frac{dz}{2\pi i}\,b(z)\:,\qquad\tilde b_{-1}=\oint\frac{d\bar z}{-2\pi i}\,\tilde b(\bar z)\:.
+		\end{equation*}
+		The only singular term of $b(z)\,c(0)$ is $1/z$, a simple pole with residue $1$, and $\mathscr{V}_{\mathrm{m}}$ contains no ghosts, so
+		\begin{equation*}
+			b_{-1}\cdot c\,\mathscr{V}_{\mathrm{m}}=\oint\frac{dz}{2\pi i}\,\frac1z\,\mathscr{V}_{\mathrm{m}}=\mathscr{V}_{\mathrm{m}}\:,
+		\end{equation*}
+		and in the same way $\tilde b_{-1}\cdot\tilde c=1$. In $b_{-1}\tilde b_{-1}\tilde c\,c\,\mathscr{V}_{\mathrm{m}}$ each $b$ stands next to its $c$, so there is no sign:
+		\begin{equation*}
+			b_{-1}\bigl(\tilde b_{-1}\cdot\tilde c\bigr)\,c\,\mathscr{V}_{\mathrm{m}}=b_{-1}\cdot c\,\mathscr{V}_{\mathrm{m}}=\mathscr{V}_{\mathrm{m}}\:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\input{chapters/exercises5}

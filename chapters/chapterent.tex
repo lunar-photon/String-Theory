@@ -1,0 +1,633 @@
+\setcounter{section}{0}
+\numberwithin{equation}{section}
+\numberwithin{figure}{section}
+\setcounter{chapter}{16}
+
+\chapter{\texorpdfstring{Entanglement and Black Holes}{17 Entanglement and Black Holes}} \label{cha:ent}
+
+In the hot gauge theory of the last chapter the entropy is the area of a horizon. The ground state has no entropy at all, as long as we have access to the whole space. But the fields in one part of space are correlated with the fields outside, so an observer who can measure only in this part finds a mixed state even in the vacuum. If the area law is more than a property of black holes, the entropy of this state should be an area as well, in a spacetime without a horizon.
+
+\section{Entanglement Entropy} \label{sec:15.6}
+
+The large black hole of section~\hyperref[sec:15.4]{\ref*{sec:15.4}} already contains an example of such an entropy. Its complete spacetime has a second outside region with its own boundary, and no signal can pass from one outside region to the other. Maldacena proposed that this spacetime describes two copies of the gauge theory in the \textbf{thermofield double state}\footnote{J. Maldacena, JHEP 04 (2003) 021.}
+\begin{equation}
+	\lvert\Psi\rangle=Z^{-1/2}\sum_n\me^{-E_n/2T}\,\lvert n\rangle\,\lvert n\rangle^* \:, \label{15.6.1}
+\end{equation}
+where $\lvert n\rangle$ is the state of the first copy with the energy $E_n$ and $\lvert n\rangle^*$ is its complex conjugate in the second. The copies do not interact, but they are entangled, because if the first is in the state $n$, so is the second. An observer who measures only in the first copy has to sum over the states of the second and finds the density matrix
+\begin{equation*}
+	\operatorname{Tr}_2\lvert\Psi\rangle\langle\Psi\rvert=\frac1Z\sum_n\me^{-E_n/T}\,\lvert n\rangle\langle n\rvert=\frac{\me^{-\mathcal H/T}}Z \:.
+\end{equation*}
+This is the thermal state, and its entropy is \eqref{15.4.18}. The two copies together are in the single state $\lvert\Psi\rangle$ and have no entropy. The area of the horizon thus measures the entanglement between the two outside regions.
+
+\subsection*{The Hartle--Hawking State}
+
+The state \eqref{15.6.1} is so far a proposal for the spacetime with two outside regions. These regions meet at the horizon, which is an ordinary place for an observer who falls through it. A state of the fields that does not single out the horizon has to be defined by the geometry alone, because the falling observer and the one who stays outside use different times. A path integral over half of the Euclidean space defines such a state, and the harmonic oscillator shows which one it is.
+
+We take an oscillator of unit mass and frequency $\omega$ with the Hamiltonian $H$, whose eigenstates $\lvert n\rangle$ have the energies $E_n=(n+\frac12)\omega$ and the wave functions $\psi_n(x)$. The Euclidean path integral over the paths that lead from $x_{\rm i}$ at the time $\tau_{\rm i}<0$ to $x$ at $\tau=0$ is a matrix element of $\me^{-H\lvert\tau_{\rm i}\rvert}$, and for $\tau_{\rm i}\to-\infty$
+\begin{equation}
+	\int\mathcal Dx\,\me^{-S_{\rm E}}=\langle x\rvert\me^{-H\lvert\tau_{\rm i}\rvert}\lvert x_{\rm i}\rangle=\sum_n\me^{-E_n\lvert\tau_{\rm i}\rvert}\,\psi_n(x)\,\psi_n^*(x_{\rm i})\simeq\me^{-E_0\lvert\tau_{\rm i}\rvert}\,\psi_0(x)\,\psi_0^*(x_{\rm i}) \:. \label{ent.hh.4}
+\end{equation}
+The term with the lowest energy decreases most slowly, so after an infinitely long imaginary time only the ground state $\lvert0\rangle$ is left, whatever $x_{\rm i}$ was. The path integral over all times $\tau<0$ is therefore the wave function $\psi_0(x)$ of the ground state, up to its normalization.
+
+This path integral also determines how the operators of the oscillator act on $\lvert0\rangle$. We insert the position $x(\tau)$ at a time $\tau<0$ into the integrand. The path integral over the times before $\tau$ has prepared $\lvert0\rangle$, the operator $x$ then acts on it, and $\me^{-H\lvert\tau\rvert}$ takes the result to the time zero. Dividing by the factor $\me^{-E_0\lvert\tau_{\rm i}\rvert}\psi_0^*(x_{\rm i})$ of \eqref{ent.hh.4}, we find the state
+\begin{equation*}
+	\me^{-(H-E_0)\lvert\tau\rvert}\,x\,\lvert0\rangle=\sum_n\me^{-(E_n-E_0)\lvert\tau\rvert}\,\lvert n\rangle\langle n\rvert x\lvert0\rangle=x(-\mi\tau)\,\lvert0\rangle \:, \qquad x(t)=\me^{\mi Ht}\,x\,\me^{-\mi Ht} \:.
+\end{equation*}
+Inserting $x(\tau)$ thus means that the operator $x(t)$ acts on the ground state, at $t=-\mi\tau$. Since $E_n\geq E_0$, no term of the sum grows for $\tau\to-\infty$. In terms of the annihilation operator $a$ and the creation operator $a^\dagger$ the same state is
+\begin{equation}
+	x(t)=\frac{a\,\me^{-\mi\omega t}+a^\dagger\,\me^{\mi\omega t}}{\sqrt{2\omega}} \quad\Longrightarrow\quad x(-\mi\tau)\,\lvert0\rangle=\frac{\me^{\omega\lvert\tau\rvert}\,a\lvert0\rangle+\me^{-\omega\lvert\tau\rvert}\,a^\dagger\lvert0\rangle}{\sqrt{2\omega}} \:. \label{ent.hh.5}
+\end{equation}
+The term with $a\lvert0\rangle$ would grow, so it has to be absent, $a\lvert0\rangle=0$. This condition, which is usually taken as the definition of the ground state, is thus a consequence of the path integral.
+
+A massless field $\phi$ in flat two-dimensional space consists of such oscillators, one for each momentum, and the frequency $p>0$ is the absolute value of the momentum. Its waves depend on $w_+=X^1+X^0$ if they run to the left and on $w_-=X^1-X^0$ if they run to the right,
+\begin{equation*}
+	\phi=\int_0^\infty\frac{\dif p}{\sqrt{4\pi p}}\,\bigl(a_p\,\me^{-\mi pw_+}+a_p^\dagger\,\me^{\mi pw_+}+b_p\,\me^{\mi pw_-}+b_p^\dagger\,\me^{-\mi pw_-}\bigr) \:,
+\end{equation*}
+where $a_p$ and $b_p$ are the annihilation operators for the two directions. The role of $\tau$ is now played by the Euclidean time $X^0_{\rm E}$, with $X^0=-\mi X^0_{\rm E}$. By \eqref{ent.hh.4} the path integral over the half plane $X^0_{\rm E}<0$ prepares the ground state of all the oscillators, the vacuum $\lvert0\rangle$, and inserting $\phi$ at a point of this half plane means that $\phi$ acts on $\lvert0\rangle$. There $w_\pm=X^1\pm\mi\lvert X^0_{\rm E}\rvert$, so the waves with $a_p$ and $b_p$ grow as $\me^{p\lvert X^0_{\rm E}\rvert}$. They are excluded for the same reason as in \eqref{ent.hh.5},
+\begin{equation}
+	a_p\lvert0\rangle=b_p\lvert0\rangle=0 \quad\Longrightarrow\quad \phi\,\lvert0\rangle=\int_0^\infty\frac{\dif p}{\sqrt{4\pi p}}\,\bigl(a_p^\dagger\,\me^{\mi pw_+}+b_p^\dagger\,\me^{-\mi pw_-}\bigr)\lvert0\rangle \:. \label{ent.hh.6}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For $X^0=-\mi X^0_{\rm E}$ with $X^0_{\rm E}<0$ we insert $w_\pm=X^1\pm\mi\lvert X^0_{\rm E}\rvert$ into the waves and collect the two momenta $p$ and $-p$:
+		\begin{equation*}
+			\phi\,\lvert0\rangle=\int_0^\infty\frac{\dif p}{\sqrt{4\pi p}}\,\Bigl[\me^{\mi pX^1}\bigl(\me^{p\lvert X^0_{\rm E}\rvert}\,b_p+\me^{-p\lvert X^0_{\rm E}\rvert}\,a_p^\dagger\bigr)+\me^{-\mi pX^1}\bigl(\me^{p\lvert X^0_{\rm E}\rvert}\,a_p+\me^{-p\lvert X^0_{\rm E}\rvert}\,b_p^\dagger\bigr)\Bigr]\lvert0\rangle \:.
+		\end{equation*}
+		Each round bracket has the form of \eqref{ent.hh.5} with $\omega=p$. The sum over the energy eigenstates contains only the factors $\me^{-(E_n-E_0)\lvert X^0_{\rm E}\rvert}$ and does not grow for $X^0_{\rm E}\to-\infty$. The coefficient of $\me^{p\lvert X^0_{\rm E}\rvert}$ is therefore zero for each momentum, $b_p\lvert0\rangle=0$ and $a_p\lvert0\rangle=0$, and the other two terms are
+		\begin{equation*}
+			\phi\,\lvert0\rangle=\int_0^\infty\frac{\dif p}{\sqrt{4\pi p}}\,\bigl(a_p^\dagger\,\me^{\mi pw_+}+b_p^\dagger\,\me^{-\mi pw_-}\bigr)\lvert0\rangle \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The waves that are left decay in the half plane of the path integral, where ${\rm Im}\,w_+>0$ and ${\rm Im}\,w_-<0$. The integral over $p$ and its derivatives converge there, so $\phi\lvert0\rangle$ is analytic in this half plane. The waves that multiply $a_p$ and $b_p$ are $\me^{-\mi pV}$ and $\me^{-\mi pU}$, with $V=w_+$ and $U=-w_-$. They decay on the opposite side, and their superpositions with $p>0$ are analytic for ${\rm Im}\,V<0$ and ${\rm Im}\,U<0$. In this form the vacuum condition is usually stated for a black hole.\footnote{For the states of a black hole constructed in this way, with a massive vector field, see C. Prakash and R. Karmakar, Phys. Rev. D114 (2026) 065013, arXiv:2605.27047.}
+
+The fields near the horizon of a black hole live on the same plane. For $\tau=\mi t$ the first two terms of \eqref{bh.1.3} describe a plane with the proper distance $\rho$ from the horizon as the radius and $2\pi T\tau$ as the angle, and its Cartesian coordinates are
+\begin{equation}
+	X^1=\rho\cos2\pi T\tau \:, \qquad X^0_{\rm E}=\rho\sin2\pi T\tau \:. \label{ent.hh.1}
+\end{equation}
+If $\tau$ has the period $1/T$, the horizon $\rho=0$ is a point of this plane like any other. For any other period the space is a cone with the horizon at its tip, and a path integral over it is not the one of flat space. With the period $1/T$, the path integral over the half $X^0_{\rm E}<0$ of the Euclidean black hole defines the \textbf{Hartle--Hawking state} $\lvert{\rm HH}\rangle$.\footnote{J. B. Hartle and S. W. Hawking, Phys. Rev. D13 (1976) 2188, used a path integral over the paths of a particle and its analytic continuation in the complexified spacetime, and W. Israel, Phys. Lett. A57 (1976) 107, related the result to the thermofield formalism. For the definition by the path integral of the fields over half of the Euclidean space see R. Laflamme, Nucl. Phys. B324 (1989) 233, and T. Jacobson, Phys. Rev. D50 (1994) R6031.} It is a state of the fields on the line $X^0_{\rm E}=0$, which leads through the horizon from one outside region to the other (Figure~\ref{fig:ent.hh}(a) and (c)). Near the horizon the path integral is that of flat space. For a massless field that depends only on $X^0$ and $X^1$, with waves short compared with the size of the black hole, \eqref{ent.hh.6} therefore gives
+\begin{equation}
+	a_p\lvert{\rm HH}\rangle=b_p\lvert{\rm HH}\rangle=0 \qquad (p>0) \:. \label{ent.hh.3}
+\end{equation}
+The fields are in the vacuum of $w_+$ and $w_-$, and this is the vacuum that the falling observer of section~\hyperref[sec:bh.1]{\ref*{sec:bh.1}} finds.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.92\textwidth]{figure/fig_ent_hh.pdf}
+	\caption{The Hartle--Hawking state near the horizon. (a) The half plane $X^0_{\rm E}<0$ cut along lines of constant $X^0_{\rm E}$, which leaves the vacuum on the blue line. (b) The same half plane cut along rays of constant $\tau$, from one outside region to the other. (c) The blue line in the Lorentzian spacetime.}
+	\label{fig:ent.hh}
+\end{figure}
+
+An observer who stays outside uses the time $t$, and the imaginary time $\tau=\mi t$ is the angle in \eqref{ent.hh.1}. In this time the same half plane is swept by its rays (Figure~\ref{fig:ent.hh}(b)), from $\tau=-1/2T$, which is space in the second outside region, to $\tau=0$, which is space in the first. The evolution in $t$ is generated by the Hamiltonian $\mathcal H$ of one outside region, so the evolution from the one ray to the other is $\me^{-\mathcal H/2T}$. With the values $\phi_2$ and $\phi_1$ of the field on the two rays, the wave function of $\lvert{\rm HH}\rangle$ is, as in \eqref{ent.hh.4},
+\begin{equation}
+	\Psi(\phi_1,\phi_2)\propto\langle\phi_1\rvert\me^{-\mathcal H/2T}\lvert\phi_2\rangle=\sum_n\me^{-E_n/2T}\,\psi_n(\phi_1)\,\psi_n^*(\phi_2) \:, \label{ent.hh.2}
+\end{equation}
+where $E_n$ and $\psi_n$ now belong to $\mathcal H$. The evolution takes the finite imaginary time $1/2T$, so the excited states remain, and the result is the thermofield double state \eqref{15.6.1}. One state is thus the vacuum for the falling observer and a thermal state for the observer outside, who measures only $\phi_1$.
+
+The temperature came from the period of $\tau$, and the observer outside finds this period in every correlation function. To see this at any distance from the horizon, we continue $w_\pm=X^1\pm X^0=\rho\,\me^{\pm2\pi Tt}$ to the whole outside region. For a metric with $-G_{tt}=1/G_{rr}=f(r)$ we define $\sigma$ by $\dif\sigma=-\dif r/f$. The $(t,r)$ part of the metric is then $f\,(-\dif t^2+\dif\sigma^2)$, and the horizon is at $\sigma=\infty$. Near it $f\simeq4\pi T\,(r-r_{\rm h})$ by \eqref{bh.1.6}, so that $\rho\propto\me^{-2\pi T\sigma}$, and up to a constant factor $w_\pm$ become the \textbf{Kruskal coordinates}
+\begin{equation}
+	w_\pm=\me^{-2\pi T(\sigma\mp t)} \quad\text{(one side)} \:, \qquad w_\pm=-\me^{-2\pi T(\sigma\pm t)} \quad\text{(other side)} \:, \label{15.6.20}
+\end{equation}
+where $t$ increases towards the future on both sides. The shift $t\to t+\mi/T$ is a full turn of the angle. It leads back to the same point, and $w_\pm$ do not change. The period is therefore not a condition on $w_\pm$. It appears when a function that has one value at each point of the plane is written in terms of $t$. The correlation functions of $\lvert{\rm HH}\rangle$ are such functions. The path integral orders their operators in $\tau$, so the full turn of one operator also reverses its order with a second one, and this is the KMS condition \eqref{15.4.32}.
+
+The path integral selects one state, but the metric allows others, because the vacuum can be chosen separately for the outgoing and for the falling waves. In the Hartle--Hawking state both are in the vacuum of $w_\pm$, and the black hole is in equilibrium with its radiation. In the \textbf{Unruh state} only the outgoing waves are, and no radiation falls in.\footnote{W. G. Unruh, Phys. Rev. D14 (1976) 870.} It describes a black hole that has formed by collapse and evaporates, and it is not prepared by a Euclidean path integral of this kind. In the \textbf{Boulware state} both are in the vacuum of the time $t$, as outside a static star, and the energy density would diverge at a horizon.\footnote{D. G. Boulware, Phys. Rev. D11 (1975) 1404.}
+
+\subsection*{The Entropy of a Region}
+
+We can also separate two parts of one space. Let $A$ be a region of space at a fixed time, for example an interval or a ball, and $B$ the rest of space. If the gauge theory is in the state $\lvert\Psi\rangle$, every measurement in $A$ is described by the density matrix of $A$, and this matrix has an entropy,
+\begin{equation}
+	\rho_A=\operatorname{Tr}_B\lvert\Psi\rangle\langle\Psi\rvert \:, \qquad S_A=-\operatorname{Tr}\rho_A\ln\rho_A \:, \label{15.6.2}
+\end{equation}
+where $\operatorname{Tr}_B$ sums over the states of the fields in $B$.\footnote{In a gauge theory Gauss's law relates the fields on the two sides of the boundary of $A$, so the states of the whole are not products of states of $A$ and of $B$, and the trace needs a prescription at the edge. Different prescriptions change $S_A$ only by terms on this boundary: H. Casini, M. Huerta and J. A. Rosabal, Phys. Rev. D89 (2014) 085012.} The entropy $S_A$ is called the \textbf{entanglement entropy} of $A$. For the thermal state $-\ln\rho=(\mathcal H-F)/T$, and \eqref{15.6.2} is the usual entropy $(E-F)/T$.
+
+The smallest example is a pair of spins in the singlet state. If $A$ is the first spin, the state, its density matrix \eqref{15.6.2} and the entropy are
+\begin{equation*}
+	\lvert\Psi\rangle=\frac1{\sqrt2}\bigl(\lvert\uparrow\rangle\lvert\downarrow\rangle-\lvert\downarrow\rangle\lvert\uparrow\rangle\bigr) \:, \qquad \rho_A=\frac12\bigl(\lvert\uparrow\rangle\langle\uparrow\rvert+\lvert\downarrow\rangle\langle\downarrow\rvert\bigr) \:, \qquad S_A=-2\cdot\frac12\ln\frac12=\ln2 \:.
+\end{equation*}
+The state of the pair is known completely, and yet nothing is known about the first spin alone. Its entropy $\ln2$ is the largest that a system with two states can have. The second spin has the same entropy, and this holds for any two parts of a system in a pure state. With the states $\lvert a\rangle$ of $A$, $\lvert b\rangle$ of $B$ and the coefficients $\psi_{ab}$ as a matrix $\psi$, we expand the state and take the two traces as in \eqref{15.6.2},
+\begin{equation}
+	\lvert\Psi\rangle=\sum_{a,b}\psi_{ab}\,\lvert a\rangle\lvert b\rangle \quad\Longrightarrow\quad \rho_A=\psi\psi^\dagger \:, \quad \rho_B=(\psi^\dagger\psi)^T \quad\Longrightarrow\quad S_A=S_B \:, \label{15.6.3}
+\end{equation}
+since $\psi\psi^\dagger$ and $\psi^\dagger\psi$ have the same nonzero eigenvalues.
+
+In the vacuum this excludes an entropy proportional to the volume as in \eqref{15.4.9}, which would be finite for a ball and infinite for the rest of space. What $A$ and $B$ have in common is the surface between them, the \textbf{entangling surface}. Srednicki concluded that $S_A$ should be proportional to the area of the entangling surface, and he confirmed it numerically for a free scalar field.\footnote{M. Srednicki, Phys. Rev. Lett. 71 (1993) 666.} The correlations across this surface are strongest between points that are close to each other, so $S_A$ depends on the \textbf{UV cutoff} $\varepsilon$, the shortest distance in the theory, and in four dimensions $S_A\propto{\rm area}/\varepsilon^2$. This area belongs to the space of the gauge theory, whereas the area of a horizon belongs to a space with gravity and one more dimension.
+
+\subsection*{An Interval in Two Dimensions}
+
+In two dimensions the entangling surface consists of points only, and the entropy can be calculated from what we know about thermal states. Let $A$ be the interval $0<x<l$ of a line, for a conformal field theory with $c=\tilde c$ in its vacuum. With $u=x-t$ and $v=x+t$, the fields in $A$ at $t=0$ determine the fields at all points with $0<u,v<l$, because every signal through such a point also passes through $A$. A conformal transformation turns this region into a complete space with the coordinates $\hat u=\hat x-\hat t$ and $\hat v=\hat x+\hat t$,
+\begin{equation}
+	\me^{\hat u}=\frac u{l-u} \:, \qquad \me^{\hat v}=\frac v{l-v} \:, \qquad -\infty<\hat u,\hat v<\infty \:. \label{15.6.4}
+\end{equation}
+For an observer who uses the time $\hat t$ nothing exists outside $A$. An accelerated observer in flat space is in the same position and sees only one side of a horizon. In sections~\hyperref[sec:bh.1]{\ref*{sec:bh.1}} and~\hyperref[sec:bh.3]{\ref*{sec:bh.3}} the vacuum was a thermal state for such an observer, and an exponential function of this kind was the reason. Here the argument is the same. Since $u$ and $v$ do not change under $\hat u\to\hat u+2\pi\mi$ and $\hat v\to\hat v+2\pi\mi$, the correlation functions of the vacuum are periodic in imaginary time $\hat t$ with the period $2\pi$. The state $\rho_A$ is thus a thermal state for the time $\hat t$ with the temperature $1/2\pi$. Counting its entropy as that of a gas that fills the image of $A$, we find\footnote{C. Holzhey, F. Larsen and F. Wilczek, Nucl. Phys. B424 (1994) 443; P. Calabrese and J. Cardy, J. Stat. Mech. 0406 (2004) P06002.}
+\begin{equation}
+	S_A=\frac c3\,\ln\frac l\varepsilon \:. \label{15.6.5}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		At $t=0$ we have $\hat x=\ln[x/(l-x)]$, and the ends of the interval lie at $\hat x=\pm\infty$. There are no distances shorter than $\varepsilon$, so we keep only $\varepsilon<x<l-\varepsilon$. In the coordinate $\hat x$ this piece has the length
+		\begin{equation*}
+			\int\dif\hat x=2\ln\frac{l-\varepsilon}\varepsilon\simeq2\ln\frac l\varepsilon \:.
+		\end{equation*}
+		By \eqref{bh.3.18} the waves that move in one direction have the energy density $\pi cT^2/12$. The first law, integrated from $T=0$, gives their entropy density,
+		\begin{equation*}
+			\int_0^T\frac{\dif T'}{T'}\,\frac{\dif}{\dif T'}\Bigl(\frac{\pi c}{12}\,T'^2\Bigr)=\frac{\pi c}6\,T \:.
+		\end{equation*}
+		Multiplying this density at $T=1/2\pi$ by the length $2\ln(l/\varepsilon)$, once for each direction, we obtain
+		\begin{equation*}
+			S_A=2\cdot\frac{\pi c}6\cdot\frac1{2\pi}\cdot2\ln\frac l\varepsilon=\frac c3\,\ln\frac l\varepsilon \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent Writing the logarithm in \eqref{15.6.5} as an integral over distances shows where this entropy comes from,
+\begin{equation*}
+	S_A=2\cdot\frac c6\int_\varepsilon^l\frac{\dif s}s \:.
+\end{equation*}
+Each of the two ends contributes, and at each end the distances from $s$ to $2s$ contribute the same amount $(c/6)\ln2$ for every $s$ between $\varepsilon$ and $l$. In the vacuum of a conformal field theory no distance is special, so the fields on the two sides of an end are correlated at every scale in the same way. The theory itself enters only through $c$, which counts its fields.
+
+\subsection*{The Ryu--Takayanagi Surface}
+
+The same number has a meaning in $\mathrm{AdS}_3$. We write $L$ for its radius as in $\mathrm{AdS}_5$, which was called $\ell$ in section~\hyperref[sec:bh.3]{\ref*{sec:bh.3}}. By \eqref{bh.3.19} the metric and the central charge are
+\begin{equation*}
+	\dif s^2=\frac{L^2}{z^2}\,(-\dif t^2+\dif x^2+\dif z^2) \:, \qquad c=\frac{3L}{2G_3} \:,
+\end{equation*}
+and inserting this $c$ into \eqref{15.6.5} gives
+\begin{equation}
+	S_A=\frac1{4G_3}\cdot2L\ln\frac l\varepsilon \:. \label{15.6.6}
+\end{equation}
+In three dimensions a horizon is a curve, and the entropy of a black hole is the length of this curve in units of $4G_3$. If \eqref{15.6.6} has the same origin, there should be a curve of the length $2L\ln(l/\varepsilon)$ that belongs to the interval. There is one, the shortest curve at $t=0$ that joins the two ends of the interval (Figure~\ref{fig:15.6a}(a)).
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $x=\frac l2+r\cos\theta$ and $z=r\sin\theta$ the metric at $t=0$ is
+		\begin{equation*}
+			\dif s^2=\frac{L^2}{z^2}\,(\dif x^2+\dif z^2)=\frac{L^2}{\sin^2\theta}\Bigl(\dif\theta^2+\frac{\dif r^2}{r^2}\Bigr) \:.
+		\end{equation*}
+		The curve starts and ends at $r=l/2$. A change of $r$ in between only makes it longer, so the shortest curve is the semicircle $r=l/2$. It reaches the height $z=\varepsilon$ at the angle $\theta_0$ with $\sin\theta_0=2\varepsilon/l$. Integrating this metric along it, with $\dif r=0$, from $\theta_0$ to $\pi-\theta_0$ gives the length
+		\begin{equation*}
+			L\int_{\theta_0}^{\pi-\theta_0}\frac{\dif\theta}{\sin\theta}=2L\ln\cot\frac{\theta_0}2\simeq2L\ln\frac l\varepsilon \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The two calculations also agree piece by piece. In section~\hyperref[sec:15.D]{\ref*{sec:15.D}} the coordinate $z$ was the length scale of the field theory at the boundary. A piece of the curve at the height $z\ll l$ has the length $L\,\dif z/z$ and contributes $L\,\dif z/4G_3z=(c/6)\,\dif z/z$ to the entropy, as the correlations at the distance $s=z$ do.
+
+From this example and from the area law of black holes Ryu and Takayanagi conjectured in 2006 a formula for every dimension. If the gauge theory, from here on also called the \textbf{boundary theory}, is described by a classical and static spacetime, the bulk,\footnote{S. Ryu and T. Takayanagi, Phys. Rev. Lett. 96 (2006) 181602 and JHEP 08 (2006) 045.}
+\begin{equation}
+	S_A=\frac{{\rm area}(\gamma_A)}{4G_{\rm N}}=\frac{2\pi\,{\rm area}(\gamma_A)}{\kappa^2} \:, \label{15.6.7}
+\end{equation}
+where $\gamma_A$ is the surface of smallest area at fixed time that ends on the entangling surface of $A$, called the \textbf{Ryu--Takayanagi surface}, or RT surface. Like a horizon, $\gamma_A$ has one dimension less than space. The formula is the area law \eqref{15.4.8}, now for a surface that is chosen by the region and not by the gravitational field alone.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.86\textwidth]{figure/fig_15_6a.pdf}
+	\caption{Space at fixed time for a theory in two dimensions. (a) The RT surface $\gamma_A$ of an interval in the vacuum is a semicircle in the coordinates $x$ and $z$. (b) A black hole for a theory on a circle of the length $2\pi R$, with $2\pi RT=1.5$. Distances are distorted such that infinity is on the outer circle. The region $A$ is one third of the circle, and the horizon lies between $\gamma_A$ and $\gamma_B$.}
+	\label{fig:15.6a}
+\end{figure}
+
+If there is a horizon, the formula needs one more condition, the \textbf{homology condition}: $A$ and $\gamma_A$ together are the complete boundary of a part $W_A$ of space. This part is the \textbf{entanglement wedge} of $A$ at fixed time. The case in which $A$ is all of the space of one copy shows why the condition is needed. This region has no entangling surface, and the smallest surface without an edge would be no surface at all, with zero entropy. But behind the horizon space continues to the boundary of the second copy, so $W_A$ has to end at a surface between the two boundaries. The smallest one is the horizon, and \eqref{15.6.7} gives the entropy of the black hole.
+
+For a smaller region the homology condition excludes the space behind the horizon from $W_A$ as well, and Figure~\ref{fig:15.6a}(b) depicts the result. The surfaces $\gamma_A$ and $\gamma_B$ pass the horizon on different sides, so in general $S_A\neq S_B$. This is no contradiction to \eqref{15.6.3}, because one copy alone is not in a pure state. If $A$ is small, the RT surface of $B$ even consists of two pieces, $\gamma_A$ and the horizon, and $S_B$ exceeds $S_A$ by the entropy of the black hole. In the vacuum there is no horizon, and $\gamma_A=\gamma_B$.
+
+The horizon should also produce the thermal entropy of a large region. We take an interval of the length $l$ on an infinite line at the temperature $T$. Evaluating \eqref{15.6.7} for this interval in the black hole geometry gives
+\begin{equation}
+	S_A=\frac c3\,\ln\frac{\sinh\pi Tl}{\pi T\varepsilon}\simeq\begin{cases}\dfrac c3\,\ln\dfrac l\varepsilon & (l\ll1/T) \:,\\[2ex] \dfrac{\pi c}3\,Tl+\dfrac c3\,\ln\dfrac1{2\pi T\varepsilon} & (l\gg1/T) \:.\end{cases} \label{15.6.8}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		By \eqref{bh.3.17} with $T_{\rm L}=T_{\rm R}=T$ and $t=0$, the black hole has the metric $L^2(\dif w^2+\dif y^2)/y^2$ in the coordinates
+		\begin{equation*}
+			w=f^{1/2}\,\me^{2\pi Tx} \:, \qquad y=\frac{r_0}r\,\me^{2\pi Tx} \:, \qquad r_0=2\pi TL^2 \:.
+		\end{equation*}
+		The cutoff $z=L^2/r=\varepsilon$ gives $w\simeq\me^{2\pi Tx}$ and $y=2\pi T\varepsilon\,\me^{2\pi Tx}$ at the ends of the interval. The shortest curve is again a semicircle. Its ends now have different heights $y_1$ and $y_2$. Adding the contributions $L\ln(\Delta w/y)$ of the two ends, with $\Delta w$ the horizontal distance between them, gives its length
+		\begin{equation*}
+			L\ln\frac{\Delta w}{y_1}+L\ln\frac{\Delta w}{y_2}=L\ln\frac{(\me^{2\pi Tl}-1)^2}{(2\pi T\varepsilon)^2\,\me^{2\pi Tl}}=2L\ln\frac{\sinh\pi Tl}{\pi T\varepsilon} \:.
+		\end{equation*}
+		Inserting this length into \eqref{15.6.7} and using $L/4G_3=c/6$, we obtain
+		\begin{equation*}
+			S_A=\frac c6\cdot2\ln\frac{\sinh\pi Tl}{\pi T\varepsilon}=\frac c3\,\ln\frac{\sinh\pi Tl}{\pi T\varepsilon} \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent For a short interval the temperature plays no role. For a long one the first term is the entropy of the gas in the volume $l$, with the density $\pi cT/6$ for each direction, and the second term belongs to the two ends. The curve $\gamma_A$ shows the same two contributions. Over most of its length it follows the horizon, whose area is the thermal entropy, and at both ends it rises to the boundary. The field theory gives \eqref{15.6.8} as well, because at the boundary the change of coordinates is the conformal transformation $w=\me^{2\pi Tx}$, which makes a thermal state from the vacuum.
+
+\subsection*{Why an Area}
+
+For a black hole the area law follows from the action and its dependence on the period $1/T$ of imaginary time. A region has no temperature that could be varied. What takes its place is the power $n$ of the density matrix, and Lewkowycz and Maldacena showed how the bulk theory describes it.\footnote{A. Lewkowycz and J. Maldacena, JHEP 08 (2013) 090.} For $\rho=\me^{-\mathcal H/T}/Z$ the power $\rho^n$ belongs to the period $n/T$, and for any density matrix, differentiating $\operatorname{Tr}\rho_A^n$ at $n=1$, where $\operatorname{Tr}\rho_A=1$, gives
+\begin{equation}
+	S_A=-\frac{\partial}{\partial n}\ln\operatorname{Tr}\rho_A^n\,\Big|_{n=1} \:, \qquad \operatorname{Tr}\rho_A^n=\frac{Z_n}{Z_1^n} \:. \label{15.6.9}
+\end{equation}
+Computing $S_A$ in this way, from integer $n$ continued to $n=1$, is called the \textbf{replica trick}, since the $n$ copies of the system are its replicas. Here $Z_n$ is a path integral that is easiest to describe for $n=2$. By \eqref{ent.hh.4} the path integral over the imaginary times $\tau<0$ prepares the vacuum $\lvert\Psi\rangle$, and that over $\tau>0$ prepares $\langle\Psi\rvert$. The trace over $B$ joins the two halves along $B$ and leaves a cut along $A$, whose two sides are the two indices of $\rho_A$. For $\operatorname{Tr}\rho_A^2$ we take two copies of this space with a cut and join each side of the first cut to the opposite side of the second. A path around the entangling surface then runs through both copies before it closes, so the angle around this surface is $4\pi$. With $n$ copies it is $2\pi n$, and $Z_n$ is the partition function of the gauge theory on this space.
+
+For $N\to\infty$ and $\lambda\gg1$ the correspondence gives $Z_n=\me^{-I_n}$, where $I_n$ is the action of the classical solution whose boundary is the space with $n$ copies, a \textbf{saddle} of the gravity path integral. The copies are equivalent, and the solution should not change when each of them is replaced by the next, which is the \textbf{replica symmetry} $\mathbb Z_n$. We identify the points that this symmetry relates. The new space has the same boundary as the solution for $n=1$, but in the bulk there is a surface $\gamma$, the set of the fixed points of the replica symmetry, around which the angle is only $2\pi/n$. The space is a cone there, like a black hole with the wrong period of $\tau$. Expanding about $n=1$, where only the tip of the cone changes the action, and using \eqref{15.6.9}, we find that its contribution is an area,
+\begin{equation}
+	I_n=n\,I_1+(n-1)\,\frac{{\rm area}(\gamma)}{4G_{\rm N}}+O\bigl((n-1)^2\bigr) \quad\Longrightarrow\quad S_A=\frac{{\rm area}(\gamma)}{4G_{\rm N}} \:. \label{15.6.10}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The solution with $n$ copies is smooth. Its action is therefore $I_n=n\,I'$, where $I'$ is the action of the space with the cone without a contribution from the tip. We round off the tip as in the box after \eqref{bh.1.7}. The angle is $2\pi/n$ in place of $2\pi\beta/\beta_{\rm h}$, so the curvature of the rounded tip adds
+		\begin{equation*}
+			-\frac1{16\pi G_{\rm N}}\cdot4\pi\Bigl(1-\frac1n\Bigr)\,{\rm area}(\gamma)=-\Bigl(1-\frac1n\Bigr)\frac{{\rm area}(\gamma)}{4G_{\rm N}} \:.
+		\end{equation*}
+		The rounded space has the same boundary as the solution for $n=1$ and differs from it by terms of order $n-1$. At a solution the action is stationary, so the action of the rounded space is
+		\begin{equation*}
+			I'-\Bigl(1-\frac1n\Bigr)\frac{{\rm area}(\gamma)}{4G_{\rm N}}=I_1+O\bigl((n-1)^2\bigr) \:.
+		\end{equation*}
+		We solve for $I'$ and insert it in $I_n=n\,I'$,
+		\begin{equation*}
+			I_n=n\,I_1+(n-1)\,\frac{{\rm area}(\gamma)}{4G_{\rm N}}+O\bigl((n-1)^2\bigr) \:.
+		\end{equation*}
+		Since $\ln\operatorname{Tr}\rho_A^n=-(I_n-n\,I_1)$, the first relation in \eqref{15.6.9} gives
+		\begin{equation*}
+			S_A=\frac{\partial}{\partial n}\,(I_n-n\,I_1)\,\Big|_{n=1}=\frac{{\rm area}(\gamma)}{4G_{\rm N}} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent If $A$ is the whole space at the temperature $T$, this is the calculation of section~\hyperref[sec:15.4]{\ref*{sec:15.4}}. The $n$ copies then form one circle of the length $n/T$. The solution is the black hole with the temperature $T/n$. Inserting its action, the free energy over this temperature, into \eqref{15.6.9}, we find
+\begin{equation*}
+	I_n=\frac nT\,F\Bigl(\frac Tn\Bigr) \quad\Longrightarrow\quad S=\frac{\partial}{\partial n}\,(I_n-n\,I_1)\,\Big|_{n=1}=-\frac{\partial F}{\partial T} \:.
+\end{equation*}
+
+The position of $\gamma$ follows from the field equations, which a cone does not solve without a source. With the angle $2\pi/n$ the source is a \textbf{cosmic brane} on $\gamma$ with the tension $(1-1/n)/4G_{\rm N}$, just as a cosmic string in four dimensions reduces the angle around it. For $n\to1$ the cosmic brane is so light that it does not change the space. Its own action $(1-1/n)\,{\rm area}(\gamma)/4G_{\rm N}$ has to be stationary, so $\gamma$ is a surface of extremal area. If there are several such surfaces, each contributes to $Z_n$ with $\me^{-(n-1)\,{\rm area}(\gamma)/4G_{\rm N}}$, and for $n>1$ the smallest area dominates.
+
+The argument assumes that the replica symmetry of the boundary is also a symmetry of the solution, and that $Z_n$ can be continued from the integers to values close to 1. With these two assumptions \eqref{15.6.7} follows from the correspondence for static spacetimes, for $\lambda\gg1$ and at leading order in $1/N$. In a spacetime that changes with time no choice of space at fixed time is preferred. A smallest area does not exist there either, because a surface that runs back and forth in nearly light-like directions has almost no area. Hubeny, Rangamani and Takayanagi proposed for this case the \textbf{extremal surface}, whose area is stationary in spacetime, now called the HRT surface, and the replica trick has been extended to it.\footnote{V. E. Hubeny, M. Rangamani and T. Takayanagi, JHEP 07 (2007) 062; X. Dong, A. Lewkowycz and M. Rangamani, JHEP 11 (2016) 028.}
+
+In four dimensions the area of $\gamma_A$ has to contain Srednicki's area of the entangling surface. Let $A$ be a ball of radius $R$ in the vacuum of the $\mathcal N=4$ theory. The surface $\gamma_A$ in $\mathrm{AdS}_5$ is the hemisphere $x^ix^i+z^2=R^2$. Inserting its area into \eqref{15.6.7}, with $\kappa_5^2$ from \eqref{15.4.15}, gives
+\begin{equation}
+	S_A=\frac{2\pi\,{\rm area}(\gamma_A)}{\kappa_5^2}=N^2\Bigl[\frac{R^2}{\varepsilon^2}-\ln\frac{2R}\varepsilon-\frac12+\dots\Bigr] \:. \label{15.6.11}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With a unit vector $n^i$ we write $x^i=r\,n^i\cos\theta$ and $z=r\sin\theta$, where $0<\theta\le\pi/2$. In these coordinates the metric at fixed time is
+		\begin{equation*}
+			\dif s^2=\frac{L^2}{z^2}\,(\dif x^i\dif x^i+\dif z^2)=\frac{L^2}{\sin^2\theta}\Bigl(\dif\theta^2+\cos^2\theta\,\dif\Omega_2^2+\frac{\dif r^2}{r^2}\Bigr) \:.
+		\end{equation*}
+		As for the interval, a change of $r$ along the surface only increases the area, so the smallest surface is $r=R$. It starts at $z=\varepsilon$ with $\sin\theta_0=\varepsilon/R$. Integrating the area element of this metric at $r=R$ over the two-sphere and from $\theta_0$ to $\pi/2$, we find
+		\begin{align*}
+			{\rm area}(\gamma_A)&=4\pi L^3\int_{\theta_0}^{\pi/2}\dif\theta\,\frac{\cos^2\theta}{\sin^3\theta}=2\pi L^3\Bigl[\frac{\cos\theta_0}{\sin^2\theta_0}-\ln\cot\frac{\theta_0}2\Bigr]\\
+			&=2\pi L^3\Bigl[\frac{R^2}{\varepsilon^2}-\ln\frac{2R}\varepsilon-\frac12+\dots\Bigr] \:.
+		\end{align*}
+		Multiplying by $2\pi/\kappa_5^2=N^2/2\pi L^3$, as in \eqref{15.6.7}, gives
+		\begin{equation*}
+			S_A=N^2\Bigl[\frac{R^2}{\varepsilon^2}-\ln\frac{2R}\varepsilon-\frac12+\dots\Bigr] \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The first term is $N^2\cdot4\pi R^2/4\pi\varepsilon^2$, the area of the entangling surface, the sphere around the ball, in units of the cutoff, for about $N^2$ fields. It comes from the part of $\gamma_A$ close to the boundary, at $z\sim\varepsilon$, and thus from the shortest correlations across this surface. If we replace $\varepsilon$ by $b\varepsilon$, this term and the constant change, but the coefficient of $\ln R$ remains $-N^2$. It is the only number in \eqref{15.6.11} that depends on the theory and not on the cutoff.
+
+For a ball in any conformal field theory in four dimensions the coefficient of the logarithm is $-4a$. Here $a$ is the coefficient of the Euler density in the trace of the stress tensor in curved space, normalized to $a=1/360$ for a real scalar field.\footnote{S. N. Solodukhin, Phys. Lett. B665 (2008) 305; H. Casini, M. Huerta and R. C. Myers, JHEP 05 (2011) 036.} The central charge $c$ has the same role in two dimensions, where the trace is \eqref{3.4.15}. The $\mathcal N=4$ theory has $N^2-1$ copies of six real scalars, of four Weyl spinors with $a=11/720$ and of a vector with $a=62/360$. Together they give $a=(N^2-1)/4$, and $-4a$ is the $-N^2$ of \eqref{15.6.11} for large $N$. Supersymmetry does not allow $a$ to depend on $\lambda$, and the logarithm therefore has the same coefficient at weak coupling.\footnote{A free Maxwell field without charges is an exception to the rule $-4a$. The coefficient has this value when the field couples to charges, however heavy they are: H. Casini, M. Huerta, J. M. Mag\'an and D. Pontello, Phys. Rev. D101 (2020) 065020.} The entropy \eqref{15.4.9} of the thermal state is not protected in this way and changes with $\lambda$.
+
+\subsection*{Entanglement Wedge Reconstruction}
+
+A formula for the entropy of a region has to respect the inequalities that hold for all density matrices. One of them concerns three regions $A$, $B$ and $C$ without common points, where $B$ is no longer the rest of space. With $AB$ for the region that consists of $A$ and $B$,
+\begin{equation}
+	S_{AB}+S_{BC}\ge S_{ABC}+S_B \:. \label{15.6.12}
+\end{equation}
+This is \textbf{strong subadditivity}. The combination $S_A+S_B-S_{AB}$ is zero if $\rho_{AB}$ is a product of $\rho_A$ and $\rho_B$, and it measures the correlations between $A$ and $B$. By \eqref{15.6.12} the correlations of $A$ with $B$ and $C$ together are at least as strong as those with $B$ alone. The proof for density matrices is difficult and was found by Lieb and Ruskai in 1973, but for surfaces it takes one line.\footnote{E. H. Lieb and M. B. Ruskai, J. Math. Phys. 14 (1973) 1938; M. Headrick and T. Takayanagi, Phys. Rev. D76 (2007) 106013.}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.94\textwidth]{figure/fig_15_6b.pdf}
+	\caption{Strong subadditivity for three adjacent intervals in the vacuum. (a) The RT surfaces of $AB$ and of $BC$. (b) The same curves, now colored as the boundary of the union of $W_{AB}$ and $W_{BC}$ (blue) and of their intersection (red). The first ends on the entangling surface of $ABC$ and the second on that of $B$, so they are not shorter than the RT surfaces of these regions (dashed).}
+	\label{fig:15.6b}
+\end{figure}
+
+The entanglement wedges $W_{AB}$ and $W_{BC}$ in Figure~\ref{fig:15.6b}(a) overlap. Their union contains the region $ABC$ of the boundary and their intersection the region $B$. We cut $\gamma_{AB}$ and $\gamma_{BC}$ where they cross and assemble the pieces into two new surfaces, $\gamma_\cup$ around the union and $\gamma_\cap$ around the intersection. Adding up the pieces before and after the cut, we find
+\begin{equation*}
+	{\rm area}(\gamma_{AB})+{\rm area}(\gamma_{BC})={\rm area}(\gamma_\cup)+{\rm area}(\gamma_\cap)\ge{\rm area}(\gamma_{ABC})+{\rm area}(\gamma_B) \:,
+\end{equation*}
+because $\gamma_\cup$ and $\gamma_\cap$ end on the entangling surfaces of $ABC$ and $B$ but are in general not their RT surfaces. For three adjacent intervals of the lengths $l_A$, $l_B$ and $l_C$ in the vacuum, \eqref{15.6.5} turns \eqref{15.6.12} into
+\begin{equation*}
+	(l_A+l_B)(l_B+l_C)-(l_A+l_B+l_C)\,l_B=l_Al_C\ge0 \:.
+\end{equation*}
+
+The proof uses the entanglement wedges and not only the RT surfaces, which suggests that the whole of $W_A$ belongs to $A$. The area in \eqref{15.6.7} cannot show this. At order $N^2$ it is the same for two states that differ only by a few particles in the bulk. At the next order, $N^0$, the replica trick includes the fluctuations of the fields around the classical solution, and with them Faulkner, Lewkowycz and Maldacena obtained\footnote{T. Faulkner, A. Lewkowycz and J. Maldacena, JHEP 11 (2013) 074.}
+\begin{equation}
+	S_A=\frac{{\rm area}(\gamma_A)}{4G_{\rm N}}+S_{W_A}+\dots \:, \label{15.6.13}
+\end{equation}
+where $S_{W_A}$ is the entanglement entropy of the bulk fields in the entanglement wedge $W_A$. The dots are further terms of order $N^0$ on $\gamma_A$ itself, such as the change of its area by the quantum fluctuations. Measurements in $A$ can therefore detect a particle in $W_A$, while one beyond $\gamma_A$ reaches $A$ only through its gravitational field. At this order, two states with the same density matrix of the fields in $W_A$ also have the same density matrix $\rho_A$.\footnote{D. L. Jafferis, A. Lewkowycz, J. Maldacena and S. J. Suh, JHEP 06 (2016) 004.}
+
+This determines which fields the operators in $A$ can describe, a statement called \textbf{entanglement wedge reconstruction}.\footnote{X. Dong, D. Harlow and A. C. Wall, Phys. Rev. Lett. 117 (2016) 021601. Beyond order $N^0$ the argument assumes that \eqref{15.6.13} holds for the surface that makes its right-hand side stationary.} We consider the vacuum and states with a few particles on the same geometry, where the space beyond $\gamma_A$ is $W_B$. Let $\phi$ be a hermitian operator made of the fields in $W_B$, including the gravitational field of the particles that it creates, and $X_A$ any operator of the gauge theory in $A$. The transformation $\me^{\mi\alpha\phi}$ changes nothing in $W_A$, so it does not change $\rho_A$ either. Equating the expectation values of $X_A$ before and after the transformation, and differentiating at $\alpha=0$, gives
+\begin{equation*}
+	\langle\me^{-\mi\alpha\phi}\,X_A\,\me^{\mi\alpha\phi}\rangle=\langle X_A\rangle \quad\Longrightarrow\quad \langle[\phi,X_A]\rangle=0 \:.
+\end{equation*}
+In these states and to this order in $1/N$, a field beyond $\gamma_A$ thus commutes with all operators in $A$. With $A$ and $B$ exchanged, a field in $W_A$ commutes with all operators in $B$. For two spins, a matrix that commutes with $\sigma^1,\sigma^2,\sigma^3$ of the second spin acts only on the first, and in the same way a field in $W_A$ can be written in terms of the operators in $A$. In section~\hyperref[sec:19.2]{\ref*{sec:19.2}} we use both properties to show that string theory on AdS space has no global symmetries.
+
+\section{An Evaporating Black Hole} \label{sec:ent.2}
+
+The second term in \eqref{15.6.13} does not have to be small. It becomes as large as the first if the fields in $W_A$ are entangled with many quanta outside, and the radiation of a black hole consists of such quanta. We take the black hole in $\mathrm{AdS}_3$ of section~\hyperref[sec:bh.3]{\ref*{sec:bh.3}} with $T_{\rm L}=T_{\rm R}=T$ and a circle $x$ of the length $2\pi R$. For each of the two directions of motion the energy density is $\pi cT^2/12$ by \eqref{bh.3.18}, and the entropy density is $\pi cT/6$. Multiplying both densities by the length $2\pi R$, for the two directions together, we find for the black hole
+\begin{equation}
+	M=\frac{\pi^2}3\,cRT^2 \:, \qquad S_{\rm BH}=\frac{2\pi^2}3\,cRT \:, \qquad \dif M=T\,\dif S_{\rm BH} \:. \label{15.6.14}
+\end{equation}
+In AdS space it does not evaporate, because its radiation is reflected at the boundary and falls back. We let the radiation escape and attach a half line to the boundary, on which the waves continue and run away to infinity. This half line, on which there is no gravity, is called the \textbf{bath}. The radiation is to consist of massless fields that depend only on $t$ and $r$. Their central charge $c'$ is large, so that we can neglect the fluctuations of the metric against their entropy, but $c'\ll c$, so that the metric changes slowly.
+
+In Hawking's calculation the bath receives thermal radiation of the temperature $T$, which moves in one direction with the speed of light. Per unit time it carries away the energy $\pi c'T^2/12$ and the entropy $\pi c'T/6$. Equating the loss of the mass to this energy and using $\dif M=T\,\dif S_{\rm BH}$ from \eqref{15.6.14}, we obtain
+\begin{equation}
+	\frac{\dif S_{\rm BH}}{\dif t}=\frac1T\,\frac{\dif M}{\dif t}=-\frac{\pi c'T}{12}=-\frac12\,\frac{\dif S_{\rm rad}}{\dif t} \:. \label{15.6.15}
+\end{equation}
+The radiation gains twice the entropy that the black hole loses. Expressing $T$ in \eqref{15.6.15} through $S_{\rm BH}$ with \eqref{15.6.14} and integrating from $S_{\rm BH}=S_0$ at $t=0$, we find, with the evaporation rate $\Gamma$,
+\begin{equation}
+	S_{\rm BH}=S_0\,\me^{-\Gamma t} \:, \qquad S_{\rm rad}=2\,(S_0-S_{\rm BH}) \:, \qquad \Gamma=\frac{c'}{8\pi cR} \:. \label{15.6.16}
+\end{equation}
+
+If the black hole was formed from a pure state and evolves unitarily, the gauge theory and the radiation are together in a pure state. By \eqref{15.6.3} $S_{\rm rad}$ is then also the entropy of the gauge theory, which has only about $\me^{S_{\rm BH}}$ states at this energy, so $S_{\rm rad}\le S_{\rm BH}$. The entropy in \eqref{15.6.16} reaches this bound when
+\begin{equation*}
+	2\,(S_0-S_{\rm BH})=S_{\rm BH} \quad\Longrightarrow\quad S_{\rm BH}=\frac23\,S_0 \:, \qquad t=\frac{\ln\frac32}\Gamma=\frac{0.41}\Gamma \:.
+\end{equation*}
+At this time the black hole still has $\frac49$ of its energy, and the curvature at its horizon is as small as at the beginning.\footnote{A black hole in four flat dimensions that emits photons and gravitons is similar. The radiation gains 1.48 times the entropy that the black hole loses, and the bound is reached after 54\% of the lifetime, with $S_{\rm BH}=0.60\,S_0$: D. N. Page, JCAP 09 (2013) 028.} The metric is still classical there, and yet a unitary evolution requires that $S_{\rm rad}$ decreases from here on.
+
+The bound does not yet say how large $S_{\rm rad}$ is. This depends on the state, as two spins show. Let the first spin be the radiation and the second the black hole. We take a state with one angle $\theta$ and trace over the black hole,
+\begin{equation*}
+	\lvert\Psi\rangle=\cos\theta\,\lvert\uparrow\rangle\lvert\uparrow\rangle+\sin\theta\,\lvert\downarrow\rangle\lvert\downarrow\rangle \quad\Longrightarrow\quad \rho_{\rm rad}=\begin{pmatrix}\cos^2\theta&0\\0&\sin^2\theta\end{pmatrix} \:, \qquad \operatorname{Tr}\rho_{\rm rad}^2=\cos^4\theta+\sin^4\theta \:.
+\end{equation*}
+For $\theta=0$ the state is a product. Then $\operatorname{Tr}\rho_{\rm rad}^2=1$, and the entropy is zero. For $\theta=\pi/4$ both eigenvalues are $\frac12$, the trace has its smallest value $\frac12$ and the entropy its largest value $\ln2$. The trace of $\rho^2$ thus measures the entanglement as the entropy does, but without a logarithm, and it is easier to average over many states.
+
+Page asked for the entropy in a typical state.\footnote{D. N. Page, Phys. Rev. Lett. 71 (1993) 1291. The average \eqref{ent.2.1} was found earlier by E. Lubkin, J. Math. Phys. 19 (1978) 1028.} Let the radiation have $k$ states $\lvert i\rangle$ and the black hole $d$ states $\lvert a\rangle$. We expand the state as in \eqref{15.6.3} and trace over the black hole,
+\begin{equation*}
+	\lvert\Psi\rangle=\sum_{i=1}^k\sum_{a=1}^d\psi_{ia}\,\lvert i\rangle\lvert a\rangle \:, \qquad \sum_{i,a}\lvert\psi_{ia}\rvert^2=1 \:, \qquad (\rho_{\rm rad})_{ij}=\sum_a\psi_{ia}\psi^*_{ja} \:.
+\end{equation*}
+We draw the $kd$ numbers $\psi_{ia}$ at random such that all normalized states are equally probable. Such a state is called a \textbf{Haar-random state}, and the average over these states the Haar average. The averages then do not change under any unitary transformation of the $kd$ components, and together with the normalization this determines them,
+\begin{gather*}
+	\langle\psi_{ia}\psi^*_{jb}\rangle=\frac{\delta_{ij}\delta_{ab}}{kd} \:, \qquad \langle\psi_{ia}\psi^*_{jb}\,\psi_{lc}\psi^*_{me}\rangle=\frac{\delta_{ij}\delta_{ab}\,\delta_{lm}\delta_{ce}+\delta_{im}\delta_{ae}\,\delta_{lj}\delta_{cb}}{kd\,(kd+1)} \:.
+\end{gather*}
+By the first average $\langle\rho_{\rm rad}\rangle_{ij}=\delta_{ij}/k$, so on average the radiation is in each of its states with the same probability. Contracting the indices of the second average as in $\operatorname{Tr}\rho_{\rm rad}^2$ shows how far a single state is from this one,
+\begin{equation}
+	\langle\operatorname{Tr}\rho_{\rm rad}^2\rangle=\frac{k+d}{kd+1} \:. \label{ent.2.1}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We write $\Psi_\alpha=\psi_{ia}$ with one index $\alpha=(i,a)$ that takes $kd$ values. The average $\langle\Psi_\alpha\Psi^*_\beta\rangle$ commutes with every unitary matrix $U$, because $\Psi\to U\Psi$ does not change it. It is therefore proportional to $\delta_{\alpha\beta}$, and $\sum_\alpha\lvert\Psi_\alpha\rvert^2=1$ gives the factor $1/kd$.
+
+		In the average of four components the phases $\Psi_\alpha\to\me^{\mi\varphi_\alpha}\Psi_\alpha$ cancel only if the indices of the two $\Psi^*$ are those of the two $\Psi$. There are two ways to pair them, and they have the same coefficient because $\Psi_\alpha$ and $\Psi_\gamma$ can be exchanged,
+		\begin{equation*}
+			\langle\Psi_\alpha\Psi^*_\beta\,\Psi_\gamma\Psi^*_\delta\rangle=C\,(\delta_{\alpha\beta}\delta_{\gamma\delta}+\delta_{\alpha\delta}\delta_{\gamma\beta}) \:.
+		\end{equation*}
+		We set $\delta=\gamma$ and sum over $\gamma$,
+		\begin{equation*}
+			\langle\Psi_\alpha\Psi^*_\beta\rangle=C\,(kd+1)\,\delta_{\alpha\beta}=\frac{\delta_{\alpha\beta}}{kd} \quad\Longrightarrow\quad C=\frac1{kd\,(kd+1)} \:.
+		\end{equation*}
+		The trace contains the indices $\alpha=(i,a)$, $\beta=(j,a)$, $\gamma=(j,b)$ and $\delta=(i,b)$,
+		\begin{align*}
+			\langle\operatorname{Tr}\rho_{\rm rad}^2\rangle&=\sum_{i,j,a,b}\langle\psi_{ia}\psi^*_{ja}\,\psi_{jb}\psi^*_{ib}\rangle\\
+			&=C\,\Bigl[\underbrace{\sum_{i,j}\delta_{ij}\delta_{ji}\sum_{a,b}\delta_{aa}\delta_{bb}}_{\mathclap{k\,d^2}}+\underbrace{\sum_{i,j}\delta_{ii}\delta_{jj}\sum_{a,b}\delta_{ab}\delta_{ba}}_{\mathclap{k^2\,d}}\Bigr]=\frac{kd\,(k+d)}{kd\,(kd+1)}=\frac{k+d}{kd+1} \:. \qedhere
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent For two spins the average is $\frac45$. If the black hole has many more states than the radiation, $d\gg k$, the average approaches $1/k$. This is the smallest possible value, and only $\rho_{\rm rad}=\mathbf 1/k$ has it. In nearly every state the density matrix of the radiation is then close to $\mathbf 1/k$. Expanding the entropy about this matrix and using \eqref{ent.2.1}, we find that it is close to the largest one,
+\begin{equation}
+	\langle S_{\rm rad}\rangle\simeq\ln k-\frac k{2d} \qquad(1\ll k\le d) \:. \label{ent.2.2}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For $k\ll d$ the eigenvalues of $\rho_{\rm rad}$ are $p_i=1/k+\delta_i$ with small $\delta_i$, and $\sum_i\delta_i=0$. We expand
+		\begin{equation*}
+			-p_i\ln p_i=\frac{\ln k}k+(\ln k-1)\,\delta_i-\frac k2\,\delta_i^2+\dots \quad\Longrightarrow\quad S_{\rm rad}=\ln k-\frac k2\sum_i\delta_i^2+\dots
+		\end{equation*}
+		Since $\sum_i\delta_i^2=\operatorname{Tr}\rho_{\rm rad}^2-1/k$, inserting \eqref{ent.2.1} gives
+		\begin{equation*}
+			\Bigl\langle\sum_i\delta_i^2\Bigr\rangle=\langle\operatorname{Tr}\rho_{\rm rad}^2\rangle-\frac1k=\frac{k+d}{kd+1}-\frac1k=\frac{k^2-1}{k\,(kd+1)}\simeq\frac1d \:,
+		\end{equation*}
+		and we put this average into the expansion of $S_{\rm rad}$,
+		\begin{equation*}
+			\langle S_{\rm rad}\rangle\simeq\ln k-\frac k2\cdot\frac1d=\ln k-\frac k{2d} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent This expansion requires $k\ll d$. Page also gave the average for all $k\le d$,\footnote{He inferred the sum from special cases, and S. Sen, Phys. Rev. Lett. 77 (1996) 1, proved it.}
+\begin{equation*}
+	\langle S_{\rm rad}\rangle=\sum_{q=d+1}^{kd}\frac1q-\frac{k-1}{2d} \:.
+\end{equation*}
+For large $k$ and $d$ the sum is $\ln kd-\ln d=\ln k$, so \eqref{ent.2.2} holds up to $k=d$. For two spins the average is $\frac13$, about half of $\ln2$.
+
+A black hole that evaporates is not in a state drawn at random. We assume that its evolution mixes the states of a given energy so well that the state of the black hole and its radiation is typical in the sense of this average. The numbers of states follow from \eqref{15.6.16}, with $\ln k=2\,(S_0-S_{\rm BH})$ for the radiation and $\ln d=S_{\rm BH}$ for the black hole. For $k>d$ the two exchange their roles, because $S_{\rm rad}$ is also the entropy of the black hole. Using \eqref{ent.2.2} with the smaller of the two numbers in the place of $k$ and the larger in the place of $d$, we obtain
+\begin{equation}
+	S_{\rm rad}\simeq\min\,(\ln k\:,\;\ln d)-\frac12\,\me^{-\lvert\ln k-\ln d\rvert} \:. \label{ent.2.3}
+\end{equation}
+This is the \textbf{Page curve}. At first $S_{\rm rad}$ grows as Hawking calculated. The radiation alone then differs from a completely mixed state only by the last term, so it contains almost no information. After the crossing $S_{\rm rad}$ follows the entropy of the black hole and decreases to zero with it.
+
+The turn between the two parts is sharp. Even at $k=d$ the entropy is only $\frac12$ smaller than $\ln k$, and $\ln k-\ln d$ grows at the rate $3\Gamma S_{\rm BH}=\pi c'T/4$. The last term therefore matters only for a time of about $4/\pi c'T$, in which the radiation gains less than one unit of entropy. In thermal radiation the states are not equally probable, and the logarithm of their probability has the variance $T\,\dif S/\dif T=\ln k$. This spreads the turn over entropies of the order $(\ln k)^{1/2}$, which is still small compared with $S_{\rm BH}$.
+
+\subsection*{The Entropy from the Geometry}
+
+About the black hole, Page's argument uses only the number of its states and the assumption that they are mixed. If the bulk theory is unitary, the decrease of $S_{\rm rad}$ should follow from the geometry as well. The entropy of the gauge theory can be calculated in the bulk, with \eqref{15.6.13} for the region $A$ that is all of its space. Since both terms are now large, their sum, the \textbf{generalized entropy} $S_{\rm gen}$, decides where the surface is. Engelhardt and Wall proposed\footnote{N. Engelhardt and A. C. Wall, JHEP 01 (2015) 073.}
+\begin{equation}
+	S_A=\min_\gamma\,\Bigl[\frac{{\rm area}(\gamma)}{4G_{\rm N}}+S_W(\gamma)\Bigr] \:, \label{15.6.17}
+\end{equation}
+where $W$ is the part of space between $A$ and $\gamma$, and the minimum is taken over the surfaces at which $S_{\rm gen}$, the expression in the bracket, is stationary. Such a surface is called a \textbf{quantum extremal surface} (QES), and for the minimal one $W$ is the entanglement wedge of $A$. The reason for \eqref{15.6.17} is the one given after \eqref{15.6.10}. In the replica trick \eqref{15.6.9}, the cosmic brane on $\gamma$ has the action $(n-1)\,{\rm area}(\gamma)/4G_{\rm N}$ for $n\to1$, and the fields in $W$ contribute $-\ln\operatorname{Tr}\rho_W^n\simeq(n-1)\,S_W$. The position of the cosmic brane makes the whole action stationary. It is also possible that there is no QES, and then $W$ is all of the space inside.
+
+While the black hole evaporates, its metric depends on time. This complication is absent in an example of Almheiri, Mahajan and Maldacena.\footnote{A. Almheiri, R. Mahajan and J. Maldacena, arXiv:1910.11077. Gravity has only two dimensions there. The metric of that theory is the $(t,r)$ part of \eqref{bh.3.16}, and its scalar field is the radius $r$, up to a factor and a constant.} We take the thermofield double state \eqref{15.6.1} with its two-sided black hole, attach a bath to each copy and fill both baths with radiation of the temperature $T$. As much energy falls into the black hole as comes out, and the metric remains \eqref{bh.3.16}. The entropy $S_{\rm rad}$ of the two baths increases nevertheless, because the quanta that come out are not correlated with those that fell in. It cannot exceed $2S_{\rm BH}$, the largest entropy of the two copies.
+
+For fields that depend only on $t$ and $r$ we need two properties of the metric. Changing in the $(t,r)$ part of \eqref{bh.3.16} from $r$ to the coordinate $\sigma$ of \eqref{15.6.20}, with $r_0=2\pi TL^2$, gives
+\begin{equation}
+	-\frac{r^2-r_0^2}{L^2}\,\dif t^2+\frac{L^2\,\dif r^2}{r^2-r_0^2}=\Bigl(\frac{2\pi TL}{\sinh2\pi T\sigma}\Bigr)^2(-\dif t^2+\dif\sigma^2) \:, \qquad r=r_0\coth2\pi T\sigma \:. \label{15.6.18}
+\end{equation}
+The boundary is at $\sigma=0$, where $\sigma\simeq z=L^2/r$, and the horizon is at $\sigma=\infty$. Light rays have constant $t\pm\sigma$, as in the bath, for which we use the values $\sigma<0$. For the massless fields the outside region and its bath are therefore one infinite line, filled with a gas of the temperature $T$. The second property is the area. A surface at $\sigma$ is a circle of the length $2\pi Rr/L$, and in units of $4G_3$ this is
+\begin{equation}
+	\frac{2\pi R}{4G_3}\,\frac rL=S_{\rm BH}\coth2\pi T\sigma \:. \label{15.6.19}
+\end{equation}
+
+We first take the case without a surface, in which $W$ is the whole space between the two baths. With the baths attached, the fields are in the Hartle--Hawking state of section~\hyperref[sec:15.6]{\ref*{sec:15.6}}, the vacuum of the Kruskal coordinates \eqref{15.6.20}. At $t=0$ the whole space is the line $-\infty<w_\pm<\infty$, and $W$ is the interval from $w_\pm=-1$ to $w_\pm=1$. Applying \eqref{15.6.5} to this interval in the coordinates $w_\pm$ gives its entropy at a later time,
+\begin{equation}
+	S_W=\frac{c'}3\,\ln\frac{\cosh2\pi Tt}{\pi T\varepsilon}\simeq\frac{2\pi c'T}3\,t+\frac{c'}3\,\ln\frac1{2\pi T\varepsilon} \qquad(t\gg1/T) \:. \label{15.6.21}
+\end{equation}
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Setting $\sigma=0$ in \eqref{15.6.20} puts the ends of the interval at the time $t$ at
+		\begin{equation*}
+			(w_+,w_-)=(\me^{2\pi Tt},\me^{-2\pi Tt}) \:, \qquad (w_+,w_-)=(-\me^{-2\pi Tt},-\me^{2\pi Tt}) \:.
+		\end{equation*}
+		Their separation is $\Delta w_+=\Delta w_-=2\cosh2\pi Tt$. From \eqref{15.6.20} we have $\dif w_+\dif w_-=(2\pi T)^2w_+w_-\,(-\dif t^2+\dif\sigma^2)$, and $w_+w_-=1$ at both ends, so the shortest distance $\varepsilon$ in the bath is $2\pi T\varepsilon$ in the coordinates $w_\pm$. In the vacuum of $w_\pm$ we use \eqref{15.6.5} with $l^2=\Delta w_+\Delta w_-$,
+		\begin{equation*}
+			S_W=\frac{c'}6\,\ln\frac{\Delta w_+\Delta w_-}{(2\pi T\varepsilon)^2}=\frac{c'}6\,\ln\frac{(2\cosh2\pi Tt)^2}{(2\pi T\varepsilon)^2}=\frac{c'}3\,\ln\frac{\cosh2\pi Tt}{\pi T\varepsilon} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The entropy grows at the rate $4\cdot\pi c'T/6$, the entropy that flows through the two boundaries in both directions. A quantum that comes out leaves its partner behind the horizon, and a quantum that falls in leaves its partner in the other bath. In both cases one member of an entangled pair is in $W$ and the other outside. This is again Hawking's result, and it exceeds $2S_{\rm BH}$ after a finite time.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.96\textwidth]{figure/fig_15_6c.pdf}
+	\caption{(a), (b) The two-sided black hole (shaded) with a bath, a half line, on each side. Light rays run at $45^\circ$. The colored line is space at the time $t$, blue for the part $W$ that belongs to the two copies of the gauge theory and red for the part that belongs to the radiation. The QES $\gamma$ is drawn further away from the horizon than it is. (c) The entropy \eqref{15.6.25} for $S_{\rm BH}\gg c'$, without the constant from the ends of the baths. (d) The entropy \eqref{ent.2.13} of the radiation of a black hole that evaporates. The dashed lines continue the two functions beyond the time at which they are equal.}
+	\label{fig:15.6c}
+\end{figure}
+
+Now let there be a QES. It consists of two circles, one on each side at the same $\sigma$, and $W$ consists of the two pieces between these circles and the boundaries (Figure~\ref{fig:15.6c}(b)). By \eqref{15.6.20} the pieces move apart exponentially fast in the coordinates $w_\pm$. For $t\gg1/T$ they are no longer correlated, and their entropies add. Each piece is an interval of the length $\sigma$ in a gas of the temperature $T$, so its entropy is \eqref{15.6.8}. The only change concerns the end at $\gamma$, where $\varepsilon$ is a distance in the metric \eqref{15.6.18} and corresponds to $\varepsilon\sinh(2\pi T\sigma)/2\pi TL$ in the coordinate $\sigma$. Using \eqref{15.6.8} for each piece, with this cutoff at the end on $\gamma$, we find for the two pieces together
+\begin{equation}
+	\begin{split}
+		S_W&=2\cdot\frac{c'}6\,\Bigl[\ln\frac{\sinh\pi T\sigma}{\pi T\varepsilon}+\ln\Bigl(\frac{\sinh\pi T\sigma}{\pi T\varepsilon}\cdot\frac{2\pi TL}{\sinh2\pi T\sigma}\Bigr)\Bigr]\\
+		&=\frac{c'}3\,\Bigl[\ln\tanh\pi T\sigma+\ln\frac1{\pi T\varepsilon}+\ln\frac L\varepsilon\Bigr] \:.
+	\end{split} \label{15.6.22}
+\end{equation}
+The last term comes from the shortest distances at $\gamma$. It is the same for every position of the surface and small compared with $S_{\rm BH}$, and we include it there.
+
+Adding the area of the two circles, from \eqref{15.6.19}, to \eqref{15.6.22} gives the generalized entropy as a function of the position,
+\begin{equation}
+	\frac{{\rm area}(\gamma)}{4G_3}+S_W=2S_{\rm BH}\coth2\pi T\sigma+\frac{c'}3\,\ln\tanh\pi T\sigma+\frac{c'}3\,\ln\frac1{\pi T\varepsilon} \:. \label{15.6.23}
+\end{equation}
+The area is smallest at the horizon, $\sigma\to\infty$, while the entropy of the fields decreases if $W$ becomes shorter and pulls the surface towards the boundary. Setting the derivative of \eqref{15.6.23} with respect to $\sigma$ to zero, we find that the two balance where
+\begin{equation}
+	-\frac{4\pi T\,S_{\rm BH}}{\sinh^22\pi T\sigma}+\frac{2\pi Tc'}{3\sinh2\pi T\sigma}=0 \quad\Longrightarrow\quad \sinh2\pi T\sigma_\gamma=\frac{6S_{\rm BH}}{c'} \:. \label{15.6.24}
+\end{equation}
+$S_{\rm gen}$ is also stationary when the surface is moved in time, because neither the metric nor the gas changes under a reflection of $t$ at the time considered. Inserting \eqref{15.6.24} into $r=r_0\coth2\pi T\sigma$ shows that for $S_{\rm BH}\gg c'$ the QES lies just outside the horizon,
+\begin{equation*}
+	r_\gamma=r_0\coth2\pi T\sigma_\gamma=r_0\,\Bigl[1+\Bigl(\frac{c'}{6S_{\rm BH}}\Bigr)^2\Bigr]^{1/2}\simeq r_0\,\Bigl(1+\frac{c'^2}{72S_{\rm BH}^2}\Bigr) \:.
+\end{equation*}
+
+At this position the first two terms of \eqref{15.6.23} are $2S_{\rm BH}$ up to corrections of the relative order $(c'/S_{\rm BH})^2$. The third term is also contained in \eqref{15.6.21} and belongs to the ends of the baths. Taking the smaller of this value and \eqref{15.6.21}, as \eqref{15.6.17} requires, we obtain
+\begin{equation}
+	S_{\rm rad}=\frac{c'}3\,\ln\frac1{\pi T\varepsilon}+\min\Bigl(\frac{c'}3\,\ln\cosh2\pi Tt\:,\;2S_{\rm BH}\Bigr) \:, \qquad t_{\rm P}\simeq\frac{3S_{\rm BH}}{\pi c'T}=2\pi R\,\frac c{c'} \:, \label{15.6.25}
+\end{equation}
+where $t_{\rm P}$ is the time at which the two values are equal, called the \textbf{Page time}. Up to $t_{\rm P}$ the entropy grows as Hawking calculated, and afterwards it keeps the value $2S_{\rm BH}$, the largest that unitarity allows (Figure~\ref{fig:15.6c}(c)). The QES exists before $t_{\rm P}$ as well, but it does not give the smallest value. With \eqref{15.6.16} we can write $t_{\rm P}=1/4\Gamma$, so the time has the same order of magnitude as $0.41/\Gamma$ for the black hole that evaporates.
+
+For that black hole the metric changes with time, but slowly, since $\Gamma/T=\pi c'/12S_{\rm BH}\ll1$. We write \eqref{15.6.18} with $v=t-\sigma$, which is constant along the light rays that fall in and equal to $t$ at the boundary, and let the temperature depend on $v$,
+\begin{equation}
+	\dif s^2=-\frac{r^2-r_0(v)^2}{L^2}\,\dif v^2+2\,\dif v\,\dif r \:, \qquad r_0(v)=2\pi L^2\,T(v) \:. \label{ent.2.4}
+\end{equation}
+Together with the circle this is a solution if the energy of the black hole changes only through a flux that falls in, and the massless fields provide such a flux. In the bath the waves that move towards the black hole are in the vacuum, so no energy enters at the boundary. Inside, the energy of the vacuum depends on the curvature, and conservation of energy in this vacuum gives a negative flux that falls in,
+\begin{equation}
+	\frac{\dif M}{\dif v}=T_{vv}=-\frac{\pi c'T^2}{12} \:. \label{ent.2.5}
+\end{equation}
+This is the loss \eqref{15.6.15}. The black hole becomes lighter because negative energy falls through its horizon, while the radiation carries the same amount of positive energy away.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For the metric \eqref{ent.2.4} with the term $r^2\dif x^2/L^2$ of the circle, only one component of the field equations $R_{ab}-\frac12g_{ab}R-g_{ab}/L^2=8\pi G_3T^{(3)}_{ab}$ is not zero on the left,
+		\begin{equation*}
+			\frac{r_0}{L^2r}\,\frac{\dif r_0}{\dif v}=8\pi G_3\,T^{(3)}_{vv} \:.
+		\end{equation*}
+		The circle has the length $2\pi Rr/L$, so the flux through it is
+		\begin{equation*}
+			T_{vv}=\frac{2\pi Rr}L\,T^{(3)}_{vv}=\frac{Rr_0}{4G_3L^3}\,\frac{\dif r_0}{\dif v}=\frac{\dif}{\dif v}\,\frac{Rr_0^2}{8G_3L^3}=\frac{\dif M}{\dif v} \:,
+		\end{equation*}
+		since $r_0=2\pi TL^2$ and $c=3L/2G_3$ turn $Rr_0^2/8G_3L^3$ into the $M$ of \eqref{15.6.14}.
+
+		For the fields we write the metric at constant $T$ as $-\me^{2\omega}\,\dif u\,\dif v$ with $u=t+\sigma$. Comparing this with \eqref{15.6.18} gives
+		\begin{equation*}
+			\omega=\ln\frac{2\pi TL}{\sinh\pi T(u-v)} \:.
+		\end{equation*}
+		In the normalization of an energy, the trace \eqref{3.4.15} is $T^a{}_a=c'R/24\pi$, which with $R=8\,\me^{-2\omega}\,\partial_u\partial_v\omega$ becomes $T_{uv}=-(c'/12\pi)\,\partial_u\partial_v\omega$. The conservation of energy then gives
+		\begin{equation*}
+			\partial_uT_{vv}=-\partial_vT_{uv}+2\,\partial_v\omega\,T_{uv}=\frac{c'}{12\pi}\,\partial_u\bigl[\partial_v^2\omega-(\partial_v\omega)^2\bigr] \:.
+		\end{equation*}
+		In the vacuum of the waves that depend on $v$ no function of $v$ is added when we integrate over $u$. Inserting this $\omega$, we find
+		\begin{equation*}
+			T_{vv}=\frac{c'}{12\pi}\bigl[\partial_v^2\omega-(\partial_v\omega)^2\bigr]=\frac{c'}{12\pi}\,\pi^2T^2\,\frac{1-\cosh^2\pi T(u-v)}{\sinh^2\pi T(u-v)}=-\frac{\pi c'T^2}{12} \:.
+		\end{equation*}
+		For $T_{uu}$ the same expression appears, but the outgoing waves are thermal and add $\pi c'T^2/12$, so $T_{uu}=0$. The trace is constant, because $R=-2/L^2$, and it only shifts $r$ by a constant.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The black hole now has two horizons. For an outgoing light ray \eqref{ent.2.4} gives
+\begin{equation}
+	\frac{\dif r}{\dif v}=\frac{r^2-r_0(v)^2}{2L^2} \:. \label{ent.2.6}
+\end{equation}
+At $r=r_0$ the ray stands still, and this circle is called the \textbf{apparent horizon}. But $r_0$ decreases, so a moment later the ray is outside $r_0$ and escapes. The \textbf{event horizon} is the ray $r=r_{\rm h}(v)$ that never reaches the boundary and always stays close to $r_0$. Its rate is therefore $\dif r_{\rm h}/\dif v\simeq\dif r_0/\dif v=-\Gamma r_0$, and \eqref{ent.2.6} becomes
+\begin{equation}
+	-\Gamma r_0\simeq2\pi T\,(r_{\rm h}-r_0) \quad\Longrightarrow\quad r_{\rm h}=r_0\,\Bigl(1-\frac{c'}{24S_{\rm BH}}\Bigr) \:. \label{ent.2.7}
+\end{equation}
+Linearizing \eqref{ent.2.6} about $r_{\rm h}$ shows that all other rays move away from it exponentially. As long as they are close to it,
+\begin{equation}
+	r=r_{\rm h}(v)+X\,E(v) \:, \qquad \frac{\dif E}{\dif v}=2\pi T\,E \:, \label{ent.2.8}
+\end{equation}
+where $X$ is constant along each ray and $E=1$ at some early time $v_0$. A ray with $X>0$ reaches the boundary, and one with $X<0$ ends at $r=0$.
+
+The QES $\gamma$ is a circle at the point $(v_\gamma,X_\gamma)$, and $W$ extends from there to the boundary. The boundary has $v=t$ at the time $t$, and we call $X_t$ the outgoing ray that arrives there at this time. For the entropy of the fields in $W$ we need their state. The waves that depend on $v$ are in the vacuum. The outgoing waves come from the region close to the horizon, where an observer who falls in finds the vacuum, as in section~\hyperref[sec:bh.1]{\ref*{sec:bh.1}}. For this observer $X$ is the distance from the horizon at the time $v_0$, and the waves depend on $X$ only, so they remain in the vacuum of the coordinate $X$. This state, in the vacuum of $v$ for the waves that fall in and of $X$ for the outgoing ones, is the Unruh state of section~\hyperref[sec:15.6]{\ref*{sec:15.6}}, with $X$ in the place of $w_-$ on a metric that changes slowly. Applying the vacuum result \eqref{15.6.5} to an interval in the coordinates $v$ and $X$ gives
+\begin{equation}
+	S_W=\frac{c'}6\,\ln\bigl[(t-v_\gamma)(X_t-X_\gamma)\bigr]+\frac{c'}{12}\,\ln E(v_\gamma)+\dots \:, \label{ent.2.9}
+\end{equation}
+where the dots do not depend on the position of $\gamma$.
+
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		From \eqref{ent.2.8} $\dif r=(\dif r/\dif v)_X\,\dif v+E\,\dif X$. The first term cancels the $\dif v^2$ in \eqref{ent.2.4}, because the rays of constant $X$ are light-like, and close to $\gamma$
+		\begin{equation*}
+			\dif s^2=2E\,\dif v\,\dif X \:.
+		\end{equation*}
+		In the bath the outgoing rays have constant $u=t+\sigma$, and $X_t\propto\me^{-2\pi Tu}$, since each ray needs the time $\ln(r_0/XE)/2\pi T$ to leave the horizon. Inserting $\dif X=-2\pi TX_t\,\dif u$ turns the flat metric of the bath into
+		\begin{equation*}
+			\dif s^2=-\dif u\,\dif v=\frac{\dif v\,\dif X}{2\pi TX_t} \:.
+		\end{equation*}
+		As in the box after \eqref{15.6.21}, the entropy contains the separations $\Delta v=t-v_\gamma$ and $\Delta X=X_t-X_\gamma$ and the shortest distance $\varepsilon$ at each end, measured in these coordinates,
+		\begin{align*}
+			S_W&=\frac{c'}6\,\ln\biggl[\frac{\Delta v\,\Delta X}{\varepsilon^2}\,(2E)^{1/2}\,\Bigl(\frac1{2\pi TX_t}\Bigr)^{1/2}\biggr]\\
+			&=\frac{c'}6\,\ln\bigl[(t-v_\gamma)(X_t-X_\gamma)\bigr]+\frac{c'}{12}\,\ln E(v_\gamma)+\frac{c'}{12}\,\ln\frac1{\pi TX_t\,\varepsilon^4} \:.
+		\end{align*}
+		The temperature in the last term is the one at the boundary, so this term does not depend on $\gamma$.
+	\end{proof}
+\end{tcolorbox}
+
+\noindent The area in units of $4G_3$ is $(S_{\rm BH}/r_0)\,r$ by \eqref{15.6.19}, where $S_{\rm BH}/r_0$ does not depend on time. With $r$ from \eqref{ent.2.8} the generalized entropy, this area plus \eqref{ent.2.9}, is stationary under changes of $X_\gamma$ and of $v_\gamma$ if
+\begin{equation}
+	\begin{gathered}
+		\frac{S_{\rm BH}}{r_0}\,E-\frac{c'}{6\,(X_t-X_\gamma)}=0 \:,\\
+		-\frac{\pi c'T}{12}+2\pi T\,\frac{S_{\rm BH}}{r_0}\,EX_\gamma+\frac{\pi c'T}6-\frac{c'}{6\,(t-v_\gamma)}=0 \:.
+	\end{gathered} \label{ent.2.10}
+\end{equation}
+In the second condition the first term is the decrease of the area of the event horizon, and the third comes from $\ln E$. In equilibrium the gas that falls in would contribute $-\pi c'T/6$ and cancel it. Here nothing falls in, and the entropy of $W$ increases with $v_\gamma$ twice as fast as the horizon shrinks. The area can balance this only inside the event horizon. The last term is smaller by a factor of the order $1/T(t-v_\gamma)$, and we neglect it because $t-v_\gamma$ will turn out to be much longer than $1/T$. Solving the two conditions \eqref{ent.2.10} without this term gives
+\begin{equation}
+	r_\gamma=r_{\rm h}+EX_\gamma=r_0\,\Bigl(1-\frac{c'}{12S_{\rm BH}}\Bigr) \:, \qquad EX_\gamma=-\frac{c'r_0}{24S_{\rm BH}} \:, \qquad EX_t=\frac{c'r_0}{8S_{\rm BH}} \:. \label{ent.2.11}
+\end{equation}
+The QES lies as far inside the event horizon as the apparent horizon lies outside (Figure~\ref{fig:ent.2a}). In equilibrium it was just outside the horizon, by \eqref{15.6.24}, and only at the order $(c'/S_{\rm BH})^2$.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.82\textwidth]{figure/fig_ent_2a.pdf}
+	\caption{The region close to the horizon of a black hole that evaporates, from \eqref{ent.2.8} and \eqref{ent.2.11}. The radius is measured from the event horizon, and rays that fall in are horizontal. The gray lines are outgoing rays. The part $W$ of space extends from $\gamma$ to the boundary, where it ends on the dashed ray. Its shape in between is schematic.}
+	\label{fig:ent.2a}
+\end{figure}
+
+The ray $X_t$ connects $v_\gamma$ with the time $t$. It starts close to the horizon at $v_\gamma$ and reaches the boundary at the time $t$. In between it follows \eqref{15.6.18}, where $t+\sigma$ is constant along the ray and $2\sigma=t-v$, and where the horizon is now the event horizon, from which the rays move away by \eqref{ent.2.8}. Using $\coth y\simeq1+2\,\me^{-2y}$ for large $y$ in $r=r_{\rm h}\coth2\pi T\sigma$, and setting the distance at $v_\gamma$ equal to $EX_t$ of \eqref{ent.2.11}, we find to leading order in $c'/S_{\rm BH}$
+\begin{equation}
+	r-r_{\rm h}\simeq2r_0\,\me^{-2\pi T(t-v_\gamma)}=\frac{c'r_0}{8S_{\rm BH}} \quad\Longrightarrow\quad t-v_\gamma=\frac1{2\pi T}\,\ln\frac{16S_{\rm BH}}{c'} \:. \label{ent.2.12}
+\end{equation}
+This delay is the \textbf{scrambling time}, at leading order $(1/2\pi T)\ln(S_{\rm BH}/c')$. For $S_{\rm BH}\gg c'$ it is long compared with $1/T$, as we assumed, but short compared with $1/\Gamma$, so the temperature hardly changes in the meantime.\footnote{Almheiri, Engelhardt, Marolf and Maxfield found the position and the delay, including the factor 16, for gravity in two dimensions: JHEP 12 (2019) 063. G. Penington, JHEP 09 (2020) 002, found a surface slightly inside the event horizon for black holes in any dimension, with a delay that is $(1/2\pi T)\ln S_{\rm BH}$ at leading order.}
+
+The entropy follows from the area at $\gamma$, which is $S_{\rm BH}(v_\gamma)-c'/12$. During the scrambling time $S_{\rm BH}$ decreases only by $(c'/24)\ln(16S_{\rm BH}/c')$. The entropy \eqref{ent.2.9} is also of the order $c'\ln(S_{\rm BH}/c')$, apart from the terms with $\varepsilon$, which are treated as in \eqref{15.6.22}. All these terms are small compared with $S_{\rm BH}$. Without a QES $W$ is the whole interior, and $S_W$ is the entropy that Hawking's calculation gives for the bath. Taking the smaller of the two values, as \eqref{15.6.17} requires, and inserting \eqref{15.6.16}, we obtain
+\begin{equation}
+	S_{\rm rad}\simeq\min\,\bigl(2\,(S_0-S_{\rm BH})\:,\;S_{\rm BH}\bigr)=S_0\,\min\,\bigl(2-2\,\me^{-\Gamma t}\:,\;\me^{-\Gamma t}\bigr) \:. \label{ent.2.13}
+\end{equation}
+This is Page's result \eqref{ent.2.3}, now from the area of a surface (Figure~\ref{fig:15.6c}(d)). The QES exists from the time \eqref{ent.2.12} after the evaporation has begun, but only at $t=0.41/\Gamma$ does it give the smaller value. From then on the entropy of the radiation decreases together with the horizon.
+
+\subsection*{The Island}
+
+After the Page time the gauge theory describes only the space between the boundary and $\gamma$, by the argument that follows \eqref{15.6.13}. The rest of the interior belongs to the radiation, and its fields can be written in terms of operators on the baths. This part of space is called an \textbf{island}, because at the time $t$ it is not connected with the baths. The entropy of the radiation can be written directly in terms of the island $I$. The fields on all of space are in a pure state, so by \eqref{15.6.3} the entropy $S_W$ equals the entropy $S_{{\rm rad}\,\cup\,I}$ of the fields in the baths and on the island together, and \eqref{15.6.17} becomes the \textbf{island formula}
+\begin{equation}
+	S_{\rm rad}=\min_I\,\Bigl[\frac{{\rm area}(\partial I)}{4G_{\rm N}}+S_{{\rm rad}\,\cup\,I}\Bigr] \:, \label{15.6.27}
+\end{equation}
+where the generalized entropy in the bracket is again stationary under changes of the boundary $\partial I=\gamma$. Without an island only Hawking's $S_{\rm rad}$ of the fields is left. The formula explains why the entropy no longer grows. A quantum in a bath and its partner in the island now both belong to the radiation, and an entangled pair that is complete contributes no entropy.
+
+What falls into the black hole also reaches the island. A signal that leaves the boundary at the time $t_0$ moves along $t-\sigma=t_0$. It passes the QES when $\sigma=\sigma_\gamma$, so \eqref{15.6.24} gives
+\begin{equation}
+	t-t_0=\sigma_\gamma\simeq\frac1{2\pi T}\,\ln\frac{12S_{\rm BH}}{c'} \:, \label{15.6.26}
+\end{equation}
+which for $S_{\rm BH}\gg c'$ is much shorter than $t_{\rm P}$. From this moment the signal is contained in the radiation. For the black hole that evaporates the scrambling time is \eqref{ent.2.12}, with 16 in place of 12. Hayden and Preskill had concluded, from unitarity and the assumption that a black hole mixes its states rapidly, that an old black hole returns information after such a short time.\footnote{P. Hayden and J. Preskill, JHEP 09 (2007) 120.}
+
+At the end of section~\hyperref[sec:bh.3]{\ref*{sec:bh.3}} we could not say at which step Hawking's argument fails. The metric at the horizon and the thermal spectrum are the same in both parts of \eqref{ent.2.13}. What fails is the assumption that the fields behind the horizon are independent of the radiation far away.
+
+The geometry thus gives the entropy of a unitary evolution. It does not give the state of the radiation, whose correlations contain the information, and the process that brings the information out remains unknown. The calculation also neglects gravity in the baths, where the radiation is collected. This is justified for a black hole in AdS space with a separate system at its boundary, but in flat space it is an approximation.
+
+The island formula itself rests on \eqref{15.6.17} and thus on the replica trick, in which the copies share the cosmic brane on $\gamma$. For the radiation this is not evident. The trace in \eqref{15.6.9} joins only the baths of the copies, and if each copy keeps an interior of its own, this saddle, the \textbf{Hawking saddle}, gives Hawking's entropy. The formula holds if there are also saddles in which the interiors are connected, called \textbf{replica wormholes}, and if these dominate after the Page time.\footnote{A. Almheiri, T. Hartman, J. Maldacena, E. Shaghoulian and A. Tajdini, JHEP 05 (2020) 013; G. Penington, S. H. Shenker, D. Stanford and Z. Yang, JHEP 03 (2022) 205.} In section~\hyperref[sec:ent.3]{\ref*{sec:ent.3}} we calculate these solutions in the simplest model of a black hole.
+
+\input{chapters/ent3}
+
+\input{chapters/ent4}
+
+\input{chapters/ent5}
+
+The six scalars of the gauge theory and the five-sphere on which the string moves are there because the branes were placed in flat space, where a five-sphere surrounds them. The radius of the sphere is not free but fixed by the flux, $L^4=4\pi gN\alpha'^2$, and the field equation $R_{mn}=4G_{mn}/L^2$ on which this rests does not require a sphere. Other compact spaces satisfy it as well, or are held at a finite size by other fluxes, and with fewer symmetries they should belong to four-dimensional theories with fewer supersymmetries. It remains to find which compact spaces are possible, and which theories in four dimensions they lead to.
+
+
+\input{chapters/exercisesent}

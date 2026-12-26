@@ -100,7 +100,12 @@ This transformation mixes the commuting field $X^{\mu}$ and the anticommuting fi
 		\begin{equation*}
 			\frac{1}{\mi\epsilon }\delta \mathscr{A}(z,\bar{z})=\operatorname{Res}_{w\rightarrow z}\eta(w)T_F(w)\mathscr{A}(z,\bar{z})+\overline{\operatorname{Res}}_{\bar{w}\rightarrow \bar{z}}\,\eta(w)^\ast\tilde T_F(\bar{w})\mathscr{A}(z,\bar{z}) \:,
 		\end{equation*}
-		then gives the three transformations
+		then has simple poles at $w=z$ only,
+		\begin{align*}
+			\frac{1}{\mi\epsilon}\delta X^\mu&=\operatorname{Res}_{w\rightarrow z}\eta(w)\Bigl[-\mi(\alpha^\prime/2)^{1/2}\frac{\psi^\mu(w)}{w-z}\Bigr]+\cdots=-\mi(\alpha^\prime/2)^{1/2}\,\eta\psi^\mu(z)+\cdots\:,\\
+			\frac{1}{\mi\epsilon}\delta\psi^\mu&=\operatorname{Res}_{w\rightarrow z}\eta(w)\,\mi(2/\alpha^\prime)^{1/2}\frac{\partial X^\mu(w)}{w-z}=\mi(2/\alpha^\prime)^{1/2}\,\eta\,\partial X^\mu(z)\:,
+		\end{align*}
+		where the dots are the right-moving term. This gives the three transformations
 		\begin{align*}
 			\epsilon ^{-1}( 2/\alpha ^{\prime }) ^{1/2}\delta X^\mu&=\eta \psi ^{\mu }+\eta ^{\ast }\tilde{\psi}^{\mu } \:,\\
 			\epsilon ^{-1}(\alpha ^{\prime }/2)^{1/2}\delta \psi ^{\mu } &=-\eta\,\partial X^{\mu } \:,\qquad
@@ -173,7 +178,7 @@ The conformal and superconformal transformations therefore close, and together t
 			\eqs{1}-\frac{1}{\pi\alpha^\prime}\int\dif^2z\Bigl[(\bar\partial\zeta)\,\partial X^\mu\partial X_\mu+\tfrac12\zeta\,\bar\partial\bigl(\partial X^\mu\partial X_\mu\bigr)\Bigr]\\
 			&=-\frac{1}{2\pi\alpha^\prime}\int\dif^2z\,(\bar\partial\zeta)\,\partial X^\mu\partial X_\mu \:,\\
 			\delta S_\psi&=\frac{1}{2\pi}\int\dif^2z\,\delta\psi^\mu\,\bar\partial\psi_\mu
-			\eqs{2}\frac{1}{4\pi}\int\dif^2z\,\zeta\,\underbrace{\bigl(\psi^\mu\,\partial\bar\partial\psi_\mu-\partial\psi^\mu\,\bar\partial\psi_\mu\bigr)}_{\bar\partial(\psi^\mu\partial\psi_\mu)}\\
+			\eqs{2}\frac{1}{4\pi}\int\dif^2z\,\zeta\,\underbrace{\bigl(\psi^\mu\,\partial\bar\partial\psi_\mu-\partial\psi^\mu\,\bar\partial\psi_\mu\bigr)}_{\mathclap{\bar\partial(\psi^\mu\partial\psi_\mu)}}\\
 			&=-\frac{1}{4\pi}\int\dif^2z\,(\bar\partial\zeta)\,\psi^\mu\partial\psi_\mu \:.
 		\end{align*}
 		At (1), $\bar\partial\partial X^\mu\,\partial X_\mu=\frac12\bar\partial(\partial X^\mu\partial X_\mu)$. At (2), we integrated the term with $\partial\zeta$ by parts. The current of a conformal transformation is $j=\mi vT_B$, so \eqref{2.3.4} is here $\delta S=\frac{1}{2\pi}\int\dif^2z\,(\bar\partial\zeta)\,T_B$ and
@@ -196,7 +201,8 @@ and the antiholomorphic currents have similar results. The $T_{B}T_{F}$ OPE impl
 	\begin{proof}
 		With $x=z-w$, the fermion part $T^\psi_B=-\frac12\psi^\nu\partial\psi_\nu$ and the boson part $T_B^X=-\frac1{\alpha^\prime}\partial X^\nu\partial X_\nu$ give
 		\begin{align*}
-			T^\psi_B(z)\,\psi^\mu(w)&\sim\frac12\Bigl[\frac{\psi^\mu(z)}{x^2}+\frac{\partial\psi^\mu(z)}{x}\Bigr]\sim\frac{\psi^\mu(w)}{2x^2}+\frac{\partial\psi^\mu(w)}{x} \:,\\
+			T^\psi_B(z)\,\psi^\mu(w)&\sim-\frac12\Bigl[\underbrace{\psi^\nu(z)\,\partial_z\frac{\delta_\nu{}^\mu}{x}}_{\partial\psi_\nu\text{ contracted}}-\underbrace{\partial\psi_\nu(z)\,\frac{\eta^{\nu\mu}}{x}}_{\psi^\nu\text{ contracted, passes }\partial\psi_\nu}\Bigr]\\
+			&=\frac12\Bigl[\frac{\psi^\mu(z)}{x^2}+\frac{\partial\psi^\mu(z)}{x}\Bigr]\sim\frac{\psi^\mu(w)}{2x^2}+\frac{\partial\psi^\mu(w)}{x} \:,\\
 			T^X_B(z)\,\partial X^\mu(w)&\sim-\frac{2}{\alpha^\prime}\Bigl(-\frac{\alpha^\prime}{2x^2}\Bigr)\partial X^\mu(z)\sim\frac{\partial X^\mu(w)}{x^2}+\frac{\partial^2X^\mu(w)}{x} \:,
 		\end{align*}
 		where the fields at $z$ were expanded around $w$. The product with $T_F=\mi(2/\alpha^\prime)^{1/2}\psi^\mu\partial X_\mu$ is the sum of the two,
@@ -208,7 +214,7 @@ and the antiholomorphic currents have similar results. The $T_{B}T_{F}$ OPE impl
 \end{tcolorbox}
 \noindent The $T_FT_F$ OPE is the commutator \eqref{10.1.11} in terms of currents. For the center-of-mass modes, which we call $G_0$ and $L_0$, its simple pole says that $G_0^2=L_0$ up to a constant. In the closed string, $G_0$ contains $(\alpha^\prime/2)^{1/2}p_\mu\psi_0^\mu$ with $\{\psi_0^\mu,\psi_0^\nu\}=\eta^{\mu\nu}$, and
 \begin{equation*}
-	\underbrace{\Bigl[\Bigl(\frac{\alpha^\prime}{2}\Bigr)^{1/2}p_\mu\psi^\mu_0\Bigr]^2}_{\text{part of }G_0^2}=\frac{\alpha^\prime}{4}\,p_\mu p_\nu\{\psi^\mu_0,\psi^\nu_0\}=\underbrace{\frac{\alpha^\prime p^2}{4}}_{\text{part of }L_0} \:.
+	\underbrace{\Bigl[\Bigl(\frac{\alpha^\prime}{2}\Bigr)^{1/2}p_\mu\psi^\mu_0\Bigr]^2}_{\mathclap{\text{part of }G_0^2}}=\frac{\alpha^\prime}{4}\,p_\mu p_\nu\{\psi^\mu_0,\psi^\nu_0\}=\underbrace{\frac{\alpha^\prime p^2}{4}}_{\mathclap{\text{part of }L_0}} \:.
 \end{equation*}
 This is $(p_\mu\Gamma^\mu)^2=p^2$ with $\Gamma^\mu=2^{1/2}\psi^\mu_0$. The oscillators of $X^\mu$ and $\psi^\mu$ extend it to the entire spectrum.
 \begin{tcolorbox}[breakable]
@@ -216,9 +222,9 @@ This is $(p_\mu\Gamma^\mu)^2=p^2$ with $\Gamma^\mu=2^{1/2}\psi^\mu_0$. The oscil
 		With $x=z-w$ and $\partial X^\mu(z)\partial X^\nu(w)\sim-\frac{\alpha^\prime}{2}\eta^{\mu\nu}x^{-2}$, we have
 		\begin{align*}
 			T_{F}(z)T_{F}(w) &=-\frac{2}{\alpha ^{\prime }}\,\psi ^{\mu }(z)\partial X_{\mu}(z)\,\psi ^{\nu }(w)\partial X_{\nu }(w) \\
-			&\sim-\frac{2}{\alpha^\prime}\Bigl[\underbrace{\frac{\eta^{\mu\nu}}{x}\Bigl(-\frac{\alpha^\prime\eta_{\mu\nu}}{2x^2}\Bigr)}_{\text{both contracted}}
-			+\underbrace{\frac{1}{x}\,\partial X^\mu\partial X_\mu(w)}_{\psi\psi\text{ contracted}}
-			-\underbrace{\frac{\alpha^\prime}{2x^2}\,\psi^\mu(z)\psi_\mu(w)}_{XX\text{ contracted}}\Bigr]\\
+			&\sim-\frac{2}{\alpha^\prime}\Bigl[\underbrace{\frac{\eta^{\mu\nu}}{x}\Bigl(-\frac{\alpha^\prime\eta_{\mu\nu}}{2x^2}\Bigr)}_{\mathclap{\text{both contracted}}}
+			+\underbrace{\frac{1}{x}\,\partial X^\mu\partial X_\mu(w)}_{\mathclap{\psi\psi\text{ contracted}}}
+			-\underbrace{\frac{\alpha^\prime}{2x^2}\,\psi^\mu(z)\psi_\mu(w)}_{\mathclap{XX\text{ contracted}}}\Bigr]\\
 			&\eqs{1}\frac{D}{x^{3}}+\frac{2}{x}\Bigl(-\frac{1}{\alpha^\prime}\partial X^\mu\partial X_\mu-\frac12\psi^\mu\partial\psi_\mu\Bigr)(w)
 			=\frac{D}{(z-w)^{3}}+\frac{2}{z-w}T_{B}(w) \:.
 		\end{align*}
@@ -244,7 +250,7 @@ Each scalar contributes 1 to the central charge, while each spinor contributes $
 		\end{align*}
 		since $\psi^\mu\psi_\mu=0$. The sum with $T_B^XT_B^X$ is
 		\begin{equation*}
-			T_{B}(z)T_{B}(w)\sim\Bigl(\underbrace{\frac D2}_{X^\mu}+\underbrace{\frac D4}_{\psi^\mu}\Bigr)\frac{1}{(z-w)^4}+\frac{2T_B(w)}{(z-w)^2}+\frac{\partial T_B(w)}{z-w}\:,\qquad c=D+\tfrac12D=\tfrac32D\:.
+			T_{B}(z)T_{B}(w)\sim\Bigl(\underbrace{\frac D2}_{\mathclap{X^\mu}}+\underbrace{\frac D4}_{\mathclap{\psi^\mu}}\Bigr)\frac{1}{(z-w)^4}+\frac{2T_B(w)}{(z-w)^2}+\frac{\partial T_B(w)}{z-w}\:,\qquad c=D+\tfrac12D=\tfrac32D\:.
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
@@ -338,7 +344,12 @@ The central charge is
 		\begin{equation*}
 			T_F(z)T_F(0)\Big|_2=2\times(-2)\Bigl[(\lambda-1)\,\frac{1}{z^{2}}\,\frac{1}{z}+(\lambda-\tfrac12)\,\frac1z\,\frac{1}{z^{2}}\Bigr]=\frac{6-8\lambda}{z^{3}}=\frac{2(9-12\lambda)}{3z^3}\:.
 		\end{equation*}
-		With one contraction, the terms of order $z^{-2}$ cancel between $P(z)Q(0)$ and $Q(z)P(0)$,
+		With one contraction, where a derivative gives $\partial\beta(z)\gamma(0)\sim z^{-2}$, $\gamma(z)\partial\beta(0)\sim z^{-2}$, $\partial c(z)b(0)\sim-z^{-2}$ and $b(z)\partial c(0)\sim z^{-2}$,
+		\begin{align*}
+			P(z)Q(0)\Big|_1&=-2(\lambda-1)\Bigl[\frac{c(z)b(0)}{z^2}+\frac{\partial\beta(z)\gamma(0)}{z}\Bigr]+2(\lambda-\tfrac12)\Bigl[\frac{\beta(z)\gamma(0)}{z^2}+\frac{\partial c(z)b(0)}{z}\Bigr]\:,\\
+			Q(z)P(0)\Big|_1&=-2(\lambda-1)\Bigl[\frac{b(z)c(0)}{z^2}+\frac{\gamma(z)\partial\beta(0)}{z}\Bigr]-2(\lambda-\tfrac12)\Bigl[\frac{\gamma(z)\beta(0)}{z^2}+\frac{b(z)\partial c(0)}{z}\Bigr]\:.
+		\end{align*}
+		The terms of order $z^{-2}$ cancel between $P(z)Q(0)$ and $Q(z)P(0)$,
 		\begin{equation*}
 			\bigl[-2(\lambda-1)\,cb+2(\lambda-\tfrac12)\beta\gamma\bigr]+\bigl[-2(\lambda-1)\,bc-2(\lambda-\tfrac12)\beta\gamma\bigr]=0\:.
 		\end{equation*}
@@ -369,7 +380,7 @@ We can predict that the superconformal ghost has $\lambda=2$. The anticommuting 
 \end{center}
 \noindent The ghost central charge is $-26+11=-15$. The gauge fixing is consistent only if the total central charge is zero, as in section~\ref{sec:3.4},
 \begin{equation*}
-	\underbrace{D}_{X^\mu}+\underbrace{\tfrac12D}_{\psi^\mu}\;\underbrace{-\,26}_{b,\,c}\;\underbrace{+\,11}_{\beta,\,\gamma}=0 \:,
+	\underbrace{D}_{\mathclap{X^\mu}}+\underbrace{\tfrac12D}_{\mathclap{\psi^\mu}}\;\underbrace{-\,26}_{\mathclap{b,\,c}}\;\underbrace{+\,11}_{\mathclap{\beta,\,\gamma}}=0 \:,
 \end{equation*}
 which gives the critical dimension
 \begin{equation}
@@ -511,7 +522,20 @@ and they satisfy the $N=1$ algebra with
 		\{\psi^\mu_r,\psi^\nu_s\}=\oint_0\frac{\dif w}{2\pi\mi}\,w^{s-1/2}\oint_w\frac{\dif z}{2\pi\mi}\,z^{r-1/2}\,\frac{\eta^{\mu\nu}}{z-w}
 		=\eta^{\mu\nu}\oint_0\frac{\dif w}{2\pi\mi}\,w^{r+s-1}=\eta^{\mu\nu}\delta_{r,-s}\:.
 	\end{equation*}
-	The Laurent expansions of $T_{F}$ and $T_{B}$ are
+	\begin{tcolorbox}[breakable]
+		\begin{proof}
+			With $\psi^\mu_r=\oint\frac{\dif z}{2\pi\mi}\,z^{r-1/2}\psi^\mu(z)$ from \eqref{10.2.7}, the integrand $z^{r-1/2}\psi^\mu(z)$ is single valued in both sectors. The product $\psi_r\psi_s$ has $|z|>|w|$, and $\psi_s\psi_r$ has $|z|<|w|$,
+			\begin{align*}
+				\{\psi^\mu_r,\psi^\nu_s\}&=\oint_0\frac{\dif w}{2\pi\mi}\,w^{s-1/2}\Bigl[\oint_{|z|>|w|}\frac{\dif z}{2\pi\mi}\,z^{r-1/2}\,\psi^\mu(z)\psi^\nu(w)\\
+				&\hspace{9em}+\oint_{|z|<|w|}\frac{\dif z}{2\pi\mi}\,z^{r-1/2}\,\psi^\nu(w)\psi^\mu(z)\Bigr]\\
+				&\eqs{1}\oint_0\frac{\dif w}{2\pi\mi}\,w^{s-1/2}\Bigl[\oint_{|z|>|w|}-\oint_{|z|<|w|}\Bigr]\frac{\dif z}{2\pi\mi}\,z^{r-1/2}\,\mathsf{R}\bigl(\psi^\mu(z)\psi^\nu(w)\bigr)\\
+				&\eqs{2}\oint_0\frac{\dif w}{2\pi\mi}\,w^{s-1/2}\operatorname{Res}_{z\to w}\Bigl[z^{r-1/2}\,\frac{\eta^{\mu\nu}}{z-w}\Bigr]
+				=\eta^{\mu\nu}\oint_0\frac{\dif w}{2\pi\mi}\,w^{r+s-1}=\eta^{\mu\nu}\delta_{r,-s}\:.
+			\end{align*}
+			At (1), the radially ordered product $\mathsf R$ of two anticommuting fields is $-\psi^\nu(w)\psi^\mu(z)$ for $|z|<|w|$. At (2), the two circles differ by a small circle around $z=w$. It does not enclose $z=0$, and the only singularity inside it is the simple pole. \qedhere
+		\end{proof}
+	\end{tcolorbox}
+	\noindent The Laurent expansions of $T_{F}$ and $T_{B}$ are
 	\begin{subequations}
 		\begin{align}
 			T_{F}(z)&=\sum_{r\in \mathds{Z}+\nu}\frac{G_{r}}{z^{r+3/2}}\:,  \qquad
@@ -535,16 +559,21 @@ and they satisfy the $N=1$ algebra with
 			\begin{align*}
 				\{G_{r},G_{s}\} &= \oint_{0}\frac{\dif w}{2\pi\mi}\, w^{s+1/2} \oint_{w}\frac{\dif z}{2\pi\mi}\,z^{r+1/2}
 				\left[\frac{2c}{3(z-w)^{3}}+\frac{2 T_{B}(w)}{z-w}\right] \\
-				&= \oint_{0}\frac{\dif w}{2\pi\mi}\,
+				&\eqs{1} \oint_{0}\frac{\dif w}{2\pi\mi}\,
 				\left[2w^{r+s+1}T_{B}(w)+ \frac{c}{3}\Bigl(r+\frac12\Bigr)\Bigl(r-\frac12\Bigr)w^{r+s-1}\right] \\
 				&= 2L_{r+s}+\frac{c}{12}(4r^{2}-1)\delta_{r,-s} \:.
 			\end{align*}
+			The anticommutator becomes the contour around $w$ as for $\psi^\mu_r$, since $z^{r+1/2}T_F(z)$ is single valued. At (1), with $x=z-w$,
+			\begin{equation*}
+				z^{r+1/2}=w^{r+1/2}+\Bigl(r+\frac12\Bigr)w^{r-1/2}x+\frac12\Bigl(r+\frac12\Bigr)\Bigl(r-\frac12\Bigr)w^{r-3/2}x^2+\cdots\:,
+			\end{equation*}
+			so the residue of $x^{-1}$ takes the first term, and that of $x^{-3}$ takes the third.
 		\end{proof}
 	\end{tcolorbox}
 	\noindent For $r=s=0$ this is $G_0^2=L_0-\frac{c}{24}$, and $L_0-\frac c{24}$ is the Hamiltonian on the cylinder. The third line says that $T_F$ is a tensor of weight $\frac32$.
 	\begin{tcolorbox}[breakable]
 		\begin{proof}
-			From \eqref{10.1.15b}, with one integration by parts at (1),
+			From \eqref{10.1.15b}, where $z^{m+1}=w^{m+1}+(m+1)w^m(z-w)+\cdots$ gives the residue of the double pole, and with one integration by parts at (1),
 			\begin{align*}
 				[L_{m},G_{r}]&= \oint_{0}\frac{\dif w}{2\pi\mi}\, w^{r+1/2} \oint_{w}\frac{\dif z}{2\pi\mi}\,z^{m+1}
 				\left[\frac{3T_{F}(w)}{2(z-w)^{2}}+\frac{\partial T_{F}(w)}{z-w}\right] \\
@@ -586,8 +615,8 @@ and they satisfy the $N=1$ algebra with
 	\end{enumerate}
 	In the two sectors, the contributions are
 	\begin{equation*}
-		\text{R:}\ \ D\Bigl(\underbrace{\frac1{16}}_{\text{plane}}\;\underbrace{-\,\frac1{24}}_{X^\mu}\;\underbrace{+\,\frac1{24}}_{\psi^\mu}\Bigr)=\frac{D}{16}\:,\qquad
-		\text{NS:}\ \ D\Bigl(\underbrace{\frac1{16}}_{\text{plane}}\;\underbrace{-\,\frac1{24}}_{X^\mu}\;\underbrace{-\,\frac1{48}}_{\psi^\mu}\Bigr)=0\:.
+		\text{R:}\ \ D\Bigl(\underbrace{\frac1{16}}_{\mathclap{\text{plane}}}\;\underbrace{-\,\frac1{24}}_{\mathclap{X^\mu}}\;\underbrace{+\,\frac1{24}}_{\mathclap{\psi^\mu}}\Bigr)=\frac{D}{16}\:,\qquad
+		\text{NS:}\ \ D\Bigl(\underbrace{\frac1{16}}_{\mathclap{\text{plane}}}\;\underbrace{-\,\frac1{24}}_{\mathclap{X^\mu}}\;\underbrace{-\,\frac1{48}}_{\mathclap{\psi^\mu}}\Bigr)=0\:.
 	\end{equation*}
 	So,
 	\begin{equation}
@@ -1257,8 +1286,8 @@ and they satisfy the $N=1$ algebra with
 	\end{subequations}
 	The constant $a^{\mathrm g}$ is the weight of the ghost ground state. As for $a^{\mathrm m}$ in \eqref{10.2.13}, it consists of the shift $\frac{1}{24}c^{\mathrm g}$ from the cylinder to the plane and of the zero-point energies. The pair $b,c$ contributes like two periodic fermions. The pair $\beta,\gamma$ has the modes of two fermions but commutes, which reverses the sign:
 	\begin{align*}
-		\mathrm{NS}:\quad a^{\mathrm g}&=\underbrace{-\frac{15}{24}}_{\text{cylinder}}\;\underbrace{{}+\frac1{12}}_{bc}\;\underbrace{{}+\frac1{24}}_{\beta\gamma} \:, &
-		\mathrm{R}:\quad a^{\mathrm g}&=\underbrace{-\frac{15}{24}}_{\text{cylinder}}\;\underbrace{{}+\frac1{12}}_{bc}\;\underbrace{{}-\frac1{12}}_{\beta\gamma} \:.
+		\mathrm{NS}:\quad a^{\mathrm g}&=\underbrace{-\frac{15}{24}}_{\mathclap{\text{cylinder}}}\;\underbrace{{}+\frac1{12}}_{\mathclap{bc}}\;\underbrace{{}+\frac1{24}}_{\mathclap{\beta\gamma}} \:, &
+		\mathrm{R}:\quad a^{\mathrm g}&=\underbrace{-\frac{15}{24}}_{\mathclap{\text{cylinder}}}\;\underbrace{{}+\frac1{12}}_{\mathclap{bc}}\;\underbrace{{}-\frac1{12}}_{\mathclap{\beta\gamma}} \:.
 	\end{align*}Therefore the constant $a^{\mathrm{g}}$ is
 	\begin{equation}
 		\mathrm{R}:\quad a^{\mathrm{g}}= -\frac{5}{8} \:, \qquad
@@ -1281,8 +1310,8 @@ and they satisfy the $N=1$ algebra with
 	\end{tcolorbox}
 	\noindent The $bc$ part alone, with $c=-26$, gives $-\frac{26}{24}+\frac1{12}=-1$ as in the bosonic string. The rest belongs to $\beta\gamma$, with $c=11$,
 	\begin{equation*}
-		\text{NS}:\quad -\frac12=\underbrace{-1}_{bc}+\underbrace{\frac{11}{24}+\frac1{24}}_{\beta\gamma:\ 1/2} \:,\qquad\qquad
-		\text{R}:\quad -\frac58=\underbrace{-1}_{bc}+\underbrace{\frac{11}{24}-\frac1{12}}_{\beta\gamma:\ 3/8} \:,
+		\text{NS}:\quad -\frac12=\underbrace{-1}_{\mathclap{bc}}+\underbrace{\frac{11}{24}+\frac1{24}}_{\mathclap{\beta\gamma:\ 1/2}} \:,\qquad\qquad
+		\text{R}:\quad -\frac58=\underbrace{-1}_{\mathclap{bc}}+\underbrace{\frac{11}{24}-\frac1{12}}_{\mathclap{\beta\gamma:\ 3/8}} \:,
 	\end{equation*}
 	and $\frac12$ and $\frac38$ are the weights we expected. Together with the matter constants \eqref{10.2.13} for $D=10$, the total is
 	\begin{equation*}
@@ -1391,10 +1420,10 @@ and they satisfy the $N=1$ algebra with
 	\end{equation}
 	The derivatives of the first relation are $\partial\xi(z)\eta(0)\sim-z^{-2}$ and $\eta(z)\partial\xi(0)\sim z^{-2}$, and all products come out right,\footnote{Here $\me^{\pm\phi}$ is taken to commute with $\eta$ and $\partial\xi$. If the cocycles at the end of this section make them anticommute, the same signs result with the order $\beta\cong\partial\xi\,\me^{-\phi}$, $\gamma\cong\me^{\phi}\eta$.}
 	\begin{align*}
-		\beta(z)\beta(0)&=\underbrace{O(z^{-1})}_{\me^{-\phi}\me^{-\phi}}\underbrace{O(z)}_{\partial\xi\,\partial\xi}=O(z^0) \:, &
-		\gamma(z)\gamma(0)&=\underbrace{O(z^{-1})}_{\me^{\phi}\me^{\phi}}\underbrace{O(z)}_{\eta\eta}=O(z^0) \:,\\
-		\beta(z)\gamma(0)&\sim\underbrace{z}_{\me^{-\phi}\me^{\phi}}\cdot\underbrace{\Bigl(-\frac1{z^{2}}\Bigr)}_{\partial\xi\,\eta}=-\frac1z \:, &
-		\gamma(z)\beta(0)&\sim\underbrace{z}_{\me^{\phi}\me^{-\phi}}\cdot\underbrace{\frac{1}{z^{2}}}_{\eta\,\partial\xi}=\frac1z \:.
+		\beta(z)\beta(0)&=\underbrace{O(z^{-1})}_{\mathclap{\me^{-\phi}\me^{-\phi}}}\underbrace{O(z)}_{\mathclap{\partial\xi\,\partial\xi}}=O(z^0) \:, &
+		\gamma(z)\gamma(0)&=\underbrace{O(z^{-1})}_{\mathclap{\me^{\phi}\me^{\phi}}}\underbrace{O(z)}_{\mathclap{\eta\eta}}=O(z^0) \:,\\
+		\beta(z)\gamma(0)&\sim\underbrace{z}_{\mathclap{\me^{-\phi}\me^{\phi}}}\cdot\underbrace{\Bigl(-\frac1{z^{2}}\Bigr)}_{\mathclap{\partial\xi\,\eta}}=-\frac1z \:, &
+		\gamma(z)\beta(0)&\sim\underbrace{z}_{\mathclap{\me^{\phi}\me^{-\phi}}}\cdot\underbrace{\frac{1}{z^{2}}}_{\mathclap{\eta\,\partial\xi}}=\frac1z \:.
 	\end{align*}The $\eta\xi$ theory is thus a CFT of the $bc$ type.
 	
 	We also need the energy-momentum tensor{} to find the weights of the exponentials. For the moment we consider a general $\beta\gamma$ system, where $\beta$ has weight $\lambda^{\prime}$. The OPE with the current is
@@ -1436,8 +1465,8 @@ and they satisfy the $N=1$ algebra with
 	\end{tcolorbox}
 	\noindent Therefore, the exponentials in the bosonization (\ref{10.4.13}) have weights $\lambda^{\prime}-1$ and $-\lambda^{\prime}$ respectively. Since the weights of $\beta$ and $\gamma$ are $\lambda^{\prime}$ and $1-\lambda^{\prime}$ respectively, the weights of $\eta$ and $\xi$ are 1 and 0,
 	\begin{equation*}
-		\beta:\quad \lambda^{\prime}=\underbrace{\lambda^{\prime}-1}_{\me^{-\phi}}+\underbrace{1}_{\partial\xi} \:,\qquad\qquad
-		\gamma:\quad 1-\lambda^{\prime}=\underbrace{-\lambda^{\prime}}_{\me^{\phi}}+\underbrace{1}_{\eta} \:.
+		\beta:\quad \lambda^{\prime}=\underbrace{\lambda^{\prime}-1}_{\mathclap{\me^{-\phi}}}+\underbrace{1}_{\mathclap{\partial\xi}} \:,\qquad\qquad
+		\gamma:\quad 1-\lambda^{\prime}=\underbrace{-\lambda^{\prime}}_{\mathclap{\me^{\phi}}}+\underbrace{1}_{\mathclap{\eta}} \:.
 	\end{equation*}This is the $bc$ system with $\lambda=1$. With $b\to\eta$ and $c\to\xi$, \eqref{2.5.11a} is $(\partial\eta)\xi-\partial(\eta\xi)$, so we have
 	\begin{equation}
 		T_{B}^{\eta\xi} = -\eta \partial\xi \label{10.4.17}
@@ -1528,8 +1557,8 @@ and they satisfy the $N=1$ algebra with
 	\end{equation}
 	where $\Theta_{\mathbf{s}}$ is the spin field defined by equation (\ref{10.3.29}). Both massless operators \eqref{10.4.22} and \eqref{10.4.25} have the weight 1:
 	\begin{equation*}
-		\text{NS}:\quad \underbrace{\frac12}_{\me^{-\phi}}+\underbrace{\frac12}_{\me^{\pm\mi H^a}}=1 \:,\qquad\qquad
-		\text{R}:\quad \underbrace{\frac38}_{\me^{-\phi/2}}+\underbrace{\frac58}_{\Theta_{\mathbf{s}}}=1 \:,
+		\text{NS}:\quad \underbrace{\frac12}_{\mathclap{\me^{-\phi}}}+\underbrace{\frac12}_{\mathclap{\me^{\pm\mi H^a}}}=1 \:,\qquad\qquad
+		\text{R}:\quad \underbrace{\frac38}_{\mathclap{\me^{-\phi/2}}}+\underbrace{\frac58}_{\mathclap{\Theta_{\mathbf{s}}}}=1 \:,
 	\end{equation*}
 	A holomorphic operator of weight 1 is a conserved current on the worldsheet. The charge of $\mathscr V_{\mathbf s}$ will turn spacetime bosons into fermions, \eqref{10.6.15}.
 	
@@ -1619,8 +1648,8 @@ and they satisfy the $N=1$ algebra with
 	\end{equation}
 	The constants are the sums $a^{\mathrm m}+a^{\mathrm g}$ of section~\ref{sec:10.4}. For a total $c=0$ there is no shift $\frac{c}{24}$, and they are pure zero-point energies:
 	\begin{align*}
-		\text{NS}:&\quad \underbrace{10\left(-\frac{1}{24}-\frac{1}{48}\right)}_{X^\mu,\ \psi^\mu}+\underbrace{2\left(\frac1{24}+\frac1{48}\right)}_{bc,\ \beta\gamma} \:,\qquad
-		\text{R}:\quad \underbrace{10\left(-\frac{1}{24}+\frac{1}{24}\right)}_{X^\mu,\ \psi^\mu}+\underbrace{2\left(\frac1{24}-\frac1{24}\right)}_{bc,\ \beta\gamma} \:.
+		\text{NS}:&\quad \underbrace{10\left(-\frac{1}{24}-\frac{1}{48}\right)}_{\mathclap{X^\mu,\ \psi^\mu}}+\underbrace{2\left(\frac1{24}+\frac1{48}\right)}_{\mathclap{bc,\ \beta\gamma}} \:,\qquad
+		\text{R}:\quad \underbrace{10\left(-\frac{1}{24}+\frac{1}{24}\right)}_{\mathclap{X^\mu,\ \psi^\mu}}+\underbrace{2\left(\frac1{24}-\frac1{24}\right)}_{\mathclap{bc,\ \beta\gamma}} \:.
 	\end{align*}The ghost fields cancel the longitudinal zero-point energy, and what is left is the contribution of the transverse modes
 	\begin{equation}
 		\text{NS}:\quad 8\left(-\frac{1}{24}-\frac{1}{48}\right) = -\frac{1}{2} \:, \qquad
@@ -1676,7 +1705,7 @@ and they satisfy the $N=1$ algebra with
 	\end{equation*}
 	The number of polarizations is the number of transverse directions in \eqref{10.5.5},
 	\begin{equation*}
-		\underbrace{10}_{\psi_{-1/2}^\mu}-\underbrace{1}_{e\cdot k=0}-\underbrace{1}_{e\cong e+\lambda k}=8 \:.
+		\underbrace{10}_{\mathclap{\psi_{-1/2}^\mu}}-\underbrace{1}_{\mathclap{e\cdot k=0}}-\underbrace{1}_{\mathclap{e\cong e+\lambda k}}=8 \:.
 	\end{equation*} An excitation of $X^\mu$ by $\alpha_{-1}^\mu$ raises $N$ by a whole unit, and gives a massive state{} with $\alpha^\prime m^2=1/2$.
 	
 	In the R sector, the lowest state is
@@ -1824,7 +1853,7 @@ and they satisfy the $N=1$ algebra with
 		\begin{proof}
 			For a state $\lvert i,\mathbf{s}\rangle u_{i\mathbf{s}}$, the combination $\chi=\Gamma^iu_i$ of \eqref{10.5.19} is a spinor of the opposite chirality, because $\Gamma_{(8)}\Gamma^i=-\Gamma^i\Gamma_{(8)}$. We write
 			\begin{equation*}
-				u_i=\underbrace{\frac18\Gamma_i\chi}_{\mathbf{8}^{\prime}}+\underbrace{\Bigl(u_i-\frac18\Gamma_i\chi\Bigr)}_{\rho_i} \:,\qquad
+				u_i=\underbrace{\frac18\Gamma_i\chi}_{\mathclap{\mathbf{8}^{\prime}}}+\underbrace{\Bigl(u_i-\frac18\Gamma_i\chi\Bigr)}_{\mathclap{\rho_i}} \:,\qquad
 				\Gamma^i\rho_i=\chi-\frac18\,\Gamma^i\Gamma_i\,\chi=0 \:,
 			\end{equation*}
 			since $\Gamma^i\Gamma_i=8$. Any $\chi$ in the $\mathbf{8}^{\prime}$ can occur, so the condition $\Gamma^i\rho_i=0$ leaves $64-8=56$ states, and a rotation does not mix the two parts:
@@ -1914,6 +1943,16 @@ and they satisfy the $N=1$ algebra with
 	\begin{equation}
 		\{Q_{\text{B}},b_{n}\} = L_{n}\:, \qquad [Q_{\text{B}},\beta_{r}]=G_{r}\:. \label{10.5.23}
 	\end{equation}
+	\begin{tcolorbox}[breakable]
+		\begin{proof}
+			The modes are $b_n=\oint_0\frac{\dif w}{2\pi\mi}\,w^{n+1}b(w)$ and $\beta_r=\oint_0\frac{\dif w}{2\pi\mi}\,w^{r+1/2}\beta(w)$. The current $j_{\rm B}$ and $b$ are anticommuting, and $\beta$ is commuting, so the difference of the two circles in $z$ gives an anticommutator for $b_n$ and a commutator for $\beta_r$. The antiholomorphic current has no singularity with $b$ or $\beta$. The integral over $z$ around $w$ takes only the simple pole of \eqref{10.5.22}, whatever the higher poles are,
+			\begin{align*}
+				\{Q_{\rm B},b_n\}&=\oint_0\frac{\dif w}{2\pi\mi}\,w^{n+1}\operatorname{Res}_{z\to w}j_{\rm B}(z)b(w)=\oint_0\frac{\dif w}{2\pi\mi}\,w^{n+1}T_B(w)=L_n\:,\\
+				[Q_{\rm B},\beta_r]&=\oint_0\frac{\dif w}{2\pi\mi}\,w^{r+1/2}\operatorname{Res}_{z\to w}j_{\rm B}(z)\beta(w)=\oint_0\frac{\dif w}{2\pi\mi}\,w^{r+1/2}T_F(w)=G_r\:. \qedhere
+			\end{align*}
+		\end{proof}
+	\end{tcolorbox}
+	\noindent
 	In order for the BRST charge to be properly defined, the BRST current must be periodic. Therefore, the periodicity of the SCFT supercurrent must be the same as that of $\psi^{\mu}, \beta, \gamma$. The expansion of the BRST operator is
 	\begin{align}
 		Q_{\text{B}} &= \sum_{m} c_{-m}L_{m}^{\text{m}} + \sum_{r}\gamma_{-r}G_{r}^{\text{m}} 
@@ -2187,6 +2226,23 @@ and they satisfy the $N=1$ algebra with
 		Q_{\mathbf s}=\frac{1}{2\pi\mi}\oint\dif z\,\mathscr V_{\mathbf s}\:,\qquad \tilde Q_{\mathbf s}=-\frac{1}{2\pi\mi}\oint\dif\bar z\,\tilde{\mathscr V}_{\mathbf s}
 	\end{equation*}
 	are conserved. The operator $\mathscr V_{\mathbf s}$ has $\alpha=1$, so $Q_{\mathbf s}$ changes $\alpha\to\alpha+1$ and turns a spacetime boson into a fermion. Its contour closes around another vertex operator only if there is no branch cut. The condition (a) for the sector (R$+$,NS$+$) therefore also ensures that supersymmetry acts on all states of the theory.
+	\begin{tcolorbox}[breakable]
+		\begin{proof}
+			Under $z\to z^\prime(z)$ the form $\dif z\,\mathscr V_{\mathbf s}$ does not change, because $\mathscr V_{\mathbf s}$ has weight $(1,0)$. Let $\mathcal A(w)$ be the operator of a state. The difference of $Q_{\mathbf s}$ integrated on a circle outside $w$ and on one inside, with the sign of the statistics, is the integral on a small circle around $w$, since $\bar\partial\mathscr V_{\mathbf s}=0$ between the two,
+			\begin{equation*}
+				\Bigl[\oint_{|z|>|w|}-\oint_{|z|<|w|}\Bigr]\frac{\dif z}{2\pi\mi}\,\mathsf R\bigl(\mathscr V_{\mathbf s}(z)\,\mathcal A(w)\bigr)=\oint_w\frac{\dif z}{2\pi\mi}\,\mathscr V_{\mathbf s}(z)\,\mathcal A(w)\:.
+			\end{equation*}
+			For $\mathcal A=\me^{q\phi}\me^{\mi\mathbf s^\prime\cdot H}$, with $\Theta_{\mathbf s}=\me^{\mi\mathbf s\cdot H}$, we have
+			\begin{equation*}
+				\mathscr V_{\mathbf s}(z)\,\mathcal A(w)\sim(z-w)^{\mathbf s\cdot\mathbf s^\prime+q/2}\:\bigl[\mathcal O_0(w)+(z-w)\,\mathcal O_1(w)+\cdots\bigr]\:.
+			\end{equation*}
+			The circle around $w$ closes, and the integral is the residue, only if the exponent is an integer. In the NS sector, $q=-1$ and $\mathbf s^\prime=\pm\mathbf e_a$, so $\mathbf s\cdot\mathbf s^\prime-\frac12$ is $0$ or $-1$. In the R sector, $q=-\frac12$, and if $\mathbf s$ and $\mathbf s^\prime$ differ in $k$ of the five signs,
+			\begin{equation*}
+				\mathbf s\cdot\mathbf s^\prime-\tfrac14=\frac{5-2k}{4}-\frac14=1-\frac k2\:,
+			\end{equation*}
+			which is an integer for even $k$, that is, for $\mathbf s^\prime$ of the same chirality as $\mathbf s$.
+		\end{proof}
+	\end{tcolorbox}
 
 	This is the first time that we encounter spacetime supersymmetry. The Type IIA and Type IIB supergravities describe the low-energy physics of the Type IIA and Type IIB superstrings. Each of them has a unique massless representation, which has $2^8=256$ states. Of the 32 supercharges, half annihilate a massless state with a given momentum. The other 16 form 8 pairs of raising and lowering operators, and each pair has two states. The massless states of the Type II superstrings form these representations of the $d=10$ IIA and IIB supersymmetry.
 
@@ -2223,7 +2279,7 @@ and they satisfy the $N=1$ algebra with
 	\end{align*}
 	With Chan-Paton factors, the gauge group is $U(n)$ in the oriented case and $SO(n)$ or $Sp(k)$ in the unoriented case. The spinor $\mathbf{8}$ or $\mathbf{8}^{\prime}$ is related to the gauge boson by supersymmetry and is called the \emph{gaugino}. Since supersymmetry commutes with the gauge symmetry, the gauginos are in the adjoint representation of the gauge group, like the gauge bosons.
 
-	Not all of these theories are consistent. The open string multiplet has 16 states, which form a representation of $d=10$, $N=1$ supersymmetry, but not of $N=2$. By the counting above, 16 supercharges give $2^4=16$ massless states and 32 supercharges at least $2^8$. The reason is found at the end of the open string. There the left-moving fields are reflected into the right-moving ones, so only one combination of $Q_{\mathbf s}$ and $\tilde Q_{\mathbf s}$ is conserved. The gravitino of the other combination would couple to a current that is not conserved. An oriented closed superstring has two gravitinos ($N=2$), so open superstrings cannot couple to it. They can couple only to the unoriented closed string theory (\ref{10.6.18}), and for the interactions to be consistent the open strings must then also be unoriented. With the chirality in (\ref{10.6.18}), the massless open string states must be $\mathbf{8}_{v}+\mathbf{8}$. This is required by spacetime supersymmetry, and it also follows from the conservation of $\exp(\pi\mi F)$ on the worldsheet. The result is the \emph{Type I unoriented open plus closed superstring theory}, with the massless states
+	Not all of these theories are consistent. The open string multiplet has 16 states, which form a representation of $d=10$, $\mathcal N=1$ supersymmetry, but not of $\mathcal N=2$. Here $\mathcal N$ counts the smallest spinors of supercharges (appendix~\hyperref[sec:D.2]{D.2}), and in ten dimensions each of them has 16 components. By the counting above, 16 supercharges give $2^4=16$ massless states and 32 supercharges at least $2^8$. The reason is found at the end of the open string. There the left-moving fields are reflected into the right-moving ones, so only one combination of $Q_{\mathbf s}$ and $\tilde Q_{\mathbf s}$ is conserved. The gravitino of the other combination would couple to a current that is not conserved. An oriented closed superstring has two gravitinos ($\mathcal N=2$), so open superstrings cannot couple to it. They can couple only to the unoriented closed string theory (\ref{10.6.18}), and for the interactions to be consistent the open strings must then also be unoriented. With the chirality in (\ref{10.6.18}), the massless open string states must be $\mathbf{8}_{v}+\mathbf{8}$. This is required by spacetime supersymmetry, and it also follows from the conservation of $\exp(\pi\mi F)$ on the worldsheet. The result is the \emph{Type I unoriented open plus closed superstring theory}, with the massless states
 	\begin{equation}
 		[0]+[2]+(2)+\mathbf{8}^{\prime}+\mathbf{56} + (\mathbf{8}_{v}+\mathbf{8})_{SO(n)\:\text{or}\:Sp(k)} \:.\label{10.6.19}
 	\end{equation}
@@ -2279,7 +2335,7 @@ and they satisfy the $N=1$ algebra with
 		\begin{proof}
 			By \eqref{10.3.25} the ground state is $\exp[\mi(-\nu+\frac12)H]=\exp(\frac\mi2\alpha H)$, with the weight $\frac12(\frac\alpha2)^2=\frac{\alpha^2}8$. The transformation from the plane to the cylinder adds $-\frac{c}{24}=-\frac1{24}$. The oscillators \eqref{10.7.5} have the energies $m-\frac{1-\alpha}2$ and $m-\frac{1+\alpha}2$, and each of them is occupied 0 or 1 times. Therefore
 			\begin{align*}
-				\operatorname{Tr}_{\alpha}\bigl(q^{H}\bigr)&=\underbrace{q^{\alpha^2/8-1/24}}_{\text{ground state}}\;\prod_{m=1}^{\infty}\underbrace{\Bigl[1+q^{m-(1-\alpha)/2}\Bigr]}_{\psi}\underbrace{\Bigl[1+q^{m-(1+\alpha)/2}\Bigr]}_{\overline\psi}\\
+				\operatorname{Tr}_{\alpha}\bigl(q^{H}\bigr)&=\underbrace{q^{\alpha^2/8-1/24}}_{\mathclap{\text{ground state}}}\;\prod_{m=1}^{\infty}\underbrace{\Bigl[1+q^{m-(1-\alpha)/2}\Bigr]}_{\mathclap{\psi}}\underbrace{\Bigl[1+q^{m-(1+\alpha)/2}\Bigr]}_{\mathclap{\overline\psi}}\\
 				&= q^{(3\alpha^{2}-1)/24}\prod_{m=1}^{\infty}\Bigl[1+q^{m-(1-\alpha)/2}\Bigr]
 				\Bigl[1+q^{m-(1+\alpha)/2}\Bigr] \:. \qedhere
 			\end{align*}
@@ -2400,7 +2456,7 @@ and they satisfy the $N=1$ algebra with
 	\end{subequations}
 	so that naively $Z^{\alpha}{}_{\beta}(\tau) = Z^{\beta}{}_{-\alpha}(-1/\tau)$. The transformation $\tau\to-1/\tau$ exchanges space and time. Together,
 	\begin{equation*}
-		\underbrace{Z^0{}_0}_{\operatorname{Tr}_{\rm NS}q^H}\;\overset{\tau+1}{\longleftrightarrow}\;\underbrace{Z^0{}_1}_{\operatorname{Tr}_{\rm NS}\exp(\pi\mi F)q^H}\;\overset{-1/\tau}{\longleftrightarrow}\;\underbrace{Z^1{}_0}_{\operatorname{Tr}_{\rm R}q^H} \:.
+		\underbrace{Z^0{}_0}_{\operatorname{Tr}_{\rm NS}q^H}\;\overset{\tau+1}{\longleftrightarrow}\;\underbrace{Z^0{}_1}_{\operatorname{Tr}_{\rm NS}\exp(\pi\mi F)q^H}\;\overset{-1/\tau}{\longleftrightarrow}\;\underbrace{Z^1{}_0}_{\mathclap{\operatorname{Tr}_{\rm R}q^H}} \:.
 	\end{equation*}
 	If the spectrum contains NS states, the first step requires a trace with $\exp(\pi\mi F)$, which is a projection, and the second step requires the R sector. From any path integral, these two transformations lead to one with $\alpha=1$, which explains rule (c) of the previous section.
 
@@ -2657,7 +2713,7 @@ and they satisfy the $N=1$ algebra with
 	\end{tcolorbox}
 	\noindent The divergence as $s\to\infty$ is due to the tadpoles of massless closed string states, which must here be NS-NS states. We interpret it as a dilaton-graviton interaction $(-G)^{1/2}\me^{-\Phi}$.
 
-	However, there is a contradiction here, because the $d=10$, $N=1$ supersymmetry algebra does not allow such a term. Even more strangely, $Z_{C_{2},1}$ has a divergence of the same size and opposite sign, which can only come from the tadpole of an R-R state. But the only massless R-R state is a 2nd-rank tensor, which cannot have a Lorentz-invariant tadpole, since no constant antisymmetric tensor with two indices is Lorentz invariant.
+	However, there is a contradiction here, because the $d=10$, $\mathcal N=1$ supersymmetry algebra does not allow such a term. Even more strangely, $Z_{C_{2},1}$ has a divergence of the same size and opposite sign, which can only come from the tadpole of an R-R state. But the only massless R-R state is a 2nd-rank tensor, which cannot have a Lorentz-invariant tadpole, since no constant antisymmetric tensor with two indices is Lorentz invariant.
 
 	One can guess the following solution. The Type IIB string has potentials of rank $n$ for all even $n$, where $n$ and $8-n$ are equivalent by Poincar\'e duality. The $\Omega$ projection removes $n=0$ and the equivalent $n=8$, as well as $n=4$, that is, all multiples of 4. What remains is $n=2$, the equivalent $n=6$, and $n=10$. A 10-form potential $C_{10}$ is allowed in 10 dimensions, but its 11-form field strength $\dif C_{10}$ is zero. It therefore has no propagating states, and we do not find it among the massless states of the string. The integral of this potential over spacetime
 	\begin{equation}
@@ -2818,7 +2874,7 @@ and they satisfy the $N=1$ algebra with
 			\begin{align*}
 				-16q^{1/3}\prod_{m=1}^{\infty}[1+(-1)^{m}q^{m}]^{8}
 				&=-16\,q^{1/3}\prod_{k=1}^{\infty}(1+q^{2k})^{8}(1-q^{2k-1})^{8}\\
-				&\eqs{1}-\underbrace{q^{-1/3}\prod_{k=1}^{\infty}(1-q^{2k-1})^{8}}_{Z^0{}_1(2\mi t)^4}\;\underbrace{16\,q^{2/3}\prod_{k=1}^{\infty}(1+q^{2k})^{8}}_{Z^1{}_0(2\mi t)^4} \:.
+				&\eqs{1}-\underbrace{q^{-1/3}\prod_{k=1}^{\infty}(1-q^{2k-1})^{8}}_{\mathclap{Z^0{}_1(2\mi t)^4}}\;\underbrace{16\,q^{2/3}\prod_{k=1}^{\infty}(1+q^{2k})^{8}}_{\mathclap{Z^1{}_0(2\mi t)^4}} \:.
 			\end{align*}
 			At (1) we have used \eqref{10.7.7b} with $q\to q^2$. The right side is $-Z^{0}{}_{1}(2\mi t)^{4}Z^{1}{}_{0}(2\mi t)^{4}$, and the negative sign is missing in \eqref{10.8.17}. The next formula is not affected, because its $\pm$ contains the total sign.
 		\end{proof}
@@ -2859,7 +2915,7 @@ and they satisfy the $N=1$ algebra with
 
 	\noindent We can now add the three surfaces, with $Z_{C_{2},1}=-Z_{C_{2},0}$ and $Z_{K_{2},1}=-Z_{K_{2},0}$:
 	\begin{equation*}
-		-\,\underbrace{\,n^{2}\,}_{C_2}\;\pm\;\underbrace{2\cdot2^{5}\,n}_{M_2}\;-\,\underbrace{\,2^{10}\,}_{K_2}=-\bigl(n^{2}\mp2\cdot32\,n+32^{2}\bigr)=-\bigl(\underbrace{\,n\,}_{\text{disk}}\mp\underbrace{\,32\,}_{RP_2}\bigr)^{2} \:.
+		-\,\underbrace{\,n^{2}\,}_{\mathclap{C_2}}\;\pm\;\underbrace{2\cdot2^{5}\,n}_{\mathclap{M_2}}\;-\,\underbrace{\,2^{10}\,}_{\mathclap{K_2}}=-\bigl(n^{2}\mp2\cdot32\,n+32^{2}\bigr)=-\bigl(\underbrace{\,n\,}_{\mathclap{\text{disk}}}\mp\underbrace{\,32\,}_{\mathclap{RP_2}}\bigr)^{2} \:.
 	\end{equation*}The total divergence of the R-R exchange is
 	\begin{equation}
 		Z_{1} = -\mi(n\mp 32)^{2} \frac{V_{10}}{8\pi (8\pi^{2}\alpha^{\prime})^{5}}
@@ -2874,3 +2930,5 @@ and they satisfy the $N=1$ algebra with
 		\operatorname{Tr}_{\mathrm{a}}(t^{6})=(n-32)\operatorname{Tr}_{\mathrm{v}}(t^{6})+15\operatorname{Tr}_{\mathrm{v}}(t^{2})\operatorname{Tr}_{\mathrm{v}}(t^{4})
 	\end{equation*}
 	is zero.
+
+\input{chapters/exercises10}

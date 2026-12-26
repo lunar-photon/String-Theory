@@ -35,13 +35,13 @@ Close to the horizon, where we compare them, we write $r=r_{\rm s}+\rho^2/4r_{\r
 		X^1&=\rho\,\cosh(t/2r_{\rm s}) \:.
 	\end{aligned} \label{bh.1.3}
 \end{equation}
-In the coordinates $X^0$ and $X^1$ the first two terms are $-(\dif X^0)^2+(\dif X^1)^2$. Spacetime is thus flat near the horizon, over distances small compared with $r_{\rm s}$, and a freely falling observer notices nothing when crossing $\rho=0$. We assume that this observer finds the quantum fields in their vacuum there. An observer at rest, in contrast, has constant $\rho$, and the worldline is the hyperbola $(X^1)^2-(X^0)^2=\rho^2$ on the left of figure~\ref{fig:bh1}, with the acceleration $1/\rho$.
+In the coordinates $X^0$ and $X^1$ the first two terms are $-(\dif X^0)^2+(\dif X^1)^2$. Spacetime is thus flat near the horizon, over distances small compared with $r_{\rm s}$, and a freely falling observer notices nothing when crossing $\rho=0$. We assume that this observer finds the quantum fields in their vacuum there, which is true in two of the three states compared in section~\hyperref[sec:15.6]{\ref*{sec:15.6}}, those of Unruh and of Hartle and Hawking. An observer at rest, in contrast, has constant $\rho$, and the worldline is the hyperbola $(X^1)^2-(X^0)^2=\rho^2$ on the left of figure~\ref{fig:bh1}, with the acceleration $1/\rho$.
 
 What the observer at rest measures follows from the two-point functions of the fields along this worldline. In the vacuum of flat space they depend only on the interval between two points, which for the times $t$ and $t'$ is
 \begin{equation}
 	(\Delta X^1)^2-(\Delta X^0)^2=-4\rho^2\sinh^2\frac{t-t'}{4r_{\rm s}} \:. \label{bh.1.4}
 \end{equation}
-The interval is periodic under $t\to t+4\pi\mi r_{\rm s}$, and with it the two-point functions. Such a period is known from thermal states: at a temperature $T$ correlation functions are periodic in imaginary time with the period $1/T$, as in section~\hyperref[sec:9.8]{9.8}. The observer therefore finds thermal radiation, and with respect to the time $t$ of a distant observer its temperature is\footnote{S. W. Hawking, Commun. Math. Phys. 43 (1975) 199. The clock of the observer at rest shows $\rho\,\dif t/2r_{\rm s}$, so the local temperature is $1/2\pi\rho$. This is $a/2\pi$ for the acceleration $a=1/\rho$, as for any uniformly accelerated observer in flat space (W. G. Unruh, Phys. Rev. D14 (1976) 870).}
+The interval is periodic under $t\to t+4\pi\mi r_{\rm s}$, and with it the two-point functions. By \eqref{bh.1.3}, $X^0$ and $X^1$ are themselves unchanged by this shift, so the period belongs to every quantity that is regular in them. Such a period is known from thermal states: at a temperature $T$ correlation functions are periodic in imaginary time with the period $1/T$, as in section~\hyperref[sec:9.8]{9.8}. The observer therefore finds thermal radiation, and with respect to the time $t$ of a distant observer its temperature is\footnote{S. W. Hawking, Commun. Math. Phys. 43 (1975) 199. The clock of the observer at rest shows $\rho\,\dif t/2r_{\rm s}$, so the local temperature is $1/2\pi\rho$. This is $a/2\pi$ for the acceleration $a=1/\rho$, as for any uniformly accelerated observer in flat space (W. G. Unruh, Phys. Rev. D14 (1976) 870).}
 \begin{equation}
 	T=\frac1{4\pi r_{\rm s}}=\frac1{8\pi G_{\rm N}M} \:. \label{bh.1.5}
 \end{equation}
@@ -430,7 +430,7 @@ The effect of the length can be seen in the exact coefficients of \eqref{bh.2.6}
 
 Strings of all lengths are contained in the conformal field theory of the Higgs branch. For suitable values of the moduli, the Higgs branch can be described, apart from the four constant gauge fields $A_m\propto\mathds{1}$, as the space of $N_1N_5$ identical points on $T^4$, the orbifold $(T^4)^{N_1N_5}/S_{N_1N_5}$ by the permutations of the points. On an orbifold there are twisted sectors, in which the fields return to themselves only up to an element of the group (section~\hyperref[sec:8.5]{8.5}). Here the group element is a permutation, and each of its cycles of length $w$ is a string of winding number $w$.
 
-\subsection*{What Was Compared}
+\subsection*{The Entropy at Weak and at Strong Coupling}
 
 The two sides of the comparison belong to different values of the coupling,
 \begin{equation}
@@ -807,3 +807,5 @@ The conjecture identifies a theory with gravity and a field theory in fewer dime
 The argument does not apply to a region that collapses or expands with the universe, where a bound of this kind is conjectured for light-like surfaces instead.\footnote{R. Bousso, JHEP 07 (1999) 004.} The bound grows with the area, while the entropy of a field theory without gravity grows with the volume. A theory with gravity therefore has far fewer states, only as many as a theory in one dimension less, and this is called the holographic principle.\footnote{G. 't Hooft, gr-qc/9310026; L. Susskind, J. Math. Phys. 36 (1995) 6377.} For the region close to the D1-D5 system such a theory is known, a field theory on the circle $x^5$ with $c=6N_1N_5$.
 
 The D1-D5 system is not the simplest example, because the size of the torus and the dilaton vary with $r$, and the theory on the branes can be solved only for special values of the moduli. Both complications can be avoided with a single kind of brane. By \eqref{C.4.2} the dilaton of $N$ coincident D$p$-branes is constant only for $p=3$, and the theory on D3-branes at low energy is the $\mathcal N=4$ super-Yang--Mills theory in four dimensions, whose coupling $g_{\rm YM}^2=4\pi g$ (see \eqref{14.1.10}) does not depend on the energy. The horizon of the extremal D3-branes has no area (section~\hyperref[sec:bh.1]{15.1}), so they have no entropy that could be compared with a number of states, but in return both sides have a simple definition, the gauge theory by its action and the region close to the horizon by the metric \eqref{13.8.16} with a constant dilaton.
+
+\input{chapters/exercises15}

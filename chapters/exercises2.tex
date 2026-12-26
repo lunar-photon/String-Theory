@@ -1,0 +1,59 @@
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+
+\begin{exercise}[The central charge along a renormalization group flow]\label{ex:2.1}
+A unitary quantum field theory in the Euclidean plane is invariant under translations and rotations and has a conserved energy-momentum tensor, normalized as in this chapter, but its trace $\Theta=T_a{}^a$ need not vanish. With $r^2=z\bar z$, rotational invariance allows us to write
+\begin{equation*}
+\ev{T_{zz}(z,\bar z)\,T_{zz}(0)}=\frac{F(r)}{z^4}\:,\quad
+\ev{T_{zz}(z,\bar z)\,T_{z\bar z}(0)}=\frac{G(r)}{z^3\bar z}\:,\quad
+\ev{T_{z\bar z}(z,\bar z)\,T_{z\bar z}(0)}=\frac{H(r)}{z^2\bar z^2}\:.
+\end{equation*}
+\begin{enumerate}
+\item[(a)] Which equations does conservation impose on $F$, $G$ and $H$?
+\item[(b)] Show that $C(r)=2F-4G-6H$ equals the central charge in a CFT and never increases with $r$.
+\item[(c)] A theory flows from a CFT with central charge $c_{\rm UV}$ at short distances to one with $c_{\rm IR}$ at long distances. Show that
+\begin{equation*}
+c_{\rm UV}-c_{\rm IR}=\frac{3}{4\pi}\int\dif^2x\;x^2\,\ev{\Theta(x)\,\Theta(0)}\:,
+\end{equation*}
+and test this on one scalar of mass $m$, for which $\Theta=m^2X^2/\alpha'$ and $\ev{X(x)X(0)}=\alpha'K_0(m\lvert x\rvert)$.
+\item[(d)] Perturb a CFT by $g\,\ell^{-y}\int\dif^2\sigma\,\mathcal O$, added to the action, where $\ell$ is a short-distance length and $\mathcal O$ is a primary field of weights $h=\tilde h=1-y/2$ with $0<y\ll1$, $\ev{\mathcal O(x)\mathcal O(0)}=\lvert x\rvert^{-4+2y}$ and $\mathcal O(x)\mathcal O(0)\sim C\,\lvert x\rvert^{-2+y}\,\mathcal O(0)$ with $C>0$. Find $\beta(g)=\ell\,\dif g/\dif\ell$ to order $g^2$.
+\item[(e)] Show that $\Theta=2\pi\beta(g)\,\ell^{-y}\mathcal O$, that for $g>0$ the flow ends at a second CFT, and that $c_{\rm UV}-c_{\rm IR}=y^3/C^2$ to leading order in $y$.
+\item[(f)] The unitary minimal models have $c_m=1-6/m(m+1)$, $m=3,4,\dots$. For large $m$ one of their primary fields has $h=\tilde h=(m-1)/(m+1)$, and its coefficient is $C=4/\sqrt3$ up to terms of order $1/m$. Where does the flow from the model $m$ end, and what is the weight of $\mathcal O$ there?
+\end{enumerate}
+The inequality $c_{\rm UV}\geq c_{\rm IR}$ is Zamolodchikov's $c$-theorem, and the sum rule of (c) follows from the argument that proves its analogue in four dimensions.\footnote{Z. Komargodski, JHEP 07 (2012) 069, arXiv:1112.4538.} The flow of (f) joins neighbouring minimal models, and Gaiotto constructed the interface that maps the operators of one to those of the other.\footnote{D. Gaiotto, arXiv:1201.0767.}
+\end{exercise}
+
+\begin{exercise}[An irrelevant deformation that can be solved]\label{ex:2.2}
+A two-dimensional quantum field theory lives on a circle of length $L$, with $w=\sigma^1+\mi\sigma^2$, $w\cong w+L$ and Euclidean time $\sigma^2$. Let $\lvert n\rangle$ be a nondegenerate eigenstate of energy $E$ and momentum $P$. In the normalization of this chapter
+\begin{equation*}
+\langle n\vert T_{22}\vert n\rangle=\frac{2\pi E}{L}\:,\qquad
+\langle n\vert T_{11}\vert n\rangle=2\pi\,\frac{\partial E}{\partial L}\:,\qquad
+\langle n\vert T_{12}\vert n\rangle=\frac{2\pi\mi P}{L}\:.
+\end{equation*}
+\begin{enumerate}
+\item[(a)] The theory need not be conformal. Show that
+\begin{equation*}
+\langle n\vert T_{ww}(w)T_{\bar w\bar w}(0)\vert n\rangle-\langle n\vert T_{w\bar w}(w)T_{w\bar w}(0)\vert n\rangle
+\end{equation*}
+does not depend on $w$, and express it through $E$, $P$ and $L$.
+\item[(b)] A family of theories with parameter $g$ is defined by $\partial H/\partial g=\int_0^L\dif\sigma^1\,(T_{ww}T_{\bar w\bar w}-T_{w\bar w}^2)$, where $T_{ab}$ is that of the theory at the same $g$. Find the differential equation obeyed by $E(g,L)$.
+\item[(c)] At $g=0$ the theory is a CFT with $c=\tilde c$, and the state has weights $h$ and $\tilde h$. Find $E(g,L)$ exactly.
+\item[(d)] For which $c$ and $g$ is $E+TL$ the spectrum of the closed string of Exercise~\ref{ex:1.1}(d)?
+\item[(e)] For $h,\tilde h\gg c$ a unitary CFT of this kind has $\exp S$ states with $S=2\pi\sqrt{c\,(h-c/24)/6}+2\pi\sqrt{c\,(\tilde h-c/24)/6}$. For the sign of $g$ in (d), find the entropy of the deformed theory at large $E$ and $P=0$, and the highest temperature it allows. What is it for the string with $D=26$?
+\item[(f)] What happens to the energies of (c) for the other sign of $g$?
+\end{enumerate}
+The relation of (a) is Zamolodchikov's.\footnote{A. B. Zamolodchikov, arXiv:hep-th/0401146.} Cavaglià, Negro, Szécsényi and Tateo showed that the deformation of free bosons gives the Nambu--Goto spectrum,\footnote{A. Cavaglià, S. Negro, I. M. Szécsényi and R. Tateo, JHEP 10 (2016) 112, arXiv:1608.05534.} and McGough, Mezei and Verlinde proposed that the sign of (f) places a holographic CFT on a wall at a finite radius of anti-de Sitter space.\footnote{L. McGough, M. Mezei and H. Verlinde, arXiv:1611.03470.}
+\end{exercise}
+
+\begin{exercise}[The Ising model from a state of zero norm]\label{ex:2.3}
+Take one scalar field with the linear dilaton energy-momentum tensor \eqref{2.5.1} with $V=\mi(b-1/b)/\alpha'^{1/2}$ and real $b$, so that $c=1-6(b-1/b)^2$. Write $V_a$ for $:\mathrel{\me^{2\mi aX/\alpha'^{1/2}}}:$.
+\begin{enumerate}
+\item[(a)] Find the weights $h(a)$ of $V_a$. Which other exponential has the same weights, and for which $a_i$ can $\ev{\prod_iV_{a_i}}$ on the sphere be nonzero?
+\item[(b)] For which $h$ is there a combination $(L_{-2}-t\,L_{-1}^2)\lvert h\rangle$ that is annihilated by $L_1$ and $L_2$? Find $t$, and show that $V_{-b/2}$ has one of these weights.
+\item[(c)] Let $\mathcal O$ be a primary field of such a weight, with the combination of (b) equal to zero. Find the differential equation obeyed by $\ev{\mathcal O(z)\,\mathcal O_1(z_1)\cdots\mathcal O_n(z_n)}$ for primary fields $\mathcal O_i$ of weights $h_i$.
+\item[(d)] Let $\mathcal O$ have the weight of $V_{-b/2}$. Show that the operator product of $\mathcal O$ with a primary field of weight $h(a_1)$ contains primary fields of only two weights, $h(a_1\pm b/2)$.
+\item[(e)] The Ising model has $c=\tilde c=\frac12$ and a primary field $\sigma$ with $h=\tilde h=\frac1{16}$, normalized by $\ev{\sigma(z,\bar z)\sigma(0)}=\lvert z\rvert^{-1/4}$. Find $\ev{\sigma\sigma\sigma\sigma}$ on the sphere.
+\item[(f)] Which primary fields appear in the operator product $\sigma\times\sigma$, and with which coefficients?
+\end{enumerate}
+The same method applies with a continuous spectrum. Teschner used four-point functions with such a field to determine the three-point function of Liouville theory,\footnote{J. Teschner, Phys. Lett. B363 (1995) 65, arXiv:hep-th/9507109.} and this method is the basis of the conformal bootstrap in two dimensions.\footnote{S. Ribault, ``Conformal field theory on the plane'', arXiv:1406.4290.}
+\end{exercise}

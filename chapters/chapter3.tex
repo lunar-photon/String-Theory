@@ -508,7 +508,7 @@ To calculate the Faddeev-Popov measure \eqref{3.3.11}, we assume that the choice
 \noindent For $\zeta$ near the identity, we can expand
 \begin{align}
 	\delta g_{a b} &=(1-\mathcal{L}_{\sigma})(1+2\delta\omega)g_{ab}-g_{ab}=2 \delta \omega \,g_{a b}-\nabla_{a} \delta \sigma_{b}-\nabla_{b} \delta \sigma_{a} \nonumber \\
-	&=\underbrace{(2 \delta \omega-\nabla_{c} \delta \sigma^{c}) g_{a b}}_{\rm trace \,part}-2(P_{1} \delta \sigma)_{a b} \:.
+	&=\underbrace{(2 \delta \omega-\nabla_{c} \delta \sigma^{c}) g_{a b}}_{\mathclap{\rm trace \,part}}-2(P_{1} \delta \sigma)_{a b} \:.
 	\label{3.3.16}
 \end{align}
 where $P_1$ is the differential operator that takes a vector into a traceless symmetric 2-tensor
@@ -518,7 +518,7 @@ where $P_1$ is the differential operator that takes a vector into a traceless sy
 \end{equation}
 This is the part of a diffeomorphism that actually changes the shape of the metric, after removing pure scaling. It changes the angles between directions, which a Weyl transformation leaves fixed. To see this, we consider $\delta\sigma^a$ as the displacement of the points on a small circle, as in Figure~\ref{fig:3.7p}. The derivative of the displacement has three parts,
 \begin{equation*}
-	\nabla_a\delta\sigma_b=\underbrace{\tfrac12(\nabla_a\delta\sigma_b-\nabla_b\delta\sigma_a)}_{\text{rotation}}+\underbrace{\tfrac12\,g_{ab}\nabla_c\delta\sigma^c}_{\text{expansion}}+\underbrace{(P_1\delta\sigma)_{ab}}_{\text{shear}} \:.
+	\nabla_a\delta\sigma_b=\underbrace{\tfrac12(\nabla_a\delta\sigma_b-\nabla_b\delta\sigma_a)}_{\mathclap{\text{rotation}}}+\underbrace{\tfrac12\,g_{ab}\nabla_c\delta\sigma^c}_{\mathclap{\text{expansion}}}+\underbrace{(P_1\delta\sigma)_{ab}}_{\mathclap{\text{shear}}} \:.
 \end{equation*}
 The first two take the circle to a circle. The shear makes it an ellipse. In the flat plane, for example,
 \begin{equation*}
@@ -541,7 +541,7 @@ If we make both, the metric does not change, but $X^\mu$ does. This is the confo
 
 We need the operator $P_1$ because we want to split a general change of the metric into three parts:
 \begin{equation*}
-	\delta g = \underbrace{\text{Weyl}}_{\text{trace}}+\underbrace{\text{diffeo}}_{\text{pure gauge}} +\underbrace{\text{physical (moduli)}}_{\text{not gauge}}.
+	\delta g = \underbrace{\text{Weyl}}_{\mathclap{\text{trace}}}+\underbrace{\text{diffeo}}_{\mathclap{\text{pure gauge}}} +\underbrace{\text{physical (moduli)}}_{\mathclap{\text{not gauge}}}.
 \end{equation*}
 Because of the Weyl symmetry of the worldsheet, the first two parts are both pure gauge in string theory. The third part is not contained in \eqref{3.3.16}. It consists of the finite number of parameters mentioned above, which appear only on the entire worldsheet.
 \begin{tcolorbox}[breakable]
@@ -1605,7 +1605,7 @@ Once again we find the mass-shell condition \eqref{3.6.22a}, this time for the f
 \end{equation}
 \eqref{3.6.21} and \eqref{3.6.22b} imply that all components of $s_{\mu\nu}$ and $a_{\mu\nu}$ with an index 0 or 1 are zero. Since \eqref{3.6.22c} fixes $\phi$, exactly $(D-2)^2$ operators are left,
 \begin{equation*}
-	\underbrace{\tfrac{1}{2}(D-2)(D-1)}_{s_{ij}}+\underbrace{\tfrac{1}{2}(D-2)(D-3)}_{a_{ij}}=(D-2)^2 \:,\qquad i,j=2,\dots,D-1 \:,
+	\underbrace{\tfrac{1}{2}(D-2)(D-1)}_{\mathclap{s_{ij}}}+\underbrace{\tfrac{1}{2}(D-2)(D-3)}_{\mathclap{a_{ij}}}=(D-2)^2 \:,\qquad i,j=2,\dots,D-1 \:,
 \end{equation*}
 matching the light-cone result, where the massless states are $\alpha^i_{-1}\tilde\alpha^j_{-1}\lvert0;k\rangle$.
 
@@ -2281,3 +2281,5 @@ For low-energy physics in four dimensions, we keep $X^{0},\dots,X^{3}$ and repla
 It remains to see how large this generalization is. We could introduce any fields with different quantum numbers. In two dimensions, however, many different theories are equivalent. It is generally assumed that all string theories based on different CFTs, but with the same worldsheet gauge symmetries and topologies, are different ground states of one theory. We call them different theories because their worldsheet Lagrangians differ, but they are most likely different vacua of that theory. In fact, as mentioned at the start of Chapter \ref{cha:1}, all string theories appear to be vacua of a single theory.
 
 In explicit examples we will usually take the simplest case, flat 26-dimensional spacetime. But many of the results will be derived in a way that applies to the general string theory described here.
+
+\input{chapters/exercises3}
