@@ -1003,9 +1003,10 @@ If $\alpha^{\prime} s<-1$ and $\alpha^{\prime} t<-1$, the integral $I(s,t)$ conv
 \begin{align}
 	I(s, t) &=\int_{0}^{r} d y y^{-\alpha^{\prime} s-2}+\text{terms analytic at } \alpha^{\prime} s=-1   \nonumber \\
 	&=-\frac{r^{-\alpha^{\prime} s-1}}{\alpha^{\prime} s+1}+\text{terms analytic at } \alpha^{\prime} s=-1 \nonumber\\
-	&=-\frac{1}{\alpha^{\prime} s+1}+\text{terms analytic at } \alpha^{\prime} s=-1 \:. \label{6.4.11}
+	&=-\frac{1}{\alpha^{\prime} s+1}+\text{terms analytic at } \alpha^{\prime} s=-1 \nonumber\\
+	&=-\frac{1}{\alpha^{\prime}(s-m^{2})}+\text{terms analytic at } s=m^{2} \:, \label{6.4.11}
 \end{align}
-In \eqref{6.4.11} the integral was calculated in the region of convergence. We see that the divergence is a pole at $s=-1 / \alpha^{\prime}$, the mass squared of the open string tachyon. Since $s$ is the center-of-mass energy squared of the scattering $1+2 \rightarrow 3+4$, this pole is a resonance produced by an intermediate tachyon. That the lightest state of the string is a tachyon is a special property of the bosonic string and plays no role in this discussion. The pole is due to the process in figure \ref{fig:6.3}(a), where tachyons 1 and 2 merge into a single tachyon, which then splits into tachyons 3 and 4.
+In \eqref{6.4.11} the integral was calculated in the region of convergence. We see that the divergence is a pole at $s=-1 / \alpha^{\prime}=m^{2}$, the mass squared of the open string tachyon. Since $s$ is the center-of-mass energy squared of the scattering $1+2 \rightarrow 3+4$, this pole is a resonance produced by an intermediate tachyon. That the lightest state of the string is a tachyon is a special property of the bosonic string and plays no role in this discussion. The pole is due to the process in figure \ref{fig:6.3}(a), where tachyons 1 and 2 merge into a single tachyon, which then splits into tachyons 3 and 4.
 
 \begin{figure}[!htbp]
 	\begin{center}
@@ -1025,19 +1026,27 @@ Each term on the right is the vertex operator of an open string with momentum $k
 which is the propagator of this state. By \eqref{4.3.21} the exponent is $-L_{0}T$, so $T$ is the Euclidean time for which the intermediate string propagates. For $y\rightarrow0$ the disk becomes a long strip, as on the left of figure~\ref{fig:6.4a}.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		On the boundary the contraction is $-2\alpha^{\prime}\eta^{\mu\nu}\ln y$. Contracting the two exponentials,
-		\begin{align*}
-			\bno\me^{\mi k_{2}\cdot X(y)}\bno\,\bno\me^{\mi k_{1}\cdot X(0)}\bno&=\me^{-k_{2}\cdot k_{1}(-2\alpha^{\prime}\ln y)}\,\bno\me^{\mi k_{2}\cdot X(y)+\mi k_{1}\cdot X(0)}\bno\\
-			&=y^{2\alpha^{\prime}k_{1}\cdot k_{2}}\,\bno\me^{\mi k_{2}\cdot X(y)+\mi k_{1}\cdot X(0)}\bno\:.
-		\end{align*}
-		Inside the normal ordering the field is expanded, $X(y)=X(0)+y\dot X+\frac12y^{2}\ddot X+\ldots$, with the derivatives taken at $0$:
+		By \eqref{6.2.34}, for two points $y>0$ and $0$ on the boundary, $X^{\mu}(y)X^{\nu}(0)-\bno X^{\mu}(y)X^{\nu}(0)\bno=-2\alpha^{\prime}\eta^{\mu\nu}\ln y$. As in \eqref{2.2.13}, Wick's theorem \eqref{2.2.10} gives
 		\begin{equation*}
-			\me^{\mi k_{2}\cdot X(y)+\mi k_{1}\cdot X(0)}=\Bigl\{1+\mi y\,k_{2}\cdot\dot X+y^{2}\Bigl[\frac{\mi}{2}\,k_{2}\cdot\ddot X-\frac12(k_{2}\cdot\dot X)^{2}\Bigr]+\ldots\Bigr\}\,\me^{\mi(k_{1}+k_{2})\cdot X(0)}\:.
+			\bno\me^{\mi k_{2}\cdot X(y)}\bno\,\bno\me^{\mi k_{1}\cdot X(0)}\bno=y^{2\alpha^{\prime}k_{1}\cdot k_{2}}\,\bno\me^{\mi k_{2}\cdot X(y)+\mi k_{1}\cdot X(0)}\bno\:.
 		\end{equation*}
-		The coefficient of $y^{N}$ contains $N$ derivatives, so it is a vertex operator of the level $N$. With $k=k_{1}+k_{2}$, $k_{1}^{2}=k_{2}^{2}=1/\alpha^{\prime}$ and $\alpha^{\prime}m^{2}=N-1$, the total power is
+		Inside the normal ordering all fields commute, so expanding $X(y)=X(0)+\sum_{n=1}^{\infty}\frac{y^{n}}{n!}\,\partial_{y}^{n}X(0)$ combines the two $X(0)$ terms into one with $k=k_{1}+k_{2}$,
 		\begin{equation*}
-			2\alpha^{\prime}k_{1}\cdot k_{2}+N=\alpha^{\prime}\Bigl(k^{2}-\frac{2}{\alpha^{\prime}}\Bigr)+N=\alpha^{\prime}(k^{2}+m^{2})-1\:.
+			\bno\me^{\mi k_{2}\cdot X(y)+\mi k_{1}\cdot X(0)}\bno=\bno\exp\Biggl[\mi\sum_{n=1}^{\infty}\frac{y^{n}}{n!}\,k_{2}\cdot\partial_{y}^{n}X(0)\Biggr]\me^{\mi k\cdot X(0)}\bno\equiv\sum_{N=0}^{\infty}y^{N}\mathscr{O}_{N}(0)\:.
 		\end{equation*}
+		Each $\mathscr{O}_{N}(0)$ is a sum of normal-ordered operators of the form
+		\begin{equation*}
+			\bno\partial_{y}^{n_{1}}X^{\mu_{1}}(0)\cdots\partial_{y}^{n_{r}}X^{\mu_{r}}(0)\,\me^{\mi k\cdot X(0)}\bno\qquad\text{with}\qquad n_{1}+\cdots+n_{r}=N\:.
+		\end{equation*}
+		From the two-point function \eqref{6.2.35} (with $k_{2}=-k_{1}$), $\bno\me^{\mi k\cdot X(y)}\bno$ has boundary conformal weight $\alpha^{\prime}k^{2}$. From \eqref{6.2.36}, the contraction of $\partial_{y}X$ goes like $(y-y^{\prime})^{-2}$, so $\partial_{y}X$ has weight $1$ and $\partial_{y}^{n}X$ has weight $n$. Every term in $\mathscr{O}_{N}(0)$ therefore has total conformal weight (eigenvalue of $L_{0}$ in \eqref{2.7.27})
+		\begin{equation*}
+			h=\alpha^{\prime}k^{2}+(n_{1}+\cdots+n_{r})=\alpha^{\prime}k^{2}+N\:.
+		\end{equation*}
+		Since the external tachyons satisfy $k_{1}^{2}=k_{2}^{2}=1/\alpha^{\prime}$, we have $2k_{1}\cdot k_{2}=(k_{1}+k_{2})^{2}-k_{1}^{2}-k_{2}^{2}=k^{2}-2/\alpha^{\prime}$, so the total power of $y$ multiplying $\mathscr{O}_{N}(0)$ is
+		\begin{equation*}
+			2\alpha^{\prime}k_{1}\cdot k_{2}+N=\alpha^{\prime}k^{2}+N-2=h-2\:.
+		\end{equation*}
+		On shell, a boundary vertex operator has weight $h=1$, so $\alpha^{\prime}m_{N}^{2}=N-1$ by \eqref{4.3.22}. Hence $h-2=\alpha^{\prime}(k^{2}+m_{N}^{2})-1$. In the disk integral \eqref{6.4.10}, integrating the factor $y^{h-2}$ over the unfixed boundary position $y$ near $y=0$ and setting $y=\me^{-T}$ turns $\int_{0}^{1}\dif y\,y^{h-2}$ into $\int_{0}^{\infty}\dif T\,\me^{-(h-1)T}=1/[\alpha^{\prime}(k^{2}+m_{N}^{2})]$, where $h-1=\alpha^{\prime}(k^{2}+m_{N}^{2})$ is the total $L_{0}$ of \eqref{4.3.21}.
 	\end{proof}
 \end{tcolorbox}
 
@@ -1061,6 +1070,40 @@ Unitarity, which we will develop systematically in chapter \ref{cha:9}, requires
 	\frac{S_{D_{2}}(k_{1} ; k_{2} ; k) S_{D_{2}}(-k ; k_{3} ; k_{4})}{-k^{2}+\alpha^{\prime-1}+ \mi \epsilon} 
 	+\text{ terms analytic at } k^{2}=\frac{1}{\alpha^{\prime}}\:. \label{6.4.13}
 \end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $1$ at $0$, $2$ at $y$, $3$ at $1$, and $4$ at $\infty$ (fixing $y_{1},y_{3},y_{4}$ in \eqref{6.4.5} and leaving the modulus integral $\int\dif y$), the disk correlator is given by the path integral
+		\begin{equation*}
+			\langle\mathscr{V}_{4}(\infty)\mathscr{V}_{3}(1)\mathscr{V}_{2}(y)\mathscr{V}_{1}(0)\rangle_{D_{2}}
+			=\int[\dif X\,\dif b\,\dif c]\,\me^{-S_{\mathrm{m}}-S_{\mathrm{g}}}\,\mathscr{V}_{4}(\infty)\mathscr{V}_{3}(1)\mathscr{V}_{2}(y)\mathscr{V}_{1}(0)\:.
+		\end{equation*}
+		Inserting $\sum_{a}\int\frac{\dif^{26}k}{(2\pi)^{26}}\lvert a;-k\rangle\langle a;-k\rvert$ along $|z|=r$ ($y<r<1$) splits this path integral into the outer and inner half-disks,
+		\begin{equation*}
+			\langle\mathscr{V}_{4}(\infty)\mathscr{V}_{3}(1)\mathscr{V}_{2}(y)\mathscr{V}_{1}(0)\rangle_{D_{2}}
+			=\sum_{a}\int\frac{\dif^{26}k}{(2\pi)^{26}}\,\langle\mathscr{V}_{4}(\infty)\mathscr{V}_{3}(1)\lvert a;-k\rangle\,\langle a;-k\rvert\mathscr{V}_{2}(y)\mathscr{V}_{1}(0)\lvert0\rangle\:.
+		\end{equation*}
+		Inserting $y^{L_{0}}y^{-L_{0}}=1$ into the inner factor pulls out $y^{h_{a}-2}$ (with $h_{1}=h_{2}=1$ and $\lambda^{L_{0}}\mathscr{V}(z)\lambda^{-L_{0}}=\lambda^{h}\mathscr{V}(\lambda z)$ at $\lambda=y^{-1}$):
+		\begin{align*}
+			\langle a;-k\rvert\,\mathscr{V}_{2}(y)\,\mathscr{V}_{1}(0)\lvert0\rangle
+			&=\underbrace{\langle a;-k\rvert\,y^{L_{0}}}_{y^{h_{a}}\langle a;-k\rvert}\,
+			\underbrace{\bigl(y^{-L_{0}}\mathscr{V}_{2}(y)\,y^{L_{0}}\bigr)}_{y^{-h_{2}}\mathscr{V}_{2}(1)}\,
+			\underbrace{\bigl(y^{-L_{0}}\mathscr{V}_{1}(0)\,y^{L_{0}}\bigr)}_{y^{-h_{1}}\mathscr{V}_{1}(0)}\,
+			\underbrace{y^{-L_{0}}\lvert0\rangle}_{\lvert0\rangle}\\
+			&=y^{h_{a}-2}\,\langle a;-k\rvert\,\mathscr{V}_{2}(1)\,\mathscr{V}_{1}(0)\lvert0\rangle\:.
+		\end{align*}
+		By the state--operator map, $\lvert a;-k\rangle=\mathscr{V}_{a}(-k;0)\lvert0\rangle$ and $\langle a;-k\rvert=\langle0\rvert\mathscr{V}_{a}(k;\infty)$, so the correlator becomes
+		\begin{equation*}
+			\sum_{a}\int\frac{\dif^{26}k}{(2\pi)^{26}}\,y^{h_{a}-2}\,
+			\underbrace{\langle\mathscr{V}_{4}(\infty)\mathscr{V}_{3}(1)\mathscr{V}_{a}(-k;0)\rangle_{D_{2}}}_{\propto\,S_{D_{2}}(-k;k_{3};k_{4})}\,
+			\underbrace{\langle\mathscr{V}_{a}(k;\infty)\mathscr{V}_{2}(1)\mathscr{V}_{1}(0)\rangle_{D_{2}}}_{\propto\,S_{D_{2}}(k_{1};k_{2};k)}\:.
+		\end{equation*}
+		Integrating over $y\in(0,r)$ with $h_{a}-2=\alpha^{\prime}(k^{2}+m_{a}^{2})-1$ by \eqref{4.3.22} yields
+		\begin{equation*}
+			\int_{0}^{r}\dif y\,y^{h_{a}-2}=\frac{r^{\alpha^{\prime}(k^{2}+m_{a}^{2})}}{\alpha^{\prime}(k^{2}+m_{a}^{2})}=\frac{1}{\alpha^{\prime}(k^{2}+m_{a}^{2})}+\text{analytic}\:.
+		\end{equation*}
+		Keeping the $a=0$ tachyon pole ($m_{0}^{2}=-1/\alpha^{\prime}$) and matching its coefficient with the propagator $-\mi/(k^{2}+m_{0}^{2}-\mi\epsilon)=\mi/(-k^{2}+\alpha^{\prime-1}+\mi\epsilon)$ gives \eqref{6.4.13}.
+	\end{proof}
+\end{tcolorbox}
 The two sides contain different powers of the unknown constant $C_{D_{2}}$, which is therefore determined by this condition. Gathering the factors in the four-tachyon amplitude, including the equal contribution of $I(u, s)$ to this pole, and using the three-tachyon result \eqref{6.4.4}, we find from \eqref{6.4.13}
 \begin{equation}
 	C_{D_{2}}=\me^{-\lambda} C_{D_{2}}^{X} C_{D_{2}}^{\mathrm{g}}=\frac{1}{\alpha^{\prime} g_{\mathrm{o}}^{2}} \:. \label{6.4.14}
@@ -1088,7 +1131,7 @@ The two sides contain different powers of the unknown constant $C_{D_{2}}$, whic
 \end{equation}
 The various functional determinants have dropped out. With unitarity, all normalizations can be expressed in terms of the coupling $g_{\mathrm{o}}$ that appears in the vertex operators. The determinants can also be calculated with careful regularization and renormalization, and the relative normalization of different topologies agrees with the one derived from unitarity.
 
-Continuing analytically past the pole, we encounter further singularities. Expanding the integrand at $y=0$,
+Continuing analytically past the $N=0$ tachyon pole, we expand the same four-tachyon integral $I(s,t)$ around $y=0$ to read off the heavier intermediate states and their propagators $1/(N-1-\alpha^{\prime}s)=1/\alpha^{\prime}(k^{2}+m^{2})$,
 \begin{equation}
 	I(s, t)=\int_{0}^{r} \dif y\: \Bigl[y^{-\alpha^{\prime} s-2}+ (\alpha^{\prime} t+2) y^{-\alpha^{\prime} s-1}+\cdots\Bigr] \:. \label{6.4.16}
 \end{equation}
@@ -1102,18 +1145,11 @@ Here $\alpha^{\prime}t+2=\frac{1}{2}\alpha^{\prime}(t-u)$ at $s=0$ by \eqref{6.4
 \end{equation}
 These are exactly the masses squared of the open string states.
 
-The residue shows the spin of the intermediate states. At the level $N$, the expansion of $(1-y)^{-\alpha^{\prime}t-2}$ gives
+The residue shows the spin of the intermediate states. In \eqref{6.4.11} we set $(1-y)^{-\alpha^{\prime}t-2}\approx 1$ because every higher power $y^{N}$ ($N\ge 1$) is analytic at $\alpha^{\prime}s=-1$. At the higher pole $\alpha^{\prime}s=N-1$, the singular term comes instead from the $y^{N}$ term in the expansion of $(1-y)^{-\alpha^{\prime}t-2}$, which gives
 \begin{equation*}
 	I(s,t)=-\frac{1}{\alpha^{\prime}s-N+1}\,\frac{(\alpha^{\prime}t+2)(\alpha^{\prime}t+3)\cdots(\alpha^{\prime}t+N+1)}{N!}+\cdots\:,
 \end{equation*}
-a polynomial of degree $N$ in $t$. At fixed energy, $t$ is linear in $\cos\theta$, where $\theta$ is the scattering angle in \eqref{6.4.27}. An intermediate particle with spin $J$ gives an angular dependence of degree $J$, which is the Legendre polynomial $P_{J}(\cos\theta)$ in three space dimensions. So the states at the level $N$ have spins up to $J=N=1+\alpha^{\prime}m^{2}$, in agreement with the bound on the spin from the oscillators in section~\hyperref[sec:1.3]{1.3}. The states with the highest spin at each mass lie on a straight line, the leading Regge trajectory of figure~\ref{fig:6.4b}.
-
-\begin{figure}[!htbp]
-	\begin{center}
-		\includegraphics[width=0.55\textwidth]{figure/fig_6_4b.pdf}\\
-		\caption{Mass and spin of the states that give poles in the amplitude of four tachyons in $D=26$. The line is the leading Regge trajectory. The poles of the states with open circles cancel in the sum \eqref{6.4.9}.}\label{fig:6.4b}
-	\end{center}
-\end{figure}
+a polynomial of degree $N$ in $t$.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
 		The binomial series and the integral near $y=0$ are
@@ -1138,13 +1174,69 @@ a polynomial of degree $N$ in $t$. At fixed energy, $t$ is linear in $\cos\theta
 		\end{align*}
 		The first is a vector. For the second, a particle with spin 2 is a symmetric traceless tensor of the $D-1$ space directions. With the unit vectors $\hat n$ and $\hat n^{\prime}$ of the initial and final momenta, its angular dependence is
 		\begin{equation*}
-			\hat n^{i}\hat n^{j}\Bigl(\hat n^{\prime i}\hat n^{\prime j}-\frac{\delta^{ij}}{D-1}\Bigr)=\cos^{2}\theta-\frac{1}{D-1}\:.
+			\hat n_{i}\hat n_{j}\Bigl(\hat n^{\prime i}\hat n^{\prime j}-\frac{\delta^{ij}}{D-1}\Bigr)=\cos^{2}\theta-\frac{1}{D-1}\:.
 		\end{equation*}
 		In $D=26$ only the spin 2 is left. This agrees with section~\hyperref[sec:1.3]{1.3}, where the states with $N=2$ formed a single symmetric traceless tensor of $SO(25)$. For $D>26$ the coefficient of the spin 0 would be negative, which is the contribution of a state with negative norm.
 
 		For any $N$, the factors $\alpha^{\prime}t+j$ and $\alpha^{\prime}t+N+3-j$ are exchanged by $\cos\theta\rightarrow-\cos\theta$, up to a sign, so the polynomial is even or odd in $\cos\theta$ like $N$. This transformation exchanges $t$ and $u$. In the sum $I(s,t)+I(s,u)$, the poles with odd $N$ therefore cancel.
 	\end{proof}
 \end{tcolorbox}
+\noindent At fixed energy, $t$ is linear in $\cos\theta$, where $\theta$ is the scattering angle in \eqref{6.4.27}. An intermediate particle with spin $J$ gives an angular dependence of degree $J$, which is the Legendre polynomial $P_{J}(\cos\theta)$ in three space dimensions. So the states at the level $N$ have spins up to $J=N=1+\alpha^{\prime}m^{2}$, in agreement with the bound on the spin from the oscillators in section~\hyperref[sec:1.3]{1.3}. The states with the highest spin at each mass lie on a straight line, the leading Regge trajectory of figure~\ref{fig:6.4b}.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		At an $s$-channel pole $s=-k^{2}=m^{2}$ of the four-tachyon amplitude, an intermediate state of spin $J$ carries a symmetric, traceless, and transverse polarization tensor $\epsilon^{\lambda}_{\mu_{1}\cdots\mu_{J}}(k)$ satisfying $k^{\mu_{1}}\epsilon^{\lambda}_{\mu_{1}\cdots\mu_{J}}=0$. With $k=-(k_{1}+k_{2})$, the only independent combination of $k_{1}$ and $k_{2}$ orthogonal to $k$ is $k_{1}-k_{2}$. Since $\epsilon^{\lambda}$ is symmetric and traceless (so contractions with $\eta^{\mu_{a}\mu_{b}}$ vanish), the on-shell three-point amplitude is fixed up to a constant $g$ to
+		\begin{equation*}
+			\mathscr{M}_{3}^{\lambda}(k_{1},k_{2},k)=g\,(k_{1}-k_{2})^{\mu_{1}}\cdots(k_{1}-k_{2})^{\mu_{J}}\,\epsilon^{\lambda}_{\mu_{1}\cdots\mu_{J}}(k)\:,
+		\end{equation*}
+		and similarly for $(-k,k_{3},k_{4})$ with $k_{3}-k_{4}$ (for $J=0$, $\mathscr{M}_{3}=g$). By factorization at the pole, the residue is proportional to the polarization sum
+		\begin{equation*}
+			\sum_{\lambda}(k_{1}-k_{2})_{\mu_{1}}\cdots(k_{1}-k_{2})_{\mu_{J}}\,(k_{3}-k_{4})_{\nu_{1}}\cdots(k_{3}-k_{4})_{\nu_{J}}\,\epsilon^{\lambda,\mu_{1}\cdots\mu_{J}}\epsilon^{-\lambda,\nu_{1}\cdots\nu_{J}}\:.
+		\end{equation*}
+		In the rest frame of $k$, transversality restricts the indices to the $d=D-1$ spatial directions $i,j=1,\dots,d$. The spatial parts of $k_{1}-k_{2}$ and $k_{3}-k_{4}$ point along $\hat n$ and $\hat n^{\prime}$ with $|k_{1}-k_{2}|^{2}=|k_{3}-k_{4}|^{2}=m^{2}+4/\alpha^{\prime}$ (since $k_{i}^{2}=1/\alpha^{\prime}$). Because summing over all polarizations removes every preferred direction, the tensor $\Pi^{i_{1}\cdots i_{J},j_{1}\cdots j_{J}}=\sum_{\lambda}\epsilon^{\lambda,i_{1}\cdots i_{J}}\epsilon^{-\lambda,j_{1}\cdots j_{J}}$ is $SO(d)$-invariant and therefore built purely from Kronecker deltas, symmetric in all $i$'s and all $j$'s, and traceless in each set separately. Contracting it with arbitrary vectors $\mathbf{x}=|\mathbf{x}|\hat x$ and $\mathbf{x}^{\prime}=|\mathbf{x}^{\prime}|\hat x^{\prime}$ in $\mathbb{R}^{d}$, each $\delta^{ab}$ produces $\hat x\cdot\hat x^{\prime}=\cos\theta$ or $\hat x\cdot\hat x=\hat x^{\prime}\cdot\hat x^{\prime}=1$, so the result takes the form
+		\begin{equation*}
+			\mathcal{P}_{d,J}(\mathbf{x},\mathbf{x}^{\prime})=x_{i_{1}}\cdots x_{i_{J}}\,x^{\prime}_{j_{1}}\cdots x^{\prime}_{j_{J}}\,\Pi^{i_{1}\cdots i_{J},j_{1}\cdots j_{J}}=|\mathbf{x}|^{J}|\mathbf{x}^{\prime}|^{J}\,\overbrace{\mathcal{P}_{d,J}(\cos\theta)}^{\mathclap{\text{some function}}}\:.
+		\end{equation*}
+		Differentiating twice using the symmetry and tracelessness of $\Pi$ in the $i$'s shows that $\mathcal{P}_{d,J}$ satisfies the $d$-dimensional Laplace equation,
+		\begin{equation*}
+			\nabla_{\mathbf{x}}^{2}\,\mathcal{P}_{d,J}(\mathbf{x},\mathbf{x}^{\prime})=J(J-1)\,\delta_{i_{1}i_{2}}\,x_{i_{3}}\cdots x_{i_{J}}\,x^{\prime}_{j_{1}}\cdots x^{\prime}_{j_{J}}\,\Pi^{i_{1}\cdots i_{J},j_{1}\cdots j_{J}}=0\:.
+		\end{equation*}
+		Setting $\mathbf{x}^{\prime}=\hat n^{\prime}$ (so $|\mathbf{x}^{\prime}|=1$), rotational invariance requires $\mathcal{P}_{d,J}(\mathbf{x},\hat n^{\prime})$ to be a homogeneous polynomial of degree $J$ in $\mathbf{x}$ built solely from $\mathbf{x}\cdot\hat n^{\prime}$ and $|\mathbf{x}|^{2}$,
+		\begin{equation*}
+			\mathcal{P}_{d,J}(\mathbf{x},\hat n^{\prime})=\sum_{k=0}^{\lfloor J/2\rfloor}a_{k}\,(\mathbf{x}\cdot\hat n^{\prime})^{J-2k}\,|\mathbf{x}|^{2k}\:.
+		\end{equation*}
+		Applying $\nabla_{\mathbf{x}}^{2}$ using
+		\begin{equation*}
+			\nabla_{\mathbf{x}}^{2}\bigl[(\mathbf{x}\cdot\hat n^{\prime})^{p}|\mathbf{x}|^{2k}\bigr]
+			=p(p-1)(\mathbf{x}\cdot\hat n^{\prime})^{p-2}|\mathbf{x}|^{2k}+2k(2p+2k+d-2)(\mathbf{x}\cdot\hat n^{\prime})^{p}|\mathbf{x}|^{2k-2}
+		\end{equation*}
+		with $p=J-2k$. Shifting $k\to k+1$ in the second term and setting the coefficient of $(\mathbf{x}\cdot\hat n^{\prime})^{J-2k-2}|\mathbf{x}|^{2k}$ to zero gives the recurrence
+		\begin{equation*}
+			a_{k+1}=-\frac{(J-2k)(J-2k-1)}{2(k+1)(2J-2k+d-4)}\,a_{k}\:,
+		\end{equation*}
+		which terminates automatically at $k=\lfloor J/2\rfloor$ because $(J-2k)(J-2k-1)=0$ there.
+		Every coefficient $a_{k}$ is therefore fixed uniquely in terms of the single normalization $a_{0}$. Setting $|\mathbf{x}|=1$ gives $\mathcal{P}_{d,J}(\cos\theta)=\sum_{k=0}^{\lfloor J/2\rfloor}a_{k}\cos^{J-2k}\theta$, which is proportional to the Gegenbauer polynomial $C_{J}^{(d/2-1)}(\cos\theta)$ and reduces to the Legendre polynomial $P_{J}(\cos\theta)$ for $d=3$. Choosing $a_{0}=1$ and $d=D-1$ immediately gives
+		\begin{equation*}
+			\mathcal{P}_{d,0}(\cos\theta)=1\:, \qquad \mathcal{P}_{d,1}(\cos\theta)=\cos\theta\:, \qquad
+			\mathcal{P}_{d,2}(\cos\theta)=\cos^{2}\theta-\frac{1}{D-1}\:,
+		\end{equation*}
+		matching the angular factors for $N=0,1,2$ in the box above. Separating $\nabla_{\mathbf{x}}^{2}=\partial_{r}^{2}+\frac{d-1}{r}\partial_{r}+\frac{1}{r^{2}}\nabla_{S^{d-1}}^{2}$ on $r^{J}\mathcal{P}_{d,J}(\cos\theta)$ gives
+		\begin{equation*}
+			\nabla_{S^{d-1}}^{2}\,\mathcal{P}_{d,J}(\cos\theta)=-J(J+d-2)\,\mathcal{P}_{d,J}(\cos\theta)\:.
+		\end{equation*}
+		Since $\nabla_{S^{d-1}}^{2}$ is self-adjoint on $S^{d-1}$ and the eigenvalues $-J(J+d-2)$ are distinct for $J=0,1,2,\dots$, the polynomials $\mathcal{P}_{d,J}(u)$ ($u=\cos\theta$) are mutually orthogonal with respect to the polar $S^{d-1}$ measure $\sin^{d-2}\theta\,\dif\theta=-(1-u^{2})^{(d-3)/2}\dif u$ (giving $\int_{-1}^{1}(1-u^{2})^{(d-3)/2}\dif u$ after flipping limits). Projecting a general partial-wave expansion $R_{N}(u)=\sum_{J^{\prime}=0}^{\infty}c_{J^{\prime}}\,\mathcal{P}_{d,J^{\prime}}(u)$ of the degree-$N$ residue at level $N$ onto $\mathcal{P}_{d,J}(u)$ yields
+		\begin{equation*}
+			c_{J}=\frac{\int_{-1}^{1}\dif u\,(1-u^{2})^{(d-3)/2}\,R_{N}(u)\,\mathcal{P}_{d,J}(u)}{\int_{-1}^{1}\dif u\,(1-u^{2})^{(d-3)/2}\,\bigl[\mathcal{P}_{d,J}(u)\bigr]^{2}}\:.
+		\end{equation*}
+		Because $\mathcal{P}_{d,0},\dots,\mathcal{P}_{d,N}$ have degrees $0,\dots,N$, they span all polynomials of degree at most $N$. Expressing $R_{N}(u)$ in this basis makes every integral in the numerator vanish by orthogonality whenever $J>N$, proving $c_{J}=0$ for all $J>N$. Comparing the $u^{N}$ coefficient gives $c_{N}\neq0$ since the leading term of $R_{N}$ is $\frac{1}{N!}\bigl(\frac{N+3}{2}\bigr)^{N}u^{N}$, so the maximum spin is $J=N$. Moreover, since $\mathcal{P}_{d,J}(-u)=(-1)^{J}\mathcal{P}_{d,J}(u)$ while $R_{N}(-u)=(-1)^{N}R_{N}(u)$, only states with $N-J$ even appear, matching figure~\ref{fig:6.4b}.
+	\end{proof}
+\end{tcolorbox}
+
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.55\textwidth]{figure/fig_6_4b.pdf}\\
+		\caption{Mass and spin of the states that give poles in the amplitude of four tachyons in $D=26$. The line is the leading Regge trajectory. The poles of the states with open circles cancel in the sum \eqref{6.4.9}.}\label{fig:6.4b}
+	\end{center}
+\end{figure}
 
 The integral $I(s, t)$ has poles in the variable $t$ at the same positions \eqref{6.4.18}, which come from the endpoint $y=1$. They are due to the process in figure \ref{fig:6.3}(b). The other two terms in the amplitude \eqref{6.4.9} also give poles in the $s$-, $t$-, and $u$-channels, the last of which is shown in figure \ref{fig:6.3}(c). Because the residue of \eqref{6.4.17} at $s=0$ is odd in $u-t$, this pole cancels the pole in $I(s, u)$. The singularities at even multiples of $1 / \alpha^{\prime}$ all behave in this way. For the more general open string theory introduced in the next section, this no longer holds.
 
@@ -1154,7 +1246,7 @@ In field theory, figures \ref{fig:6.3}(a) and (b) are two different Feynman diag
 \end{equation*}
 and the poles in $t$ arise because this infinite sum diverges at $\alpha^{\prime}t=-1$. The exchange of the infinitely many states in the $s$-channel is therefore equal to the exchange in the $t$-channel. This property is called duality.
 
-The integral can also be calculated in closed form. We define the Euler beta function
+The same four-tachyon integral can also be calculated in closed form, which is useful for high-energy limits even though it hides the pole-by-pole masses, spins, and unitarity check just found. We define the Euler beta function
 \begin{equation}
 	B(a, b)=\int_{0}^{1} \dif y\: y^{a-1}(1-y)^{b-1} \:, \label{6.4.19}
 \end{equation}

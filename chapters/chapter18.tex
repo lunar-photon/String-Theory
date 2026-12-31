@@ -905,7 +905,7 @@ The momentum modes on the circles have masses of order $1/R$. For $R^2\gg\alpha'
 		\begin{equation*}
 			\int_{T^6}(\dots)\wedge\Omega=-a_0\zeta^3+3a\,\zeta^2-3b\,\zeta+b_0 \:.
 		\end{equation*}
-		For $f$ and $h$ this is $n\,(3\zeta^2-1)$ and $k\,(\zeta^3-3\zeta)$, so
+		For $f$ and $h$ this is $n\,(3\zeta^2-1)$ and $k\,(\zeta^3-3\zeta)$, so \eqref{18.3.12} gives
 		\begin{equation*}
 			W=N\,\bigl[n\,(3\zeta^2-1)+k\tau\,(3\zeta-\zeta^3)\bigr] \:, \qquad N=\frac2{\sqrt\pi\,\kappa_4^3} \:.
 		\end{equation*}
@@ -1876,20 +1876,30 @@ which gives $L_1/L_2=200$ for the lengths of Table~\ref{tab:18.5n}. The relation
 
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		\textit{The fluxes.} With $e^3=\dif y^3+4y^1\,\dif y^2$ we choose the fluxes, in units of $(2\pi\ell_{11})^3$,
+		\textit{The fluxes.} From \eqref{18.5.5} and \eqref{18.5.8} with $N=4$, $c=-8$, and $c'=\frac{20}3$,
+		\begin{equation*}
+			F_{\textit4}=(2\pi\ell_{11})^3\,\dif y^4\wedge\dif y^5\wedge\bigl[-8\,(\dif y^3+4y^1\,\dif y^2)+\tfrac{20}3\,\dif y^6\bigr]\wedge\dif y^7 \:.
+		\end{equation*}
+		Writing $e^3=\dif y^3+4y^1\,\dif y^2$, we turn on the $79\,968$ flux and four $\pm4$ components, an allowed choice from De Luca, Silverstein and Torroba (arXiv:2612.30255) that stabilizes the remaining lengths and tilts. Because $\dif e^3=4\,\dif y^1\wedge\dif y^2$ vanishes when wedged with $\dif y^1$ or $\dif y^2$, all five extra terms are closed and leave \eqref{18.5.6} unchanged,
 		\begin{align*}
-			\bigl(&-8\,\dif y^4\dif y^5e^3-4\,\dif y^1\dif y^5e^3-4\,\dif y^2\dif y^4e^3+79\,968\,\dif y^1\dif y^2e^3\\
+			\frac{F_{\textit4}}{(2\pi\ell_{11})^3}=\bigl(&-8\,\dif y^4\dif y^5e^3-4\,\dif y^1\dif y^5e^3-4\,\dif y^2\dif y^4e^3+79\,968\,\dif y^1\dif y^2e^3\\
 			&+\tfrac{20}3\,\dif y^4\dif y^5\dif y^6+4\,\dif y^1\dif y^5\dif y^6+4\,\dif y^2\dif y^4\dif y^6\bigr)\,\dif y^7 \:,
 		\end{align*}
-		where the products are wedge products. The two terms with $-4$ share three directions with the first one. They are absorbed by the tilts
+		where products are wedge products. Substituting
 		\begin{equation*}
-			\hat e^3=e^3-\tfrac56\,\dif y^6 \:, \qquad \hat e^4=\dif y^4+\tfrac12\,\dif y^1 \:, \qquad \hat e^5=\dif y^5-\tfrac12\,\dif y^2 \:,
+			\hat e^3=e^3-\tfrac56\,\dif y^6 \:, \qquad \hat e^4=\dif y^4+\tfrac12\,\dif y^1 \:, \qquad \hat e^5=\dif y^5-\tfrac12\,\dif y^2
 		\end{equation*}
-		and the sum becomes
-		\begin{equation*}
-			\bigl(-8\,\hat e^4\hat e^5\hat e^3+\tfrac23\,\dif y^1\hat e^5\dif y^6+\tfrac23\,\dif y^2\hat e^4\dif y^6+79\,966\,\dif y^1\dif y^2\hat e^3\bigr)\,\dif y^7 \:.
-		\end{equation*}
-		The coefficients are $\frac23=4-4\cdot\frac56$ and $79\,966=79\,968-8\cdot\frac14$. A term with $\dif y^1\dif y^2\dif y^6\dif y^7$ is omitted. It is not quantized, because $\dif(e^3\wedge\dif y^6\wedge\dif y^7)=4\,\dif y^1\dif y^2\dif y^6\dif y^7$, and $A_{367}$ takes the value for which it vanishes.
+		gives
+		\begin{gather*}
+			-8\,\dif y^4\dif y^5-4\,\dif y^1\dif y^5-4\,\dif y^2\dif y^4+79\,968\,\dif y^1\dif y^2=-8\,\hat e^4\hat e^5+79\,966\,\dif y^1\dif y^2 \:,\\
+			\tfrac{20}3\,\dif y^4\dif y^5+4\,\dif y^1\dif y^5+4\,\dif y^2\dif y^4=\tfrac{20}3\,\hat e^4\hat e^5+\tfrac23\,\dif y^1\hat e^5+\tfrac23\,\dif y^2\hat e^4+\tfrac73\,\dif y^1\dif y^2 \:,
+		\end{gather*}
+		and using $e^3=\hat e^3+\frac56\,\dif y^6$ yields
+		\begin{align*}
+			\frac{F_{\textit4}}{(2\pi\ell_{11})^3}=\bigl(&-8\,\hat e^4\hat e^5\hat e^3+\tfrac23\,\dif y^1\hat e^5\dif y^6+\tfrac23\,\dif y^2\hat e^4\dif y^6\\
+			&+79\,966\,\dif y^1\dif y^2\hat e^3+\tfrac{199\,922}3\,\dif y^1\dif y^2\dif y^6\bigr)\,\dif y^7 \:.
+		\end{align*}
+		Because $\dif(e^3\wedge\dif y^6\wedge\dif y^7)=4\,\dif y^1\dif y^2\dif y^6\dif y^7$, the last term is unquantized and is removed by $A_{367}$.
 
 		\textit{The ratio, }\eqref{18.5.13}\textit{.} In an orthonormal frame the two weak fluxes are $\frac23(2\pi\ell_{11})^3/L_1L_5L_6L_7$ and $\frac23(2\pi\ell_{11})^3/L_2L_4L_6L_7$, and each has the energy $\frac14F^2$. At a fixed $L_1L_2$ the sum of a term $\propto1/L_1^2$ and a term $\propto1/L_2^2$ is smallest where the two are equal,
 		\begin{equation*}

@@ -606,6 +606,143 @@ The first power is the source and the second is the response. It holds at points
 \end{tcolorbox}
 \noindent For an integer $\Delta$ the second series contains $z^\Delta\ln z$ as in \eqref{15.C.9}, and the scale inside the logarithm again affects only contact terms.
 
+The contact terms of the on-shell action diverge for $z_{\rm c}\to0$. For the dilaton this follows from the plane wave \eqref{15.C.9}. Inserting it into \eqref{15.C.5} at $z=z_{\rm c}$ and superposing plane waves, we find
+\begin{equation}
+	S=\frac{N^2}{8\pi^2}\int\dif^4x\,\Bigl[\frac{1}{4z_{\rm c}^2}\,(\partial_\mu\phi_0)^2+\frac{\ln z_{\rm c}}{8}\,(\partial_\mu\partial_\mu\phi_0)^2\Bigr]+\dots \:, \label{15.C.16}
+\end{equation}
+where the dots are finite for $z_{\rm c}\to0$.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The derivative of \eqref{15.C.9} is
+		\begin{equation*}
+			\partial_zf=\phi_0\Bigl[-\frac{k^2z}{2}-\frac{k^4z^3}{4}\Bigl(\ln\frac{kz}{2}+\gamma_{\rm E}-\frac12\Bigr)+\dots\Bigr] \:.
+		\end{equation*}
+		In the product with $f=\phi_0\,(1-\frac14k^2z^2+\dots)$ the two terms with $k^2$ give a further term of order $k^4$,
+		\begin{align*}
+			\frac{1}{z^3}\,f\,\partial_zf&=\phi_0^2\,\Bigl[-\frac{k^2}{2z^2}+\underbrace{\frac{k^4}{8}}_{\mathclap{\frac{k^2z^2}{4}\cdot\frac{k^2z}{2}\cdot\frac{1}{z^3}}}-\frac{k^4}{4}\Bigl(\ln\frac{kz}{2}+\gamma_{\rm E}-\frac12\Bigr)+\dots\Bigr]\\
+			&=\phi_0^2\,\Bigl[-\frac{k^2}{2z^2}-\frac{k^4}{4}\Bigl(\ln\frac{kz}{2}+\gamma_{\rm E}-1\Bigr)+\dots\Bigr] \:.
+		\end{align*}
+		For $\phi_0(x)=\int\frac{\dif^4k}{(2\pi)^4}\,\phi_0(k)\,\me^{\mi k\cdot x}$ the integral over $x$ in \eqref{15.C.5} combines $k$ with $-k$, and $\phi_0(-k)=\phi_0(k)^*$ for a real source, so
+		\begin{equation*}
+			S=\frac{N^2}{8\pi^2}\int\frac{\dif^4k}{(2\pi)^4}\,\lvert\phi_0(k)\rvert^2\,\Bigl[\frac{k^2}{4z_{\rm c}^2}+\frac{k^4}{8}\Bigl(\ln\frac{kz_{\rm c}}{2}+\gamma_{\rm E}-1\Bigr)+\dots\Bigr] \:,
+		\end{equation*}
+		where the dots vanish for $z_{\rm c}\to0$. With $\ln\frac{kz_{\rm c}}{2}=\ln z_{\rm c}+\ln\frac k2$ and
+		\begin{equation*}
+			\int\frac{\dif^4k}{(2\pi)^4}\,k^2\,\lvert\phi_0(k)\rvert^2=\int\dif^4x\,(\partial_\mu\phi_0)^2 \:, \qquad \int\frac{\dif^4k}{(2\pi)^4}\,k^4\,\lvert\phi_0(k)\rvert^2=\int\dif^4x\,(\partial_\mu\partial_\mu\phi_0)^2 \:,
+		\end{equation*}
+		the terms that diverge are
+		\begin{equation*}
+			S=\frac{N^2}{8\pi^2}\int\dif^4x\,\Bigl[\frac{1}{4z_{\rm c}^2}\,(\partial_\mu\phi_0)^2+\frac{\ln z_{\rm c}}{8}\,(\partial_\mu\partial_\mu\phi_0)^2\Bigr]+\dots \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The gauge theory contains divergences of the same form. By \eqref{15.C.2} the part of $-S$ that is quadratic in the source is the integral of $\frac12\,\phi_0(x)\,\phi_0(x')\,\langle\mathcal O(x)\,\mathcal O(x')\rangle$, and with the two-point function \eqref{15.1.23} it does not converge at $x=x'$. If points closer than a short distance $\varepsilon$ are left out, it is
+\begin{equation}
+	\begin{aligned}
+		&\frac12\int_{\lvert x-x'\rvert>\varepsilon}\dif^4x\,\dif^4x'\;\phi_0(x)\,\phi_0(x')\,\frac{c_{\mathcal O}}{((x-x')^2)^4}\\
+		&\qquad=\frac{N^2}{64\pi^2}\int\dif^4x\,\Bigl[\frac{48}{\varepsilon^4}\,\phi_0^2-\frac{12}{\varepsilon^2}\,(\partial_\mu\phi_0)^2-\ln\varepsilon\,(\partial_\mu\partial_\mu\phi_0)^2\Bigr]+\dots \:.
+	\end{aligned} \label{15.C.17}
+\end{equation}
+The powers of $\varepsilon$ depend on how the short distances are cut off, since $\varepsilon\to b\,\varepsilon$ changes their coefficients. The logarithm changes only by the finite amount $\ln b$. Its coefficient is therefore the same for every cutoff, and it agrees with the one in \eqref{15.C.16}, where $-S$ contains $-\frac{N^2}{64\pi^2}\ln z_{\rm c}\,(\partial_\mu\partial_\mu\phi_0)^2$. The region of small $z$ thus corresponds to short distances in the gauge theory.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $x'=x+y$ we expand $\phi_0(x+y)$ in $y$. In the integral over the directions of $y$ the odd powers vanish, and
+		\begin{equation*}
+			y_\mu y_\nu\;\to\;\frac{y^2}{4}\,\delta_{\mu\nu} \:, \qquad y_\mu y_\nu y_\rho y_\sigma\;\to\;\frac{y^4}{24}\,(\delta_{\mu\nu}\delta_{\rho\sigma}+\delta_{\mu\rho}\delta_{\nu\sigma}+\delta_{\mu\sigma}\delta_{\nu\rho}) \:,
+		\end{equation*}
+		where the factors follow by taking traces. The Taylor series becomes
+		\begin{equation*}
+			\phi_0(x+y)\;\to\;\phi_0+\underbrace{\frac{1}{2!}\cdot\frac{y^2}{4}}_{y^2/8}\,\partial_\mu\partial_\mu\phi_0+\underbrace{\frac{1}{4!}\cdot\frac{3y^4}{24}}_{y^4/192}\,(\partial_\mu\partial_\mu)^2\phi_0+\dots \:.
+		\end{equation*}
+		With $\dif^4y=2\pi^2y^3\,\dif y$ the contributions of the lower limit $y=\varepsilon$ are
+		\begin{equation*}
+			\int_{y>\varepsilon}\dif^4y\,\frac{\phi_0(x+y)}{y^8}=2\pi^2\Bigl[\frac{1}{4\varepsilon^4}\,\phi_0+\frac{1}{16\varepsilon^2}\,\partial_\mu\partial_\mu\phi_0-\frac{\ln\varepsilon}{192}\,(\partial_\mu\partial_\mu)^2\phi_0\Bigr]+\dots \:.
+		\end{equation*}
+		Multiplying by $\frac12c_{\mathcal O}\,\phi_0=\frac{3N^2}{2\pi^4}\,\phi_0$ and integrating by parts over $x$, we obtain
+		\begin{align*}
+			&\frac12\int_{\lvert x-x'\rvert>\varepsilon}\dif^4x\,\dif^4x'\;\phi_0(x)\,\phi_0(x')\,\frac{c_{\mathcal O}}{((x-x')^2)^4}\\
+			&\qquad=\frac{3N^2}{\pi^2}\int\dif^4x\,\Bigl[\frac{1}{4\varepsilon^4}\,\phi_0^2-\frac{1}{16\varepsilon^2}\,(\partial_\mu\phi_0)^2-\frac{\ln\varepsilon}{192}\,(\partial_\mu\partial_\mu\phi_0)^2\Bigr]+\dots\\
+			&\qquad=\frac{N^2}{64\pi^2}\int\dif^4x\,\Bigl[\frac{48}{\varepsilon^4}\,\phi_0^2-\frac{12}{\varepsilon^2}\,(\partial_\mu\phi_0)^2-\ln\varepsilon\,(\partial_\mu\partial_\mu\phi_0)^2\Bigr]+\dots \:.
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+
+In a field theory such divergences are removed by counterterms, which are local in the source. On $\mathrm{AdS}_5$ the counterterms are integrals over the surface $z=z_{\rm c}$,
+\begin{equation}
+	S_{\rm ct}=-\frac{N^2}{8\pi^2}\int\dif^4x\,\Bigl[\frac{1}{4z_{\rm c}^2}\,(\partial_\mu\phi)^2+\frac{\ln z_{\rm c}}{8}\,(\partial_\mu\partial_\mu\phi)^2\Bigr]_{z=z_{\rm c}} \:. \label{15.C.18}
+\end{equation}
+They contain the field on this surface alone, so the field equation in the bulk and its solution stay the same. With them the action has a finite limit,
+\begin{equation}
+	S_{\rm ren}[\phi_0]=\lim_{z_{\rm c}\to0}\,(S+S_{\rm ct})=\frac{N^2}{8\pi^2}\int\frac{\dif^4k}{(2\pi)^4}\,\frac{k^4}{8}\Bigl(\ln\frac k2+\gamma_{\rm E}\Bigr)\,\lvert\phi_0(k)\rvert^2 \:, \label{15.C.19}
+\end{equation}
+where $\phi_0(k)$ is the Fourier transform of the source. This procedure is called \textbf{holographic renormalization},\footnote{M. Henningson and K. Skenderis, JHEP 07 (1998) 023; S. de Haro, K. Skenderis and S. N. Solodukhin, Commun. Math. Phys. 217 (2001) 595.} and $S_{\rm ren}$ takes the place of $S$ in \eqref{15.C.2}.
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		For a plane wave the bracket in \eqref{15.C.18} contains $\phi(z_{\rm c})^2=\phi_0^2\,(1-\frac12k^2z_{\rm c}^2+\dots)$ by \eqref{15.C.9}, so
+		\begin{equation*}
+			\Bigl(\frac{k^2}{4z_{\rm c}^2}+\frac{k^4}{8}\ln z_{\rm c}\Bigr)\,\phi(z_{\rm c})^2=\phi_0^2\,\Bigl[\frac{k^2}{4z_{\rm c}^2}-\frac{k^4}{8}+\frac{k^4}{8}\ln z_{\rm c}+\dots\Bigr] \:.
+		\end{equation*}
+		With the action $S$ in momentum space from the box after \eqref{15.C.16} we have
+		\begin{align*}
+			S+S_{\rm ct}=\frac{N^2}{8\pi^2}\int\frac{\dif^4k}{(2\pi)^4}\,\lvert\phi_0(k)\rvert^2\,\Bigl[&\mathcolor{red}{\cancel{\frac{k^2}{4z_{\rm c}^2}}}+\frac{k^4}{8}\Bigl(\mathcolor{blue}{\cancel{\ln z_{\rm c}}}+\ln\frac k2+\gamma_{\rm E}-\mathcolor{teal}{\cancel{1}}\Bigr)\\
+			&-\mathcolor{red}{\cancel{\frac{k^2}{4z_{\rm c}^2}}}+\mathcolor{teal}{\cancel{\frac{k^4}{8}}}-\mathcolor{blue}{\cancel{\frac{k^4}{8}\ln z_{\rm c}}}+\dots\Bigr] \:,
+		\end{align*}
+		and the dots vanish in the limit,
+		\begin{equation*}
+			S_{\rm ren}[\phi_0]=\frac{N^2}{8\pi^2}\int\frac{\dif^4k}{(2\pi)^4}\,\frac{k^4}{8}\Bigl(\ln\frac k2+\gamma_{\rm E}\Bigr)\,\lvert\phi_0(k)\rvert^2 \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent Differentiating $-S_{\rm ren}$ twice, we obtain the two-point function in momentum space,
+\begin{equation*}
+	\int\dif^4x\,\me^{-\mi k\cdot x}\,\langle\mathcal O(x)\,\mathcal O(0)\rangle=\frac{N^2}{8\pi^2}\cdot4\,\Bigl(-\frac{k^4}{32}\ln k^2\Bigr)+\text{const}\cdot k^4 \:.
+\end{equation*}
+The first term is the transform of \eqref{15.1.23}, and it is now defined at coinciding points as well. The constant is not determined, because a finite counterterm $\propto\int\dif^4x\,(\partial_\mu\partial_\mu\phi_0)^2$ changes it.
+
+The logarithm in \eqref{15.C.18} has a further consequence. The dilatation \eqref{15.1.20} moves the surface from $z_{\rm c}$ to $az_{\rm c}$. The metric on the surface is $g_{\mu\nu}=(L^2/z_{\rm c}^2)\,\delta_{\mu\nu}$, and in terms of it
+\begin{equation*}
+	\frac{1}{z_{\rm c}^2}\,(\partial_\mu\phi)^2=\frac{1}{L^2}\,g^{1/2}\,g^{\mu\nu}\,\partial_\mu\phi\,\partial_\nu\phi \:, \qquad (\partial_\mu\partial_\mu\phi)^2=g^{1/2}\,(\nabla^2\phi)^2 \:.
+\end{equation*}
+Since the dilatation is an isometry, it leaves the integrals of these expressions invariant. The factor $\ln z_{\rm c}$, however, depends on the position of the surface and changes by $\ln a$. The finite action is therefore not invariant either. The source of the dilaton transforms as $\phi_0(x)\to\phi_0(x/a)$, so $\phi_0(k)\to a^4\phi_0(ak)$, and with $p=ak$ the action \eqref{15.C.19} becomes
+\begin{equation}
+	\begin{aligned}
+		S_{\rm ren}\;\longrightarrow\;{}&\frac{N^2}{8\pi^2}\int\frac{\dif^4p}{(2\pi)^4}\,\frac{p^4}{8}\Bigl(\ln\frac{p}{2a}+\gamma_{\rm E}\Bigr)\,\lvert\phi_0(p)\rvert^2\\
+		&=S_{\rm ren}-\frac{N^2}{64\pi^2}\,\ln a\int\dif^4x\,(\partial_\mu\partial_\mu\phi_0)^2 \:.
+	\end{aligned} \label{15.C.20}
+\end{equation}
+The gauge theory is conformal, but its generating function changes under a dilatation of the source. This is a \textbf{conformal anomaly}, and it has the same origin as the Weyl anomaly of the world-sheet in section~\hyperref[sec:3.4]{\ref*{sec:3.4}}. The divergences require a cutoff, which is a length, and the finite result still depends on the unit in which this length is measured. The change is local in the source, so the correlators at separate points keep the form that the dilatation requires. A finite counterterm $\propto\int\dif^4x\,(\partial_\mu\partial_\mu\phi_0)^2$ cannot cancel the anomaly, because it is itself invariant under $\phi_0(x)\to\phi_0(x/a)$.
+
+For $\Delta\neq4$ the field goes as $z^{4-\Delta}$ at small $z$, and the action diverges even for a constant source. The simplest case is $2<\Delta<3$. For a canonical kinetic term, $L=1$ and the prescribed field $\phi(x,z_{\rm c})=z_{\rm c}^{4-\Delta}\phi_0(x)$, the action of the solution is
+\begin{equation*}
+	S=-\int\dif^4x\,\Bigl[\frac{4-\Delta}{2}\,z_{\rm c}^{4-2\Delta}\,\phi_0^2+(\Delta-2)\,\phi_0\,A\Bigr]+\dots \:,
+\end{equation*}
+where $A$ is again the coefficient of $z^\Delta$ and the dots vanish for $z_{\rm c}\to0$. One counterterm without derivatives removes the divergence, and the finite action contains only the source and the response,
+\begin{equation}
+	S_{\rm ct}=\frac{4-\Delta}{2}\int\dif^4x\,z_{\rm c}^{-4}\,\phi^2\Big|_{z=z_{\rm c}} \:, \qquad S_{\rm ren}=-(\Delta-2)\int\dif^4x\,\phi_0\,A \:. \label{15.C.21}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		According to the box after \eqref{15.C.13}, at the cutoff
+		\begin{equation*}
+			S=-\frac12\int\dif^4x\,z_{\rm c}^{-3}\,\phi\,\partial_z\phi\,\Big|_{z=z_{\rm c}}=-\frac12\int\dif^4x\,\Bigl[(4-\Delta)\,z_{\rm c}^{4-2\Delta}\,\phi_0^2+(2\Delta-4)\,\phi_0\,A\Bigr]
+		\end{equation*}
+		up to terms with derivatives. For a plane wave the first of them follows from \eqref{15.C.8},
+		\begin{equation*}
+			\phi=\phi_0\,z^{4-\Delta}\Bigl[1+\frac{k^2z^2}{4(3-\Delta)}+\dots\Bigr] \:.
+		\end{equation*}
+		In $S$ it gives a term $\propto k^2z_{\rm c}^2\cdot z_{\rm c}^{4-2\Delta}\,\phi_0^2=k^2z_{\rm c}^{6-2\Delta}\,\phi_0^2$, which vanishes for $z_{\rm c}\to0$ if $\Delta<3$. With $z_{\rm c}^{-4}\,\phi(x,z_{\rm c})^2=z_{\rm c}^{4-2\Delta}\,\phi_0^2$ we obtain in the limit
+		\begin{align*}
+			S_{\rm ren}&=\int\dif^4x\,\Bigl[-\mathcolor{red}{\cancel{\frac{4-\Delta}{2}\,z_{\rm c}^{4-2\Delta}\,\phi_0^2}}-(\Delta-2)\,\phi_0\,A+\mathcolor{red}{\cancel{\frac{4-\Delta}{2}\,z_{\rm c}^{4-2\Delta}\,\phi_0^2}}\Bigr]\\
+			&=-(\Delta-2)\int\dif^4x\,\phi_0\,A \:.
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+\noindent In momentum space $A(k)\propto k^{2\Delta-4}\,\phi_0(k)$, so $S_{\rm ren}$ is quadratic in the source, and the response is
+\begin{equation*}
+	\langle\mathcal O(x)\rangle_{\phi_0}=-\frac{\delta S_{\rm ren}}{\delta\phi_0(x)}=(2\Delta-4)\,A(x) \:.
+\end{equation*}
+This is the relation \eqref{15.C.7}, and it now holds at every point, also where the source does not vanish. The factor $2\Delta-4$ no longer depends on an order of limits. If $\phi_0$ is prescribed as the coefficient of $z^{4-\Delta}$ and not at $z_{\rm c}$, the finite part of $S$ is $-2\int\dif^4x\,\phi_0A$, that of $S_{\rm ct}$ is $(4-\Delta)\int\dif^4x\,\phi_0A$, and together they are again $S_{\rm ren}$ in \eqref{15.C.21}. No logarithm occurs for $2<\Delta<3$, and $S_{\rm ren}$ is invariant under $\phi_0(x)\to a^{\Delta-4}\,\phi_0(x/a)$. For $\Delta\geq3$ the terms with derivatives of the source diverge as well, and further counterterms are needed, as for the dilaton.
+
 A two-point function follows from the part of the action that is quadratic in the field. Conformal symmetry fixes its form, and the constant in front can be absorbed in the normalization of $\mathcal O$. The bulk interaction, which was the reason to look for the GKPW relation, is seen in the gauge theory first in the three-point function, the second term of \eqref{15.C.11}. We take three scalars of dimensions $\Delta_1,\Delta_2,\Delta_3$ with a cubic coupling $\lambda_{123}$ and $L=1$,
 \begin{equation*}
 	S=\int\frac{\dif^4x\,\dif z}{z^5}\,\biggl\{\sum_{i=1}^3\frac12\Bigl[z^2(\partial_z\phi_i)^2+z^2(\partial_\mu\phi_i)^2+\Delta_i(\Delta_i-4)\,\phi_i^2\Bigr]+\lambda_{123}\,\phi_1\phi_2\phi_3\biggr\} \:.

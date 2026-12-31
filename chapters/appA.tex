@@ -80,6 +80,25 @@ For light rays $\dif s^2=0$, so the factor $1/\cos^2\theta$ in \eqref{15.A.8} do
 \end{equation}
 although the proper distance is infinite, $\int_0^{\pi/2}L\,\dif\theta/\cos\theta=\infty$. If the ray is reflected there, it is back at the center at $t=\pi L$, which is also the time measured by a clock at the center. The Penrose diagrams in Figure~\ref{fig:15.ads} show the difference from flat space, where a light ray ends on future null infinity and does not return. The boundary of AdS space is timelike. A light ray that has reached it can come back, and new signals can enter from it at any time.
 
+\begin{tcolorbox}[breakable, title={Finite Time to Reach the Boundary}]
+	In the static coordinates \eqref{15.A.5}, a radial light ray satisfies $\dif s^2=0$ at fixed angles, so its coordinate speed is
+	\begin{equation*}
+		\frac{\dif\varrho}{\dif t}=1+\frac{\varrho^2}{L^2} \:,
+	\end{equation*}
+	which diverges as $\varrho^2/L^2$ for $\varrho\to\infty$. That divergence is why the coordinate time from a finite radius $\varrho_0$ to the boundary converges,
+	\begin{equation*}
+		\Delta t=\int_{\varrho_0}^{\infty}\frac{\dif\varrho}{1+\varrho^2/L^2}=L\Bigl[\frac{\pi}{2}-\arctan\Bigl(\frac{\varrho_0}{L}\Bigr)\Bigr] \:,
+	\end{equation*}
+	reproducing \eqref{15.A.7} at $\varrho_0=0$, even though the proper radial distance $\int_{\varrho_0}^{\infty}\dif\varrho/\sqrt{1+\varrho^2/L^2}$ is infinite.
+
+	\medskip
+	The local speed of light is unchanged. A static observer at fixed $\varrho$ and fixed angle measures proper time $\dif\tau=\sqrt{1+\varrho^2/L^2}\,\dif t$ and proper radial distance $\dif\ell=\dif\varrho/\sqrt{1+\varrho^2/L^2}$, so along a radial light ray
+	\begin{equation*}
+		\frac{\dif\ell}{\dif\tau}=\frac{1}{1+\varrho^2/L^2}\,\frac{\dif\varrho}{\dif t}=1 \:.
+	\end{equation*}
+	Because the coordinate time $t$ equals the proper time of a static observer at the center $\varrho=0$, a light ray emitted there travels out to the boundary and, if reflected, returns after the finite proper time $\pi L$ on that clock. Equivalently, in the conformal coordinates \eqref{15.A.8} the speed $\dif\theta/\dif t=1/L$ is finite and the boundary sits at $\theta=\pi/2$. The boundary is therefore genuinely in causal contact with the bulk, even though the proper distance to it is infinite and the local speed of light is everywhere unity.
+\end{tcolorbox}
+
 \begin{figure}[htbp]
 	\centering
 	\includegraphics[width=0.86\textwidth]{figure/fig_A_penrose.pdf}
@@ -99,7 +118,30 @@ In Poincar\'e coordinates only a part of this motion is seen. By \eqref{15.A.4} 
 \end{equation}
 which in the plane of Figure~\ref{fig:15.ads}(a) is a triangle. Its vertical side is the boundary $z=0$, and the other two sides are the horizon, which is a null surface. A particle at rest at the center moves along $z^2=L^2+(x^0)^2$ in Poincar\'e coordinates. It falls towards the horizon and reaches it at $x^0=\infty$, which is the finite time $t=\pi L/2$, and its return lies outside the patch.
 
-Because light reaches the boundary, the fields have to be prescribed there, and the isometries act on the prescribed functions. This action can be found from the surface \eqref{15.A.1}. Far out on the surface $X=\rho\,q$ with $\rho\to\infty$, and $X\cdot X=-L^2$ becomes $q\cdot q=-L^2/\rho^2\to0$. A point of the boundary is therefore a direction of null vectors $q$,
+Because light reaches the timelike boundary in finite time, initial data in the bulk do not fix the evolution on their own. Different boundary conditions produce different solutions, and the isometries of $\mathrm{AdS}_5$ act on whatever functions are prescribed there. This is the same distinction as for the one-dimensional wave equation $\partial_t^2 u-c^2\partial_x^2 u=0$. On the whole real line, initial data $u(x,0)$ and $\partial_t u(x,0)$ in a chosen class of functions determine the d'Alembert solution everywhere, whereas on a finite interval $0<x<a$ fixed ends ($u=0$) and free ends ($\partial_x u=0$) select different mode spectra and evolve identical initial data differently once waves reach the ends and return. In Minkowski space, a radial light ray needs infinite coordinate time $\int_{\varrho_0}^{\infty}\dif\varrho=\infty$ to reach spatial infinity, so the spacetime is globally hyperbolic. Finite propagation speed then implies that two solutions $\phi_1$ and $\phi_2$ of $(\nabla^2-m^2)\phi=0$ with identical initial data at $t=0$ have $\delta\phi=\phi_1-\phi_2=0$ throughout their common domain of dependence (asymptotic conditions still fix the function class and incoming radiation, rather than reflecting signals back in finite time). In global $\mathrm{AdS}_5$, which without a boundary condition is not globally hyperbolic, signals reach the boundary in finite time, so $\delta\phi$ can become nonzero above the triangle of Figure~\ref{fig:15.A.cauchy}(a), for example after $t=\pi L$ at the center under a reflecting condition. As Figure~\ref{fig:15.A.domain} shows, the field at such a point depends on all of the slice $t=0$ together with the boundary segments in its causal past, whereas in Minkowski space the field at any finite point depends only on the finite patch of $t=0$ cut out by its past light cone. The boundary of global $\mathrm{AdS}_5$ is not merely a distant place in space, but a timelike surface existing in both space and time. A single slice $t=0$ meets it at only one instant, while signals can enter from it at every later time (Figure~\ref{fig:15.A.timelike}), so the boundary condition must be specified throughout the evolution. Reflection does not happen automatically in AdS space, and it follows from the boundary condition chosen there.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.80\textwidth]{figure/fig_A_cauchy.pdf}
+	\caption{Causal determination from the slice $t=0$ (thick line). (a) In global $\mathrm{AdS}_5$, initial data on $t=0$ determine the solution only inside the shaded triangle. At the center, the past light cone of any point above $t=\pi L/2$ (brace) meets the timelike boundary at $t>0$, so boundary conditions enter as shown by the red null rays reaching $p$. (b) In Minkowski space, the past light cone (blue) of any finite point $p$ lands strictly inside a finite region of $t=0$.}
+	\label{fig:15.A.cauchy}
+\end{figure}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.80\textwidth]{figure/fig_A_domain.pdf}
+	\caption{Data required to determine the field at a point $p$, with the slice $t=0$ drawn as a two-dimensional surface. (a) In global $\mathrm{AdS}_5$, the past light cone of a point $p=(0,t_p)$ above $t=\pi L/2$ hits the timelike boundary cylinder in a ring at $t=t_p-\pi L/2$, so $p$ depends on the entire $t=0$ disk (blue) together with the boundary band $0\le t\le t_p-\pi L/2$ (red). (b) In Minkowski space, the past light cone of a finite point $p$ intersects the unbounded $t=0$ plane in a single finite disk (blue), leaving the rest of the plane outside its causal past.}
+	\label{fig:15.A.domain}
+\end{figure}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.80\textwidth]{figure/fig_A_timelike.pdf}
+	\caption{Future light cone emitted from the center at $t=0$, sliced at constant time. (a) In global $\mathrm{AdS}_5$, every slice meets the boundary in a sphere, forming a continuous timelike wall (red) in both space and time. The outgoing light ray (blue) hits the wall at $t=\pi L/2$ (highlighted ring) and, under a reflecting condition, returns to the center at $t=\pi L$ (red). (b) In Minkowski space, the slices extend to infinity without a finite wall, and the light cone expands outward through successive circles (blue) at $t_1$ and $t_2$.}
+	\label{fig:15.A.timelike}
+\end{figure}
+
+The action of the bulk isometries on the boundary functions can be found from the surface \eqref{15.A.1}. Far out on the surface $X=\rho\,q$ with $\rho\to\infty$, and $X\cdot X=-L^2$ becomes $q\cdot q=-L^2/\rho^2\to0$. A point of the boundary is therefore a direction of null vectors $q$,
 \begin{equation}
 	q\cdot q=0 \:, \qquad q\sim\rho\,q \quad(\rho>0) \:, \label{15.A.12}
 \end{equation}
@@ -119,7 +161,7 @@ so at small $z$ the solutions are $\phi\propto z^s$ with $s(s-4)=m^2L^2$. If $\D
 \begin{equation}
 	\phi\;\longrightarrow\;\phi_0(x)\,z^{4-\Delta}+A(x)\,z^\Delta \:, \qquad \Delta(\Delta-4)=m^2L^2 \:. \label{15.A.10}
 \end{equation}
-Since $4-\Delta<\Delta$, the first term dominates for $z\to0$, and its coefficient $\phi_0(x)$ is the function that is prescribed at the boundary. No energy passes through the boundary when $\phi_0=0$.\footnote{The roots are real for $m^2L^2\ge-4$. A scalar with a negative $m^2$ in this range is stable, because its gradient energy in AdS space outweighs the negative potential energy: P. Breitenlohner and D. Z. Freedman, Ann. Phys. 144 (1982) 249. For $-4<m^2L^2<-3$ the condition $A=0$ is possible as well.}
+Since $4-\Delta<\Delta$ for $m^2L^2>-4$, the first term dominates for $z\to0$, and in standard quantization its coefficient $\phi_0(x)$ is the function that is prescribed at the boundary. No energy passes through the boundary when $\phi_0=0$.\footnote{The roots are real for $m^2L^2\ge-4$. A scalar with a negative $m^2$ in this range is stable, because its gradient energy in AdS space outweighs the negative potential energy: P. Breitenlohner and D. Z. Freedman, Ann. Phys. 144 (1982) 249. For $-4<m^2L^2<-3$ the condition $A=0$ is possible as well, and for $-4<m^2L^2<0$ requiring only $\phi\to0$ is not enough since both branches $z^{4-\Delta}$ and $z^\Delta$ vanish.}
 
 With this condition the state of lowest energy should have no zeros, and it should vanish as $z^\Delta$ at the boundary. A function with these properties is a power of the coordinates of the flat space,
 \begin{equation}
