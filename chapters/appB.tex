@@ -153,6 +153,118 @@ is a rotation of this space that takes the weights of $\mathbf{8}_{v}\to\mathbf{
 	\label{fig:B.2}
 \end{figure}
 
+\section{Spin and Statistics} \label{sec:B.exch}
+
+Particles in spinor representations are fermions, and particles in tensor representations are bosons. The quantum mechanics of identical particles alone does not explain this. For two particles with wave function $\psi_{s_{1}s_{2}}(x_{1},x_{2})$, the operator $P$ that exchanges them gives $\psi_{s_{2}s_{1}}(x_{2},x_{1})$. The Hamiltonian treats identical particles alike, and a second exchange restores the labels, so
+\begin{equation}
+	[P,H]=0\:,\qquad P^{2}=1\:,\qquad P=\pm1 \:. \label{B.exch.1}
+\end{equation}
+The energy eigenstates can thus be chosen with $P=+1$ for bosons or $P=-1$ for fermions. But $P$ only exchanges labels, and \eqref{B.exch.1} is the same for every spin. It does not tell which particles have which sign.
+
+To find a connection with the spin, we exchange the particles by moving them. A motion that ends in the initial configuration is characterized by the angle $\phi$ by which one particle goes around the other (Figure~\ref{fig:B.schwartz}). For $\phi=0$ neither goes around the other, and both return to their places. For $\phi=\pi$ they are exchanged. Two exchanges in the same direction give $\phi=2\pi$, and each particle is back at its own place. If the two particles are in the same spin state, the configuration after one exchange is the same as before, because they are identical. The state then returns with at most a phase $\chi$:
+\begin{equation}
+	\phi=\pi:\quad \psi\to\chi\,\psi\:,\qquad\qquad \phi=2\pi:\quad \psi\to\chi^{2}\,\psi \:. \label{B.exch.2}
+\end{equation}
+This phase takes the place of the eigenvalue of $P$. It belongs to a motion in space, and such a motion can also turn the spins.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics{figure/fig_B_schwartz.pdf}
+	\caption{Paths of two identical particles that start at $x_{1}$ and $x_{2}$. The angle $\phi$ is the angle by which one particle goes around the other. For $\phi=\pi$ each particle ends where the other one started. After Fig.~12.1 of M. D. Schwartz, \textit{Quantum Field Theory and the Standard Model} (Cambridge University Press, 2014).}
+	\label{fig:B.schwartz}
+\end{figure}
+
+The spin is a degree of freedom that depends on direction, so a rotation changes it even when the particle stays at its place. In Figure~\ref{fig:B.spins} one particle is turned by an angle $\alpha$ about the axis perpendicular to the page. For spin 1 the direction is that of the polarization vector $\epsilon_{i}$, an arrow that is back after $\alpha=2\pi$. For spin 2 the polarization is the traceless tensor $\epsilon_{i}\epsilon_{j}-\frac12\delta_{ij}$ in the plane of the page. It does not change under $\epsilon_{i}\to-\epsilon_{i}$, so we draw it with two opposite arrows, and it is back already after $\alpha=\pi$. A spinor has the phases $\me^{\pm\mi\alpha/2}$ and is back only after $\alpha=4\pi$. No arrow in space behaves in this way, and the dashed arrow in the figure shows the phase $\me^{\mi\alpha/2}$ in the complex plane. For all spins, the state with the component $s$ along the axis transforms as
+\begin{equation}
+	\lvert s\rangle\to\me^{\mi s\alpha}\lvert s\rangle \:. \label{B.exch.3}
+\end{equation}
+The polarizations in the figure are linear. They are superpositions of $s=\pm1$ for spin 1 and of $s=\pm2$ for spin 2, and since $\me^{\mi s\alpha}$ and $\me^{-\mi s\alpha}$ are equal to 1 at the same angles, they return together with the states \eqref{B.exch.3}.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics{figure/fig_B_spins.pdf}
+	\caption{One particle turned on the spot by the angle $\alpha$. The blue arrows are the polarization, $\epsilon_{i}$ for spin 1 and $\epsilon_{i}\epsilon_{j}$ for spin 2. The dashed red arrow for spin $\frac12$ is only the phase of the state and not a direction in space. The shading marks the first angle at which the state is back. On the right is the factor \eqref{B.exch.3} for $s=1$, $2$ and $\frac12$.}
+	\label{fig:B.spins}
+\end{figure}
+
+We now carry out the exchange by turning the pair as a whole by $\pi$ about its midpoint. Each particle then takes the place of the other and is also turned by $\alpha=\pi$. Its state gets the factor from the column $\alpha=\pi$ of Figure~\ref{fig:B.spins}:
+\begin{align*}
+	\text{spin }1:&\qquad \chi=(-1)(-1)=1\:,\\
+	\text{spin }2:&\qquad \chi=1\cdot1=1\:,\\
+	\text{spin }\tfrac12:&\qquad \chi=\mi\cdot\mi=-1 \:.
+\end{align*}
+For two particles with the component $s$ along the axis of the rotation, \eqref{B.exch.3} gives
+\begin{equation}
+	\chi=\underbrace{\me^{\mi\pi s}}_{\text{particle 1}}\cdot\underbrace{\me^{\mi\pi s}}_{\text{particle 2}}=\me^{2\pi\mi s}=(-1)^{2s} \:. \label{B.exch.4}
+\end{equation}
+The components of one spin differ by integers, so they all give the same $\chi$. It is the phase of a single particle turned by $2\pi$. The minus sign in the exchange of two fermions is therefore the sign with which one spinor returns after a full turn.
+
+In \eqref{B.exch.4} we have assumed that the spin is the only source of a phase, so that two scalars, with $s=0$, have $\chi=+1$. Quantum mechanics alone does not require this. In a relativistic quantum field theory it follows from the Lorentz invariance of the S-matrix.\footnote{Sections 12.2 and 12.4 of the book by Schwartz cited in Figure~\ref{fig:B.schwartz}.}
+
+Independently of this assumption, the space in which the particles move restricts the phase. Only the relative position matters,
+\begin{equation}
+	r=x_{1}-x_{2}\neq0\:,\qquad r\cong-r \:. \label{B.exch.5}
+\end{equation}
+The point $r=0$ is excluded, because there the particles coincide and an exchange has no meaning, and $r$ and $-r$ are the same configuration of identical particles. The angle $\phi$ is the angle by which $r$ turns. An exchange takes $r$ to $-r$, and for $\phi=2\pi$ the vector $r$ goes once around the origin, with the phase $\chi^{2}$ of \eqref{B.exch.2}. We consider phases that do not depend on the details of the path, so two loops have the same phase if one can be deformed into the other without passing through $r=0$. In three dimensions the circle can be lifted over the origin and contracted to a point (Figure~\ref{fig:B.loops}, left). There the particles do not move at all, and the phase is 1:
+\begin{equation}
+	\chi^{2}=1\:,\qquad \chi=\pm1\qquad\text{in three or more space dimensions} \:. \label{B.exch.6}
+\end{equation}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		We tilt the plane of the circle by an angle $\beta$ about its tangent at the point $(a,0,0)$. It cuts the sphere $\lvert r\rvert=a$ in the loop
+		\begin{equation*}
+			r(\phi,\beta)=a\sin\beta\underbrace{\begin{pmatrix}\sin\beta\\0\\ \cos\beta\end{pmatrix}}_{\mathclap{n_{1}}}+a\cos\beta\,\Biggl[\cos\phi\underbrace{\begin{pmatrix}\cos\beta\\0\\-\sin\beta\end{pmatrix}}_{\mathclap{n_{2}}}+\sin\phi\underbrace{\begin{pmatrix}0\\1\\0\end{pmatrix}}_{\mathclap{n_{3}}}\Biggr]\:,\qquad 0\le\phi\le2\pi \:.
+		\end{equation*}
+		For $\beta=0$ this is the circle $a(\cos\phi,\sin\phi,0)$, and every loop begins and ends at $r(0,\beta)=(a,0,0)$. The vectors $n_{i}$ are orthonormal, so
+		\begin{equation*}
+			\lvert r\rvert^{2}=a^{2}\sin^{2}\beta+a^{2}\cos^{2}\beta\,(\cos^{2}\phi+\sin^{2}\phi)=a^{2}\neq0 \:.
+		\end{equation*}
+		No loop passes through $r=0$, so the phase is the same for all $\beta$. For $\beta=\frac{\pi}{2}$ the loop is the point $r(\phi,\frac\pi2)=(a,0,0)$, and therefore
+		\begin{equation*}
+			\underbrace{\chi^{2}}_{\mathclap{\beta=0}}=\underbrace{1}_{\mathclap{\beta=\pi/2}} \:. \qedhere
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent In two dimensions there is no direction in which the loop could be lifted. With $r=\lvert r\rvert(\cos\phi,\sin\phi)$, the number of turns
+\begin{equation*}
+	n=\frac{1}{2\pi}\oint\dif\phi
+\end{equation*}
+is an integer, and it cannot change in a continuous deformation as long as $r\neq0$. The circle has $n=1$ and a point has $n=0$, so the loop is caught at the origin (Figure~\ref{fig:B.loops}, right). There is then no condition on $\chi^{2}$, and
+\begin{equation}
+	\chi=\me^{\mi\vartheta}\qquad\text{in two space dimensions, with any real }\vartheta \:. \label{B.exch.7}
+\end{equation}
+The exchange in the opposite direction has the phase $\me^{-\mi\vartheta}$. Particles with $\chi\neq\pm1$ are called anyons. The spin has the same freedom. In three dimensions \eqref{B.exch.4} and \eqref{B.exch.6} give $\chi^{2}=\me^{4\pi\mi s}=1$, and $2s$ is an integer. In two dimensions there are only the rotations of one plane, and $s$ can be any real number.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics{figure/fig_B_loops.pdf}
+	\caption{The relative position $r$ during two exchanges, which are one full turn. The black dot is the fixed particle at $r=0$, and the red dot is the moving one, which is also the beginning and the end of each loop. In three dimensions the loop is lifted over the black dot and shrinks to the red one. In two dimensions it cannot pass the black dot.}
+	\label{fig:B.loops}
+\end{figure}
+
+The world-sheet has only one space dimension, but the position $z$ of an operator moves in a plane, the Euclidean world-sheet. The relative position of two operators has the loops of the second case, and phases other than $\pm1$ are possible. For exponentials of the scalar $H(z)$ they can be calculated. In an expectation value each pair of operators $\me^{\mi\epsilon_{i}H(z_{i})}$ contributes the factor $z_{ij}^{\epsilon_{i}\epsilon_{j}}$, as in \eqref{10.3.7}. We place two equal operators $\me^{\mi lH}$ at $\pm\frac z2$, with their midpoint at the origin. Then the product is
+\begin{equation}
+	\me^{\mi lH(z/2)}\,\me^{\mi lH(-z/2)}=z^{l^{2}}\,\underbrace{{:}\me^{\mi lH(z/2)+\mi lH(-z/2)}{:}}_{\mathclap{\text{invariant under }z\to-z}} \:. \label{B.exch.8}
+\end{equation}
+The path $z\to\me^{\mi\alpha}z$ with $0\le\alpha\le\pi$ exchanges the two operators, as the rotation of the pair did for the particles. Only the power of $z$ changes. The operator $\me^{\mi lH}$ has the weight $h=\frac12l^{2}$, which is also its spin, since $\tilde h=0$. A rotation by $\alpha$ gives its state the phase $\me^{\mi\alpha L_{0}}=\me^{\mi\alpha h}$. Therefore
+\begin{equation}
+	\chi=\frac{(\me^{\mi\pi}z)^{l^{2}}}{z^{l^{2}}}=\me^{\mi\pi l^{2}}=\me^{2\pi\mi h} \:, \label{B.exch.9}
+\end{equation}
+and the phase of an exchange is again that of one operator turned by $2\pi$. This is \eqref{B.exch.4} with $h$ in place of $s$, but here nothing had to be assumed. The OPE of $H$ with itself gives both the exponent $l^{2}$ and the weight.
+
+The two exponentials used in bosonization are
+\begin{align*}
+	l=1:&\qquad h=\tfrac12\:,\qquad \chi=\me^{\mi\pi}=-1\:,\\
+	l=\tfrac12:&\qquad h=\tfrac18\:,\qquad \chi=\me^{\mi\pi/4} \:.
+\end{align*}
+The first is the fermion $\psi\cong\me^{\mi H}$, and $\chi=-1$ is the sign in $\me^{\mi H(z)}\me^{\mi H(z^{\prime})}=-\me^{\mi H(z^{\prime})}\me^{\mi H(z)}$, which was found in \eqref{10.3.15} from the commutator of $H$. The second is the part of the spin field $\Theta_{\mathbf s}$ that belongs to one plane. It is neither a boson nor a fermion, and with $\chi^{2}=\mi$ even two exchanges leave a phase.
+
+For two different operators an exchange leads to a different configuration, and only the full circle gives a phase. In the product of $\me^{\mi l_{1}H(z)}$ and $\me^{\mi l_{2}H(0)}$ it is
+\begin{equation}
+	z^{l_{1}l_{2}}\;\longrightarrow\;(\me^{2\pi\mi}z)^{l_{1}l_{2}}=\me^{2\pi\mi l_{1}l_{2}}\,z^{l_{1}l_{2}} \:. \label{B.exch.10}
+\end{equation}
+For $l_{1}=1$ and $l_{2}=\frac12$ this is $-1$, the sign with which $\psi$ returns after a circle around an R operator. In a complete vertex operator the five planes, the bosonized ghosts and the right-movers all contribute, and together they give the phase $\exp\pi\mi(F_{1}\alpha_{2}-F_{2}\alpha_{1}-\tilde F_{1}\tilde\alpha_{2}+\tilde F_{2}\tilde\alpha_{1})$ of \eqref{10.6.4}. An amplitude is an integral over the positions of the vertex operators, so its integrand must be single-valued. Two sectors can therefore be kept together in section~\hyperref[sec:10.6]{10.6} only if this phase is 1.
+
 \section{Products with Spinors} \label{sec:B.3}
 
 The entries of the sum of two spinor weights are $\pm\frac12\pm\frac12=0,\pm1$, so the product of two spinors contains only tensors. To see which, we regard the products $u_{\mathbf{s}}\tilde u_{\mathbf{s}^{\prime}}$ of their components as a $2^{k}\times2^{k}$ matrix $M$. Every matrix of this size is a linear combination of products of $\Gamma$ matrices,

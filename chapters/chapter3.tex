@@ -110,12 +110,16 @@ The first term is the Polyakov action, and the second is the one further term th
 		\textit{Geodesic curvature.} Extend $t^{a}$ and $n^{a}$ to orthogonal unit vectors in a neighbourhood of the boundary. In two dimensions they span all directions, so $g^{ab}=\mp t^{a}t^{b}+(n\cdot n)\,n^{a}n^{b}$, with the upper sign for a timelike boundary, $t^{a}t_{a}=-1$, and the lower sign for a spacelike one, $t^{a}t_{a}=+1$. Then
 		\begin{align*}
 			\nabla_{a}n^{a}=g^{ab}\nabla_{a}n_{b}
-			&\eqs{1}\mp t^{a}t^{b}\nabla_{a}n_{b}
-			\eqs{2}\pm t^{a}n_{b}\nabla_{a}t^{b}=k \:.
+			&=\mp t^{a}t^{b}\nabla_{a}n_{b}+(n\cdot n)\,n^{a}\underbrace{n^{b}\nabla_{a}n_{b}}_{\mathclap{\frac{1}{2}\partial_{a}(n\cdot n)=0}}\\
+			&=\pm t^{a}n_{b}\nabla_{a}t^{b}=k \:. \tag{using $t^{b}n_{b}=0\Rightarrow t^{b}\nabla_{a}n_{b}=-n_{b}\nabla_{a}t^{b}$}
 		\end{align*}
-		At (1), $n^{b}\nabla_{a}n_{b}=\frac{1}{2}\partial_{a}(n\cdot n)=0$. At (2), $t^{b}n_{b}=0$ gives $t^{b}\nabla_{a}n_{b}=-n_{b}\nabla_{a}t^{b}$. Both signs lead to the same $k=\nabla_{a}n^{a}$, and the remaining derivative $t^{a}\nabla_{a}$ is along the boundary, so $k$ does not depend on how the vectors were extended.
+		Both signs lead to the same $k=\nabla_{a}n^{a}$, and the remaining derivative $t^{a}\nabla_{a}$ is along the boundary, so $k$ does not depend on how the vectors were extended.
 
-		\textit{Weyl transformation.} Under $g_{ab}\to g^{\prime}_{ab}=\me^{2\omega}g_{ab}$, unit vectors stay unit vectors for $t^{\prime a}=\me^{-\omega}t^{a}$ and $n^{\prime a}=\me^{-\omega}n^{a}$, which means $n^{\prime}_{a}=\me^{\omega}n_{a}$. The length element and the area element scale as $\dif s^{\prime}=\me^{\omega}\dif s$ and $g^{\prime1/2}=\me^{2\omega}g^{1/2}$. So
+		\textit{Weyl transformation.} Under $g_{ab}\to g^{\prime}_{ab}=\me^{2\omega}g_{ab}$, unit vectors stay unit vectors for $t^{\prime a}=\me^{-\omega}t^{a}$ and $n^{\prime a}=\me^{-\omega}n^{a}$, which means $n^{\prime}_{a}=\me^{\omega}n_{a}$. The length element and the area element scale as $\dif s^{\prime}=\me^{\omega}\dif s$ and $g^{\prime1/2}=\me^{2\omega}g^{1/2}$. The covariant divergence of a vector is
+		\begin{equation*}
+			\nabla_{a}v^{a}=g^{-1/2}\,\partial_{a}\bigl(g^{1/2}v^{a}\bigr) \:, \tag{3.2.3$'$}\label{3.2.3p}
+		\end{equation*}
+		so $k=\nabla_{a}n^{a}$ becomes
 		\begin{align*}
 			k^{\prime}=g^{\prime-1/2}\,\partial_{a}\bigl(g^{\prime1/2}n^{\prime a}\bigr)
 			=\me^{-2\omega}g^{-1/2}\,\partial_{a}\bigl(\me^{\omega}g^{1/2}n^{a}\bigr)
@@ -125,10 +129,13 @@ The first term is the Polyakov action, and the second is the one further term th
 		\begin{align*}
 			\chi^{\prime}
 			&=\frac{1}{4\pi}\int_{M}\dif^{2}\sigma\:g^{1/2}\bigl(R-2\nabla^{2}\omega\bigr)+\frac{1}{2\pi}\int_{\partial M}\dif s\:\bigl(k+n^{a}\partial_{a}\omega\bigr)\\
-			&=\chi+\frac{1}{2\pi}\biggl[\int_{\partial M}\dif s\:n^{a}\partial_{a}\omega-\int_{M}\dif^{2}\sigma\:g^{1/2}\nabla^{a}\partial_{a}\omega\biggr]
-			\eqs{3}\chi \:.
+			&=\chi+\frac{1}{2\pi}\underbrace{\biggl[\int_{\partial M}\dif s\:n^{a}\partial_{a}\omega-\int_{M}\dif^{2}\sigma\:g^{1/2}\nabla^{a}\partial_{a}\omega\biggr]}_{\mathclap{0\text{ by }\eqref{3.2.3pp}}}
+			=\chi \:.
 		\end{align*}
-		At (3), the divergence theorem $\int_{M}\dif^{2}\sigma\:g^{1/2}\nabla_{a}v^{a}=\int_{\partial M}\dif s\:n_{a}v^{a}$ was used with $v^{a}=\partial^{a}\omega$.
+		The bracket vanishes by the divergence theorem, here with $v^{a}=\partial^{a}\omega$,
+		\begin{equation*}
+			\int_{M}\dif^{2}\sigma\:g^{1/2}\nabla_{a}v^{a}=\int_{\partial M}\dif s\:n_{a}v^{a} \:. \tag{3.2.3$''$}\label{3.2.3pp}
+		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
 The advantage of the Euclidean path integral is that the integral over the metric is better defined. The topologically non-trivial worldsheets of the last section can have non-singular Euclidean metrics, but not non-singular Minkowski metrics. A Minkowski metric distinguishes a time direction at every point. In Figure \ref{Fig3.2}b, the slices of constant time change from one closed curve into two, and the slice in between crosses itself, as in the middle of Figure \ref{Fig3.3}. No time direction can be assigned to the crossing point, so a Minkowski metric is singular there. A Euclidean metric distinguishes no direction, and it can be smooth on the whole surface. We therefore take the Euclidean theory \eqref{3.2.1} as the starting point, and we will show how to give it a precise definition and that it defines a consistent spacetime theory. Here we only give a brief formal argument that it is equivalent to the Minkowski theory from which we started.
@@ -141,7 +148,7 @@ is oscillatory, because the exponent is imaginary, so its convergence is not gua
 
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-	Both the Nambu-Goto and the Polyakov action have a gauge redundancy, the choice of the parameter $\tau$, so the measure of the path integral must not depend on this choice either. The Euclidean action for a free relativistic particle of mass $m$ in $D$-dimensional flat spacetime with an auxiliary einbein is:
+	Both the Nambu-Goto and the Polyakov action have a gauge redundancy, the choice of the parameter $\tau$, so the measure of the path integral must not depend on this choice either. The Euclidean action for a free relativistic particle of mass $m$ in $D$-dimensional flat spacetime with an auxiliary einbein is the exponent of \eqref{3.2.6}:
 	\begin{equation}
 		S[X, e] = \int_{0}^{1} d\tau \left( \frac{\dot{X}^2}{2e(\tau)} + \frac{1}{2} e(\tau) m^2 \right)
 	\end{equation}
@@ -165,7 +172,7 @@ is oscillatory, because the exponent is imaginary, so its convergence is not gua
 		\|\delta e\|^2 = \int d\tau G(e) (\delta e)^2
 	\end{equation}
 	
-	Under a transformation $\tau \to \tau'$, let $J = \frac{d\tau'}{d\tau}$. The variables transform as:
+	Under a transformation $\tau \to \tau'$, let $J = \frac{d\tau'}{d\tau}$. The length $e\,d\tau$ does not depend on the parameter, $e'\,d\tau'=e\,d\tau$, so the variables transform as:
 	\begin{equation}
 		d\tau' = J d\tau, \quad e' = J^{-1} e, \quad \delta e' = J^{-1} \delta e
 	\end{equation}
@@ -199,7 +206,7 @@ is oscillatory, because the exponent is imaginary, so its convergence is not gua
 		1 = \mu_e \prod_{i=1}^N \int_{-\infty}^{\infty} d(\delta e_i) \exp\left( - \frac{\epsilon}{e_i} (\delta e_i)^2 \right)
 	\end{equation}
 	
-	Performing the Gaussian integration for each slice $i$:
+	Performing the Gaussian integration $\int_{-\infty}^{\infty}du\,e^{-au^2}=\sqrt{\pi/a}$ with $a=\epsilon/e_i$ for each slice $i$:
 	\begin{equation}
 		\int_{-\infty}^{\infty} d(\delta e_i) \exp\left( - \frac{\epsilon}{e_i} (\delta e_i)^2 \right) = \sqrt{\frac{\pi e_i}{\epsilon}}
 	\end{equation}
@@ -249,10 +256,22 @@ is oscillatory, because the exponent is imaginary, so its convergence is not gua
 		Z_{e, N}[X] = \prod_{i=1}^N \left[ \int_{0}^{\infty} \frac{de_i}{\sqrt{e_i}} \exp\left( - \frac{\epsilon \dot{X}_i^2}{2e_i} - \frac{\epsilon m^2 e_i}{2} \right) \right]
 	\end{equation}
 
-	We evaluate the integral enclosed in the square brackets using the exact mathematical identity for the modified Bessel function of the second kind:
+	The integral enclosed in the square brackets is of the form
 	\begin{equation}
 		\int_{0}^{\infty} x^{-1/2} \exp\left(-\frac{A}{x} - Bx\right) dx = \sqrt{\frac{\pi}{B}} \exp\left(-2\sqrt{AB}\right)
 	\end{equation}
+	To obtain the right side, we set $x=u^2$, so $x^{-1/2}\,dx=2\,du$, and complete the square in the exponent:
+	\begin{align*}
+		\int_{0}^{\infty} x^{-1/2}\, e^{-A/x-Bx}\, dx&=2\int_{0}^{\infty}du\,e^{-A/u^2-Bu^2}\\
+		&=2\,e^{-2\sqrt{AB}}\,\underbrace{\int_{0}^{\infty}du\,\exp\Bigl[-\Bigl(\sqrt{B}\,u-\frac{\sqrt{A}}{u}\Bigr)^2\Bigr]}_{I} \:.
+	\end{align*}
+	The substitution $u\to\sqrt{A/B}/u$ exchanges the two terms in the round bracket and leaves its square unchanged, while $du\to\sqrt{A/B}\,du/u^2$. Half the sum of the two forms of $I$ is
+	\begin{equation*}
+		I=\frac{1}{2}\int_{0}^{\infty}du\,\Bigl(1+\sqrt{\frac{A}{B}}\,\frac{1}{u^2}\Bigr)\exp\Bigl[-\Bigl(\sqrt{B}\,u-\frac{\sqrt{A}}{u}\Bigr)^2\Bigr]
+		=\frac{1}{2\sqrt{B}}\underbrace{\int_{-\infty}^{\infty}ds\,e^{-s^2}}_{\sqrt{\pi}}=\frac{1}{2}\sqrt{\frac{\pi}{B}} \:,
+	\end{equation*}
+	with $s=\sqrt{B}\,u-\sqrt{A}/u$ and $ds=(\sqrt{B}+\sqrt{A}/u^2)\,du$.
+
 	For a single local slice $i$, we define the constants $A = \frac{\epsilon \dot{X}_i^2}{2}$ and $B = \frac{\epsilon m^2}{2}$.\\
 	We evaluate the exponent for the slice:
 	\begin{equation}
@@ -364,7 +383,12 @@ Sometimes it is desirable to consider the effects of the diff group separately. 
 		\begin{equation}
 			ds^2 = E (dx - r_1 dy)(dx - r_2 dy)
 		\end{equation}
-		In general $dx-r_{1,2}dy$ is not an exact differential, so it is not the differential of a coordinate. For the new coordinates $u(x,y)$ and $v(x,y)$ to exist, we must use integrating factors $\mu_1$ and $\mu_2$ to form exact differentials:
+		In general $dx-r_{1,2}dy$ is not an exact differential, so it is not the differential of a coordinate. We therefore look for a function $u(x,y)$ that is constant along the null curves $dx/dy=r_1(x,y)$. Along such a curve
+		\begin{gather*}
+			0=du=\bigl(r_1\,\partial_xu+\partial_yu\bigr)dy\quad\Rightarrow\quad \partial_yu=-r_1\,\partial_xu \:,\\
+			du=\partial_xu\,dx+\partial_yu\,dy=\underbrace{\partial_xu}_{\mu_1}\,(dx-r_1dy) \:,
+		\end{gather*}
+		and $\mu_1=\partial_xu$ is called an integrating factor. Such a $u$ exists because exactly one of these curves passes through each point: we can take for $u$ the value of $x$ at which the curve crosses the line $y=0$. The curves $dx/dy=r_2(x,y)$ give $v$ and $\mu_2=\partial_xv$ in the same way:
 		\begin{align}
 			du &= \mu_1 (dx - r_1 dy) \implies dx - r_1 dy = \frac{du}{\mu_1} \\
 			dv &= \mu_2 (dx - r_2 dy) \implies dx - r_2 dy = \frac{dv}{\mu_2}
@@ -398,7 +422,7 @@ Sometimes it is desirable to consider the effects of the diff group separately. 
 		\begin{equation}
 			ds^2 = e^{2\omega} \eta_{ab} dx^a dx^b
 		\end{equation}
-		For a Euclidean metric $EG-F^2>0$, so the two roots are complex conjugates, $r_2=r_1^*$. The integrating factors can then be taken as $\mu_2=\mu_1^*$, which makes $v$ the complex conjugate of $u$. With $u=\sigma^1+\mi\sigma^2$, the metric becomes
+		For a Euclidean metric $EG-F^2>0$, so the two roots are complex conjugates, $r_2=r_1^*$. There are no real null curves, but $\partial_yu=-r_1\,\partial_xu$ still has complex solutions $u$ locally (it is the Beltrami equation). Its complex conjugate is $\partial_yu^*=-r_2\,\partial_xu^*$, so we can take $v=u^*$ and $\mu_2=\partial_xu^*=\mu_1^*$. With $u=\sigma^1+\mi\sigma^2$ and $du\,du^*=(d\sigma^1)^2+(d\sigma^2)^2$, the metric becomes
 		\begin{equation*}
 			ds^2=\frac{E}{|\mu_1|^2}\,du\,du^*=e^{2\omega}\delta_{ab}\,d\sigma^a d\sigma^b \:, \qquad e^{2\omega}=\frac{E}{|\mu_1|^2} \:,
 		\end{equation*}
@@ -505,26 +529,44 @@ To calculate the Faddeev-Popov measure \eqref{3.3.11}, we assume that the choice
 	\end{center}
 \end{figure}
 
-\noindent For $\zeta$ near the identity, we can expand
+\noindent For $\zeta$ near the identity, the change of the metric contains $\nabla_a\delta\sigma_b$, the derivative of the displacement. We decompose this rank-2 tensor into its trace, its symmetric trace-free part and its antisymmetric part, as is done with $\nabla_a\xi_b$ for a congruence with tangent vector $\xi^a$ in the Raychaudhuri equation:
 \begin{align}
-	\delta g_{a b} &=(1-\mathcal{L}_{\sigma})(1+2\delta\omega)g_{ab}-g_{ab}=2 \delta \omega \,g_{a b}-\nabla_{a} \delta \sigma_{b}-\nabla_{b} \delta \sigma_{a} \nonumber \\
-	&=\underbrace{(2 \delta \omega-\nabla_{c} \delta \sigma^{c}) g_{a b}}_{\mathclap{\rm trace \,part}}-2(P_{1} \delta \sigma)_{a b} \:.
+	\nabla_a\delta\sigma_b&=\underbrace{\tfrac12\,g_{ab}\nabla_c\delta\sigma^c}_{\mathclap{\text{expansion}}}+\underbrace{\tfrac12(\nabla_a\delta\sigma_b+\nabla_b\delta\sigma_a-g_{ab}\nabla_c\delta\sigma^c)}_{\mathclap{\text{shear}}}+\underbrace{\tfrac12(\nabla_a\delta\sigma_b-\nabla_b\delta\sigma_a)}_{\mathclap{\text{twist}}} \:, \nonumber\\[4pt]
+	\delta g_{a b} &=(1-\mathcal{L}_{\sigma})(1+2\delta\omega)g_{ab}-g_{ab}=2 \delta \omega \,g_{a b}-(\nabla_{a} \delta \sigma_{b}+\nabla_{b} \delta \sigma_{a}) \nonumber \\
+	&=\underbrace{(2 \delta \omega-\nabla_{c} \delta \sigma^{c}) g_{a b}}_{\mathclap{\text{trace}}}-\underbrace{(\nabla_{a} \delta \sigma_{b}+\nabla_{b} \delta \sigma_{a}-g_{ab}\nabla_{c} \delta \sigma^{c})}_{\mathclap{\text{symmetric, trace-free}}} \:.
 	\label{3.3.16}
 \end{align}
-where $P_1$ is the differential operator that takes a vector into a traceless symmetric 2-tensor
+The twist has cancelled in the sum $\nabla_a\delta\sigma_b+\nabla_b\delta\sigma_a$. The transformation $\zeta$ of Figure~\ref{Fig:3.7} contains both $\delta\omega$ and $\delta\sigma^a$. The whole of \eqref{3.3.16}, trace and shear, is therefore a small step along the gauge orbit. Along the gauge slice $g_{ab}=\hat g_{ab}$, so $\delta g_{ab}=0$ and only $X^\mu$ changes.
+
+The operator $P_1$ takes the vector $\delta\sigma_c$ to its shear, a symmetric trace-free rank-2 tensor,
 \begin{equation}
-	(P_{1} \delta \sigma)_{a b}=\frac{1}{2}(\nabla_{a} \delta \sigma_{b}+\nabla_{b} \delta \sigma_{a}-g_{a b} \nabla_{c} \delta \sigma^{c}) \:.
+	P_1:\ \delta\sigma_c\ \to\ (P_{1} \delta \sigma)_{a b}=(P_1)_{ab}{}^c\,\delta\sigma_c=\frac{1}{2}(\nabla_{a} \delta \sigma_{b}+\nabla_{b} \delta \sigma_{a}-g_{a b} \nabla_{c} \delta \sigma^{c}) \:,
 	\label{3.3.17}
 \end{equation}
-This is the part of a diffeomorphism that actually changes the shape of the metric, after removing pure scaling. It changes the angles between directions, which a Weyl transformation leaves fixed. To see this, we consider $\delta\sigma^a$ as the displacement of the points on a small circle, as in Figure~\ref{fig:3.7p}. The derivative of the displacement has three parts,
+with
 \begin{equation*}
-	\nabla_a\delta\sigma_b=\underbrace{\tfrac12(\nabla_a\delta\sigma_b-\nabla_b\delta\sigma_a)}_{\mathclap{\text{rotation}}}+\underbrace{\tfrac12\,g_{ab}\nabla_c\delta\sigma^c}_{\mathclap{\text{expansion}}}+\underbrace{(P_1\delta\sigma)_{ab}}_{\mathclap{\text{shear}}} \:.
+	(P_1)_{ab}{}^c=\frac12\bigl(\delta_b{}^c\,\nabla_a+\delta_a{}^c\,\nabla_b-g_{ab}\nabla^c\bigr) \:,
 \end{equation*}
-The first two take the circle to a circle. The shear makes it an ellipse. In the flat plane, for example,
+an operator and not a tensor, since it contains a derivative.
+
+Figure~\ref{Fig:3.7} draws the gauge orbit as a line, but $\delta\omega$ and $\delta\sigma^a$ are different directions along it, so it is a surface, with one $\delta\omega$ and two $\delta\sigma^a$ at every point of the worldsheet. In the example of the plane the orbit is a circle, and a small piece of it has the length $r\,\dif\theta$, which gave the Jacobian $r$. Here a small piece is an area, so the Jacobian needs both $\delta\omega$ and $\delta\sigma^a$. Any transformation $g_{ab}\to(1+2\delta\omega)\,g_{ab}$ moves the metric along the trace. Any transformation $g_{ab}\to g_{ab}-(\nabla_c\delta\sigma^c)\,g_{ab}-2(P_1\delta\sigma)_{ab}$ moves it along the trace and along the shear. In matrix form,
 \begin{equation*}
-	\delta\sigma^a=(x,-y) \:,\qquad (P_1\delta\sigma)_{ab}=\begin{pmatrix}1&0\\0&-1\end{pmatrix} \:,
+	\begin{pmatrix}g^{ab}\delta g_{ab}\\ \delta g_{ab}-\tfrac12\,g_{ab}\,g^{cd}\delta g_{cd}\end{pmatrix}
+	=\begin{pmatrix}4&-2\nabla^c\\0&-2(P_1)_{ab}{}^c\end{pmatrix}
+	\begin{pmatrix}\delta\omega\\ \delta\sigma_c\end{pmatrix} \:.
 \end{equation*}
-which stretches the circle along $x$ and compresses it along $y$.
+A Weyl transformation changes the metric by $f\,g_{ab}$, where $f=2\delta\omega$ is any function, and $P_1\delta\sigma$ is orthogonal to every such change since it is trace-free,
+\begin{equation*}
+	\int\dif^2\sigma\: g^{1/2}\,f\,g^{ab}(P_1\delta\sigma)_{ab}=0 \:.
+\end{equation*}
+The determinant is the area of a small piece of this surface, the parallelogram in Figure~\ref{fig:3.7v}, with the Weyl change as its base and $-2P_1\delta\sigma$ as its height: a constant from the Weyl transformation times $\det P_1$, which takes the place of $r$. The trace $-(\nabla_c\delta\sigma^c)\,g_{ab}$ of the blue transformation only moves the upper side of the parallelogram parallel to the base, which leaves the area unchanged, so only $P_1$ appears in the determinant.
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics{figure/fig_3_7w.pdf}\\
+		\caption{The gauge orbit of $\hat g_{ab}$ is a surface. (a) The transformations $g_{ab}\to(1+2\delta\omega)\,g_{ab}$ (red) and $g_{ab}\to g_{ab}-(\nabla_c\delta\sigma^c)\,g_{ab}-2(P_1\delta\sigma)_{ab}$ (blue) are two directions in it, and a change $\delta' g_{ab}$ of the moduli (green) leads off it. (b) A small piece of the surface seen from above, whose area is base times height.}\label{fig:3.7v}
+	\end{center}
+\end{figure}
+
 \begin{figure}[!htbp]
 	\begin{center}
 		\includegraphics[width=0.85\textwidth]{figure/fig_3_7p.pdf}\\
@@ -532,36 +574,67 @@ which stretches the circle along $x$ and compresses it along $y$.
 	\end{center}
 \end{figure}
 
-The expansion and the Weyl transformation both change the metric in proportion to $g_{ab}$, but they are different transformations. The expansion moves the points, and the fields $X^\mu$ change with them. The Weyl transformation leaves the points and $X^\mu$ as they are. In the flat plane with $\hat g_{ab}=\delta_{ab}$, we have
+Figure~\ref{fig:3.7p} shows what $P_1$ keeps of a displacement of the points on a small circle. The twist is a rotation that takes the circle to itself, the expansion changes its radius, and only the shear makes it an ellipse. In the flat plane the shear is the matrix
+\begin{equation*}
+	P_1\delta\sigma=\frac12\begin{pmatrix}\partial_1\delta\sigma_1-\partial_2\delta\sigma_2&\partial_1\delta\sigma_2+\partial_2\delta\sigma_1\\\partial_1\delta\sigma_2+\partial_2\delta\sigma_1&\partial_2\delta\sigma_2-\partial_1\delta\sigma_1\end{pmatrix} \:.
+\end{equation*}
+For example, $\delta\sigma^a=(x,-y)$ has
+\begin{equation*}
+	P_1\delta\sigma=\begin{pmatrix}1&0\\0&-1\end{pmatrix} \:,
+\end{equation*}
+which stretches the circle along $x$ and compresses it along $y$.
+
+Unlike the shear, the expansion changes the metric in proportion to $g_{ab}$, as a Weyl transformation does, but the two are different, as in the flat plane with $\hat g_{ab}=\delta_{ab}$:
 \begin{align*}
 	\delta\sigma^a=\epsilon\,(x,y) &:\qquad \delta g_{ab}=-2\epsilon\,\delta_{ab} \:,\qquad \delta X^\mu=-\epsilon\,(x\partial_x+y\partial_y)X^\mu \:,\\
 	\delta\omega=\epsilon &:\qquad \delta g_{ab}=+2\epsilon\,\delta_{ab} \:,\qquad \delta X^\mu=0 \:.
 \end{align*}
-If we make both, the metric does not change, but $X^\mu$ does. This is the conformal transformation \eqref{3.3.7} with $f(z)=(1+\epsilon)z$, and $\delta\omega=\epsilon$ agrees with \eqref{3.3.9} to first order. In the same way, $\delta\omega=\frac12\nabla_c\delta\sigma^c$ cancels the trace part of \eqref{3.3.16} for any $\delta\sigma^a$. The shear remains, because a Weyl transformation cannot turn an ellipse back into a circle. The metric can therefore stay fixed only if $P_1\delta\sigma=0$, and in the plane these are the holomorphic transformations \eqref{3.3.7}.
+If we make both, the metric does not change, but $X^\mu$ does. This is the conformal transformation \eqref{3.3.7} with $f(z)=(1+\epsilon)z$, and $\delta\omega=\epsilon$ agrees with \eqref{3.3.9} to first order. For any $\delta\sigma^a$, the choice $\delta\omega=\frac12\nabla_c\delta\sigma^c$ cancels the trace in \eqref{3.3.16}. The metric then stays fixed only if $P_1\delta\sigma=0$, which in the plane means
+\begin{equation*}
+	\partial_1\delta\sigma_1=\partial_2\delta\sigma_2 \:,\qquad \partial_1\delta\sigma_2=-\partial_2\delta\sigma_1 \:.
+\end{equation*}
+These are the Cauchy-Riemann equations for $\delta\sigma^1+\mi\,\delta\sigma^2$, so the solutions are the holomorphic transformations \eqref{3.3.7}.
 
-We need the operator $P_1$ because we want to split a general change of the metric into three parts:
+A general change of the metric has three parts:
 \begin{equation*}
 	\delta g = \underbrace{\text{Weyl}}_{\mathclap{\text{trace}}}+\underbrace{\text{diffeo}}_{\mathclap{\text{pure gauge}}} +\underbrace{\text{physical (moduli)}}_{\mathclap{\text{not gauge}}}.
 \end{equation*}
-Because of the Weyl symmetry of the worldsheet, the first two parts are both pure gauge in string theory. The third part is not contained in \eqref{3.3.16}. It consists of the finite number of parameters mentioned above, which appear only on the entire worldsheet.
+Because of the Weyl symmetry of the worldsheet, the first two parts are both pure gauge in string theory, so they lie in the surface of the gauge orbit. A change $\delta' g_{ab}$ of the moduli leads off it (Figure~\ref{fig:3.7v}a) and is not contained in \eqref{3.3.16}: it is trace-free, like the shear, but not of the form $-2(P_1\delta\sigma)_{ab}$. The moduli are the finite number of parameters mentioned above, which appear only on the entire worldsheet and are treated in Section~\ref{sec:5.2}.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		\textit{Change of the metric.} In \eqref{3.3.10} take $\sigma^{\prime a}=\sigma^{a}+\delta\sigma^{a}$ and $\me^{2\omega}=1+2\delta\omega$. We compare $g^{\zeta}$ and $g$ at the same coordinate value $\sigma$ and keep first order:
+		\textit{Change of the metric.} In \eqref{3.3.10} take $\sigma^{\prime a}=\sigma^{a}+\delta\sigma^{a}$ and $\me^{2\omega}=1+2\delta\omega$. With $\partial\sigma^{c}/\partial\sigma^{\prime a}=\delta^{c}_{a}-\partial_{a}\delta\sigma^{c}$ we have, to first order,
 		\begin{align*}
-			\delta g_{ab}=g^{\zeta}_{ab}(\sigma)-g_{ab}(\sigma)
-			&\eqs{1}2\delta\omega\,g_{ab}-g_{cb}\,\partial_{a}\delta\sigma^{c}-g_{ac}\,\partial_{b}\delta\sigma^{c}-\delta\sigma^{c}\,\partial_{c}g_{ab}\\
-			&\eqs{2}2\delta\omega\,g_{ab}-g_{cb}\nabla_{a}\delta\sigma^{c}-g_{ac}\nabla_{b}\delta\sigma^{c}-\delta\sigma^{c}\,\nabla_{c}g_{ab}\\
-			&\eqs{3}2\delta\omega\,g_{ab}-\nabla_{a}\delta\sigma_{b}-\nabla_{b}\delta\sigma_{a} \:.
+			g^{\zeta}_{ab}(\sigma^{\prime})
+			&=(1+2\delta\omega)\bigl(\delta^{c}_{a}-\partial_{a}\delta\sigma^{c}\bigr)\bigl(\delta^{d}_{b}-\partial_{b}\delta\sigma^{d}\bigr)g_{cd}(\sigma)\\
+			&=g_{ab}+2\delta\omega\,g_{ab}-g_{cb}\,\partial_{a}\delta\sigma^{c}-g_{ac}\,\partial_{b}\delta\sigma^{c} \:.
 		\end{align*}
-		At (1), the point with new coordinate $\sigma$ had the old coordinate $\sigma-\delta\sigma$, which gives the last term, and each Jacobian factor is $\partial\sigma^{c}/\partial\sigma^{\prime a}=\delta^{c}_{a}-\partial_{a}\delta\sigma^{c}$. At (2), we choose coordinates in which $\partial_{c}g_{ab}=0$ at the point considered. The Christoffel symbols are zero there and $\partial_{a}$ equals $\nabla_{a}$. Since $\delta g_{ab}$ is the difference of two metrics at one point, it is a tensor, and the covariant form holds in any coordinates. At (3), $\nabla_{c}g_{ab}=0$.
+		The change $\delta g_{ab}$ compares the two metrics at the same coordinate value $\sigma$. The Taylor expansion $g^{\zeta}_{ab}(\sigma^{\prime})=g^{\zeta}_{ab}(\sigma)+\delta\sigma^{c}\,\partial_{c}g_{ab}(\sigma)$ gives
+		\begin{equation*}
+			\delta g_{ab}=g^{\zeta}_{ab}(\sigma)-g_{ab}(\sigma)
+			=2\delta\omega\,g_{ab}-g_{cb}\,\partial_{a}\delta\sigma^{c}-g_{ac}\,\partial_{b}\delta\sigma^{c}-\delta\sigma^{c}\,\partial_{c}g_{ab} \:.
+		\end{equation*}
+		We lower the index, $\delta\sigma_{b}=g_{bc}\delta\sigma^{c}$, so $g_{cb}\,\partial_{a}\delta\sigma^{c}=\partial_{a}\delta\sigma_{b}-\delta\sigma^{c}\,\partial_{a}g_{bc}$, and
+		\begin{equation*}
+			\delta g_{ab}=2\delta\omega\,g_{ab}-\partial_{a}\delta\sigma_{b}-\partial_{b}\delta\sigma_{a}
+			+\delta\sigma^{c}\underbrace{\bigl(\partial_{a}g_{bc}+\partial_{b}g_{ac}-\partial_{c}g_{ab}\bigr)}_{2g_{cd}\Gamma^{d}{}_{ab}} \:.
+		\end{equation*}
+		The Christoffel symbols and the covariant derivative are
+		\begin{equation*}
+			\Gamma^{d}{}_{ab}=\frac{1}{2}g^{dc}\bigl(\partial_{a}g_{bc}+\partial_{b}g_{ac}-\partial_{c}g_{ab}\bigr) \:,\qquad
+			\nabla_{a}\delta\sigma_{b}=\partial_{a}\delta\sigma_{b}-\Gamma^{d}{}_{ab}\,\delta\sigma_{d} \:, \tag{3.3.17$'$}\label{3.3.17p}
+		\end{equation*}
+		so one $\Gamma^{d}{}_{ab}\,\delta\sigma_{d}$ goes with each derivative,
+		\begin{equation*}
+			\delta g_{ab}=2\delta\omega\,g_{ab}-\underbrace{\bigl(\partial_{a}\delta\sigma_{b}-\Gamma^{d}{}_{ab}\,\delta\sigma_{d}\bigr)}_{\nabla_{a}\delta\sigma_{b}}-\underbrace{\bigl(\partial_{b}\delta\sigma_{a}-\Gamma^{d}{}_{ab}\,\delta\sigma_{d}\bigr)}_{\nabla_{b}\delta\sigma_{a}} \:.
+		\end{equation*}
 
 		\textit{Trace and traceless part.} The trace is $g^{ab}\delta g_{ab}=4\delta\omega-2\nabla_{c}\delta\sigma^{c}$, because $g^{ab}g_{ab}=2$. Separating $\frac{1}{2}g_{ab}$ times the trace gives
 		\begin{align*}
 			\delta g_{ab}=\bigl(2\delta\omega-\nabla_{c}\delta\sigma^{c}\bigr)g_{ab}-\bigl(\nabla_{a}\delta\sigma_{b}+\nabla_{b}\delta\sigma_{a}-g_{ab}\nabla_{c}\delta\sigma^{c}\bigr) \:,
 		\end{align*}
-		and the second bracket is $2(P_{1}\delta\sigma)_{ab}$ of \eqref{3.3.17}, which gives the second line of \eqref{3.3.16}. The tensor $(P_{1}\delta\sigma)_{ab}$ is symmetric in $a$ and $b$, and its trace is
+		which is the last line of \eqref{3.3.16}, and the second bracket is $2(P_{1}\delta\sigma)_{ab}$ of \eqref{3.3.17}. The tensor $(P_{1}\delta\sigma)_{ab}$ is symmetric in $a$ and $b$, and its trace is
 		\begin{equation*}
-			g^{ab}(P_{1}\delta\sigma)_{ab}=\frac{1}{2}\bigl(2-g^{ab}g_{ab}\bigr)\nabla_{c}\delta\sigma^{c}=0 \:.
+			g^{ab}(P_{1}\delta\sigma)_{ab}=\frac{1}{2}\bigl(2\nabla_{c}\delta\sigma^{c}-\underbrace{g^{ab}g_{ab}}_{2}\nabla_{c}\delta\sigma^{c}\bigr)=0 \:.
 		\end{equation*}
 		In $d$ dimensions $g^{ab}g_{ab}=d$, and a traceless tensor would need $\frac{2}{d}\,g_{ab}\nabla_{c}\delta\sigma^{c}$ as the last term.
 	\end{proof}
@@ -757,20 +830,21 @@ Acting with $\partial^{z}=2 \partial_{\bar{z}}$ and comparing with the transform
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		Under $\delta_{\rm W}g_{ab}=2\delta\omega\,g_{ab}$, the curvature changes by \eqref{3.3.5} to $R^{\prime}=\me^{-2\omega}(R-2\nabla^{2}\omega)$, so to first order
+		Under $\delta_{\rm W}g_{ab}=2\delta\omega\,g_{ab}$ we have $g^{\prime1/2}=\me^{2\delta\omega}g^{1/2}$, and \eqref{3.3.5} gives $R^{\prime}=\me^{-2\delta\omega}(R-2\nabla^{2}\delta\omega)$. To first order
 		\begin{equation*}
-			\delta_{\rm W}R=-2\delta\omega\,R-2\nabla^{2}\delta\omega \:.
+			\delta_{\rm W}R=R^{\prime}-R=(1-2\delta\omega)(R-2\nabla^{2}\delta\omega)-R=-2\delta\omega\,R-2\nabla^{2}\delta\omega \:.
 		\end{equation*}
-		The two sides of \eqref{3.4.11}, with the metric set to the flat one after the variation, change by
+		We set the metric to the flat one after the variation, where $R=0$, $g^{z\bar{z}}=2$ and $\nabla^{2}=2g^{z\bar{z}}\partial_{z}\partial_{\bar{z}}=4\partial_{z}\partial_{\bar{z}}$. The two sides of \eqref{3.4.11} change by
 		\begin{align*}
 			\delta_{\rm W}\Bigl(-\frac{a_{1}}{2}\,\partial_{z}R\Bigr)
-			&=a_{1}\,\partial_{z}\bigl(\delta\omega\,R+\nabla^{2}\delta\omega\bigr)
-			\eqs{1}4a_{1}\,\partial_{z}^{2}\partial_{\bar{z}}\delta\omega \:,\\
+			&=a_{1}\,\partial_{z}\bigl(\delta\omega\underbrace{R}_{0}{}+\underbrace{\nabla^{2}\delta\omega}_{\mathclap{4\partial_{z}\partial_{\bar{z}}\delta\omega}}\bigr)
+			=4a_{1}\,\partial_{z}^{2}\partial_{\bar{z}}\delta\omega \:,\\
 			\delta_{\rm W}\bigl(\nabla^{z}T_{zz}\bigr)
-			&\eqs{2}g^{z\bar{z}}\,\partial_{\bar{z}}\,\delta_{\rm W}T_{zz}
-			\eqs{3}2\,\partial_{\bar{z}}\Bigl(-\frac{c}{6}\,\partial_{z}^{2}\delta\omega\Bigr)=-\frac{c}{3}\,\partial_{z}^{2}\partial_{\bar{z}}\delta\omega \:.
+			&=\delta_{\rm W}\bigl(g^{z\bar{z}}\,\partial_{\bar{z}}T_{zz}\bigr)
+			=\delta_{\rm W}g^{z\bar{z}}\,\underbrace{\partial_{\bar{z}}T_{zz}}_{\mathclap{0\text{ by }\eqref{2.4.2}}}+\underbrace{g^{z\bar{z}}}_{2}\,\partial_{\bar{z}}\underbrace{\delta_{\rm W}T_{zz}}_{\mathclap{\text{by }\eqref{3.4.14}}}\\
+			&=2\,\partial_{\bar{z}}\Bigl(-\frac{c}{6}\,\partial_{z}^{2}\delta\omega\Bigr)=-\frac{c}{3}\,\partial_{z}^{2}\partial_{\bar{z}}\delta\omega \:.
 		\end{align*}
-		At (1), $R=0$ on the flat worldsheet, and $\nabla^{2}=2g^{z\bar{z}}\partial_{z}\partial_{\bar{z}}=4\partial_{z}\partial_{\bar{z}}$ because $g^{z\bar{z}}=2$. At (2), the change of $g^{z\bar{z}}$ in $\nabla^{z}=g^{z\bar{z}}\nabla_{\bar{z}}$ does not contribute, because $\partial_{\bar{z}}T_{zz}=0$ on the flat worldsheet. At (3), \eqref{3.4.14} was used. Equating the two results,
+		The second computation starts from $\nabla^{z}T_{zz}=g^{z\bar{z}}\nabla_{\bar{z}}T_{zz}=g^{z\bar{z}}\partial_{\bar{z}}T_{zz}$, which holds in conformal gauge for the same reason as in the second line of \eqref{3.3.24}: no connection coefficient has both a $z$ and a $\bar z$ index. By \eqref{3.4.11} the two results are equal,
 		\begin{equation*}
 			4a_{1}=-\frac{c}{3}\quad\Rightarrow\quad a_{1}=-\frac{c}{12} \:.
 		\end{equation*}
@@ -842,31 +916,45 @@ into the flat path integral. The first-order term is zero because $\langle T_{zz
 Now use the standard $TT$ OPE \eqref{2.4.25}. All terms after the first contain operators of non-zero spin, so their expectation values are zero by rotational invariance, leaving $\bigl\langle T_{z z}(z) T_{z z}(z^{\prime})\bigr\rangle_{\delta}=\frac{1}{2} c(z-z^{\prime})^{-4}$. Comparing with the result \eqref{3.4.21} from the Weyl anomaly gives \eqref{3.4.15} once again.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		\textit{Curvature to first order.} In the coordinates $\sigma^{a}$, with repeated lower indices summed, the Christoffel symbols of $g_{ab}=\delta_{ab}+h_{ab}$ are $\Gamma^{c}{}_{ab}=\frac{1}{2}(\partial_{a}h_{bc}+\partial_{b}h_{ac}-\partial_{c}h_{ab})$, and their products are of second order. So
+		\textit{Curvature to first order.} In the coordinates $\sigma^{a}$, with repeated lower indices summed, the Christoffel symbols \eqref{3.3.17p} of $g_{ab}=\delta_{ab}+h_{ab}$ are to first order
+		\begin{equation*}
+			\Gamma^{c}{}_{ab}=\frac{1}{2}(\partial_{a}h_{bc}+\partial_{b}h_{ac}-\partial_{c}h_{ab}) \:,\qquad
+			\Gamma^{c}{}_{aa}=\partial_{a}h_{ac}-\frac{1}{2}\partial_{c}h_{aa} \:,\qquad \Gamma^{c}{}_{ca}=\frac{1}{2}\partial_{a}h_{cc} \:.
+		\end{equation*}
+		The Ricci tensor is
+		\begin{equation*}
+			R_{ab}=\partial_{c}\Gamma^{c}{}_{ab}-\partial_{b}\Gamma^{c}{}_{ca}+\Gamma^{c}{}_{cd}\Gamma^{d}{}_{ab}-\Gamma^{c}{}_{bd}\Gamma^{d}{}_{ca} \:, \tag{3.4.22$'$}\label{3.4.22p}
+		\end{equation*}
+		where the products are of second order in $h_{ab}$. Contracting the other two terms with $\delta^{ab}$ gives
+		\begin{equation*}
+			R=\partial_{c}\Gamma^{c}{}_{aa}-\partial_{a}\Gamma^{c}{}_{ca}
+			=\partial_{c}\Bigl(\partial_{a}h_{ac}-\frac{1}{2}\partial_{c}h_{aa}\Bigr)-\frac{1}{2}\partial_{a}\partial_{a}h_{cc}
+			=\partial_{a}\partial_{c}h_{ac}-\partial_{a}\partial_{a}h_{cc} \:.
+		\end{equation*}
+		In complex coordinates $g_{z\bar{z}}=\frac{1}{2}$ and $g^{z\bar{z}}=2$, as in \eqref{matrix-metric}, so $h^{zz}=(g^{z\bar{z}})^{2}h_{\bar{z}\bar{z}}=4h_{\bar{z}\bar{z}}$, and the trace is $h_{cc}=2g^{z\bar{z}}h_{z\bar{z}}=4h_{z\bar{z}}$. The two terms become
 		\begin{align*}
-			R&\eqs{1}\partial_{c}\Gamma^{c}{}_{aa}-\partial_{a}\Gamma^{c}{}_{ca}
-			\eqs{2}\partial_{c}\Bigl(\partial_{a}h_{ac}-\frac{1}{2}\partial_{c}h_{aa}\Bigr)-\frac{1}{2}\partial_{a}\partial_{a}h_{cc}
-			=\partial_{a}\partial_{c}h_{ac}-\partial_{a}\partial_{a}h_{cc}\\
-			&\eqs{3}4\partial_{z}^{2}h_{\bar{z}\bar{z}}+4\partial_{\bar{z}}^{2}h_{zz}-8\partial_{z}\partial_{\bar{z}}h_{z\bar{z}} \:.
+			\partial_{a}\partial_{c}h_{ac}&=\partial_{z}^{2}\underbrace{h^{zz}}_{4h_{\bar{z}\bar{z}}}+\partial_{\bar{z}}^{2}\underbrace{h^{\bar{z}\bar{z}}}_{4h_{zz}}+2\,\partial_{z}\partial_{\bar{z}}\underbrace{h^{z\bar{z}}}_{4h_{z\bar{z}}} \:,\qquad
+			\underbrace{\partial_{a}\partial_{a}}_{4\partial_{z}\partial_{\bar{z}}}\,\underbrace{h_{cc}}_{4h_{z\bar{z}}}=16\,\partial_{z}\partial_{\bar{z}}h_{z\bar{z}} \:,\\
+			R&=4\partial_{z}^{2}h_{\bar{z}\bar{z}}+4\partial_{\bar{z}}^{2}h_{zz}-8\partial_{z}\partial_{\bar{z}}h_{z\bar{z}} \:.
 		\end{align*}
-		At (1), the terms linear in $\Gamma$ of the Ricci tensor were contracted with $\delta^{ab}$. At (2), $\Gamma^{c}{}_{aa}$ and $\Gamma^{c}{}_{ca}=\frac{1}{2}\partial_{a}h_{cc}$ were inserted. At (3), we went to complex coordinates, where the flat metric has $g_{z\bar{z}}=\frac{1}{2}$ and $g^{z\bar{z}}=2$. Raising indices gives $h^{zz}=4h_{\bar{z}\bar{z}}$, $h^{\bar{z}\bar{z}}=4h_{zz}$ and $h^{z\bar{z}}=4h_{z\bar{z}}$, the trace is $h_{cc}=4h_{z\bar{z}}$, and $\partial_{a}\partial_{a}=4\partial_{z}\partial_{\bar{z}}$. To the same order,
+		The determinant is, in the coordinates $\sigma^{a}$,
 		\begin{equation*}
-			g^{zz}=-4h_{\bar{z}\bar{z}}\:,\qquad g^{\bar{z}\bar{z}}=-4h_{zz}\:,\qquad g^{z\bar{z}}=2-4h_{z\bar{z}}\:,\qquad g^{1/2}=1+\frac{1}{2}h_{cc}=1+2h_{z\bar{z}} \:.
+			g=(1+h_{11})(1+h_{22})-h_{12}^{2}=1+h_{cc}+O(h^{2}) \:,\qquad g^{1/2}=1+\frac{1}{2}h_{cc}=1+2h_{z\bar{z}} \:.
 		\end{equation*}
 
-		\textit{Green's function.} For $h_{\bar{z}\bar{z}}$ alone, $R=4\partial_{z}^{2}h_{\bar{z}\bar{z}}$ and $g^{1/2}=1$. The exponent of \eqref{3.4.19} already has two factors of $R$, so $G$ is needed only on the flat worldsheet, where \eqref{3.4.20} is $4\partial_{z}\partial_{\bar{z}}G=\delta^{2}(\sigma-\sigma^{\prime})$. The delta function in \eqref{2.1.24} is normalized with $\dif^{2}z=2\,\dif^{2}\sigma$, so $\delta^2(z,\bar z)=\frac12\delta^2(\sigma)$ and $\partial_{z}\partial_{\bar{z}}\ln|z-z^{\prime}|^{2}=\pi\,\delta^{2}(\sigma-\sigma^{\prime})$ and
+		\textit{Green's function.} For $h_{\bar{z}\bar{z}}$ alone, $R=4\partial_{z}^{2}h_{\bar{z}\bar{z}}$ and $g^{1/2}=1$. The exponent of \eqref{3.4.19} already has two factors of $R$, so $G$ is needed only on the flat worldsheet, where \eqref{3.4.20} is $4\partial_{z}\partial_{\bar{z}}G=\delta^{2}(\sigma-\sigma^{\prime})$. The delta function in \eqref{2.1.24} is normalized with $\dif^{2}z=2\,\dif^{2}\sigma$, so $\delta^2(z,\bar z)=\frac12\delta^2(\sigma)$, and
 		\begin{equation*}
-			G(\sigma,\sigma^{\prime})=\frac{1}{4\pi}\ln|z-z^{\prime}|^{2} \:.
+			\partial_{z}\partial_{\bar{z}}\ln|z-z^{\prime}|^{2}=\pi\,\delta^{2}(\sigma-\sigma^{\prime})\quad\Rightarrow\quad G(\sigma,\sigma^{\prime})=\frac{1}{4\pi}\ln|z-z^{\prime}|^{2} \:.
 		\end{equation*}
 
-		\textit{Second-order result.} With $h=h_{\bar{z}\bar{z}}(z,\bar{z})$ and $h^{\prime}=h_{\bar{z}\bar{z}}(z^{\prime},\bar{z}^{\prime})$,
+		\textit{Second-order result.} With $h=h_{\bar{z}\bar{z}}(z,\bar{z})$ and $h^{\prime}=h_{\bar{z}\bar{z}}(z^{\prime},\bar{z}^{\prime})$, the two measures $\dif^{2}\sigma=\frac{1}{2}\dif^{2}z$ give a factor $\frac{1}{4}$ and the two curvatures give $16$:
 		\begin{align*}
 			\ln\frac{Z[\delta+h]}{Z[\delta]}
-			&\eqs{4}\frac{a_{1}}{8\pi}\cdot\frac{1}{4}\cdot\frac{16}{4\pi}\int\dif^{2}z\int\dif^{2}z^{\prime}\:\partial_{z}^{2}h\;\ln|z-z^{\prime}|^{2}\;\partial_{z^{\prime}}^{2}h^{\prime}\\
-			&\eqs{5}\frac{a_{1}}{8\pi^{2}}\int\dif^{2}z\int\dif^{2}z^{\prime}\:h\,h^{\prime}\;\partial_{z}^{2}\partial_{z^{\prime}}^{2}\ln|z-z^{\prime}|^{2}
-			\eqs{6}-\frac{3a_{1}}{4\pi^{2}}\int\dif^{2}z\int\dif^{2}z^{\prime}\:\frac{h\,h^{\prime}}{(z-z^{\prime})^{4}} \:.
+			&=\frac{a_{1}}{8\pi}\cdot\frac{1}{4}\cdot\frac{16}{4\pi}\int\dif^{2}z\int\dif^{2}z^{\prime}\:\partial_{z}^{2}h\;\ln|z-z^{\prime}|^{2}\;\partial_{z^{\prime}}^{2}h^{\prime}\\
+			&=\frac{a_{1}}{8\pi^{2}}\int\dif^{2}z\int\dif^{2}z^{\prime}\:h\,h^{\prime}\underbrace{\partial_{z}^{2}\partial_{z^{\prime}}^{2}\ln|z-z^{\prime}|^{2}}_{\mathclap{-6(z-z^{\prime})^{-4}}} \tag{by parts}\\
+			&=-\frac{3a_{1}}{4\pi^{2}}\int\dif^{2}z\int\dif^{2}z^{\prime}\:\frac{h\,h^{\prime}}{(z-z^{\prime})^{4}} \:.
 		\end{align*}
-		At (4), the factor $\frac{1}{4}$ comes from the two measures $\dif^{2}\sigma=\frac{1}{2}\dif^{2}z$ and $16$ from the two curvatures. At (5), we integrated by parts twice in $z$ and twice in $z^{\prime}$. Moving only the $z$ derivatives gives the first line of \eqref{3.4.21}. At (6), $\partial_{z}^{2}\ln|z-z^{\prime}|^{2}=-(z-z^{\prime})^{-2}$ and $\partial_{z^{\prime}}^{2}(z-z^{\prime})^{-2}=6(z-z^{\prime})^{-4}$ for $z\neq z^{\prime}$.
+		The second line follows by integrating by parts twice in $z$ and twice in $z^{\prime}$. Moving only the $z$ derivatives gives the first line of \eqref{3.4.21}. The value under the brace uses $\partial_{z}^{2}\ln|z-z^{\prime}|^{2}=-(z-z^{\prime})^{-2}$ and $\partial_{z^{\prime}}^{2}(z-z^{\prime})^{-2}=6(z-z^{\prime})^{-4}$ for $z\neq z^{\prime}$.
 	\end{proof}
 \end{tcolorbox}
 \subsection*{Discussion}
@@ -1095,7 +1183,17 @@ We begin with the case of zero derivatives, the operator \eqref{3.6.1}. Without 
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		With $\delta_{\rm W}g_{ab}=2\delta\omega\,g_{ab}$ and $\delta_{\rm W}\me^{\mi k\cdot X}=0$, \eqref{3.6.7} gives
+		Under a Weyl transformation the metric changes by
+		\begin{equation*}
+			\delta_{\rm W}g_{ab}=2\delta\omega\,g_{ab} \:,\qquad \delta_{\rm W}g^{ab}=-2\delta\omega\,g^{ab} \:,\qquad
+			\delta_{\rm W}g^{1/2}=\frac{1}{2}g^{1/2}g^{ab}\,\delta_{\rm W}g_{ab}=2\delta\omega\,g^{1/2} \:, \tag{3.6.8$'$}\label{3.6.8p}
+		\end{equation*}
+		where the last one follows from \eqref{1:dgam}, and the functional derivative is
+		\begin{equation*}
+			\frac{\delta X^{\mu}(\sigma)}{\delta X^{\nu}(\sigma^{\prime})}=\delta^{\mu}_{\nu}\,\delta^{2}(\sigma-\sigma^{\prime})\quad\Rightarrow\quad
+			\frac{\delta}{\delta X^{\nu}(\sigma^{\prime})}\,\me^{\mi k\cdot X(\sigma)}=\mi k_{\nu}\,\delta^{2}(\sigma-\sigma^{\prime})\,\me^{\mi k\cdot X(\sigma)} \:. \tag{3.6.8$''$}\label{3.6.8pp}
+		\end{equation*}
+		With $\delta_{\rm W}\me^{\mi k\cdot X}=0$, \eqref{3.6.7} gives
 			\begin{align}
 				\delta_W V_0 &= 2g_c \int d^2 \sigma\: \delta_W \Bigl( \sqrt{g} \left[ e^{ik \cdot X(\sigma)} \right]_r \Bigr)\nonumber \\
 				&= 2g_c \int d^2 \sigma \left\{ \frac{1}{2} g^{1/2} g^{ab} 2\delta \omega g_{ab} \left[ e^{ik \cdot X(\sigma)} \right]_r + \sqrt{g} \left[ \delta_W e^{ik \cdot X(\sigma)} \right]_r \right. \nonumber\\
@@ -1126,11 +1224,15 @@ With this, \eqref{3.6.8} becomes
 The Weyl variation is zero for $k^{2}=4 / \alpha^{\prime}$, exactly the result derived above. The quantum fluctuations of $X^\mu$ give the operator $\me^{\mi k\cdot X}$ the scaling dimension $h+\tilde h=\alpha^\prime k^2/2$, so the mass-shell condition is again $h+\tilde h=2$, as on the flat worldsheet.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		In conformal gauge, with $w\equiv\omega$, the geodesic distance is the line integral along the geodesic $\gamma$,
+		In conformal gauge \eqref{3.3.4}, with $w\equiv\omega$, the geodesic distance is the line integral along the geodesic $\gamma$,
 		\begin{equation}
 			d(\sigma, \sigma') = \int_{\gamma} d\lambda\sqrt{e^{2w(\lambda)}\delta_{ab}\dv{x^a}{\lambda}\dv{x^b}{\lambda}}= \int_{\lambda(\sigma)}^{\lambda(\sigma')} d\lambda e^{w(\lambda)}\abs{\dv{z}{\lambda}}=\int_\sigma^{\sigma'} dz\,e^{w(z)}
 		\end{equation}
-		We keep only terms linear in $w$. Terms quadratic in $\partial_aw$ do not contribute to \eqref{3.6.11} and \eqref{3.6.15}, because these relations are covariant and the coordinates can be chosen such that $\partial_aw=0$ at $\sigma$. To first order in $w$ the geodesic can be replaced by the straight line, since the length is stationary at the geodesic. Expanding $w(z)$ around $\sigma$ to second order,
+		We keep only terms linear in $w$. Terms quadratic in $\partial_aw$ do not contribute to \eqref{3.6.11} and \eqref{3.6.15}, because these relations are covariant and the coordinates can be chosen such that $\partial_aw=0$ at $\sigma$. To first order in $w$ the geodesic can be replaced by the straight line, since the length is stationary at the geodesic. On this line $z^a=\sigma^a+t\,(\sigma^\prime-\sigma)^a$ with $0\le t\le1$, so
+		\begin{equation*}
+			\int_\sigma^{\sigma'}dz=|\sigma'-\sigma|\int_0^1dt \:,\qquad (z-\sigma)^a=t\,(\sigma'-\sigma)^a \:,\qquad \int_0^1dt\,t=\frac{1}{2} \:,\qquad \int_0^1dt\,\frac{t^2}{2}=\frac{1}{6} \:.
+		\end{equation*}
+		Expanding $w(z)$ around $\sigma$ to second order,
 		\begin{align}
 			d(\sigma, \sigma') &= e^{w(\sigma)} \int_\sigma^{\sigma'} dz ~ e^{(z-\sigma).\partial w(\sigma) + \frac{1}{2}(z-\sigma)^a(z-\sigma)^b \partial_a \partial_b w(\sigma)+\ldots}\notag\\
 			& = e^{w(\sigma)} \int_\sigma^{\sigma'} dz ~ ( 1 + (z-\sigma).\partial w(\sigma) + \frac{1}{2}(z-\sigma)^a(z-\sigma)^b\partial_a \partial_b w(\sigma)%+(\partial_a w)(\partial_b w)]
@@ -1141,14 +1243,24 @@ The Weyl variation is zero for $k^{2}=4 / \alpha^{\prime}$, exactly the result d
 		\end{align}
 		With $\Delta (\sigma, \sigma') = \frac{\alpha'}{2} \ln d^2(\sigma, \sigma')$ this gives
 		$$\Delta (\sigma, \sigma') =\alpha'\Bigl(\ln|\sigma'-\sigma| + w(\sigma) + \frac{1}{2}(\sigma'-\sigma).\partial w(\sigma) +  \frac{1}{6}(\sigma'-\sigma)^a(\sigma'-\sigma)^b\partial_a \partial_b w(\sigma)+\ldots\Bigr) \:.$$
-		This expression is not manifestly symmetric in $\sigma$ and $\sigma'$. Expanding $w(\sigma^\prime)$ around $\sigma$ shows that to this order it is equal to the symmetric form
-		\begin{multline}
-			\Delta (\sigma, \sigma') =\alpha'\bigg( \frac{1}{2} [w(\sigma) + w(\sigma') ] + \frac{1}{4}(\sigma'-\sigma).[\partial w(\sigma) - \partial^{'} w(\sigma')] \\+  \frac{1}{12}(\sigma'-\sigma)^a(\sigma'-\sigma)^b[\partial_a \partial_bw(\sigma)+\partial^{'}_a \partial_b^{'}w(\sigma')]\bigg)
-		\end{multline}
-		where we have omitted $\alpha^\prime\ln|\sigma^\prime-\sigma|$, which does not depend on $w$. In the limit $\sigma'\to\sigma$ we find
-		\begin{equation}
-		\delta_{\mathrm{W}} \Delta(\sigma, \sigma)\approx\alpha^{\prime} \delta \omega(\sigma)
-		\end{equation}
+		This expression is not manifestly symmetric in $\sigma$ and $\sigma'$. To write it symmetrically, we use the Taylor expansions, with $y=\sigma'-\sigma$ and all derivatives on the right at $\sigma$,
+		\begin{equation*}
+			w(\sigma')=w+y^a\partial_aw+\frac{1}{2}y^ay^b\partial_a\partial_bw \:,\qquad \partial'_aw(\sigma')=\partial_aw+y^b\partial_a\partial_bw \:,
+		\end{equation*}
+		in the three symmetric combinations
+		\begin{align*}
+			\frac{1}{2}\bigl[w(\sigma)+w(\sigma')\bigr]&=w+\frac{1}{2}y^a\partial_aw+\frac{1}{4}y^ay^b\partial_a\partial_bw \:,\\
+			\frac{1}{4}y^a\bigl[\partial_aw(\sigma)-\partial'_aw(\sigma')\bigr]&=-\frac{1}{4}y^ay^b\partial_a\partial_bw \:,\\
+			\frac{1}{12}y^ay^b\bigl[\partial_a\partial_bw(\sigma)+\partial'_a\partial'_bw(\sigma')\bigr]&=\frac{1}{6}y^ay^b\partial_a\partial_bw \:.
+		\end{align*}
+		Their sum is $w+\frac{1}{2}y^a\partial_aw+\frac{1}{6}y^ay^b\partial_a\partial_bw$, as in $\Delta$ above, so
+		\begin{multline*}
+			\Delta (\sigma, \sigma') =\alpha'\bigg( \frac{1}{2} [w(\sigma) + w(\sigma') ] + \frac{1}{4}(\sigma'-\sigma).[\partial w(\sigma) - \partial^{'} w(\sigma')] \\+  \frac{1}{12}(\sigma'-\sigma)^a(\sigma'-\sigma)^b[\partial_a \partial_bw(\sigma)+\partial^{'}_a \partial_b^{'}w(\sigma')]\bigg) \:, \tag{3.6.11$'$}\label{3.6.11p}
+		\end{multline*}
+		where we have omitted $\alpha^\prime\ln|\sigma^\prime-\sigma|$, which does not depend on $w$. Under $w\to w+\delta\omega$, and for $\sigma'\to\sigma$, only the first bracket contributes,
+		\begin{equation*}
+		\delta_{\mathrm{W}} \Delta(\sigma, \sigma)=\frac{\alpha^{\prime}}{2}\bigl[\delta\omega(\sigma)+\delta\omega(\sigma)\bigr]=\alpha^{\prime} \delta \omega(\sigma) \:.
+		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
 \subsubsection*{\Large Off-shell amplitudes}
@@ -1211,7 +1323,7 @@ where $\gamma = -2/3$. We leave it as a parameter for later reference. The third
 For the variation of the curvature, we use \eqref{3.3.5}.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		We start from the symmetric form of $\Delta(\sigma,\sigma')$, with $w\equiv\omega$ and without the logarithm, which does not depend on $w$:
+		We start from the symmetric form \eqref{3.6.11p} of $\Delta(\sigma,\sigma')$, with $w\equiv\omega$ and without the logarithm, which does not depend on $w$:
 		\begin{multline}
 			\Delta (\sigma, \sigma') =\alpha'\bigg( \frac{1}{2} [w(\sigma) + w(\sigma') ] + \frac{1}{4}(\sigma'-\sigma).[\partial w(\sigma) - \partial^{'} w(\sigma')] \\+  \frac{1}{12}(\sigma'-\sigma)^a(\sigma'-\sigma)^b[\partial_a \partial_bw(\sigma)+\partial^{'}_a \partial_b^{'}w(\sigma')]\bigg)
 		\end{multline}
@@ -1233,7 +1345,7 @@ For the variation of the curvature, we use \eqref{3.3.5}.
 		\begin{align}
 			\partial_a \partial^{'}_b \delta_W \Delta (\sigma, \sigma')=  \frac{\alpha'}{6}\partial_a \partial_b\delta w(\sigma)
 		\end{align}
-		In coordinates with $\partial_aw=0$ at $\sigma$ we have $\partial_a\partial_b\delta w=\nabla_a\partial_b\delta\omega$, so this is the second equation of \eqref{3.6.15} with $\frac{1}{2}(1+\gamma)=\frac{1}{6}$. For the third equation, both derivatives act on $\sigma$:
+		In coordinates with $\partial_aw=0$ at $\sigma$ the connection \eqref{3.3.17p} vanishes there and we have $\partial_a\partial_b\delta w=\nabla_a\partial_b\delta\omega$, so this is the second equation of \eqref{3.6.15} with $\frac{1}{2}(1+\gamma)=\frac{1}{6}$. For the third equation, both derivatives act on $\sigma$:
 		\begin{align}
 			\partial_b \partial_a \delta_w \Delta(\sigma,\sigma') 
 			&= \alpha' \partial_b \Bigg[
@@ -1285,40 +1397,74 @@ where
 \end{subequations}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		\textit{Explicit metric.} From $\delta_{\rm W}g_{ab}=2\delta\omega\,g_{ab}$ we have $\delta_{\rm W}g^{ab}=-2\delta\omega\,g^{ab}$ and $\delta_{\rm W}g^{1/2}=2\delta\omega\,g^{1/2}$. The normalization $g^{1/2}\epsilon^{12}=1$ then requires $\delta_{\rm W}\epsilon^{ab}=-2\delta\omega\,\epsilon^{ab}$. So $g^{1/2}M^{ab}_{\mu\nu}$ with $M^{ab}_{\mu\nu}=g^{ab}s_{\mu\nu}+\mi\epsilon^{ab}a_{\mu\nu}$ does not change, and in \eqref{3.6.14} the only explicit metric factor that varies is, from \eqref{3.3.5},
-		\begin{equation*}
-			\delta_{\rm W}\bigl(g^{1/2}R\bigr)=-2g^{1/2}\,\nabla^{2}\delta\omega \:.
-		\end{equation*}
-
-		\textit{Contractions.} The remaining variation is the second term of \eqref{3.6.7}. It contracts every pair of fields in the operator once with $\delta_{\rm W}\Delta$, where the factor $\frac{1}{2}$ cancels against the two orderings of a pair. A contraction with $E=\me^{\mi k\cdot X(\sigma)}$ gives a factor $\mi k^{\mu}$, and a contraction of $E$ with itself gives $\frac{1}{2}(\mi k)^{2}$. With \eqref{3.6.11} and \eqref{3.6.15} for general $\gamma$, the possible pairs in $\partial_{a}X^{\mu}\,\partial_{b}X^{\nu}E$ are
+		\textit{Explicit metric.} The factors of the metric in \eqref{3.6.14} change by
 		\begin{align*}
-			E,E:&\quad -\frac{k^{2}}{2}\,\delta_{\rm W}\Delta(\sigma,\sigma)=-\frac{\alpha^{\prime}}{2}k^{2}\,\delta\omega \:,\\
-			\partial_{a}X^{\mu},E:&\quad \mi k^{\mu}\,\partial_{a}\delta_{\rm W}\Delta\big|_{\sigma^{\prime}=\sigma}=\frac{\mi\alpha^{\prime}}{2}k^{\mu}\,\partial_{a}\delta\omega \:,\\
-			\partial_{b}X^{\nu},E:&\quad \mi k^{\nu}\,\partial_{b}\delta_{\rm W}\Delta\big|_{\sigma^{\prime}=\sigma}=\frac{\mi\alpha^{\prime}}{2}k^{\nu}\,\partial_{b}\delta\omega \:,\\
-			\partial_{a}X^{\mu},\partial_{b}X^{\nu}:&\quad \eta^{\mu\nu}\,\partial_{a}\partial_{b}^{\prime}\delta_{\rm W}\Delta\big|_{\sigma^{\prime}=\sigma}=\frac{1+\gamma}{2}\alpha^{\prime}\,\eta^{\mu\nu}\,\nabla_{a}\partial_{b}\delta\omega \:.
+			\delta_{\rm W}\bigl(g^{1/2}g^{ab}\bigr)&=\mathcolor{red}{\cancel{2\delta\omega\,g^{1/2}g^{ab}}}-\mathcolor{red}{\cancel{2\delta\omega\,g^{1/2}g^{ab}}}=0 \:, \tag{using \eqref{3.6.8p}}\\
+			\delta_{\rm W}\bigl(g^{1/2}\epsilon^{ab}\bigr)&=0 \:, \tag{$g^{1/2}\epsilon^{12}=1$}\\
+			\delta_{\rm W}\bigl(g^{1/2}R\bigr)&=-2g^{1/2}\,\nabla^{2}\delta\omega \:. \tag{using \eqref{3.3.5}}
 		\end{align*}
-		In the last one $\eta^{\mu\nu}M^{ab}_{\mu\nu}=g^{ab}s^{\omega}{}_{\omega}$, because $a_{\mu\nu}$ is antisymmetric. In the curvature term of \eqref{3.6.14} only the pair $E,E$ occurs. Adding everything,
+		We write $E=\me^{\mi k\cdot X(\sigma)}$ and $M^{ab}_{\mu\nu}=g^{ab}s_{\mu\nu}+\mi\epsilon^{ab}a_{\mu\nu}$. The fields $X^{\mu}$ do not depend on the metric, so \eqref{3.6.7} gives
+		\begin{gather*}
+			\delta_{\rm W}V_{1}=\frac{g_{\rm c}}{\alpha^{\prime}}\int\dif^{2}\sigma\:g^{1/2}\Bigl\{-2\alpha^{\prime}\phi\,\nabla^{2}\delta\omega\,[E]_{\rm r}+M^{ab}_{\mu\nu}\,\mathcal{D}\bigl[\partial_{a}X^{\mu}\partial_{b}X^{\nu}E\bigr]_{\rm r}+\alpha^{\prime}\phi R\,\mathcal{D}[E]_{\rm r}\Bigr\} \:,\\
+			\mathcal{D}\equiv\frac{1}{2}\int\dif^{2}\sigma^{\prime}\,\dif^{2}\sigma^{\prime\prime}\:\delta_{\rm W}\Delta(\sigma^{\prime},\sigma^{\prime\prime})\,\frac{\delta}{\delta X^{\lambda}(\sigma^{\prime})}\frac{\delta}{\delta X_{\lambda}(\sigma^{\prime\prime})} \:.
+		\end{gather*}
+
+		\textit{Contractions.} By \eqref{3.6.8pp} the functional derivatives are
+		\begin{equation*}
+			\frac{\delta E}{\delta X^{\lambda}(\sigma^{\prime})}=\mi k_{\lambda}\,\delta^{2}(\sigma^{\prime}-\sigma)\,E \:,\qquad
+			\frac{\delta\,\partial_{a}X^{\mu}(\sigma)}{\delta X^{\lambda}(\sigma^{\prime})}=\delta^{\mu}_{\lambda}\,\partial_{a}\delta^{2}(\sigma^{\prime}-\sigma)=-\delta^{\mu}_{\lambda}\,\partial_{a}^{\prime}\delta^{2}(\sigma^{\prime}-\sigma) \:.
+		\end{equation*}
+		If both act on $E$, the two $\delta$-functions set $\sigma^{\prime}=\sigma^{\prime\prime}=\sigma$:
+		\begin{equation*}
+			\frac{1}{2}\int\dif^{2}\sigma^{\prime}\,\dif^{2}\sigma^{\prime\prime}\:\delta_{\rm W}\Delta(\sigma^{\prime},\sigma^{\prime\prime})\,(\mi k)^{2}\,\delta^{2}(\sigma^{\prime}-\sigma)\,\delta^{2}(\sigma^{\prime\prime}-\sigma)
+			=-\frac{k^{2}}{2}\underbrace{\delta_{\rm W}\Delta(\sigma,\sigma)}_{\mathclap{\alpha^{\prime}\delta\omega\text{ by }\eqref{3.6.11}}}=-\frac{\alpha^{\prime}}{2}k^{2}\,\delta\omega \:.
+		\end{equation*}
+		If one acts on $\partial_{a}X^{\mu}$ and the other on $E$, there are two equal terms, because $\Delta(\sigma^{\prime},\sigma^{\prime\prime})=\Delta(\sigma^{\prime\prime},\sigma^{\prime})$, and they cancel the factor $\frac{1}{2}$. We integrate by parts in $\sigma^{\prime}$:
+		\begin{equation*}
+			-\mi k^{\mu}\int\dif^{2}\sigma^{\prime}\:\delta_{\rm W}\Delta(\sigma^{\prime},\sigma)\,\partial_{a}^{\prime}\delta^{2}(\sigma^{\prime}-\sigma)
+			=\mi k^{\mu}\underbrace{\partial_{a}^{\prime}\delta_{\rm W}\Delta(\sigma^{\prime},\sigma)\big|_{\sigma^{\prime}=\sigma}}_{\mathclap{\frac{1}{2}\alpha^{\prime}\partial_{a}\delta\omega\text{ by }\eqref{3.6.15}}}=\frac{\mi\alpha^{\prime}}{2}k^{\mu}\,\partial_{a}\delta\omega \:.
+		\end{equation*}
+		For $\partial_{b}X^{\nu}$ and $E$ the result is the same with $k^{\nu}\partial_{b}\delta\omega$. If the derivatives act on $\partial_{a}X^{\mu}$ and $\partial_{b}X^{\nu}$, there are again two equal terms, and we integrate by parts in $\sigma^{\prime}$ and in $\sigma^{\prime\prime}$:
+		\begin{equation*}
+			\eta^{\mu\nu}\int\dif^{2}\sigma^{\prime}\,\dif^{2}\sigma^{\prime\prime}\:\delta_{\rm W}\Delta(\sigma^{\prime},\sigma^{\prime\prime})\,\partial_{a}^{\prime}\delta^{2}(\sigma^{\prime}-\sigma)\,\partial_{b}^{\prime\prime}\delta^{2}(\sigma^{\prime\prime}-\sigma)
+			=\eta^{\mu\nu}\underbrace{\partial_{a}^{\prime}\partial_{b}^{\prime\prime}\delta_{\rm W}\Delta\big|_{\sigma^{\prime}=\sigma^{\prime\prime}=\sigma}}_{\mathclap{\frac{1+\gamma}{2}\alpha^{\prime}\nabla_{a}\partial_{b}\delta\omega\text{ by }\eqref{3.6.15}}} \:.
+		\end{equation*}
+		Together,
+		\begin{align*}
+			\mathcal{D}\bigl[\partial_{a}X^{\mu}\partial_{b}X^{\nu}E\bigr]_{\rm r}&=\frac{\alpha^{\prime}}{2}\Bigl\{-k^{2}\,\delta\omega\,\bigl[\partial_{a}X^{\mu}\partial_{b}X^{\nu}E\bigr]_{\rm r}+\mi k^{\mu}\,\partial_{a}\delta\omega\,\bigl[\partial_{b}X^{\nu}E\bigr]_{\rm r}\\
+			&\qquad\quad+\mi k^{\nu}\,\partial_{b}\delta\omega\,\bigl[\partial_{a}X^{\mu}E\bigr]_{\rm r}+(1+\gamma)\,\eta^{\mu\nu}\,\nabla_{a}\partial_{b}\delta\omega\,[E]_{\rm r}\Bigr\} \:,\\
+			\mathcal{D}[E]_{\rm r}&=-\frac{\alpha^{\prime}}{2}k^{2}\,\delta\omega\,[E]_{\rm r} \:.
+		\end{align*}
+		We insert this in $\delta_{\rm W}V_{1}$. With $\eta^{\mu\nu}M^{ab}_{\mu\nu}=g^{ab}s^{\omega}{}_{\omega}$, because $a_{\mu\nu}$ is antisymmetric,
 		\begin{align*}
 			\delta_{\rm W}V_{1}=\frac{g_{\rm c}}{2}\int\dif^{2}\sigma\:g^{1/2}\Bigl\{&-k^{2}\,\delta\omega\,M^{ab}_{\mu\nu}\bigl[\partial_{a}X^{\mu}\partial_{b}X^{\nu}E\bigr]_{\rm r}-\alpha^{\prime}k^{2}\phi\,\delta\omega\,R\,[E]_{\rm r}\\
 			&+\mi M^{ab}_{\mu\nu}\Bigl(k^{\mu}\,\partial_{a}\delta\omega\,\bigl[\partial_{b}X^{\nu}E\bigr]_{\rm r}+k^{\nu}\,\partial_{b}\delta\omega\,\bigl[\partial_{a}X^{\mu}E\bigr]_{\rm r}\Bigr)\\
 			&+\bigl((1+\gamma)s^{\omega}{}_{\omega}-4\phi\bigr)\,\nabla^{2}\delta\omega\,[E]_{\rm r}\Bigr\} \:.
 		\end{align*}
 
-		\textit{Integration by parts.} We move the derivatives from $\delta\omega$ to the operators and drop total derivatives on the worldsheet. They act inside $[\;]_{\rm r}$, since the integrals over $\Delta$ in \eqref{3.6.5} do not depend on $\sigma$, and $M^{ab}_{\mu\nu}$ is covariantly constant. For the second line,
+		\textit{Integration by parts.} We move the derivatives from $\delta\omega$ to the operators and drop total derivatives on the worldsheet \eqref{3.2.3pp},
+		\begin{equation*}
+			\int\dif^{2}\sigma\:g^{1/2}\,(\nabla_{a}\delta\omega)\,v^{a}=-\int\dif^{2}\sigma\:g^{1/2}\,\delta\omega\,\nabla_{a}v^{a} \:.
+		\end{equation*}
+		The derivatives act inside $[\;]_{\rm r}$, since the integrals over $\Delta$ in \eqref{3.6.5} do not depend on $\sigma$, and $M^{ab}_{\mu\nu}$ is covariantly constant. With $\partial_{a}E=\mi k_{\lambda}\,\partial_{a}X^{\lambda}E$, the product rule is
+		\begin{equation*}
+			\nabla_{a}\bigl[\partial_{b}X^{\nu}E\bigr]_{\rm r}=\bigl[\nabla_{a}\partial_{b}X^{\nu}\,E\bigr]_{\rm r}+\mi k_{\lambda}\bigl[\partial_{a}X^{\lambda}\,\partial_{b}X^{\nu}E\bigr]_{\rm r} \:.
+		\end{equation*}
+		For the second line,
 		\begin{align*}
 			-\mi k^{\mu}M^{ab}_{\mu\nu}\nabla_{a}\bigl[\partial_{b}X^{\nu}E\bigr]_{\rm r}
-			&\eqs{1}-\mi k^{\mu}s_{\mu\nu}\bigl[\nabla^{2}X^{\nu}E\bigr]_{\rm r}+k^{\omega}k_{\lambda}M^{ab}_{\omega\nu}\bigl[\partial_{a}X^{\lambda}\partial_{b}X^{\nu}E\bigr]_{\rm r}\\
-			&\eqs{2}\frac{\alpha^{\prime}\gamma}{4}k^{\mu}k^{\nu}s_{\mu\nu}R\,[E]_{\rm r}+k_{\mu}k^{\omega}M^{ab}_{\omega\nu}\bigl[\partial_{a}X^{\mu}\partial_{b}X^{\nu}E\bigr]_{\rm r} \:,\\
+			&=-\mi k^{\mu}s_{\mu\nu}\underbrace{\bigl[\nabla^{2}X^{\nu}E\bigr]_{\rm r}}_{\mathclap{\frac{\mi\alpha^{\prime}\gamma}{4}k^{\nu}R\,[E]_{\rm r}\text{ by }\eqref{3.6.18}}}+k^{\omega}k_{\lambda}M^{ab}_{\omega\nu}\bigl[\partial_{a}X^{\lambda}\partial_{b}X^{\nu}E\bigr]_{\rm r}\\
+			&=\frac{\alpha^{\prime}\gamma}{4}k^{\mu}k^{\nu}s_{\mu\nu}R\,[E]_{\rm r}+k_{\mu}k^{\omega}M^{ab}_{\omega\nu}\bigl[\partial_{a}X^{\mu}\partial_{b}X^{\nu}E\bigr]_{\rm r} \:,\\
 			-\mi k^{\nu}M^{ab}_{\mu\nu}\nabla_{b}\bigl[\partial_{a}X^{\mu}E\bigr]_{\rm r}
-			&\eqs{2}\frac{\alpha^{\prime}\gamma}{4}k^{\mu}k^{\nu}s_{\mu\nu}R\,[E]_{\rm r}+k_{\nu}k^{\omega}M^{ab}_{\mu\omega}\bigl[\partial_{a}X^{\mu}\partial_{b}X^{\nu}E\bigr]_{\rm r} \:,
+			&=\frac{\alpha^{\prime}\gamma}{4}k^{\mu}k^{\nu}s_{\mu\nu}R\,[E]_{\rm r}+k_{\nu}k^{\omega}M^{ab}_{\mu\omega}\bigl[\partial_{a}X^{\mu}\partial_{b}X^{\nu}E\bigr]_{\rm r} \:,
 		\end{align*}
 		and for the third line, after two integrations by parts,
 		\begin{align*}
 			\nabla^{2}[E]_{\rm r}
-			&=\mi k_{\mu}\bigl[\nabla^{2}X^{\mu}E\bigr]_{\rm r}-k_{\mu}k_{\nu}\,g^{ab}\bigl[\partial_{a}X^{\mu}\partial_{b}X^{\nu}E\bigr]_{\rm r}\\
-			&\eqs{2}-\frac{\alpha^{\prime}\gamma}{4}k^{2}R\,[E]_{\rm r}-k_{\mu}k_{\nu}\,g^{ab}\bigl[\partial_{a}X^{\mu}\partial_{b}X^{\nu}E\bigr]_{\rm r} \:.
+			&=\mi k_{\mu}\underbrace{\bigl[\nabla^{2}X^{\mu}E\bigr]_{\rm r}}_{\mathclap{\frac{\mi\alpha^{\prime}\gamma}{4}k^{\mu}R\,[E]_{\rm r}\text{ by }\eqref{3.6.18}}}-k_{\mu}k_{\nu}\,g^{ab}\bigl[\partial_{a}X^{\mu}\partial_{b}X^{\nu}E\bigr]_{\rm r}\\
+			&=-\frac{\alpha^{\prime}\gamma}{4}k^{2}R\,[E]_{\rm r}-k_{\mu}k_{\nu}\,g^{ab}\bigl[\partial_{a}X^{\mu}\partial_{b}X^{\nu}E\bigr]_{\rm r} \:.
 		\end{align*}
-		At (1), $\nabla_{a}$ acts on $\partial_{b}X^{\nu}$ and on $E$. In the first term $\nabla_{a}\partial_{b}X^{\nu}$ is symmetric in $a$ and $b$, so $\epsilon^{ab}$ drops out. At (2), the relation \eqref{3.6.18} below was used, and the summed indices were renamed.
+		The first line of each pair comes from the product rule. By \eqref{3.3.17p}, $\nabla_{a}\partial_{b}X^{\nu}=\partial_{a}\partial_{b}X^{\nu}-\Gamma^{c}{}_{ab}\partial_{c}X^{\nu}$ is symmetric in $a$ and $b$, so $\epsilon^{ab}\nabla_{a}\partial_{b}X^{\nu}=0$ and only $g^{ab}s_{\mu\nu}$ remains in the first term. The last step inserts the relation \eqref{3.6.18}, derived below, and renames the summed indices.
 
 		\textit{Result.} All terms now have the form \eqref{3.6.16}. The contributions to its three coefficients are
 		\begin{equation*}
@@ -1345,7 +1491,7 @@ In deriving the Weyl variation \eqref{3.6.16}, we integrated by parts and used t
 The left side would naively be zero by the equations of motion, but here $\nabla^2X^\mu$ and another operator are at the same point. The contraction between the two is $\mi k^\mu\nabla^2\Delta$, and on a curved worldsheet $\nabla^2\ln d^2\propto R\neq0$ at coincident points.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		We write $E=\me^{\mi k\cdot X}$ and take the two operators at different points, $\sigma^\prime\neq\sigma$. Renormalizing the product adds one contraction between $X^\mu$ and $E$,
+		We write $E=\me^{\mi k\cdot X}$ and take the two operators at different points, $\sigma^\prime\neq\sigma$. In \eqref{3.6.5} one functional derivative can act on $X^\mu(\sigma^\prime)$ and the other on $E(\sigma)$, which by \eqref{3.6.8pp} gives $\mi k^\mu\Delta(\sigma^\prime,\sigma)E(\sigma)$, so
 		\begin{equation*}
 			\bigl[X^\mu(\sigma^\prime)E(\sigma)\bigr]_{\rm r}=X^\mu(\sigma^\prime)[E(\sigma)]_{\rm r}+\mi k^\mu\Delta(\sigma^\prime,\sigma)[E(\sigma)]_{\rm r} \:,\qquad \Delta=\alpha^\prime\ln d(\sigma^\prime,\sigma) \:.
 		\end{equation*}
@@ -1353,16 +1499,30 @@ The left side would naively be zero by the equations of motion, but here $\nabla
 		\begin{equation*}
 			\bigl[\nabla^{\prime2}X^\mu(\sigma^\prime)E(\sigma)\bigr]_{\rm r}=\nabla^{\prime2}X^\mu(\sigma^\prime)[E(\sigma)]_{\rm r}+\mi k^\mu\,\nabla^{\prime2}\Delta(\sigma^\prime,\sigma)\,[E(\sigma)]_{\rm r} \:.
 		\end{equation*}
-		By the equation of motion, the first term is zero except at $\sigma^\prime=\sigma$, and the logarithm in the second term has the opposite $\delta$-function,
+		For the first term, the path integral of a total derivative is zero, as in \eqref{2.1.18}, now with the insertion $[E(\sigma)]_{\rm r}$. With $\delta S_X/\delta X_\mu=-\frac{1}{2\pi\alpha^\prime}g^{1/2}\nabla^2X^\mu$ from \eqref{3.2.3a},
+		\begin{align*}
+			0&=\int[\dif X]\:\frac{\delta}{\delta X_\mu(\sigma^\prime)}\Bigl(\me^{-S_X}[E(\sigma)]_{\rm r}\Bigr)\\
+			&=\int[\dif X]\:\me^{-S_X}\Bigl(\underbrace{\frac{1}{2\pi\alpha^\prime}g^{1/2}\nabla^{\prime2}X^\mu(\sigma^\prime)}_{-\delta S_X/\delta X_\mu(\sigma^\prime)}+\underbrace{\mi k^\mu\delta^2(\sigma^\prime-\sigma)}_{\mathclap{\text{by }\eqref{3.6.8pp}}}\Bigr)[E(\sigma)]_{\rm r} \:.
+		\end{align*}
+		For the second term, $\partial\bar\partial\ln|z|^2=2\pi\delta^2(z,\bar z)$ from \eqref{2.1.24}, with $\partial_a\partial_a=4\partial\bar\partial$ and $\delta^2(z,\bar z)=\frac{1}{2}\delta^2(\sigma)$, is $\partial_a\partial_a\ln|z|^2=4\pi\delta^2(\sigma)$. The two $\delta$-functions are opposite,
 		\begin{align*}
 			\nabla^{\prime2}X^\mu(\sigma^\prime)[E(\sigma)]_{\rm r}&=-2\pi\alpha^\prime\,\mi k^\mu g^{-1/2}\delta^2(\sigma^\prime-\sigma)[E(\sigma)]_{\rm r} \:,\\
 			\nabla^{\prime2}\Delta(\sigma^\prime,\sigma)&=+2\pi\alpha^\prime g^{-1/2}\delta^2(\sigma^\prime-\sigma)+(\text{smooth part}) \:.
 		\end{align*}
-		The $\delta$-functions cancel, and only the smooth part of $\nabla^{\prime2}\Delta$ contributes. To find it, we use the distance $r=d(\sigma^\prime,\sigma)$ and an angle $\theta$ around $\sigma$,
+		They cancel, and only the smooth part of $\nabla^{\prime2}\Delta$ contributes. To find it, we use as coordinates the distance $r=d(\sigma^\prime,\sigma)$ and the angle $\theta$ at which the geodesic leaves $\sigma$,
 		\begin{equation*}
-			\dif s^2=\dif r^2+f(r,\theta)^2\,\dif\theta^2 \:,\qquad \partial_r^2f=-\frac{R}{2}\,f \:,\qquad f=r-\frac{R}{12}\,r^3+\dots \:,
+			\dif s^2=\dif r^2+f(r,\theta)^2\,\dif\theta^2 \:.
 		\end{equation*}
-		where the $r^3$ term is the effect of the curvature on the circumference of a small circle. For $r\neq0$, $\Delta=\alpha^\prime\ln r$ depends only on $r$, and
+		The connection \eqref{3.3.17p} has $\Gamma^r{}_{\theta\theta}=-f\,\partial_rf$ and $\Gamma^\theta{}_{r\theta}=\partial_rf/f$. The Ricci tensor is $R_{ab}=\frac{1}{2}g_{ab}R$, the contraction of \eqref{3.3.6}, so \eqref{3.4.22p} gives
+		\begin{equation*}
+			\frac{1}{2}f^2R=R_{\theta\theta}=\partial_r\Gamma^r{}_{\theta\theta}-\Gamma^r{}_{\theta\theta}\Gamma^\theta{}_{r\theta}=-f\,\partial_r^2f
+			\quad\Rightarrow\quad \partial_r^2f=-\frac{R}{2}\,f \:.
+		\end{equation*}
+		Close to $\sigma$ the surface is flat, $f\approx r$. Then $\partial_r^2f\approx-\frac{1}{2}Rr$, and integrating twice
+		\begin{equation*}
+			f=r-\frac{R}{12}\,r^3+\dots \:.
+		\end{equation*}
+		On a sphere of radius $a$, for example, $R=2/a^2$ and $f=a\sin(r/a)=r-r^3/6a^2+\dots$. For $r\neq0$, $\Delta=\alpha^\prime\ln r$ depends only on $r$, and the divergence \eqref{3.2.3p} with $g^{1/2}=f$ gives
 		\begin{align*}
 			\nabla^{\prime2}\Delta&=\frac{\alpha^\prime}{f}\,\partial_r\bigl(f\,\partial_r\ln r\bigr)=\alpha^\prime\Bigl(\frac{\partial_rf}{rf}-\frac{1}{r^2}\Bigr)\\
 			&=\alpha^\prime\Bigl(\frac{1}{r^2}\,\frac{1-\frac{1}{4}Rr^2}{1-\frac{1}{12}Rr^2}-\frac{1}{r^2}+\dots\Bigr)=\alpha^\prime\Bigl(-\frac{R}{4}+\frac{R}{12}+\dots\Bigr)\;\to\;-\frac{\alpha^\prime}{6}R \:.
@@ -1376,7 +1536,7 @@ The left side would naively be zero by the equations of motion, but here $\nabla
 \noindent On a flat worldsheet $R=0$, and the operator vanishes, as the equation of motion $\nabla^2X^\mu=0$ suggests. On a curved one, the distance in the renormalization depends on the curvature, and this gives the term proportional to $R$. In conformal gauge the same term comes from the expansion of $\Delta$ in $\omega$.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		The renormalized operator is
+		The renormalized operator \eqref{3.6.5} is
 			\begin{equation}
 				[\mathcal{F}]_r = \exp\!\left( \frac12 \iint d^2\sigma_1 d^2\sigma_2 \,\Delta(\sigma_1,\sigma_2) \frac{\delta}{\delta X^\nu(\sigma_1)} \frac{\delta}{\delta X_\nu(\sigma_2)} \right) \mathcal{F},
 			\end{equation}
@@ -1399,7 +1559,7 @@ The left side would naively be zero by the equations of motion, but here $\nabla
 				\frac12 \iint \Delta(\sigma_1,\sigma_2) \left( 2 \frac{\delta A(\sigma)}{\delta X^\nu(\sigma_1)} \frac{\delta B(\sigma)}{\delta X_\nu(\sigma_2)} \right)
 				= \iint \Delta(\sigma_1,\sigma_2) \frac{\delta A(\sigma)}{\delta X^\nu(\sigma_1)} \frac{\delta B(\sigma)}{\delta X_\nu(\sigma_2)}.
 			\end{align}
-		Using
+		Using \eqref{3.6.8pp},
 			\begin{align}
 				\frac{\delta A(\sigma)}{\delta X^\nu(\sigma_1)} = \nabla^2_\sigma\bigl( \delta^\mu_\nu \delta^2(\sigma-\sigma_1) \bigr),\qquad
 				\frac{\delta B(\sigma)}{\delta X_\nu(\sigma_2)} = i k^\nu \delta^2(\sigma-\sigma_2) B(\sigma),
@@ -1428,7 +1588,7 @@ The left side would naively be zero by the equations of motion, but here $\nabla
 			\begin{equation}
 				\boxed{ [\nabla^2 X^\mu e^{ik\cdot X}]_r = \nabla^2 X^\mu \,[e^{ik\cdot X}]_r \;+\; i k^\mu \Bigl( \nabla^2_\sigma \Delta(\sigma,\sigma') \big\lvert_{\sigma'=\sigma}^{\text{ren}} \Bigr) [e^{ik\cdot X}]_r } \label{dagger}
 			\end{equation}
-		To evaluate $\nabla^2\Delta$, we use the short-distance expansion of $\Delta(\sigma, \sigma')$ in conformal gauge $g_{ab} = e^{2\omega} \delta_{ab}$,
+		To evaluate $\nabla^2\Delta$, we use the short-distance expansion \eqref{3.6.11p} of $\Delta(\sigma, \sigma')$ in conformal gauge $g_{ab} = e^{2\omega} \delta_{ab}$,
 			\begin{align*}
 				\Delta(\sigma, \sigma') = \alpha' \bigg[ &\frac{1}{2}(\omega(\sigma) + \omega(\sigma')) + \frac{1}{4} y^a (\partial_a \omega(\sigma) - \partial'_a \omega(\sigma')) \\
 				&+ \frac{1}{12} y^a y^b (\partial_a \partial_b \omega(\sigma) + \partial'_a \partial'_b \omega(\sigma')) + \dots \bigg]
@@ -1447,21 +1607,21 @@ The left side would naively be zero by the equations of motion, but here $\nabla
 			\begin{equation}
 				\partial^2_\sigma \Delta(\sigma, \sigma') \Big|_{\sigma' \to \sigma} = \left( \frac{1}{2} - \frac{1}{2} + \frac{1}{3} \right) \alpha' \nabla^2 \omega = \frac{\alpha'}{3} \nabla^2 \omega
 			\end{equation}
-		The covariant Laplacian is $\nabla^2_{\text{cov}} = e^{-2\omega} \partial^2$, so
+		By \eqref{3.4.16b} the covariant Laplacian is $\nabla^2_{\text{cov}} = e^{-2\omega} \partial^2$, so
 			\begin{equation}
 				\nabla^2_\sigma \Delta \Big|_{\text{ren}} = e^{-2\omega} \left( \frac{\alpha'}{3} \nabla^2 \omega \right) = \frac{\alpha'}{3} (e^{-2\omega} \nabla^2 \omega)=-\frac{\alpha'}{6} R(\sigma)\label{13}
 			\end{equation}
-		where we used the Ricci scalar in conformal gauge, $R = -2 e^{-2\omega} \nabla^2 \omega$. Substituting this result into \eqref{dagger}, we find
+		where we used the Ricci scalar in conformal gauge \eqref{3.4.16a}, $R = -2 e^{-2\omega} \nabla^2 \omega$. Substituting this result into \eqref{dagger}, we find
 			\begin{align}
 				[\nabla^2 X^\mu e^{ik\cdot X}]_r &= \nabla^2 X^\mu \,[e^{ik\cdot X}]_r \;-\; i\frac{\alpha'}{6} k^\mu R(\sigma)\,[e^{ik\cdot X}]_r\\
 				&=\left(\nabla^2 X^\mu \;-\; i\frac{\alpha'}{6} k^\mu R(\sigma)\right)\,[e^{ik\cdot X}]_r.
 				\label{ddagger}
 			\end{align}
-		For the first term we use the Schwinger--Dyson equation
+		For the first term we use the Schwinger--Dyson equation, derived below \eqref{2.1.18},
 			\begin{equation}
 				\ev{\frac{\delta S}{\delta X}[e^{ikX}]_r}=\ev{\frac{\delta}{\delta X}[e^{ikX}]_r}
 			\end{equation}
-		With $\delta S/\delta X_\mu=-\frac{1}{2\pi\alpha^\prime}g^{1/2}\nabla^2X^\mu$ it says that $\nabla^2X^\mu\,[e^{ik\cdot X}]_r$ contains only the $\delta$-function that has already been cancelled. The first term is therefore zero, and \eqref{3.6.18} remains.
+		With $\delta S/\delta X_\mu=-\frac{1}{2\pi\alpha^\prime}g^{1/2}\nabla^2X^\mu$ from \eqref{3.2.3a} it says that $\nabla^2X^\mu\,[e^{ik\cdot X}]_r$ contains only the $\delta$-function that has already been cancelled. The first term is therefore zero, and \eqref{3.6.18} remains.
 	\end{proof}
 \end{tcolorbox}
 \noindent The coefficient in \eqref{3.6.18} also follows from the Weyl variation of both sides.
@@ -1469,7 +1629,7 @@ The left side would naively be zero by the equations of motion, but here $\nabla
 	\begin{proof}
 		We write $\omega$ for $\delta\omega$, so $\delta_W g_{ab} = 2\omega g_{ab}$, and $\nabla^2$ is again the covariant Laplacian. The transformations are
 			\begin{itemize}
-				\item \textbf{Ricci Scalar:} 
+				\item \textbf{Ricci Scalar:} from \eqref{3.3.5},
 				\begin{equation}
 					\delta_W R = -2\omega R - 2\nabla^2 \omega\label{16}
 				\end{equation}
@@ -1477,8 +1637,8 @@ The left side would naively be zero by the equations of motion, but here $\nabla
 				\begin{equation}
 					\delta_W \nabla^2 = -2\omega \nabla^2\label{17}
 				\end{equation}
-				due to $\nabla^2 = g^{ab}\nabla_a \nabla_b$.
-				\item \textbf{Vertex Operator:} $\delta_\omega V = -\Delta \omega V$, where $V = [e^{ik\cdot X}]_{\text{r}}$ and $\Delta = \frac{\alpha' k^2}{2}$.
+				on a scalar, due to $\nabla^2 = e^{-2\omega}\partial_a \partial_a$ in \eqref{3.4.16b}.
+				\item \textbf{Vertex Operator:} $\delta_\omega V = -\Delta \omega V$, where $V = [e^{ik\cdot X}]_{\text{r}}$ and $\Delta = \frac{\alpha' k^2}{2}$, from the second term of \eqref{3.6.8} with \eqref{3.6.11}.
 			\end{itemize}
 		With $\mathcal{O}_R^{(1)} = \nabla^2X^\mu\, V$ and $\mathcal{O}_R^{(2)} = -\frac{i \alpha'}{6} k^\mu R V$, the variations are
 			\begin{align}
@@ -1493,7 +1653,7 @@ The left side would naively be zero by the equations of motion, but here $\nabla
 	\begin{equation}
 		\delta_{\mathrm{W}} (\nabla^2 X^\mu e^{ik\cdot X}) = -2\omega (\nabla^2 X^\mu e^{ik\cdot X})
 	\end{equation}
-		and the second term the functional derivative
+		and the second term the functional derivative, from \eqref{3.6.8pp},
 	\begin{align}
 		\frac{\delta^2 \mathcal{O}_L(\sigma)}{\delta X^\nu(\sigma'') \delta X_\nu(\sigma')} &= \Big[ ik^\mu \delta^2(\sigma-\sigma'') \nabla^2_\sigma \delta^2(\sigma-\sigma') \nonumber \\
 		&\quad + ik^\mu \delta^2(\sigma-\sigma') \nabla^2_\sigma \delta^2(\sigma-\sigma'') \nonumber \\
@@ -1504,7 +1664,7 @@ The left side would naively be zero by the equations of motion, but here $\nabla
 	\frac{1}{2} \int d^{2} \sigma' d^{2} \sigma'' \delta_{\mathrm{W}} \Delta\left(\sigma', \sigma''\right) \frac{\delta^2 \mathcal{O}_L(\sigma)}{\delta X^\nu(\sigma'') \delta X_\nu(\sigma')} \\
 	= ik^\mu e^{ik\cdot X} \left[ \nabla^2_{\sigma'} \delta_{\mathrm{W}} \Delta(\sigma', \sigma) \right]_{\sigma' \to \sigma} - \frac{1}{2} k^2 \nabla^2 X^\mu e^{ik\cdot X} \delta_{\mathrm{W}} \Delta(\sigma, \sigma)
 	\end{multline}
-		With $\nabla^2\Delta|_{\text{ren}}=-\frac{\alpha^\prime}{6}R$ from the previous proof and the transformations \eqref{16} and \eqref{17},
+		With $\nabla^2\Delta|_{\text{ren}}=-\frac{\alpha^\prime}{6}R$ from \eqref{13} in the previous proof and the transformations \eqref{16} and \eqref{17},
 	\begin{align}
 		\delta_{\mathrm{W}} (\nabla^2 \Delta \big|_{\text{ren}}) &= \frac{\alpha'}{3} \nabla^2 \omega + \frac{\alpha'}{3} R \omega \notag\\
 		\nabla^2 \delta_{\mathrm{W}} \Delta &= \delta_{\mathrm{W}}(\nabla^2 \Delta) - (\delta_W\nabla^2)\Delta = \delta_{\mathrm{W}} (\nabla^2 \Delta \big|_{\text{ren}}) + 2\omega\nabla^2\Delta \big|_{\text{ren}}\notag
@@ -1553,12 +1713,12 @@ the change in $V_1$ integrates to zero, using \eqref{3.6.18}. An external string
 		With $E=\me^{\mi k\cdot X}$ and $\partial_bE=\mi k_\nu\partial_bX^\nu E$, the change \eqref{3.6.20} of $s_{\mu\nu}$ and $a_{\mu\nu}$ gives
 		\begin{align*}
 			g^{ab}(\xi_\mu k_\nu+k_\mu\xi_\nu)\bigl[\partial_aX^\mu\partial_bX^\nu E\bigr]_{\rm r}
-			&=-2\mi\,\xi_\mu\nabla^a\bigl[\partial_aX^\mu E\bigr]_{\rm r}+2\mi\,\xi_\mu\bigl[\nabla^2X^\mu E\bigr]_{\rm r}\\
-			&\eqs{1}-2\mi\,\xi_\mu\nabla^a\bigl[\partial_aX^\mu E\bigr]_{\rm r}-\frac{\alpha^\prime\gamma}{2}\,k\cdot\xi\,R\,[E]_{\rm r} \:,\\
+			&=-2\mi\,\xi_\mu\nabla^a\bigl[\partial_aX^\mu E\bigr]_{\rm r}+2\mi\,\xi_\mu\underbrace{\bigl[\nabla^2X^\mu E\bigr]_{\rm r}}_{\mathclap{\frac{\mi\alpha^\prime\gamma}{4}k^\mu R\,[E]_{\rm r}\text{ by }\eqref{3.6.18}}}\\
+			&=-2\mi\,\xi_\mu\nabla^a\bigl[\partial_aX^\mu E\bigr]_{\rm r}-\frac{\alpha^\prime\gamma}{2}\,k\cdot\xi\,R\,[E]_{\rm r} \:,\\
 			\mi\epsilon^{ab}(\zeta_\mu k_\nu-k_\mu\zeta_\nu)\bigl[\partial_aX^\mu\partial_bX^\nu E\bigr]_{\rm r}
-			&\eqs{2}2\,\zeta_\mu\nabla_b\bigl(\epsilon^{ab}\bigl[\partial_aX^\mu E\bigr]_{\rm r}\bigr) \:.
+			&=2\,\zeta_\mu\nabla_b\bigl(\epsilon^{ab}\bigl[\partial_aX^\mu E\bigr]_{\rm r}\bigr) \:.
 		\end{align*}
-		At (1), \eqref{3.6.18} was used. At (2), $\epsilon^{ab}\nabla_b\partial_aX^\mu=0$. The total derivatives integrate to zero, and the term with $R$ is cancelled by $\alpha^\prime\,\delta\phi\,R[E]_{\rm r}$ with $\delta\phi=\frac{\gamma}{2}\,k\cdot\xi$.
+		The relation for $a_{\mu\nu}$ holds because $\epsilon^{ab}\nabla_b\partial_aX^\mu=0$, with $\Gamma^c{}_{ab}=\Gamma^c{}_{ba}$ in \eqref{3.3.17p}. The total derivatives integrate to zero by \eqref{3.2.3pp}, and the term with $R$ is cancelled by $\alpha^\prime\,\delta\phi\,R[E]_{\rm r}$ with $\delta\phi=\frac{\gamma}{2}\,k\cdot\xi$.
 	\end{proof}
 \end{tcolorbox}
 
@@ -1571,7 +1731,7 @@ we obtain a complete set of independent operators. These are $2D$ equations for 
 
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		For given $s_{\mu\nu}$ and $a_{\mu\nu}$, the transformed polarizations satisfy \eqref{3.6.21} if
+		For given $s_{\mu\nu}$ and $a_{\mu\nu}$, the polarizations transformed by \eqref{3.6.20} satisfy \eqref{3.6.21} if
 		\begin{align*}
 			n^\mu s_{\mu\nu}+(n\cdot\xi)k_\nu+\xi_\nu=0\quad&\Rightarrow\quad \xi_\nu=-n^\mu s_{\mu\nu}+\frac{1}{2}\,(n^\rho n^\sigma s_{\rho\sigma})\,k_\nu \:,\\
 			n^\mu a_{\mu\nu}+(n\cdot\zeta)k_\nu-\zeta_\nu=0\quad&\Rightarrow\quad \zeta_\nu=n^\mu a_{\mu\nu}+c\,k_\nu \:.
@@ -1655,23 +1815,33 @@ where the relative normalization is obtained from the state--operator mapping or
 The transversality condition and the equivalence each remove one of the $D$ components of $e_\mu$, leaving $D-2$ transverse polarizations.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		On a boundary with Neumann conditions, the propagator of $X^\mu$ contains an image charge, which at the boundary coincides with the original one. The contraction used for the renormalization is therefore
+		On the upper half-plane with Neumann conditions, the propagator \eqref{6.2.32} of $X^\mu$ contains an image charge at $\bar z^\prime$. For two points on the boundary $\bar z^\prime=z^\prime$, and the two terms are equal,
 		\begin{equation*}
-			\Delta_{\partial M}(\sigma,\sigma^\prime)=\alpha^\prime\ln d^2(\sigma,\sigma^\prime) \:,\qquad
-			\delta_{\rm W}\Delta_{\partial M}(\sigma,\sigma)=2\alpha^\prime\,\delta\omega \:,\qquad
-			\partial_s\delta_{\rm W}\Delta_{\partial M}\big|_{\sigma^\prime=\sigma}=\alpha^\prime\,\partial_s\delta\omega \:.
+			-\frac{\alpha^\prime}{2}\ln|z-z^\prime|^2-\frac{\alpha^\prime}{2}\ln|z-\bar z^\prime|^2=-\alpha^\prime\ln|z-z^\prime|^2 \:.
 		\end{equation*}
-		For the tachyon \eqref{3.6.25}, $\delta_{\rm W}\dif s=\delta\omega\,\dif s$ gives
+		The contraction that cancels this singularity is twice the $\Delta=\frac{1}{2}\alpha^\prime\ln d^2$ of \eqref{3.6.5}, and so are its variations:
+		\begin{align*}
+			\Delta_{\partial M}(\sigma,\sigma^\prime)&=2\Delta(\sigma,\sigma^\prime)=\alpha^\prime\ln d^2(\sigma,\sigma^\prime) \:,\\
+			\delta_{\rm W}\Delta_{\partial M}(\sigma,\sigma)&=2\alpha^\prime\,\delta\omega \:, \tag{using \eqref{3.6.11}}\\
+			\partial_s\delta_{\rm W}\Delta_{\partial M}\big|_{\sigma^\prime=\sigma}&=\alpha^\prime\,\partial_s\delta\omega \:. \tag{using \eqref{3.6.15}}
+		\end{align*}
+		We write $E=\me^{\mi k\cdot X}$. With the functional derivatives \eqref{3.6.8pp}, the second term of \eqref{3.6.7} is
+		\begin{align*}
+			\delta_{\rm W}[E]_{\rm r}&=\frac{(\mi k)^2}{2}\,\underbrace{\delta_{\rm W}\Delta_{\partial M}(\sigma,\sigma)}_{2\alpha^\prime\delta\omega}\,[E]_{\rm r}=-\alpha^\prime k^2\,\delta\omega\,[E]_{\rm r} \:,\\
+			\delta_{\rm W}[\dot X^\mu E]_{\rm r}&=-\alpha^\prime k^2\,\delta\omega\,[\dot X^\mu E]_{\rm r}+\mi k^\mu\underbrace{\partial_s\delta_{\rm W}\Delta_{\partial M}\big|_{\sigma^\prime=\sigma}}_{\alpha^\prime\partial_s\delta\omega}\,[E]_{\rm r} \:.
+		\end{align*}
+		In the second line, one derivative acts on $\dot X^\mu$ and the other on $E$, and the two orders cancel the factor $\frac{1}{2}$ of \eqref{3.6.7}. For the tachyon \eqref{3.6.25}, $\dif s\to\me^{\omega}\dif s$ gives $\delta_{\rm W}\dif s=\delta\omega\,\dif s$, so
 		\begin{equation*}
-			\delta_{\rm W}\int_{\partial M}\dif s\:[\me^{\mi k\cdot X}]_{\rm r}=\int_{\partial M}\dif s\:\bigl(1-\alpha^\prime k^2\bigr)\,\delta\omega\,[\me^{\mi k\cdot X}]_{\rm r} \:.
+			\delta_{\rm W}\int_{\partial M}\dif s\:[E]_{\rm r}=\int_{\partial M}\dif s\:\bigl(\delta\omega\,[E]_{\rm r}+\delta_{\rm W}[E]_{\rm r}\bigr)=\int_{\partial M}\dif s\:\bigl(1-\alpha^\prime k^2\bigr)\,\delta\omega\,[E]_{\rm r} \:.
 		\end{equation*}
-		For the photon \eqref{3.6.26}, $\dif s\,\dot X^\mu$ does not depend on the metric, and with $E=\me^{\mi k\cdot X}$
+		For the photon \eqref{3.6.26}, $\dif s\,\dot X^\mu=\dif X^\mu$ does not depend on the metric, and
 		\begin{align*}
 			\delta_{\rm W}\int_{\partial M}\dif s\:e_\mu[\dot X^\mu E]_{\rm r}
-			&\eqs{1}\alpha^\prime\int_{\partial M}\dif s\:\Bigl(-k^2\,\delta\omega\,e_\mu[\dot X^\mu E]_{\rm r}+\mi\,k\cdot e\,\partial_s\delta\omega\,[E]_{\rm r}\Bigr)\\
-			&\eqs{2}\alpha^\prime\int_{\partial M}\dif s\:\delta\omega\,\bigl(-k^2e_\mu+(k\cdot e)\,k_\mu\bigr)[\dot X^\mu E]_{\rm r} \:.
+			&=\alpha^\prime\int_{\partial M}\dif s\:\Bigl(-k^2\,\delta\omega\,e_\mu[\dot X^\mu E]_{\rm r}+\mi\,k\cdot e\,\partial_s\delta\omega\,[E]_{\rm r}\Bigr)\\
+			&=\alpha^\prime\int_{\partial M}\dif s\:\delta\omega\,\Bigl(-k^2\,e_\mu[\dot X^\mu E]_{\rm r}-\mi\,k\cdot e\underbrace{\partial_s[E]_{\rm r}}_{\mathclap{\mi k_\mu[\dot X^\mu E]_{\rm r}}}\Bigr) \tag{by parts}\\
+			&=\alpha^\prime\int_{\partial M}\dif s\:\delta\omega\,\bigl(-k^2e_\mu+(k\cdot e)\,k_\mu\bigr)[\dot X^\mu E]_{\rm r} \:.
 		\end{align*}
-		At (1), the pairs $E,E$ and $\dot X^\mu,E$ were contracted with $\delta_{\rm W}\Delta_{\partial M}$. At (2), we integrated by parts. The variation is zero for $k^2=0$ and $k\cdot e=0$. The other solution, $e_\mu\propto k_\mu$, is a total derivative and does not describe a state.
+		The variation is zero for $k^2=0$ and $k\cdot e=0$. The other solution, $e_\mu\propto k_\mu$, is a total derivative and does not describe a state.
 	\end{proof}
 \end{tcolorbox}
 
@@ -1757,15 +1927,15 @@ which adds a total derivative. This is the generalization of the electromagnetic
 The string is therefore electrically charged under $B_{\mu\nu}$, and its charge is equal in magnitude to its tension $1/2\pi\alpha^{\prime}$. The $\mi$ in \eqref{3.7.6} remains in the Euclidean theory because this term is a phase.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		On the worldsheet $\zeta_{\nu}(X)$ depends on $\sigma^{a}$ only through $X^{\mu}(\sigma)$. The change of the action under \eqref{3.7.7} is
+		On the worldsheet $\zeta_{\nu}(X)$ depends on $\sigma^{a}$ only through $X^{\mu}(\sigma)$. The change of the action \eqref{3.7.6} under \eqref{3.7.7} is
 		\begin{align*}
 			\delta S_{\sigma}
 			&=\frac{\mi}{4\pi\alpha^{\prime}}\int_{M}\dif^{2}\sigma\:g^{1/2}\epsilon^{ab}\bigl(\partial_{\mu}\zeta_{\nu}-\partial_{\nu}\zeta_{\mu}\bigr)\,\partial_{a}X^{\mu}\,\partial_{b}X^{\nu}\\
-			&\eqs{1}\frac{\mi}{2\pi\alpha^{\prime}}\int_{M}\dif^{2}\sigma\:g^{1/2}\epsilon^{ab}\,\partial_{\mu}\zeta_{\nu}\,\partial_{a}X^{\mu}\,\partial_{b}X^{\nu}
-			\eqs{2}\frac{\mi}{2\pi\alpha^{\prime}}\int_{M}\dif^{2}\sigma\:g^{1/2}\epsilon^{ab}\,\partial_{a}\bigl[\zeta_{\nu}(X)\bigr]\,\partial_{b}X^{\nu}\\
-			&\eqs{3}\frac{\mi}{2\pi\alpha^{\prime}}\int_{M}\dif^{2}\sigma\:\partial_{a}\bigl[g^{1/2}\epsilon^{ab}\,\zeta_{\nu}(X)\,\partial_{b}X^{\nu}\bigr] \:.
+			&=\frac{\mi}{2\pi\alpha^{\prime}}\int_{M}\dif^{2}\sigma\:g^{1/2}\epsilon^{ab}\,\underbrace{\partial_{\mu}\zeta_{\nu}\,\partial_{a}X^{\mu}}_{\mathclap{\partial_{a}[\zeta_{\nu}(X)]\text{, chain rule}}}\,\partial_{b}X^{\nu}\\
+			&=\frac{\mi}{2\pi\alpha^{\prime}}\int_{M}\dif^{2}\sigma\:g^{1/2}\epsilon^{ab}\,\partial_{a}\bigl[\zeta_{\nu}(X)\bigr]\,\partial_{b}X^{\nu}\\
+			&=\frac{\mi}{2\pi\alpha^{\prime}}\int_{M}\dif^{2}\sigma\:\partial_{a}\bigl[g^{1/2}\epsilon^{ab}\,\zeta_{\nu}(X)\,\partial_{b}X^{\nu}\bigr] \:.
 		\end{align*}
-		At (1), the second term equals the first after exchanging $\mu\leftrightarrow\nu$ and $a\leftrightarrow b$, because $\epsilon^{ab}$ is antisymmetric. At (2), the chain rule is $\partial_{a}[\zeta_{\nu}(X)]=\partial_{\mu}\zeta_{\nu}\,\partial_{a}X^{\mu}$. At (3), the components $g^{1/2}\epsilon^{ab}=\pm1,0$ are constants, and $\epsilon^{ab}\partial_{a}\partial_{b}X^{\nu}=0$. On a closed worldsheet the integral is zero. On a worldsheet with boundary, the line integral of $\zeta_{\nu}\,\dif X^{\nu}$ along $\partial M$ remains.
+		The second line holds because the two terms of the first are equal after exchanging $\mu\leftrightarrow\nu$ and $a\leftrightarrow b$, $\epsilon^{ab}$ being antisymmetric. The components $g^{1/2}\epsilon^{ab}=\pm1,0$ are constants and $\epsilon^{ab}\partial_{a}\partial_{b}X^{\nu}=0$, which gives the last line. By \eqref{3.2.3p} and \eqref{3.2.3pp} the last line is an integral over the boundary, so on a closed worldsheet it is zero. On a worldsheet with boundary, the line integral of $\zeta_{\nu}\,\dif X^{\nu}$ along $\partial M$ remains.
 	\end{proof}
 \end{tcolorbox}
 The gauge-invariant quantity made from $B_{\mu\nu}$ is, as $F_{\mu\nu}$ in electrodynamics, the field strength. It has three indices,
@@ -1775,6 +1945,7 @@ The gauge-invariant quantity made from $B_{\mu\nu}$ is, as $F_{\mu\nu}$ in elect
 and it is invariant under \eqref{3.7.7}. There is a similar generalization to antisymmetric tensor potentials with $n$ indices, which play an important role in superstring theory.
 \begin{tcolorbox}
 	\begin{proof}
+	With \eqref{3.7.7} in each term of \eqref{3.7.8},
 	$$\begin{aligned}
 		\delta H_{\omega \mu \nu} & =\partial_\omega\left(\partial_\mu \zeta_\nu-\partial_\nu \zeta_\mu\right)+\partial_\mu\left(\partial_\nu \zeta_\omega-\partial_\omega \zeta_\nu\right)+\partial_\nu\left(\partial_\omega \zeta_\mu-\partial_\mu \zeta_\omega\right) \\
 		& =\partial_\omega \partial_\mu \zeta_\nu-\partial_\omega \partial_\nu \zeta_\mu+\partial_\mu \partial_\nu \zeta_\omega-\partial_\mu \partial_\omega \zeta_\nu+\partial_\nu \partial_\omega \zeta_\mu-\partial_\nu \partial_\mu \zeta_\omega \\
@@ -1804,7 +1975,7 @@ The simplest curved example is a sphere of $n$ dimensions with radius $R_{\rm c}
 The free part contains no parameter, and the curvature enters only through $\alpha^{\prime}/R_{\rm c}^{2}$.
 \begin{tcolorbox}
 	\begin{proof}
-		At the distance $r$ from the pole along a geodesic, a sphere of $n$ dimensions has the metric $\dif r^{2}+R_{\rm c}^{2}\sin^{2}(r/R_{\rm c})\,\dif\Omega_{n-1}^{2}$. With $r^{2}=Y^{i}Y^{i}$, $r\,\dif r=Y^{i}\dif Y^{i}$ and $r^{2}\dif\Omega_{n-1}^{2}=\dif Y^{i}\dif Y^{i}-\dif r^{2}$,
+		In flat space of $n+1$ dimensions, the point of the sphere at the distance $r$ from the pole along a geodesic is $R_{\rm c}\bigl(\cos(r/R_{\rm c}),\,\hat n\sin(r/R_{\rm c})\bigr)$ with a unit vector $\hat n$ and $\dif\hat n\cdot\dif\hat n=\dif\Omega_{n-1}^{2}$. The metric is therefore $\dif r^{2}+R_{\rm c}^{2}\sin^{2}(r/R_{\rm c})\,\dif\Omega_{n-1}^{2}$. With $r^{2}=Y^{i}Y^{i}$, $r\,\dif r=Y^{i}\dif Y^{i}$ and $r^{2}\dif\Omega_{n-1}^{2}=\dif Y^{i}\dif Y^{i}-\dif r^{2}$,
 		\begin{align*}
 			\dif s^{2}&=\dif r^{2}+r^{2}\Bigl(1-\frac{r^{2}}{3R_{\rm c}^{2}}+\dots\Bigr)\dif\Omega_{n-1}^{2}\\
 			&=\dif Y^{i}\dif Y^{i}-\frac{1}{3R_{\rm c}^{2}}\Bigl[Y^{j}Y^{j}\,\dif Y^{i}\dif Y^{i}-(Y^{i}\dif Y^{i})^{2}\Bigr]+\dots \:.
@@ -1858,18 +2029,21 @@ In Section \ref{sec:3.4} the trace could only be $\propto R$, because the theory
 			S_{\sigma}=\frac{1}{4 \pi \alpha^{\prime}} \int d^{2} \sigma \sqrt{g}\left[\left(g^{a b} G_{\mu \nu}+i \epsilon^{a b} B_{\mu \nu}\right) \partial_{a} X^{\mu} \partial_{b} X^{\nu}+\alpha^{\prime} R \Phi\right]
 		\end{equation}
 		
-		The background fields $\lambda_i^R(X)=\{G_{\mu\nu}(X), B_{\mu\nu}(X), \Phi(X)\}$ are the renormalized couplings. Their dependence on the scale determines the change of the quantum theory under a Weyl transformation. To see this, we write the action in $d=2-\epsilon$ dimensions as a sum of operators $\mathcal{O}_I$ with bare couplings $\lambda_I^B$.
-
+		The background fields $\lambda_i^R(X)=\{G_{\mu\nu}(X), B_{\mu\nu}(X), \Phi(X)\}$ are the renormalized couplings. Their dependence on the scale determines the change of the quantum theory under a Weyl transformation. To see this, we write the action in $d=2-\epsilon$ dimensions as a sum of operators $\mathcal{O}_I$ with bare couplings $\lambda_I^B=\{G^B_{\mu\nu},B^B_{\mu\nu},\Phi^B\}$,
+		\begin{equation*}
+			S_B=\int d^d\sigma\sqrt{g}\,\sum_I\lambda_I^B\mathcal{O}_I \:,\qquad
+			\mathcal{O}_I=\Bigl\{\frac{g^{ab}\partial_aX^\mu\partial_bX^\nu}{4\pi\alpha'}\:,\;\frac{i\epsilon^{ab}\partial_aX^\mu\partial_bX^\nu}{4\pi\alpha'}\:,\;\frac{R}{4\pi}\Bigr\} \:.
+		\end{equation*}
 
 		The energy-momentum tensor is that of \eqref{3.4.5}. Since $\delta g_{ab} = -g_{ac}g_{bd}\,\delta g^{cd}$, with lower indices it is
 		\begin{equation}
 			T_{ab} = -\frac{4\pi}{\sqrt{g}} \frac{\delta S}{\delta g^{ab}}
 		\end{equation}
-		Under an infinitesimal Weyl transformation $\delta g_{ab}(\sigma) = 2\omega(\sigma) g_{ab}(\sigma)$, the inverse metric and the determinant in $d$ dimensions change by
+		Under an infinitesimal Weyl transformation $\delta g_{ab}(\sigma) = 2\omega(\sigma) g_{ab}(\sigma)$, the inverse metric and the determinant in $d$ dimensions change as in \eqref{3.6.8p}, now with $g^{ab}g_{ab}=d$, by
 		\begin{equation}
 			\delta g^{ab} = -2\omega g^{ab}, \quad \delta \sqrt{g} = \frac{d}{2}(2\omega)\sqrt{g} = d \omega \sqrt{g}
 		\end{equation}
-		The tensor $\epsilon^{ab}$ changes in the same way as $g^{ab}$. The Ricci scalar density $\sqrt{g}R$ transforms as
+		The tensor $\epsilon^{ab}$ changes in the same way as $g^{ab}$. The Ricci scalar changes by \eqref{3.7.23} with $D\to d$, to first order $R'=(1-2\omega)R-2(d-1)\nabla^2\omega$, and with $\sqrt{g'}=(1+d\omega)\sqrt{g}$ the density $\sqrt{g}R$ transforms as
 		\begin{equation}
 			\delta (\sqrt{g} R) = \sqrt{g} \left[ (d-2)\omega R - 2(d-1) \nabla^2 \omega \right]
 		\end{equation}
@@ -1880,7 +2054,7 @@ In Section \ref{sec:3.4} the trace could only be $\propto R$, because the theory
 			&\qquad- 2(d-1) \nabla^2 \omega \Phi^B \bigg) \bigg] \notag \\
 			&= \int d^d\sigma \sqrt{g} \left[ -\frac{\epsilon\omega}{4\pi\alpha'} (g^{ab} G^B_{\mu\nu} + i \epsilon^{ab} B^B_{\mu\nu}) \partial_a X^\mu \partial_b X^\nu - \frac{\epsilon \omega}{4\pi} R \Phi^B - \frac{2(1-\epsilon)}{4\pi} \nabla^2 \omega \Phi^B \right]
 		\end{align}
-		where we substituted $d = 2 - \epsilon$. To read off $T^a{}_a$ from its definition $\delta_\omega S = \frac{1}{2\pi} \int \sqrt{g} \omega T^a{}_a$, we integrate the $\nabla^2 \omega$ term by parts:
+		where we substituted $d = 2 - \epsilon$. The path integral contains $e^{-S}$, so \eqref{3.4.6} corresponds to $\delta_\omega S = \frac{1}{2\pi} \int \sqrt{g} \omega T^a{}_a$. To read off $T^a{}_a$, we integrate the $\nabla^2 \omega$ term by parts twice with \eqref{3.2.3pp}:
 		\begin{equation}
 			\int d^d\sigma \sqrt{g} (\nabla^2 \omega) \Phi^B = \int d^d\sigma \sqrt{g} \, \omega (\nabla^2 \Phi^B)
 		\end{equation}
@@ -1888,13 +2062,13 @@ In Section \ref{sec:3.4} the trace could only be $\propto R$, because the theory
 		\begin{align}
 			T^a_{\phantom{a}a} &= -2\pi \epsilon \sum_I \lambda_I^B \mathcal{O}_I - (1-\epsilon) \nabla^2 \Phi^B
 		\end{align}
-		In minimal subtraction (MS), the bare couplings $\lambda_I^B$ are related to the renormalized couplings $\lambda_i^R(\mu)$ by an expansion in poles:
+		In minimal subtraction (MS), the bare couplings $\lambda_I^B$ are related to the renormalized couplings $\lambda_i^R(\mu)$ by an expansion in poles. The factor $\mu^{-\epsilon}$ makes the action dimensionless, because $d^d\sigma\,\partial_a\partial_b$ has the dimension $(\text{mass})^{2-d}=(\text{mass})^{\epsilon}$:
 		\begin{equation}
 			\lambda_I^B = \mu^{-\epsilon} \left( \lambda_i^R + \sum_{n=1}^\infty \frac{K_i^{(n)}(\lambda^R)}{\epsilon^n} \right)
 		\end{equation}
 		The bare coupling does not depend on the scale, $\frac{d \lambda_I^B}{d \ln \mu} = 0$. With $\beta_j = \frac{d \lambda_j^R}{d \ln \mu}$ we obtain
 		\begin{equation}
-			0 = -\epsilon \mu^{-\epsilon} \left( \lambda_i^R + \sum_{n=1}^\infty \frac{K_i^{(n)}}{\epsilon^n} \right) + \mu^{-\epsilon} \left( \frac{d \lambda_i^R}{d \ln \mu} + \sum_{n=1}^\infty \frac{1}{\epsilon^n} \frac{\partial K_i^{(n)}}{\partial \lambda_j^R} \beta_j \right)
+			0 = -\epsilon \underbrace{\mu^{-\epsilon} \left( \lambda_i^R + \sum_{n=1}^\infty \frac{K_i^{(n)}}{\epsilon^n} \right)}_{\lambda_I^B} + \underbrace{\mu^{-\epsilon} \left( \frac{d \lambda_i^R}{d \ln \mu} + \sum_{n=1}^\infty \frac{1}{\epsilon^n} \frac{\partial K_i^{(n)}}{\partial \lambda_j^R} \beta_j \right)}_{\beta_j\,\partial\lambda_I^B/\partial\lambda_j^R}
 		\end{equation}
 		which gives
 		\begin{equation}
@@ -1923,11 +2097,23 @@ In Section \ref{sec:3.4} the trace could only be $\propto R$, because the theory
 			\nabla^2 \Phi(X) &= \frac{1}{\sqrt{g}} \partial_a \left( \sqrt{g} g^{ab} \partial_b \Phi(X) \right)\\
 			&= (\nabla_\mu \nabla_\nu \Phi)\, \partial_a X^\mu \partial^a X^\nu + (\partial_\mu \Phi) \left[\nabla^2 X^\mu+\Gamma^\mu_{\rho\sigma} \partial_a X^\rho \partial^a X^\sigma\right] \:,
 		\end{align*}
-		and we use the equation of motion of $X^\mu$,
+		where the bracket follows from the equation of motion of $X^\lambda$. Varying the three terms of \eqref{3.7.6} and integrating by parts,
+		\begin{align*}
+			\delta\bigl(g^{ab}G_{\mu\nu}\partial_aX^\mu\partial_bX^\nu\bigr)&=-2G_{\lambda\mu}\bigl[\nabla^2X^\mu+\Gamma^\mu_{\rho\sigma}\partial_aX^\rho\partial^aX^\sigma\bigr]\delta X^\lambda \:,\\
+			\delta\bigl(i\epsilon^{ab}B_{\mu\nu}\partial_aX^\mu\partial_bX^\nu\bigr)&=i\epsilon^{ab}\underbrace{\bigl(\partial_\lambda B_{\rho\sigma}+\partial_\rho B_{\sigma\lambda}+\partial_\sigma B_{\lambda\rho}\bigr)}_{\mathclap{H_{\lambda\rho\sigma}\text{ by }\eqref{3.7.8}}}\partial_aX^\rho\partial_bX^\sigma\,\delta X^\lambda \:,\\
+			\delta\bigl(\alpha'R\Phi\bigr)&=\alpha'R\,\partial_\lambda\Phi\,\delta X^\lambda \:.
+		\end{align*}
+		The sum is zero for every $\delta X^\lambda$, so
 		\begin{equation}
 			\nabla^2 X^\mu = -\Gamma^\mu_{\rho\sigma} \partial_a X^\rho \partial^a X^\sigma + \frac{i}{2} H^\mu{}_{\rho\sigma} \epsilon^{ab} \partial_a X^\rho \partial_b X^\sigma + \frac{\alpha'}{2} R \partial^\mu \Phi
 		\end{equation}
-		The Laplacian can then be absorbed into shifted coefficients $\hat{\beta}$:
+		In the Laplacian of $\Phi$ the connection terms cancel, and
+		\begin{equation*}
+			-\nabla^2\Phi=-\underbrace{(\nabla_\mu\nabla_\nu\Phi)}_{\mathclap{\frac{1}{2\alpha'}\,2\alpha'\nabla_\mu\nabla_\nu\Phi}}\partial_aX^\mu\partial^aX^\nu
+			-\frac{i}{2}\underbrace{H_{\mu\nu}{}^{\rho}\,\partial_\rho\Phi}_{\mathclap{\frac{1}{\alpha'}\,\alpha'H_{\mu\nu}{}^{\rho}\nabla_\rho\Phi}}\,\epsilon^{ab}\partial_aX^\mu\partial_bX^\nu
+			-\frac{1}{2}\,\alpha'\,\partial_\mu\Phi\,\partial^\mu\Phi\,R \:.
+		\end{equation*}
+		These are three terms of the form \eqref{3.7.12}, so the Laplacian can be absorbed into shifted coefficients $\hat{\beta}$:
 		\begin{equation}
 			\boxed{T^a{}_a = -\frac{1}{2 \alpha^{\prime}} \hat{\beta}_{\mu \nu}^{G} \partial_{a} X^{\mu} \partial^{a} X^{\nu} - \frac{i}{2 \alpha^{\prime}} \hat{\beta}_{\mu \nu}^{B} \epsilon^{a b} \partial_{a} X^{\mu} \partial_{b} X^{\nu} - \frac{1}{2} \hat{\beta}^{\Phi} R}
 		\end{equation}
@@ -1970,10 +2156,10 @@ In $\beta^{\Phi}$ we have included the anomaly of flat spacetime, with the contr
 		\begin{align*}
 			-4\pi g_{\rm c}S_{\mu\nu}\,\me^{\mi k\cdot X}&=\partial^{2}\chi_{\mu\nu}-\partial_{\nu}\partial^{\omega}\chi_{\mu\omega}-\partial_{\mu}\partial^{\omega}\chi_{\nu\omega}+\partial_{\mu}\partial_{\nu}\chi^{\omega}{}_{\omega}-4\partial_{\mu}\partial_{\nu}\Phi \:,\\
 			-4\pi g_{\rm c}A_{\mu\nu}\,\me^{\mi k\cdot X}&=\partial^{2}B_{\mu\nu}-\partial_{\nu}\partial^{\omega}B_{\mu\omega}+\partial_{\mu}\partial^{\omega}B_{\nu\omega}\\
-			&\eqs{1}\partial^{\omega}\bigl(\partial_{\omega}B_{\mu\nu}+\partial_{\mu}B_{\nu\omega}+\partial_{\nu}B_{\omega\mu}\bigr)=\partial^{\omega}H_{\omega\mu\nu} \:,\\
+			&=\partial^{\omega}\underbrace{\bigl(\partial_{\omega}B_{\mu\nu}+\partial_{\mu}B_{\nu\omega}+\partial_{\nu}B_{\omega\mu}\bigr)}_{\mathclap{H_{\omega\mu\nu}\text{ by }\eqref{3.7.8}}}=\partial^{\omega}H_{\omega\mu\nu} \:, \tag{using $B_{\mu\omega}=-B_{\omega\mu}$}\\
 			-4\pi g_{\rm c}F\,\me^{\mi k\cdot X}&=\partial^{2}\Phi \:.
 		\end{align*}
-		At (1), $B_{\mu\omega}=-B_{\omega\mu}$, and the bracket is the field strength \eqref{3.7.8}. Multiplying by $-\frac{\alpha^{\prime}}{2}$, and adding $\frac{D-26}{6}$ in $\beta^{\Phi}$, gives \eqref{3.7.13}. The dilaton term of $\beta^{G}$ becomes $-\frac{\alpha^{\prime}}{2}(-4\partial_{\mu}\partial_{\nu}\Phi)=2\alpha^{\prime}\partial_{\mu}\partial_{\nu}\Phi$.
+		Multiplying by $-\frac{\alpha^{\prime}}{2}$, and adding $\frac{D-26}{6}$ in $\beta^{\Phi}$, gives \eqref{3.7.13}. The dilaton term of $\beta^{G}$ becomes $-\frac{\alpha^{\prime}}{2}(-4\partial_{\mu}\partial_{\nu}\Phi)=2\alpha^{\prime}\partial_{\mu}\partial_{\nu}\Phi$.
 	\end{proof}
 \end{tcolorbox}
 The symbol $\beta$ is used because these are essentially the renormalization group beta functions, which determine how the physics depends on the worldsheet scale. For a constant $\delta\omega$, inserting \eqref{3.7.12} into \eqref{3.4.6} gives the same result as a change of the couplings in \eqref{3.7.6},
@@ -2015,11 +2201,26 @@ The contributions of $B_{\mu\nu}$ and $\Phi$ can be found by the same methods. W
 \end{subequations}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		\textit{Expansion.} For $G_{\mu\nu}=\eta_{\mu\nu}$, $\Phi=0$ and constant $H_{\mu\nu\lambda}$ we write $X^{\mu}=x^{\mu}+Y^{\mu}$, where $x^{\mu}(\sigma)$ is a slowly varying solution of the equation of motion, and integrate over $Y^{\mu}$. To second order in $Y^{\mu}$, up to total derivatives,
+		\textit{Expansion.} For $G_{\mu\nu}=\eta_{\mu\nu}$, $\Phi=0$ and constant $H_{\mu\nu\lambda}$ we write $X^{\mu}=x^{\mu}+Y^{\mu}$, where $x^{\mu}(\sigma)$ is a slowly varying solution of the equation of motion, and integrate over $Y^{\mu}$. A constant $H_{\mu\nu\lambda}$ in \eqref{3.7.8} is given by
 		\begin{equation*}
-			S_{\sigma}[x+Y]=S_{\sigma}[x]+\frac{1}{4\pi\alpha^{\prime}}\int\dif^{2}\sigma\,\bigl(\partial_{a}Y^{\mu}\partial_{a}Y_{\mu}+\mi\epsilon^{ab}H_{\mu\nu\rho}\,Y^{\mu}\partial_{a}Y^{\nu}\partial_{b}x^{\rho}\bigr) \:.
+			B_{\mu\nu}=\frac{1}{3}H_{\mu\nu\lambda}X^{\lambda} \:,\qquad
+			\partial_{\omega}B_{\mu\nu}+\partial_{\mu}B_{\nu\omega}+\partial_{\nu}B_{\omega\mu}=\frac{1}{3}\bigl(H_{\mu\nu\omega}+H_{\nu\omega\mu}+H_{\omega\mu\nu}\bigr)=H_{\omega\mu\nu} \:.
 		\end{equation*}
-		The metric is flat here, and $\omega$ enters only through the cutoff. The propagator is
+		In $\epsilon^{ab}B_{\mu\nu}\partial_{a}X^{\mu}\partial_{b}X^{\nu}$ the terms with two factors of $Y$ are
+		\begin{equation*}
+			\frac{1}{3}\epsilon^{ab}H_{\mu\nu\lambda}\bigl(x^{\lambda}\partial_{a}Y^{\mu}\partial_{b}Y^{\nu}+Y^{\lambda}\partial_{a}Y^{\mu}\partial_{b}x^{\nu}+Y^{\lambda}\partial_{a}x^{\mu}\partial_{b}Y^{\nu}\bigr) \:.
+		\end{equation*}
+		We integrate the first one by parts, with $\epsilon^{ab}\partial_{a}\partial_{b}Y^{\nu}=0$, and use the antisymmetry of $H_{\mu\nu\lambda}$ and $\epsilon^{ab}$:
+		\begin{align*}
+			\epsilon^{ab}H_{\mu\nu\lambda}\,x^{\lambda}\partial_{a}Y^{\mu}\partial_{b}Y^{\nu}&\to-\epsilon^{ab}H_{\mu\nu\lambda}\,Y^{\mu}\partial_{b}Y^{\nu}\partial_{a}x^{\lambda}=\epsilon^{ab}H_{\mu\nu\rho}\,Y^{\mu}\partial_{a}Y^{\nu}\partial_{b}x^{\rho} \:,\\
+			\epsilon^{ab}H_{\mu\nu\lambda}\,Y^{\lambda}\partial_{a}Y^{\mu}\partial_{b}x^{\nu}&=\epsilon^{ab}H_{\lambda\mu\nu}\,Y^{\lambda}\partial_{a}Y^{\mu}\partial_{b}x^{\nu}=\epsilon^{ab}H_{\mu\nu\rho}\,Y^{\mu}\partial_{a}Y^{\nu}\partial_{b}x^{\rho} \:,\\
+			\epsilon^{ab}H_{\mu\nu\lambda}\,Y^{\lambda}\partial_{a}x^{\mu}\partial_{b}Y^{\nu}&=\epsilon^{ab}H_{\lambda\nu\mu}\,Y^{\lambda}\partial_{a}Y^{\nu}\partial_{b}x^{\mu}=\epsilon^{ab}H_{\mu\nu\rho}\,Y^{\mu}\partial_{a}Y^{\nu}\partial_{b}x^{\rho} \:.
+		\end{align*}
+		The three terms are equal and cancel the factor $\frac{1}{3}$. The terms with one $Y$ are zero by the equation of motion, so to second order in $Y^{\mu}$, up to total derivatives, \eqref{3.7.6} is
+		\begin{equation*}
+			S_{\sigma}[x+Y]=S_{\sigma}[x]+\frac{1}{4\pi\alpha^{\prime}}\int\dif^{2}\sigma\,\partial_{a}Y^{\mu}\partial_{a}Y_{\mu}+\underbrace{\frac{\mi}{4\pi\alpha^{\prime}}\int\dif^{2}\sigma\,\epsilon^{ab}H_{\mu\nu\rho}\,Y^{\mu}\partial_{a}Y^{\nu}\partial_{b}x^{\rho}}_{S_{H}} \:.
+		\end{equation*}
+		The metric is flat here, and $\omega$ enters only through the cutoff. The propagator is the contraction that is subtracted in \eqref{2.1.21b},
 		\begin{equation*}
 			\langle Y^{\mu}(\sigma)Y^{\nu}(\sigma^{\prime})\rangle=\eta^{\mu\nu}P \:,\qquad
 			P=-\frac{\alpha^{\prime}}{2}\ln(\sigma-\sigma^{\prime})^{2} \:,\qquad
@@ -2027,17 +2228,36 @@ The contributions of $B_{\mu\nu}$ and $\Phi$ can be found by the same methods. W
 		\end{equation*}
 		and it is made finite at distances below $a_{0}\me^{-\omega}$.
 
-		\textit{Second order.} With $\partial_{a}^{\prime}P=-\partial_{a}P$, the second-order term $\frac{1}{2}\langle S_{H}^{2}\rangle$ of the interaction $S_{H}$ is
+		\textit{Second order.} The integral over $Y^{\mu}$ gives $\langle\me^{-S_{H}}\rangle=1-\langle S_{H}\rangle+\frac{1}{2}\langle S_{H}^{2}\rangle+\dots$, where $\langle S_{H}\rangle\propto\eta^{\mu\nu}H_{\mu\nu\rho}=0$. In $\langle S_{H}^{2}\rangle$ the fields at $\sigma$ are contracted with those at $\sigma^{\prime}$ in two ways. With $\partial_{a}^{\prime}P=-\partial_{a}P$,
+		\begin{align*}
+			\langle Y^{\mu}\partial_{a}Y^{\nu}\;Y^{\prime\lambda}\partial_{c}^{\prime}Y^{\prime\kappa}\rangle
+			&=\underbrace{\langle Y^{\mu}Y^{\prime\lambda}\rangle}_{\eta^{\mu\lambda}P}\underbrace{\langle\partial_{a}Y^{\nu}\partial_{c}^{\prime}Y^{\prime\kappa}\rangle}_{-\eta^{\nu\kappa}\partial_{a}\partial_{c}P}
+			+\underbrace{\langle Y^{\mu}\partial_{c}^{\prime}Y^{\prime\kappa}\rangle}_{-\eta^{\mu\kappa}\partial_{c}P}\underbrace{\langle\partial_{a}Y^{\nu}Y^{\prime\lambda}\rangle}_{\eta^{\nu\lambda}\partial_{a}P} \:,\\
+			H_{\mu\nu\rho}H_{\lambda\kappa\tau}\,\eta^{\mu\lambda}\eta^{\nu\kappa}&=H_{\mu\nu\rho}H^{\mu\nu}{}_{\tau} \:,\qquad
+			H_{\mu\nu\rho}H_{\lambda\kappa\tau}\,\eta^{\mu\kappa}\eta^{\nu\lambda}=H_{\mu\nu\rho}H^{\nu\mu}{}_{\tau}=-H_{\mu\nu\rho}H^{\mu\nu}{}_{\tau} \:.
+		\end{align*}
+		The second-order term is therefore
 		\begin{align*}
 			&\frac{1}{2}\Bigl(\frac{\mi}{4\pi\alpha^{\prime}}\Bigr)^{2}\int\dif^{2}\sigma\,\dif^{2}\sigma^{\prime}\,\epsilon^{ab}\epsilon^{cd}H_{\mu\nu\rho}H_{\lambda\kappa\tau}\,\partial_{b}x^{\rho}\,\partial_{d}^{\prime}x^{\tau}\,\langle Y^{\mu}\partial_{a}Y^{\nu}\;Y^{\prime\lambda}\partial_{c}^{\prime}Y^{\prime\kappa}\rangle\\
-			&\eqs{1}-\frac{1}{32\pi^{2}\alpha^{\prime2}}\int\dif^{2}\sigma\,\dif^{2}\sigma^{\prime}\,\epsilon^{ab}\epsilon^{cd}H_{\mu\nu\rho}H^{\mu\nu}{}_{\tau}\,\partial_{b}x^{\rho}\,\partial_{d}^{\prime}x^{\tau}\,\bigl(-P\,\partial_{a}\partial_{c}P+\partial_{a}P\,\partial_{c}P\bigr)\\
-			&\eqs{2}-\frac{1}{32\pi^{2}\alpha^{\prime2}}\int\dif^{2}\sigma\,\dif^{2}\sigma^{\prime}\,\epsilon^{ab}\epsilon^{cd}H_{\mu\nu\rho}H^{\mu\nu}{}_{\tau}\,\partial_{b}x^{\rho}\,\partial_{d}^{\prime}x^{\tau}\;2\,\partial_{a}P\,\partial_{c}P\\
-			&\eqs{3}-\frac{1}{32\pi^{2}}\int\dif^{2}\sigma\,H_{\mu\nu\rho}H^{\mu\nu}{}_{\tau}\,\partial_{b}x^{\rho}\partial_{b}x^{\tau}\int\frac{\dif^{2}\sigma^{\prime}}{(\sigma-\sigma^{\prime})^{2}}\\
-			&\eqs{4}-\frac{1}{16\pi}\int\dif^{2}\sigma\,(\omega-\ln a_{0}+\dots)\,H_{\mu\nu\rho}H^{\mu\nu}{}_{\tau}\,\partial_{b}x^{\rho}\partial_{b}x^{\tau} \:.
+			&=-\frac{1}{32\pi^{2}\alpha^{\prime2}}\int\dif^{2}\sigma\,\dif^{2}\sigma^{\prime}\,\epsilon^{ab}\epsilon^{cd}H_{\mu\nu\rho}H^{\mu\nu}{}_{\tau}\,\partial_{b}x^{\rho}\,\partial_{d}^{\prime}x^{\tau}\,\bigl(-P\,\partial_{a}\partial_{c}P+\partial_{a}P\,\partial_{c}P\bigr)\\
+			&=-\frac{1}{32\pi^{2}\alpha^{\prime2}}\int\dif^{2}\sigma\,\dif^{2}\sigma^{\prime}\,\epsilon^{ab}\epsilon^{cd}H_{\mu\nu\rho}H^{\mu\nu}{}_{\tau}\,\partial_{b}x^{\rho}\,\partial_{d}^{\prime}x^{\tau}\;2\,\partial_{a}P\,\partial_{c}P\\
+			&=-\frac{1}{32\pi^{2}}\int\dif^{2}\sigma\,H_{\mu\nu\rho}H^{\mu\nu}{}_{\tau}\,\partial_{b}x^{\rho}\partial_{b}x^{\tau}\int\frac{\dif^{2}\sigma^{\prime}}{(\sigma-\sigma^{\prime})^{2}}\\
+			&=-\frac{1}{16\pi}\int\dif^{2}\sigma\,(\omega-\ln a_{0}+\dots)\,H_{\mu\nu\rho}H^{\mu\nu}{}_{\tau}\,\partial_{b}x^{\rho}\partial_{b}x^{\tau} \:.
 		\end{align*}
-		At (1), the two terms are the two ways to contract, and the second has the sign $H_{\mu\nu\rho}H^{\nu\mu}{}_{\tau}=-H_{\mu\nu\rho}H^{\mu\nu}{}_{\tau}$ in addition to that of $\partial_{c}^{\prime}P$. At (2), we integrated by parts in $\sigma^{\prime}$, where $\epsilon^{cd}\partial_{c}^{\prime}\partial_{d}^{\prime}x^{\tau}=0$. At (3), $x^{\tau}(\sigma^{\prime})$ was expanded around $\sigma$, the average over directions is $2\,\partial_{a}P\,\partial_{c}P\to\alpha^{\prime2}\delta_{ac}/(\sigma-\sigma^{\prime})^{2}$, and $\epsilon^{ab}\epsilon^{ad}=\delta^{bd}$. At (4), the integral is $2\pi\int\dif r/r$ from $r=a_{0}\me^{-\omega}$.
+		The second line inserts the two contractions, and integrating by parts in $\sigma^{\prime}$ gives the third. Since $\epsilon^{cd}\partial_{c}^{\prime}\partial_{d}^{\prime}x^{\tau}=0$, the derivative acts only on $P$,
+		\begin{equation*}
+			-P\,\partial_{a}\partial_{c}P=P\,\partial_{c}^{\prime}\partial_{a}P\;\to\;-(\partial_{c}^{\prime}P)\,\partial_{a}P=\partial_{a}P\,\partial_{c}P \:.
+		\end{equation*}
+		In the fourth line $x^{\tau}(\sigma^{\prime})$ is replaced by $x^{\tau}(\sigma)$, the first term of its expansion around $\sigma$. With $y=\sigma-\sigma^{\prime}$, the average over the directions of $y$ is $y_{a}y_{c}\to\frac{1}{2}y^{2}\delta_{ac}$, so
+		\begin{equation*}
+			2\,\partial_{a}P\,\partial_{c}P=2\alpha^{\prime2}\,\frac{y_{a}y_{c}}{(y^{2})^{2}}\;\to\;\alpha^{\prime2}\,\frac{\delta_{ac}}{y^{2}} \:,\qquad \epsilon^{ab}\epsilon^{cd}\delta_{ac}=\delta^{bd} \:.
+		\end{equation*}
+		The last line evaluates the remaining integral in polar coordinates with $r=|y|$,
+		\begin{equation*}
+			\int\frac{\dif^{2}\sigma^{\prime}}{(\sigma-\sigma^{\prime})^{2}}=2\pi\int_{a_{0}\me^{-\omega}}\frac{\dif r}{r}=2\pi\,(\omega-\ln a_{0}+\dots) \:.
+		\end{equation*}
 
-		\textit{Trace.} We compare the change under $\omega\to\omega+\delta\omega$ with \eqref{3.4.6} and \eqref{3.7.12},
+		\textit{Trace.} The change of the weight $\me^{-S_{\sigma}}$ under $\omega\to\omega+\delta\omega$ is $-\frac{1}{2\pi}\int\dif^{2}\sigma\,\delta\omega\,T^{a}{}_{a}$ by \eqref{3.4.6}, with $T^{a}{}_{a}=-\frac{1}{2\alpha^{\prime}}\beta^{G}_{\rho\tau}\,\partial_{b}x^{\rho}\partial_{b}x^{\tau}$ from \eqref{3.7.12}. The coefficients of $\delta\omega\,\partial_{b}x^{\rho}\partial_{b}x^{\tau}$ are equal if
 		\begin{equation*}
 			-\frac{1}{16\pi}H_{\rho\mu\nu}H_{\tau}{}^{\mu\nu}=-\frac{1}{2\pi}\Bigl(-\frac{1}{2\alpha^{\prime}}\beta^{G}_{\rho\tau}\Bigr)
 			\quad\Rightarrow\quad \beta^{G}_{\rho\tau}=-\frac{\alpha^{\prime}}{4}H_{\rho\mu\nu}H_{\tau}{}^{\mu\nu} \:.
@@ -2118,27 +2338,51 @@ The three variations are independent, so $\delta\mathbf{S}=0$ is equivalent to $
 	\begin{proof}
 		\textit{Volume factor.} The combination of $\delta\Phi$ and $\delta G=G^{\mu\nu}\delta G_{\mu\nu}$ in the result comes from
 		\begin{equation*}
-			\delta\bigl[(-G)^{1/2}\me^{-2\Phi}\bigr]=-(-G)^{1/2}\me^{-2\Phi}\Bigl(2\delta\Phi-\frac{1}{2}\delta G\Bigr) \:.
+			\delta\bigl[(-G)^{1/2}\me^{-2\Phi}\bigr]=\underbrace{\delta(-G)^{1/2}}_{\mathclap{\frac{1}{2}(-G)^{1/2}\delta G\text{ by }\eqref{1:dgam}}}\,\me^{-2\Phi}-2\delta\Phi\,(-G)^{1/2}\me^{-2\Phi}=-(-G)^{1/2}\me^{-2\Phi}\Bigl(2\delta\Phi-\frac{1}{2}\delta G\Bigr) \:.
 		\end{equation*}
 
-		\textit{Variation of $\mathcal{L}$,} the square bracket in \eqref{3.7.20}. Under the integral with the weight $(-G)^{1/2}\me^{-2\Phi}$, after integrating by parts,
+		\textit{Variation of $\mathbf{R}$.} In coordinates with $\Gamma^{\lambda}{}_{\mu\nu}=0$ at the point considered, \eqref{3.3.17p} and \eqref{3.4.22p} give
 		\begin{align*}
-			\delta\mathbf{R}&=-\mathbf{R}^{\mu\nu}\delta G_{\mu\nu}+\nabla^{\mu}\nabla^{\nu}\delta G_{\mu\nu}-\nabla^{2}\delta G\\
-			&\to\bigl(-\mathbf{R}^{\mu\nu}+4\,\partial^{\mu}\Phi\partial^{\nu}\Phi-2\nabla^{\mu}\nabla^{\nu}\Phi\bigr)\delta G_{\mu\nu}-\bigl(4\,\partial_{\mu}\Phi\partial^{\mu}\Phi-2\nabla^{2}\Phi\bigr)\delta G \:,\\
+			\delta\Gamma^{\lambda}{}_{\mu\nu}&=\frac{1}{2}G^{\lambda\sigma}\bigl(\nabla_{\mu}\delta G_{\nu\sigma}+\nabla_{\nu}\delta G_{\mu\sigma}-\nabla_{\sigma}\delta G_{\mu\nu}\bigr) \:,\\
+			G^{\mu\nu}\delta\mathbf{R}_{\mu\nu}&=G^{\mu\nu}\bigl(\nabla_{\lambda}\delta\Gamma^{\lambda}{}_{\mu\nu}-\nabla_{\nu}\delta\Gamma^{\lambda}{}_{\lambda\mu}\bigr)\\
+			&=\nabla_{\lambda}\underbrace{\bigl(G^{\mu\nu}\delta\Gamma^{\lambda}{}_{\mu\nu}\bigr)}_{\mathclap{\nabla_{\mu}\delta G^{\mu\lambda}-\frac{1}{2}\nabla^{\lambda}\delta G}}-\nabla^{\mu}\underbrace{\delta\Gamma^{\lambda}{}_{\lambda\mu}}_{\frac{1}{2}\nabla_{\mu}\delta G}
+			=\nabla^{\mu}\nabla^{\nu}\delta G_{\mu\nu}-\nabla^{2}\delta G \:,
+		\end{align*}
+		where the indices of $\delta G_{\mu\nu}$ are raised with $G^{\mu\nu}$. The equations are between tensors, so they hold in all coordinates. With $\delta(G^{\mu\nu})=-G^{\mu\lambda}G^{\nu\sigma}\delta G_{\lambda\sigma}$,
+		\begin{equation*}
+			\delta\mathbf{R}=\delta(G^{\mu\nu})\,\mathbf{R}_{\mu\nu}+G^{\mu\nu}\delta\mathbf{R}_{\mu\nu}=-\mathbf{R}^{\mu\nu}\delta G_{\mu\nu}+\nabla^{\mu}\nabla^{\nu}\delta G_{\mu\nu}-\nabla^{2}\delta G \:.
+		\end{equation*}
+
+		\textit{Integration by parts.} We write $\mathcal{L}$ for the square bracket in \eqref{3.7.20}. Under the integral with the weight $(-G)^{1/2}\me^{-2\Phi}$, \eqref{3.2.3pp} moves the derivatives from the variations to $\me^{-2\Phi}$, where
+		\begin{equation*}
+			\nabla_{\mu}\me^{-2\Phi}=-2\,\partial_{\mu}\Phi\,\me^{-2\Phi} \:,\qquad
+			\nabla_{\mu}\nabla_{\nu}\me^{-2\Phi}=\bigl(4\,\partial_{\mu}\Phi\partial_{\nu}\Phi-2\nabla_{\mu}\nabla_{\nu}\Phi\bigr)\me^{-2\Phi} \:.
+		\end{equation*}
+		The arrow stands for this step:
+		\begin{align*}
+			\delta\mathbf{R}&\to\bigl(-\mathbf{R}^{\mu\nu}+4\,\partial^{\mu}\Phi\partial^{\nu}\Phi-2\nabla^{\mu}\nabla^{\nu}\Phi\bigr)\delta G_{\mu\nu}-\bigl(4\,\partial_{\mu}\Phi\partial^{\mu}\Phi-2\nabla^{2}\Phi\bigr)\delta G \:,\\
 			4\,\delta(\partial_{\mu}\Phi\partial^{\mu}\Phi)&=-4\,\partial^{\mu}\Phi\partial^{\nu}\Phi\,\delta G_{\mu\nu}+8\,\partial^{\mu}\Phi\,\partial_{\mu}\delta\Phi\\
-			&\to-4\,\partial^{\mu}\Phi\partial^{\nu}\Phi\,\delta G_{\mu\nu}+\bigl(16\,\partial_{\mu}\Phi\partial^{\mu}\Phi-8\nabla^{2}\Phi\bigr)\delta\Phi \:,\\
-			-\frac{1}{12}\delta(H_{\mu\nu\lambda}H^{\mu\nu\lambda})&=\frac{1}{4}H^{\mu}{}_{\lambda\omega}H^{\nu\lambda\omega}\delta G_{\mu\nu}-\frac{1}{2}H^{\omega\mu\nu}\partial_{\omega}\delta B_{\mu\nu}\\
+			&\to-4\,\partial^{\mu}\Phi\partial^{\nu}\Phi\,\delta G_{\mu\nu}+\bigl(16\,\partial_{\mu}\Phi\partial^{\mu}\Phi-8\nabla^{2}\Phi\bigr)\delta\Phi \:.
+		\end{align*}
+		In $H_{\mu\nu\lambda}H^{\mu\nu\lambda}$ there are three inverse metrics, and the three terms of $\delta H_{\omega\mu\nu}$ in \eqref{3.7.8} contribute equally:
+		\begin{align*}
+			-\frac{1}{12}\delta(H_{\mu\nu\lambda}H^{\mu\nu\lambda})&=-\frac{1}{12}\bigl(-3H^{\mu}{}_{\lambda\omega}H^{\nu\lambda\omega}\delta G_{\mu\nu}+2H^{\omega\mu\nu}\,3\,\partial_{\omega}\delta B_{\mu\nu}\bigr)\\
 			&\to\frac{1}{4}H^{\mu}{}_{\lambda\omega}H^{\nu\lambda\omega}\delta G_{\mu\nu}+\Bigl(\frac{1}{2}\nabla_{\omega}H^{\omega\mu\nu}-\partial_{\omega}\Phi\,H^{\omega\mu\nu}\Bigr)\delta B_{\mu\nu} \:.
 		\end{align*}
 
-		\textit{Sum.} With \eqref{3.7.14}, the three lines add up to
-		\begin{equation*}
-			-\frac{1}{\alpha^{\prime}}\bigl(\delta G_{\mu\nu}\beta^{G\mu\nu}+\delta B_{\mu\nu}\beta^{B\mu\nu}\bigr)-\Bigl(2\delta\Phi-\frac{1}{2}\delta G\Bigr)\bigl(4\nabla^{2}\Phi-8\,\partial_{\mu}\Phi\partial^{\mu}\Phi\bigr) \:.
-		\end{equation*}
-		The last term combines with the variation of the volume factor, because
-		\begin{equation*}
-			\mathcal{L}+4\nabla^{2}\Phi-8\,\partial_{\mu}\Phi\partial^{\mu}\Phi=\frac{1}{\alpha^{\prime}}\bigl(\beta^{G\omega}_{\omega}-4\beta^{\Phi}\bigr) \:,
-		\end{equation*}
+		\textit{Sum.} We add these lines and compare with \eqref{3.7.14}:
+		\begin{align*}
+			\delta\mathcal{L}\to{}&\underbrace{\Bigl(-\mathbf{R}^{\mu\nu}+\mathcolor{red}{\cancel{4\,\partial^{\mu}\Phi\partial^{\nu}\Phi}}-2\nabla^{\mu}\nabla^{\nu}\Phi-\mathcolor{red}{\cancel{4\,\partial^{\mu}\Phi\partial^{\nu}\Phi}}+\frac{1}{4}H^{\mu}{}_{\lambda\omega}H^{\nu\lambda\omega}\Bigr)}_{-\beta^{G\mu\nu}/\alpha^{\prime}}\delta G_{\mu\nu}\\
+			&+\underbrace{\Bigl(\frac{1}{2}\nabla_{\omega}H^{\omega\mu\nu}-\partial_{\omega}\Phi\,H^{\omega\mu\nu}\Bigr)}_{-\beta^{B\mu\nu}/\alpha^{\prime}}\delta B_{\mu\nu}
+			-\Bigl(2\delta\Phi-\frac{1}{2}\delta G\Bigr)\bigl(4\nabla^{2}\Phi-8\,\partial_{\mu}\Phi\partial^{\mu}\Phi\bigr) \:.
+		\end{align*}
+		The last term has the same factor as the variation of the volume factor, which multiplies $\mathcal{L}$. Their sum contains
+		\begin{align*}
+			\mathcal{L}+4\nabla^{2}\Phi-8\,\partial_{\mu}\Phi\partial^{\mu}\Phi
+			&=-\frac{2(D-26)}{3\alpha^{\prime}}+\mathbf{R}-\frac{1}{12}H_{\mu\nu\lambda}H^{\mu\nu\lambda}+4\nabla^{2}\Phi-4\,\partial_{\mu}\Phi\partial^{\mu}\Phi\\
+			&=\underbrace{\mathbf{R}+2\nabla^{2}\Phi-\frac{1}{4}H_{\mu\nu\lambda}H^{\mu\nu\lambda}}_{\beta^{G\omega}_{\omega}/\alpha^{\prime}}\\
+			&\qquad\underbrace{-\frac{2(D-26)}{3\alpha^{\prime}}+2\nabla^{2}\Phi-4\,\partial_{\mu}\Phi\partial^{\mu}\Phi+\frac{1}{6}H_{\mu\nu\lambda}H^{\mu\nu\lambda}}_{-4\beta^{\Phi}/\alpha^{\prime}} \:,
+		\end{align*}
 		and with the factor $1/2\kappa_0^2$ the sum is
 		\begin{equation*}
 			\begin{aligned}\delta\mathbf{S}=-\frac{1}{2\kappa_0^2\alpha^{\prime}}\int\dif^Dx\,(-G)^{1/2}\me^{-2\Phi}\Bigl[&\delta G_{\mu\nu}\beta^{G\mu\nu}+\delta B_{\mu\nu}\beta^{B\mu\nu}\\&+\Bigl(2\delta\Phi-\frac{1}{2}G^{\mu\nu}\delta G_{\mu\nu}\Bigr)\bigl(\beta^{G\omega}_{\omega}-4\beta^{\Phi}\bigr)\Bigr] \:.\end{aligned}
@@ -2157,20 +2401,33 @@ which is a spacetime Weyl transformation. In two dimensions such a transformatio
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		\textit{Connection.} With $\tilde G_{\mu\nu}=e^{2\omega}G_{\mu\nu}$, and with indices on the right raised with $G^{\mu\nu}$, the connection changes by a tensor,
-		\begin{equation*}
-			\tilde\Gamma^\lambda_{\mu\nu}=\Gamma^\lambda_{\mu\nu}+C^\lambda_{\mu\nu}\:,\qquad
-			C^\lambda_{\mu\nu}=\delta^\lambda_\mu\partial_\nu\omega+\delta^\lambda_\nu\partial_\mu\omega-G_{\mu\nu}\partial^\lambda\omega\:,\qquad C^\lambda_{\lambda\mu}=D\,\partial_\mu\omega\:.
-		\end{equation*}
-
-		\textit{Ricci tensor.} Here $\nabla_\mu$ is the covariant derivative of $G_{\mu\nu}$, and $\mathbf{R}_{\mu\nu}=\partial_\lambda\Gamma^\lambda_{\mu\nu}-\partial_\nu\Gamma^\lambda_{\lambda\mu}+\Gamma^\lambda_{\lambda\sigma}\Gamma^\sigma_{\mu\nu}-\Gamma^\lambda_{\nu\sigma}\Gamma^\sigma_{\lambda\mu}$. In coordinates where $\Gamma^\lambda_{\mu\nu}=0$ at the point considered, the terms with $C$ are
+		\textit{Connection.} With $\tilde G_{\mu\nu}=e^{2\omega}G_{\mu\nu}$, and with indices on the right raised with $G^{\mu\nu}$, \eqref{3.3.17p} gives
 		\begin{align*}
-			\tilde{\mathbf{R}}_{\mu\nu}-\mathbf{R}_{\mu\nu}&=\nabla_\lambda C^\lambda_{\mu\nu}-\nabla_\nu C^\lambda_{\lambda\mu}+C^\lambda_{\lambda\sigma}C^\sigma_{\mu\nu}-C^\lambda_{\nu\sigma}C^\sigma_{\lambda\mu}\\
-			&\eqs{1}\bigl(2\nabla_\mu\partial_\nu\omega-G_{\mu\nu}\nabla^2\omega\bigr)-D\,\nabla_\mu\partial_\nu\omega\\
-			&\qquad+D\bigl(2\partial_\mu\omega\partial_\nu\omega-G_{\mu\nu}(\partial\omega)^2\bigr)-\bigl((D+2)\partial_\mu\omega\partial_\nu\omega-2G_{\mu\nu}(\partial\omega)^2\bigr)\\
-			&=-(D-2)\nabla_\mu\partial_\nu\omega-G_{\mu\nu}\nabla^2\omega+(D-2)\bigl[\partial_\mu\omega\partial_\nu\omega-G_{\mu\nu}(\partial\omega)^2\bigr]\:.
+			\tilde\Gamma^\lambda_{\mu\nu}&=\frac{1}{2}e^{-2\omega}G^{\lambda\sigma}\bigl[\partial_\mu(e^{2\omega}G_{\nu\sigma})+\partial_\nu(e^{2\omega}G_{\mu\sigma})-\partial_\sigma(e^{2\omega}G_{\mu\nu})\bigr]\\
+			&=\Gamma^\lambda_{\mu\nu}+\underbrace{G^{\lambda\sigma}\bigl[\partial_\mu\omega\,G_{\nu\sigma}+\partial_\nu\omega\,G_{\mu\sigma}-\partial_\sigma\omega\,G_{\mu\nu}\bigr]}_{C^\lambda_{\mu\nu}}\:,\\
+			C^\lambda_{\mu\nu}&=\delta^\lambda_\mu\partial_\nu\omega+\delta^\lambda_\nu\partial_\mu\omega-G_{\mu\nu}\partial^\lambda\omega\:,\qquad
+			C^\lambda_{\lambda\mu}=D\,\partial_\mu\omega+\partial_\mu\omega-\partial_\mu\omega=D\,\partial_\mu\omega\:.
 		\end{align*}
-		At (1), $C^\lambda_{\mu\nu}$ was inserted in the four terms in turn, with $(\partial\omega)^2=\partial_\sigma\omega\partial^\sigma\omega$.
+
+		\textit{Ricci tensor.} Here $\nabla_\mu$ is the covariant derivative of $G_{\mu\nu}$. We insert $\tilde\Gamma=\Gamma+C$ in \eqref{3.4.22p}. In coordinates where $\Gamma^\lambda_{\mu\nu}=0$ at the point considered, the terms with $C$ are
+		\begin{equation*}
+			\tilde{\mathbf{R}}_{\mu\nu}-\mathbf{R}_{\mu\nu}=\nabla_\lambda C^\lambda_{\mu\nu}-\nabla_\nu C^\lambda_{\lambda\mu}+C^\lambda_{\lambda\sigma}C^\sigma_{\mu\nu}-C^\lambda_{\nu\sigma}C^\sigma_{\lambda\mu}\:.
+		\end{equation*}
+		With $(\partial\omega)^2=\partial_\sigma\omega\partial^\sigma\omega$, the four terms are
+		\begin{align*}
+			\nabla_\lambda C^\lambda_{\mu\nu}&=2\nabla_\mu\partial_\nu\omega-G_{\mu\nu}\nabla^2\omega\:,\qquad
+			\nabla_\nu C^\lambda_{\lambda\mu}=D\,\nabla_\mu\partial_\nu\omega\:,\\
+			C^\lambda_{\lambda\sigma}C^\sigma_{\mu\nu}&=D\,\partial_\sigma\omega\,C^\sigma_{\mu\nu}=D\bigl(2\partial_\mu\omega\partial_\nu\omega-G_{\mu\nu}(\partial\omega)^2\bigr)\:,\\
+			C^\lambda_{\nu\sigma}C^\sigma_{\lambda\mu}&=\bigl(\delta^\lambda_\nu\partial_\sigma\omega+\delta^\lambda_\sigma\partial_\nu\omega-G_{\nu\sigma}\partial^\lambda\omega\bigr)\bigl(\delta^\sigma_\lambda\partial_\mu\omega+\delta^\sigma_\mu\partial_\lambda\omega-G_{\lambda\mu}\partial^\sigma\omega\bigr)\\
+			&=\underbrace{2\partial_\mu\omega\partial_\nu\omega-G_{\mu\nu}(\partial\omega)^2}_{\delta^\lambda_\nu\partial_\sigma\omega\,(\dots)}
+			+\underbrace{(D+1-1)\,\partial_\mu\omega\partial_\nu\omega}_{\delta^\lambda_\sigma\partial_\nu\omega\,(\dots)}
+			+\underbrace{(-1+1)\,\partial_\mu\omega\partial_\nu\omega-G_{\mu\nu}(\partial\omega)^2}_{-G_{\nu\sigma}\partial^\lambda\omega\,(\dots)}\\
+			&=(D+2)\partial_\mu\omega\partial_\nu\omega-2G_{\mu\nu}(\partial\omega)^2\:.
+		\end{align*}
+		Together,
+		\begin{equation*}
+			\tilde{\mathbf{R}}_{\mu\nu}-\mathbf{R}_{\mu\nu}=-(D-2)\nabla_\mu\partial_\nu\omega-G_{\mu\nu}\nabla^2\omega+(D-2)\bigl[\partial_\mu\omega\partial_\nu\omega-G_{\mu\nu}(\partial\omega)^2\bigr]\:.
+		\end{equation*}
 
 		\textit{Ricci scalar.} Contracting with $\tilde G^{\mu\nu}=e^{-2\omega}G^{\mu\nu}$,
 		\begin{align*}
@@ -2197,7 +2454,7 @@ which has vanishing expectation value. The action becomes
 \end{equation}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
-		\textit{Exponents.} From (\ref{3.7.24}), $\omega=-2\tilde\Phi/(D-2)$. With $G_{\mu\nu}=e^{-2\omega}\tilde G_{\mu\nu}$,
+		\textit{Exponents.} From (\ref{3.7.24}), $\omega=-2\tilde\Phi/(D-2)$. With $G_{\mu\nu}=e^{-2\omega}\tilde G_{\mu\nu}$ from \eqref{3.7.22},
 		\begin{equation*}
 			(-G)^{1/2}e^{-2\Phi}=e^{-2\Phi_0}\,e^{-D\omega-2\tilde\Phi}(-\tilde G)^{1/2}\:,
 		\end{equation*}
@@ -2212,7 +2469,7 @@ which has vanishing expectation value. The action becomes
 		\begin{equation*}
 			\mathbf{R}=e^{2\omega}\bigl[\tilde{\mathbf{R}}+2(D-1)\tilde\nabla^2\omega-(D-2)(D-1)\partial_\mu\omega\tilde\partial^\mu\omega\bigr]\:.
 		\end{equation*}
-		The second term appears in the action as $(-\tilde G)^{1/2}\,\tilde\nabla^2\omega$, which is a total derivative and drops out. The remaining terms are
+		The second term appears in the action as $(-\tilde G)^{1/2}\,\tilde\nabla^2\omega$, which is a total derivative and drops out by \eqref{3.2.3pp}. The remaining terms are
 		\begin{align*}
 			4\,\partial_\mu\tilde\Phi\tilde\partial^\mu\tilde\Phi-(D-2)(D-1)\frac{4}{(D-2)^2}\,\partial_\mu\tilde\Phi\tilde\partial^\mu\tilde\Phi
 			=-\frac{4}{D-2}\,\partial_\mu\tilde\Phi\tilde\partial^\mu\tilde\Phi\:.
