@@ -6,7 +6,7 @@
 \chapter{\texorpdfstring{Toroidal Compactification and $T$-duality}{8 Toroidal Compactification and $T$-duality}} \label{cha:8}
 The bosonic string needs $D=26$, but we see only four dimensions. If the others exist, they must have escaped observation, and the simplest reason would be that they are periodic and very small. Realistic compactifications of string theory are the subject of the last chapters of Polchinski's book. Here we examine the simplest ones, in which one or more dimensions are periodically identified.
 
-We begin with the same compactifications in field theory, where they appear in the Kaluza-Klein unification of gauge interactions and gravity. In string theory, several effects are added that exist only for strings: winding states, enhanced gauge symmetry, $T$-duality, and D-branes. We will also examine slightly more complex compactifications of this kind, namely orbifolds and orientifolds.
+We begin with the same compactifications in field theory, where they appear in the Kaluza-Klein unification of gauge interactions and gravity. There, each Killing vector of the compact space gives a gauge field, and a circle has only one. In string theory, several effects are added that exist only for strings: winding states, enhanced gauge symmetry, $T$-duality, and D-branes. Through the winding, a closed string on the circle has a second gauge field, and at one special radius it has six. We will also examine slightly more complex compactifications of this kind, namely orbifolds and orientifolds.
 
 \section{\texorpdfstring{Toroidal Compactification in Field Theory}{8.1 Toroidal Compactification in Field Theory}} \label{sec:8.1}
 
@@ -75,7 +75,7 @@ This form still allows $d$-dimensional reparameterizations $x^{\prime \mu}(x^{\n
 \begin{equation}
 	x^{\prime d}=x^{d}+\lambda(x^{\mu}) \:. \label{8.1.3}
 \end{equation}
-This is a translation along the circle by a distance that depends on the non-compact position. The combination of differentials in \eqref{8.1.2} becomes
+For constant $\lambda$ this is a translation along the circle. It is an isometry, because the metric \eqref{8.1.2} does not depend on $x^d$, and its Killing vector is $\partial_d$. If $\lambda$ depends on the non-compact position, the translation is no longer an isometry, and the combination of differentials in \eqref{8.1.2} becomes
 \begin{equation*}
 	\dif x^d+A_\mu\dif x^\mu=\dif x^{\prime d}+(A_\mu-\partial_\mu\lambda)\dif x^\mu \:.
 \end{equation*}
@@ -83,7 +83,7 @@ The metric therefore keeps its form with
 \begin{equation}
 	A_{\mu}^{\prime}=A_{\mu}-\partial_{\mu} \lambda \:, \label{8.1.4}
 \end{equation}
-so gauge transformations arise as part of the higher-dimensional coordinate group. This is the Kaluza-Klein mechanism. The gauge group is $U(1)$, because the translations of a circle are rotations by the angle $x^d/R$.
+so gauge transformations arise as part of the higher-dimensional coordinate group. This is the Kaluza-Klein mechanism: an isometry of the compact space becomes a gauge symmetry when its parameter depends on $x^\mu$. The gauge group is $U(1)$, because the translations of a circle are rotations by the angle $x^d/R$. Since $\partial_d$ is the only Killing vector of the circle, the metric gives a single gauge field.
 
 To see the effect of the $x^{d}$ dependence, we consider a massless scalar $\phi$ in $D$ dimensions. For simplicity, we take $G_{d d}=1$ and $G_{\mu d}=0$, so that there is no gauge field. The momentum in the periodic dimension is quantized, $p_{d}=n / R$, because the wave $\me^{\mi p_dx^d}$ must be single-valued, $\me^{2\pi\mi Rp_d}=1$. We expand $\phi$ in the complete set of these waves, the eigenfunctions of $\partial_d^2$ on the circle,
 \begin{equation}
@@ -1254,6 +1254,19 @@ This is a total derivative, but in a winding state its integral is not zero, bec
 \end{equation*}
 which is the action of a particle with the charge $wR/\alpha^\prime$ in the vector potential $B_{25,\mu}$. This is the first truly ``stringy'' physics that we meet in this compactification, since in field theory no state carries this charge.
 
+The gauge field $B_{\mu,25}$ does not come from a Killing vector, because the circle has only $\partial_{25}$, which gives the Kaluza-Klein vector. On the worldsheet, however, both charges are integrals of conserved currents. The current of the momentum \eqref{8.2.6} belongs to the symmetry $X^{25}\to X^{25}+\epsilon$ and is conserved by the equation of motion, while the current of the winding number \eqref{8.2.5} is conserved identically, because $\epsilon^{ab}$ is antisymmetric:
+\begin{equation*}
+	\text{momentum:}\quad \partial_a\bigl(\partial^aX^{25}\bigr)=0 \:,\qquad\qquad
+	\text{winding:}\quad \partial_a\bigl(\epsilon^{ab}\partial_bX^{25}\bigr)=0 \:.
+\end{equation*}
+In the coordinates $z$ and $\bar z$, their components are proportional to $(\partial X_L^{25},\bar\partial X_R^{25})$ and $(\partial X_L^{25},-\bar\partial X_R^{25})$. The two currents are thus combinations of $\partial X_L^{25}$ and $\bar\partial X_R^{25}$, which are conserved separately and have the charges $k_L^{25}$ and $k_R^{25}$.
+
+In the closed bosonic string, every such current gives a gauge field. A conserved current $j(z)$ of weight $(1,0)$ or $\tilde\jmath(\bar z)$ of weight $(0,1)$ gives the vertex operator of a massless vector,
+\begin{equation*}
+	:\mathrel{j\,\bar\partial X^\mu\me^{\mi k\cdot X}}: \:,\qquad :\mathrel{\partial X^\mu\,\tilde\jmath\,\me^{\mi k\cdot X}}: \:,\qquad k^2=0 \:,
+\end{equation*}
+because the product has the weights $(1,1)$ of a physical state. The gauge symmetry of the string therefore follows from the currents of the worldsheet theory. The isometry of the circle accounts for only one combination of them, the momentum current.
+
 We now check the gauge couplings with the three-point coupling of strings. The gauge boson vertex operators are
 \begin{equation}
 	\frac{2^{1 / 2} g_{\mathrm{c}, 25}}{\alpha^{\prime}}:\mathrel{(\partial X^{\mu} \bar{\partial} X^{25} \pm
@@ -1412,7 +1425,11 @@ To find the group here, we count the charges. It is convenient to use $\partial 
 \begin{equation*}
 	\tfrac12\alpha^{\prime1/2}k_L^{25}=\tfrac12(n+w) \:,\qquad \tfrac12\alpha^{\prime1/2}k_R^{25}=\tfrac12(n-w) \:.
 \end{equation*}
-The three vectors with $\bar\partial X^\mu$ have the first charge $+1,0,-1$ and the second charge $0$, as shown in Figure~\ref{fig:8.3b}(a). These are the values of $J_3$ for spin 1, and the gauge fields of $SU(2)$ form such a triplet. The gauge group is therefore $S U(2) \times S U(2)$. The three vectors that contain $\bar{\partial} X^{\mu}$ form one $S U(2)$, and the three with $\partial X^\mu$ form the other.
+The three vectors with $\bar\partial X^\mu$ have the first charge $+1,0,-1$ and the second charge $0$, as shown in Figure~\ref{fig:8.3b}(a). These are the values of $J_3$ for spin 1, and the gauge fields of $SU(2)$ form such a triplet. The gauge group is therefore $S U(2) \times S U(2)$. The three vectors that contain $\bar{\partial} X^{\mu}$ form one $S U(2)$, and the three with $\partial X^\mu$ form the other:
+\begin{equation*}
+	6=\underbrace{\;1\;}_{\mathclap{G_{\mu,25}}}+\underbrace{\;1\;}_{\mathclap{B_{\mu,25}}}\;+\;\underbrace{\;4\;}_{n=\pm w=\pm1}
+	=\underbrace{\;3\;}_{\mathclap{\bar\partial X^\mu}}+\underbrace{\;3\;}_{\mathclap{\partial X^\mu}} \:.
+\end{equation*}
 
 \begin{figure}[!htbp]
 	\begin{center}
@@ -1486,6 +1503,8 @@ which is called a current algebra, affine Lie algebra, or Kac-Moody algebra. The
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
+
+The isometries of the circle cannot explain this symmetry. At $R=\alpha^{\prime1/2}$ the circle still has the single Killing vector $\partial_{25}$, and the four vectors \eqref{8.3.11} carry winding number, so no theory of particles on the circle contains them. If all six gauge fields came from isometries, the compact space would have six Killing vectors. A space of dimension $m$ has at most $\frac12m(m+1)$ of them, so it would be at least three-dimensional, like the three-sphere with its rotations $SO(4)=(SU(2)\times SU(2))/\mathds Z_2$. The circle at $R=\alpha^{\prime1/2}$ is in fact the same worldsheet theory as the string on $S^3$ with one unit of flux of the field strength $H_{mnp}$, whose $SU(2)$ currents have the level $k=1$ and, by \eqref{11.5.36}, the central charge $c=3k/(k+2)=1$ of a single free boson.\footnote{Strings on $S^3$, the group manifold of $SU(2)$, are the subject of section 15.4 of Polchinski's book. With $k$ units of flux they have a left-moving and a right-moving $SU(2)$ current algebra of level $k$.} At the string scale, not even the dimension of the compact space is fixed by the theory.
 
 This $S U(2) \times S U(2)$ symmetry is the first sign that string theory sees spacetime geometry in a way that is completely different from field theory, where only a $U(1) \times U(1)$ symmetry is evident at any radius. The currents $j^{3}$ and $j^{1,2}$ have very different origins, as oscillator excitations and as winding-momentum excitations. Their expressions in terms of $X^{25}$ are also very different, but in their action on the string spectrum they are related to each other by symmetry. The extra vectors are massless because the energy of internal momentum and winding is canceled by the negative zero-point energy. This suggests that such states exist only in theories with tachyons, but Chapter~\hyperref[cha:11]{11} will show that this is not so.
 
@@ -1725,7 +1744,7 @@ This equivalence is called $T$-duality. That the limits $R \rightarrow 0$ and $R
 \begin{equation}
 	R_{\text{self-dual}}=R_{SU(2) \times SU(2)}=\alpha^{\prime 1/2} \:. \label{8.3.29}
 \end{equation}
-A radius is measured by the particles that move around the circle, whose masses are $n/R$. On a circle with $R\ll\alpha^{\prime1/2}$, the lightest particles are winding strings with the masses $wR/\alpha^\prime=w/R^\prime$. They have the interactions of momentum states on a circle of radius $R^\prime$, so every experiment with them finds the radius $R^\prime\gg\alpha^{\prime1/2}$. The smallest distance scale is therefore of the order of the string length. This phenomenon will appear repeatedly in string perturbation theory, but we will see that non-perturbatively there is structure at even shorter distances.
+A radius is measured by the particles that move around the circle, whose masses are $n/R$. For $R\gg\alpha^{\prime1/2}$ they are light, $1/R\ll\alpha^{\prime-1/2}$, and the winding strings are heavy, $R/\alpha^\prime\gg\alpha^{\prime-1/2}$, so the geometry of a circle is a good description. On a circle with $R\ll\alpha^{\prime1/2}$, the lightest particles are winding strings with the masses $wR/\alpha^\prime=w/R^\prime$. They have the interactions of momentum states on a circle of radius $R^\prime$, so every experiment with them finds the radius $R^\prime\gg\alpha^{\prime1/2}$. The smallest distance scale is therefore of the order of the string length. This phenomenon will appear repeatedly in string perturbation theory, but we will see that non-perturbatively there is structure at even shorter distances.
 
 In many applications of $T$-duality it is important that it acts non-trivially on the string dilaton $\Phi$. Consider the scattering amplitude of gravitons with neither winding nor compact momentum. These states are invariant under $T$-duality, so the amplitude must be invariant as well. It can be read from the low-energy action \eqref{8.1.9}, so the 25-dimensional coupling $\kappa_{25}$ must be invariant under duality. An observer at low energy measures only this coupling, and by \eqref{8.1.12} it depends on both $\kappa$ and $\rho$,
 \begin{equation*}
@@ -1744,7 +1763,7 @@ $T$-duality is a symmetry that relates different states (backgrounds) of a singl
 \begin{equation*}
 	(\tilde\jmath^1,\tilde\jmath^2,\tilde\jmath^3)\to(\tilde\jmath^1,-\tilde\jmath^2,-\tilde\jmath^3)\quad\Leftrightarrow\quad X_R^{25}\to-X_R^{25} \:,\qquad M_{33}\to-M_{33} \:.
 \end{equation*}
-On the worldsheet, it is the change \eqref{8.3.28} from $X^{25}$ to $X^{\prime25}$. In spacetime, it takes $R=\alpha^{\prime1/2}+\delta R$ to $\alpha^{\prime1/2}-\delta R$, which is $\alpha^\prime/R$ to first order in $\delta R$. Therefore, the $\mathds{Z}_{2}$ symmetry of duality is a small part of the $S U(2) \times S U(2)$ gauge symmetry.
+On the worldsheet, it is the change \eqref{8.3.28} from $X^{25}$ to $X^{\prime25}$. In spacetime, it takes $R=\alpha^{\prime1/2}+\delta R$ to $\alpha^{\prime1/2}-\delta R$, which is $\alpha^\prime/R$ to first order in $\delta R$. Therefore, the $\mathds{Z}_{2}$ symmetry of duality is a small part of the $S U(2) \times S U(2)$ gauge symmetry. The circles with the radii $R$ and $\alpha^\prime/R$ are thus related like two potentials $A_\mu$ and $A_\mu-\partial_\mu\lambda$. They are two descriptions of the same physics, so the radius of the space is not a property of the theory, which determines only the pair $R$ and $\alpha^\prime/R$.
 
 This further implies that duality is a symmetry not only of string perturbation theory, but also of the exact theory. If we have a massless gauge boson in the leading approximation, even a small explicit breaking of the symmetry would lead to inconsistency, because gauge invariance removes the unphysical polarizations of the vector. Spontaneous breaking is not a problem, and $T$-duality is indeed already spontaneously broken away from the self-dual radius.
 
@@ -1950,7 +1969,7 @@ where $e_{r}{}^{m} $ is the inverse frame. The mass-shell conditions become
 In the following, we use the coordinates $X^{r}$ in any discussion of vertex operators.
 
 \subsection*{Narain Compactification}
-There is a very elegant description of general toroidal compactifications. So far we have chosen a background and calculated the momenta $(k_L,k_R)$. We now ask which sets of momenta are consistent, without any reference to $G_{mn}$ and $B_{mn}$. Consider the vertex operator $\me^{\mi k_{L} \cdot X_{L}+\mi k_{R} \cdot X_{R}}$ of a winding state. For any given compactification, the momenta $(k_{r L}, k_{r R})$ form a lattice in the $2 k$-dimensional momentum space $\mathds{R}^{2 k}$. This means that they are all the linear combinations of $2 k$ independent basis vectors with integer coefficients. We work with the dimensionless momentum $l_{L, R}=k_{L, R}(\alpha^{\prime}/2)^{1 / 2}$ and call the corresponding lattice $\Gamma $.
+There is a very elegant description of general toroidal compactifications. So far we have chosen a background and calculated the momenta $(k_L,k_R)$. For the circle, however, the momenta show the physics more directly than the background does. The radii $R$ and $\alpha'/R$ have the same momenta up to the sign of $k_R$, \eqref{8.3.27}, and the additional gauge bosons at $R=\alpha'^{1/2}$, which no isometry explains, have the momenta $(\alpha'k_L^2,\alpha'k_R^2)=(4,0)$ and $(0,4)$. We therefore start from the momenta and ask which sets of them give a consistent theory, without any reference to $G_{mn}$ and $B_{mn}$. Consider the vertex operator $\me^{\mi k_{L} \cdot X_{L}+\mi k_{R} \cdot X_{R}}$ of a winding state. For any given compactification, the momenta $(k_{r L}, k_{r R})$ form a lattice in the $2 k$-dimensional momentum space $\mathds{R}^{2 k}$. This means that they are all the linear combinations of $2 k$ independent basis vectors with integer coefficients. We work with the dimensionless momentum $l_{L, R}=k_{L, R}(\alpha^{\prime}/2)^{1 / 2}$ and call the corresponding lattice $\Gamma $.
 
 For one circle, the lattice can be drawn. With $r=R(2/\alpha')^{1/2}$, the momenta \eqref{8.2.7} are
 \begin{equation*}
