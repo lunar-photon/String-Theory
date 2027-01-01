@@ -324,28 +324,61 @@ On the worldsheet Dirichlet boundary conditions break translational invariance e
 	P^\mu\lvert x^9\rangle&=0 \:,\qquad \mu=1,\dots,8 &&\text{(unbroken)}\\*
 	\me^{-\mi P^9a}\lvert x^9\rangle&=\lvert x^9+a\rangle &&\text{(another state, same energy: broken)}
 \end{align*}
-The energy stays the same for the same reason that levels are degenerate in quantum mechanics, where ladder operators such as $B=L_\pm$ commute with $H$ but not with the operator $C=L_z$ that labels the states:
+The energy stays the same for the same reason that levels are degenerate in quantum mechanics. In the hydrogen atom without spin, $H=\mathbf p^2/2-1/r$ with lengths in units of the Bohr radius, a state carries an energy $E$ and the labels $l$ and $m$. The ladder operators $L_\pm=L_x\pm\mi L_y$ commute with $H$ but not with $L_z$,
 \begin{equation*}
-	[H,B]=0\:,\quad[B,C]\neq0\::\qquad B\lvert E,c\rangle=\underbrace{\sum_{c'}b_{c'}\lvert E,c'\rangle}_{\mathclap{\text{same energy, $c$ can change}}} \:.
+	[H,L_\pm]=0\:,\qquad[L_z,L_\pm]=\pm L_\pm \:,
 \end{equation*}
-For the D8-brane $C$ is the position operator $\hat x^9$ of the brane as a whole, with the eigenvalue $x^9$:
+and acting with them on a state of energy $E$ and $L_z=m$ gives
+\begin{align*}
+	H\,L_\pm\lvert E,m\rangle&=L_\pm H\lvert E,m\rangle=E\,L_\pm\lvert E,m\rangle &&\text{(same energy)}\\*
+	L_z\,L_\pm\lvert E,m\rangle&=(L_\pm L_z\pm L_\pm)\lvert E,m\rangle=(m\pm1)\,L_\pm\lvert E,m\rangle &&\text{($m\to m\pm1$)}
+\end{align*}
+The three $2p$ states therefore have one energy. The $2s$ state has it as well, but $L_\pm$ do not lead from $2s$ to $2p$, since $[\mathbf L^2,L_\pm]=0$ keeps $l$, and $\mathbf L\lvert2s\rangle=0$. The $1/r$ potential, however, has a second conserved vector, the Runge--Lenz vector $\mathbf A$, which classically points along the major axis of an ellipse that does not precess. With $\hat{\mathbf r}=\mathbf r/r$ it satisfies
+\begin{gather*}
+	\mathbf A=\tfrac12\,(\mathbf p\times\mathbf L-\mathbf L\times\mathbf p)-\hat{\mathbf r}=\mathbf p\times\mathbf L-\mi\mathbf p-\hat{\mathbf r} \:,\\*
+	[H,\mathbf A]=0\:,\qquad[\mathbf L^2,\mathbf A]\neq0 \:,
+\end{gather*}
+so it can change $l$. On a wave function $\psi(r)$ we have
+\begin{equation*}
+	\mathbf A\psi=\mathbf p\times\underbrace{\mathbf L\psi}_{\mathclap{=0}}-\underbrace{\mi\mathbf p\psi}_{\mathclap{=\,\hat{\mathbf r}\,\psi'}}-\hat{\mathbf r}\,\psi=-\hat{\mathbf r}\,(\psi'+\psi) \:.
+\end{equation*}
+For $\psi_{2s}=(1-r/2)\,\me^{-r/2}$, with the normalization left out, this is
+\begin{equation*}
+	\mathbf A\psi_{2s}=-\hat{\mathbf r}\,\Bigl[\Bigl(\frac r4-1\Bigr)+\Bigl(1-\frac r2\Bigr)\Bigr]\me^{-r/2}=\underbrace{\tfrac14\,\mathbf r\,\me^{-r/2}}_{\mathclap{\text{the three $2p$ orbitals}}} \:.
+\end{equation*}
+Because $\mathbf A$ commutes with $H$, these $2p$ orbitals have the energy of $2s$. In the ground state $\psi_{1s}=\me^{-r}$, on the other hand, $\mathbf L\psi_{1s}=0$ and
+\begin{equation*}
+	\mathbf A\psi_{1s}=-\hat{\mathbf r}\,\bigl(\mathcolor{red}{\cancel{-\me^{-r}}}+\mathcolor{red}{\cancel{\me^{-r}}}\bigr)=0 \:,
+\end{equation*}
+so the lowest level of hydrogen is a single state.
+
+For the D8-brane the label is the eigenvalue $x^9$ of the position operator $\hat x^9$ of the brane as a whole. It is conserved only for an infinitely heavy brane,
+\begin{equation*}
+	[H,\hat x^9]=\Bigl[\frac{(P^9)^2}{2M},\hat x^9\Bigr]=-\frac{\mi}{M}\,P^9\;\xrightarrow{\ M\to\infty\ }\;0 \:,
+\end{equation*}
+and then $\lvert x^9\rangle$ is an energy eigenstate, $H\lvert x^9\rangle=E\lvert x^9\rangle$. The translation $\me^{-\mi P^9a}$ takes the place of $L_\pm$, as it commutes with $H$ but not with $\hat x^9$,
+\begin{equation*}
+	[H,\me^{-\mi P^9a}]=0\:,\qquad[\hat x^9,\me^{-\mi P^9a}]=a\,\me^{-\mi P^9a} \:,
+\end{equation*}
+so that
+\begin{align*}
+	H\,\me^{-\mi P^9a}\lvert x^9\rangle&=\me^{-\mi P^9a}H\lvert x^9\rangle=E\,\me^{-\mi P^9a}\lvert x^9\rangle &&\text{(same energy)}\\*
+	\hat x^9\,\me^{-\mi P^9a}\lvert x^9\rangle&=(\me^{-\mi P^9a}\hat x^9+a\,\me^{-\mi P^9a})\lvert x^9\rangle=(x^9+a)\,\me^{-\mi P^9a}\lvert x^9\rangle &&\text{($x^9\to x^9+a$)}
+\end{align*}
+The three operators compare as follows:
 \begin{center}
 	\renewcommand{\arraystretch}{1.4}
-	\begin{tabular}{llll}
+	\begin{tabular}{lllll}
 		\hline\hline
-		System & $C$, its label & $B$ & What $B$ does\\
+		System & Operator & Changes & Effect & On the lowest state\\
 		\hline
-		Central potential & $L_z$,\quad $m$ & $L_\pm$ & $m\to m\pm1$\\
-		Hydrogen atom & $\mathbf L^2$,\quad $l$ & Runge--Lenz vector $\mathbf A$ & $l\to l\pm1$\\
-		D8-brane & $\hat x^9$,\quad $x^9$ & $\me^{-\mi P^9a}$ & $x^9\to x^9+a$\\
+		Hydrogen atom & $L_\pm$ & $L_z$ & $m\to m\pm1$ & $L_\pm\lvert1s\rangle=0$\\
+		Hydrogen atom & $\mathbf A$ & $\mathbf L^2$ & $2s\to2p$ & $\mathbf A\lvert1s\rangle=0$\\
+		D8-brane & $\me^{-\mi P^9a}$ & $\hat x^9$ & $x^9\to x^9+a$ & $\me^{-\mi P^9a}\lvert x^9\rangle=\lvert x^9+a\rangle$\\
 		\hline\hline
 	\end{tabular}
 \end{center}
-The label $x^9$, however, is conserved only for an infinitely heavy brane:
-\begin{equation*}
-	[H,\hat x^9]=\Bigl[\frac{(P^9)^2}{2M},\hat x^9\Bigr]=-\frac{\mi}{M}\,P^9\;\xrightarrow{\ M\to\infty\ }\;0 \:.
-\end{equation*}
-Spontaneous breaking also needs more than degeneracy, since in hydrogen $\mathbf L\lvert1s\rangle=0$ and $\mathbf A\lvert1s\rangle=0$, and only the excited levels are degenerate. For the D8-brane the lowest state is itself one of the degenerate ones, and because moving an infinite brane would take infinite momentum, these states do not turn into each other.
+Spontaneous breaking needs more than degenerate levels, namely a degenerate lowest state. In hydrogen only the excited levels are degenerate, while for the D8-brane the state that is moved is itself the lowest one. Because moving an infinite brane would take infinite momentum, these degenerate states do not turn into each other.
 (The position of the D-brane labels a state. If it were instead a fixed parameter in the Hamiltonian, the breaking of translation invariance would be explicit.)\footnote{The Mermin--Wagner--Coleman theorem of quantum field theory gives the infinite set of degenerate states when the D-brane has at least two noncompact directions. If it has only one or none, quantum fluctuations drive it into a single translationally invariant state, and in perturbation theory we see this as IR divergences. Fluctuations have a weaker effect on a spontaneously broken supersymmetry, which can be broken even by a zero-dimensional object.} A spontaneously broken symmetry has subtler consequences than an unbroken one: where the conservation law seems to fail, the violation is related to the amplitude for emitting a Goldstone boson of long wavelength. For any extended object, and so for the D-brane, these Goldstone bosons are the collective coordinates of its motion (Figure~\ref{fig:13.2b}). We can check this directly. The momentum that passes from the closed strings to the D-brane is given by the current integrated along the boundary of the worldsheet:
 \begin{equation}
 	\frac{1}{2\pi\alpha'}\int_{\del\mathcal{M}}\dif s\:\del_n X'^9 \:, \label{13.2.3}
