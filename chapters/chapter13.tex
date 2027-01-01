@@ -412,12 +412,17 @@ by \eqref{8.7.1b}. On the half-plane the normal is the $y$-direction, and the mo
 \end{tcolorbox}
 \noindent So an open string of zero momentum on the D-brane is the same as a D-brane at a neighbouring position, one of the degenerate states. What appears as a loss of momentum of the closed strings is the amplitude for emitting this Goldstone mode.
 
-These open strings are the quanta of an oscillator for the position of the whole brane, whose frequency $\omega>0$ we may choose, since the brane has no potential:
+These open strings are the quanta of the field $X'^9(\xi)$ on the brane, and to quadratic order the action \eqref{13.3.14} of section~\hyperref[sec:13.3]{13.3} gives
+\begin{equation*}
+	S=\frac{\tau_p}2\int\dif^{p+1}\xi\,\bigl[(\partial_0X'^9)^2-(\nabla X'^9)^2\bigr] \:,\qquad P^9=\tau_p\int\dif^p\xi\,\partial_0X'^9 \:.
+\end{equation*}
+A wave $\me^{\mi k\cdot\xi}$ along the brane oscillates with the frequency $\lvert k\rvert$, which is the energy of an open string of momentum $k$, and $P^9$ is the momentum of the wave with $k=0$, the motion of the whole brane with the mass $M=\tau_pV_p$.
+The brane has no potential, so this wave is a free particle with $H=(P^9)^2/2M$, and we can describe its position by an oscillator with the frequency $\omega=\lvert k\rvert$ of an open string of the smallest momentum, $\lvert k\rvert\sim V_p^{-1/p}$, which goes to zero as the volume grows:
 \begin{align*}
 	\hat x^9&=x^9+\frac{b+b^\dagger}{\sqrt{2M\omega}} \:,&\qquad P^9&=-\mi\sqrt{\frac{M\omega}2}\,\bigl(b-b^\dagger\bigr) \:,\\*
 	N_b&=b^\dagger b \:,&\qquad N_b\lvert x^9\rangle&=0 \:.
 \end{align*}
-The state $\lvert x^9\rangle$, now with $b\lvert x^9\rangle=0$, has the spread $\langle(\hat x^9-x^9)^2\rangle=1/2M\omega$, which vanishes for $M\to\infty$, so it is the brane at $x^9$, and on it
+The state $\lvert x^9\rangle$, now with $b\lvert x^9\rangle=0$, has the spread $\langle(\hat x^9-x^9)^2\rangle=1/2M\omega$. Although $\omega\to0$, the spread vanishes for $p\geq2$, since $M\omega\sim\tau_pV_p^{1-1/p}\to\infty$. The state is therefore the brane at $x^9$, and on it
 \begin{align*}
 	[P^9,H]&=0 \:,\qquad[P^9,N_b]=-\mi\sqrt{\frac{M\omega}2}\,\bigl(b+b^\dagger\bigr)\neq0 \:,\\*
 	P^9\lvert x^9\rangle&=\mi\sqrt{\frac{M\omega}2}\underbrace{b^\dagger\lvert x^9\rangle}_{\mathclap{\text{one open string of zero momentum}}} \:.
@@ -450,9 +455,59 @@ The generator therefore commutes with $H$ but not with the number $N_b$ of these
 \end{figure}
 
 Supersymmetry works in the same way. By analogy we conclude that the 16 supersymmetries besides the conserved ones \eqref{13.2.2}, which the open string boundary conditions break explicitly on the worldsheet, are broken spontaneously by the D-brane in spacetime.
-All 32 commute with $H$. A supercharge turns a boson into a fermion, so $Q\lvert x^9\rangle$ is never a nonzero number times $\lvert x^9\rangle$:
+All 32 commute with $H$. A supercharge turns a boson into a fermion, so $Q\lvert x^9\rangle$ is never a nonzero number times $\lvert x^9\rangle$, and it remains to see whether it vanishes. The boundary of the worldsheet decides this. As for the cylinder of section~\hyperref[sec:7.4]{7.4}, we take the boundary at a fixed worldsheet time, on the circle $\lvert z\rvert=1$ with the worldsheet at $\lvert z\rvert>1$. A boundary condition there is a condition on the state $\lvert B\rangle$ in which the closed string appears. The boundary state $\lvert B\rangle$ is the closed string that the brane $\lvert x^9\rangle$ emits, as the Coulomb field is what a charge emits. A charge of the symmetry acts on $\lvert B\rangle$ by the contour integral \eqref{13.2.1p} along the circle. With the momentum currents $j^\mu=\frac{\mi}{\alpha'}\del X'^\mu$ and $\tilde j^\mu=\frac{\mi}{\alpha'}\bar\del X'^\mu$, the D8-brane imposes on the circle
+\begin{equation*}
+	\dif z\,j^\mu\lvert B\rangle=\dif\bar z\,\tilde j^\mu\lvert B\rangle\quad(\mu\neq9)\:,\qquad
+	\dif z\,j^9\lvert B\rangle=-\dif\bar z\,\tilde j^9\lvert B\rangle\:,\qquad
+	\dif z\,V'_\alpha\lvert B\rangle=\dif\bar z\,(\beta_9\tilde V')_\alpha\lvert B\rangle \:.
+\end{equation*}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		The map $z=(1-\mi u)/(1+\mi u)$ takes the upper half-plane of $u$ to $\lvert z\rvert>1$ and the real axis to the circle. The currents have the weights $(1,0)$ and $(0,1)$, so
+		\begin{equation*}
+			\dif z\,j^\mu(z)=\dif u\,j^\mu(u) \:,\qquad \dif\bar z\,\tilde j^\mu(\bar z)=\dif\bar u\,\tilde j^\mu(\bar u) \:,
+		\end{equation*}
+		and the same holds for $V'_\alpha$ and $\tilde V'_\alpha$, which have the same weights. With $u=x+\mi y$ we have $\partial=\frac12(\partial_x-\mi\partial_y)$ and $\bar\partial=\frac12(\partial_x+\mi\partial_y)$, and the boundary conditions on the real axis give
+		\begin{align*}
+			\bigl(j^\mu-\tilde j^\mu\bigr)\lvert B\rangle&=\frac{\mi}{\alpha'}\bigl(\partial-\bar\partial\bigr)X'^\mu\lvert B\rangle=\frac1{\alpha'}\,\partial_yX'^\mu\lvert B\rangle=0 \:, \tag{Neumann: free end, $\mu\neq9$}\\
+			\bigl(j^9+\tilde j^9\bigr)\lvert B\rangle&=\frac{\mi}{\alpha'}\bigl(\partial+\bar\partial\bigr)X'^9\lvert B\rangle=\frac{\mi}{\alpha'}\,\partial_xX'^9\lvert B\rangle=0 \:. \tag{Dirichlet: $X'^9=x^9$ fixed}
+		\end{align*}
+		There also $V'_\alpha\lvert B\rangle=(\beta_9\tilde V')_\alpha\lvert B\rangle$ and $\dif u=\dif\bar u$. Hence
+		\begin{align*}
+			\dif z\,j^\mu\lvert B\rangle&=\dif u\,j^\mu\lvert B\rangle=\dif\bar u\,\tilde j^\mu\lvert B\rangle=\dif\bar z\,\tilde j^\mu\lvert B\rangle \qquad(\mu\neq9)\:,\\
+			\dif z\,j^9\lvert B\rangle&=\dif u\,j^9\lvert B\rangle=-\dif\bar u\,\tilde j^9\lvert B\rangle=-\dif\bar z\,\tilde j^9\lvert B\rangle \:,\\
+			\dif z\,V'_\alpha\lvert B\rangle&=\dif u\,V'_\alpha\lvert B\rangle=\dif\bar u\,(\beta_9\tilde V')_\alpha\lvert B\rangle=\dif\bar z\,(\beta_9\tilde V')_\alpha\lvert B\rangle \:. \qedhere
+		\end{align*}
+	\end{proof}
+\end{tcolorbox}
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics{figure/fig_13_2t.pdf}\\
+		\caption{The tube is the worldsheet at $\lvert z\rvert\geq1$, and each cross-section is the closed string at one time $r=\lvert z\rvert$. The boundary conditions of the D8-brane hold at $r=1$ (heavy loop). Along the brane $\del_rX'^\mu\lvert B\rangle=0$, so $P^\mu\lvert B\rangle=0$ for $\mu\neq9$. Along $x^9$ we have $\del_rX'^9\lvert B\rangle\neq0$, and $P^9\lvert B\rangle\neq0$. The red arrow marks only the direction, since $\lvert B\rangle$ contains every $k^9$, positive and negative.}\label{fig:13.2t}
+	\end{center}
+\end{figure}
+
+\noindent We take the momentum first (Figure~\ref{fig:13.2t}). On $z=\me^{\mi\sigma}$, with $r=\lvert z\rvert$, the integrand of \eqref{13.2.1p} is
+\begin{equation*}
+	\frac1{2\pi\mi}\bigl(\dif z\,j^\mu-\dif\bar z\,\tilde j^\mu\bigr)=\frac{\mi}{2\pi\alpha'}\dif\sigma\,\bigl(z\del+\bar z\bar\del\bigr)X'^\mu=\frac{\mi}{2\pi\alpha'}\dif\sigma\,\del_rX'^\mu \:.
+\end{equation*}
+The radius is the time, so this is the momentum density of the closed string, as in section~\hyperref[sec:7.4]{7.4}. By the relations above, $\del_rX'^\mu(\sigma)\lvert B\rangle=0$ for $\mu\neq9$ at every $\sigma$, which is the condition \eqref{7.4.12} for all $n$. The momentum is therefore
 \begin{align*}
-	(Q'+\beta_9\tilde Q')_\alpha\lvert x^9\rangle&=0 &&\text{(unbroken)}\\
+	P^\mu\lvert B\rangle&=\frac1{2\pi\mi}\oint\bigl(\dif z\,j^\mu-\dif\bar z\,\tilde j^\mu\bigr)\lvert B\rangle=0 \qquad(\mu\neq9)\:,\\
+	P^9\lvert B\rangle&=\frac1{2\pi\mi}\oint\bigl(\dif z\,j^9-\dif\bar z\,\tilde j^9\bigr)\lvert B\rangle=\frac1{\pi\mi}\oint\dif z\,j^9\,\lvert B\rangle \:.
+\end{align*}
+The second line is $\mi$ times the integral \eqref{13.2.3} on $\lvert B\rangle$, and it does not vanish: the position of the brane is fixed, so its momentum is not. On a closed string state of momentum $k$ the integral \eqref{13.2.1p} gives $k^\mu$. With $\lvert k\rangle$ the part of $\lvert B\rangle$ that has $k^9=k$,
+\begin{equation*}
+	\lvert B\rangle\propto\int\dif k\,\me^{-\mi kx^9}\lvert k\rangle \:,\qquad P^9\lvert B\rangle=\mi\,\frac{\partial}{\partial x^9}\lvert B\rangle\neq0 \:.
+\end{equation*}
+For the supercharges too, the first integrand vanishes at every point of the circle, and in the second the two terms add:
+\begin{align*}
+	(Q'+\beta_9\tilde Q')_\alpha\lvert B\rangle&=\frac1{2\pi\mi}\oint\bigl(\dif z\,V'_\alpha-\dif\bar z\,(\beta_9\tilde V')_\alpha\bigr)\lvert B\rangle=0 \:,\\
+	(Q'-\beta_9\tilde Q')_\alpha\lvert B\rangle&=\frac1{2\pi\mi}\oint\bigl(\dif z\,V'_\alpha+\dif\bar z\,(\beta_9\tilde V')_\alpha\bigr)\lvert B\rangle=\frac1{\pi\mi}\oint\dif z\,V'_\alpha\,\lvert B\rangle \:.
+\end{align*}
+To lowest order in $g$ the closed strings see the brane only through $\lvert B\rangle$, so a charge that annihilates $\lvert B\rangle$ leaves the brane unchanged:
+\begin{align*}
+	(Q'+\beta_9\tilde Q')_\alpha\lvert x^9\rangle&=0 &&\text{(unbroken)}\tag{13.2.3$''$}\label{13.2.3pp}\\
 	(Q'-\beta_9\tilde Q')_\alpha\lvert x^9\rangle&\neq0 &&\text{(another state, same energy: broken)}
 \end{align*}
 For a brane of finite mass, such as a D0-brane or a wrapped D-brane, the 16 broken Hermitian supercharges form 8 raising and 8 lowering operators. They give
@@ -460,7 +515,7 @@ $2^8=256$ states of equal mass, an ultrashort multiplet (section~\hyperref[sec:1
 \begin{equation}
 	\int_{\del\mathcal{M}}\dif s\:V_\alpha' = -\int_{\del\mathcal{M}}\dif s\:(\beta_9\tilde{V}')_\alpha \:, \label{13.2.4}
 \end{equation}
-and these are precisely vertex operators for the open string fermion in the spectrum \eqref{13.2.1}, $u^\alpha V'_\alpha\,\me^{\mi k\cdot X}$ in the $-\frac12$ picture with $k=0$. The Dirac equation $k_\mu\Gamma^\mu u=0$ then allows any spinor $u$. That fermion is therefore the Goldstone state of a spontaneously broken supersymmetry, a goldstino. The minus sign in the integral \eqref{13.2.4} belongs to a boundary along the time $\sigma^2$ of the open string, where $w=\sigma^1+\mi\sigma^2$ and $\dif w=-\dif\bar w=\mi\,\dif s$. On the real axis of the half-plane $\dif z=\dif\bar z$ and $V'_\alpha=(\beta_9\tilde V')_\alpha$, and the weights, $V'_w\dif w=V'_z\dif z$ and $\tilde V'_{\bar w}\dif\bar w=\tilde V'_{\bar z}\dif\bar z$, turn this into $V'_w=-(\beta_9\tilde V')_{\bar w}$. On the half-plane the 16 broken supersymmetries change an amplitude by
+and these are precisely vertex operators for the open string fermion in the spectrum \eqref{13.2.1}, $u^\alpha V'_\alpha\,\me^{\mi k\cdot X}$ in the $-\frac12$ picture with $k=0$. The Dirac equation $k_\mu\Gamma^\mu u=0$ then allows any spinor $u$. That fermion is therefore the Goldstone state of a spontaneously broken supersymmetry, a goldstino. The minus sign in the integral \eqref{13.2.4} belongs to a boundary along the time $\sigma^2$ of the open string, where $w=\sigma^1+\mi\sigma^2$ and $\dif w=-\dif\bar w=\mi\,\dif s$. As on the circle, the weights give $\dif w\,V'_w=\dif\bar w\,(\beta_9\tilde V')_{\bar w}$ along this boundary, and so $V'_w=-(\beta_9\tilde V')_{\bar w}$. On the half-plane the same two terms add, and the 16 broken supersymmetries change an amplitude by
 \begin{equation*}
 	\sum_{i=1}^n\bigl\langle\mathscr V_1\cdots\delta\mathscr V_i\cdots\mathscr V_n\bigr\rangle
 	=\frac1{\pi\mi}\int_{-\infty}^\infty\dif x\,\bigl\langle\epsilon^\alpha V'_\alpha(x)\,\mathscr V_1\cdots\mathscr V_n\bigr\rangle
@@ -723,7 +778,7 @@ which goes to infinity as $\phi\to\pi/2$, where the D0-brane is reached.
 
 The states we get from T-duality always have 16 D-branes, but we now know the reason: in a compact space the R--R flux is conserved, which gives the charge \eqref{13.2.8p}. If the space is noncompact the flux can escape to infinity, and then there should be no restriction on the number of D-branes. D9-branes are the exception. They have no transverse direction for the flux, so an orientifold 9-plane must cancel their charge, $\mu_{\rm O}=-16\mu_9$ by \eqref{13.2.8p} with $k=0$.
 
-From the Type I theory we can therefore reach states that look like Type IIA with any set of even D$p$-branes, or like Type IIB with any set of odd D$p$-branes. An ordinary Type II theory is different as a starting point, since T-duality never produces open strings or D-branes from it. Could there then be another Type II theory, one that does not allow D-branes? This is unlikely. All that we know suggests that the theory is unique, which leaves no room for such alternatives. Chapter~\hyperref[cha:14]{14} will also show that the theory is much more elegant and symmetric when D-branes are included.
+From the Type I theory we can therefore reach states that look like Type IIA with D$p$-branes of various even $p$, or like Type IIB with D$p$-branes of various odd $p$. An ordinary Type II theory is different as a starting point, since T-duality never produces open strings or D-branes from it. Could there then be another Type II theory, one that does not allow D-branes? This is unlikely. All that we know suggests that the theory is unique, which leaves no room for such alternatives. Chapter~\hyperref[cha:14]{14} will also show that the theory is much more elegant and symmetric when D-branes are included.
 
 So there is a single theory. The three theories of chapter~\hyperref[cha:10]{10} are states of it:
 \begin{center}
@@ -833,7 +888,7 @@ which holds up to an overall sign that a redefinition of $\tilde{Q}$ can absorb.
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
-\noindent With this relation, $Q + \beta_\perp\tilde{Q}$ has zero anticommutator with every supercharge in this state, and this is what the BPS property demands. For a brane of energy $E$ and with $Z=\tau_pQ^{\rm R}_{1\cdots p}$, the two halves $Q_\pm=Q\pm\beta_\perp\tilde Q$ of the supercharges satisfy
+\noindent With this relation, $Q + \beta_\perp\tilde{Q}$ has zero anticommutator with every supercharge in a state of energy $E=-cZ$, with $Z=\tau_pQ^{\rm R}_{1\cdots p}$, and this is what the BPS property demands. For any energy $E$, the two halves $Q_\pm=Q\pm\beta_\perp\tilde Q$ of the supercharges satisfy
 \begin{equation*}
 	\{Q_{\pm\alpha},Q^\dagger_{\pm\beta}\}=4\,(E\pm cZ)\,\delta_{\alpha\beta} \:.
 \end{equation*}
@@ -857,11 +912,27 @@ which holds up to an overall sign that a redefinition of $\tilde{Q}$ can absorb.
 \begin{equation*}
 	4\,(E\pm cZ)=\lVert Q_{\pm\alpha}^\dagger\lvert\psi\rangle\rVert^2+\lVert Q_{\pm\alpha}\lvert\psi\rangle\rVert^2\geq0 \:.
 \end{equation*}
-For a brane of volume $V_p$ the charge is $\lvert Q^{\rm R}_{1\cdots p}\rvert=V_p$, one per unit volume, and the two signs give the BPS bound
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.98\textwidth]{figure/fig_13_2q.pdf}\\
+		\caption{The algebra allows $E\geq\lvert Z\rvert$ (shaded wedge). On the edge $E=-cZ$ the $Q_{+\alpha}$ annihilate the state, a D-brane, and on the edge $E=+cZ$ the $Q_{-\alpha}$ do, an anti-D-brane. Inside the wedge no supercharge annihilates the state.}\label{fig:13.2q}
+	\end{center}
+\end{figure}
+
+For a brane of volume $V_p$ the charge is $\lvert Q^{\rm R}_{1\cdots p}\rvert=V_p$, one per unit volume, and the two signs give the BPS bound (Figure~\ref{fig:13.2q})
 \begin{equation*}
 	E\geq\lvert Z\rvert=\tau_pV_p \:.
 \end{equation*}
-The energy of a brane at rest is its tension times its volume, so the D-brane is on the bound, with a mass equal to its charge $\lvert Z\rvert$. For $Z=-cE$ the 16 charges $Q_+$ annihilate it, and they are the supersymmetries \eqref{13.2.5}, which we found from the boundary conditions on the worldsheet. Each of them contains a left- and a right-moving part, whereas the F-string with the algebra \eqref{13.2.9p} leaves charges of each side unbroken separately. None of the 16 charges $Q_-$ annihilates the brane, since $\{Q_-,Q_-^\dagger\}=8E$. For $Z=+cE$ the two halves are exchanged, and the state is the anti-D-brane. (The supercharges in equation \eqref{13.2.5} had primes because we were using the T-dual description of the original Type I theory. The algebra \eqref{13.2.9} is meant for any state with D-branes, whether or not T-duality produces it, so we have dropped the primes.)
+The algebra gives only this inequality. That a D-brane lies on the bound follows from the boundary condition. We found in the relation \eqref{13.2.3pp} that $Q'+\beta_9\tilde Q'$ annihilates the brane, and the argument used only the condition $V'=\beta_9\tilde V'$ at the boundary. With $V'=\beta_\perp\tilde V'$ it shows in the same way that the supersymmetries \eqref{13.2.5}, now $Q_+$, annihilate every D$p$-brane. These are Hermitian, so both norms vanish on the brane,
+\begin{equation*}
+	4\,(E+cZ)=\lVert Q_{+\alpha}^\dagger\lvert\psi\rangle\rVert^2+\lVert Q_{+\alpha}\lvert\psi\rangle\rVert^2=0\quad\Longrightarrow\quad E=-cZ=\lvert Z\rvert \:,
+\end{equation*}
+and the mass of a D-brane is equal to its charge $\lvert Z\rvert$. This also shows that the term \eqref{13.2.9c} must be in the algebra, since without it $\{Q_{+\alpha},Q^\dagger_{+\alpha}\}$ would be $4E>0$. Its matrix follows because the anticommutator of $Q_+$ with $\tilde Q^\dagger$ vanishes on the brane as well:
+\begin{equation*}
+	0=\bigl\langle\{Q_{+\alpha},\tilde Q^\dagger_\beta\}\bigr\rangle=\bigl\langle\{Q_\alpha,\tilde Q^\dagger_\beta\}\bigr\rangle+(\beta_\perp)_{\alpha\gamma}\underbrace{\bigl\langle\{\tilde Q_\gamma,\tilde Q^\dagger_\beta\}\bigr\rangle}_{2E\,\delta_{\gamma\beta}}
+	\quad\Longrightarrow\quad\bigl\langle\{Q_\alpha,\tilde Q^\dagger_\beta\}\bigr\rangle=-2E\,(\beta_\perp)_{\alpha\beta} \:.
+\end{equation*}
+What the boundary condition does not show is that $Z$ is the charge with which the brane couples to $C_{p+1}$. The force between two D-branes in section~\hyperref[sec:13.3]{13.3} shows it. Each of the $Q_+$ contains a left- and a right-moving part, whereas the F-string with the algebra \eqref{13.2.9p} leaves charges of each side unbroken separately. None of the 16 charges $Q_-$ annihilates the brane, since $\{Q_-,Q_-^\dagger\}=8E$. The state with $Z=+cE$, for which the two halves are exchanged, is the anti-D-brane. (The supercharges in equation \eqref{13.2.5} had primes because we were using the T-dual description of the original Type I theory. The algebra \eqref{13.2.9} is meant for any state with D-branes, whether or not T-duality produces it, so we have dropped the primes.)
 
 One piece of the central charge is still missing in the algebra \eqref{13.2.9}, namely the magnetic NS--NS charge. Neither D-branes nor F-strings carry it. It is the flux of $H_{\textit{3}}$ through an $S^3$, which surrounds an object with $9-4=5$ dimensions. We come back to it in section~\hyperref[sec:14.1]{14.1}.
 
@@ -1160,7 +1231,26 @@ The R--R vertex operator \eqref{12.1.14} is written in the $(-1/2, -1/2)$ pictur
 		The struck term vanishes because we are in the gauge $k^{\mu_1}C_{\mu_1\cdots\mu_{p+1}}=0$, and $F_{p+2}=\dif C_{p+1}$ is $F_{\mu_1\cdots\mu_{p+2}}=(p+2)\,\partial_{[\mu_1}C_{\mu_2\cdots\mu_{p+2}]}$ with $\partial=\mi k$. The product has one momentum and one $\Gamma$-matrix more, so it is the matrix of the $(-1/2,-1/2)$ operator. Polchinski's book prints $\me^{-\phi}G_0$ here, which would take the picture to $-\frac52$.
 	\end{proof}
 \end{tcolorbox}
-\noindent The two statements therefore agree. A string couples to the field strength and is neutral, while the disk with its boundary on a D-brane couples to the potential itself, and this coupling is the R--R charge.
+\noindent It remains to see that the disk with its boundary on a D$p$-brane has a nonzero one-point function of the $(-\frac32,-\frac12)$ operator. The boundary condition turns $\tilde V$ into $\beta_\perp^{-1}V$, which gives
+\begin{equation*}
+	\bigl\langle\mathscr V_{-3/2,-1/2}\bigr\rangle_{\rm disk}\propto C_{\mu_1\cdots\mu_{p+1}}\operatorname{Tr}\Bigl(\Gamma^{\mu_1\cdots\mu_{p+1}}\beta_\perp^{-1}\,\frac{1+\Gamma_{11}}2\Bigr) \:.
+\end{equation*}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $V=\beta_\perp\tilde V$ on the real axis, the right-moving field is the continuation of the left-moving one, $\tilde V_\beta(\bar z)=(\beta_\perp^{-1}V)_\beta(\bar z)$. The two-point function of the ground state operators in the $-\frac32$ and $-\frac12$ pictures is proportional to $C^{-1}_{\alpha\gamma}$, and $V_\gamma$ has $\Gamma_{11}=1$, so
+		\begin{equation*}
+			(C\Gamma^{\mu_1\cdots\mu_{p+1}})_{\alpha\beta}\,(\beta_\perp^{-1})_{\beta\gamma}\,\Bigl(\frac{1+\Gamma_{11}}2C^{-1\,\rm T}\Bigr)_{\gamma\alpha}
+			\propto\operatorname{Tr}\Bigl(\Gamma^{\mu_1\cdots\mu_{p+1}}\beta_\perp^{-1}\,\frac{1+\Gamma_{11}}2\Bigr) \:,
+		\end{equation*}
+		since $C^{\rm T}=-C$. The matrix $\beta_\perp$ is the product $\Gamma^{p+1}\cdots\Gamma^9$ up to a sign and a power of $\Gamma_{11}$. For the indices along the brane the ten $\Gamma$-matrices are therefore complete,
+		\begin{equation*}
+			\Gamma^{01\cdots p}\,\beta_\perp^{-1}=\pm\,\Gamma_{11}^{\,p}\qquad\Longrightarrow\qquad
+			\operatorname{Tr}\Bigl(\Gamma^{01\cdots p}\beta_\perp^{-1}\,\frac{1+\Gamma_{11}}2\Bigr)=\pm16 \:.
+		\end{equation*}
+		For other indices a product of some but not all of the ten $\Gamma$-matrices is left, whose trace vanishes. The exception is the complement $\mu_i=p+1,\dots,9$, which has $p+1$ members only for $p=4$. \qedhere
+	\end{proof}
+\end{tcolorbox}
+\noindent The one-point function is therefore nonzero for the component $C_{01\cdots p}$ along the brane. For $p=4$ it is also nonzero for $C_{56789}$, because on one chirality $\Gamma^{56789}$ is $\pm\Gamma^{01234}$. The two statements therefore agree. A string couples to the field strength and is neutral, while the disk with its boundary on a D-brane couples to the potential itself, and this coupling is the R--R charge.
 
 \subsection*{Dirac Quantization Condition}
 
@@ -1396,7 +1486,19 @@ where the $C$ fields were transformed according to the rules \eqref{13.1.5}.
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
-\noindent This is the relation shown in Figure~\ref{fig:13.2}: tilting a D-brane is T-dual to turning on a magnetic field on it. The second term shows that a D2-brane with a magnetic field has the charge of D0-branes. T-duality also fixes the normalization, $\mu_p = \mu_{p-1}/(2\pi{\alpha'}^{1/2})$, in agreement with the explicit calculation \eqref{13.3.7}. For a general configuration, and for more than one D-brane, the action \eqref{13.3.17} generalizes to a coupling similar to a Chern--Simons term:
+\noindent This is the relation shown in Figure~\ref{fig:13.2}: tilting a D-brane is T-dual to turning on a magnetic field on it. The second term shows that a D2-brane with a magnetic field has the charge of D0-branes. T-duality also fixes the normalization, $\mu_p = \mu_{p-1}/(2\pi{\alpha'}^{1/2})$, in agreement with the explicit calculation \eqref{13.3.7}.
+
+A brane tilted in two planes carries two such fields. For a 2-brane along the 1- and 3-directions, along the curves $X^2(X^1)$ and $X^4(X^3)$, the coupling is
+\begin{equation*}
+	\int C_{\textit{3}}=\int\dif x^0\dif x^1\dif x^3\bigl(C_{013}+\del_1X^2C_{023}+\del_3X^4C_{014}+\del_1X^2\,\del_3X^4C_{024}\bigr) \:.
+\end{equation*}
+Up to signs, as in \eqref{13.1.5}, T-dualizing the 2- and 4-directions gives
+\begin{equation*}
+	\int\dif x^0\cdots\dif x^4\bigl(C_{01234}+2\pi\alpha'F_{12}C_{034}+2\pi\alpha'F_{34}C_{012}+(2\pi\alpha')^2F_{12}F_{34}C_0\bigr) \:.
+\end{equation*}
+Since $F_{\textit 2}\wedge F_{\textit 2}=2F_{12}F_{34}\,\dif x^1\wedge\dif x^2\wedge\dif x^3\wedge\dif x^4$, the last term is $\frac12(2\pi\alpha')^2\int F_{\textit 2}\wedge F_{\textit 2}\wedge C_{\textit 1}$.
+
+For a general configuration, and for more than one D-brane, the action \eqref{13.3.17} generalizes to a coupling similar to a Chern--Simons term:
 \begin{equation}
 	\mi\mu_p\int_{\mathcal{W}_{p+1}}\operatorname{Tr}\Bigl[\exp\bigl(2\pi\alpha' F_{\textit{2}} + B_{\textit{2}}\bigr)\wedge \sum_{q}C_q\Bigr] \:. \label{13.3.18}
 \end{equation}
@@ -1405,7 +1507,7 @@ where the $C$ fields were transformed according to the rules \eqref{13.1.5}.
 		The factor $\mi$ in \eqref{13.3.18} is that of the exponent of the path integral. The integral of a form does not contain the metric, so the rotation to Euclidean time leaves $\mi S=\mi\mu_p\int C_{p+1}$ as it is, while the tension becomes real, and one brane has the weight $\exp\bigl(-\tau_pV_{p+1}+\mi\mu_p\int C_{p+1}\bigr)$. In the signature of \eqref{13.3.5} and \eqref{13.3.14}, the coupling in $S$ is $\mu_p\int_{\mathcal W_{p+1}}\operatorname{Tr}[\dots]$ without $\mi$.
 	\end{remark}
 \end{tcolorbox}
-\noindent If we expand the integrand of the coupling \eqref{13.3.18} we get forms of several ranks, and only those proportional to the volume form of the worldvolume of the $p$-brane contribute to the integral. For $n$ branes with $B_{\textit 2}=0$ they are
+\noindent This holds for fields that vary slowly over the distance $\alpha'^{1/2}$ and for D-branes whose positions $X^m$ commute. Noncommuting positions add terms with the commutators $[X^m,X^n]$, which couple the branes to R--R potentials of higher rank (exercise~\hyperref[ex:13.3]{13.3}).\footnote{R. C. Myers, JHEP 12 (1999) 022, arXiv:hep-th/9910053.} If we expand the integrand of the coupling \eqref{13.3.18} we get forms of several ranks, and only those proportional to the volume form of the worldvolume of the $p$-brane contribute to the integral. For $n$ branes with $B_{\textit 2}=0$ they are
 \begin{center}
 	\renewcommand{\arraystretch}{1.5}
 	\begin{tabular}{lll}
@@ -2045,7 +2147,11 @@ The fractions in the last column are fractions of the 16 supersymmetries that on
 \end{tcolorbox}
 \noindent The same counting returns when six dimensions are compactified on a space whose curvature rotates vectors by $\mathrm{SU}(3)$ (chapter~\hyperref[cha:17]{\ref*{cha:17}}).
 
-The aligned branes with the matrix \eqref{13.4.3} are included here. They have $k$ angles equal to $\pi/2$ and the others equal to zero, with $\#\mathrm{ND}=2k$. The angles are then not general, and $\exp(\pi\mi\sum_{a=1}^ks_a)=1$ has 8 solutions for $k=2$ and also for $k=4$. With several branes there are several rotations $\rho_i$, and in general we cannot diagonalize all of them at once. The table above still gives the number of unbroken supersymmetries, as long as all the $\rho_i$ are in the same subgroup, because the spinors it counts satisfy $\rho^2\epsilon=\epsilon$ for every $\rho$ of that subgroup.
+The aligned branes with the matrix \eqref{13.4.3} are included here. They have $k$ angles equal to $\pi/2$ and the others equal to zero, with $\#\mathrm{ND}=2k$. The angles are then not general, and $\exp(\pi\mi\sum_{a=1}^ks_a)=1$ has 8 solutions for $k=2$ and also for $k=4$. With several branes there are several rotations $\rho_i$, and in general we cannot diagonalize all of them at once. The reflection $\beta_\perp$ takes $Z^a$ to $\overline{Z^a}$, so it turns the matrix of a rotation into its complex conjugate. For a unitary matrix that is not diagonal the invariance \eqref{13.4.10} then reads
+\begin{equation*}
+	(\beta_\perp)^{-1}\rho_i^{-1}\beta_\perp\rho_i\,\epsilon=\rho_i^{\rm T}\rho_i\,\epsilon=\epsilon \:,
+\end{equation*}
+where $\rho^{\rm T}$ is the rotation with the transposed matrix, so that $\rho^{\rm T}\rho=\rho^2$ for the diagonal matrix \eqref{13.4.12}. Each subgroup in the table contains $\rho^{\rm T}$ together with $\rho$, and the spinors it counts are invariant under the whole subgroup. The table above therefore still holds when all the $\rho_i$ are in the same subgroup, written in the same coordinates $Z^a$: the supersymmetries it counts are unbroken. Special rotations can leave more, for example real matrices, for which $\rho^{\rm T}\rho=1$.
 
 \paragraph*{The cylinder amplitude} The next quantity is the force between the rotated branes. The cylinder amplitude is a trace over the $p$-$p'$ strings. As for the amplitude \eqref{13.3.1} of parallel branes, we take the integral over $t$ from \eqref{10.8.2}, without the orientation projection. The two orientations of the string give a factor 2, and with $\mathcal A=-\mi\int\dif x^0\,V$ the potential is
 \begin{equation*}
@@ -2340,7 +2446,35 @@ where the 3-branes may be separated in the $(8,9)$ plane. The integral over the 
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
-\noindent The two signs belong to the two sides of the D8-brane on which a D0-brane can be, and 8 supersymmetries are unbroken on both. A D0-brane that feels no force on one side and is moved slowly to the other side must still feel none, because the state remains supersymmetric. This is possible because the crossing creates a fundamental string between the D0-brane and the D8-brane, whose tension energy $+y_1/2\pi\alpha'$ cancels the potential.\footnote{U. Danielsson, G. Ferretti and I. R. Klebanov, Phys. Rev. Lett. 79 (1997) 1984, hep-th/9705084; O. Bergman, M. R. Gaberdiel and G. Lifschytz, Nucl. Phys. B509 (1998) 194, hep-th/9705130.}
+\noindent The two signs belong to the two sides of the D8-brane on which a D0-brane can be, and 8 supersymmetries are unbroken on both. A D0-brane that feels no force on one side and is moved slowly to the other side still feels none, because the crossing creates a fundamental string between the D0-brane and the D8-brane (Figure~\ref{fig:13.4f}), whose tension energy $+y_1/2\pi\alpha'$ cancels the potential. Charge conservation requires this string. In the T-dual description the two branes are D4-branes, and by the coupling \eqref{13.3.18} the R--R field $F_{\textit 4}$ of one of them is a charge for the gauge field $A_{\textit 1}$ of the other. Half of the flux of $F_{\textit 4}$ passes through that brane, in the direction set by the side, and in units of the charge of a string end the brane therefore has the charge
+\begin{equation*}
+	2\pi\alpha'\mu_4\int_{\mathds R^4}F_{\textit 4}=\pm\frac12 \:.
+\end{equation*}
+At the crossing this charge changes by one. The electric flux of $A_{\textit 1}$ far out on the brane cannot jump, so a string must now end on the brane and supply the difference.\footnote{U. Danielsson, G. Ferretti and I. R. Klebanov, Phys. Rev. Lett. 79 (1997) 1984, hep-th/9705084; O. Bergman, M. R. Gaberdiel and G. Lifschytz, Nucl. Phys. B509 (1998) 194, hep-th/9705130.}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		Let the first D4-brane extend along the $(1,2,3,4)$-directions at $x^9=y_1$, and the second one along the $(5,6,7,8)$-directions at $x^9=0$. The coupling \eqref{13.3.18} of the first brane contains
+		\begin{equation*}
+			\mu_4\int2\pi\alpha'F_{\textit 2}\wedge C_{\textit 3}=2\pi\alpha'\mu_4\int A_{\textit 1}\wedge F_{\textit 4} \:. \tag{using $F_{\textit 2}=\dif A_{\textit 1}$ and integrating by parts}
+		\end{equation*}
+		The second brane is the magnetic source of $F_{\textit 4}$, and by \eqref{13.3.12} the flux through a sphere $S^4$ around it, in the directions $(1,2,3,4,9)$, is $2\kappa_{10}^2\mu_4$. The first brane is the hyperplane $x^9=y_1$ in these five directions. With $r$ the distance along it, $2\pi^2$ the area of the unit $S^3$ and $8\pi^2/3$ that of the unit $S^4$,
+		\begin{equation*}
+			\int_{\mathds R^4}F_{\textit 4}=\pm2\kappa_{10}^2\mu_4\;\underbrace{\frac{2\pi^2}{8\pi^2/3}\int_0^\infty\frac{r^3\,\lvert y_1\rvert\,\dif r}{(r^2+y_1^2)^{5/2}}}_{\mathclap{=1/2}}=\pm\kappa_{10}^2\mu_4 \:,
+		\end{equation*}
+		with opposite signs for $y_1>0$ and $y_1<0$. By \eqref{13.3.7}, $\kappa_{10}^2\mu_4^2=\pi/(4\pi^2\alpha')$, and therefore
+		\begin{equation*}
+			2\pi\alpha'\mu_4\int_{\mathds R^4}F_{\textit 4}=\pm2\pi\alpha'\,\kappa_{10}^2\mu_4^2=\pm\frac12 \:.
+		\end{equation*}
+		The end of a string couples to $A_{\textit 1}$ with the charge 1, as in \eqref{13.3.14p}. \qedhere
+	\end{proof}
+\end{tcolorbox}
+
+\begin{figure}[!htbp]
+	\begin{center}
+		\includegraphics[width=0.98\textwidth]{figure/fig_13_4f.pdf}\\
+		\caption{A D0-brane is moved slowly through a D8-brane, with the constant in $V$ set to zero. (a) Before the crossing $V=0$. (b) After it, at the distance $y_1$, an F-string stretches from the D8-brane to the D0-brane, and its tension energy $+y_1/2\pi\alpha'$ cancels the potential $-y_1/2\pi\alpha'$. The dashed circle is where the D0-brane came from.}\label{fig:13.4f}
+	\end{center}
+\end{figure}
 
 \paragraph*{Large separation} Now let the separation be large. The exponential in the potential \eqref{13.4.23} restricts the integral to small $t$, $t\lesssim2\pi\alpha'/y_1^2$. The cylinder is then a long tube along which a closed string moves, so we expect the exchange of massless closed strings. In this region the modular transformation \eqref{13.4.18b} of $\vartheta_{11}$ gives:
 \begin{equation}
@@ -2402,7 +2536,7 @@ where $r^2=y_1^2+y_8^2+y_9^2$.
 		\begin{equation*}
 			\underbrace{\sum_{a=1}^4\cos^2\phi_a-2-2\prod_{a=1}^4\cos\phi_a}_{\mathclap{\text{graviton, dilaton, }C_{p+1}}}\;+\;2\prod_{a=1}^4\sin\phi_a=4\prod_{a=1}^4\sin\phi'_a \:. \tag{13.4.26$'$}\label{13.4.26p}
 		\end{equation*}
-		The term $2\prod_a\sin\phi_a$ is the part of \eqref{13.4.20} with $\prod_aZ_{11}(\phi_a,\mi t)$, the R sector of the open string with $(-1)^F$. In the closed string channel it is also the exchange of a massless R--R state. The couplings $\int C_{p+1}$ of the two branes do not show it, because the R--R potentials are related by duality, and through this relation the two branes couple to the same state. It vanishes when one $\phi_a=0$, so for the 3-branes the first three exchanges are the whole answer. The sum replaces the 2 of the parallel branes in \eqref{13.3.3}, and $\mathcal A=-\mi\int\dif x^0\,V$. The exchange is integrated over both world-volumes. In the directions transverse to time, the separation of a point of one brane from a point of the other is a linear function of the coordinates $\xi_1$, $\xi_2$ on the two branes. A plane with $\phi_a\neq0$ has the Jacobian $\lvert\sin\phi_a\rvert^{-1}$, and the integral lowers the Green's function $G_9$ to that of the directions transverse to both branes:
+		The term $2\prod_a\sin\phi_a$ is the part of \eqref{13.4.20} with $\prod_aZ_{11}(\phi_a,\mi t)$, the R sector of the open string with $(-1)^F$. In the closed string channel it is also the exchange of a massless R--R state. The couplings $\int C_{p+1}$ of the two branes do not show it, because the R--R potentials are related by duality, and through this relation the two branes couple to the same state.\footnote{The two states are identified for the longitudinal and scalar polarizations, which give the Coulomb force, and not for the propagating ones: Bill\'o et al., hep-th/9802088.} It vanishes when one $\phi_a=0$, so for the 3-branes the first three exchanges are the whole answer. The sum replaces the 2 of the parallel branes in \eqref{13.3.3}, and $\mathcal A=-\mi\int\dif x^0\,V$. The exchange is integrated over both world-volumes. In the directions transverse to time, the separation of a point of one brane from a point of the other is a linear function of the coordinates $\xi_1$, $\xi_2$ on the two branes. A plane with $\phi_a\neq0$ has the Jacobian $\lvert\sin\phi_a\rvert^{-1}$, and the integral lowers the Green's function $G_9$ to that of the directions transverse to both branes:
 		\begin{align*}
 			\text{4-branes:}\quad V&=-\kappa^2\tau_4^2\,\frac{4\prod_a\sin\phi'_a}{\prod_{a=1}^4\sin\phi_a}\,G_1(y_1)=\frac{y_1}{2\pi\alpha'}\prod_{a=1}^4\frac{\sin\phi'_a}{\sin\phi_a} \:,\\
 			\text{3-branes:}\quad V&=-\kappa^2\tau_3^2\,\frac{4\prod_a\sin\phi'_a}{\prod_{a=1}^3\sin\phi_a}\,G_3(r)=-\frac1r\,\frac{\prod_{a=1}^4\sin\phi'_a}{\prod_{a=1}^3\sin\phi_a} \:,
@@ -2485,7 +2619,38 @@ The instability is there even when the D-branes are almost parallel. Its physica
 \begin{equation*}
 	\underbrace{4\ell}_{\mathclap{\text{before}}}\;\longrightarrow\;\underbrace{4\ell\cos\frac{\phi_1}2}_{\mathclap{\text{after}}}\approx4\ell-\frac{\ell\phi_1^2}2 \:,
 \end{equation*}
-because the orientation of the D-strings allows only one way of reconnecting, in which two segments of length $2\ell\cos\frac{\phi_1}2$ join the end points (Figure~\ref{fig:13.4c}(b)). For $\phi_1\to\pi$ nothing is left, and this is the annihilation. So in this example we understand what the tachyon means, and we can also follow the decay. It never ends, because the reconnected strings keep moving away from each other. If we wind the strings on a two-torus, the instability is the same, but the energy is bounded from below. The reconnected string then has the winding vector $\bm w_1+\bm w_2$, and it ends as a straight D-string of the length $\lvert\bm w_1+\bm w_2\rvert<\lvert\bm w_1\rvert+\lvert\bm w_2\rvert$. The two D-strings have become one bound state, which carries the winding of both and has less energy than the two together.
+because the orientation of the D-strings allows only one way of reconnecting, in which two segments of length $2\ell\cos\frac{\phi_1}2$ join the end points (Figure~\ref{fig:13.4c}(b)). For $\phi_1\to\pi$ nothing is left, and this is the annihilation.
+
+It is the tachyon field that reconnects the strings. Let the two D-strings extend along $x^1$ at a small angle, and let $\Phi=X^2/2\pi\alpha'$ be the $2\times2$ matrix of their positions. The straight strings are $\Phi=bx^1\sigma^3$, with $\phi_1\approx4\pi\alpha'b$, and the strings between them are the off-diagonal elements of $\Phi$ and of the gauge field $A_1$. The action \eqref{13.3.14} has a growing solution in these elements, which to first order in the small constant $\varepsilon$ is
+\begin{equation*}
+	A_1=f\sigma^1 \:,\qquad\Phi=bx^1\sigma^3-f\sigma^2 \:,\qquad f=\varepsilon\,\exp\bigl[(2b)^{1/2}x^0-b\,(x^1)^2\bigr] \:.
+\end{equation*}
+Its rate of growth is that of the mass \eqref{13.4.27} at $y_1=0$, $m^2=-\phi_1/2\pi\alpha'=-2b$. The positions of the strings are the eigenvalues of $2\pi\alpha'\Phi$,
+\begin{equation*}
+	X^2=\pm2\pi\alpha'\bigl[b^2(x^1)^2+f^2\bigr]^{1/2} \:,
+\end{equation*}
+two curves that do not cross, joined as in Figure~\ref{fig:13.4}(b).
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		As in the box after \eqref{13.3.15}, T-duality turns $A_2$ into $-\Phi$, so that $F_{a2}=-D_a\Phi$ with $D_a\Phi=\partial_a\Phi-\mi[A_a,\Phi]$. In the gauge $A_0=0$, the action \eqref{13.3.14} to second order in the field strength is
+		\begin{equation*}
+			S=\frac{\tau_1}2(2\pi\alpha')^2\int\dif^2x\,\operatorname{Tr}\bigl[(\partial_0A_1)^2+(\partial_0\Phi)^2-(D_1\Phi)^2\bigr]+\text{constant} \:.
+		\end{equation*}
+		We insert $A_1=a\,\sigma^1$ and $\Phi=bx^1\sigma^3+c\,\sigma^2$, with $a$ and $c$ functions of $x^0$ and $x^1$:
+		\begin{align*}
+			D_1\Phi&=(b+2ac)\,\sigma^3+(\partial_1c-2bx^1a)\,\sigma^2 \:,\\
+			S&=\tau_1(2\pi\alpha')^2\int\dif^2x\,\bigl[(\partial_0a)^2+(\partial_0c)^2-(\partial_1c-2bx^1a)^2-(b+2ac)^2\bigr]+\text{constant} \:.
+		\end{align*}
+		To first order in $a$ and $c$ the field equations and the equation of $A_0$ (Gauss's law) are
+		\begin{align*}
+			\partial_0^2a&=2bx^1(\partial_1c-2bx^1a)-2bc \:,\\
+			\partial_0^2c&=\partial_1(\partial_1c-2bx^1a)-2ba \:,\\
+			0&=\partial_0(\partial_1a-2bx^1c) \:.
+		\end{align*}
+		For $a=-c=f$ we have $\partial_1c-2bx^1a=0$, because $\partial_1f=-2bx^1f$. The two field equations then become $\partial_0^2f=2bf$, and Gauss's law holds. \qedhere
+	\end{proof}
+\end{tcolorbox}
+\noindent So in this example we understand what the tachyon means, and we can also follow the decay. It never ends, because the reconnected strings keep moving away from each other. If we wind the strings on a two-torus, the instability is the same, but the energy is bounded from below. The reconnected string then has the winding vector $\bm w_1+\bm w_2$, and it ends as a straight D-string of the length $\lvert\bm w_1+\bm w_2\rvert<\lvert\bm w_1\rvert+\lvert\bm w_2\rvert$. The two D-strings have become one bound state, which carries the winding of both and has less energy than the two together.
 
 
 
@@ -2595,7 +2760,7 @@ Time-reversal invariance allows only even powers of $v$, so we have to explain w
 \begin{equation*}
 	L=\frac12M\,G_{ij}(X)\,\dot X^i\dot X^j+\mathcal O(v^4) \:,
 \end{equation*}
-with the reduced mass $M$. Two branes at rest have the same energy for every $X^i$, and $G_{ij}$ is the metric on this space of vacua, the moduli space. The statement for 16 supersymmetries is that no correction to the kinetic term is allowed, in other words that the moduli space is flat, $G_{ij}=\delta_{ij}$. The missing $v^2$ term agrees with this statement. With 8 supercharges the kinetic term can be corrected. We can check this by taking $\phi_3 = \phi_4 = \pi/2$, which gives $\#\mathrm{ND} = 4$, and
+with the reduced mass $M$. Two branes at rest have the same energy for every $X^i$, and $G_{ij}$ is the metric on this space of vacua, the moduli space. The statement for 16 supersymmetries is that no correction to the kinetic term is allowed, in other words that the moduli space is flat, $G_{ij}=\delta_{ij}$.\footnote{For two D0-branes far apart this is shown by S. Paban, S. Sethi and M. Stern, Nucl. Phys. B534 (1998) 137, hep-th/9805018.} The missing $v^2$ term agrees with this statement. With 8 supercharges the kinetic term can be corrected. We can check this by taking $\phi_3 = \phi_4 = \pi/2$, which gives $\#\mathrm{ND} = 4$, and
 \begin{equation*}
 	(\phi'_1,\phi'_2,\phi'_3,\phi'_4)=\tfrac12\bigl(\phi_1+\pi,\ \phi_1-\pi,\ \phi_1,\ \phi_1\bigr) \:.
 \end{equation*}
@@ -2696,7 +2861,7 @@ The two regimes meet at $r^2 \sim 2\pi\alpha'${} (Figure~\ref{fig:13.5b}). So st
 	\end{center}
 \end{figure}
 
-The $v^4$ term depends on $r$ through a single power, and this simplicity is also due to supersymmetry. But the term is singular at $r \to 0$, which seems to be in conflict with the cutoff that string theory provides at short distance. We have to be more careful and not expand in $v$. The small-$r$ behavior of the amplitude \eqref{13.5.6} comes from large $t$, and in this limit, at fixed $v$, we obtain:
+The $v^4$ term depends on $r$ through a single power, and this simplicity is also due to supersymmetry.\footnote{For two D0-branes far apart, supersymmetry allows no corrections to the $v^4$ term beyond one loop, and the one-loop calculation gives its coefficient: Paban, Sethi and Stern, hep-th/9805018.} But the term is singular at $r \to 0$, which seems to be in conflict with the cutoff that string theory provides at short distance. We have to be more careful and not expand in $v$. The small-$r$ behavior of the amplitude \eqref{13.5.6} comes from large $t$, and in this limit, at fixed $v$, we obtain:
 \begin{equation}
 	V(r,v) \approx -16V_p\int_0^\infty \frac{\dif t}{(8\pi^2\alpha' t)^{(p+1)/2}}\exp\Bigl(-\frac{t r^2}{2\pi\alpha'}\Bigr)\tanh u\,\frac{\sin^4(ut/2)}{\sin(ut)} \:. \label{13.5.8}
 \end{equation}
@@ -3349,7 +3514,11 @@ The integer $p$ is the number of F-strings that the flux replaces. That $\Pi$ is
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
-\noindent We say that the F-string `dissolves' in the D-string, and what is left of it is the flux. When the D-string and the F-string are far apart, there is no supersymmetry to cancel the force between them, and they attract. This suggests a description of the bound state as an F-string that moves in the potential well of this force. At short distance it breaks down, but there we have a simple alternative, the effective theory on the D-brane. The bound state is a deep one, since the binding tension
+\noindent We say that the F-string `dissolves' in the D-string, and what is left of it is the flux. When the D-string and the F-string are far apart, they attract. In the table of the three exchanges (section~\hyperref[sec:13.3]{13.3}), now with $\tau_{(1,0)}\tau_{(0,1)}$ in the place of $\tau_p^2$, the graviton keeps its value. The dilaton changes its sign, because in the Einstein frame it couples to the D-string through $\me^{-\Phi/2}$ and to the F-string through $\me^{+\Phi/2}$, and the third exchange is absent, since the F-string couples to $B_{\textit 2}$ and the D-string to $C_{\textit 2}$. At large distance and to lowest order the sum is then
+\begin{equation*}
+	\underbrace{\tfrac34}_{\text{graviton}}\;\underbrace{-\,\tfrac14}_{\text{dilaton}}\;+\underbrace{0}_{\text{2-forms}}=\tfrac12>0 \:,
+\end{equation*}
+which is an attraction. This suggests a description of the bound state as an F-string that moves in the potential well of this force. At short distance it breaks down, but there we have a simple alternative, the effective theory on the D-brane. The bound state is a deep one, since the binding tension
 \begin{equation}
 	\tau_{(1,0)} + \tau_{(0,1)} - \tau_{(1,1)} = \frac{1 - \mathcal{O}(g)}{2\pi\alpha'} \label{13.6.8}
 \end{equation}
@@ -3540,7 +3709,7 @@ If they have a common factor $k$, so that $(p,q)=(kp',kq')$, the system is only 
 
 \subsection*{D0--D$p$ BPS Bounds}
 
-A D0-brane and a D$p$-brane can lose energy by binding for $p=2$ and $p=6$, but not when $p$ is a multiple of 4. We take a D$p$-brane that extends in the $(1,\dots,p)$-directions. Both charges are R--R charges, and with them the supersymmetry algebra \eqref{13.2.9} is
+For a D0-brane and a D$p$-brane the BPS bound leaves room to lose energy by binding for $p=2$ and $p=6$, and none when $p$ is a multiple of 4. We take a D$p$-brane that extends in the $(1,\dots,p)$-directions. Both charges are R--R charges, and with them the supersymmetry algebra \eqref{13.2.9} is
 \begin{equation}
 	\frac{1}{2}\left\{\begin{bmatrix} Q_\alpha \\ \tilde{Q}_\alpha \end{bmatrix}, \begin{bmatrix} Q_\beta^\dagger & \tilde{Q}_\beta^\dagger \end{bmatrix}\right\} = M\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}\delta_{\alpha\beta} + \begin{pmatrix} 0 & Z_{\alpha\gamma} \\ -Z^\dagger_{\alpha\gamma} & 0 \end{pmatrix}\Gamma^0_{\gamma\beta} \:, \label{13.6.15}
 \end{equation}
@@ -3678,7 +3847,7 @@ and now there is a finite gap $1/4\tau_0R^2$ between the bound state and the con
 	\end{proof}
 \end{tcolorbox}
 
-In this way we also find how many bound states there are. The $(1,2)$ string on the circle has $2^8$ states, which form an ultrashort BPS multiplet. All of them come from the $\mathrm{U}(1)$ gaugino, whose 16 components each have a zero mode. The $\mathrm{SU}(2)$ part gives no further states, because in finite volume its ground state is unique. We derived this for large $R'$. But the mass of an ultrashort multiplet is exactly the BPS bound, which depends only on the charges, so what we found is true for all $R$. A state above the bound belongs to a multiplet of $2^{16}$ states, and a single multiplet of $2^8$ states cannot turn into one when $R$ changes. With $n$ D0-branes and $m$ units of compact momentum, the same argument gives one ultrashort multiplet of bound states whenever $m$ and $n$ are relatively prime.
+In this way we also find how many bound states there are. The $(1,2)$ string on the circle has $2^8$ states, which form an ultrashort BPS multiplet. All of them come from the $\mathrm{U}(1)$ gaugino, whose 16 components each have a zero mode. The $\mathrm{SU}(2)$ part gives no further states, because in finite volume its ground state is unique. We found this ground state, $\Phi^i=\mi m\,\sigma^i$, for large $R'$ and with the mass term of \eqref{13.6.14}. That it is the only one, also without the mass term, we take from Witten's argument, which assumes that every supersymmetric vacuum has a mass gap.\footnote{E. Witten, hep-th/9510135.} But the mass of an ultrashort multiplet is exactly the BPS bound, which depends only on the charges, so what we found is true for all $R$. A state above the bound belongs to a multiplet of $2^{16}$ states, and a single multiplet of $2^8$ states cannot turn into one when $R$ changes. With $n$ D0-branes and $m$ units of compact momentum, the same argument gives one ultrashort multiplet of bound states whenever $m$ and $n$ are relatively prime.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
 		\emph{Zero modes.} The 16 zero modes of the $\mathrm U(1)$ gaugino are Hermitian, with $\{\lambda_\alpha,\lambda_\beta\}=\delta_{\alpha\beta}$. They pair into eight fermionic oscillators,
@@ -3859,7 +4028,7 @@ For one D0-brane and one D4-brane the separated state already has the energy of 
 \begin{align*}
 	E_{\rm sep}&\approx\tau_0+\tau_4V_4+\frac1{2mR^2}\:,\quad m=\tau_0\ \text{or}\ \tau_4V_4\:,\\
 	E_{\rm bound}&\approx\tau_0+\tau_4V_4+\frac1{2(\tau_0+\tau_4V_4)R^2}\:.
-\end{align*}The bound state is now below the continuum. We discussed the low energy action of the D0--D4 system, with the D-term of the action \eqref{13.5.21}, at the end of section~\hyperref[sec:13.5]{13.5}. It too is an interacting theory that becomes strongly coupled at low energy, and here too a deformation of the Hamiltonian, like the mass term in the superpotential \eqref{13.6.14}, can be used to show that supersymmetric bound states exist. We refer to the literature for the details.
+\end{align*}The bound state is now below the continuum. We discussed the low energy action of the D0--D4 system, with the D-term of the action \eqref{13.5.21}, at the end of section~\hyperref[sec:13.5]{13.5}. It too is an interacting theory that becomes strongly coupled at low energy, and here too a deformation of the Hamiltonian, like the mass term in the superpotential \eqref{13.6.14}, can be used to show that supersymmetric bound states exist. We refer to the literature for the details.\footnote{S. Sethi and M. Stern, Phys. Lett. B398 (1997) 47, hep-th/9607145, use an index to show that the quantum mechanics of a $\mathrm U(1)$ vector multiplet with one charged hypermultiplet has a normalizable ground state. The same authors identify this model with one D0- and one D4-brane in hep-th/9705046, Commun. Math. Phys. 194 (1998) 675. For several D0-branes C. Vafa, Nucl. Phys. B463 (1996) 415, hep-th/9511088, gives an argument, not a proof.}
 \begin{tcolorbox}[breakable]
 	\begin{proof}
 		An object of mass $M$ with the momentum $1/R$ has the energy
@@ -4380,7 +4549,7 @@ The repulsion comes from the graviton and the dilaton alone, since there is no s
 \begin{equation*}
 	-\frac12+\frac68=\frac14\:,\qquad m^2\ge\frac{y^2}{(2\pi\alpha')^2}+\frac1{4\alpha'}>0 \:.
 \end{equation*}
-There is no tachyon, so we see no instability that could lead to a supersymmetric state. A flux on the 6-brane can give it 0-brane charge, but a configuration with these two charges and no others never saturates the BPS bound.
+There is no tachyon, so we see no instability that could lead to a supersymmetric state. A flux on the 6-brane can give it 0-brane charge, but with constant fluxes that lie in the same three planes on every 6-brane, a configuration with these two charges and no others never saturates the BPS bound.
 \begin{tcolorbox}[breakable]
 	\begin{proof}
 		We take $N$ D6-branes on a torus, each with constant $F_{12}$, $F_{34}$, $F_{56}$, and write $f_1,f_2,f_3$ for these three components times $2\pi\alpha'$. For one brane the DBI and Chern--Simons actions contain
