@@ -324,7 +324,7 @@ On the worldsheet Dirichlet boundary conditions break translational invariance e
 	P^\mu\lvert x^9\rangle&=0 \:,\qquad \mu=1,\dots,8 &&\text{(unbroken)}\\*
 	\me^{-\mi P^9a}\lvert x^9\rangle&=\lvert x^9+a\rangle &&\text{(another state, same energy: broken)}
 \end{align*}
-The energy stays the same for the same reason that levels are degenerate in quantum mechanics. In the hydrogen atom without spin, $H=\mathbf p^2/2-1/r$ with lengths in units of the Bohr radius, a state carries an energy $E$ and the labels $l$ and $m$. The ladder operators $L_\pm=L_x\pm\mi L_y$ commute with $H$ but not with $L_z$,
+The energy stays the same for the same reason that levels are degenerate in quantum mechanics. In the hydrogen atom without spin a state carries an energy $E$ and the labels $l$ and $m$. The ladder operators $L_\pm=L_x\pm\mi L_y$ commute with $H$ but not with $L_z$,
 \begin{equation*}
 	[H,L_\pm]=0\:,\qquad[L_z,L_\pm]=\pm L_\pm \:,
 \end{equation*}
@@ -333,24 +333,11 @@ and acting with them on a state of energy $E$ and $L_z=m$ gives
 	H\,L_\pm\lvert E,m\rangle&=L_\pm H\lvert E,m\rangle=E\,L_\pm\lvert E,m\rangle &&\text{(same energy)}\\*
 	L_z\,L_\pm\lvert E,m\rangle&=(L_\pm L_z\pm L_\pm)\lvert E,m\rangle=(m\pm1)\,L_\pm\lvert E,m\rangle &&\text{($m\to m\pm1$)}
 \end{align*}
-The three $2p$ states therefore have one energy. The $2s$ state has it as well, but $L_\pm$ do not lead from $2s$ to $2p$, since $[\mathbf L^2,L_\pm]=0$ keeps $l$, and $\mathbf L\lvert2s\rangle=0$. The $1/r$ potential, however, has a second conserved vector, the Runge--Lenz vector $\mathbf A$, which classically points along the major axis of an ellipse that does not precess. With $\hat{\mathbf r}=\mathbf r/r$ it satisfies
-\begin{gather*}
-	\mathbf A=\tfrac12\,(\mathbf p\times\mathbf L-\mathbf L\times\mathbf p)-\hat{\mathbf r}=\mathbf p\times\mathbf L-\mi\mathbf p-\hat{\mathbf r} \:,\\*
+The three $2p$ states therefore have one energy. The $2s$ state has it as well, but $L_\pm$ do not lead from $2s$ to $2p$, since $[\mathbf L^2,L_\pm]=0$ keeps $l$. The $1/r$ potential has a second conserved vector, the Runge--Lenz vector $\mathbf A$, which classically points along the major axis of the ellipse. It commutes with $H$ but not with $\mathbf L^2$,
+\begin{equation*}
 	[H,\mathbf A]=0\:,\qquad[\mathbf L^2,\mathbf A]\neq0 \:,
-\end{gather*}
-so it can change $l$. On a wave function $\psi(r)$ we have
-\begin{equation*}
-	\mathbf A\psi=\mathbf p\times\underbrace{\mathbf L\psi}_{\mathclap{=0}}-\underbrace{\mi\mathbf p\psi}_{\mathclap{=\,\hat{\mathbf r}\,\psi'}}-\hat{\mathbf r}\,\psi=-\hat{\mathbf r}\,(\psi'+\psi) \:.
 \end{equation*}
-For $\psi_{2s}=(1-r/2)\,\me^{-r/2}$, with the normalization left out, this is
-\begin{equation*}
-	\mathbf A\psi_{2s}=-\hat{\mathbf r}\,\Bigl[\Bigl(\frac r4-1\Bigr)+\Bigl(1-\frac r2\Bigr)\Bigr]\me^{-r/2}=\underbrace{\tfrac14\,\mathbf r\,\me^{-r/2}}_{\mathclap{\text{the three $2p$ orbitals}}} \:.
-\end{equation*}
-Because $\mathbf A$ commutes with $H$, these $2p$ orbitals have the energy of $2s$. In the ground state $\psi_{1s}=\me^{-r}$, on the other hand, $\mathbf L\psi_{1s}=0$ and
-\begin{equation*}
-	\mathbf A\psi_{1s}=-\hat{\mathbf r}\,\bigl(\mathcolor{red}{\cancel{-\me^{-r}}}+\mathcolor{red}{\cancel{\me^{-r}}}\bigr)=0 \:,
-\end{equation*}
-so the lowest level of hydrogen is a single state.
+so it leads from $2s$ to $2p$ at the same energy. In the ground state, on the other hand, $\mathbf L\lvert1s\rangle=0$ and $\mathbf A\lvert1s\rangle=0$, so the lowest level of hydrogen is a single state.
 
 For the D8-brane the label is the eigenvalue $x^9$ of the position operator $\hat x^9$ of the brane as a whole. It is conserved only for an infinitely heavy brane,
 \begin{equation*}
