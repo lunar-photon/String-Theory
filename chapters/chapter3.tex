@@ -1399,9 +1399,9 @@ where
 	\begin{proof}
 		\textit{Explicit metric.} The factors of the metric in \eqref{3.6.14} change by
 		\begin{align*}
-			\delta_{\rm W}\bigl(g^{1/2}g^{ab}\bigr)&=\mathcolor{red}{\cancel{2\delta\omega\,g^{1/2}g^{ab}}}-\mathcolor{red}{\cancel{2\delta\omega\,g^{1/2}g^{ab}}}=0 \:, \tag{using \eqref{3.6.8p}}\\
+			\delta_{\rm W}\bigl(g^{1/2}g^{ab}\bigr)&=\mathcolor{red}{\cancel{2\delta\omega\,g^{1/2}g^{ab}}}-\mathcolor{red}{\cancel{2\delta\omega\,g^{1/2}g^{ab}}}=0 \:, \tag{using the variations \eqref{3.6.8p}}\\
 			\delta_{\rm W}\bigl(g^{1/2}\epsilon^{ab}\bigr)&=0 \:, \tag{$g^{1/2}\epsilon^{12}=1$}\\
-			\delta_{\rm W}\bigl(g^{1/2}R\bigr)&=-2g^{1/2}\,\nabla^{2}\delta\omega \:. \tag{using \eqref{3.3.5}}
+			\delta_{\rm W}\bigl(g^{1/2}R\bigr)&=-2g^{1/2}\,\nabla^{2}\delta\omega \:. \tag{using the curvature \eqref{3.3.5}}
 		\end{align*}
 		We write $E=\me^{\mi k\cdot X(\sigma)}$ and $M^{ab}_{\mu\nu}=g^{ab}s_{\mu\nu}+\mi\epsilon^{ab}a_{\mu\nu}$. The fields $X^{\mu}$ do not depend on the metric, so \eqref{3.6.7} gives
 		\begin{gather*}
@@ -1822,8 +1822,8 @@ The transversality condition and the equivalence each remove one of the $D$ comp
 		The contraction that cancels this singularity is twice the $\Delta=\frac{1}{2}\alpha^\prime\ln d^2$ of \eqref{3.6.5}, and so are its variations:
 		\begin{align*}
 			\Delta_{\partial M}(\sigma,\sigma^\prime)&=2\Delta(\sigma,\sigma^\prime)=\alpha^\prime\ln d^2(\sigma,\sigma^\prime) \:,\\
-			\delta_{\rm W}\Delta_{\partial M}(\sigma,\sigma)&=2\alpha^\prime\,\delta\omega \:, \tag{using \eqref{3.6.11}}\\
-			\partial_s\delta_{\rm W}\Delta_{\partial M}\big|_{\sigma^\prime=\sigma}&=\alpha^\prime\,\partial_s\delta\omega \:. \tag{using \eqref{3.6.15}}
+			\delta_{\rm W}\Delta_{\partial M}(\sigma,\sigma)&=2\alpha^\prime\,\delta\omega \:, \tag{using the Weyl variation \eqref{3.6.11}}\\
+			\partial_s\delta_{\rm W}\Delta_{\partial M}\big|_{\sigma^\prime=\sigma}&=\alpha^\prime\,\partial_s\delta\omega \:. \tag{using the Weyl variation \eqref{3.6.15}}
 		\end{align*}
 		We write $E=\me^{\mi k\cdot X}$. With the functional derivatives \eqref{3.6.8pp}, the second term of \eqref{3.6.7} is
 		\begin{align*}
@@ -2487,7 +2487,38 @@ The metric $G_{\mu\nu}$ is commonly called the \textit{sigma model metric} or \t
 \begin{equation*}
 	-m\int\dif\tau\,\bigl(-G_{\mu\nu}\dot X^{\mu}\dot X^{\nu}\bigr)^{1/2}=-\int\dif\tau\,m\,\me^{2\tilde\Phi/(D-2)}\bigl(-\tilde G_{\mu\nu}\dot X^{\mu}\dot X^{\nu}\bigr)^{1/2} \:,
 \end{equation*}
-so in the Einstein metric its mass depends on the dilaton, and a gradient of $\tilde\Phi$ accelerates it. Exchange of the dilaton thus gives a force in addition to gravity, and there is no equivalence principle that would select one of the two metrics as the metric. We will see later that higher order effects in string theory can give the dilaton a mass, and its force then has a finite range. This is needed, because the equivalence principle is observed to hold to good accuracy.
+so in the Einstein metric its mass depends on the dilaton, and a gradient of $\tilde\Phi$ accelerates it.
+For a body $A$ of mass $m_A(\tilde\Phi)$ in the Einstein metric, moving slowly in weak static fields with $\tilde G_{00}\simeq-(1+2\phi_{\rm N})$, the acceleration is
+\begin{equation*}
+	\ddot X^{i}=-\partial_{i}\phi_{\rm N}-\alpha_A\,\partial_{i}\tilde\Phi \:,\qquad \alpha_A=\frac{\dif\ln m_A}{\dif\tilde\Phi} \:.
+\end{equation*}
+\begin{tcolorbox}[breakable]
+	\begin{proof}
+		With $t=X^0$ and $\tilde G_{ij}\simeq\delta_{ij}$, the action of the body is, to first order in $\phi_{\rm N}$ and $\dot X^{j}\dot X^{j}$,
+		\begin{equation*}
+			-\int\dif t\;m_A(\tilde\Phi)\,\bigl(1+2\phi_{\rm N}-\dot X^{j}\dot X^{j}\bigr)^{1/2}\simeq-\int\dif t\;m_A(\tilde\Phi)\,\Bigl(1+\phi_{\rm N}-\frac{1}{2}\dot X^{j}\dot X^{j}\Bigr) \:.
+		\end{equation*}
+		Its Euler--Lagrange equation is
+		\begin{equation*}
+			\frac{\dif}{\dif t}\bigl(m_A\dot X^{i}\bigr)=-\underbrace{\partial_{i}m_A}_{\mathclap{\alpha_Am_A\partial_{i}\tilde\Phi}}\,\Bigl(1+\phi_{\rm N}-\frac{1}{2}\dot X^{j}\dot X^{j}\Bigr)-m_A\,\partial_{i}\phi_{\rm N} \:.
+		\end{equation*}
+		With $\dif m_A/\dif t=\alpha_Am_A\,\dot X^{j}\partial_{j}\tilde\Phi$, this is
+		\begin{equation*}
+			\ddot X^{i}+\underbrace{\alpha_A\,\dot X^{i}\dot X^{j}\partial_{j}\tilde\Phi}_{\mathclap{\ll\,\alpha_A\partial\tilde\Phi}}=-\alpha_A\,\partial_{i}\tilde\Phi\,\Bigl(1+\underbrace{\phi_{\rm N}-\frac{1}{2}\dot X^{j}\dot X^{j}}_{\mathclap{\ll\,1}}\Bigr)-\partial_{i}\phi_{\rm N} \:,
+		\end{equation*}
+		and for $\lvert\phi_{\rm N}\rvert\ll1$ and $\dot X^{j}\dot X^{j}\ll1$ it becomes
+		\begin{equation*}
+			\ddot X^{i}=-\partial_{i}\phi_{\rm N}-\alpha_A\,\partial_{i}\tilde\Phi \:.
+		\end{equation*}
+	\end{proof}
+\end{tcolorbox}
+\noindent The first term is the same for every body, because the graviton couples to all of them with the same $\kappa$ (section~\hyperref[sec:6.6]{\ref*{sec:6.6}}). The second is the same only if the $\alpha_A$ are equal. If every body had a constant mass in the string metric, as a massive state of the string does, all would follow the geodesics of $G_{\mu\nu}$ and fall alike. The theory also contains D-branes (section~\hyperref[sec:8.7]{\ref*{sec:8.7}}). The D0-brane is a particle on which open strings can end, and by \eqref{8.7.2} its mass in the string metric is $\propto\me^{-\Phi}$. The two kinds of body therefore have
+\begin{equation*}
+	\alpha_{\rm string}=\frac{2}{D-2}=\frac{1}{12} \:,\qquad\alpha_{\rm D0}=\frac{2}{D-2}-1=-\frac{11}{12}\qquad(D=26) \:,
+\end{equation*}
+where $\alpha_{\rm D0}$ is the exponent $(p-11)/12$ of \eqref{8.7.20} at $p=0$. The same dilaton gradient therefore accelerates the two in opposite directions, in addition to the common gravitational acceleration.
+
+Einstein's equation for $\tilde G_{\mu\nu}$, which follows from \eqref{3.7.25}, holds with the dilaton as one more source, and the graviton respects the equivalence principle. The massless dilaton violates it, since its force depends on what a body is made of. No equivalence principle therefore selects one of the two metrics as the metric. We will see later that higher order effects in string theory can give the dilaton a mass, and its force then has a finite range. This is needed, because the equivalence principle is observed to hold to good accuracy: test bodies of titanium and platinum in orbit around the Earth have the same acceleration to a few parts in $10^{15}$.\footnote{P. Touboul et al., Phys. Rev. Lett. 129 (2022) 121102, arXiv:2209.15487.} Without a mass, the dilaton's couplings to ordinary matter would have to be tiny or the same for all materials.
 
 In the action \eqref{3.7.20} the dilaton appears without a derivative only in the overall factor $\me^{-2\Phi}$. This agrees with the fact that a constant shift of $\Phi$ does not affect the Weyl anomaly, since in spacetime $\Phi\to\Phi+\Phi_{0}$ gives $\mathbf{S}\to\me^{-2\Phi_{0}}\mathbf{S}$, which leaves the equations of motion unchanged. It also reflects a property of quantum field theory. The fields can be rescaled so that the coupling $g$ appears only as an overall factor $g^{-2}$, which in string theory is $\me^{-2\Phi}$. For example, the Yang--Mills action is usually written as
 \begin{subequations}\label{3.7.27}

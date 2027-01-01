@@ -126,7 +126,7 @@ At the next level, there are $D$ states:
 The norm is
 \begin{align}
 	\langle e ; k \vert e ; k^{\prime}\rangle &= \langle 0 ; k |e^{*} \cdot \alpha_{1}\, e \cdot \alpha_{-1}| 0 ; k^{\prime}\rangle \nonumber \\
-	&=\langle 0 ; k\vert (e^{*} \cdot e+e^{*} \cdot \alpha_{-1} e \cdot \alpha_{1})| 0 ; k^{\prime}\rangle  \nonumber \\
+	&=\langle 0 ; k\vert (e^{*} \cdot e+e \cdot \alpha_{-1}\, e^{*} \cdot \alpha_{1})| 0 ; k^{\prime}\rangle  \nonumber \\
 	&=e^{\mu *} e_{\mu}(2 \pi)^{D} \delta^{D}(k-k^{\prime}) \:.  \label{4.1.13}
 \end{align}
 We used
@@ -150,7 +150,7 @@ The $L_{0}^{\mathrm{m}}$ condition gives
 		We act with \eqref{4.1.11a} on the state \eqref{4.1.12}, where $p^{2}=-m^{2}$:
 		\begin{align*}
 			L_{0}^{\mathrm{m}}|e; k\rangle&=\alpha^{\prime} p^{2}|e ; k\rangle+\alpha_{-1} \cdot \alpha_{1} e \cdot \alpha_{-1}|0 ; k\rangle \\
-			&=-\alpha^{\prime} m^{2} |e; k\rangle+\alpha_{-1}^{\mu} e^{\nu}(\eta_{\mu \nu}+\alpha_{-1\nu}\alpha_{1 \mu})|0 ; k\rangle \tag{using \eqref{2.7.28}} \\
+			&=-\alpha^{\prime} m^{2} |e; k\rangle+\alpha_{-1}^{\mu} e^{\nu}(\eta_{\mu \nu}+\alpha_{-1\nu}\alpha_{1 \mu})|0 ; k\rangle \tag{using the commutators \eqref{2.7.28}} \\
 			&=-\alpha^{\prime} m^{2} |e; k\rangle+e \cdot \alpha_{-1} |0; k\rangle \\
 			&=(1-\alpha^{\prime} m^{2})|e; k\rangle \:.
 		\end{align*}
@@ -175,7 +175,7 @@ so we require $k \cdot e=0$. This is the transversality condition of the photon,
 		\begin{align*}
 			L_{-1}^{\mathrm{m}}|0;k\rangle &= \tfrac12\bigl(\alpha_{-1}\cdot\alpha_0+\alpha_0\cdot\alpha_{-1}\bigr)|0;k\rangle
 			= (2\alpha^{\prime})^{1/2}\,k\cdot\alpha_{-1}|0;k\rangle ,\\
-			\langle\psi|L_{-1}^{\mathrm{m}}|0;k\rangle &= \langle \underbrace{L_1^{\mathrm{m}}\psi}_{\mathclap{0\text{ by \eqref{4.1.5}}}}|0;k\rangle = 0 . \tag{using \eqref{4.1.7}}
+			\langle\psi|L_{-1}^{\mathrm{m}}|0;k\rangle &= \langle \underbrace{L_1^{\mathrm{m}}\psi}_{\mathclap{0\text{ by \eqref{4.1.5}}}}|0;k\rangle = 0 . \tag{using the adjoint \eqref{4.1.7}}
 		\end{align*}
 		In the first line $\alpha_0$ commutes with $\alpha_{-1}$ by \eqref{2.7.28} and has the eigenvalue $(2\alpha^{\prime})^{1/2}k$, which is \eqref{4.1.18}. In the second line $|\psi\rangle$ is a physical state, and \eqref{4.1.5} is used with $n=1$.
 	\end{proof}
@@ -692,7 +692,7 @@ After integrating over $B_{ab}$, which sets $g_{ab}=\delta_{ab}$, we use the equ
 		\end{align*}
 		The ghost field in \eqref{3.3.21} is $b_{ab}=-b^{\prime}_{ab}$, and it has the same transformation for both signs of the gauge condition:
 		\begin{equation*}
-			\delta_{\mathrm{B}}b_{ab}=-\delta_{\mathrm{B}}b^{\prime}_{ab}=-\epsilon B^{\prime}_{ab}=\mi\epsilon T_{ab} \:. \tag{using \eqref{4.2.6c}}
+			\delta_{\mathrm{B}}b_{ab}=-\delta_{\mathrm{B}}b^{\prime}_{ab}=-\epsilon B^{\prime}_{ab}=\mi\epsilon T_{ab} \:. \tag{using the BRST transformation \eqref{4.2.6c}}
 		\end{equation*}
 	\end{proof}
 \end{tcolorbox}
@@ -915,8 +915,8 @@ This requires some calculation, with care for the signs from anticommutators. On
 		\begin{align*}
 			\{Q_{\mathrm{B}},Q_{\mathrm{B}}\}
 			&= \oint\frac{\dif z_2}{2\pi\mi}\operatorname{Res}_{z_1\to z_2}j_{\mathrm{B}}(z_1)j_{\mathrm{B}}(z_2)
-			= -\frac{c^{\mathrm{m}}-26}{12}\oint\frac{\dif z}{2\pi\mi}\,c\,\partial^3c(z) \tag{using \eqref{2.6.14}} \\
-			&= \frac{c^{\mathrm{m}}-26}{12}\sum_{m,n=-\infty}^{\infty}(m^3-m)\,c_nc_m\underbrace{\oint\frac{\dif z}{2\pi\mi}\,z^{-m-n-1}}_{\delta_{n,-m}} \tag{using \eqref{2.7.16}} \\
+			= -\frac{c^{\mathrm{m}}-26}{12}\oint\frac{\dif z}{2\pi\mi}\,c\,\partial^3c(z) \tag{using the contour integral \eqref{2.6.14}} \\
+			&= \frac{c^{\mathrm{m}}-26}{12}\sum_{m,n=-\infty}^{\infty}(m^3-m)\,c_nc_m\underbrace{\oint\frac{\dif z}{2\pi\mi}\,z^{-m-n-1}}_{\delta_{n,-m}} \tag{using the mode expansion \eqref{2.7.16}} \\
 			&= \frac{c^{\mathrm{m}}-26}{12}\sum_{m=-\infty}^{\infty}(m^3-m)\,c_{-m}c_m
 			= \frac{c^{\mathrm{m}}-26}{6}\sum_{m=2}^{\infty}(m^3-m)\,c_{-m}c_m .
 		\end{align*}
@@ -1353,7 +1353,7 @@ Equations \eqref{4.4.16} and \eqref{4.4.17} now apply to $Q_{\mathrm{B}}$, with 
 		If $S+U$ annihilates a state, $S$ annihilates its component with the largest $N^{\mathrm{lc}}$. By \eqref{4.4.11}, $Q_{\mathrm{B}}$ raises $N^{\mathrm{g}}$ by 1, and $R$ in \eqref{4.4.14} lowers it by 1, so $S+U$ does not change it. Then \eqref{4.4.19pp} holds for the kernel of $S+U$ too: all its states have $N^{\mathrm{g}}=-\frac{1}{2}$. For $(S+U)|\psi\rangle=0$,
 		\begin{equation*}
 			(S+U)\,\underbrace{Q_{\mathrm{B}}|\psi\rangle}_{\mathclap{N^{\mathrm{g}}=+\frac{1}{2}\text{ by \eqref{4.4.11}}}}=Q_{\mathrm{B}}\,(S+U)|\psi\rangle=0
-			\qquad\Rightarrow\qquad Q_{\mathrm{B}}|\psi\rangle=0 \:. \tag{using \eqref{4.4.19p}}
+			\qquad\Rightarrow\qquad Q_{\mathrm{B}}|\psi\rangle=0 \:. \tag{using the commutator \eqref{4.4.19p}}
 		\end{equation*}
 
 		\textit{It is not exact.} Let $|\psi\rangle\neq0$ be the state \eqref{4.4.19} of the kernel that starts with $|\psi_{0}\rangle\neq0$. If it were $Q_{\mathrm{B}}|\chi\rangle$, its norm would be
